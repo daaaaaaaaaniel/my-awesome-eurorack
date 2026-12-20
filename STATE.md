@@ -311,7 +311,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   and p31 then read SMD. Borderline left for d: p278 cheap-power-board has 3 DO-41 diodes, a fuse and an electrolytic
   (5) plus the TDK DC-DC brick = 6 -> both (SMD without the brick). Still open: p243 hybrid footprints (board both, its
   own iBOM THT).
-  **v27 built and previewed, NOT applied (2026-10-24)**: classifier in `data/part_class.py`, wired into components.sh
+  **v27 built and previewed (2026-10-24; applied 2026-12-19, entry below)**: classifier in `data/part_class.py`, wired into components.sh
   (CLAUDE.md 'Detector v27'). Full preview of all 901 detector rows in Docker (795 unpinned; --pin-all for the 90 sharing a
   folder, 16 whose recorded files lie outside their folder, and 10 recorded from a subset of their folder's boards - run
   unpinned, those pool variant boards, e.g. p866's three extra HAGIWO VCOs; zipped-EasyEDA rows p01, p630, p1131-p1136
@@ -335,7 +335,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   non-parts (~570, panel count only); values like 'R-LED' or 'USBLC6' read as panel on a named package. All fixed;
   `data/part_class_test.py` holds 41 cases, one per misread - run it after any change to part_class.py and add to it.
   **New preview: 39 verdict changes** (the 36 + p173 p303 p304, all both->SMD), deciding parts opened for each; list in the
-  side-session note v27-preview-changes.txt. STILL NOT applied. p186 and p235 cannot be re-run: both repos are gone from
+  side-session note v27-preview-changes.txt. p186 and p235 cannot be re-run: both repos are gone from
   GitHub (404, 2026-12-19; needs-ruling.tsv). Their saved parts (part-observations.tsv) give the same verdicts under v27, but
   generate.py will refuse their v26 stamps once v27 is applied. The work branch's new row p1146 is web-sourced, not v27's.
   p930 is NOT held by a ruling: rerun_rows.py reads its trailing '[Mod Matrix Mixer 2x4x2\.brd$]' file filter as a hand note.
@@ -344,7 +344,25 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   36 THT that are 30 diodes valued 'yellow' and 6 'R' valued '10kB' - LEDs and pots by value. Proposal: SMD, by hand note.
   Pinning for the re-run: --pin-all for rows sharing a folder, rows with files outside their folder and p851 p931 p1076
   p1086 p866 p898 p1055 p554 p912 p930; everything else unpinned, the zipped-EasyEDA rows p01 p630 p1131-p1136 included.
-- 2026-10-24 **v27 judgement calls, waiting on the user / d before applying**: (1) **SMD panel parts count as 'SMD
+  **v27 APPLIED on branch claude/kicad-unclassified-56ca17 (user, 2026-12-19; not merged)**: all 901 detector rows re-run and
+  stamped 27; 38 verdict changes in modules.tsv (37 in the CSV: p392 only moved Stated -> Strong); only components, comp_conf,
+  comp_basis and detector_version changed. For whoever re-runs or merges:
+  - *Pinned* (`rerun_rows.py --pin-all`, 108 rows): rows sharing repo + module_dir with another row; rows whose recorded files
+    lie outside their folder (p329 p371 p431 p510 p511 p850 p1129 and the like); and p851 p931 p1076 p1086 p866 p898 p1055
+    p554 p912 p930, recorded from some of their folder's boards - unpinned, those pool variant boards. *Unpinned* (793 rows):
+    the rest, zipped-EasyEDA rows p01 p630 p1131-p1136 included (--pin-all cannot find `zip!member` names). Id lists:
+    side-session notes v27-pinned-ids.txt / v27-unpinned-ids.txt.
+  - `--apply` rewrites all of modules.tsv, so parallel runs overwrite each other. Each group ran on its own copy, mounted over
+    data/modules.tsv in Docker, and the groups' rows were merged by id.
+  - *Hand notes*, verdict kept against the detector: p243, p1085, p359 (THT) and p918 (SMD). Format ` - reason (v27 reads X; user
+    DATE)` at the end of comp_basis: rerun_rows.py then reports HELD, and generate.py accepts the row only if X is what the
+    recorded tally gives. p930's file filter moved from comp_basis to comp_pins.tsv; it now reads both.
+  - *p186, p235* (repos gone from GitHub): run once with curl pointed at copies holding the same commit (Metamorphart/
+    USB-C-Eurorack-PSU ec739e5, brianmacf/Eurorack_Bus_Board 8403155). Their rows and links are unchanged; where they should
+    point is in needs-ruling.tsv, set aside by the user. A plain re-run reports FAILED for both and keeps them.
+  - rerun_rows.py no longer takes the detector's own remarks ('; backup copy not counted ...') for hand notes; they doubled up.
+- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both, p243 p1085
+  p359 stay THT)**: (1) **SMD panel parts count as 'SMD
   present'** (v27 as built; v22 already refused THT for panel-only boards with SMD panel parts): moves p1085 THT->SMD (16
   hole-less SMD-pad jacks), p580 THT->both (SMD 2x5 power header), p648 THT->both (1 mm SMD JST), p359 THT->blank (pots with
   SMD back pads, gerbers show no paste); p282 (8 SMD LEDs beside a THT circuit) stays both because of it. (2) **p278**

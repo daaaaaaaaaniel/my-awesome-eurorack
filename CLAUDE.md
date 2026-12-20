@@ -298,7 +298,8 @@ holes (0.6-1.6 mm) present, no SMD pads -> `THT`. SMD pads found -> blank: gerbe
 No paste layer -> blank (Eagle's default CAM never writes one). d's idea of subtracting known panel holes
 (jacks 3, header 10) from the hole count works as a hand check, not yet as a detector.
 `rerun_rows.py` never overwrites a row whose basis carries a hand-written note after the tally: it keeps
-the old verdict and reports `HELD` (v22 re-set p918, which had been blanked by hand).
+the old verdict and reports `HELD`. A note that overrules the tally ends `(v27 reads both; user 2026-12-19)`, naming what the
+tally gives; `generate.py` refuses it otherwise (v22 re-set p918, which had been blanked by hand).
 `rerun_rows.py --part=i/n` now slices by row id: position slices skipped rows once applying a part changed
 which rows matched `--basis`.
 

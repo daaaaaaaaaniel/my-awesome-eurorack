@@ -92,11 +92,15 @@ def validate(mods):
         mt = re.search(r"smd=(\d+) tht_passive=(\d+) tht_to=(\d+) tht_ic=(\d+)", m["comp_basis"])
         if mt and m["comp_conf"] in OK_CONF:
             smd, tp, tq, ic = map(int, mt.groups())   # tq (TO-92/TO-220) never decides
-            want = ("both" if smd and (ic or tp > 5) else "SMD" if smd else "THT" if (tp or tq or ic) else "")
+            # v27: SMD panel parts (SMD LED, header) mean SMD soldering too; the basis says so when only they are SMD
+            sp = smd or "[SMD only in panel parts:" in m["comp_basis"]
+            want = ("both" if sp and (ic or tp > 5) else "SMD" if sp else "THT" if (tp or tq or ic) else "")
             # v22 (d 2026-09-26 16:23): verified no SMD parts -> THT, even with panel hardware only
             if not want and re.search(r"\[panel hardware only: \d+ through-hole parts, no SMD\]|^gerber paste\+drill \[no SMD pads", m["comp_basis"]):
                 want = "THT"
-            if want != m["components"]:
+            # a hand note may overrule the tally only by saying what the tally gives: '(v27 reads both; user 2026-12-19)'
+            note = re.search(r"\(v\d+ reads (both|SMD|THT|blank); (?:user|d) \d{4}-\d\d-\d\d\)$", m["comp_basis"])
+            if want != m["components"] and not (note and note.group(1).replace("blank", "") == want):
                 errs.append(f"{i}: components {m['components']!r} but the recorded tally "
                             f"(smd={smd} tht={tp} tht_ic={ic}) gives {want!r}")
         if m["date"] and inv_month.get(m["repo"]) and m["date"][:7] != inv_month[m["repo"]]:
@@ -238,7 +242,7 @@ for i,m in enumerate(mods, start=n_frozen+1):
     # never decide (user, 2026-09-26); from 10 of them on an SMD row a note is added so the
     # THT effort gets a look (user, 03:51) - informational, the verdict stays SMD.
     mt = re.search(r"smd=(\d+) tht_passive=\d+ tht_to=(\d+) tht_ic=(\d+)", m["comp_basis"])
-    if mt and int(mt.group(1)) > 0 and int(mt.group(3)) > 0:
+    if mt and (int(mt.group(1)) > 0 or "[SMD only in panel parts:" in m["comp_basis"]) and int(mt.group(3)) > 0:
         fu = (f"**review components**: {mt.group(3)} THT IC(s) (DIP/SIP) beside SMD parts -> both. " + fu).strip()
     if mt and m["components"] == "SMD" and int(mt.group(2)) >= 10:
         fu = (f"**review components**: {mt.group(2)} TO-92/TO-220 parts on an SMD row (they never "

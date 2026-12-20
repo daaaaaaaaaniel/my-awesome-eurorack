@@ -3,3 +3,4 @@ p596	Attenuverting_LinExp_VCA_(Top|Bottom)\.brd$	d 2026-09-26 15:05 (restrict to
 p410	Distortion/bom/DistortionV2BOM\.html$	newest revision by file name (V2 > V1.2 > V1); latest_files.py does not read a version placed mid-name, so the three iBOMs were pooled (2026-09-26)
 p882	WespV2BOM\.html$	newest revision by file name (WespV2 > WespBOMV1); the two iBOMs were pooled (2026-09-26)
 p1141	(^|/)encore Control Board\.brd$|(^|/)encore Main Board v2\.brd$	current boards only, PCBs/Faulty_v1 left out (d 2026-10-22, Encore stand-in); pinned 2026-10-23 so re-runs keep it
+p930	Mod Matrix Mixer 2x4x2\.brd$	the row's own board; VactrolMixer.brd (SMD, 67 parts) in the same folder is a separate question (needs-ruling). Filter moved here from comp_basis at v27
