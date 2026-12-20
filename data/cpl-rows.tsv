@@ -131,7 +131,7 @@ p263	kraakenstuff/ADSR	ADSR	cpl-ready	board		cpl-ready
 p264	kraakenstuff/PSU	PSU	no-smd	board		no-smd		
 p265	kraakenstuff/PSU-1.5A	PSU-1.5A	no-smd	board		no-smd		
 p266	kraakenstuff/Skis	Skis (SMD)	cpl-ready	shipped files		cpl-ready	cpl-ready	0
-p267	kstammits/Shady	Shady	no-smd	board		no-smd		
+p267	kstammits/Mutable	Shady	no-smd	board		no-smd		
 p275	m0xpd/STRACHEY	STRACHEY	no-smd	board		no-smd		
 p278	mesotokyo/cheap-power-board	Cheap Power Board	needs-cleanup	board		needs-cleanup		
 p280	minisystem/JOVE	JOVE	cpl-ready	board		cpl-ready	shipped-empty	

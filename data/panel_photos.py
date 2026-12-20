@@ -98,7 +98,7 @@ def kind(p):
     b = p.lower()
     if b.endswith(".kicad_pcb"): return "kicad"
     if b.endswith(".brd"): return "eagle"
-    if b.endswith(".json") and "easyeda" in b or re.search(r"(pcb|panel)[^/]*\.json$", b): return "easyeda"
+    if b.endswith(".json") and "easyeda" in b or re.search(r"(pcb|panel)(?![^/]*\b(?:drc|erc)\b)[^/]*\.json$", b): return "easyeda"   # not KiCad DRC / ERC reports
     if re.search(r"\.(gbr|ger|gtl|gbl|gko|gm\d*|gml|gto|gbo|gts|gbs|gtp|gbp|drl|xln|cmp|sol|pho|art)$", b): return "gerbers"
     if b.endswith(".zip") and "-backups/" not in b: return "gerbers"
     if b.endswith(".svg"): return "svg"
@@ -399,7 +399,7 @@ def row(rid, repo, md, hint=""):
     links = " ".join(f if re.match(r"https?://", f) else f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}" for f in ph)
     pbasis = f"{len(ph) - len(extra)} of {len(im)} images in scope" + (f"; {len(dropped)} dropped by content check (not photos)" if dropped else "") + (f"; left out: " + ", ".join(sorted({f.rsplit('/', 1)[-1] for f in im if f not in ph})[:6]) if len(im) > len(ph) else "")
     if fin: pbasis += f"; {len([f for f in fin if f in ph])} of them named finished/done/final in a build-step folder (d 2026-09-28 09:49)"
-    if extra: pbasis += "; added by d (data/photo-includes.tsv): " + ", ".join(extra)
+    if extra: pbasis += "; added by hand (data/photo-includes.tsv): " + ", ".join(extra)
     return [rid, panel, basis, links, pbasis if (im or extra) else "", " ".join(blinks), bbasis]
 
 if __name__ == "__main__":
