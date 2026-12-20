@@ -1,0 +1,46 @@
+### repo: ErikOostveen/Dimensions   branch: main   module: .
+### sha: 576758e (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+4:![Dimensions Module](https://www.erikoostveen.co.uk/assets/img/Dimensions/slide-1.jpg)
+6:The full workings are explained on my website [www.erikoostveen.co.uk](https://www.erikoostveen.co.uk/Dimensions.html)
+--- README head ---
+# Dimensions
+Dimensions is an open source ESP32-based MIDI sequencer that uses Parametric Equations to generate cool, unexpected musical patterns.
+
+![Dimensions Module](https://www.erikoostveen.co.uk/assets/img/Dimensions/slide-1.jpg)
+
+The full workings are explained on my website [www.erikoostveen.co.uk](https://www.erikoostveen.co.uk/Dimensions.html)
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: BOM/BOM_Dimensions_2021-05-31.csv ===
+ÿþID	Name	Designator	Footprint	Quantity	Manufacturer Part	Manufacturer	Supplier	Supplier Part	LCSC Assembly
+"1"	"10nF"	"C1,C2,C3"	"CAP-HV-9.0*3.0"	"3"	"103M/2KV"	"ReliaPro"	"LCSC"	"C3709"	""
+"2"	"1N4148"	"D1"	"DO-35_BD2.0-L4.2-P8.20-D0.5-RD"	"1"	"1N4148"	"LGE"	"LCSC"	"C402212"	""
+"3"	"SA5.0A-C78396"	"D2"	"DO-15_BD3.1-L6.7-P10.70-D0.9-RD"	"1"	"SA5.0A"	"Brightking"	"LCSC"	"C78396"	""
+"4"	"RXEF010"	"F1"	"FUSE-TH_L7.4-W3.1-P5.08-D1.2"	"1"	"RXEF010"	"Littelfuse"	"LCSC"	"C5392"	""
+"5"	"264-7SURD/S530-A3"	"GREEN,YELLOW"	"LED-TH_BD3.8-P2.54-FD"	"2"	"264-7SURD/S530-A3"	"Everlight Elec"	"LCSC"	"C179080"	""
+"6"	"Header-Female-2.54_1x15"	"H1,H2"	"HDR-TH_15P-P2.54-V"	"2"	"220S-1*15P H=8.5MM Ytype Gold-plated"	"Ckmtw"	"LCSC"	"C124408"	""
+"7"	"Header-Male-2.54_1x2"	"H3"	"HDR-TH_2P-P2.54-V"	"1"	"826629-2"	"TE Connectivity"	"LCSC"	"C86471"	""
+"8"	"Enc 1 of 2"	"H4"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"9"	"Enc 2 of 2"	"H5"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"10"	"Pot 1 of 2"	"H6"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"11"	"Pot 2 of 2"	"H7"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"12"	"MIDI IN 1 of 2"	"H8"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"13"	"MIDI IN 2 of 2"	"H9"	"HDR-TH_3P-P2.54-V"	"1"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"14"	"MIDI OUT 2 of 2"	"H10,H11"	"HDR-TH_3P-P2.54-V"	"2"	"Header2.54mm 1*3P"	"BOOMELE"	"LCSC"	"C49257"	"Yes"
+"15"	"BL01RN1A1D2B"	"L1"	"BEAD-TH_BD3.6-L5.0-P9.00-D0.7"	"1"	"BL01RN1A1D2B"	"Murata Electronics"	"LCSC"	"C237418"	""
+"16"	"HDR-IDC-2.54-2X8P"	"P1"	"IDC-TH_16P-P2.54_C3406"	"1"	"IDC Box 2.54mm 16P0Straight"	"BOOMELE"	"LCSC"	"C3406"	""
+"17"	"Header-Female-2.54_1x8"	"P2"	"HDR-TH_8P-P2.54-V"	"1"	"Female headerHDR1X8-2.54"	"BOOMELE"	"LCSC"	"C27438"	""
+"18"	"Pushbutton"	"PUSHBUTTON"	"1.5MM_THROUGH_HOLE"	"1"	""	""	""	""	""
+"19"	"220E"	"R1,R2,R3"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"3"	""	""	""	""	""
+"20"	"10K"	"R7,R8,R9"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"3"	""	""	""	""	""
+"21"	"2K7"	"R5,R6,R10,R11,R12,R13,R14,R15,R16,R17,R18"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"11"	""	""	""	""	""
+"22"	"470E"	"R4,R19"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"2"	""	""	""	""	""
+"23"	"100E"	"R20"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"1"	""	""	""	""	""
+"24"	"4K7"	"R21"	"RES-TH_BD2.2-L6.5-P10.50-D0.6"	"1"	""	""	""	""	""
+"25"	"200MSP1T1B1M2QEH"	"SW1,SW3,SW4,SW5,SW6,SW7"	"SW-TH_100SP1T1B1M2QEH"	"6"	"200MSP1T1B1M2QEH"	"E-Switch"	"LCSC"	"C273365"	""
+"26"	"6N138"	"U1"	"DIP-8_L9.8-W6.6-P2.54-LS7.6-BL"	"1"	"6N138"	"Isocom Components"	"LCSC"	"C255743"	""
+"27"	"1.5mm Through Hole (x2)"	"U2"	"1.5MM_THROUGH_HOLE"	"1"	""	""	""	""	""

@@ -1,0 +1,52 @@
+### repo: clacktronics/EuroClack_analoge_voltmeter   branch: main   module: .
+### sha: 709dba1 (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+11:More information at [clacktronics.co.uk/euroclack](http://clacktronics.co.uk/euroclack)
+--- README head ---
+![Image of the mini speaker module from front](Documentation/Clacktronics_analogue_meter.jpg)
+
+# Clacktronics Analogue Voltmeter
+
+Want your modular to look cool and vintage? Ever wanted to see what your slow evolving CV signal is doing or where it actually is?! Analogue meter is for you! Clacktronics Analogue meter is a partially assembled kit that contains the driving circuitry and the meter to add a Voltage needle meter into your rack. The meter itself is bipolar and able to measure +10V to -10V and the driving circuitry as a bonus offers 3 buffer mult outputs
+
+* Width: 14HP
+* Height: 3U
+* Depth: 50mm
+
+More information at [clacktronics.co.uk/euroclack](http://clacktronics.co.uk/euroclack)
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: EuroClack_voltage_meter_ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}

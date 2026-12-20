@@ -1,0 +1,40 @@
+### repo: Emute-Lab-Instruments/Myriad   branch: main   module: .
+### sha: b86ab1f (files fetched at this commit)
+
+=== README: readme.md ===
+--- brand/creator signals ---
+--- README head ---
+Sources for Emute Lab Instruments Myriad eurorack module
+
+### Architecture
+
+There are two ELI2040 modules, linked by serial.  Module A (on the left when the module is facing down) handles IO and display on core 0 and synthesis on core 1. Module B handles synthesis on both cores.
+
+
+### Developer Notes
+
+This compiles using Arduino enviroment, with the Earle Philhower Arduino Pico Core.
+
+Settings:
+
+<img width="454" height="598" alt="image" src="https://github.com/user-attachments/assets/81c5da8a-f282-4116-b620-a2a86a6cb852" />
+
+
+There are two sketches, Myriad_A and Myriad_B
+
+There are shared files between the two sketches.  In the Arduino system, these files need to be in the libraries folder, so create a symbolic link from the Arduino/libraries folder to ```arduino_libmyriad``` in this folder.
+
+On unix: 
+
+```
+ln -s [path to this repo]/arduino_libmyriad/ 
+```
+
+=== LICENSE: LICENSE ===
+MIT License
+
+Copyright (c) 2024 Emute Lab Instruments
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: NONE IN MODULE ===

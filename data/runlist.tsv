@@ -38,6 +38,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	Center-Abstract-Concrete-Machines/estuary-hardware	.	1	0	done
 1	chairaudio/ILSE	.	1	2	done
 1	charonme/heptaphasis	.	1	1	done
+1	clacktronics/EuroClack_analoge_voltmeter	.	1	1	todo
+1	clacktronics/EuroClack_GreenScreen_2350	.	1	1	todo
 1	cob333/Eurorack_PD_USB	.	1	0	done
 1	coredon17/Octofex	GIT	1	1	done
 1	craftbeat/Buchla-257-Voltage_Processor	.	1	1	done
@@ -66,6 +68,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	finnglink/euro-solar	.	1	0	done
 1	Floating-Knobs/Cuisine_Hardware	.	1	0	done
 1	gerb-ster/Vulcan-DCO	.	1	2	done
+1	Gianducaconte/algoradix-hardware	.	1	0	done
 1	GroundGrown/eurorack-modules	.	1	39	done
 1	ishkabbible/TAM_V3	.	1	1	done
 1	jacobbarssbailey/active-multiples	.	1	1	done
@@ -74,9 +77,12 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	jeanpri/303	.	1	1	done
 1	joranvg/test-3	.	1	0	done
 1	jortigoso/output_1	.	1	0	done
+1	josbouten/Bissel-Bouten-Envelope-O-Matic	.	1	0	todo
 1	josbouten/Fold-O-Matic	.	1	0	done
 1	josbouten/Ratchet-O-Matic	.	1	0	done
 1	josbouten/Stomp-Box-Adapt-O-Matic	.	1	0	done
+1	kallikak/CLFM	.	1	1	done
+1	kallikak/EuroDrum	.	1	1	done
 1	KittenVillage/Benjolin	.	1	4	done
 1	kraakenstuff/ADSR	.	1	1	done
 1	kraakenstuff/PSU	.	1	2	done
@@ -110,6 +116,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	loglow/uPlaits_SE	.	1	3	done
 1	loglow/uRings_SE	.	1	3	done
 1	lonesoulsurfer/Delay_Modular_Synth	Front Panel Design/Kicad - Ekoplasm Arduino 2/Ekoplasm	1	1	skip
+1	luislutz/BitMap	.	1	0	todo
 1	m0xpd/encore	.	1	4	done
 1	m0xpd/sample-and-hold	.	1	2	done
 1	m0xpd/STRACHEY	.	1	2	done
@@ -129,6 +136,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	minisystem/860	.	1	5	done
 1	minisystem/JOVE	.	1	1	done
 1	minisystem/VXO-PSU	.	1	1	done
+1	modulove/MOD1	.	1	0	todo
 1	moffenzeefmodular/1800	.	1	0	done
 1	moffenzeefmodular/badidea18214	.	1	0	done
 1	moffenzeefmodular/count	.	1	0	done
@@ -147,6 +155,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	mysticcircuits/ANA2	.	1	1	done
 1	mysticcircuits/TREE	.	1	1	done
 1	mysticcircuits/Vert	.	1	1	done
+1	mzourack/DIKTAAT	.	1	0	todo
 1	mzourack/QUAAD	.	1	1	done
 1	newdigate/teensy-eurorack	.	1	3	done
 1	oamodular/time-machine	.	1	0	done
@@ -187,6 +196,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	SourceryOne/Grenar	.	1	0	done
 1	spherical-sound-society/vortex-generator	.	1	0	done
 1	StudioKAT/PassiveLPG1U	v1.0	1	1	done
+1	StudioKAT/SRSH	v1.0	1	1	done
 1	StudioKAT/VintageDualVCA	v1.0	1	1	done
 1	Synthrotek/ADSR	.	1	0	done
 1	terrabite3/BB8	.	1	0	done
@@ -199,6 +209,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	thismatters/EurorackGateDelay	.	1	1	done
 1	thismatters/EurorackSampleHold	.	1	1	done
 1	thismatters/EurorackTuringMachine	.	1	1	done
+1	threedaymonk/pipistrelle	.	1	1	todo
+1	TimbreIndustriesCo/BeatsAndBars	.	1	0	done
 1	TimoRozendal/time-machine	.	1	0	done
 1	todbot/TrinketTouringMachine	.	1	6	done
 1	TOILmodular/EurorackVCPanner	.	1	0	done
@@ -217,6 +229,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	WimOliphant/bergman-kassutronics-adsr-kicad-gerber	.	1	1	done
 1	WimOliphant/tb303_vcf_kicad_project_gerbers	.	1	1	done
 1	worldwideweasel/G.N.O.S.I.S.-General-Operator	.	1	0	done
+1	xx0x/nano-supply	.	1	1	todo
 1	Yorams/performancevco	.	1	1	done
 1	yorkmodular-cc/resonant-filters	.	1	3	done
 1	yorkmodular/C7H5NO3S	.	1	0	done
@@ -249,6 +262,15 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	BelaPlatform/gliss-hardware	gliss_faceplate	3	0	skip
 2	BelaPlatform/gliss-hardware	gliss_led	3	1	skip
 2	BelaPlatform/gliss-hardware	gliss_main	3	1	done
+2	benjiaomodular/HackableDelay	.	2	1	todo
+2	benjiaomodular/HackableDelay	Legacy Versions/v1.0	2	1	todo
+2	benjiaomodular/MiniDelay	Fabrication	2	0	todo
+2	benjiaomodular/MiniDelay	MiniDelay v1.0	2	1	todo
+2	benjiaomodular/MiniDiv	hardware/circuit/MiniDiv	5	1	todo
+2	benjiaomodular/MiniDiv	hardware/fabrication/MiniDiv v0.3 - Front	5	0	todo
+2	benjiaomodular/MiniDiv	hardware/fabrication/MiniDiv v0.3 - Main	5	0	todo
+2	benjiaomodular/MiniDiv	hardware/old_versions/MiniDiv v0.1	5	0	todo
+2	benjiaomodular/MiniDiv	hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv	5	1	todo
 2	benjiaomodular/MiniSNH	MiniSNH v1.0	5	2	skip
 2	benjiaomodular/MiniSNH	MiniSNH v1.0/Inkscape Panel	5	2	skip
 2	benjiaomodular/MiniSNH	MiniSNH v1.1	5	4	done
@@ -265,6 +287,14 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	bmoren/two-tone	rev2_panel_PCB/twotone_rev2_panel	4	0	skip
 2	bpcmusic/telex	hardware/TELEXi	2	1	done
 2	bpcmusic/telex	hardware/TELEXo	2	1	done
+2	clacktronics/EuroClack_Formant_LFO	.	3	1	todo
+2	clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_main_board	3	1	todo
+2	clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_panel	3	0	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	.	5	2	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel	5	0	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel/jlcpcb	5	0	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor	5	1	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor/jlcpcb	5	0	todo
 2	ctag-fh-kiel/ctag-tbd	.	2	1	done
 2	ctag-fh-kiel/ctag-tbd	hw/frontplate	2	0	skip
 2	dchwebb/Addatone	.	3	5	done
@@ -297,6 +327,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	Schematic PDFs	2	0	skip
 2	DIYSynthMNL/Eurorack-Electric-Druid-VCDO1	.	2	0	done
 2	DIYSynthMNL/Eurorack-Electric-Druid-VCDO1	Schematic PDFs	2	0	skip
+2	eddybergman-rgb/VCO-MAXIMUS	VCO_Maximus	2	1	todo
+2	eddybergman-rgb/VCO-MAXIMUS	VCO_Maximus_PANEL	2	0	todo
 2	emeb/Cheep4	Hardware/cheep4	2	1	done
 2	emeb/Cheep4	Hardware/cheep4_panel	2	0	skip
 2	emeb/g081_audio	.	3	1	skip
@@ -307,6 +339,14 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	environscape/ContourLine	.	3	0	skip
 2	environscape/ContourLine	Hardware/v2.1 4HP	3	0	skip
 2	environscape/ContourLine	Hardware/v2.2 4HP	3	0	done
+2	ErikOostveen/Dimensions	.	2	0	todo
+2	ErikOostveen/Dimensions	Dimensions_Diagram	2	0	todo
+2	ErikOostveen/EuroHiker	1 - Diagram_1_of_2__UniHiker_Board_and_FrontPanel_Components	4	0	todo
+2	ErikOostveen/EuroHiker	2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components	4	0	todo
+2	ErikOostveen/EuroHiker	3 - Diagram_2_of_2__Active_Components_and_Outboard_Connectivity	4	0	todo
+2	ErikOostveen/EuroHiker	4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity	4	0	todo
+2	ErikOostveen/Fronttalk	PCB_FRONTPANEL	2	0	todo
+2	ErikOostveen/Fronttalk	PCB_MAIN	2	0	todo
 2	fablabnk/DaisyDelayHardware	.	2	2	skip
 2	fablabnk/DaisyDelayHardware	KiCad_SingleBoard	2	1	done
 2	finnglink/expressor	.	4	0	done
@@ -317,6 +357,11 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	finnglink/i2c2midi_w_backpack	hardware/hardware-MK2	2	3	done
 2	jakplugg/Orgone-accumulator	DIY3.0_SMD	2	0	done
 2	jakplugg/Orgone-accumulator	DIY3.0_SMD/PCBPANEL	2	0	done
+2	jakplugg/Typhoon	.	2	1	done
+2	jakplugg/Typhoon	gerb_git1	2	0	todo
+2	jakplugg/uTest	.	3	1	done
+2	jakplugg/uTest	PCBpanel_gerb	3	0	todo
+2	jakplugg/uTest	gerb_p02	3	0	todo
 2	jakplugg/utidesII	.	3	1	done
 2	jakplugg/utidesII	PCBPanel	3	0	skip
 2	jakplugg/utidesII	gerb_02	3	0	skip
@@ -340,6 +385,10 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	kevinkewang/tiny_rack	v2	5	3	done
 2	kstammits/crimps	Jinx	2	1	done
 2	kstammits/crimps	crimps	2	1	done
+2	kstammits/Mutable	Beads	4	2	done
+2	kstammits/Mutable	Jinx	4	1	todo
+2	kstammits/Mutable	Kinks	4	1	todo
+2	kstammits/Mutable	Shades	4	1	todo
 2	m0xpd/FLIP	.	2	2	done
 2	m0xpd/FLIP	Eurorack/Control Board/Files	2	1	curated?
 2	M4ngu/FranKinksTides	first_version 	4	1	skip
@@ -365,6 +414,9 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	motovilo/eurorack-diy	zOUT	5	2	done
 2	motovilo/eurorack-diy	zSUM-4	5	2	done
 2	motovilo/eurorack-diy	zSUM-4/io_board	5	1	done
+2	mzourack/TRIGGER-WARNING	.	3	1	todo
+2	mzourack/TRIGGER-WARNING	TW_PCB_1V1	3	1	todo
+2	mzourack/TRIGGER-WARNING	TW_Panel_1V1	3	0	todo
 2	Nagasaki45/eurorack	1 2 3	4	2	done
 2	Nagasaki45/eurorack	I M smart	4	1	done
 2	Nagasaki45/eurorack	eurodev	4	1	done
@@ -403,6 +455,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux	2	0	done
 2	robgmsn/gmsn	LMNC/safetyValve	2	1	done
 2	robgmsn/gmsn	pureModular/pureQuantiser	2	1	done
+2	Schenktronics/ST04-quad-mixer	.	2	1	todo
+2	Schenktronics/ST04-quad-mixer	hardware/mixer	2	1	todo
 2	seismicindustries/spink0	.	4	3	skip
 2	seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB	4	1	skip
 2	seismicindustries/spink0	hardware/spink0_adaption/060_spink0_MB	4	2	done
@@ -420,6 +474,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	squaresolid/benjolin_gorga	Benjolin Gorga/pcbway_production/2024-03-05-21-01-24	3	0	done
 2	StudioKAT/DualTimbre	v1.0	2	1	skip
 2	StudioKAT/DualTimbre	v1.1	2	1	done
+2	StudioKAT/Joystick	v2.0	2	1	todo
+2	StudioKAT/Joystick	v3.0	2	1	done
 2	StudioKAT/R2R-DAC	v1.0	2	1	skip
 2	StudioKAT/R2R-DAC	v2.0	2	1	done
 2	StudioKAT/Toolbox	v1.0	2	1	skip
@@ -456,6 +512,27 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	wntrblm/Speak_to_Me	hardware/faceplate	4	0	skip
 2	wntrblm/Speak_to_Me	hardware/headphone-breakout	4	1	skip
 2	wntrblm/Speak_to_Me	hardware/hubble-lens	4	1	skip
+2	xdylanm/binary-clock-divider	.	2	1	todo
+2	xdylanm/binary-clock-divider	hardware/binaryclkdiv	2	1	todo
+2	xdylanm/low-pass-gate	.	3	1	todo
+2	xdylanm/low-pass-gate	hardware/lpg	3	1	todo
+2	xdylanm/low-pass-gate	hardware/lpg_faceplate	3	0	todo
+2	xdylanm/modular-output	.	2	3	todo
+2	xdylanm/modular-output	hardware/output_panel	2	0	todo
+2	xdylanm/multiply-accumulate	.	2	1	todo
+2	xdylanm/multiply-accumulate	hardware/multiplier	2	1	todo
+2	xdylanm/opamp-math	.	2	1	todo
+2	xdylanm/opamp-math	hardware/maths	2	1	todo
+2	xdylanm/sample-and-hold	.	3	1	todo
+2	xdylanm/sample-and-hold	hardware/snh	3	1	todo
+2	xdylanm/sample-and-hold	hardware/snh_faceplate	3	0	todo
+2	xdylanm/shiftscaleinvert	.	2	1	todo
+2	xdylanm/shiftscaleinvert	hardware/ssi	2	1	todo
+2	xdylanm/state-variable-filter	.	3	1	todo
+2	xdylanm/state-variable-filter	hardware/svf-1	3	1	todo
+2	xdylanm/state-variable-filter	hardware/svf-1-faceplate	3	0	todo
+2	xdylanm/usb-c-psu	.	2	1	todo
+2	xdylanm/usb-c-psu	hardware/dualrailusbc	2	1	todo
 3	acobley/Analog-Voice	AJH_100_ADSR	14	1	done
 3	acobley/Analog-Voice	AJH_2V_VCA	14	1	done
 3	acobley/Analog-Voice	AJH_Headphone_Amp	14	1	done
@@ -479,6 +556,24 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	apfaudio/eurorack-pmod	hardware/eurorack-pmod-r3.5	9	1	done
 3	apfaudio/eurorack-pmod	hardware/panel-r3.1	9	0	skip
 3	apfaudio/eurorack-pmod	hardware/panel-r3.3	9	0	skip
+3	benjiaomodular/MiniOSC	.	10	2	todo
+3	benjiaomodular/MiniOSC	fabrication	10	0	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/simplified/MiniOSC - Simplified	10	1	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0	10	1	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0	10	0	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.1	10	1	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1	10	0	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.2	10	1	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v2.0	10	2	todo
+3	benjiaomodular/MiniOSC	hardware/legacy_versions/v2.0/fabrication	10	1	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Circuit	8	1	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication	8	2	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back	8	0	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front	8	0	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Circuit	8	1	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Fabrication	8	0	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v2.0/Circuit	8	1	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v2.1/Circuit	8	1	todo
 3	BleepSound/ms20-vcf-double	.	7	1	skip
 3	BleepSound/ms20-vcf-double	fabrication	7	1	skip
 3	BleepSound/ms20-vcf-double	fabrication/circuitboard	7	1	skip
@@ -492,6 +587,12 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	BurningForceKin/ModularSynthStuff	Paco	6	0	done
 3	BurningForceKin/ModularSynthStuff	Tuner	6	0	done
 3	BurningForceKin/ModularSynthStuff	Wesp	6	0	done
+3	CopycatMusic/ComposerMIDICV	.	6	1	done
+3	CopycatMusic/ComposerMIDICV	hardware/ComposerMIDICV	6	1	todo
+3	CopycatMusic/ComposerMIDICV	hardware/ComposerPanel	6	0	todo
+3	CopycatMusic/ComposerMIDICV	hardware/legacy/v0.1	6	0	todo
+3	CopycatMusic/ComposerMIDICV	hardware/legacy/v0.2.1	6	0	todo
+3	CopycatMusic/ComposerMIDICV	hardware/legacy/v0.3	6	0	todo
 3	coriolisinstruments/EurorackModules	1Utilities/1U_LPG/hardware/1u_lpg	15	1	done
 3	coriolisinstruments/EurorackModules	1Utilities/1U_LPG/hardware/1u_lpg_panel	15	0	skip
 3	coriolisinstruments/EurorackModules	1Utilities/1U_Mult/hardware/1u_mult	15	1	done
@@ -534,6 +635,21 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	DJmerkury/SoundFlask	Pipet	8	0	done
 3	DJmerkury/SoundFlask	PowerBus	8	0	done
 3	DJmerkury/SoundFlask	Ring	8	0	done
+3	domesticmouse/konstruct-8-modules	.	15	8	todo
+3	domesticmouse/konstruct-8-modules	.agents/skills	15	0	todo
+3	domesticmouse/konstruct-8-modules	.agents/skills/skidl/references	15	0	todo
+3	domesticmouse/konstruct-8-modules	.agents/skills/tayda-tht-bom/references	15	0	todo
+3	domesticmouse/konstruct-8-modules	modules/combined-unit	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer	15	2	todo
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis	15	0	todo
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis_riser	15	0	todo
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/kicad_riser	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/production_riser	15	0	todo
+3	domesticmouse/konstruct-8-modules	modules/fm-drum	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/hi-hat	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/kick-drum	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/output-mixer-2	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/snare-drum	15	1	todo
 3	drChungus/VCSequentialSwitch	.	10	4	done
 3	drChungus/VCSequentialSwitch	hardware/_archive	10	2	skip
 3	drChungus/VCSequentialSwitch	resources/tinrsTools/CaseBuilder	10	0	skip
@@ -551,6 +667,26 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	dslamnig/GHOQ	PLLHO/board_D_build	7	0	done
 3	dslamnig/GHOQ	PLLHO/board_E_build	7	0	done
 3	dslamnig/GHOQ	PLLHO/module_build	7	0	done
+3	Eight4aWish/eurorack_electronics	.	14	13	done
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core	14	2	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core/routed_trial	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi	14	2	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi/routed_trial	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb	14	2	done
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/routed_trial	14	1	done
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/shared	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core	14	2	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core/routed_trial	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy	14	1	todo
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy_core_midi	14	2	done
+3	Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy_core_midi/routed_trial	14	1	done
+3	Emute-Lab-Instruments/Myriad	.	6	5	done
+3	Emute-Lab-Instruments/Myriad	hardware/myriad	6	1	todo
+3	Emute-Lab-Instruments/Myriad	hardware/myriad_0.2	6	1	todo
+3	Emute-Lab-Instruments/Myriad	hardware/myriad_0.3	6	1	todo
+3	Emute-Lab-Instruments/Myriad	hardware/myriad_0.4	6	1	todo
+3	Emute-Lab-Instruments/Myriad	hardware/myriad_0.5	6	1	todo
 3	Emute-Lab-Instruments/uSEQ	hardware/uSeqIns1.0	8	1	done
 3	Emute-Lab-Instruments/uSEQ	hardware/version0.1	8	0	skip
 3	Emute-Lab-Instruments/uSEQ	hardware/version0.2	8	1	skip
@@ -835,6 +971,155 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	AidanTek/ElectricNoodleBox	ModularSeries/TimeSeedsVPClock/Controls	29	1	done
 4	AidanTek/ElectricNoodleBox	ModularSeries/TransientsVCFG	29	2	done
 4	AidanTek/ElectricNoodleBox	ModularSeries/TransientsVCFG/Controls	29	1	done
+4	batguitars/eurorack	beads/hardware_design	28	1	done
+4	batguitars/eurorack	blades/hardware_design	28	1	todo
+4	batguitars/eurorack	blinds/hardware_design	28	1	todo
+4	batguitars/eurorack	braids/hardware_design	28	1	todo
+4	batguitars/eurorack	branches/hardware_design	28	1	todo
+4	batguitars/eurorack	clouds/hardware_design	28	1	todo
+4	batguitars/eurorack	ears/hardware_design	28	1	todo
+4	batguitars/eurorack	edges/hardware_design	28	2	todo
+4	batguitars/eurorack	elements/hardware_design	28	1	todo
+4	batguitars/eurorack	frames/hardware_design	28	1	todo
+4	batguitars/eurorack	grids/hardware_design	28	1	todo
+4	batguitars/eurorack	kinks/hardware_design	28	1	todo
+4	batguitars/eurorack	links/hardware_design	28	1	todo
+4	batguitars/eurorack	marbles/hardware_design	28	1	todo
+4	batguitars/eurorack	peaks/hardware_design	28	1	todo
+4	batguitars/eurorack	plaits/hardware_design	28	1	todo
+4	batguitars/eurorack	rings/hardware_design	28	1	todo
+4	batguitars/eurorack	ripples/hardware_design	28	2	todo
+4	batguitars/eurorack	shades/hardware_design	28	2	todo
+4	batguitars/eurorack	shelves/hardware_design	28	3	todo
+4	batguitars/eurorack	stages/hardware_design	28	1	todo
+4	batguitars/eurorack	streams/hardware_design	28	2	todo
+4	batguitars/eurorack	tides/hardware_design	28	1	todo
+4	batguitars/eurorack	tides2/hardware_design	28	1	todo
+4	batguitars/eurorack	veils/hardware_design	28	2	todo
+4	batguitars/eurorack	volts/hardware_design	28	1	todo
+4	batguitars/eurorack	warps/hardware_design	28	1	todo
+4	batguitars/eurorack	yarns/hardware_design	28	1	todo
+4	bread-modular/big-modular	devices/clock-center	121	2	todo
+4	bread-modular/big-modular	devices/clock-center/hardware	121	2	todo
+4	bread-modular/big-modular	devices/clock-center/jlcpcb	121	0	todo
+4	bread-modular/big-modular	devices/clock-center/jlcpcb/usb	121	0	todo
+4	bread-modular/big-modular	modules/12bit	121	1	todo
+4	bread-modular/big-modular	modules/12bit/hardware	121	1	todo
+4	bread-modular/big-modular	modules/12bit/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/12bit/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/16bit	121	1	todo
+4	bread-modular/big-modular	modules/16bit/hardware	121	1	todo
+4	bread-modular/big-modular	modules/16bit/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/16bit/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/32bit	121	3	todo
+4	bread-modular/big-modular	modules/32bit/hardware/es1	121	1	todo
+4	bread-modular/big-modular	modules/32bit/hardware/s3	121	1	todo
+4	bread-modular/big-modular	modules/32bit/hardware/s4	121	2	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/es1	121	0	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/es1/carrier	121	0	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/s3	121	0	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/s3/carrier	121	0	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/s4	121	0	todo
+4	bread-modular/big-modular	modules/32bit/jlcpcb/s4/mcu	121	0	todo
+4	bread-modular/big-modular	modules/4mix	121	1	todo
+4	bread-modular/big-modular	modules/4mix/hardware	121	1	todo
+4	bread-modular/big-modular	modules/4mix/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/4mix/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/8bit	121	1	todo
+4	bread-modular/big-modular	modules/8bit/hardware	121	1	todo
+4	bread-modular/big-modular	modules/8bit/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/8bit/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/8bit/jlcpcb/lfo-4hp-panel	121	0	todo
+4	bread-modular/big-modular	modules/8bit/jlcpcb/lfo-panel	121	0	todo
+4	bread-modular/big-modular	modules/acid	121	1	todo
+4	bread-modular/big-modular	modules/acid/hardware	121	1	todo
+4	bread-modular/big-modular	modules/acid/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/acid/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/audio-out	121	1	todo
+4	bread-modular/big-modular	modules/audio-out/hardware	121	1	todo
+4	bread-modular/big-modular	modules/audio-out/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/audio-out/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/blank	121	4	todo
+4	bread-modular/big-modular	modules/blank/jlcpcb/blank-2hp	121	0	todo
+4	bread-modular/big-modular	modules/blank/jlcpcb/blank-4hp	121	0	todo
+4	bread-modular/big-modular	modules/blank/jlcpcb/blank-6hp	121	0	todo
+4	bread-modular/big-modular	modules/blank/jlcpcb/blank-8hp	121	0	todo
+4	bread-modular/big-modular	modules/busboard/hardware	121	1	todo
+4	bread-modular/big-modular	modules/busboard/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/drive	121	1	todo
+4	bread-modular/big-modular	modules/drive/hardware	121	1	todo
+4	bread-modular/big-modular	modules/drive/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/drive/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/env	121	1	todo
+4	bread-modular/big-modular	modules/env/hardware	121	1	todo
+4	bread-modular/big-modular	modules/env/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/env/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/hats	121	1	todo
+4	bread-modular/big-modular	modules/hats/hardware	121	1	todo
+4	bread-modular/big-modular	modules/hats/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/hats/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/imix	121	1	todo
+4	bread-modular/big-modular	modules/imix/hardware	121	1	todo
+4	bread-modular/big-modular	modules/imix/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/imix/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/ladder	121	1	todo
+4	bread-modular/big-modular	modules/ladder/hardware	121	1	todo
+4	bread-modular/big-modular	modules/ladder/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/ladder/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/line-in	121	1	todo
+4	bread-modular/big-modular	modules/line-in-6	121	1	todo
+4	bread-modular/big-modular	modules/line-in-6/hardware	121	1	todo
+4	bread-modular/big-modular	modules/line-in-6/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/line-in-6/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/line-in/hardware	121	1	todo
+4	bread-modular/big-modular	modules/line-in/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/line-in/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/low	121	1	todo
+4	bread-modular/big-modular	modules/low/hardware	121	1	todo
+4	bread-modular/big-modular	modules/low/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/low/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/mcc	121	1	todo
+4	bread-modular/big-modular	modules/mcc/hardware	121	1	todo
+4	bread-modular/big-modular	modules/mcc/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/mcc/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/midi	121	1	todo
+4	bread-modular/big-modular	modules/midi/hardware/v1	121	1	todo
+4	bread-modular/big-modular	modules/midi/hardware/v2	121	1	todo
+4	bread-modular/big-modular	modules/midi/jlcpcb/v1	121	0	todo
+4	bread-modular/big-modular	modules/midi/jlcpcb/v1/carrier	121	0	todo
+4	bread-modular/big-modular	modules/midi/jlcpcb/v2	121	0	todo
+4	bread-modular/big-modular	modules/midi/jlcpcb/v2/carrier	121	0	todo
+4	bread-modular/big-modular	modules/motion	121	1	todo
+4	bread-modular/big-modular	modules/motion/hardware	121	1	todo
+4	bread-modular/big-modular	modules/motion/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/motion/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/multi-mix	121	2	todo
+4	bread-modular/big-modular	modules/multi-mix/hardware	121	2	todo
+4	bread-modular/big-modular	modules/multi-mix/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/multi-mix/jlcpcb/mcu	121	0	todo
+4	bread-modular/big-modular	modules/usb-audio	121	2	todo
+4	bread-modular/big-modular	modules/usb-audio-max	121	2	todo
+4	bread-modular/big-modular	modules/usb-audio-max/hardware	121	2	todo
+4	bread-modular/big-modular	modules/usb-audio-max/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/usb-audio-max/jlcpcb/mcu	121	0	todo
+4	bread-modular/big-modular	modules/usb-audio/hardware	121	2	todo
+4	bread-modular/big-modular	modules/usb-audio/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/usb-audio/jlcpcb/mcu	121	0	todo
+4	bread-modular/big-modular	modules/usb-power	121	1	todo
+4	bread-modular/big-modular	modules/usb-power-45w	121	1	todo
+4	bread-modular/big-modular	modules/usb-power-45w/hardware	121	1	todo
+4	bread-modular/big-modular	modules/usb-power-45w/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/usb-power-45w/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/usb-power/hardware	121	1	todo
+4	bread-modular/big-modular	modules/usb-power/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/usb-power/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	modules/usb-power/jlcpcb/passive-panel	121	0	todo
+4	bread-modular/big-modular	modules/vca-mix	121	1	todo
+4	bread-modular/big-modular	modules/vca-mix/hardware	121	1	todo
+4	bread-modular/big-modular	modules/vca-mix/jlcpcb	121	0	todo
+4	bread-modular/big-modular	modules/vca-mix/jlcpcb/carrier	121	0	todo
+4	bread-modular/big-modular	opt/updi-programmer/hardware	121	1	todo
+4	bread-modular/big-modular	opt/updi-programmer/jlcpcb	121	0	todo
 4	BruteClaw/Analog-Synth	Face_Plates	60	0	skip
 4	BruteClaw/Analog-Synth	Surface Mount Designes/ADSR_Envelope	60	1	done
 4	BruteClaw/Analog-Synth	Surface Mount Designes/LFO	60	1	done
@@ -1086,6 +1371,55 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	FuturePresentLabs/mia-eurorack	volts/hardware_design	27	1	skip
 4	FuturePresentLabs/mia-eurorack	warps/hardware_design	27	1	skip
 4	FuturePresentLabs/mia-eurorack	yarns/hardware_design	27	1	skip
+4	lennartquerter/euro-rack-synth	.	49	50	todo
+4	lennartquerter/euro-rack-synth	helpers/cable-tester	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/euro-mate	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-smd	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32F411	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32G474	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-tht	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/noise-board	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32F411	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32G474	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-10	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-8_SOT-23-6	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/WSON-10_DIP-10	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/active-mixers/1-distored-daisy	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/bus-board	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]	49	2	todo
+4	lennartquerter/euro-rack-synth	modules/clones/2-solina	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/clones/4-cats_eye [marbles]	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]	49	2	todo
+4	lennartquerter/euro-rack-synth	modules/drums/1-kick	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/drums/2-clap	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/drums/3-hats	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/drums/4-toms	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/effects/1-ricochet	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/envelope-generator/1-scribble	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/envelope-generator/2-7555	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/filters/1-3320	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/filters/2-low-orbit	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/filters/3-state-variable-filter	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/sequencers/1-sensei	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/sequencers/2-cv-recorder	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/1-midi-2-cv	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/10-folder-sampler	49	2	todo
+4	lennartquerter/euro-rack-synth	modules/utility/11-conductor	49	0	todo
+4	lennartquerter/euro-rack-synth	modules/utility/2-quantizer	49	2	todo
+4	lennartquerter/euro-rack-synth	modules/utility/3-clock-divider	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/4-active-mult	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/5-passive-mult	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/6-wavefolder	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/7-compressor	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/8-precision-adder	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/utility/9-master-clock	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/1-sparkle	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/1-vixen	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/2-3340	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/3-lfo	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/4-ranged	49	1	todo
 4	microresearch/allcolours	Offset_torework	36	1	done
 4	microresearch/allcolours	SR_segments	36	2	skip
 4	microresearch/allcolours	SR_segments/segments	36	2	skip

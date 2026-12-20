@@ -1,0 +1,138 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/usb-power-45w
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/usb-power-45w/README.md ===
+17:> **S9.4 / R2 (2026-11-16): schematic and routed board fixed after the first-board bench.** The first board
+29:| **[`hardware/usb-power-45w.kicad_pro`](hardware/usb-power-45w.kicad_pro)** | The module: schematic (`usb-power-45w.kicad_sch` + pages `01`..`05`) and the routed 4-layer PCB (`usb-power-45w.kicad_{pcb,dru}`) |
+60:- **Fab review (2026-11-06):** fixed the two DRC errors left by a KiCad 10 *Update PCB from Schematic* (the SW1
+74:- [Schematic PDF](docs/usb-power-45w-schematic.pdf) · [BOM](docs/design/bom.csv) · [Sourcing](docs/design/sourcing.json)
+--- brand/creator signals ---
+--- README head ---
+# usb-power-45w
+
+USB-C PD Eurorack supply, ±12 V only, on one 4-layer carrier behind a 4HP panel.
+
+> **JLCPCB export S9.5 / R4 (2026-11-26) in [`jlcpcb/`](jlcpcb/README.md):** 148 top parts / 59 rows, no D10, the R4
+> U2 thermal vias, smallest hole 0.3 mm. Three pre-order parts were swapped for in-stock ones (fields only: R93/R99
+> C860071, U10/U11 C702161 TPS3808G01DBVT, U15 C151394 Diodes 74LVC1G17W5-7). Not supplier-accepted, not built.
+>
+> **S9.5 / R4 (2026-11-26): U2 thermal copper** (24 vias, bigger B.Cu GND pour; [R4 record](docs/routing/README.md)).
+>
+> **S9.5 / R3 (2026-11-26): D10 removed after the first-board load test.** The SS1060 input reverse blocker ran hot
+> (2.25 W at 3 A on very little copper). U5 IN now sits on VPD and one F.Cu VPD pour runs from F1 to U5
+> ([design](docs/design.md#s95--r3-d10-removed-2026-11-26)). Backfeed into the USB source is no longer blocked: never
+> parallel another running supply on the ±12 V bus. On a built board, bridge the D10 pads (anode to cathode) to do the
+> same.
+>
+> **S9.4 / R2 (2026-11-16): schematic and routed board fixed after the first-board bench.** The first board
+> (S9.3-10P / R1) stayed at 5 V: Q2 in the CH224A supply limiter had emitter and base swapped (SOT89 numbering). S9.4
+> removes the limiter; U1 sits straight on VPD ([design](docs/design.md#s94--r2-ch224a-straight-on-vpd-2026-11-16)).
+> The S9.4 / R2 export (2026-11-16, 149 top parts / 60 rows) is replaced by the S9.5 / R4 set (git history).
+> Not a supplier-accepted release and not bench-qualified. The copper/thermal screen (`tools/check_s8_board.py`) still
+> lists contract items; each was reviewed and accepted for the first prototype ([fab review](docs/routing/README.md)).
+> **A built R1 board works with a wire from TP1 to TP2** (both on the back), then a re-plug.
+
+## Open
+
+=== LICENSE: LICENSE (repo root - none in module) ===
+MIT License
+
+Copyright (c) 2026 Bread Modular
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/usb-power-45w/docs/design/bom.csv ===
+"Refs","Value","Footprint","Qty","LCSC","MPN","Manufacturer"
+"C1,C2,C46","1u","USBPOWER45:C_0603_1608Metric","3","C15849","CL10A105KB8NNNC","Samsung"
+"C3","22n","USBPOWER45:C_0603_1608Metric","1","C21122","CL10B223KB8NNNC","Samsung"
+"C5,C6,C7,C24,C25,C26,C47,C62,C77,C78,C82","10u","USBPOWER45:C_1206_3216Metric","11","C13585","CL31A106KBHNNNE","Samsung"
+"C8,C9,C10,C27,C28,C48,C49,C50,C51,C52,C53,C54,C55,C56,C57,C65,C81,C83,C86","100n","USBPOWER45:C_0603_1608Metric","19","C14663","CC0603KRX7R9BB104","YAGEO"
+"C11,C12,C13,C14,C29,C30,C31,C32,C33,C34,C36,C59,C61,C79,C80","22u","USBPOWER45:C_1206_3216Metric","15","C12891","CL31A226KAHNNNE","Samsung"
+"C63,C66","1n","USBPOWER45:C_0603_1608Metric","2","C1588","CL10B102KB8NNNC","Samsung"
+"C67","10u","USBPOWER45:C_0603_1608Metric","1","C19702","CL10A106KP8NNNC","Samsung"
+"C84","220n","USBPOWER45:C_0603_1608Metric","1","C21120","CL10B224KA8NNNC","Samsung"
+"C85","470n","USBPOWER45:C_0603_1608Metric","1","C1623","CL10B474KA8NNNC","Samsung"
+"D1","SMBJ22A","USBPOWER45:D_SMB","1","C224015","SMBJ22A","Littelfuse"
+"D2,D4","SS34","USBPOWER45:D_SMA","2","C8678","SS34","MDD"
+"D8","MAIN LED","USBPOWER45:LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm_Edge","1","","",""
+"D15,D22,D25","BAT54SLT1G","USBPOWER45:SOT-23","3","C19726","BAT54SLT1G","onsemi"
+"D24","SMBJ20A","USBPOWER45:D_SMB","1","C151257","SMBJ20A","Littelfuse"
+"D26","SMBJ14A","USBPOWER45:D_SMB","1","C315990","SMBJ14A","Littelfuse"
+"D27,D28","BAV199","USBPOWER45:SOT-23","2","C145516","BAV199LT1G","onsemi"
+"F1","5A 63V","USBPOWER45:Fuse_1206_3216Metric","1","C553937","S1206-SD-5.0A","SART(Nanjing Sart Tech)"
+"J1","TYPE-C-31-M-12","USBPOWER45:HRO-TYPE-C-31-M-12","1","C165948","TYPE-C-31-M-12","Korean Hroparts Elec"
+"J2,J3","IDC 2x5 box header","USBPOWER45:IDC-Header_2x05_P2.54mm_Vertical_Wurth_61201021621","2","","61201021621","Wurth Elektronik"
+"L1","6.8u","USBPOWER45:L_SLO1040H6R8MTT","1","C207852","SLO1040H6R8MTT","Sunltech"
+"L3","15u","USBPOWER45:L_SLO1040H6R8MTT","1","C182184","SLO1040H150MTT","Sunltech"
+"Q1","MMBT3906","USBPOWER45:SOT-23","1","C53444","MMBT3906LT1G","onsemi"
+"Q6,Q10,Q14,Q15,Q16","2N7002","USBPOWER45:SOT-23","5","C8545","2N7002","Jiangsu Changjing Electronics Technology Co., Ltd."
+"R1","56k","USBPOWER45:R_0603_1608Metric","1","C23206","0603WAF5602T5E","UNI-ROYAL"
+"R2","100k","USBPOWER45:R_0603_1608Metric","1","C122538","RT0603BRD07100KL","YAGEO"
+"R3,R94,R98","10k","USBPOWER45:R_0603_1608Metric","3","C95204","RT0603BRD0710KL","YAGEO"
+"R4,R75","120k","USBPOWER45:R_0603_1608Metric","2","C25808","0603WAF1203T5E","UNI-ROYAL"
+"R5,R73","3.3k","USBPOWER45:R_0603_1608Metric","2","C22978","0603WAF3301T5E","UNI-ROYAL"
+"R8","68k","USBPOWER45:R_0603_1608Metric","1","C23231","0603WAF6802T5E","UNI-ROYAL"
+
+=== BOM: modules/usb-power-45w/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+1u,"C1, C2, C46",C_0603_1608Metric,C15849,3,Samsung,CL10A105KB8NNNC
+22n,C3,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+10u,"C5, C6, C7, C24, C25, C26, C47, C62, C77, C78, C82",C_1206_3216Metric,C13585,11,Samsung,CL31A106KBHNNNE
+100n,"C8, C9, C10, C27, C28, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C65, C81, C83, C86",C_0603_1608Metric,C14663,19,YAGEO,CC0603KRX7R9BB104
+22u,"C11, C12, C13, C14, C29, C30, C31, C32, C33, C34, C36, C59, C61, C79, C80",C_1206_3216Metric,C12891,15,Samsung,CL31A226KAHNNNE
+1n,"C63, C66",C_0603_1608Metric,C1588,2,Samsung,CL10B102KB8NNNC
+10u,C67,C_0603_1608Metric,C19702,1,Samsung,CL10A106KP8NNNC
+220n,C84,C_0603_1608Metric,C21120,1,Samsung,CL10B224KA8NNNC
+470n,C85,C_0603_1608Metric,C1623,1,Samsung,CL10B474KA8NNNC
+SMBJ22A,D1,D_SMB,C224015,1,Littelfuse,SMBJ22A
+SS34,"D2, D4",D_SMA,C8678,2,MDD,SS34
+BAT54SLT1G,"D15, D22, D25",SOT-23,C19726,3,onsemi,BAT54SLT1G
+SMBJ20A,D24,D_SMB,C151257,1,Littelfuse,SMBJ20A
+SMBJ14A,D26,D_SMB,C315990,1,Littelfuse,SMBJ14A
+BAV199,"D27, D28",SOT-23,C145516,2,onsemi,BAV199LT1G
+5A 63V,F1,Fuse_1206_3216Metric,C553937,1,SART(Nanjing Sart Tech),S1206-SD-5.0A
+TYPE-C-31-M-12,J1,HRO-TYPE-C-31-M-12,C165948,1,Korean Hroparts Elec,TYPE-C-31-M-12
+6.8u,L1,L_SLO1040H6R8MTT,C207852,1,Sunltech,SLO1040H6R8MTT
+15u,L3,L_SLO1040H6R8MTT,C182184,1,Sunltech,SLO1040H150MTT
+MMBT3906,Q1,SOT-23,C53444,1,onsemi,MMBT3906LT1G
+2N7002,"Q6, Q10, Q14, Q15, Q16",SOT-23,C8545,5,"Jiangsu Changjing Electronics Technology Co., Ltd.",2N7002
+56k,R1,R_0603_1608Metric,C23206,1,UNI-ROYAL,0603WAF5602T5E
+100k,R2,R_0603_1608Metric,C122538,1,YAGEO,RT0603BRD07100KL
+10k,"R3, R94, R98",R_0603_1608Metric,C95204,3,YAGEO,RT0603BRD0710KL
+120k,"R4, R75",R_0603_1608Metric,C25808,2,UNI-ROYAL,0603WAF1203T5E
+3.3k,"R5, R73",R_0603_1608Metric,C22978,2,UNI-ROYAL,0603WAF3301T5E
+68k,R8,R_0603_1608Metric,C23231,1,UNI-ROYAL,0603WAF6802T5E
+7.5k,R9,R_0603_1608Metric,C23234,1,UNI-ROYAL,0603WAF7501T5E
+33k,"R13, R16, R69",R_0603_1608Metric,C4216,3,UNI-ROYAL,0603WAF3302T5E
+
+=== BOM: modules/usb-power-45w/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+1u,"C1, C2, C46",C_0603_1608Metric,C15849,3,Samsung,CL10A105KB8NNNC
+22n,C3,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+10u,"C5, C6, C7, C24, C25, C26, C47, C62, C77, C78, C82",C_1206_3216Metric,C13585,11,Samsung,CL31A106KBHNNNE
+100n,"C8, C9, C10, C27, C28, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C65, C81, C83, C86",C_0603_1608Metric,C14663,19,YAGEO,CC0603KRX7R9BB104
+22u,"C11, C12, C13, C14, C29, C30, C31, C32, C33, C34, C36, C59, C61, C79, C80",C_1206_3216Metric,C12891,15,Samsung,CL31A226KAHNNNE
+1n,"C63, C66",C_0603_1608Metric,C1588,2,Samsung,CL10B102KB8NNNC
+10u,C67,C_0603_1608Metric,C19702,1,Samsung,CL10A106KP8NNNC
+220n,C84,C_0603_1608Metric,C21120,1,Samsung,CL10B224KA8NNNC
+470n,C85,C_0603_1608Metric,C1623,1,Samsung,CL10B474KA8NNNC
+SMBJ22A,D1,D_SMB,C224015,1,Littelfuse,SMBJ22A
+SS34,"D2, D4",D_SMA,C8678,2,MDD,SS34
+BAT54SLT1G,"D15, D22, D25",SOT-23,C19726,3,onsemi,BAT54SLT1G
+SMBJ20A,D24,D_SMB,C151257,1,Littelfuse,SMBJ20A
+SMBJ14A,D26,D_SMB,C315990,1,Littelfuse,SMBJ14A
+BAV199,"D27, D28",SOT-23,C145516,2,onsemi,BAV199LT1G
+5A 63V,F1,Fuse_1206_3216Metric,C553937,1,SART(Nanjing Sart Tech),S1206-SD-5.0A
+TYPE-C-31-M-12,J1,HRO-TYPE-C-31-M-12,C165948,1,Korean Hroparts Elec,TYPE-C-31-M-12
+6.8u,L1,L_SLO1040H6R8MTT,C207852,1,Sunltech,SLO1040H6R8MTT
+15u,L3,L_SLO1040H6R8MTT,C182184,1,Sunltech,SLO1040H150MTT
+MMBT3906,Q1,SOT-23,C53444,1,onsemi,MMBT3906LT1G
+2N7002,"Q6, Q10, Q14, Q15, Q16",SOT-23,C8545,5,"Jiangsu Changjing Electronics Technology Co., Ltd.",2N7002
+56k,R1,R_0603_1608Metric,C23206,1,UNI-ROYAL,0603WAF5602T5E
+100k,R2,R_0603_1608Metric,C122538,1,YAGEO,RT0603BRD07100KL
+10k,"R3, R94, R98",R_0603_1608Metric,C95204,3,YAGEO,RT0603BRD0710KL
+120k,"R4, R75",R_0603_1608Metric,C25808,2,UNI-ROYAL,0603WAF1203T5E
+3.3k,"R5, R73",R_0603_1608Metric,C22978,2,UNI-ROYAL,0603WAF3301T5E
+68k,R8,R_0603_1608Metric,C23231,1,UNI-ROYAL,0603WAF6802T5E
+7.5k,R9,R_0603_1608Metric,C23234,1,UNI-ROYAL,0603WAF7501T5E
+33k,"R13, R16, R69",R_0603_1608Metric,C4216,3,UNI-ROYAL,0603WAF3302T5E

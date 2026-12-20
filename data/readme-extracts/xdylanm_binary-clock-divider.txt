@@ -1,0 +1,69 @@
+### repo: xdylanm/binary-clock-divider   branch: master   module: .
+### sha: e7fc135 (files fetched at this commit)
+
+=== README: README.md ===
+3:A simple binary clock divider based on the 4024.
+--- brand/creator signals ---
+--- README head ---
+# Binary Clock Divider
+
+A simple binary clock divider based on the 4024.
+
+=== FRONT MATTER: docs/index.md ===
+(no YAML front matter)
+
+=== LICENSE: LICENSE ===
+MIT License
+
+Copyright (c) 2026 xdylanm
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: docs/assets/bom.csv ===
+"Reference","Qty","Value","Footprint"
+"C1","1","10n","0805"
+"C2,C3,C4,C5,C6,C9,C10","7","100n","0805"
+"C7,C8","2","10u","Radial D5.0mm P2.00mm"
+"C11,C12","2","1u","0805"
+"D1,D2","2","1N4148W","SOD-123"
+"D3,D4,D5,D6,D7,D8","6","LED","LED D3.0mm"
+"D9,D10","2","B140-E3","D_SMA"
+"FB1,FB2","2","10","0805"
+"J1,J2,J3,J4,J5,J6,J7,J8","8","Mono Jack","WQP-PJ301M-12"
+"J9","1","Conn 02x05","IDC Header 02x05 P2.54mm Vertical"
+"Q1,Q2,Q3","3","BC847","SOT-23"
+"R1,R4,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22","16","100k","0805"
+"R2,R5","2","1M","0805"
+"R3,R7","2","22k","0805"
+"R6,R8","2","10k","0805"
+"R23,R25,R27,R29,R31,R33","6","1k","0805"
+"R24,R26,R28,R30,R32,R34","6","4k7","0805"
+"U1","1","4024","SOIC-14"
+"U2","1","TL072","SOIC-8"
+"U3","1","TL074","SOIC-14"
+"U5","1","LDK320M5R","SOT-23-5"
+
+=== BOM: docs/assets/bom.md ===
+| Reference                                                    | Qty | Value      | Footprint                         |
+| ------------------------------------------------------------ | --- | ---------- | --------------------------------- |
+| C1                                                           | 1   | 10n        | 0805                              |
+| C2,C3,C4,C5,C6,C9,C10                                        | 7   | 100n       | 0805                              |
+| C7,C8                                                        | 2   | 10u        | Radial D5.0mm P2.00mm             |
+| C11,C12                                                      | 2   | 1u         | 0805                              |
+| D1,D2                                                        | 2   | 1N4148W    | SOD-123                           |
+| D3,D4,D5,D6,D7,D8                                            | 6   | LED        | LED D3.0mm                        |
+| D9,D10                                                       | 2   | B140-E3    | D_SMA                             |
+| FB1,FB2                                                      | 2   | 10         | 0805                              |
+| J1,J2,J3,J4,J5,J6,J7,J8                                      | 8   | Mono Jack  | WQP-PJ301M-12                     |
+| J9                                                           | 1   | Conn 02x05 | IDC Header 02x05 P2.54mm Vertical |
+| Q1,Q2,Q3                                                     | 3   | BC847      | SOT-23                            |
+| R1,R4,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22 | 16  | 100k       | 0805                              |
+| R2,R5                                                        | 2   | 1M         | 0805                              |
+| R3,R7                                                        | 2   | 22k        | 0805                              |
+| R6,R8                                                        | 2   | 10k        | 0805                              |
+| R23,R25,R27,R29,R31,R33                                      | 6   | 1k         | 0805                              |
+| R24,R26,R28,R30,R32,R34                                      | 6   | 4k7        | 0805                              |
+| U1                                                           | 1   | 4024       | SOIC-14                           |
+| U2                                                           | 1   | TL072      | SOIC-8                            |
+| U3                                                           | 1   | TL074      | SOIC-14                           |
+| U5                                                           | 1   | LDK320M5R  | SOT-23-5                          |

@@ -3,3 +3,6 @@ p596	Attenuverting_LinExp_VCA_(Top|Bottom)\.brd$	d 2026-09-26 15:05 (restrict to
 p410	Distortion/bom/DistortionV2BOM\.html$	newest revision by file name (V2 > V1.2 > V1); latest_files.py does not read a version placed mid-name, so the three iBOMs were pooled (2026-09-26)
 p882	WespV2BOM\.html$	newest revision by file name (WespV2 > WespBOMV1); the two iBOMs were pooled (2026-09-26)
 p1141	(^|/)encore Control Board\.brd$|(^|/)encore Main Board v2\.brd$	current boards only, PCBs/Faulty_v1 left out (d 2026-10-22, Encore stand-in); pinned 2026-10-23 so re-runs keep it
+p1147	beads_v51\.kicad_pcb$	two boards in the folder (beads_v51, beads_v51o); beads_v51 is the one the schematic is named after (2026-12-19)
+p1151	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was built; the other file is the unrouted placement (README, 2026-12-19)
+p1152	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was ordered; the other file is the unrouted placement (README, 2026-12-19)
