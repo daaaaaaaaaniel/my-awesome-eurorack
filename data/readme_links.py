@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Shop / community / video links in README files (d, 2026-09-28 21:58).
 
-  python3 data/readme_links.py > data/readme-links.tsv          (READMEs found from data/modules.tsv + data/trees)
-     also rewrites ITS OWN cart lines in data/bom-links.tsv (see sync_carts; every other line there is left alone)
+  python3 data/readme_links.py          (READMEs found from data/modules.tsv + data/trees)
+     writes data/readme-links.tsv itself - NEVER redirect into that file: the shell empties it before the script can read
+     the earlier links. Also rewrites ITS OWN cart lines in data/bom-links.tsv (see sync_carts; every other line is left alone)
+  python3 data/readme_links.py --check  (say what would change, write nothing)
+     A README that is GONE (HTTP 404 / 410: repo deleted or private) keeps its earlier links and carts. One that FAILS any
+     other way (timeout, 429, 5xx) is tried 5 times; if it still fails the script stops and writes nothing (2026-12-19).
   python3 data/readme_links.py --list-readmes                     (just print the README list: repo, sha, readme, ids)
 READMEs scanned for a row: every README* / index.md (md, markdown, txt, rst, adoc, org, or no extension) in the row's
 scope (data/modulefiles.sh; not under node_modules / lib / .github / firmware / software), plus those in each folder
@@ -18,7 +22,7 @@ One output line per link: ids, repo, sha, readme, line, kind, domain, url, link_
   context  the paragraph (or list item / table row) holding the link, markdown kept, capped at 400 chars
   prev_line the nearest non-empty line above that paragraph when the paragraph is just the link (e.g. a "Buy:" heading)
 A README at a repo root or a collection folder covers every row below it, so `ids` can list many rows."""
-import concurrent.futures as cf, re, subprocess, sys, urllib.parse
+import concurrent.futures as cf, re, subprocess, sys, time, urllib.parse
 KNOWN = [  # (host regex, kind)
     (r"elecrow\.com", "shop"), (r"tindie\.com", "shop"), (r"etsy\.com", "shop"), (r"thonk\.co\.uk", "shop"),
     (r"synthcube\.com", "shop"), (r"modularaddict\.com", "shop"), (r"exploding-shed\.com", "shop"), (r"3u-shop\.de", "shop"),
@@ -37,9 +41,18 @@ SHOPISH = re.compile(r"(^|[.-])(shop|store|boutique)[.-]|/(shop|store|products?|
 BUYTEXT = re.compile(r"\b(buy|purchase|order (a|the|one)|get (a|the|one) kit|kits? (are |is )?(available|for sale)|for sale|in stock)\b", re.I)
 URL = re.compile(r"""\[([^\]]*)\]\((https?://[^)\s]+)\)|<a\s[^>]*href=["'](https?://[^"']+)["'][^>]*>(.*?)</a>|(https?://[^\s<>"')\]]+)""", re.I | re.S)
 
-def fetch(repo, sha, path):
-    r = subprocess.run(["curl", "-sS", "-m", "60", "--fail", f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path)], capture_output=True)
-    return r.stdout.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n") if r.returncode == 0 else None
+class Gone(Exception): pass       # the server says the file does not exist (404 / 410)
+class Unreachable(Exception): pass   # anything else: says nothing about the file
+def fetch(repo, sha, path, tries=5):
+    u = f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path); why = ""
+    for n in range(tries):
+        if n: time.sleep(2 ** n)
+        r = subprocess.run(["curl", "-sS", "-m", "60", "-w", "\n%{http_code}", u], capture_output=True)
+        body, _, code = r.stdout.rpartition(b"\n"); code = code.decode("ascii", "replace")
+        if r.returncode == 0 and code == "200": return body.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n")
+        if r.returncode == 0 and code in ("404", "410"): raise Gone(u)
+        why = f"curl {r.returncode}, HTTP {code}"
+    raise Unreachable(f"{repo} {path}: {why}")
 
 def classify(url, text, para):
     host = urllib.parse.urlparse(url).netloc.lower().split("@")[-1].split(":")[0]
@@ -161,29 +174,39 @@ def cart_label(url):
     h = urllib.parse.urlparse(url).netloc.lower()
     return "Mouser cart" if "mouser" in h else "Tayda cart" if "tayda" in h else "Digi-Key list" if "digikey" in h else "LCSC BOM" if "lcsc" in h else "Octopart BOM" if "octopart" in h else "cart"
 
-def sync_carts(rows, here):
+def sync_carts(rows, here, lost=()):
     """d 2026-09-28 23:47: carts live in data/bom-links.tsv (the file the site reads for BOM links), not in
     readme-links.tsv. This keeps ITS OWN lines there (basis starts with CART_TAG): they are replaced on every run, every
-    other line is left alone, and a (row, url) already in the file is not added again. Returns rows without the carts."""
+    other line is left alone, and a (row, url) already in the file is not added again. The lines of a README that is gone
+    (lost: (row id, readme) pairs) are kept too. Returns rows without the carts, and the new text of bom-links.tsv."""
     import os
     h = rows[0]; ii, iu, ik, ir, il = h.index("ids"), h.index("url"), h.index("kind"), h.index("readme"), h.index("line")
     carts = [r for r in rows[1:] if r[ik] == "cart"]; rest = [h] + [r for r in rows[1:] if r[ik] != "cart"]
     bp = os.path.join(here, "bom-links.tsv")
     lines = open(bp, encoding="utf-8").read().rstrip("\n").split("\n")
-    keep = [l for l in lines if not (len(l.split("\t")) == 4 and l.split("\t")[3].startswith(CART_TAG))]
+    def mine(l):   # a line this script wrote from a README it could read this time
+        f = l.split("\t")
+        return len(f) == 4 and f[3].startswith(CART_TAG) and (f[0], f[3][len(CART_TAG):].rsplit(":", 1)[0]) not in lost
+    keep = [l for l in lines if not mine(l)]
     have = {(l.split("\t")[0], l.split("\t")[1]) for l in keep if len(l.split("\t")) == 4}
     for r in carts:
         for i in r[ii].split(","):
             if (i, r[iu]) in have: continue
             have.add((i, r[iu]))
             keep.append("\t".join([i, r[iu], cart_label(r[iu]), (CART_TAG + f"{r[ir]}:{r[il]}").replace('"', "'").replace("\t", " ")]))
-    open(bp, "w", encoding="utf-8").write("\n".join(keep) + "\n")
-    return rest
+    return rest, "\n".join(keep) + "\n"
+
+def replace_file(path, text):
+    """write beside the file, then swap it in: a run that dies half-way leaves the old file whole"""
+    import os
+    with open(path + ".tmp", "w", encoding="utf-8", newline="") as f: f.write(text)
+    os.replace(path + ".tmp", path)
 
 def one(job):
     repo, sha, path, ids = job
-    t = fetch(repo, sha, path)
-    if t is None: return [f"#FETCHFAIL\t{repo}\t{sha}\t{path}"]
+    try: t = fetch(repo, sha, path)
+    except Gone: return [f"#GONE\t{repo}\t{path}\t{ids}"]
+    except Unreachable as e: return [f"#FAILED\t{e}"]
     t = re.sub(r"<!--.*?-->", lambda m: re.sub(r"[^\n]", " ", m.group(0)), t, flags=re.S)   # commented-out text is not shown on GitHub: ignore it (d 00:13)
     lines = t.split("\n"); out = []
     for n, ln in enumerate(lines):
@@ -249,18 +272,40 @@ if __name__ == "__main__":
     if "--list-readmes" in sys.argv:
         for j in jobs: print("\t".join(j))
         sys.exit(0)
-    import csv, os                 # fields holding '"' are quoted, inner quotes doubled (GitHub's TSV view needs it)
-    here = os.path.dirname(os.path.abspath(__file__))
-    rows = ["ids repo sha readme line kind domain url link_text context prev_line".split()]
+    import csv, io, os             # fields holding '"' are quoted, inner quotes doubled (GitHub's TSV view needs it)
+    here = os.path.dirname(os.path.abspath(__file__)); outp = os.path.join(here, "readme-links.tsv")
+    head = "ids repo sha readme line kind domain url link_text context prev_line".split()
+    prev = list(csv.reader(open(outp, newline="", encoding="utf-8"), delimiter="\t")) if os.path.exists(outp) else [head]
+    if not prev or prev[0] != head:
+        sys.exit("readme_links.py: data/readme-links.tsv is empty or has no header (was the output redirected into it?). "
+                 "Restore it - git checkout -- data/readme-links.tsv - and run without '>'. Nothing written.")
+    rows = [head]
     with cf.ThreadPoolExecutor(16) as ex:
         for res in ex.map(one, [j for j in jobs if j[0] not in D_DROP_REPO]):
             rows += [r.split("\t") for r in res]
+    failed = [r[1] for r in rows if r[0] == "#FAILED"]
+    if failed: sys.exit(f"readme_links.py: {len(failed)} README(s) could not be fetched; nothing written, run again:\n  " + "\n  ".join(failed[:20]))
+    # a README that is gone (repo deleted or made private) keeps the links and carts recorded for it before (2026-12-19)
+    gone = {(r[1], r[2]): r[3].split(",") for r in rows if r[0] == "#GONE"}; rows = [r for r in rows if r[0] != "#GONE"]
+    kept = []
+    for r in prev[1:]:
+        ids = [i for i in r[0].split(",") if i in gone.get((r[1], r[3]), ())]   # only rows that still see that README
+        if ids: kept.append([",".join(ids)] + r[1:])
+    for k in sorted(gone): print("gone (404), earlier links and carts kept:", *k, file=sys.stderr)
     ap = os.path.join(here, "readme-links-add.tsv")   # d's hand additions (same columns), appended as they are
     if os.path.exists(ap): rows += list(csv.reader(open(ap, newline="", encoding="utf-8"), delimiter="\t"))[1:]
     rows = tindie_products(rows, here)
     rows = url_fixes(rows, here)
     rows = narrow(rows, here)
-    rows = drop_links(rows, here)
-    rows = dedupe(rows)
-    rows = sync_carts(rows, here)   # side effect: data/bom-links.tsv gets the carts (its own tagged lines only)
-    csv.writer(sys.stdout, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL).writerows(rows)
+    rows = dedupe(drop_links(rows + [r for r in kept if r not in rows], here))   # kept lines went through the other steps when first written
+    rows, bom = sync_carts(rows, here, {(i, readme) for (_, readme), ids in gone.items() for i in ids})
+    s = io.StringIO(newline=""); csv.writer(s, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL).writerows(rows)
+    bomp = os.path.join(here, "bom-links.tsv"); changed = []
+    for p, new in ((bomp, bom), (outp, s.getvalue())):
+        a, b = set(open(p, encoding="utf-8").read().splitlines()) if os.path.exists(p) else set(), set(new.splitlines())
+        changed.append(f"{os.path.basename(p)}: {len(b)} lines, +{len(b - a)} -{len(a - b)}")
+        if "--check" in sys.argv:
+            for sign, d in (("-", a - b), ("+", b - a)):
+                for l in sorted(d)[:20]: print(sign, l[:220])
+        else: replace_file(p, new)
+    print("; ".join(changed) + (" (nothing written)" if "--check" in sys.argv else ""), file=sys.stderr)

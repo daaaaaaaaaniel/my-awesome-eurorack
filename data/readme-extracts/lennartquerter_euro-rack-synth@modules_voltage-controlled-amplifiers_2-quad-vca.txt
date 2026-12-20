@@ -1,0 +1,113 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/voltage-controlled-amplifiers/2-quad-vca
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/voltage-controlled-amplifiers/2-quad-vca/README.md ===
+20:| HP     | 10                          |
+21:| Panel  | PCB panel (Gerber)          |
+48:- [Interactive BOM](./ibom.html)
+53:- Size: 50.5 x 128.5 mm (10 HP)
+--- brand/creator signals ---
+--- README head ---
+# MLK [Mallard Luther King] (Quad VCA)
+
+(Voltage Controlled Amplifier, 4 channels)
+
+!! The current version has not been built or tested
+
+Four voltage-controlled amplifiers built around a single SSI2164. Each channel has its own audio input, CV input,
+level knob, output and level LED. All four channels are also mixed to a sum output and an inverted sum output.
+
+Inputs are normalled downwards: if nothing is patched into a channel's audio or CV input, it receives the signal from
+the channel above. One audio source and one CV can drive all four channels.
+
+## Current Version: 1
+
+| Field  | status                      |
+|--------|-----------------------------|
+| Tested | No                          |
+| Built  | No                          |
+| PCBs   | Ordered (run_4, 2026-10-10) |
+| HP     | 10                          |
+| Panel  | PCB panel (Gerber)          |
+
+## Inputs (4x)
+
+- Audio in (3.5mm, normalled from the channel above)
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/voltage-controlled-amplifiers/2-quad-vca/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2, C21, C22, C23, C24, C25, C26, C29, C30",0805,10,100nF,
+"C10, C12, C6, C8",0805,4,1200pF,
+"C11, C14, C16, C18, C20, C3, C4, C5, C7, C9",C_RECT_MKT_1uF,10,2.2uF [FILM],
+"C13, C15, C17, C19",0805,4,100pF,
+"C27, C28",CP_Radial_D6.3mm_P2.50mm,2,47uF,
+"D1, D3, D5, D7",LED_D3.0mm,4,LED,
+"D10, D11",D_SOD-323_HandSoldering,2,1N5819WS,
+"D2, D4, D6, D8",D_SOD-123,4,1N4148W,
+D9,0805,1,LED,
+H1,IDC-Header_2x05_P2.54mm_Vertical,1,POWER_CONN,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,OUT_INV,
+"J10, J4, J6, J8",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,4,CV_IN,
+"J11, J12, J13, J14",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,4,AUDIO_OUT,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,OUT_SUM,
+"J3, J5, J7, J9",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,4,AUDIO_IN,
+"R1, R13, R2, R20, R27, R3, R34, R4, R42, R46, R50, R54, R6, R8, R9",0805,15,100K,
+"R10, R11, R18, R25, R32, R39, R43, R47, R51, R55",0805,10,1K,
+"R12, R19, R26, R33, R40, R44, R48, R52",0805,8,20K,
+"R14, R16, R21, R23, R28, R30, R35, R37",0805,8,240K,
+"R15, R22, R29, R36",0805,4,220R,
+"R17, R24, R31, R38",0805,4,68K,
+"R41, R45, R49, R53, R56",0805,5,4K7,
+"R5, R7",0805,2,10K,
+"R57, R58",0805,2,10R,
+"RV1, RV2, RV3, RV4",Potentiometer_TT_P0915N,4,B100K,
+U1,SOIC-16_3.9x9.9mm_P1.27mm,1,SSI2164,
+U2,SOIC-8,1,TL072,
+"U3, U4",SOIC-14,2,TL074,
+
+=== BOM: modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/panel/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"_3, _2, ",,3,,

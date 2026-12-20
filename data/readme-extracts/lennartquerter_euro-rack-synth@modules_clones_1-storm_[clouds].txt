@@ -1,0 +1,117 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/clones/1-storm [clouds]
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/clones/1-storm [clouds]/README.md ===
+4:A clone of Mutable Instruments Clouds, split into a control board (jacks, pots, power, analog) and a separate
+10:License: CC BY-SA 3.0 [Mutable Instruments](https://mutable-instruments.net/)
+12:Schematics used:
+14:- TOIL's THT version of Clouds
+23:| HP     | 18                             |
+24:| Panel  | PCB panel (Gerber), reversible |
+68:- [Interactive BOM](./ibom-control.html)
+77:- [Interactive BOM](./ibom-brain.html)
+82:- Size: 91.1 x 128.5 mm (18 HP)
+89:| Clouds         | [clouds.hex](./builds/original_clouds/clouds.hex) + [bootloader](./builds/original_clouds/clouds_bootloader.hex) | Mutable Instruments |
+114:- (control board) LM4040 had the wrong footprint (pin-out was 1->2 instead of 3->2). Swapped with cheaper LM4040 SOT-23-3 component
+--- brand/creator signals ---
+--- README head ---
+# Storm [Clouds]
+(Clouds clone — granular audio processor)
+
+A clone of Mutable Instruments Clouds, split into a control board (jacks, pots, power, analog) and a separate
+brain board (STM32F405 + WM8731 codec). The brain is a separate board so the MCU/codec can be swapped or reused
+for new firmware.
+
+Runs either the original Clouds firmware or **The Storm**, a custom firmware (clock-synced 8-beat sampler + effects).
+
+License: CC BY-SA 3.0 [Mutable Instruments](https://mutable-instruments.net/)
+
+Schematics used:
+- Clouds original (v3.0)
+- TOIL's THT version of Clouds
+
+## Current Version: 2
+
+| Field  | status                         |
+|--------|--------------------------------|
+| Tested | Yes                            |
+| Built  | Yes                            |
+| PCBs   | run_3                          |
+| HP     | 18                             |
+| Panel  | PCB panel (Gerber), reversible |
+
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/clones/1-storm [clouds]/ibom-brain.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/clones/1-storm [clouds]/ibom-control.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}

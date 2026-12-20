@@ -1,0 +1,56 @@
+### repo: mzourack/TRIGGER-WARNING   branch: main   module: .
+### sha: 7779dec (files fetched at this commit)
+
+=== README: README.md ===
+34:**License**
+36:Shield: [![CC BY 4.0][cc-by-shield]][cc-by]
+38:This work is licensed under a
+39:[Creative Commons Attribution 4.0 International License][cc-by].
+41:[![CC BY 4.0][cc-by-image]][cc-by]
+43:[cc-by]: http://creativecommons.org/licenses/by/4.0/
+44:[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
+45:[cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
+--- brand/creator signals ---
+--- README head ---
+# TRIGGER WARNING
+passive 2HP Eurorack gate & trigger utility
+
+current version:
+
+PCB V1.1
+
+Panel V1.1
+
+**Features**
+
+Trigger Warning allows you to do a couple of things with gate and trigger signals: 
+
+  -switch between two inputs
+  
+  -merge two inputs (logical OR)
+  
+  -mute the output signal
+  
+  -route the output signal to one of two destination
+  
+![image](https://user-images.githubusercontent.com/66487560/192104521-a7b746bb-8288-4b53-bd0c-79f56abe64fc.png)
+
+**Manual**
+
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: bom.csv ===
+Designator,Footprint,Quantity,Value,LCSC Part #
+J5,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,1,Thonkiconn,
+J3,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,1,Thonkiconn,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,1,Thonkiconn,
+J4,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,1,Thonkiconn,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,1,Thonkiconn,
+D1,D_DO-35_SOD27_P7.62mm_Horizontal,1,BAT42,
+D2,D_DO-35_SOD27_P7.62mm_Horizontal,1,BAT42,
+SW2,submini_switch_3_pin,1,SPDT_ON-OFF-ON,
+SW1,submini_switch_3_pin,1,SPDT_ON-ON,
+R3,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,100K,
+R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,1K,
+R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,1K,

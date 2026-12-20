@@ -536,3 +536,137 @@ finnglink/i2c2midi_w_backpack	hardware/hardware-MK1	MK1 hardware - superseded by
 m0xpd/FLIP	Eurorack/Control Board/Files	part of the Flip stand-in row p1140 (control board pooled with the main board)
 nonlinearcircuits.com	modules/p/squid-axon	NLC Squid Axon (handwritten CSV row 26, https://www.nonlinearcircuits.com/modules/p/squid-axon): OUT - not open source (d 2026-10-22: I know it is not open source); listed in the commercial table as c145 on claude/diy-commercial
 yusynth.net	Modular/EN/NOISE/index.html	YuSynth Noise generator / Sample & Hold (handwritten CSV row 7, https://yusynth.net/Modular/EN/NOISE/index.html): OUT of the open-source table (d 2026-10-23: row 7 out). Already in diy-commercial-excluded.tsv on claude/diy-commercial (5U Synthesizers.com standard, no eurorack mention, 2026-09-26); schematic NoiseSH-sch.pdf on +/-15 V; site terms 'private use only'
+clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor	two-connector power adapter (16-pin eurorack plug to 2-pin socket) of the mini speaker - part of the '.' repo-root row
+lennartquerter/euro-rack-synth	modules/sequencers/2-cv-recorder	KiCad template only (power section, no circuit on the schematic or board; compare helpers/kiCad-templates) - RECHECK ALLOWED
+benjiaomodular/HackableDelay	Legacy Versions/v1.0	older version - superseded by the current Hackable Delay (repo-root row)
+benjiaomodular/MiniDelay	Fabrication	design files of the current version - part of the MiniDelay repo-root row
+benjiaomodular/MiniDelay	MiniDelay v1.0	design files of the current version - part of the MiniDelay repo-root row
+benjiaomodular/MiniDiv	hardware/circuit/MiniDiv	design files of the current version - part of the MiniDiv repo-root row
+benjiaomodular/MiniDiv	hardware/fabrication/MiniDiv v0.3 - Front	design files of the current version - part of the MiniDiv repo-root row
+benjiaomodular/MiniDiv	hardware/fabrication/MiniDiv v0.3 - Main	design files of the current version - part of the MiniDiv repo-root row
+benjiaomodular/MiniDiv	hardware/old_versions/MiniDiv v0.1	older version - superseded by the current MiniDiv (repo-root row)
+benjiaomodular/MiniDiv	hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv	older version - superseded by the current MiniDiv (repo-root row)
+clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_main_board	part of the repo-root row
+clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_panel	panel PCB - part of the repo-root row
+clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel	panel PCB - part of the repo-root row
+clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel/jlcpcb	panel PCB - part of the repo-root row
+clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor/jlcpcb	part of the repo-root row
+eddybergman-rgb/VCO-MAXIMUS	VCO_Maximus	main board - part of the VCO Maximus repo-root row
+eddybergman-rgb/VCO-MAXIMUS	VCO_Maximus_PANEL	panel PCB - part of the VCO Maximus repo-root row
+ErikOostveen/Dimensions	Dimensions_Diagram	schematic / board folder - part of the repo-root row
+ErikOostveen/EuroHiker	1 - Diagram_1_of_2__UniHiker_Board_and_FrontPanel_Components	schematic / board folder - part of the repo-root row
+ErikOostveen/EuroHiker	2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components	schematic / board folder - part of the repo-root row
+ErikOostveen/EuroHiker	3 - Diagram_2_of_2__Active_Components_and_Outboard_Connectivity	schematic / board folder - part of the repo-root row
+ErikOostveen/EuroHiker	4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity	schematic / board folder - part of the repo-root row
+ErikOostveen/Fronttalk	PCB_FRONTPANEL	schematic / board folder - part of the repo-root row
+ErikOostveen/Fronttalk	PCB_MAIN	schematic / board folder - part of the repo-root row
+jakplugg/Typhoon	gerb_git1	gerbers - part of the repo-root row
+jakplugg/uTest	PCBpanel_gerb	panel gerbers - part of the repo-root row
+jakplugg/uTest	gerb_p02	gerbers - part of the repo-root row
+kstammits/Mutable	Jinx	moved copy of kstammits/crimps Jinx - row p02
+kstammits/Mutable	Kinks	moved copy of kstammits/crimps crimps - row p1137 (Crimps); only k2.kicad_pcb differs
+mzourack/TRIGGER-WARNING	TW_PCB_1V1	main board - part of the Trigger Warning repo-root row
+mzourack/TRIGGER-WARNING	TW_Panel_1V1	panel PCB - part of the Trigger Warning repo-root row
+Schenktronics/ST04-quad-mixer	hardware/mixer	main board - part of the ST-04 Quad Mixer repo-root row
+StudioKAT/Joystick	v2.0	v2.0 - superseded by v3.0
+xdylanm/binary-clock-divider	hardware/binaryclkdiv	main board - part of the repo-root row
+xdylanm/low-pass-gate	hardware/lpg	main board - part of the repo-root row
+xdylanm/low-pass-gate	hardware/lpg_faceplate	faceplate - part of the repo-root row
+xdylanm/modular-output	hardware/output_panel	faceplate - part of the repo-root row
+xdylanm/multiply-accumulate	hardware/multiplier	main board - part of the repo-root row
+xdylanm/opamp-math	hardware/maths	main board - part of the repo-root row
+xdylanm/sample-and-hold	hardware/snh	main board - part of the repo-root row
+xdylanm/sample-and-hold	hardware/snh_faceplate	faceplate - part of the repo-root row
+xdylanm/shiftscaleinvert	hardware/ssi	main board - part of the repo-root row
+xdylanm/state-variable-filter	hardware/svf-1	main board - part of the repo-root row
+xdylanm/state-variable-filter	hardware/svf-1-faceplate	faceplate - part of the repo-root row
+xdylanm/usb-c-psu	hardware/dualrailusbc	main board - part of the repo-root row
+benjiaomodular/MiniOSC	fabrication	design files of the current version - part of the MiniOSC repo-root row
+benjiaomodular/MiniOSC	hardware/legacy_versions/simplified/MiniOSC - Simplified	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.1	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.2	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v2.0	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniOSC	hardware/legacy_versions/v2.0/fabrication	older version - superseded by the current MiniOSC (repo-root row)
+benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Circuit	v1.0 'does not work out of the box' (README) - superseded by MiniVerb v1.1
+benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication	v1.0 'does not work out of the box' (README) - superseded by MiniVerb v1.1
+benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back	v1.0 'does not work out of the box' (README) - superseded by MiniVerb v1.1
+benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front	v1.0 'does not work out of the box' (README) - superseded by MiniVerb v1.1
+benjiaomodular/MiniVerb	Hardware/MiniVerb v2.0/Circuit	v2.0 'This version was unusable' (README) - superseded by MiniVerb v2.1
+CopycatMusic/ComposerMIDICV	hardware/ComposerMIDICV	main board - part of the Composer MIDICV repo-root row
+CopycatMusic/ComposerMIDICV	hardware/ComposerPanel	panel PCB - part of the Composer MIDICV repo-root row
+CopycatMusic/ComposerMIDICV	hardware/legacy/v0.1	older version - superseded by the current board (repo-root row)
+CopycatMusic/ComposerMIDICV	hardware/legacy/v0.2.1	older version - superseded by the current board (repo-root row)
+CopycatMusic/ComposerMIDICV	hardware/legacy/v0.3	older version - superseded by the current board (repo-root row)
+domesticmouse/konstruct-8-modules	.	repo-level docs / analysis / agent files, no module of its own - the modules are in modules/
+domesticmouse/konstruct-8-modules	.agents/skills	repo-level docs / analysis / agent files, no module of its own - the modules are in modules/
+domesticmouse/konstruct-8-modules	.agents/skills/skidl/references	repo-level docs / analysis / agent files, no module of its own - the modules are in modules/
+domesticmouse/konstruct-8-modules	.agents/skills/tayda-tht-bom/references	repo-level docs / analysis / agent files, no module of its own - the modules are in modules/
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core/routed_trial	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi/routed_trial	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core/routed_trial	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy	routing trial / earlier build of the same board generator (README 'routing trials, not boards to order') - the built boards are teensy_core_midi (Rev A) and pico_revb (Rev B)
+Emute-Lab-Instruments/Myriad	hardware/myriad	older board revision - superseded by myriad_0.5 (Myriad row)
+Emute-Lab-Instruments/Myriad	hardware/myriad_0.2	older board revision - superseded by myriad_0.5 (Myriad row)
+Emute-Lab-Instruments/Myriad	hardware/myriad_0.3	older board revision - superseded by myriad_0.5 (Myriad row)
+Emute-Lab-Instruments/Myriad	hardware/myriad_0.4	older board revision - superseded by myriad_0.5 (Myriad row)
+Emute-Lab-Instruments/Myriad	hardware/myriad_0.5	board 0.5 - part of the Myriad repo-root row
+batguitars/eurorack	blades/hardware_design	fork copy of pichenettes/eurorack blades/hardware_design - that module has its own row there
+batguitars/eurorack	blinds/hardware_design	fork copy of pichenettes/eurorack blinds/hardware_design - that module has its own row there
+batguitars/eurorack	braids/hardware_design	fork copy of pichenettes/eurorack braids/hardware_design - that module has its own row there
+batguitars/eurorack	branches/hardware_design	fork copy of pichenettes/eurorack branches/hardware_design - that module has its own row there
+batguitars/eurorack	clouds/hardware_design	fork copy of pichenettes/eurorack clouds/hardware_design - that module has its own row there
+batguitars/eurorack	ears/hardware_design	fork copy of pichenettes/eurorack ears/hardware_design - that module has its own row there
+batguitars/eurorack	edges/hardware_design	fork copy of pichenettes/eurorack edges/hardware_design - that module has its own row there
+batguitars/eurorack	elements/hardware_design	fork copy of pichenettes/eurorack elements/hardware_design - that module has its own row there
+batguitars/eurorack	frames/hardware_design	fork copy of pichenettes/eurorack frames/hardware_design - that module has its own row there
+batguitars/eurorack	grids/hardware_design	fork copy of pichenettes/eurorack grids/hardware_design - that module has its own row there
+batguitars/eurorack	kinks/hardware_design	fork copy of pichenettes/eurorack kinks/hardware_design - that module has its own row there
+batguitars/eurorack	links/hardware_design	fork copy of pichenettes/eurorack links/hardware_design - that module has its own row there
+batguitars/eurorack	marbles/hardware_design	fork copy of pichenettes/eurorack marbles/hardware_design - that module has its own row there
+batguitars/eurorack	peaks/hardware_design	fork copy of pichenettes/eurorack peaks/hardware_design - that module has its own row there
+batguitars/eurorack	plaits/hardware_design	fork copy of pichenettes/eurorack plaits/hardware_design - that module has its own row there
+batguitars/eurorack	rings/hardware_design	fork copy of pichenettes/eurorack rings/hardware_design - that module has its own row there
+batguitars/eurorack	ripples/hardware_design	fork copy of pichenettes/eurorack ripples/hardware_design - that module has its own row there
+batguitars/eurorack	shades/hardware_design	fork copy of pichenettes/eurorack shades/hardware_design - that module has its own row there
+batguitars/eurorack	shelves/hardware_design	fork copy of pichenettes/eurorack shelves/hardware_design - that module has its own row there
+batguitars/eurorack	stages/hardware_design	fork copy of pichenettes/eurorack stages/hardware_design - that module has its own row there
+batguitars/eurorack	streams/hardware_design	fork copy of pichenettes/eurorack streams/hardware_design - that module has its own row there
+batguitars/eurorack	tides/hardware_design	fork copy of pichenettes/eurorack tides/hardware_design - that module has its own row there
+batguitars/eurorack	tides2/hardware_design	fork copy of pichenettes/eurorack tides2/hardware_design - that module has its own row there
+batguitars/eurorack	veils/hardware_design	fork copy of pichenettes/eurorack veils/hardware_design - that module has its own row there
+batguitars/eurorack	volts/hardware_design	fork copy of pichenettes/eurorack volts/hardware_design - recorded there as a skip
+batguitars/eurorack	warps/hardware_design	fork copy of pichenettes/eurorack warps/hardware_design - that module has its own row there
+batguitars/eurorack	yarns/hardware_design	fork copy of pichenettes/eurorack yarns/hardware_design - that module has its own row there
+bread-modular/big-modular	devices/clock-center	Clock Center is a standalone desktop device (devices/), not a eurorack module
+bread-modular/big-modular	devices/clock-center/hardware	Clock Center is a standalone desktop device (devices/), not a eurorack module
+bread-modular/big-modular	devices/clock-center/jlcpcb	Clock Center is a standalone desktop device (devices/), not a eurorack module
+bread-modular/big-modular	devices/clock-center/jlcpcb/usb	Clock Center is a standalone desktop device (devices/), not a eurorack module
+bread-modular/big-modular	modules/blank	blank panels - out of scope
+bread-modular/big-modular	modules/blank/jlcpcb/blank-2hp	blank panels - out of scope
+bread-modular/big-modular	modules/blank/jlcpcb/blank-4hp	blank panels - out of scope
+bread-modular/big-modular	modules/blank/jlcpcb/blank-6hp	blank panels - out of scope
+bread-modular/big-modular	modules/blank/jlcpcb/blank-8hp	blank panels - out of scope
+bread-modular/big-modular	opt/updi-programmer/hardware	UPDI programmer for flashing the modules - bench tool made for this series, not a module
+bread-modular/big-modular	opt/updi-programmer/jlcpcb	UPDI programmer for flashing the modules - bench tool made for this series, not a module
+lennartquerter/euro-rack-synth	.	repo-level docs, no module of its own - the modules are in modules/
+lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-smd	empty KiCad module template - not a design
+lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32F411	empty KiCad module template - not a design
+lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32G474	empty KiCad module template - not a design
+lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-tht	empty KiCad module template - not a design
+lennartquerter/euro-rack-synth	helpers/noise-board	piggyback noise-source daughterboard for the Encore and Coliseum drum modules - not a module on its own
+lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-10	SMD-to-DIP chip adaptor - not a module
+lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-8_SOT-23-6	SMD-to-DIP chip adaptor - not a module
+lennartquerter/euro-rack-synth	helpers/smd-adaptors/WSON-10_DIP-10	SMD-to-DIP chip adaptor - not a module
+mbelllab/Slew-Limiter	.	not in the inventory: the same repo is listed there as belllabsynth/Slew-Limiter (GitHub renamed the account; checked 2026-12-19 for star-list top-up 3)
+Joranalogue/test-3	.	not in the inventory: the same repo is listed there as joranvg/test-3 (GitHub renamed the account; checked 2026-12-19 for star-list top-up 3)
+fmthings/Pico-Eurorack	.	not in the inventory: the same repo is listed there as cob333/Pico-Eurorack (GitHub renamed the account; checked 2026-12-19 for star-list top-up 3)
+fmthings/PicoPro-Eurorack	.	not in the inventory: the same repo is listed there as cob333/PicoPro-Eurorack (GitHub renamed the account; checked 2026-12-19 for star-list top-up 3)
+kstammits/Shady	.	renamed on GitHub to kstammits/Mutable, folder Shades - row p267 moved there (2026-12-19)

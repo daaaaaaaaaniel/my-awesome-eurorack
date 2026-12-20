@@ -31,22 +31,38 @@ NOTPART = re.compile(r"(^|[^a-z])wpad|loch|schraub|bohrung|(^|[:_])sj[-_]?[0-9](
                      r"wire_?pad|touch_?pad|(^|[^a-z])jumper|test_?point|testpoint|test-|mount(ing)?_?hole|(^|[^a-z])hole|net_?tie|(^|:)frame|"
                      r"docu|weee|rohs|oshw|(^|[^a-z])slot|(^|[^a-z])via([^a-z]|$)|^none$", I)
 HOLEWORD = re.compile(r"(through|thru|thermal)[-_ ]?hole", I)
-OUTLINE = re.compile(r"pcb|outline", I)   # tested on the footprint's own name, not its library ('PCB_Lib:R0805' is a part)
+OUTLINE = re.compile(r"pcb|outline|^panel[-_ ]?[0-9]+hp", I)   # tested on the footprint's own name, not its library ('PCB_Lib:R0805' is a part)
 NOTREF = re.compile(r"^(REF\*\*|TP|FID|MH|H|LOGO|G|NT|JP)[0-9*]", I)
-DEVB = r"arduino|teensy|daisy|(^|[^a-z])pico|esp32|blue_?pill|breakout|module:"   # dev boards: mounted on headers
+DEVB = r"soundcard|seeed|(^|[^a-z])xiao|arduino|teensy|daisy|(^|[^a-z])pico|esp32|blue_?pill|breakout|:rf_module:|:module:"   # dev boards: mounted on headers
 PANEL = re.compile(r"(^|[^a-z])hdr|mhps|res-adj|adj-res|(^|[^a-z])pt[abfl][0-9]{2}|pj[-_ ]?3[0-9]{2}|piher|potentiometer|pot([^a-z]|$)|alpha[-_ ]?9mm|bourns:(91|308)([^0-9]|$)|sj1-?35|7seg|board-to-board|evuf|pb61[0-9]{2}|rk12|submini|rotary|rotenc|(?<!relay_)[sd]p[sd3]t|"
-                   r"pots?_|_pot|trim(mer|pot)?|(^|[^0-9])(3296|3362|3386)[a-z0-9]|rd90[0-9]|rk0?9|alps|fader|slide|"
+                   r"pots?_|_pot|trim(mer|pot)?|(^|[^0-9])(3296|3362|3386)[a-z0-9]|rd90[0-9]|rk0?9|alps|joystick|fader|slide|"
                    r"jack|pj-?3|pj-|thonk|(^|[^a-z])sw[-_]|switch|button|tact|key|encoder|"
                    r"(^|[^a-z])leds?([^a-z]|$)|led([^a-z]|$)|led_|bar_?graph|hdsp|display|oled|lcd|"
                    r"connector|(^|[^a-z])conn?([^a-z]|$)|con-|terminal|header|pinhd|pin_?socket|socket|idc|box_?header|jst|usb|midi|"
                    r"(^|[:_ -])eurorack[-_ ]?(power|pwr|bus|hdr|header|conn|[0-9])|eurorack_[0-9]+hp|power_?(16|10)|europwr|euro_power|board_?conv|"
                    r":[0-9]+x[0-9]+|(^|_)[12]x[0-9]+|(^|[^a-z])sil[-_ ]?[0-9]|(^|[^a-z])(fe|ma)[0-9]{2}(-[0-9])?([^0-9]|$)|pak[0-9]{3}|knob|torx|screw|standoff|nut([^a-z]|$)|spacer|" + DEVB, I)
+# v28: the library is tested apart from the footprint's own name, and only for words that name a panel-part library.
+# Before, one test read both: a project library called USBPOWER45, MIDI or usb-audio made every resistor in it panel
+# hardware (p1252 p1255 p1256 p1258), digikey-footprints read as 'key', polyswitch (a fuse) as 'switch'.
+# v28: a device with 3+ soldered pads is the device, whatever its name says about its holes ('THONKICONN_hole',
+# 'RotaryEncoder_..._CircularMountingHoles', 'SW_Cherry_MX_1.00u_PCB'); it was dropped as a hole or a board outline
+DEVICE = re.compile(r"thonkicon|pj-?_?3[0-9]{2}|_sj-?[0-9]|rotary_?encoder|potentiometer_|jack-slot|sw_cherry|cherry_mx", I)
+LIBPANEL = re.compile(r"connector|jack|(?<!poly)switch|button|potentiometer|trimpot|encoder|header|display|fader|piher|pin_?socket|terminal|"
+                      r"board-to-board|(^|[^a-z])(conn?|leds?|oled|lcd|pots?)([^a-z]|$)", I)
+CHIPPKG = re.compile(r"sot-?[0-9]|sod-?[0-9]|so-?ic|(^|[^a-z])so-?[0-9]|ssop|msop|qfn|qfp|dfn|(^|[^0-9])(0201|0402|0603|0805|1206|1210)([^0-9]|$)", I)
+def is_panel(name):
+    lib, _, own = name.rpartition(":")
+    # ':' kept in front of the own name: the 1x03-style header names are anchored on it
+    if PANEL.search(":" + own if lib else own): return True
+    if not lib: return False
+    if PANEL.search(f":{lib}:{own}") and re.search(r":(rf_)?module:|bourns:(91|308)([^0-9]|$)", f":{lib}:{own}", I): return True
+    return bool(LIBPANEL.search(lib)) and not (CHIPPKG.search(own) or TO.search(own))
 PANELREF = re.compile(r"^(J|SW|S|RV|VR|LED|BAR|DS|BTN|P|CN|CON|FADE|FDR|JACK|POT|SWITCH|BUTTON)[0-9]", I)
 IC = re.compile(r"(^|[^a-z])(p?dip|dil|sip)[-_ ]?([0-9]+)", I)   # not SIL: in KiCad 4 and Eagle libraries SIL-n is a pin header
 TO = re.compile(r"to-?92|to-?220|to-?3([^0-9]|$)", I)
-SMDN = re.compile(r"(^|[^a-z])smd[-_]|_smd|smd_|-smd|package_so|soic|sot-?23|sot23|sot-?223|sot-?89|sod-|ssop|tssop|qfn|qfp|lqfp|tqfp|tsop|msop|"
+SMDN = re.compile(r"(^|[^a-z])smdip|(^|[^a-z])smd[-_]|_smd|smd_|-smd|package_so|soic|sot-?23|sot23|sot-?223|sot-?89|sod-|ssop|tssop|qfn|qfp|lqfp|tqfp|tsop|msop|"
                   r"vssop|(^|[^0-9])(0201|0402|0603|0805|1206|1210)([^0-9]|$)|case-[a-e]|sot[0-9]{2}p|dfn|sma_|smb_|smc_", I)
-THTN = re.compile(r"_tht|dip-|dip_|to-?92|to-?220|do-?41|do-?35|radial|axial|rad-|resistor-vertical|cap-th|c_disc|7mm_resistor|cap-d", I)
+THTN = re.compile(r"_tht|(?<!sm)dip-|(?<!sm)dip_|to-?92|to-?220|do-?41|do-?35|radial|axial|rad-|resistor-vertical|cap-th|c_disc|7mm_resistor|cap-d", I)
 SMDIC = re.compile(r"package_so|soic|(^|[^a-z])so-?[0-9]|ssop|tssop|qfn|qfp|msop|sop", I)
 _k = [l.split("\t")[0] for l in open(os.path.join(HERE, "known_parts.tsv")).read().splitlines()[1:] if "\tmechanical" in l]
 MECH = re.compile("heat ?-?sink" + "".join("|" + re.escape(x) for x in _k), I)
@@ -55,8 +71,10 @@ def classify(name, ref, mount, pads="", value=""):
     mount = {"th": "tht"}.get(mount, mount)
     if mount == "none" or str(pads) == "1": return "notpart"   # a one-pad footprint is a wire / test / mounting pad
     bare = HOLEWORD.sub("", name)   # 'Through-Hole' resistors and QFNs with a 'thermal_hole' are parts, not holes
+    if DEVICE.search(name) and str(pads).isdigit() and int(pads) >= 3 and mount in ("smd", "tht"):
+        return "panel_smd" if mount == "smd" else "panel"
     if NOTPART.search(bare) or OUTLINE.search(name.split(":")[-1]): return "notpart"
-    if NOTREF.match(ref) and not PANEL.search(name): return "notpart"   # a pin header called JP1 or H1 is a header
+    if NOTREF.match(ref) and not is_panel(name): return "notpart"   # a pin header called JP1 or H1 is a header
     if MECH.search(name) or MECH.search(value): return "mech"
     m = IC.search(name)
     # a DIP/SIP package with 4+ pins (a 3-pin SIP is a regulator module, like a TO-220: it never decides); never a
@@ -66,7 +84,7 @@ def classify(name, ref, mount, pads="", value=""):
         return "tht_to"
     # the value speaks only for a footprint that names no package: 'R-LED' on an axial resistor, USBLC6 on a SOT-23-6
     # and an LED driver on a TSSOP are circuit parts
-    if PANEL.search(name) or PANELREF.match(ref) or (PANEL.search(value) and not (SMDN.search(name) or THTN.search(name))):
+    if is_panel(name) or PANELREF.match(ref) or (PANEL.search(value) and not (SMDN.search(name) or THTN.search(name))):
         # an SMD panel part (SMD LED, SMD switch) still needs SMD soldering: panel_smd counts as "SMD present" in the
         # verdict, never in the SMD count; a dev board goes on with pin headers whatever its pads say
         return "panel_smd" if mount == "smd" and not re.search(DEVB, name + " " + value, I) else "panel"

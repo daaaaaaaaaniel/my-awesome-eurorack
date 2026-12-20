@@ -1,0 +1,25 @@
+.gitignore
+Fabrication/MiniDelay v1.0 - BOM.xlsx
+Fabrication/MiniDelay v1.0 - BOM.zip
+Fabrication/MiniDelay v1.0 - Front Aluminum.zip
+Fabrication/MiniDelay v1.0 - Front.zip
+Fabrication/MiniDelay v1.0 - Main-bottom.pos
+Fabrication/MiniDelay v1.0 - Main-top.pos
+Fabrication/MiniDelay v1.0 - Main.zip
+LICENSE.md
+MiniDelay v1.0/Front Panel/MiniDelay-v1.0 - Labels Only.svg
+MiniDelay v1.0/Front Panel/MiniDelay-v1.0.svg
+MiniDelay v1.0/MiniDelay v1.0 - Schematic.png
+MiniDelay v1.0/MiniDelay-cache.lib
+MiniDelay v1.0/MiniDelay-rescue.lib
+MiniDelay v1.0/MiniDelay.csv
+MiniDelay v1.0/MiniDelay.kicad_pcb
+MiniDelay v1.0/MiniDelay.kicad_prl
+MiniDelay v1.0/MiniDelay.kicad_pro
+MiniDelay v1.0/MiniDelay.kicad_sch
+MiniDelay v1.0/MiniDelay.xml
+MiniDelay v1.0/bom/MiniDelay - v1.0.html
+MiniDelay v1.0/fp-info-cache
+MiniDelay v1.0/sym-lib-table
+README.md
+mini-delay1.jpg

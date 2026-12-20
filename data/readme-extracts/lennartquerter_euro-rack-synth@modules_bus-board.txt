@@ -1,0 +1,87 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/bus-board
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/bus-board/README.md ===
+50:## Interactive BOM
+52:[IBOM](./ibom.html)
+--- brand/creator signals ---
+--- README head ---
+# Bus Board
+(Eurorack power distribution)
+
+A passive bus board that distributes ±12V and +5V to 18 modules. The main goal of this version: **the mounting holes
+are symmetric**. The board can be mounted either way round in the case, there is no "wrong" side.
+
+## Current Version: 1 (REV.1)
+
+| Field  | status                           |
+|--------|----------------------------------|
+| Tested | No                               |
+| Built  | No                               |
+| PCBs   | Ordered (run_4, 2026-10-10), x20 |
+| Size   | 330 x 45 mm                      |
+| Layers | 2                                |
+
+## Symmetric layout
+
+- **Mounting holes**: 12x M3, mirrored around the center of the board. Turned 180°, every hole lands in the same spot.
+- **Headers**: The module headers are mirrored around the center as well, 9 on each half.
+- **Power input**: There are two screw terminals in the middle, one facing each long edge of the board. Whichever way
+  the board is mounted, there is a terminal facing your power supply. Both are connected to the same rails.
+- **Keyed headers**: All headers are shrouded, so the ribbon cable can only go in one way. Turning the board around
+  does not change which side -12V is on for the module.
+
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/bus-board/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/bus-board/kiCad/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2, C3",CP_Radial_D6.3mm_P2.50mm,3,47uF,
+"D4, D5, D6",0805,3,LED,
+"H1, H17, H18, H19, H2, H20, H3, H4, H5, H6, H7, H8",IDC-Header_2x05_P2.54mm_Vertical,12,PWR_10,
+"J1, J2, J3, J4, J5, J6",IDC-Header_2x08_P2.54mm_Vertical,6,PWR_16,
+J15,"TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,POWER_A,
+J16,"TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,POWER_B,
+"R4, R6",0805,2,1K,
+R5,0805,1,680R,

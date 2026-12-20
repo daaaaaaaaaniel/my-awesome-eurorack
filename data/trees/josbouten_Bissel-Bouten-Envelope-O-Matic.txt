@@ -1,0 +1,13 @@
+LICENSE
+README.md
+frontpanel/Envelope-O-Matic_v0.3_frontpaneel_v0.9.svg
+gerbers/v0.3/Gerber_PCB_Bissell_Bouten_Envelope_Follower_circuit_board_v0.3.zip
+gerbers/v0.3/Gerber_PCB_Bissell_Bouten_Envelope_Follower_eurorack_front_panel_v0.3.zip
+photo/a-little-bit-of-smoothing_scaled.jpg
+photo/build_pic_01.jpg
+photo/build_pic_02_scaled.jpg
+photo/build_pic_03_scaled.jpg
+photo/build_pic_04_scaled.jpg
+photo/more-smoothing_scaled.jpg
+schematic/Schematic_Bissell_Bouten_Envelope_Follower_circuit_board_2022-07-20.png
+schematic/Schematic_Bissell_Bouten_Envelope_Follower_front_panel_2022-07-20.png

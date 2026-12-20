@@ -1,0 +1,174 @@
+### repo: domesticmouse/konstruct-8-modules   branch: main   module: modules/hi-hat
+### sha: 23f3f7e (files fetched at this commit)
+
+=== README: README.md (repo root - none in module) ===
+3:An open-source, code-generated Eurorack hardware rebuild of the [Moritz Klein](https://www.youtube.com/@MoritzKlein0) × [Erica Synths](https://www.ericasynths.lv/edu-diy-drum-system-konstrukt-8/) **EDU DIY Konstruct-8** analog drum **Voices** (Kick Drum, Snare Drum, Hi-Hat, FM Drum), **Output Mixer 2**, and **Drum Sequencer**. Built programmatically in Python (SKiDL + KiCad 10 `pcbnew`) for single-sided JLCPCB SMT assembly (`B.Cu`) paired with off-the-shelf Tayda Electronics THT panel hardware (`F.Cu`), available both as **six Standalone modules (`90 HP` total: `56 HP` Voices + Mixer and `34 HP` Sequencer)** and as a **single 54 HP semi-modular Combined unit** (Voices + Mixer).
+5:[Status](#project-status) · [Modules](#modules) · [What Changed](#what-changed-vs-the-original-kits) · [Ordering & Building](#ordering--building-overview) · [Verification](docs/verification/README.md) · [Rebuilding from Source](#rebuilding-from-source) · [Repository Layout](#repository-layout) · [Credits & License](#credits--license)
+9:![Konstruct-8 54 HP Combined unit front-panel concept sketch (cockpit style with mechanical keepouts)](modules/combined-unit/prototype_sketches/cockpit/preview_keepouts.png)
+11:*Concept sketch (`cockpit` style with mechanical keepout overlays) for the 54 HP Combined unit front panel — also explore the clean [`cockpit`](modules/combined-unit/prototype_sketches/cockpit/preview_clean.png), [`hybrid`](modules/combined-unit/prototype_sketches/hybrid/preview_clean.png), and [`hud`](modules/combined-unit/prototype_sketches/hud/preview_clean.png) concept variants.*
+27:      <sub><em>Combined unit PCB — Bottom (<code>B.Cu</code> single-sided SMT)</em></sub>
+39:- **Done**: All 6 Voice/Mixer boards compile from Python sources to KiCad 10 schematics and PDFs, routed PCBs (`0` KiCad DRC violations across all 6 boards), JLCPCB Gerber/BOM/CPL production archives, live-verified Tayda Electronics THT BOMs, and stage-by-stage Erica Synths Labor [breadboard verification guides](docs/verification/README.md) (published via GitHub Pages). The **34 HP Drum Sequencer** has a locked [Design spec](docs/specs/drum-sequencer.md) and compiles from SKiDL to Main Board + Cherry MX Riser netlists, KiCad 10 schematics, PDFs, and a 3-Extended-IC JLCPCB SMT BOM (`0` ERC errors).
+40:- **Open before fabrication**: Exhaustive schematic audits ([Standalone audit](docs/research/standalone-modules-vs-reference-schematics.md) and [Combined unit audit](docs/research/combined-unit-vs-reference-schematics.md)) identified open analog/electrical issues — including missing BJT reverse-`V_EBO` protection across Voices and the shared `ACC` cascade, as well as `TRIG_PULSE` capacitive loading from LED pulse stretchers — that are being resolved before prototype fabrication.
+41:- **Not yet done**: Drum Sequencer PCB layout (`layout.py`) and production exports, physical PCB fabrication, hardware bench bring-up/verification, and finalized production front-panel Gerbers (currently only 54 HP concept sketches exist in [`modules/combined-unit/prototype_sketches/`](modules/combined-unit/prototype_sketches/)).
+51:- **Six Standalone modules** (`10 + 10 + 8 + 16 + 12 = 56 HP` Voices + Mixer, plus **`34 HP` Drum Sequencer** = `90 HP` total, 2-layer sandwich PCBs) — build only the individual **Voices**, **Mixer**, or **Sequencer** you want.
+52:- **Combined unit** (`54 HP`, 4-layer monolithic `270 × 108 mm` PCB) — integrates all four **Voices** and **Output Mixer 2** with all 73 panel controls preserved, non-breaking `Voice OUT` jacks normalled into `Mixer IN 1–4`, and a left-to-right cascaded `ACC` bus.
+58:        <img src="modules/kick-drum/analysis/routed_top.png" alt="Kick Drum 10 HP routed PCB top" />
+61:      <sub><a href="modules/kick-drum/">Kick Drum</a> (10 HP)</sub>
+65:        <img src="modules/snare-drum/analysis/routed_top.png" alt="Snare Drum 10 HP routed PCB top" />
+68:      <sub><a href="modules/snare-drum/">Snare Drum</a> (10 HP)</sub>
+72:        <img src="modules/hi-hat/analysis/routed_top.png" alt="Hi-Hat 8 HP routed PCB top" />
+75:      <sub><a href="modules/hi-hat/">Hi-Hat</a> (8 HP)</sub>
+79:        <img src="modules/fm-drum/analysis/routed_top.png" alt="FM Drum 16 HP routed PCB top" />
+82:      <sub><a href="modules/fm-drum/">FM Drum</a> (16 HP)</sub>
+86:        <img src="modules/output-mixer-2/analysis/routed_top.png" alt="Output Mixer 2 12 HP routed PCB top" />
+89:      <sub><a href="modules/output-mixer-2/">Output Mixer 2</a> (12 HP)</sub>
+94:| Module | Width / Layers | Highlights | Docs & Schematic | Production |
+96:| [EDU DIY Kick Drum](https://www.ericasynths.lv/edu-diy-kick-drum-2714/) | 10&nbsp;HP<br>2&nbsp;Layer | Bridged-T kick, `SWEEP` toggle (`SHORT`/`LONG`), CW-bright `TONE`, soft-clip drive, manual `TRIG` | [Spec](docs/specs/kick-drum.md) · [Ref Notes](schematics/kick-drum.md) · [PDF](modules/kick-drum/kicad/kick_drum.pdf) | [Module](modules/kick-drum/) · [JLCPCB](modules/kick-drum/production/) · [Tayda BOM](modules/kick-drum/production/tayda_tht_bom.md) |
+97:| [EDU DIY Snare Drum](https://www.ericasynths.lv/edu-diy-snare-drum-2984/) | 10&nbsp;HP<br>2&nbsp;Layer | Bridged-T body + avalanche white noise (`TO-92` fallback), Sallen-Key HPF, snappy VCA | [Spec](docs/specs/snare-drum.md) · [Ref Notes](schematics/snare-drum.md) · [PDF](modules/snare-drum/kicad/snare_drum.pdf) | [Module](modules/snare-drum/) · [JLCPCB](modules/snare-drum/production/) · [Tayda BOM](modules/snare-drum/production/tayda_tht_bom.md) |
+98:| [EDU DIY Hi-Hat](https://www.ericasynths.lv/edu-diy-hi-hat-2845/) | 8&nbsp;HP<br>2&nbsp;Layer | 6-oscillator `CD40106BM` metallic cluster, variable-`VDD` pitch/CV, resonant BPF + HPF | [Spec](docs/specs/hi-hat.md) · [Ref Notes](schematics/hi-hat.md) · [PDF](modules/hi-hat/kicad/hi_hat.pdf) | [Module](modules/hi-hat/) · [JLCPCB](modules/hi-hat/production/) · [Tayda BOM](modules/hi-hat/production/tayda_tht_bom.md) |
+99:| [EDU DIY FM Drum](https://www.ericasynths.lv/edu-diy-fm-drum-3458/) | 16&nbsp;HP<br>2&nbsp;Layer | Hard-synced dual triangle VCOs, diode sine shaper, XOR ring mod, bipolar-nulled VCA | [Spec](docs/specs/fm-drum.md) · [Ref Notes](schematics/fm-drum.md) · [PDF](modules/fm-drum/kicad/fm_drum.pdf) | [Module](modules/fm-drum/) · [JLCPCB](modules/fm-drum/production/) · [Tayda BOM](modules/fm-drum/production/tayda_tht_bom.md) |
+100:| [EDU DIY Output Mixer 2](https://www.ericasynths.lv/edu-diy-drum-mixer-3695/) | 12&nbsp;HP<br>2&nbsp;Layer | 4-ch summing, pre-fader Aux Send/Return, diode Drive, Insert FX, `OPA1688` phones + Line TRS | [Spec](docs/specs/output-mixer-2.md) · [Ref Notes](schematics/output-mixer-2.md) · [PDF](modules/output-mixer-2/kicad/output_mixer_2.pdf) | [Module](modules/output-mixer-2/) · [JLCPCB](modules/output-mixer-2/production/) · [Tayda BOM](modules/output-mixer-2/production/tayda_tht_bom.md) |
+101:| **EDU DIY Drum Sequencer** | 34&nbsp;HP<br>2&nbsp;Layer<br>*(+ MX Riser)* | Pure CMOS 4-Track 16-bit shift-register sequencer (`8× CD4015BM`, `CD4520BM`, `4× TL074H`), `BAR OUT`, divider-only `RESET IN`, 2× syncable LFOs, 5× Cherry MX keys | [Spec](docs/specs/drum-sequencer.md) · [Ref Notes](schematics/drum-sequencer.md) · [PDF](modules/drum-sequencer/kicad/drum_sequencer.pdf) · [Riser PDF](modules/drum-sequencer/kicad_riser/drum_sequencer_riser.pdf) | [Module](modules/drum-sequencer/) · *(PCB layout in progress)* |
+102:| **Combined Unit** | 54&nbsp;HP<br>4&nbsp;Layer | All 4 Voices + Mixer on one `270 × 108 mm` board; normalled `OUT→IN`, cascaded `ACC`, 6-branch star power | [Spec](docs/specs/combined-unit.md) · [PDF](modules/combined-unit/kicad/combined_unit.pdf) · [Panel Concepts](modules/combined-unit/prototype_sketches/) | [Module](modules/combined-unit/) · [JLCPCB](modules/combined-unit/production/) · [Tayda BOM](modules/combined-unit/production/tayda_tht_bom.md) |
+104:> Official Erica Synths manuals and **Reference schematic** PDFs are available on each linked product page (and are intentionally gitignored locally under `manuals/` and `schematics/*.pdf`).
+110:Every board preserves the core analog synthesis and summing topologies of the **Reference schematics** while modernizing assembly, protection, and playability:
+112:- **Single-sided SMT + THT sandwich**: Populates passives and semiconductors on `B.Cu` for JLCPCB PCBA (`0603` 1% resistors, `C0G`/`NP0` audio/filter/timing capacitors, `TL074H` op-amps, and explicit `B`-bin `BC848B`/`BC858B` transistors), leaving only panel controls, `35 V` radial bulk electrolytics, WIMA MKS2 film caps, and the power header for manual THT soldering.
+115:- **34 HP Drum Sequencer Option 3 upgrades**: Cascades the unused `CD4520BM` half (`DA4B`) for a buffered `BAR OUT` (`/16`) panel jack plus rear `/32` and `/64` test points, adds a divider-only rising-edge `RESET IN` jack (preserves **Track** patterns), scales op-amps to `4× TL074H` with zero unused sections (`LFO 1/2` and all 4 clock/divider outputs buffered), optimizes the `B.Cu` SMT BOM to strictly 3 Extended ICs (`$9` feeder fees), fixes the Dailywell `2MD6` Type 1 `LENGTH` jumper wiring, and mounts all 5 Cherry MX keys on a bare 2-layer THT riser daughterboard for standard `14.0 × 14.0 mm` panel snap-in cutouts.
+116:- **Semi-modular 54 HP Combined unit**: Reclaims inter-module margins to fit all 73 panel controls into `54 HP`, adding non-breaking `Voice OUT` jacks normalled into `Mixer IN 1–4`, a left-to-right cascaded `ACC` bus, and 6 star-filtered rail domains (`±12V_KICK`, `±12V_SNARE`, `±12V_HHAT`, `±12V_FM`, `±12V_MIX`, `±12V_HP`).
+117:- **Reproducible code-first pipeline**: Schematics, PCB placement, routing, silkscreens, Gerbers, and BOMs are generated from Python (`circuit.py`, `schematic.py`, `layout.py`) and verified with KiCad ERC/DRC and automated hardware analyzers.
+119:For full engineering rules and circuit-level diffs, see [Shared Module Standards](docs/standards/shared-module-standards.md), the [Standalone Audit](docs/research/standalone-modules-vs-reference-schematics.md), and the [Combined Unit Audit](docs/research/combined-unit-vs-reference-schematics.md).
+127:1. **JLCPCB (PCB + `B.Cu` SMT assembly)**: Upload `*_gerbers.zip`, `*_jlcpcb_bom.csv`, and `*_jlcpcb_cpl.csv` from `modules/<board>/production/` (2-layer for Standalone modules; 4-layer for the Combined unit).
+128:2. **Tayda Electronics (Manual THT & panel hardware)**: Order the consolidated SKUs in each module's `production/tayda_tht_bom.md` (Alpha 9 mm pots or tall trimmers, QingPu 3.5 mm jacks + nuts, Dailywell toggles, `TS-1112F` tact switches + red caps, 3 mm LEDs, WIMA MKS2 film caps, 35 V radial electrolytics, shrouded `2×5` power header, plus non-BOM knobs, standoffs, ribbon cable, and M3 rack screws).
+129:3. **Front Panel**: Production panel Gerbers are not yet finalized; 54 HP front-panel concept artwork and SVG specifications live in [`modules/combined-unit/prototype_sketches/`](modules/combined-unit/prototype_sketches/).
+139:- **Vendored skill toolchains** under `.agents/skills/` (pinned in [`skills-lock.json`](skills-lock.json)) provide the schematic builder (`kicad-schematic-layout`), schematic/PCB/Gerber/thermal analyzers (`kicad`), silkscreen renderer/inspector (`kicad-silkscreen-markup`), JLCPCB BOM/CPL translator (`bom`), and verification SVG exporter (`breadboard-verification`), overridable via [`shared/module.mk`](shared/module.mk).
+148:- `make` (or `make all`): Rebuild any stale circuit netlists/BOMs, schematics/PDFs, routed PCBs, JLCPCB production packages, analysis artifacts, and verification SVGs/diagrams across all 7 boards.
+--- brand/creator signals ---
+--- README head ---
+# Konstruct-8 Modules
+
+An open-source, code-generated Eurorack hardware rebuild of the [Moritz Klein](https://www.youtube.com/@MoritzKlein0) × [Erica Synths](https://www.ericasynths.lv/edu-diy-drum-system-konstrukt-8/) **EDU DIY Konstruct-8** analog drum **Voices** (Kick Drum, Snare Drum, Hi-Hat, FM Drum), **Output Mixer 2**, and **Drum Sequencer**. Built programmatically in Python (SKiDL + KiCad 10 `pcbnew`) for single-sided JLCPCB SMT assembly (`B.Cu`) paired with off-the-shelf Tayda Electronics THT panel hardware (`F.Cu`), available both as **six Standalone modules (`90 HP` total: `56 HP` Voices + Mixer and `34 HP` Sequencer)** and as a **single 54 HP semi-modular Combined unit** (Voices + Mixer).
+
+[Status](#project-status) · [Modules](#modules) · [What Changed](#what-changed-vs-the-original-kits) · [Ordering & Building](#ordering--building-overview) · [Verification](docs/verification/README.md) · [Rebuilding from Source](#rebuilding-from-source) · [Repository Layout](#repository-layout) · [Credits & License](#credits--license)
+
+---
+
+![Konstruct-8 54 HP Combined unit front-panel concept sketch (cockpit style with mechanical keepouts)](modules/combined-unit/prototype_sketches/cockpit/preview_keepouts.png)
+
+*Concept sketch (`cockpit` style with mechanical keepout overlays) for the 54 HP Combined unit front panel — also explore the clean [`cockpit`](modules/combined-unit/prototype_sketches/cockpit/preview_clean.png), [`hybrid`](modules/combined-unit/prototype_sketches/hybrid/preview_clean.png), and [`hud`](modules/combined-unit/prototype_sketches/hud/preview_clean.png) concept variants.*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="modules/combined-unit/analysis/routed_top.png">
+        <img src="modules/combined-unit/analysis/routed_top.png" alt="Combined unit PCB top view (F.Cu)" />
+      </a>
+      <br />
+      <sub><em>Combined unit PCB — Top (<code>F.Cu</code> panel controls, 73 panel elements)</em></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="modules/combined-unit/analysis/routed_bottom.png">
+        <img src="modules/combined-unit/analysis/routed_bottom.png" alt="Combined unit PCB bottom view (B.Cu)" />
+      </a>
+
+=== LICENSE: LICENSE (repo root - none in module) ===
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+=== BOM: modules/hi-hat/kicad/hi_hat_jlcpcb_bom.csv ===
+Comment,Designator,Footprint,LCSC Part #
+B5819W,"VD2, VD3",D_SOD-123,C8598
+10R,"R27, R28",R_1206_3216Metric,C17903
+100nF,"C8, C14, C15, C17, C18",C_0603_1608Metric,C14663
+TL074H,U1,SOIC-14_3.9x8.7mm_P1.27mm,C2878713
+100k,"R10, R12, R13, R14, R15, R16, R17, R18, R19, R21, R22, R23, R24, R25, R32, R35, R43, R45, R49, R50",R_0603_1608Metric,C25803
+10nF,"C10, C10B",C_0805_2012Metric,C237168
+39k,R30,R_0603_1608Metric,C23153
+1N4148WS,"VD1, VD4, VD6, VD8, VD9, VD10, VD11, VD13",D_SOD-323,C2128
+1k,"R34, R39, R47, R48, R_LED_E",R_0603_1608Metric,C21190
+33k,"R31, R42",R_0603_1608Metric,C4216
+BAT54S,"VD5, VD7, VD_TCV",SOT-23,C19726
+BC858B,"VT3, VT5, VT7",SOT-23,C181148
+22k,R37,R_0603_1608Metric,C31850
+BAT54WS,"VD14, VD15",D_SOD-323,C12744
+120k,R38,R_0603_1608Metric,C25808
+BC848B,"VT1, VT2, VT4, VT6, VT8",SOT-23,C181142
+4.7k,"R29, R_LED_CHG",R_0603_1608Metric,C23162
+47R,R_LED_BE,R_0603_1608Metric,C23182
+470R,R_LED_BC,R_0603_1608Metric,C23179
+100nF,C_LED,C_0805_2012Metric,C49678
+1M,"R33, R_LED_DIS",R_0603_1608Metric,C22935
+220R,R_LED_C,R_0603_1608Metric,C22962
+51k,"R6, R11",R_0603_1608Metric,C23196
+CD40106BM,DD1,SOIC-14_3.9x8.7mm_P1.27mm,C38184
+100nF,"C1, C2, C3, C4, C5, C6",C_1206_3216Metric,C170182
+47k,"R5, R44, R46",R_0603_1608Metric,C25819
+56k,R7,R_0603_1608Metric,C23206
+68k,R8,R_0603_1608Metric,C23231
+82k,R9,R_0603_1608Metric,C23254
+
+=== BOM: modules/hi-hat/production/hi_hat_jlcpcb_bom.csv ===
+Comment,Designator,Footprint,LCSC Part #
+B5819W,"VD2, VD3",D_SOD-123,C8598
+10R,"R27, R28",R_1206_3216Metric,C17903
+100nF,"C8, C14, C15, C17, C18",C_0603_1608Metric,C14663
+TL074H,U1,SOIC-14_3.9x8.7mm_P1.27mm,C2878713
+100k,"R10, R12, R13, R14, R15, R16, R17, R18, R19, R21, R22, R23, R24, R25, R32, R35, R43, R45, R49, R50",R_0603_1608Metric,C25803
+10nF,"C10, C10B",C_0805_2012Metric,C237168
+39k,R30,R_0603_1608Metric,C23153
+1N4148WS,"VD1, VD4, VD6, VD8, VD9, VD10, VD11, VD13",D_SOD-323,C2128
+1k,"R34, R39, R47, R48, R_LED_E",R_0603_1608Metric,C21190
+33k,"R31, R42",R_0603_1608Metric,C4216
+BAT54S,"VD5, VD7, VD_TCV",SOT-23,C19726
+BC858B,"VT3, VT5, VT7",SOT-23,C181148
+22k,R37,R_0603_1608Metric,C31850
+BAT54WS,"VD14, VD15",D_SOD-323,C12744
+120k,R38,R_0603_1608Metric,C25808
+BC848B,"VT1, VT2, VT4, VT6, VT8",SOT-23,C181142
+4.7k,"R29, R_LED_CHG",R_0603_1608Metric,C23162
+47R,R_LED_BE,R_0603_1608Metric,C23182
+470R,R_LED_BC,R_0603_1608Metric,C23179
+100nF,C_LED,C_0805_2012Metric,C49678
+1M,"R33, R_LED_DIS",R_0603_1608Metric,C22935
+220R,R_LED_C,R_0603_1608Metric,C22962
+51k,"R6, R11",R_0603_1608Metric,C23196
+CD40106BM,DD1,SOIC-14_3.9x8.7mm_P1.27mm,C38184
+100nF,"C1, C2, C3, C4, C5, C6",C_1206_3216Metric,C170182
+47k,"R5, R44, R46",R_0603_1608Metric,C25819
+56k,R7,R_0603_1608Metric,C23206
+68k,R8,R_0603_1608Metric,C23231
+82k,R9,R_0603_1608Metric,C23254
+
+=== BOM: modules/hi-hat/production/tayda_tht_bom.md ===
+# Hi-Hat — Tayda THT Hardware BOM
+
+- **Sources**: [`modules/hi-hat/kicad/hi_hat.net`](../kicad/hi_hat.net), [`docs/specs/hi-hat.md`](../../../docs/specs/hi-hat.md), [`shared/circuits/parts.py`](../../../shared/circuits/parts.py)
+- **Live Verification Date**: `2026-12-01` (`A-6764`; prior panel hardware `2026-11-30`, `taydaelectronics.com`, MOQ = 1 on all SKUs; re-check live stock and pricing before placing an order)
+- **Scope**: 15 active manual THT components per board (9 core SKUs + 2 required mating hardware items: 5× jack nuts + 1× `A-4819` red tact cap), excluding the 10× DNP `RH-5001` test points (`TP1`–`TP7`, `TP_P12`, `TP_N12`, `TP_GND`).
+
+## Core THT Hardware (Per Board)
+
+| Refs | Qty/Board | Part / Function | MPN | Tayda SKU | Stock | Unit (USD) | Ext. (USD) | Notes |
+| --- | :---: | --- | --- | --- | --- | ---: | ---: | --- |
+| `C12`, `C13` | 2 | `47µF` 35V 105°C radial electrolytic cap (`5 × 11 mm`, `2.0 mm` pitch) | `EWH1VM470D11OT` | [A-6764](https://www.taydaelectronics.com/47uf-35v-105c-aluminum-radial-electrolytic-capacitor-aishi.html) | In Stock (398,878; `2026-12-01`) | $0.06 | $0.12 | AISHI `WH Series`; `0.5 mm` leads fit `CP_Radial_D5.0mm_P2.00mm` (`0.8 mm` PTH drills) on `B.Cu` |
+| `C16` | 1 | `1µF` 63V 5% WIMA MKS2 film cap (`5.0 mm` pitch) | `MKS2C041001F00JSSD` | [A-933](https://www.taydaelectronics.com/wima-mks2-1uf-63v-5-polyester-film-box-type-capacitor.html) | In Stock (2,707) | $0.69 | $0.69 | `7.2 × 5.0 × 10.0 mm`; fits `7.2 × 5.5 mm` footprint on `B.Cu` (in-stock 63V 5% `7.2 × 5.0 × 10.0 mm` alts: `A-8409` $0.25, `A-4755` $0.30) |
+| `D_TRIG` | 1 | `3 mm` Red Diffused LED (`TRIG`) | — | [A-261](https://www.taydaelectronics.com/led-3mm-red.html) | In Stock (3,988,415) | $0.02 | $0.02 | Red Diffuse `3 mm` (`2.0–2.2V` Vf @ `20 mA`, `4,000–6,000 mcd`); bezel-free PCB mount |
+| `J_PWR` | 1 | `2×5` (`10-pin`) `2.54 mm` shrouded IDC box header | `BHD10PHZT` | [A-2939](https://www.taydaelectronics.com/10-pin-box-header-connector-2-54mm.html) | In Stock (97,639) | $0.14 | $0.14 | ULO Group; keyed/shrouded (`20.30 × 9.1 × 9.0 mm` shroud), `B.Cu` Eurorack power entry |
+| `R1` | 1 | `TUNE` — Alpha 9 mm vertical pot `B100k` | `RD901F-40-15R1-B100K-00D` | [A-1848](https://www.taydaelectronics.com/100k-ohm-linear-taper-potentiometer-round-shaft-pcb-9mm.html) | In Stock (3,166) | $1.29 | $1.29 | `6.35 mm` smooth round shaft (`15 mm`), non-detent (`00D`), `M7×0.75`; nut & washer included |
+| `R2`, `R3` | 2 | `TUNE CV`, `TONE` — Alpha 9 mm vertical pot `B10k` | `RD901F-40-15R1-B10K` | [A-1847](https://www.taydaelectronics.com/10k-ohm-linear-taper-potentiometer-round-shaft-pcb-9mm.html) | In Stock (3,960) | $1.29 | $2.58 | `6.35 mm` smooth round shaft (`15 mm`), non-detent, `M7×0.75`; nut & washer included (`R2` erratum fixed to `B10k`) |
+| `R4` | 1 | `DECAY` — Alpha 9 mm vertical pot `B250k` | `RD901F-40-15R1-B250K` | [A-1843](https://www.taydaelectronics.com/250k-ohm-linear-taper-potentiometer-round-shaft-pcb-9mm.html) | In Stock (975) | $1.29 | $1.29 | `6.35 mm` smooth round shaft (`15 mm`), non-detent, `M7×0.75`; nut & washer included |
+| `SW1` | 1 | `TRIG` — `12×12×7.3 mm` tact switch | `TS-1112F` | [A-4812](https://www.taydaelectronics.com/tact-switch-12-12mm-7-3mm-through-hole-spst-no-4-pins.html) | In Stock (398,888) | $0.09 | $0.09 | `12×12 mm` body, `7.3 mm` height (`4.3 mm` body + `3.0 mm` stem), `3.8 × 3.8 mm` square stem; requires snap-on cap below |
+| `XS1`–`XS5` | 5 | `3.5 mm` mono switched jack (`WQP-PJ398SM`) | `WQP-WQP518MA` | [A-7896](https://www.taydaelectronics.com/wqp-wqp518ma-3-5mm-mono-phone-jack-without-nut.html) | In Stock (13,229) | $0.39 | $1.95 | `9.0 × 10.5 × 9.0 mm`, `Ø6 mm` bushing; **sold without nut** — order 5× nuts below |
+
+## Required Mating Hardware (Choose One Jack Nut Style; Red Tact Cap Locked)
+
+| For | Qty/Board | Part | MPN | Tayda SKU | Stock (2026-11-30) | Unit (USD) | Ext. (USD) | Notes |
+| --- | :---: | --- | --- | --- | --- | ---: | ---: | --- |
+| `XS1`–`XS5` | 5 | Hex nut for `3.5 mm` jack | `W-QP-NUT-H` | [A-7899](https://www.taydaelectronics.com/hex-nut-for-3-5mm-phone-jack.html) | In Stock (3,499) | $0.04 | $0.20 | Standard hex nut (primary; choose hex **or** knurled) |
+| `XS1`–`XS5` | *(alt 5)* | Knurled nut for `3.5 mm` jack | `W-QP-NUT-K` | [A-7900](https://www.taydaelectronics.com/knurled-nut-for-3-5mm-phone-jack.html) | In Stock (6,990) | $0.04 | $0.20 | Alternative knurled nut |
+| `SW1` | 1 | Round tact cap — **Red** | — | [A-4819](https://www.taydaelectronics.com/round-tactile-push-button-cap-red-color.html) | In Stock (3,999,998) | $0.08 | $0.08 | `Ø11.5 mm` upper OD / `Ø12.8 mm` retention flange OD / `7.6 mm` height (datasheet `A-4814.pdf`; standardized) |
+
+## Cost Summary
+

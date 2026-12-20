@@ -51,3 +51,4 @@ p711	pichenettes/eurorack	tides2/hardware_design	tides2/hardware_design/Tides2.x
 p712	pichenettes/eurorack	veils/hardware_design	veils/hardware_design/Veils.xlsx	xlsx BOM	named after the module, not 'BOM' (d 2026-09-28 07:20): Index/Qty/Description/Specs/Value/Package/Mouser/References
 p870	pichenettes/eurorack	warps/hardware_design	warps/hardware_design/Warps.xlsx	xlsx BOM	named after the module, not 'BOM' (d 2026-09-28 07:20): Index/Qty/Description/Specs/Value/Package/Mouser/References
 p871	pichenettes/eurorack	yarns/hardware_design	yarns/hardware_design/Yarns.xlsx	xlsx BOM	named after the module, not 'BOM' (d 2026-09-28 07:20): Index/Qty/Description/Specs/Value/Package/Mouser/References
+p1147	kstammits/Mutable	Beads	Beads/beads_v51.csv	csv BOM	named after the board, not BOM: Reference/Qty/Value/Footprint (2026-12-19)

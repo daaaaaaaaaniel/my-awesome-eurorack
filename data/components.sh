@@ -29,7 +29,7 @@
 # tally always describes the commit the row records (v14). A fetch that fails is reported
 # as "fetch failed", never as an absence of files.
 # Output TSV: repo, module_scope, verdict, basis, confidence, detector_version
-DETECTOR_VERSION=27
+DETECTOR_VERSION=28
 # basename per line; xargs -d is GNU-only and fails silently on macOS (2026-10-23)
 bn(){ while IFS= read -r l; do [ -n "$l" ] && printf '%s\n' "${l##*/}"; done; }
 # PANEL_COUNT=1 (prepared 2026-09-28 for d's go, website note 0045): append " panel=N" to the
@@ -64,14 +64,15 @@ SMD_PKG='_SMD|Package_SO|SOIC|SOT-23|SOT23|SOT-?223|SOT-?89|TSSOP|QFN|QFP|LQFP|T
 # BOM text: chip sizes must stand alone ("0603", "R0603", "C_0805") - an LCSC code such
 # as C120641 or a value like 1206 ohms must not read as a package
 SMD_BOM='_SMD|(US|EU)_?[RCL]?(0201|0402|0603|0805|1206|1210|2012|3216)|SO-?0?(8|14|16|20|28)([^0-9]|$)|SSOP|(^|[^A-Za-z])SOP|CASE-?[A-E][_ -]?[0-9]|PANASONIC_[B-G]([^A-Za-z0-9]|$)|(^|[^0-9])(1608|2012|3216|3528|6032|7343)([^0-9]|$)|SOD-?(123|323|523|80|882|128)|MINIMELF|MELF|DO-?214|(^|[^A-Za-z])SM[ABC]([^A-Za-z]|$)|SOT-?(143|323|353|363|457|563|666)|SC-?70|SC-?88|DFN|WSON|D2?PAK|TO-?252|TO-?263|PowerPAK|(^|[^0-9A-Za-z])[RCL]?_?(1210|1812|2010|2512)([^0-9]|$)|L_pol_[0-9]{4}|Package_SO|SOIC|SO-?(8|14|16)([^0-9]|$)|SOT-?23|SOT-?223|SOT-?89|TSSOP|QFN|QFP|LQFP|TQFP|TQFN|TSOP|VSOP|VSSOP|MSOP|SMD|SMT|(^|[^0-9A-Za-z])[RCL]?_?(0201|0402|0603|0805|1206)([^0-9]|$)'
-THT_PKG='_THT|DIP-|DIP_|TO-92|TO-220|DO-41|DO-35|Radial|Axial|7MM_RESISTOR|CAP-D'
+THT_PKG='_THT|(^|[^m])DIP[-_]|TO-92|TO-220|DO-41|DO-35|Radial|Axial|7MM_RESISTOR|CAP-D'
 # THT ICs: DIP / SIP packages only. Any one beside SMD parts makes the build "both". Counted
 # from ALL footprints, so a socketed DIP (dropped by PANEL's "Socket") still counts.
 THT_IC='DIP-|DIP_|SIP-|SIP_'
 # TO-92 / TO-220 (and TO-3): shown as tht_to, excluded from passives and ICs alike.
 THT_TO='TO-92|TO-220|TO-3([^0-9]|$)'
 # BOM text spells these many ways: DIP8, DIP-8, DIP 8, PDIP8, DIL8, TO92, TO-220
-THT_IC_BOM='P?DIP[ _-]?[0-9]|DIL[ _-]?[0-9]|SIP[ _-]?[0-9]'
+# v28: SMDIP-4 / SMDIP-6 (gull-wing optocouplers) are SMD parts, not DIP chips; (^|[^m]) because mawk has no lookbehind
+THT_IC_BOM='(^|[^m])P?DIP[ _-]?[0-9]|DIL[ _-]?[0-9]|SIP[ _-]?[0-9]'
 THT_TO_BOM='TO-?92|TO-?220|TO-?3([^0-9]|$)'
 THT_BOM="$THT_PKG"'|'"$THT_IC_BOM"'|'"$THT_TO_BOM"'|C_Disc|Disc_D[0-9]|through[- ]?hole|(^|[^a-z])THT([^a-z]|$)'
 # v19 guard: lines that are not board parts whose package could flip the call (panel-side or

@@ -4,3 +4,11 @@ p410	Distortion/bom/DistortionV2BOM\.html$	newest revision by file name (V2 > V1
 p882	WespV2BOM\.html$	newest revision by file name (WespV2 > WespBOMV1); the two iBOMs were pooled (2026-09-26)
 p1141	(^|/)encore Control Board\.brd$|(^|/)encore Main Board v2\.brd$	current boards only, PCBs/Faulty_v1 left out (d 2026-10-22, Encore stand-in); pinned 2026-10-23 so re-runs keep it
 p930	Mod Matrix Mixer 2x4x2\.brd$	the row's own board; VactrolMixer.brd (SMD, 67 parts) in the same folder is a separate question (needs-ruling). Filter moved here from comp_basis at v27
+p1147	beads_v51\.kicad_pcb$	two boards in the folder (beads_v51, beads_v51o); beads_v51 is the one the schematic is named after (2026-12-19)
+p1151	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was built; the other file is the unrouted placement (README, 2026-12-19)
+p1152	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was ordered; the other file is the unrouted placement (README, 2026-12-19)
+p1193	output_[ab]\.kicad_pcb$	output_a + output_b are the two stacked boards that get built; output.kicad_pcb is the undivided design they were cut from (2026-12-19)
+p1153	docs/lpg_bom\.csv$	the Dual Pingable LPG's own BOM; docs/mod2_bom.csv in the same folder is another board (2026-12-19)
+p1175	hardware/circuit/MiniDiv/MiniDiv\.kicad_pcb$	the current board; hardware/old_versions/ holds v0.2 under the same file name (2026-12-19)
+p1237	hardware/s4/32bit(-mcu)?\.kicad_pcb$	S4 = carrier + MCU board, the version the README describes; s3 and es1 are separate one-board designs (2026-12-19)
+p1252	hardware/v2/midi\.kicad_pcb$	current version; v1 has the same file name (README, 2026-12-19)

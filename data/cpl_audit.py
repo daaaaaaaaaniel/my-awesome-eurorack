@@ -15,6 +15,11 @@ sys.path.insert(0, HERE); import cpl_check as C
 inv = {l.split("\t")[1]: l.rstrip("\r\n").split("\t") for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8").read().splitlines()[1:]}
 rows = [m for m in csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t")
         if m["comp_basis"].startswith("kicad footprints")]
+def prev(name):   # what the last run wrote: kept for a row whose files can no longer be fetched (repo gone: p186, p235)
+    f = os.path.join(HERE, name)
+    return list(csv.reader(open(f, encoding="utf-8", newline=""), delimiter="\t"))[1:] if os.path.exists(f) else []
+OLD_AUDIT, OLD_SHIPPED, KEPT = prev("cpl-audit.tsv"), prev("cpl-shipped.tsv"), []
+PINS = {l.split("\t")[0]: l.split("\t")[1] for l in open(os.path.join(HERE, "comp_pins.tsv"), encoding="utf-8").read().splitlines()[1:] if l.strip()}
 at = lambda p, x: p == x or p.endswith("/" + x)
 jobs = []   # (id, repo, sha, path)
 unres = []
@@ -27,6 +32,8 @@ for m in rows:
     sha = inv[m["repo"]][5] or inv[m["repo"]][6]
     for x in dict.fromkeys(names):
         hit = [p for p in scope if at(p, x)] or [p for p in tree if at(p, x)]
+        if len(hit) > 1 and m["id"] in PINS:   # two versions with one file name (p1252 hardware/v1, v2): the pinned one counts
+            hit = [p for p in hit if re.search(PINS[m["id"]], p, re.I)] or hit
         # the same file name counted more than once (Moduleur PSU: files=2: psu.kicad_pcb, psu.kicad_pcb)
         # = that many boards of that name: take them all when the numbers agree
         if len(hit) != 1 and len(hit) != names.count(x): unres.append((m["id"], x, len(hit))); continue
@@ -39,7 +46,7 @@ def run(j):
     if C.PANEL_FILE.search(path): return j, "grade=skipped-panel", []
     if re.search(r"stencil", path.rsplit("/", 1)[-1], re.I): return j, "grade=skipped-stencil", []   # a copy for ordering a solder stencil (Addatone)
     u = f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"
-    r = subprocess.run(["curl", "-sS", "--fail", "-m", "120", u], capture_output=True)   # in memory: no disk cache
+    r = subprocess.run(["curl", "-sS", "--retry", "4", "--retry-connrefused", "--fail", "-m", "120", u], capture_output=True)   # in memory: no disk cache
     if r.returncode: return j, "grade=fetch-failed", []
     refs = {}
     s, iss = C.grade(r.stdout.decode("utf-8", "replace"), refs)
@@ -55,6 +62,9 @@ with cf.ThreadPoolExecutor(16) as ex:
                     kv.get("smd_with_lcsc", ""), kv.get("back_side", ""), kv.get("kicad_version", ""),
                     "; ".join(f"{k}={v}" for k, v in kv.items() if k.startswith("issue[")),
                     ", ".join(f"{l} x{n}" for l, n in libs.most_common(4))])
+for rid in sorted({o[0] for o in out if o[3] == "fetch-failed"}):
+    was = [o for o in OLD_AUDIT if o[0] == rid and o[3] != "fetch-failed"]
+    if was: out = [o for o in out if o[0] != rid] + was; KEPT.append(rid)
 H = ["id", "repo", "board", "grade", "smd", "smd_with_pn", "smd_with_lcsc", "back_side_smd", "kicad_version", "issues", "issue_footprints"]
 with open(os.path.join(HERE, "cpl-audit.tsv"), "w", encoding="utf-8", newline="") as fh:
     w = csv.writer(fh, delimiter="\t", lineterminator="\n"); w.writerow(H); w.writerows(sorted(out, key=lambda x: (int(re.sub(r"\D", "", x[0]) or 0), x[2])))
@@ -75,11 +85,12 @@ for u in unres[:5]: print("  unresolved:", *u)
 
 # --- shipped placement files (d 05:17) ---------------------------------------------------------
 import cpl_shipped as S
-allrows = list(csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t"))
+allrows = [m for m in csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t")
+           if not m["sha"].startswith("sha256:")]   # web-sourced rows (p1146) have no repo tree to read
 NROWS = Counter(m["repo"] for m in allrows)
 SHARED = Counter((m["repo"], m["module_dir"] or ".") for m in allrows)
 def fetch(repo, sha, path):
-    r = subprocess.run(["curl", "-sS", "--fail", "-m", "90", f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"], capture_output=True)
+    r = subprocess.run(["curl", "-sS", "--retry", "4", "--retry-connrefused", "--fail", "-m", "90", f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"], capture_output=True)
     return None if r.returncode else r.stdout
 def shipped(m):
     tree = open(os.path.join(HERE, "trees", m["repo"].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
@@ -169,6 +180,9 @@ def shipped(m):
             "; ".join(bf), nl if bom else "", npn if bom else "", stale, g, pnsrc(nl, len(smdrefs)) if g == "parts-identified" else ""]
 with cf.ThreadPoolExecutor(12) as ex:
     sh = [x for x in ex.map(shipped, allrows) if x]
+for x in [x for x in sh if x[9] == "shipped-unreadable"]:
+    was = [o for o in OLD_SHIPPED if o[0] == x[0] and o[9] != "shipped-unreadable"]
+    if was: sh[sh.index(x)] = was[0][:8] + [int(was[0][8]) if was[0][8].isdigit() else was[0][8]] + was[0][9:]; KEPT.append(x[0])
 SH = ["id", "repo", "placement_files", "placed_refs", "sides", "bom_files", "smd_with_lcsc", "smd_with_pn", "refs_not_on_board", "grade", "part_numbers"]
 with open(os.path.join(HERE, "cpl-shipped.tsv"), "w", encoding="utf-8", newline="") as fh:
     w = csv.writer(fh, delimiter="\t", lineterminator="\n"); w.writerow(SH); w.writerows(sorted(sh, key=lambda x: int(re.sub(r"\D", "", x[0]) or 0)))
@@ -196,3 +210,4 @@ print("shipped placement files: rows", len(sh), dict(Counter(x[9] for x in sh).m
 print("stale (refs not on the board):", sum(1 for x in sh if isinstance(x[8], int) and x[8] > 0), "of", sum(1 for x in sh if isinstance(x[8], int)), "checkable")
 print("final rows:", dict(fin.most_common()))
 print("parts-identified by part-number source:", dict(Counter((l.split("\t")[5]) for l in open(os.path.join(HERE, "cpl-rows.tsv"), encoding="utf-8").read().splitlines()[1:] if l.split("\t")[3] == "parts-identified").most_common()))
+if KEPT: print("files no longer fetchable, the last run's result kept:", ", ".join(sorted(set(KEPT))))

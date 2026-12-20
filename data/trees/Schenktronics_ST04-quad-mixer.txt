@@ -1,0 +1,44 @@
+.github/pdf-config.json
+.github/workflows/pdf.yml
+.github/workflows/release-docs.yml
+.gitignore
+LICENSE
+README.md
+docs/BOM.csv
+docs/BOM.md
+docs/assembly-guide.md
+docs/images/assembly-2-header.svg
+docs/images/assembly-3-parts.svg
+docs/images/assembly-4-faceplate.svg
+docs/images/assembly-5-solder.svg
+docs/images/logo-dark.png
+docs/images/logo-light.png
+docs/images/outline-bare-parts.svg
+docs/images/outline-front.svg
+docs/images/outline-iso-bottom-left.svg
+docs/images/outline-iso-bottom-right.svg
+docs/images/outline-iso-top-left.svg
+docs/images/outline-iso-top-right.svg
+docs/images/outline-side.svg
+docs/images/panel-plain.svg
+docs/images/panel.svg
+docs/images/patch-1-blend.svg
+docs/images/patch-2-inverted.svg
+docs/images/patch-3-cv-sum.svg
+docs/manual.md
+docs/pdf/ST-04_Quad_Mixer_Assembly_Guide.pdf
+docs/pdf/ST-04_Quad_Mixer_User_Manual.pdf
+hardware/ST-04_Quad Mixer.step
+hardware/jig/ST-04_Solder_Jig.stl
+hardware/mixer/4ch Mixer.kicad_pcb
+hardware/mixer/4ch Mixer.kicad_pro
+hardware/mixer/4ch Mixer.kicad_sch
+hardware/mixer/4ch Mixer.step
+hardware/mixer/fp-lib-table
+hardware/mixer/lib/4ch-Mixer-rescue.kicad_sym
+hardware/mixer/lib/_NTSCustom.kicad_sym
+hardware/mixer/sym-lib-table
+hardware/panel/4ch Mixer Faceplate.kicad_pcb
+hardware/panel/4ch Mixer Faceplate.kicad_pro
+hardware/panel/4ch Mixer Faceplate.step
+hardware/panel/lib/_NTSFootprints.pretty/SchentronicsLogo.kicad_mod

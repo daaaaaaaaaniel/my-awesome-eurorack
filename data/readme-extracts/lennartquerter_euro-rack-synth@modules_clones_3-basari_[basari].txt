@@ -1,0 +1,120 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/clones/3-basari [basari]
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/clones/3-basari [basari]/README.md ===
+6:Analog kickdrum based on the Basari module by Sandelinos. All credit for the circuit goes to him, see the
+7:[original module](https://sandelinos.me/diy/Basari/) for the schematic, demo and how it works. The original KiCad
+10:My version is a PCB layout of the same circuit (SMD, 0805), with two additions:
+22:| HP     | 10                          |
+23:| Panel  | PCB panel (Gerber)          |
+58:- [Interactive BOM](./ibom.html)
+63:- Size: 50.8 x 128.5 mm (10 HP)
+--- brand/creator signals ---
+--- README head ---
+# Basari [Clone]
+(Analog kick drum)
+
+!! The current version has not been built or tested
+
+Analog kickdrum based on the Basari module by Sandelinos. All credit for the circuit goes to him, see the
+[original module](https://sandelinos.me/diy/Basari/) for the schematic, demo and how it works. The original KiCad
+files are on [Codeberg](https://codeberg.org/Sandelinos/Basari).
+
+My version is a PCB layout of the same circuit (SMD, 0805), with two additions:
+
+- LED when the kick output is active
+- Accent input to retrigger the kick
+
+## Current Version: 1
+
+| Field  | status                      |
+|--------|-----------------------------|
+| Tested | No                          |
+| Built  | No                          |
+| PCBs   | Ordered (run_4, 2026-10-10) |
+| HP     | 10                          |
+| Panel  | PCB panel (Gerber)          |
+
+## Inputs
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/clones/3-basari [basari]/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/clones/3-basari [basari]/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0805,1,1nF,
+"C10, C14",CP_Radial_D6.3mm_P2.50mm,2,47uF,
+"C11, C12, C13, C15, C16, C17, C18, C19",0805,8,100nF,
+C2,0805,1,470nF,
+"C3, C4",CP_Radial_D5.0mm_P2.50mm,2,2.2uF,
+C5,0805,1,47nF,
+C6,0805,1,33nF,
+C7,0805,1,2.2nF,
+C8,0805,1,10nF,
+C9,0805,1,22nF,
+"D1, D2, D3, D4, D9",D_SOD-323_HandSoldering,5,1N4148WS,
+D10,LED_D3.0mm,1,LED,
+"D5, D6",D_SOD-323_HandSoldering,2,1N5819WS,
+"D7, D8",D_SOD-323_HandSoldering,2,1N4148,
+H1,IDC-Header_2x05_P2.54mm_Vertical,1,Conn_02x05_PWR_Eurorack,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,PITCH_INPUT,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,TRIGGER_IN,
+J3,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,OUTPUT,
+J5,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,ACCENT_IN,
+"Q1, Q4, Q7, Q8",SOT-23_Handsoldering,4,MMBT3904,
+"Q2, Q3, Q5",SOT-23_Handsoldering,3,MMBT3906,
+R1,0805,1,330K,
+"R10, R29, R9",0805,3,1M,
+"R11, R19, R23",0805,3,1K5,
+"R12, R15, R17, R21, R22, R24, R26, R5, R6",0805,9,10K,
+R13,0805,1,2K2,
+R14,0805,1,33K,
+R16,0805,1,4K7,
+R18,0805,1,6K8,
+
+=== BOM: modules/clones/3-basari [basari]/kiCad/panel/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"_4, _3, _2",,3,,
+,ec881b4f-345e-4d02-bfde-668b7d723b5b,1,,
+"J1, J2, J3",jack-input,3,Conn_01x01_Socket,
+J4,jack-output,1,Conn_01x01_Socket,

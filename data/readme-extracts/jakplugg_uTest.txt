@@ -1,0 +1,17 @@
+### repo: jakplugg/uTest   branch: master   module: .
+### sha: 95b8bbc (files fetched at this commit)
+
+=== README: README.md ===
+2:Eurorack version of the Mutable Instruments module tester. 
+4:This eurorack module has the funcionality of the mutable instruments module tester, but with out the power supply for your module under test. 
+--- brand/creator signals ---
+--- README head ---
+# uTest
+Eurorack version of the Mutable Instruments module tester. 
+
+This eurorack module has the funcionality of the mutable instruments module tester, but with out the power supply for your module under test. 
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: BOM.txt ===
+https://docs.google.com/spreadsheets/d/1q5AZuBPuhh7CPwR9aVRYouaI9bjoYAC4TytXJIomcE8/edit?usp=sharing

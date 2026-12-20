@@ -76,6 +76,13 @@ for n, l in enumerate(L[1:], 1):
                         + ", ".join(f"{x} ({len(v)})" for x, v in hits.items() if len(v) != 1))
             continue
         extra = "|".join(v[0] for v in hits.values())
+    if f[ix["id"]] in PINS:
+        # a pin naming a board outside the row's folder (p1175 MiniDiv: hardware/circuit/ is a module folder of its own,
+        # and an old version has the same file name): pass the tree's matches, only when the folder itself has none
+        scope = subprocess.run(["bash", "data/modulefiles.sh", f[ix["repo"]], md], capture_output=True, text=True).stdout.splitlines()[1:]
+        if not any(re.search(filt, x, re.I) for x in scope):
+            tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
+            extra = "|".join(x for x in tree if re.search(filt, x, re.I))
     jobs.append((n, f[ix["repo"]], md, filt, b, extra))
 # --part=i/n: only every n-th job starting at i (a sandboxed shell call has a time limit;
 # run the parts one after another, each with --apply)

@@ -1,0 +1,19 @@
+BITMAP_Schematics.pdf
+BOM/BitMap_BOM.pdf
+BOM/BitMap_BOM.xlsx
+BOM/README
+GERBER/BITMAP_BACK_PCB.zip
+GERBER/BITMAP_FRONT_PCB.zip
+GERBER/BITMAP_PANEL.zip
+GERBER/README
+Pictures/963E008B-FA3E-4BF9-BDF7-06B0E4106F40.jpeg
+Pictures/B39D2387-7268-4ADA-9052-7F4AAE6AAACA.jpeg
+Pictures/Back View.jpeg
+Pictures/Diagonal View.jpeg
+Pictures/Front Aluminium.jpeg
+Pictures/Front Black Gold PCB.jpeg
+Pictures/Leibniz Connectors.jpeg
+Pictures/Panels.jpeg
+Pictures/README
+Pictures/Side View.jpeg
+README.md

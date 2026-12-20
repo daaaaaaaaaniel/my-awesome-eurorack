@@ -42,7 +42,7 @@ WEB_LINKS = {}
 for _r in _tsv("web-links.tsv"): WEB_LINKS.setdefault(_r["page"], set()).add(_r["link"])
 def is_web(m): return m["sha"].startswith("sha256:")
 
-DETECTOR_VERSION = "27"
+DETECTOR_VERSION = "28"
 # Per-row stamps (d 2026-10-23): detector_version is the version a row was last actually run at, so an
 # upgrade rewrites only the rows it re-ran. Each version names the detector paths it changed, as a regex on
 # the start of comp_basis; a row is stale only when a version newer than its stamp changed its row's path.
@@ -57,6 +57,10 @@ CHANGED_PATHS = {
                                           # EasyEDA / Eagle / iBOM, KiCad pads read, a KiCad board of panel parts now
                                           # decides when nothing else does (so BOM / gerber rows can move), faceplate
                                           # PCBs and KiCad autosave copies not counted
+    "28": r"(kicad footprints|BOM[ (]|easyeda|eagle|ibom)",
+                                          # SMDIP-4 / SMDIP-6 optocouplers are SMD where only the name is known; a
+                                          # project library called usb / midi / power no longer makes its parts panel
+                                          # hardware; plug-in sound cards are dev boards
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""
@@ -287,3 +291,10 @@ for i,m in enumerate(mods, start=n_frozen+1):
         cell(((m.get("panel") or "") + " — " + (m.get("panel_basis") or "")) if m.get("panel") else "—")))
 open("enrichment-audit.md","w").write("\n".join(lines)+"\n")
 print(f"header + legend from {ARCHIVE}; generated: {len(mods)} (of which replace handwritten rows: {len(_hw)})")
+# The website reads each KiCad row's SMT-assembly grade from cpl-rows.tsv; a row the audit has not seen yet shows as 'not
+# checked' there (p1109-p1259 did, found 2026-12-20). A reminder, not an error: the audit needs the network.
+_cpl = os.path.join(REPO, "data", "cpl-audit.tsv")
+if os.path.exists(_cpl):
+    _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
+    _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
+    if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")

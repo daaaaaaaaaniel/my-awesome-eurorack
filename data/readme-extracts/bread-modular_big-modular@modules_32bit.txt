@@ -1,0 +1,108 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/32bit
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/32bit/README.md ===
+61:| `docs/32bit-schematic.pdf`, `docs/32bit-mcu-schematic.pdf`, `docs/fit/` | Schematic PDFs; native ERC / DRC JSON; assembly renders |
+62:| `jlcpcb/s4/`, `jlcpcb/s3/`, `jlcpcb/es1/` | JLCPCB Gerbers, BOM, CPL, upload map and sourcing notes per version ([`jlcpcb/README.md`](jlcpcb/README.md)) |
+73:python3 -B tools/check_edges.py     # S4: courtyards to the edge, SMD to pot / jack pads
+--- brand/creator signals ---
+--- README head ---
+# 32bit — ESP32-S3 + CS4272 stereo audio processor (6HP)
+
+S4 (2026-11-23): two boards. The **carrier** is the modules/usb-audio S5 analog board (CS4272 codec with
+its own 24.576 MHz clock, NE5532 input / output stages, AMS1117 +5VA, DC-coupled ±5 V, 2 in / 2 out) with
+two control pots, a MODE button and an LED in place of the volume pots. The **MCU board** (ESP32-S3R8,
+8 MB PSRAM inside, W25Q128JVSIQ 16 MB flash, 40 MHz crystal) is soldered on two 1x10 strips over the
+carrier's front side and carries the USB-C, which comes out through the front panel. Two M3x10 standoffs
+above the MCU board take the plug forces. It runs the `master` end-of-chain processor in front of PA
+systems; the reason for the codec change is in `docs/research.md` section 9.
+
+**Three versions, each in its own folder** (`hardware/<v>/`, `panels/<v>/`, `jlcpcb/<v>/`; user, 2026-12-07):
+
+| Version | Board | Firmware | State |
+|---|---|---|---|
+| `s4` | CS4272 carrier + ESP32-S3 MCU board (this page) | `./flash.sh s4 master` | Built, bench-tested with `master` |
+| `s3` | The original one-board ES8388 design (MIDI in, 2 audio + 2 CV in, back USB-C) | `./flash.sh s3 master` (also polysynth, fxrack) | Built (the bare ESP32-S3 chip version, not the WROOM S2); runs master 0.6.0, "way way better" by ear than 0.4.2 (user, 2026-12-07) |
+| `es1` | S3 with its own codec supply and codec clock | `./flash.sh es1 ...` | Exported, not built |
+
+**Noise: the original S3 handles it best (user, 2026-12-07)**, although it is the simplest of the three
+(one board, ES8388 on the shared +3V3, MCLK from the ESP32-S3). The CS4272 of S4 did not fix the noise: most
+of it comes from `master` (chain gain, busy-CPU block-rate tones), and the software fixes in master 0.6.0
+(idle `spin`, the parallel-bus expander) cure most of it on S3. By ear on the user's S3 board; the bench
+figures in `firmware/README.md` are from S4.
+
+**ES1 variant (2026-11-23, `hardware/es1/`, `docs/research.md` section 10):** the S3 board (ES8388, MIDI in,
+
+=== LICENSE: modules/32bit/hardware/es1/32BIT.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/32bit/jlcpcb/es1/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C19, C45, C46",C_0805_2012Metric,C15850,5,Samsung,CL21A106KAYNNNE
+22u,"C3, C4",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+100n,"C5, C8, C14, C15, C17, C34, C35, C36, C37, C39, C41, C51",C_0402_1005Metric,C1525,12,Samsung,CL05B104KO5NNNC
+10u,C6,C_0603_1608Metric,C19702,1,Samsung,CL10A106KP8NNNC
+1u,"C7, C12, C16, C43, C44, C49, C50",C_0402_1005Metric,C52923,7,Samsung,CL05A105KA5NQNC
+12p,"C9, C10",C_0402_1005Metric,C1547,2,FH (Guangdong Fenghua),0402CG120J500NT
+10n,"C13, C24",C_0402_1005Metric,C15195,2,Samsung,CL05B103KB5NNNC
+1n,"C25, C26",C_0603_1608Metric,C1588,2,Samsung,CL10B102KB8NNNC
+100n,"C27, C28, C29, C47, C48",C_0603_1608Metric,C14663,5,YAGEO,CC0603KRX7R9BB104
+100u,C30,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+10u,"C31, C32, C33, C38, C40, C42",C_0402_1005Metric,C15525,6,Samsung,CL05A106MQ5NUNC
+B5819W,"D2, D3",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D4,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,"D5, D6",SOT-323_SC-70,C78260,2,onsemi,BAT54SWT1G
+GZ2012D121TF,FB1,C_0805_2012Metric,C5671,1,Sunlord,GZ2012D121TF
+USB-C,J7,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,1,Korean Hroparts Elec,TYPE-C-31-M-12
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+10k,R1,R_0603_1608Metric,C25804,1,UNI-ROYAL,0603WAF1002T5E
+22k,"R2, R41, R45, R53, R58",R_0603_1608Metric,C31850,5,UNI-ROYAL,0603WAF2202T5E
+100k,"R3, R13, R16, R40, R44, R51, R56",R_0603_1608Metric,C25803,7,UNI-ROYAL,0603WAF1003T5E
+10k,"R4, R8",R_0402_1005Metric,C25744,2,UNI-ROYAL,0402WGF1002TCE
+10,R5,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+0,R6,R_0402_1005Metric,C17168,1,UNI-ROYAL,0402WGF0000TCE
+0,R7,R_0603_1608Metric,C21189,1,UNI-ROYAL,0603WAF0000T5E
+5.1k,"R11, R12",R_0402_1005Metric,C25905,2,UNI-ROYAL,0402WGF5101TCE
+56k,"R14, R17, R52, R57",R_0603_1608Metric,C23206,4,UNI-ROYAL,0603WAF5602T5E
+120k,"R15, R18",R_0603_1608Metric,C25808,2,UNI-ROYAL,0603WAF1203T5E
+1k,"R20, R42, R46, R50, R55",R_0603_1608Metric,C21190,5,UNI-ROYAL,0603WAF1001T5E
+4.7k,"R21, R22",R_0402_1005Metric,C25900,2,UNI-ROYAL,0402WGF4701TCE
+
+=== BOM: modules/32bit/jlcpcb/es1/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C19, C45, C46",C_0805_2012Metric,C15850,5,Samsung,CL21A106KAYNNNE
+22u,"C3, C4",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+100n,"C5, C8, C14, C15, C17, C34, C35, C36, C37, C39, C41, C51",C_0402_1005Metric,C1525,12,Samsung,CL05B104KO5NNNC
+10u,C6,C_0603_1608Metric,C19702,1,Samsung,CL10A106KP8NNNC
+1u,"C7, C12, C16, C43, C44, C49, C50",C_0402_1005Metric,C52923,7,Samsung,CL05A105KA5NQNC
+12p,"C9, C10",C_0402_1005Metric,C1547,2,FH (Guangdong Fenghua),0402CG120J500NT
+10n,"C13, C24",C_0402_1005Metric,C15195,2,Samsung,CL05B103KB5NNNC
+1n,"C25, C26",C_0603_1608Metric,C1588,2,Samsung,CL10B102KB8NNNC
+100n,"C27, C28, C29, C47, C48",C_0603_1608Metric,C14663,5,YAGEO,CC0603KRX7R9BB104
+100u,C30,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+10u,"C31, C32, C33, C38, C40, C42",C_0402_1005Metric,C15525,6,Samsung,CL05A106MQ5NUNC
+B5819W,"D2, D3",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D4,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,"D5, D6",SOT-323_SC-70,C78260,2,onsemi,BAT54SWT1G
+GZ2012D121TF,FB1,C_0805_2012Metric,C5671,1,Sunlord,GZ2012D121TF
+USB-C,J7,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,1,Korean Hroparts Elec,TYPE-C-31-M-12
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+10k,R1,R_0603_1608Metric,C25804,1,UNI-ROYAL,0603WAF1002T5E
+22k,"R2, R41, R45, R53, R58",R_0603_1608Metric,C31850,5,UNI-ROYAL,0603WAF2202T5E
+100k,"R3, R13, R16, R40, R44, R51, R56",R_0603_1608Metric,C25803,7,UNI-ROYAL,0603WAF1003T5E
+10k,"R4, R8",R_0402_1005Metric,C25744,2,UNI-ROYAL,0402WGF1002TCE
+10,R5,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+0,R6,R_0402_1005Metric,C17168,1,UNI-ROYAL,0402WGF0000TCE
+0,R7,R_0603_1608Metric,C21189,1,UNI-ROYAL,0603WAF0000T5E
+5.1k,"R11, R12",R_0402_1005Metric,C25905,2,UNI-ROYAL,0402WGF5101TCE
+56k,"R14, R17, R52, R57",R_0603_1608Metric,C23206,4,UNI-ROYAL,0603WAF5602T5E
+120k,"R15, R18",R_0603_1608Metric,C25808,2,UNI-ROYAL,0603WAF1203T5E
+1k,"R20, R42, R46, R50, R55",R_0603_1608Metric,C21190,5,UNI-ROYAL,0603WAF1001T5E
+4.7k,"R21, R22",R_0402_1005Metric,C25900,2,UNI-ROYAL,0402WGF4701TCE
+
+=== BOM: modules/32bit/jlcpcb/es1/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

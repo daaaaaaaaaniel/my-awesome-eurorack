@@ -1,0 +1,122 @@
+### repo: Eight4aWish/eurorack_electronics   branch: main   module: .
+### sha: a2f3a1e (files fetched at this commit)
+
+=== README: README.md ===
+3:Analog Eurorack breadboard layouts, a dual-channel low-pass gate, a mixed-signal MOD2 design (not built yet), a build-phase schematic generator, and a layout visualiser. Originally lived inside [Eight4aWish/eurorack_modules](https://github.com/Eight4aWish/eurorack_modules) — split out so that repo can stay focused on firmware.
+11:- `4HP Template.n8layout`, `6HP_Template.n8layout`, `10HP Template.n8layout`, `10HPS Template.n8layout` — official blank templates (10HPS = 10HP with a second stacked breadboard). These are the **source of truth for board geometry** — `tools/visualizer/gen_board_profiles.py` parses them into board-profile JSON.
+16:A browser-based layout viewer that renders breadboard placements from JSON, plus Python helpers for netlist → layout conversion and placement validation.
+18:MIT ([LICENSE](tools/visualizer/LICENSE)), shared as it is. The exception is `layouts/boy_*`: they draw the analogue board, so they keep its CC BY-SA 4.0.
+36:1. **Reference review** — survey published schematics for the topology, compare sources, pick component values. Output: `docs/<module>_reference_review.md` + `docs/<module>_netlist.md` with named nets and per-source confidence tags.
+58:- `hardware/analogue_board/`: the KiCad 9 project, the schematic PDF and the check results. Hardware licence CC BY-SA 4.0.
+59:- `tools/analogue_board/build.py`: generates the schematic, runs KiCad's ERC, exports the PDF, netlist and BOM, and checks every IC pin against its datasheet, the netlist against intent, decoupling and diode orientation. See [`hardware/analogue_board/README.md`](hardware/analogue_board/README.md).
+65:### `tools/schematic/`
+67:Build-phase schematic generator for the **Dual Pingable LPG**. Produces per-phase PNGs (Phase 1 / Phase 2 / Mix) into `docs/schematics/`, with component values read live from the LPG layout JSON so the diagrams stay in sync with the design. Built on [Schemdraw](https://schemdraw.readthedocs.io/). See [`tools/schematic/README.md`](tools/schematic/README.md).
+75:- `public_tool_plan.md` — plan for a third-party-usable version of the placement/visualisation
+82:- `n8synth_platform.md` — verified electrical behaviour of the n8synth breadboards and control
+89:- `lpg_published_schematics.md` — comparison of the source schematics that informed the design
+91:- `lpg_breadboard_placement.md` — n8synth placement, panel layout, build-phase order
+93:- `lpg_bom.csv` — bill of materials
+94:- `schematics/` — generated build-phase PNGs
+98:## Credits
+105:- **Nonlinear Circuits (NLC) [Low Pass Gate](https://www.nonlinearcircuits.com/modules/p/low-pass-gate)** — Rα = 4M7, 470R LED current limit, the zener clamp on the LED-drive node (VD5 / VD6).
+109:- **Doepfer [A-101-2 Low Pass Gate](https://doepfer.de/a1012.htm)** — the "status LED tracks vactrol drive" concept (adapted here to a parallel branch off the driver, rather than series, for compatibility across vactrol / LED options).
+111:Target feature set (dual-channel, Strike-pingable, no DAMP / mode-switch in the day-one core) follows the **Make Noise Optomix / LxD** shape; see [lpg_reference_review.md](docs/lpg_reference_review.md) for the topology survey and trade-offs. Per-source confidence tags and the rationale for each block are in [lpg_netlist.md](docs/lpg_netlist.md) and [lpg_published_schematics.md](docs/lpg_published_schematics.md).
+--- brand/creator signals ---
+102:The audio path is the canonical **Buchla 292** Lopass Gate, originally designed by **Don Buchla** (~1971). The topology, component values, and driver structure of this build were cross-validated against multiple independent published sources, each linked at its original home:
+--- README head ---
+# Eurorack Electronics
+
+Analog Eurorack breadboard layouts, a dual-channel low-pass gate, a mixed-signal MOD2 design (not built yet), a build-phase schematic generator, and a layout visualiser. Originally lived inside [Eight4aWish/eurorack_modules](https://github.com/Eight4aWish/eurorack_modules) — split out so that repo can stay focused on firmware.
+
+## What's here
+
+### `tools/n8layout/`
+
+[n8synth](https://www.n8synth.com/) platform layout files: the official blank module templates (SVG with embedded n8 metadata) plus one worked example.
+
+- `4HP Template.n8layout`, `6HP_Template.n8layout`, `10HP Template.n8layout`, `10HPS Template.n8layout` — official blank templates (10HPS = 10HP with a second stacked breadboard). These are the **source of truth for board geometry** — `tools/visualizer/gen_board_profiles.py` parses them into board-profile JSON.
+- `808_Kick_Example.n8layout` — example 808-style kick layout
+
+### `tools/visualizer/`
+
+A browser-based layout viewer that renders breadboard placements from JSON, plus Python helpers for netlist → layout conversion and placement validation.
+
+MIT ([LICENSE](tools/visualizer/LICENSE)), shared as it is. The exception is `layouts/boy_*`: they draw the analogue board, so they keep its CC BY-SA 4.0.
+
+- `index.html` — main visualiser; opens any layout from `layouts/`
+- `check.sh` — **one-command check**: geometry → net identity → browser wrapper regeneration → doc maps → doc-position cross-check. Refuses to regenerate docs from a failing layout.
+- `netlist_to_layout.py` — netlist → layout JSON converter
+- `smoke_test.py` — executes the visualiser's scripts against a stub DOM and asserts a layout registers; catches load-time errors that silently empty the layout picker
+- `check_doc_positions.py` — every control position a doc names by hand must exist in the layout
+- `edit_layout.py` — **hand-edit a layout from the bench**: move an endpoint (`b10 > g12`), set a component (`C15 = g12 g13`), mirror left/right, shift rows or ICs. Refuses any edit that would collide, then you re-run `check.sh`
+
+=== LICENSE: hardware/analogue_board/LICENSE ===
+Attribution-ShareAlike 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+
+=== BOM: docs/lpg_bom.csv ===
+Status,Source,Section,Qty,Value,Type,Designators,Role,Stage,Suggested Source
+f,,Future layer,1,5K resistor (mode switch parallel R) + 3PDT mini toggle,-,(L5 - mode switch),Adds LP / Both / VCA mode switching per channel; reserve PCB pads,L5 planned,Mouser/Tayda
+f,,Future layer,1,4.7nF C0G + 100K trimpot + extra op-amp half (use spare),-,(L7 - resonance feedback),Adds resonance / self-oscillation to filter,L7 planned,Mouser/Tayda
+f,,Future layer,1,100K linear pot + extra resistors,-,(L4 - DAMP cross-coupling),Couples both channel drivers via shared decay pot,L4 planned,Mouser/Tayda
+,,,,,,,,,
+y,Switch,Resistor,2,4M7,1/4W 1% metal film,"R3, R9",R_alpha - Buchla 292 closed-state divider,Day-one,Mouser/Tayda
+y,Switch,Resistor,2,4K7,1/4W 1% metal film,"R_STATUS_A, R_STATUS_B",Status LED current limit for RED LEDs (parallel branch off DRV_OUT - ~1.7mA at full drive; was 2K2 for green). ON-BOARD (rev 0.14+) - spans the driver output to the LED-cathode control hole (LED A b @ ctrlL 8 / LED B b @ ctrlL 33); LED anode ties to the d ground-plane. Was panel-side pigtail pre-0.14.,Day-one,Mouser/Tayda
+y,,Resistor,2,1K,1/4W 1% metal film,"R_OUT_A, R_OUT_B",Per-channel output series resistor - matches Bergmann R15 and Thomas White R15 (canonical Buchla 292 output stage). ON-BOARD (rev 0.14+) - spans CHA_OUT/CHB_OUT (DA1.7/DA2.7) to the OUT-jack control hole (OUT A @ ctrlL 1 / OUT B @ ctrlL 23). Short-circuit protection + output impedance; mix bus taps before R_OUT. Was panel-side pigtail pre-0.14.,Day-one,Mouser/Tayda
+y,Switch,Resistor,4,220R,1/4W 1% metal film,alt for R6/R12 + spares,Alternative vactrol LED drive current limit - use instead of 470R for higher-Vf DIY vactrols (green/blue/white LEDs) to keep current in useful range,Day-one,Mouser/Tayda
+y,Switch,Capacitor,2,220pF,Ceramic C0G/NP0,"C11, C12",C_2 - Buchla 292 first filter pole (fixed),Day-one,Mouser
+y,Switch,Capacitor,4,470pF/2.2nF spares,Film or C0G,-,Optional cap swaps for C13/C14 (brighter/darker),Day-one,Mouser
+y,Switch,Capacitor,2,1nF,Film or C0G,"C13, C14",C_1 - Buchla 292 second filter pole (SOCKETED),Day-one,Mouser
+n,,Socket,2,Vactrol footprint (5-pin SIP or DIP-8 wide),Machined-pin if available,VC1/VC2 sockets,Accepts molded VTL5C3/2 / 2x single / DIY shroud,Day-one,Mouser
+n,,Socket,2,2-pin DIP socket (or 2x SIP single-pin),Machined-pin,for C13/C14,Filter cap C_1 swap socket,Day-one,Mouser/Tayda
+n,Switch,Socket,4,8-pin DIP socket,Standard,for DA1-DA4,Op-amp sockets (recommended),Day-one,Mouser/Tayda
+,,,,,,,,,
+n,Amazon,Vactrol,4,VTL5C3/2 OR equivalents,Dual-LDR molded vactrol,"VC1, VC2 + 2 spares",Canonical Buchla part - 1 per channel + 2 spares (also accepts 2x single VTL5C3/9 or 2x LCR0202/0203),Day-one,Pusherman / Modular Addict / Banzai (genuine); Tayda/LCSC (LCR0202/0203)
+n,Amazon,LDR pack,1,GL5506/16/28/37/39/49 variety pack,"5mm CdS photoresistors, 120pc 6-value pack",RL1-RL120 (variety),Alternative DIY vactrol path - supports swap experimentation + multiple character settings,Day-one,Amazon (e.g. AUKENIEN); AliExpress; LCSC
+,,,,,,,,,
+y,,Resistor,4,100K,1/4W 1% metal film,"R1, R7, R13, R19",Input + CV pulldowns A/B,Day-one,Mouser/Tayda
+y,,Resistor,2,100K,1/4W 1% metal film,"R23, R26",Mix bus summing inputs (passive sum) OR R23/R26 if buffered,Day-one,Mouser/Tayda
+y,,Resistor,2,100K,1/4W 1% metal film,"R24, R27",Mix bus feedback (buffered mix only),Day-one,Mouser/Tayda
+y,,Resistor,1,100K,1/4W 1% metal film,R28,Mix bus +in to GND (buffered mix only),Day-one,Mouser/Tayda
+y,,Resistor,4,10K,1/4W 1% metal film,"R4, R10, R5, R11",Series before/after vactrol LDRs (audio path),Day-one,Mouser/Tayda
+y,,Resistor,4,10K,1/4W 1% metal film,"R14, R20, R36, R37",Driver op-amp feedback + non-inv reference,Day-one,Mouser/Tayda
+y,,Resistor,2,10K,1/4W 1% metal film,"R15, R31",Strike pulse-shaper pulldown (post-differentiator 10ms time constant) - channel A/B,Day-one,Mouser/Tayda
+y,,Resistor,2,4K7,1/4W 1% metal film,"R32, R33",Manual offset summing into driver,Day-one,Mouser/Tayda
+y,,Resistor,2,4K7,1/4W 1% metal film,"R29, R30",Manual offset top resistor (limits VCC drive),Day-one,Mouser/Tayda
+y,,Resistor,2,4K7,1/4W 1% metal film,"R38, R39",CV summing into driver,Day-one,Mouser/Tayda
+y,,Resistor,2,10K,1/4W 1% metal film,"R34, R35",Strike summing into driver,Day-one,Mouser/Tayda
+
+=== BOM: docs/mod2_bom.csv ===
+Status,Source,Section,Qty,Value,Type,Designators,Role,Stage,Suggested Source
+,MOD2 Rev A,Resistor,7,10K,1/4W 1% metal film,"R1, R2, R3, R5, R9, R10, R15","ADC series (A0/A1), CV series, buffer outputs to summer, U2A feedback",Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,6,1K,1/4W 1% metal film,"R14, R16, R17, R18, R19, R23","Offset series, A2 series, RC poles 1+2, switch debounce, output series",Phase 3-4,Mouser/Tayda
+,MOD2 Rev A,Resistor,2,3K3,1/4W 1% metal film,"R12, R13",Gate series to GPIO0 / GPIO7,Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,3K3,1/4W 1% metal film,R24,Plain LED current limit (~0.5 mA),Phase 5,Mouser/Tayda
+,MOD2 Rev A,Resistor,2,4K7,1/4W 1% metal film,"R7, R8",Gate input pulldowns (3K3+4K7 = 8K per RP2350 errata),Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,100K,1/4W 1% metal film,R4,CV divider upper,Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,100K,1/4W 1% metal film,R20,U2B input bias to GND,Phase 3,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,33K,1/4W 1% metal film,R11,Offset injection from -12V,Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,33K,1/4W 1% metal film,R21,U2B gain lower leg,Phase 3,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,220K,1/4W 1% metal film,R6,CV divider lower,Phase 4,Mouser/Tayda
+,MOD2 Rev A,Resistor,1,68K,1/4W 1% metal film,R22,U2B feedback - sets gain 1+68K/33K = 3.06,Phase 3,Mouser/Tayda
+,MOD2 Rev A,Capacitor,9,100nF,Ceramic X7R 50V,"C2, C3, C4, C7, C8, C9, C10, C11, C19","ADC filters (A0/A1), rail bypass, switch debounce, 3V3 decoupling",Phase 1-4,Mouser/Tayda
+,Addition,Capacitor,3,100nF,Ceramic X7R 50V,"C22, C23, C24","7805 output, 3V3 at deck end, WS2812B supply bypass",Phase 1-6,Mouser/Tayda
+,MOD2 Rev A,Capacitor,2,10uF,Electrolytic 25V,"C1, C20",Bulk on the +5V and +3V3 rails (observe polarity),Phase 1-2,Mouser/Tayda
+,MOD2 Rev A,Capacitor,3,22nF,Film,"C12, C14, C17",A2 filter; RC pole 1 + pole 2 switched caps,Phase 3-4,Mouser/Tayda
+,MOD2 Rev A,Capacitor,2,10nF,Film,"C13, C16","RC reconstruction filter, fixed caps both poles",Phase 3,Mouser/Tayda
+,MOD2 Rev A,Capacitor,1,1uF,Film,C18,Output AC coupling (bypassed by SW3 for DC mode),Phase 3,Mouser/Tayda
+,Addition,Capacitor,1,330nF,Ceramic,C21,7805 input decoupling (datasheet value),Phase 1,Mouser/Tayda
+,MOD2 Rev A,Semiconductor,2,1N4148,Signal diode DO-35,"D1, D2",Power rail reverse-polarity protection,Phase 1,Mouser/Tayda
+,MOD2 Rev A,Semiconductor,6,1N5819,Schottky DO-41 (BAT85 preferred),"D3, D4, D5, D6, D7, D8","Input clamps on GPIO0, GPIO7 and A2 (Rev A uses B5819W)",Phase 4,Mouser/Tayda
+,MOD2 Rev A,Semiconductor,1,3mm LED,"LED, any colour",D9,Plain indicator - required by 9 firmwares incl. the snare,Phase 5,Mouser/Tayda
+,Addition,Semiconductor,1,1N4148,Signal diode DO-35,D10,Drops +5V to ~4.3V for WS2812B (lowers data threshold to ~3.0V),Phase 6,Mouser/Tayda
+,MOD2 Rev A,Semiconductor,2,TL072,DIP-8 dual JFET op-amp,"U1, U2",U1: POT3 + CV buffers. U2: CV summer + output amp,Phase 3-4,Mouser/Tayda
+,MOD2 Rev A,Module,1,Seeed XIAO RP2350,"MCU module, 14-pin",U3,"Microcontroller - NOT XIAO RP2040, .uf2 family ID will not match",Phase 2,Pi Hut/Pimoroni/Mouser
+,Addition,Module,1,7805,TO-220 linear regulator,U4,"Local +5V from +12V; ~0.46W, ~30C rise, no heatsink",Phase 1,Mouser/Tayda
+,Addition,Module,1,Adafruit 5975,"NeoPixel breakout, 5050 GRB, JST SH",LED1,RGB indicator. Buy 2. NOT a 5mm through-hole NeoPixel (those are RGB order),Phase 6,Pimoroni GBP1.40 / Pi Hut
+,MOD2 Rev A,Potentiometer,3,100K,"B (linear), 9mm PCB mount","P1, P2, P3","POT1/POT2/POT3 (HAGIWO RV1-3). Pin 3 = +3V3, pin 1 = GND",Phase 4,Mouser/Tayda
+,MOD2 Rev A,Connector,4,3.5mm mono jack,Switched (PJ-301M or Thonkiconn),"J2, J3, J4, J6","CV IN, IN2/LEVEL, IN1/TRIG, AUDIO OUT. Switch contact unused",Phase 3-4,Thonk
+,MOD2 Rev A,Connector,1,2x8 pin header,"16-pin IDC, or n8synth power section",J1,Eurorack power. Bus +5V pin deliberately NOT connected,Phase 1,Mouser/Tayda
