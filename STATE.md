@@ -11,7 +11,7 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 |---|---|---|
 | 0 — conventions | done | `CLAUDE.md` |
 | 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added. **Top-up 2026-10-22:** 360 starred; 7 more added (page 12), 1 rename logged. **Top-up 2026-12-19:** 400 starred; 57 more added (page 14), 4 account renames logged |
-| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, 3 of them REVIEW, waiting on d | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 399 IN / 44 OUT / 3 DEFERRED / 3 REVIEW of 449 repos (2026-12-19); 1,468 module dirs detected (upper bound) |
+| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, d's rulings on the last 3 in 2026-12-20 | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 400 IN / 46 OUT / 3 DEFERRED of 449 repos (2026-12-20); 1,468 module dirs detected (upper bound) |
 | pilot | done, corrected once | 13 rows from a 31-repo seeded sample (`data/pilot-sample.tsv`) |
 | 3 — bulk enrich | **done** except d's rulings — 993 rows (2026-09-26 12:55); 131 questions wait in `data/needs-ruling.tsv` | `data/modules.tsv` |
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
@@ -212,7 +212,7 @@ Bucket `DEFERRED` in `data/triage.tsv` — excluded from the bulk run, not forgo
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
 an answer wait. Real blockers go in "Blocking decisions" above.
 
-**Module questions** live in `data/needs-ruling.tsv` (139 lines on 2026-12-19), one line per repo + folder - or, off
+**Module questions** live in `data/needs-ruling.tsv` (136 lines on 2026-12-20), one line per repo + folder - or, off
 GitHub, host + path split from the line's own URL. Keys are copied from a source, never composed. Groups: Rebel / TiNRS /
 allcolours (98 lines: prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
 `claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs incl. 6 Fuzz pedal
@@ -1006,6 +1006,12 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   board or placement file to read' even when there is a board; it now crashes on the web-sourced row p1146 (no tree file) and needs to skip
   rows whose repo is not in the inventory, and a fresh run loses p235's line (repo gone). Prototypes are hidden by default on the site:
   40 of the 113 new rows are marked X.
+- 2026-12-20 (d): **the 3 REVIEW repos of top-up 3 are settled.** hermflink/3320VCF IN -> p1260 (d: 'we can leave it in since it says it'll
+  work at +/-12V. that makes it eurorack-compatable'; so a README that says a +/-15 V circuit works at +/-12 V counts as eurorack-compatible).
+  kay-lpzw/TRAM8 and Befaco/midithing OUT here, rows c771 and c772 of the commercial table (branch claude/diy-commercial-topup3, not yet
+  merged into claude/diy-commercial). p1260 is at detector v26 like the rest of the top-up; its 54 THT passives and 3 DIP sockets were checked
+  against the footprints by hand. Rows of top-up 3: 114, p1147-p1260; the CSV has 1,157 module rows.
+  ghostintranslation/drone (RECHECK ALLOWED since 2026-09-26) had changed: its new schematic is the same partial front board as ds1 -> still OUT.
 
 ## Multi-board folders (prep for the bulk run)
 
