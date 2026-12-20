@@ -1012,6 +1012,9 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   merged into claude/diy-commercial). p1260 is at detector v26 like the rest of the top-up; its 54 THT passives and 3 DIP sockets were checked
   against the footprints by hand. Rows of top-up 3: 114, p1147-p1260; the CSV has 1,157 module rows.
   ghostintranslation/drone (RECHECK ALLOWED since 2026-09-26) had changed: its new schematic is the same partial front board as ds1 -> still OUT.
+- 2026-12-20 (d: 'ok yes this sounds good'): **`data/recheck.py`** reports which 'for now' exclusions changed on GitHub since they were
+  last looked at; a standard top-up step (CLAUDE.md, Working habits). First run over the 7 marked lines: nothing can be added.
+  Three North Coast Synthesis modules marked the same way in the commercial table's excluded list are not covered (maker's site, not GitHub).
 
 ## Multi-board folders (prep for the bulk run)
 

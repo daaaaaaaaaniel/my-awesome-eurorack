@@ -1,0 +1,8 @@
+repo	folder	looked_at	date	result
+fitzgreyve/CVtoMIDI	.	e5a1101	2026-12-20	firmware only; its build manual is on Dropbox and needs a look by hand
+ghostintranslation/drone	.	79e65f2	2026-12-20	same partial front-board schematic as ds1; motherboard still missing
+ghostintranslation/ds1	.	f28a348	2026-12-20	front-panel board schematic only; motherboard still missing
+ghostintranslation/nrnss	.	2988905	2026-12-20	manual and photo only
+ghostintranslation/proximity	.	62b6fa7	2026-12-20	manual and photo only
+lennartquerter/euro-rack-synth	modules/sequencers/2-cv-recorder	b318f42	2026-12-20	KiCad template only
+triglav-modular/Voltage_Processor	.	gone	2026-12-20	still deleted; its row uses the mirror craftbeat/Buchla-257-Voltage_Processor
