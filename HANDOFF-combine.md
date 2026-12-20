@@ -39,3 +39,17 @@ p1209, p1229, p1233. p1202 and p1215 still need their hand notes; the other six 
 - p186 and p235 (deleted repos): do NOT link to the surviving copies. d: 'the fix will come when i put my backup online'. Keep rows and
   links; put this in their needs-ruling line.
 - Copy the newly added repos into the private media backup (eurorack-meta-test): 'yes', after this work is merged. A separate session.
+
+## Cross-check by the parent session, 2026-12-20 05:35 UTC (read from .measure/, not judged)
+- All 755 old rows with a v28 result keep their v27 verdict: 0 changes.
+- m_newun*.tsv is an earlier run that blanks rows needing pinned files; use m_new0-2.tsv for the new rows.
+- Script output:
+final-run changes {'p1207': ['SMD->both'], 'p1208': ['SMD->both'], 'p1209': ['SMD->both'], 'p1229': ['SMD->both'], 'p1233': ['SMD->both']}
+not run 291 [(('27', 'no'), 138), (('24', 'schematic'), 75), (('24', 'BOMs'), 11), (('24', 'PDF'), 10), (('24', 'Pure'), 7), (('24', 'from'), 7), (('27', '1'), 3), (('24', 'one'), 3), (('26', 'kicad'), 3)]
+new not run ['p1146', 'p1202', 'p1215', 'p1260']
+- Rows 'not run' must be explained before applying: either v28's CHANGED_PATHS really leaves their path alone, or run them.
+- TRAM8, Befaco midithing and hermflink/3320VCF are ruled (c771, c772, p1260): their needs-ruling lines stay out.
+- Local October backup for later scripts: match files by stage3/ASSET-MANIFEST.json (source_pin, source_git_blob, sha256), not by name.
+- The snapshot leaves out generated data/__pycache__ files on purpose; git-ignore that folder.
+- The recheck gate was saved and pushed (59b9f1878). The parent's view: it fits better in a pre-publish check than in generate.py.
+  d approved the gate, so keep it and don't move it without d's say.
