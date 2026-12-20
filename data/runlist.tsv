@@ -77,7 +77,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	jeanpri/303	.	1	1	done
 1	joranvg/test-3	.	1	0	done
 1	jortigoso/output_1	.	1	0	done
-1	josbouten/Bissel-Bouten-Envelope-O-Matic	.	1	0	todo
+1	josbouten/Bissel-Bouten-Envelope-O-Matic	.	1	0	done
 1	josbouten/Fold-O-Matic	.	1	0	done
 1	josbouten/Ratchet-O-Matic	.	1	0	done
 1	josbouten/Stomp-Box-Adapt-O-Matic	.	1	0	done
@@ -116,7 +116,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	loglow/uPlaits_SE	.	1	3	done
 1	loglow/uRings_SE	.	1	3	done
 1	lonesoulsurfer/Delay_Modular_Synth	Front Panel Design/Kicad - Ekoplasm Arduino 2/Ekoplasm	1	1	skip
-1	luislutz/BitMap	.	1	0	todo
+1	luislutz/BitMap	.	1	0	done
 1	m0xpd/encore	.	1	4	done
 1	m0xpd/sample-and-hold	.	1	2	done
 1	m0xpd/STRACHEY	.	1	2	done
@@ -155,7 +155,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	mysticcircuits/ANA2	.	1	1	done
 1	mysticcircuits/TREE	.	1	1	done
 1	mysticcircuits/Vert	.	1	1	done
-1	mzourack/DIKTAAT	.	1	0	todo
+1	mzourack/DIKTAAT	.	1	0	done
 1	mzourack/QUAAD	.	1	1	done
 1	newdigate/teensy-eurorack	.	1	3	done
 1	oamodular/time-machine	.	1	0	done
@@ -209,7 +209,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	thismatters/EurorackGateDelay	.	1	1	done
 1	thismatters/EurorackSampleHold	.	1	1	done
 1	thismatters/EurorackTuringMachine	.	1	1	done
-1	threedaymonk/pipistrelle	.	1	1	todo
+1	threedaymonk/pipistrelle	.	1	1	done
 1	TimbreIndustriesCo/BeatsAndBars	.	1	0	done
 1	TimoRozendal/time-machine	.	1	0	done
 1	todbot/TrinketTouringMachine	.	1	6	done
@@ -229,7 +229,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	WimOliphant/bergman-kassutronics-adsr-kicad-gerber	.	1	1	done
 1	WimOliphant/tb303_vcf_kicad_project_gerbers	.	1	1	done
 1	worldwideweasel/G.N.O.S.I.S.-General-Operator	.	1	0	done
-1	xx0x/nano-supply	.	1	1	todo
+1	xx0x/nano-supply	.	1	1	done
 1	Yorams/performancevco	.	1	1	done
 1	yorkmodular-cc/resonant-filters	.	1	3	done
 1	yorkmodular/C7H5NO3S	.	1	0	done
@@ -339,7 +339,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	environscape/ContourLine	.	3	0	skip
 2	environscape/ContourLine	Hardware/v2.1 4HP	3	0	skip
 2	environscape/ContourLine	Hardware/v2.2 4HP	3	0	done
-2	ErikOostveen/Dimensions	.	2	0	todo
+2	ErikOostveen/Dimensions	.	2	0	done
 2	ErikOostveen/Dimensions	Dimensions_Diagram	2	0	todo
 2	ErikOostveen/EuroHiker	1 - Diagram_1_of_2__UniHiker_Board_and_FrontPanel_Components	4	0	todo
 2	ErikOostveen/EuroHiker	2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components	4	0	todo
@@ -414,7 +414,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	motovilo/eurorack-diy	zOUT	5	2	done
 2	motovilo/eurorack-diy	zSUM-4	5	2	done
 2	motovilo/eurorack-diy	zSUM-4/io_board	5	1	done
-2	mzourack/TRIGGER-WARNING	.	3	1	todo
+2	mzourack/TRIGGER-WARNING	.	3	1	done
 2	mzourack/TRIGGER-WARNING	TW_PCB_1V1	3	1	todo
 2	mzourack/TRIGGER-WARNING	TW_Panel_1V1	3	0	todo
 2	Nagasaki45/eurorack	1 2 3	4	2	done
@@ -455,7 +455,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux	2	0	done
 2	robgmsn/gmsn	LMNC/safetyValve	2	1	done
 2	robgmsn/gmsn	pureModular/pureQuantiser	2	1	done
-2	Schenktronics/ST04-quad-mixer	.	2	1	todo
+2	Schenktronics/ST04-quad-mixer	.	2	1	done
 2	Schenktronics/ST04-quad-mixer	hardware/mixer	2	1	todo
 2	seismicindustries/spink0	.	4	3	skip
 2	seismicindustries/spink0	hardware/spink0_adaption/060_spink0_DB	4	1	skip
@@ -556,7 +556,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	apfaudio/eurorack-pmod	hardware/eurorack-pmod-r3.5	9	1	done
 3	apfaudio/eurorack-pmod	hardware/panel-r3.1	9	0	skip
 3	apfaudio/eurorack-pmod	hardware/panel-r3.3	9	0	skip
-3	benjiaomodular/MiniOSC	.	10	2	todo
+3	benjiaomodular/MiniOSC	.	10	2	done
 3	benjiaomodular/MiniOSC	fabrication	10	0	todo
 3	benjiaomodular/MiniOSC	hardware/legacy_versions/simplified/MiniOSC - Simplified	10	1	todo
 3	benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0	10	1	todo
@@ -570,10 +570,10 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication	8	2	todo
 3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back	8	0	todo
 3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front	8	0	todo
-3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Circuit	8	1	todo
-3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Fabrication	8	0	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Circuit	8	1	done
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Fabrication	8	0	done
 3	benjiaomodular/MiniVerb	Hardware/MiniVerb v2.0/Circuit	8	1	todo
-3	benjiaomodular/MiniVerb	Hardware/MiniVerb v2.1/Circuit	8	1	todo
+3	benjiaomodular/MiniVerb	Hardware/MiniVerb v2.1/Circuit	8	1	done
 3	BleepSound/ms20-vcf-double	.	7	1	skip
 3	BleepSound/ms20-vcf-double	fabrication	7	1	skip
 3	BleepSound/ms20-vcf-double	fabrication/circuitboard	7	1	skip
