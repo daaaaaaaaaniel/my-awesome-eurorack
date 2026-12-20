@@ -955,8 +955,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   Seed3-DevKit-Eurorack), 4 are repos already listed under an older account name (skips.tsv), 57 added (page 14): 46 IN, 8 OUT,
   3 REVIEW (kay-lpzw/TRAM8, Befaco/midithing, hermflink/3320VCF - needs-ruling.tsv).
   **113 rows, p1147-p1259**; CSV now 1,156 module rows. Two collections make up over half: lennartquerter/euro-rack-synth (Lenimal, 35)
-  and bread-modular/big-modular (25; 21 of them not built or only an earlier revision built). Most other repos are one row.
-  Folders without a row: 131 new lines in skips.tsv (27 are batguitars/eurorack's copies of the Mutable folders).
+  and bread-modular/big-modular (25; 23 of them marked X or ?, mostly not built yet). Most other repos are one row.
+  Folders without a row: 129 new lines in skips.tsv, plus 5 for renames (27 are batguitars/eurorack's copies of the Mutable folders).
   needs-ruling.tsv: 8 new lines (the 3 REVIEW repos, 4 Lenimal bench tools / dev boards, MOD1 one row or one per firmware).
   kstammits/Shady was renamed kstammits/Mutable and now holds several modules: p267 points to its Shades/ folder; Beads is
   p1147; Jinx/ and Kinks/ are moved copies of p02 and p1137.
