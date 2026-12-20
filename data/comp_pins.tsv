@@ -7,3 +7,5 @@ p1147	beads_v51\.kicad_pcb$	two boards in the folder (beads_v51, beads_v51o); be
 p1151	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was built; the other file is the unrouted placement (README, 2026-12-19)
 p1152	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was ordered; the other file is the unrouted placement (README, 2026-12-19)
 p1193	output_[ab]\.kicad_pcb$	output_a + output_b are the two stacked boards that get built; output.kicad_pcb is the undivided design they were cut from (2026-12-19)
+p1237	hardware/s4/[^/]*\.kicad_pcb$	S4 is the current two-board version (README); hardware/s3 holds an older board with the same file name 32bit.kicad_pcb (2026-12-19)
+p1252	hardware/v2/[^/]*\.kicad_pcb$	v2 is the current version; hardware/v1 holds an older board with the same file name midi.kicad_pcb (2026-12-19)
