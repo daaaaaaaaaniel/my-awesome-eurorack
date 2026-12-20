@@ -323,8 +323,8 @@ rows: faders, PJ_301 jacks, 3386 trimmers, power headers, wire pads counted as c
 name read as a DIP chip). Now every path sends name / reference / mounting / pads / value to the same tests: not a part
 (no pads or ONE pad, holes, vias, wire / test pads, logos, board outlines), then mechanical, then THT IC (a package that
 SAYS DIP/DIL/SIP with a pin count, socketed or not; not SIL, a pin header in older libraries), then panel hardware (one
-name list tested on the footprint name and the value, plus panel references J, SW, S, RV, VR, LED, BAR, DS, BTN, P, CN,
-CON, FADE, FDR), then SMD / THT from the pads. **An SMD panel part (SMD LED, SMD switch) counts as "SMD present"** in the
+name list tested on the footprint name, and on the value when the name gives no package, plus panel references J, SW, S, RV, VR, LED, BAR, DS, BTN, P, CN,
+CON, FADE, FDR, JACK, POT, SWITCH, BUTTON), then SMD / THT from the pads. **An SMD panel part (SMD LED, SMD switch) counts as "SMD present"** in the
 verdict but not in the smd count: it needs SMD tools, which is what a THT label promises a builder will not need (v22
 already refused THT for a panel-only board with SMD panel parts). Dev boards (Pico, Teensy, Arduino, BluePill) are panel
 parts whatever their pads - they go on with pin headers.
@@ -336,7 +336,8 @@ footprint sources and decides when none does (v22 THT) - before v27 it was dropp
 (line 173; p95, p251, p69); a faceplate PCB (panel / faceplate / frontplate / plate in the name, or a folder ending
 "panel") with no circuit parts is not counted as a board and is named in the basis; a KiCad `_autosave-*` copy is not
 counted beside a real board. The BOM and gerber paths are unchanged. `eagle_parts.py` and `ibom_parts.py` print a pad
-count. Known gap, not fixed: `easyeda_parts.py` reads no designators from EasyEDA schematic JSON (STATE.md).
+count. **After any change to part_class.py run
+`python3 data/part_class_test.py`** (one case per misread found so far) and add a case for each new misread. Known gap, not fixed: `easyeda_parts.py` reads no designators from EasyEDA schematic JSON (STATE.md).
 
 **Detector v26** (d, 2026-10-23, after the Voxmachina stand-ins read blank beside EasyEDA, gerbers and BOM.xlsx in the
 repo): with no loose EasyEDA JSON, the detector opens the scope's `.zip` files (`data/zip_json.py`, Python zipfile -

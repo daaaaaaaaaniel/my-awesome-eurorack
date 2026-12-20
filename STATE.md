@@ -327,12 +327,28 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   'martin'), PTL20 faders (p1089), '3MMLED' (TINRS p914-916), Eagle FE08 / MA08 headers and PAK100 power headers (p853),
   'eurorack' matched in library names (p917's tantalums read as panel). The v27 code is committed but generate.py refuses
   every detector row until the preview is applied (DETECTOR_VERSION 27).
+  **Correction and second round (2026-12-19)**: the line above and commit 26a4c14e6 imply every change was checked part by
+  part; several had only been compared by totals. Opening those, then running the classifier over every board in
+  part-observations.tsv, found more misreads: p173, p303, p304 stayed both because of pots / switches / headers with unusual
+  names (SPDT-SUB, EVUF, 9MMPOT, bourns:91 / 308, Wuerth 613...); SIP resistor networks counted as chips (51 parts, no verdict
+  moved); 'Through-Hole' / 'thermal_hole' in a name dropped the part as a hole (p179, p305); headers called JP1 / H1 dropped as
+  non-parts (~570, panel count only); values like 'R-LED' or 'USBLC6' read as panel on a named package. All fixed;
+  `data/part_class_test.py` holds 41 cases, one per misread - run it after any change to part_class.py and add to it.
+  **New preview: 39 verdict changes** (the 36 + p173 p303 p304, all both->SMD), deciding parts opened for each; list in the
+  side-session note v27-preview-changes.txt. STILL NOT applied. p186 and p235 cannot be re-run: both repos are gone from
+  GitHub (404, 2026-12-19; needs-ruling.tsv). Their saved parts (part-observations.tsv) give the same verdicts under v27, but
+  generate.py will refuse their v26 stamps once v27 is applied. The work branch's new row p1146 is web-sourced, not v27's.
+  Pinning for the re-run: --pin-all for rows sharing a folder, rows with files outside their folder and p851 p931 p1076
+  p1086 p866 p898 p1055 p554 p912 p930; everything else unpinned, the zipped-EasyEDA rows p01 p630 p1131-p1136 included.
 - 2026-10-24 **v27 judgement calls, waiting on the user / d before applying**: (1) **SMD panel parts count as 'SMD
   present'** (v27 as built; v22 already refused THT for panel-only boards with SMD panel parts): moves p1085 THT->SMD (16
   hole-less SMD-pad jacks), p580 THT->both (SMD 2x5 power header), p648 THT->both (1 mm SMD JST), p359 THT->blank (pots with
   SMD back pads, gerbers show no paste); p282 (8 SMD LEDs beside a THT circuit) stays both because of it. (2) **p278**
   cheap-power-board: 3 DO-41 diodes + fuse + electrolytic + TDK DC-DC brick = 6 THT -> both (SMD without the brick); **p183**
   waft: 6 THT incl. a VL6180x sensor carrier -> both. (3) **p243 hybrid footprints** (smd+th pads read as SMD): THT -> both.
+  Looked at again 2026-12-19, proposal: keep THT on three of these. p243 ILSE REV2's 42 resistors and 11 capacitors are
+  'hybrid' footprints taking either an SMD or a through-hole part, so it can be built with no SMD tools; p1085 and p359 use
+  ordinary jacks / pots on flat pads (NOHOLES, back_pad_mount), not SMD components. p580 and p648 have true SMD connectors.
 - 2026-09-28 **CPL readiness grade as a table column** (CLAUDE.md, CPL section: 'whether the grade becomes a column is
   d's call'). Evidence: `data/cpl-rows.tsv`.
 - 2026-10-23 **Reorganise STATE.md** so distinct things (status, rulings, the dated log, environment notes, open
