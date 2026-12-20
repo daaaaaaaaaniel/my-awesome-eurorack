@@ -1502,7 +1502,8 @@ def smt_cell(r):
     if not x:
         if r["components"] == "THT":
             return 'No SMD parts <span class="mute small">· from Mounting: every part is through-hole</span>'
-        return nd("not checked — no KiCad board or placement file to read")
+        # only say there is no board when there is none: rows added after the last cpl_audit.py run have one (Myriad, 2026-12-20)
+        return nd("not checked yet" if r["comp_basis"].startswith("kicad footprints") else "not checked — no KiCad board or placement file to read")
     lab, pn = smt_of(r)
     src = "from the designer's placement files" if x["source"] == "shipped files" else "from the KiCad board"
     more = "" if x["grade"] == "no-smd" else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
