@@ -255,6 +255,11 @@ if __name__ == "__main__":
     with cf.ThreadPoolExecutor(16) as ex:
         for res in ex.map(one, [j for j in jobs if j[0] not in D_DROP_REPO]):
             rows += [r.split("\t") for r in res]
+    # a README that no longer downloads (repo deleted or made private) keeps the links recorded for it before (2026-12-19)
+    lost = {tuple(r[1:4]) for r in rows if r[0] == "#FETCHFAIL"}; rows = [r for r in rows if r[0] != "#FETCHFAIL"]
+    for k in sorted(lost): print("not reachable, earlier links kept:", *k, file=sys.stderr)
+    old = os.path.join(here, "readme-links.tsv")
+    kept = [r for r in csv.reader(open(old, newline="", encoding="utf-8"), delimiter="\t") if tuple(r[1:4]) in lost] if lost and os.path.exists(old) else []
     ap = os.path.join(here, "readme-links-add.tsv")   # d's hand additions (same columns), appended as they are
     if os.path.exists(ap): rows += list(csv.reader(open(ap, newline="", encoding="utf-8"), delimiter="\t"))[1:]
     rows = tindie_products(rows, here)
@@ -263,4 +268,5 @@ if __name__ == "__main__":
     rows = drop_links(rows, here)
     rows = dedupe(rows)
     rows = sync_carts(rows, here)   # side effect: data/bom-links.tsv gets the carts (its own tagged lines only)
+    rows += [r for r in kept if r not in rows]
     csv.writer(sys.stdout, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL).writerows(rows)

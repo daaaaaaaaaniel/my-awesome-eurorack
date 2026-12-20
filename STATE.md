@@ -10,8 +10,8 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 | phase | state | output |
 |---|---|---|
 | 0 — conventions | done | `CLAUDE.md` |
-| 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added. **Top-up 2026-10-22:** 360 starred; 7 more added (page 12), 1 rename logged |
-| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in) | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 350 IN / 36 OUT / 3 DEFERRED of 389 repos (354 starred + 35 user-added; 2026-10-22); 1,468 module dirs detected (upper bound) |
+| 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added. **Top-up 2026-10-22:** 360 starred; 7 more added (page 12), 1 rename logged. **Top-up 2026-12-19:** 400 starred; 57 more added (page 14), 4 account renames logged |
+| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, 3 of them REVIEW, waiting on d | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 399 IN / 44 OUT / 3 DEFERRED / 3 REVIEW of 449 repos (2026-12-19); 1,468 module dirs detected (upper bound) |
 | pilot | done, corrected once | 13 rows from a 31-repo seeded sample (`data/pilot-sample.tsv`) |
 | 3 — bulk enrich | **done** except d's rulings — 993 rows (2026-09-26 12:55); 131 questions wait in `data/needs-ruling.tsv` | `data/modules.tsv` |
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
@@ -212,7 +212,7 @@ Bucket `DEFERRED` in `data/triage.tsv` — excluded from the bulk run, not forgo
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
 an answer wait. Real blockers go in "Blocking decisions" above.
 
-**Module questions** live in `data/needs-ruling.tsv` (131 lines on 2026-10-24), one line per repo + folder - or, off
+**Module questions** live in `data/needs-ruling.tsv` (139 lines on 2026-12-19), one line per repo + folder - or, off
 GitHub, host + path split from the line's own URL. Keys are copied from a source, never composed. Groups: Rebel / TiNRS /
 allcolours (98 lines: prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
 `claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs incl. 6 Fuzz pedal
@@ -950,6 +950,26 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   business'; many small NC makers have no distributor). Evidence list: nc-licensed-rows.xlsx (256 NC / personal-use rows
   in both tables with a 'schematic only' column and shop links; uncommitted, repo root). Open: the licence / placement
   policy itself, Skull & Circuits VCF-1 and its two modified versions (suessspeise, Eddy Bergman) - no ruling yet.
+- 2026-12-19: **star-list top-up 3** (branch claude/star-topup-3-6ee28d, from the work branch) - the eurorack list grew
+  360 -> 400. 63 starred repos were not in the inventory: 2 are d's earlier skips (Eurorack-Panel-Designer,
+  Seed3-DevKit-Eurorack), 4 are repos already listed under an older account name (skips.tsv), 57 added (page 14): 46 IN, 8 OUT,
+  3 REVIEW (kay-lpzw/TRAM8, Befaco/midithing, hermflink/3320VCF - needs-ruling.tsv).
+  **113 rows, p1147-p1259**; CSV now 1,156 module rows. Two collections make up over half: lennartquerter/euro-rack-synth (Lenimal, 35)
+  and bread-modular/big-modular (25; 21 of them not built or only an earlier revision built). Most other repos are one row.
+  Folders without a row: 131 new lines in skips.tsv (27 are batguitars/eurorack's copies of the Mutable folders).
+  needs-ruling.tsv: 8 new lines (the 3 REVIEW repos, 4 Lenimal bench tools / dev boards, MOD1 one row or one per firmware).
+  kstammits/Shady was renamed kstammits/Mutable and now holds several modules: p267 points to its Shades/ folder; Beads is
+  p1147; Jinx/ and Kinks/ are moved copies of p02 and p1137.
+  **Components checked by hand, detector v26 kept as it is** (v27 on claude/kicad-unclassified-56ca17 not merged). Wrong v26 verdicts
+  corrected, each with the reason in comp_basis: p1151, p1152, p1187 (v26 said both: its `DIP-` test also matches the SMD optocoupler
+  footprints SMDIP-4 / SMDIP-6 - not in v27's findings), p1155 (Eagle panel parts counted as THT passives), p1223 and p1242
+  (panel-only boards v26 drops; THT). p1202 and p1215 blank: their board file is the empty project template.
+  Scripts: panel_photos.py no longer reads KiCad DRC / ERC report .json files as EasyEDA panels; readme_links.py keeps the
+  links of a README that no longer downloads. Gone from GitHub since they were added: butchwarns/Eurorack_Bus_Board (p235),
+  DatanoiseTV/USB-C-Eurorack-PSU (p186), DatanoiseTV/PicoADK-Eurorack-Module; their rows and links are unchanged.
+  Photos checked by eye (5 real ones added back, 13 plots and screens excluded); 10 BOMs generated from schematics, 5 of them
+  with the schematic / board warning. Overlap with the commercial table on claude/diy-commercial to settle at the split: VCO Maximus
+  (p1190, c370). The new repos are not in the media mirror.
 
 ## Multi-board folders (prep for the bulk run)
 

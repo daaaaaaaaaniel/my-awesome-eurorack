@@ -1,0 +1,40 @@
+board	qty	references	value	footprint
+myriad_0.5	2	C1, C3	10u	Capacitor_SMD:C_0805_2012Metric
+myriad_0.5	3	C2, C33, C35	470p	Capacitor_SMD:C_0603_1608Metric
+myriad_0.5	16	C4, C5, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C36, C37	100n	Capacitor_SMD:C_0603_1608Metric
+myriad_0.5	4	C20, C21, C22, C23	1nF	Capacitor_SMD:C_0603_1608Metric
+myriad_0.5	6	C24, C25, C26, C28, C29, C30	4.7n C0G	Capacitor_SMD:C_0805_2012Metric
+myriad_0.5	1	D1	1N4148WS	Diode_SMD:D_SOD-323
+myriad_0.5	5	Q1, Q2, Q4, Q6, Q8	MMBT3906	Package_TO_SOT_SMD:SOT-23
+myriad_0.5	4	Q3, Q5, Q7, Q9	MMBT3904	Package_TO_SOT_SMD:SOT-23
+myriad_0.5	1	R1	1.8, >24mW	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	4	R2, R3, R6, R7	5.1k 0.1%	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	1	R4	4.7k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	1	R5	470k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	12	R8, R10, R11, R12, R15, R16, R17, R18, R19, R20, R21, R22	33k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	1	R9	100k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	1	R13	6.8k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	7	R14, R31, R32, R33, R88, R95, R96	1k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	4	R23, R24, R86, R89	68k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	14	R25, R26, R61, R70, R72, R73, R74, R75, R79, R80, R81, R82, R90, R91	10k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	6	R27, R30, R62, R71, R87, R92	47k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	6	R28, R29, R56, R65, R93, R94	100k 0603	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	16	R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49	100k	Resistor_SMD:R_0402_1005Metric
+myriad_0.5	4	R50, R51, R52, R53	33k_0402	Resistor_SMD:R_0402_1005Metric
+myriad_0.5	4	R54, R55, R63, R64	1.2k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	4	R57, R59, R66, R68	330	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R58, R67	3.3k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R60, R69	5.1k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R76, R83	7.5k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R77, R84	2k	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R78, R85	DNP	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	2	R97, R98	0R0	Resistor_SMD:R_0603_1608Metric
+myriad_0.5	1	RV1	B100k	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_CircularHoles
+myriad_0.5	5	RV4_VCA_Shape1, RV-CV1, RV-CV2, RV-CV3, RV-CV4	100k	Eurocad:Alpha9mmPot
+myriad_0.5	3	S1, S2, S3	PEC11R-4215F-S0024	digikey-footprints:Rotary_Encoder_Switched_PEC11R
+myriad_0.5	1	SW1	TS-1187A-B-A-B	emutelab:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2
+myriad_0.5	1	U1	~	emutelab:Round
+myriad_0.5	2	U2, U3	CJ431 SOT-23	Package_TO_SOT_SMD:SOT-23
+myriad_0.5	6	U4, U8, U10, U11, U12, U13	TL074	Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+myriad_0.5	1	U5	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+myriad_0.5	2	U7, U9	TLV9002	Package_SO:VSSOP-8_3x3mm_P0.65mm

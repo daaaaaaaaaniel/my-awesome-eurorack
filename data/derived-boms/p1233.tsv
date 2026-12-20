@@ -1,0 +1,85 @@
+board	qty	references	value	footprint	Description
+complex-vco_ranged	21	C1, C5, C6, C9, C11, C12, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C26, C27, C28, C37, C38	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	Unpolarized capacitor
+complex-vco_ranged	5	C2, C4, C7, C10, C13	1uF [FILM]	Synth:C_RECT_MKT_1uF	Unpolarized capacitor
+complex-vco_ranged	2	C3, C8	1nF [FILM]	Synth:C_RECT_WIMA_0.1uF	Unpolarized capacitor
+complex-vco_ranged	2	C24, C25	47uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	Polarized capacitor
+complex-vco_ranged	4	C29, C30, C31, C35	1200pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	Unpolarized capacitor
+complex-vco_ranged	8	C32, C33, C34, C36, C39, C40, C41, C42	100pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	Unpolarized capacitor
+complex-vco_ranged	2	D1, D2	1N5819WS	Diode_SMD:D_SOD-323_HandSoldering	40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323
+complex-vco_ranged	1	H1	POWER_CONN	Synth:IDC-Header_2x05_P2.54mm_Vertical	
+complex-vco_ranged	1	J1	TRI_OUT_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J2	PULSE_OUT_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J3	SAW_OUT_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J4	SINE_OUT_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J5	SUB_OUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J6	PULSE_OUT_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J7	SAW_OUT_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J8	TRI_OUT_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J9	MIX_OUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J10	RING_OUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J11	SYNC_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J12	1V_OCT_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J13	FM_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J14	PWM_A	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J15	SYNC_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J16	FM_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J17	PWM_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J18	1V_OCT_B	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J19	A>B_LVL_CV	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J20	B>A_FM_CV	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J21	SUB_LVL_CV	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J22	RING_CV	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+complex-vco_ranged	1	J23	A_TRI_PULSE_SW	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	Generic connector, single row, 01x03, script generated
+complex-vco_ranged	1	J24	A_SAW_PULSE_SW	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	Generic connector, single row, 01x03, script generated
+complex-vco_ranged	1	J27	B_SINE_SAW_SW	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	Generic connector, single row, 01x03, script generated
+complex-vco_ranged	2	Q1, Q2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23
+complex-vco_ranged	11	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R67	1K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	18	R11, R12, R13, R28, R44, R45, R46, R60, R63, R89, R105, R106, R107, R108, R109, R110, R111, R112	100K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	8	R14, R19, R20, R26, R47, R51, R53, R58	47K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R15, R48	150K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	7	R16, R18, R21, R22, R49, R52, R54	100K [0.1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R17, R50	1M [0.1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	6	R23, R55, R101, R102, R103, R104	1M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	14	R24, R25, R34, R38, R42, R56, R57, R68, R72, R76, R88, R90, R91, R125	10K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	4	R27, R40, R59, R74	22K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R29, R61	5K6	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R30, R62	24K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R31, R64	1M5	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R32, R65	1K8	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R33, R66	620R	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	9	R35, R36, R69, R70, R79, R82, R84, R85, R123	10K [1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R37, R71	62K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R39, R73	25K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R41, R75	30K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R43, R77	12K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R78, R83	10K [0.1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R80	390R	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R81	18K	Synth:R_Default (DIN0207)	Resistor
+complex-vco_ranged	2	R86, R87	39K [1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R92	8K2	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	2	R93, R94	10R	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	6	R95, R97, R98, R114, R121, R122	20K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	4	R96, R99, R100, R115	220R	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R113	750K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R116	18K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	4	R117, R118, R119, R120	20K [1%]	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	1	R124	27K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+complex-vco_ranged	12	RV1, RV3, RV4, RV7, RV9, RV10, RV15, RV16, RV17, RV19, RV21, RV24	B100K	Synth:Potentiometer_TT_P0915N	Potentiometer
+complex-vco_ranged	2	RV2, RV8	B10K	Synth:Potentiometer_TT_P0915N	Potentiometer
+complex-vco_ranged	4	RV5, RV6, RV11, RV12	10K	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	Trim-potentiometer
+complex-vco_ranged	1	RV13	100K	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	Trim-potentiometer
+complex-vco_ranged	1	RV14	50K	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	Trim-potentiometer
+complex-vco_ranged	1	SW1	B_PULSE_SAW_SW	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW4	B_TRI_SINE_SW	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW6	SYNC_A_TOG	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW7	LFO_TOGGLE	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW8	SYNC_B_TOG	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW9	SW_POL	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	1	SW10	SW_SUB_RANGE	Synth:SW_default	Switch, single pole double throw
+complex-vco_ranged	2	U1, U3	AS3340	Synth:SOIC-16	Voltage Controlled Oscillator (VCO), DIP-16/SOIC-16
+complex-vco_ranged	3	U2, U4, U8	TL074	Synth:SOIC-14	Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14
+complex-vco_ranged	1	U5	TL072	Synth:SOIC-8	Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8
+complex-vco_ranged	1	U6	CD4053B	Synth:SOIC-16	CMOS triple 2-channel analog multiplexer/demultiplexer, TSSOP-16/DIP-16/SOIC-16
+complex-vco_ranged	1	U7	4013	Synth:SOIC-14	Dual D  FlipFlop, Set & reset
+complex-vco_ranged	1	U9	TL072	Synth:SOIC-14	Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8
+complex-vco_ranged	1	U10	SSI2164	Synth:SOIC-16	Quad VCA, SOIC-16
