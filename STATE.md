@@ -340,6 +340,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   generate.py will refuse their v26 stamps once v27 is applied. The work branch's new row p1146 is web-sourced, not v27's.
   p930 is NOT held by a ruling: rerun_rows.py reads its trailing '[Mod Matrix Mixer 2x4x2\.brd$]' file filter as a hand note.
   Under v27 it reads both (6 DIL08 chips + 2 SMD trimmers, pot:3223W) and moves with p580 / p648 - a 40th change.
+  p918 Wobbler2 is blank on an agent's note (a4d5d041a) that its main board reads 0 parts; v27 reads that board: 123 SMD, and
+  36 THT that are 30 diodes valued 'yellow' and 6 'R' valued '10kB' - LEDs and pots by value. Proposal: SMD, by hand note.
   Pinning for the re-run: --pin-all for rows sharing a folder, rows with files outside their folder and p851 p931 p1076
   p1086 p866 p898 p1055 p554 p912 p930; everything else unpinned, the zipped-EasyEDA rows p01 p630 p1131-p1136 included.
 - 2026-10-24 **v27 judgement calls, waiting on the user / d before applying**: (1) **SMD panel parts count as 'SMD
