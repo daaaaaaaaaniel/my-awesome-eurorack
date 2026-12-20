@@ -1,0 +1,32 @@
+.gitignore
+Fabrication/HackableDelay v1.0.zip
+Fabrication/HackableDelay v1.1.zip
+HackableDelay - BOM with Shopee Links.xlsx
+HackableDelay - Back Graphics.svg
+HackableDelay - Front Graphics.svg
+HackableDelay v1.1 - Schematic.pdf
+HackableDelay v1.1 - Schematic.png
+HackableDelay v1.1 - Schematic.svg
+HackableDelay.kicad_pcb
+HackableDelay.kicad_pro
+HackableDelay.kicad_sch
+Images/somatosonic.png
+LICENSE
+Legacy Versions/v1.0/HackableDelay - Back Graphics.svg
+Legacy Versions/v1.0/HackableDelay - Front Graphics.svg
+Legacy Versions/v1.0/HackableDelay.kicad_pcb
+Legacy Versions/v1.0/HackableDelay.kicad_pro
+Legacy Versions/v1.0/HackableDelay.kicad_sch
+README.md
+SVG/HackableDelay-B_Cu.svg
+SVG/HackableDelay-B_Mask.svg
+SVG/HackableDelay-B_Paste.svg
+SVG/HackableDelay-B_Silkscreen.svg
+SVG/HackableDelay-Edge_Cuts.svg
+SVG/HackableDelay-F_Cu.svg
+SVG/HackableDelay-F_Mask.svg
+SVG/HackableDelay-F_Paste.svg
+SVG/HackableDelay-F_Silkscreen.svg
+bom/HackableDelay - .html
+docs/Hackable Delay - Back Thumbnail.jpg
+docs/HackableDelay - Front Thumbnail.jpg

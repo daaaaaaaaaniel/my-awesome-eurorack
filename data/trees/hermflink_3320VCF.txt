@@ -1,0 +1,8 @@
+LICENSE
+README.md
+vcf1 schematics.pdf
+vcf1-cache.lib
+vcf1.kicad_pcb
+vcf1.net
+vcf1.pro
+vcf1.sch

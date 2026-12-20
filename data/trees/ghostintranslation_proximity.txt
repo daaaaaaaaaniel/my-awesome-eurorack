@@ -1,0 +1,5 @@
+README.md
+docs/assets/proximity-1.jpg
+docs/assets/proximity_manual_diagram.svg
+docs/assets/user-manual.md
+docs/user-manual.pdf
