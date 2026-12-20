@@ -1,0 +1,49 @@
+### repo: benjiaomodular/HackableDelay   branch: main   module: .
+### sha: f1c9493 (files fetched at this commit)
+
+=== README: README.md ===
+10:- `HackableDelay.kicad_sch` — schematic
+14:## Schematic
+16:![HackableDelay Schematic](HackableDelay%20v1.1%20-%20Schematic.png)
+24:The `Fabrication` folder contains ready-to-order Gerber/drill packages (e.g. `HackableDelay v1.1.zip`) for the PCB itself. To get a working module you'll also need panel graphics and a parts order.
+43:### Bill of materials
+45:`HackableDelay - BOM.csv` lists all components with references, values, footprints, and quantities. `HackableDelay - BOM with Shopee Links.xlsx` is the same BOM with sourcing links (Philippines/Shopee-specific — substitute equivalents from your preferred supplier). An HTML version is available in `bom/`.
+51:## License
+53:[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)
+--- brand/creator signals ---
+45:`HackableDelay - BOM.csv` lists all components with references, values, footprints, and quantities. `HackableDelay - BOM with Shopee Links.xlsx` is the same BOM with sourcing links (Philippines/Shopee-specific — substitute equivalents from your preferred supplier). An HTML version is available in `bom/`.
+--- README head ---
+# Hackable Delay
+
+A hackable delay circuit for eurorack modular synthesizers, designed in KiCad.
+
+![HackableDelay](docs/HackableDelay%20-%20Front%20Thumbnail.jpg)
+![HackableDelay](docs/Hackable%20Delay%20-%20Back%20Thumbnail.jpg)
+
+## Files
+
+- `HackableDelay.kicad_sch` — schematic
+- `HackableDelay.kicad_pcb` — PCB layout
+- `HackableDelay.kicad_pro` — KiCad project file
+
+## Schematic
+
+![HackableDelay Schematic](HackableDelay%20v1.1%20-%20Schematic.png)
+
+## Tools
+
+- [KiCad](https://www.kicad.org/) 8.x or later
+
+## Fabrication
+
+The `Fabrication` folder contains ready-to-order Gerber/drill packages (e.g. `HackableDelay v1.1.zip`) for the PCB itself. To get a working module you'll also need panel graphics and a parts order.
+
+
+=== LICENSE: LICENSE ===
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Benjie Jiao x SOMATOSONIC
+
+You are free to:
+
+=== BOM: NONE IN MODULE ===

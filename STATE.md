@@ -10,8 +10,8 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 | phase | state | output |
 |---|---|---|
 | 0 — conventions | done | `CLAUDE.md` |
-| 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added |
-| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN) | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 344 IN / 35 OUT / 3 DEFERRED of 382 repos (347 starred + 35 user-added; 2026-10-08); 1,468 module dirs detected (upper bound) |
+| 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added. **Top-up 2026-10-22:** 360 starred; 7 more added (page 12), 1 rename logged. **Top-up 2026-12-19:** 400 starred; 57 more added (page 14), 4 account renames logged |
+| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, 3 of them REVIEW, waiting on d | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 399 IN / 44 OUT / 3 DEFERRED / 3 REVIEW of 449 repos (2026-12-19); 1,468 module dirs detected (upper bound) |
 | pilot | done, corrected once | 13 rows from a 31-repo seeded sample (`data/pilot-sample.tsv`) |
 | 3 — bulk enrich | **done** except d's rulings — 993 rows (2026-09-26 12:55); 131 questions wait in `data/needs-ruling.tsv` | `data/modules.tsv` |
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
@@ -209,11 +209,31 @@ Bucket `DEFERRED` in `data/triage.tsv` — excluded from the bulk run, not forgo
 
 ## Open questions from the rulings
 
-All open questions live in `data/needs-ruling.tsv` (2026-09-26 12:55: 131). Groups: Rebel / TiNRS /
-allcolours (prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
-`claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs +
-6 Fuzz pedal clones), dev boards made for one specific module (Addatone ARM_Dev_Board, Sol breakouts,
-tkilla64 helpers), RebelTechnology VactrolMixer SMD board.
+Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
+an answer wait. Real blockers go in "Blocking decisions" above.
+
+**Module questions** live in `data/needs-ruling.tsv` (139 lines on 2026-12-19), one line per repo + folder - or, off
+GitHub, host + path split from the line's own URL. Keys are copied from a source, never composed. Groups: Rebel / TiNRS /
+allcolours (98 lines: prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
+`claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs incl. 6 Fuzz pedal
+clones), RebelTechnology VactrolMixer SMD board, and the five handwritten rows still open (3, 17, 18, 19, 25; archived in data/handwritten-origin.csv - 5 IN as p1146, 7 OUT, 2026-10-23).
+
+**Policy questions** are listed here, one dated entry each: the question, where the evidence is, and which
+needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the ruling where it applies.
+- 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
+  retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
+  original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
+  (uncommitted). Waiting on it: needs-ruling rows 18 and 19 (the modified VCF-1s; row 7 YuSynth noise was ruled OUT 2026-10-23); the Skull &
+  Circuits VCF-1 exclusion is not recorded in the exclusion files until this is settled (needs-ruling line for
+  handwritten row 17 since it left the CSV, 2026-10-24).
+- 2026-10-23 **Layout vocabulary**: is perfboard written `protoboard`, and does a breadboard plan ('Breadboard
+  Prototype.diy') count as a layout? Evidence: 22 rows whose own folder holds stripboard / perfboard files but whose
+  `layout` does not say so (bummbummgarage 15, PierreIsCoding 3, VincentPeters 3+), and EuroPi's stripboard build has
+  no row although CLAUDE.md names it. Nothing in needs-ruling.tsv waits on it yet.
+- 2026-09-28 **CPL readiness grade as a table column** (CLAUDE.md, CPL section: 'whether the grade becomes a column is
+  d's call'). Evidence: `data/cpl-rows.tsv`.
+- 2026-10-23 **Reorganise STATE.md** so distinct things (status, rulings, the dated log, environment notes, open
+  questions) are not mixed in one long file that is rarely read in full.
 
 ## Next steps (pilot phase — historical, done)
 
@@ -788,6 +808,168 @@ tkilla64 helpers), RebelTechnology VactrolMixer SMD board.
   pages (p1108, p313) in readme-links-add.tsv as kind site.
   Worked from a scratch clone in the VM home: the bus volume filled (3.8 MB free) after ~64 MB of schematic BMPs
   were downloaded into _to_delete/ and deleted - df did not give the space back. Never download images onto the bus.
+- 2026-10-22 (d): **star-list top-up 2** - the eurorack list grew 351 -> 360 (pages 1-12, 30 each). Diffed against the
+  inventory: 10 starred repos not in it. 2 are d's 2026-10-08 skips (Eurorack-Panel-Designer, Seed3-DevKit-Eurorack: unchanged).
+  1 is a rename: belllabsynth/Slew-Limiter is now mbelllab/Slew-Limiter, same HEAD 8a54a53 - the inventory key stays
+  belllabsynth/Slew-Limiter (renaming it would touch 12 files incl. the CSV's links; GitHub redirects the old URL).
+  7 added (page 12, SHAs via ls-remote, trees in data/trees/): triage 6 IN, 1 OUT. Rulings (d 2026-10-22):
+  finnglink/euro-solar IN with no design files (README parts list + .stl panel: 'so simple it doesn't need a schematic'
+  - a one-repo ruling, not a rule; CLAUDE.md unchanged at d's word); finnglink/jaspers-qr OUT (QR mount + case, CAD on
+  Onshape only; its case is Rackforge, already in cases.md); finnglink/expressor's main-pcb, jack-pcb and busboard (with
+  the 10-to-3-pin adapter, its gerber zip named 'untested') are ONE module; finnglink/i2c2midi_w_backpack is derived from
+  attowatt/i2c2midi (creator lineage + '(modified)' at rowing; MK1 vs MK2 still to settle). No case-accessories section
+  in cases.md (d). Also starred now: Fihdi/BIPO, Fihdi/SVF12 and the 3 poetaster repos, already user-added - left as is.
+  runlist.tsv regenerated: the 7 repos' 10 dirs are todo, not yet prefetched or rowed.
+- 2026-10-22 (d: 'step 2'): top-up 2 rowed -> p1125-p1129 (10 dirs: 5 rows, 3 skips, 2 rulings). Evidence fetched by
+  running components.sh / extract.sh directly: prefetch.sh's `split -n l/N` is GNU-only and fails on macOS.
+  p1125 kilter (Rene Schmitz + catrax; 6HP measured), p1126 LIN (Panel blank: README title '4hp', description '6hp', no
+  panel files), p1127 EURO-SOLAR (schematic and layout n/a; components blank - no footprint source; Panel 16HP · 3D via
+  panel-includes.tsv, d's approval; 1U in notes), p1128 G.N.O.S.I.S. (creator Look Mum No Computer + Music Weasel: title
+  block '© Fred Roessler / Music Weasel', README 'inspired by Look Mum No Computer's 2001 keyboard sequencer'; both src/
+  PDFs are Eeschema schematics; 48HP measured; components blank - BOM names no package for 1 part), p1129 Expressor
+  (creator Finn Glink from LICENSE; one row for main-pcb + jack-pcb + busboard per d, components from main-pcb's BOM;
+  prototype ? on the adapter's 'untested' gerber name). Expressor's 3 hardware folders -> skips.tsv (part of p1129).
+  i2c2midi_w_backpack MK1 / MK2 -> needs-ruling.tsv: both folders are byte-identical to attowatt/i2c2midi (blob hashes
+  match); the fork changes only firmware. Build-step photos (README How To / Assembly) of euro-solar and expressor ->
+  photo-excludes.tsv. readme_links.py re-run: 5 new links (2 PayPal tip links read shop-?, for d's review). No generated
+  BOMs needed: every new KiCad row ships a BOM.
+- 2026-10-22 (d): **i2c2midi_w_backpack IN** - 'include the i2c2midi because it changes the hardware in a small way: it adds
+  a nRF52840'. -> p1130 'i2c2midi wireless teletype backpack (modified)' (attowatt + finnglink) at hardware/hardware-MK2;
+  hardware-MK1 -> skips.tsv as superseded (as attowatt's own MK1). The repo's board files are attowatt's MK2 unchanged
+  (Teensy), so components / layout / schematic describe that board; notes link attowatt's MK2 and name the nRF52840;
+  prototype ? (roadmap 'get PCBs fabricated' unticked). Its two needs-ruling lines removed.
+- 2026-10-22 (d): **retire the handwritten rows** - the 24 module rows the CSV started with are copied as frozen
+  bytes by generate.py and are not in modules.tsv, so the website (built from modules.tsv) has never shown them.
+  d: move them out of the loop, once each is covered exactly once by a generated row. Plan, NOT STARTED:
+  (1) ingest the ~15 GitHub-backed ones normally (runlist status 'curated' today); (2) diff each against its
+  handwritten row and bring d the differences (lineage, '(modified)' names, notes, the Crimps SMD ruling carry over
+  with a 'user:' basis); (3) website-sourced rows for the off-GitHub ones (d: 'if they have linked websites outside of
+  github, its ok to use that') - needs generate.py to accept a URL + date-checked instead of repo + SHA; (4) archive
+  the handwritten rows (e.g. data/handwritten-origin.csv), switch generate.py over, reword CLAUDE.md rule 2.
+  Rulings so far: NLC Squid Axon OUT ('I know it isn't open source'; already c145 in the commercial table);
+  Skull & Circuits VCF-1 OUT -> commercial table c770 on claude/diy-commercial (terms forbid selling replicas, public
+  use needs permission); Kinks needs no row of its own (p699, pichenettes/eurorack). Still to settle for the 5 other
+  off-GitHub rows: none states a licence; Schmitz YASH and YuSynth noise may be +/-15 V designs.
+- 2026-10-22 (d: 'start step 1'): **15 stand-ins for the GitHub-backed handwritten rows** -> p1131-p1145 in modules.tsv.
+  New `data/handwritten-map.tsv` (hrow = the handwritten row's logical CSV row, id): generate.py keeps those ids OUT
+  of the CSV (the handwritten originals stay, nothing appears twice) and lists them in a stand-ins section of
+  enrichment-audit.md; the site (built from modules.tsv) will show them once merged. CSV unchanged, checked by diff.
+  Judgement fields follow the handwritten rows (creator_basis 'user: handwritten CSV row N') except where the repo says
+  more: Kra Pao -> 'Thomas White + Voxmachina' (README 'based on the original design from Thomas White, core design used
+  with permission'), Leo Leo -> 'Serge + Voxmachina' (README 'based on the first original Serge Programmer'). 37 field
+  differences in all, for d's review (mostly licences the repos state, schematic links where x was written, the six
+  Voxmachina components THT -> blank, SampleHold SMD -> both). Repos added as user-added: m0xpd/sample-and-hold,
+  thismatters/EurorackSampleHold, yorkmodular/opto3.5. Encore counted at its current boards only (PCBs/Faulty_v1 left
+  out, filter); Flip pools main + control board (control folder -> skips.tsv). Not done: suessspeise's VCF-1 (modified)
+  - a modified Skull & Circuits design in the DEFERRED suessspeise/sdiy repo - needs d's ruling.
+  **macOS:** components.sh's xlsx/ods BOM path used `mktemp --suffix` (GNU-only); on macOS every spreadsheet BOM read
+  as a failed fetch. Fixed with `mktemp -d` + a named file; output on Linux is unchanged, so detector_version stays 25.
+- 2026-10-23 (d: Cha Cha's EasyEDA, gerbers, BOM.xlsx and Tayda list are all in the repo - why not found?): **detector v26**.
+  Two causes. (1) EasyEDA exports were zipped (some zip-in-zip); the detector read only loose .json - a repo-content gap,
+  same on Linux. Fixed (data/zip_json.py), plus pad-based mounting for part-named EasyEDA packages. (2) macOS: Homebrew
+  python lacks openpyxl, and the crash was swallowed, so every .xlsx BOM run here read as absent - .venv added. d asked
+  whether rule changes this week came from the environment rather than repos: the mktemp / xargs -d / openpyxl /
+  soffice fixes are environment-only (portability, Linux output unchanged); the zip + pad reading is from the repos.
+  The `unzip` binary first used for (1) was replaced with Python zipfile so Linux cannot silently lose it. A fetch
+  failure now blocks the gerber fallback (p739 read THT from gerbers on macOS only because its .ods BOM failed).
+  Preview over 234 candidate rows: 11 genuine changes applied (p01, p217, p310, p623 -> THT; p630 Hihat Rev2 -> both;
+  p1131-p1136 Voxmachina -> THT, matching the handwritten rows). NOT applied: 28 flat-folder rows (GroundGrown, TINRS)
+  pooled 71 boards because the preview omitted --pin-all - pinned re-run: 0 changes; p732 / p739 / p883 (.ods BOMs, no
+  soffice here - cloud values kept); p1140 Flip / p1141 Encore (one-off filters not in comp_pins.tsv - re-run would drop
+  boards; KiCad / Eagle, unaffected by v26); p1129 HELD (hand note). SampleHold p1144 `both` checked: 16 real THT caps.
+  Open: record Flip / Encore filters in data/comp_pins.tsv; a Linux parity check once d has Docker set up locally.
+- 2026-10-23 (d: 'go with the per-row stamp'): **per-row detector stamps + Linux parity run.** 1,000+ stamp-only lines per
+  upgrade hid the real changes, and the blanket bump meant generate.py could never catch a row that should have been
+  re-run. Now detector_version = the version a row last actually ran at; rerun_rows.py stamps only rows it ran and never
+  applies a 'fetch failed' result; generate.py's CHANGED_PATHS names the detector paths each version changed (v25 BOM;
+  v26 every detector path but KiCad) and refuses only rows a newer version could have moved. Stamps rebuilt from git:
+  24 for rows at the v24 full re-run, 25 for v25's MI rows and rows created at v25, 26 for the 11 v26 rows. That left 542
+  rows refused - the rows the old blanket stamp had claimed without running. All 549 (+ this week's KiCad rows, run on macOS
+  with the xargs bug) re-run in docker/linux.Dockerfile (Ubuntu, mawk, LibreOffice), pinned: **0 verdict changes**, 0
+  failures; 4 MI rows re-applied unpinned to keep their superseded notes. Net basis-text changes: p117, p186 (EasyEDA pads
+  read, v26), p1110 (v23 stub wording), p1140 (board order). Stamps now 24: 476, 25: 6, 26: 560. Found on the way:
+  rerun_rows.py never matched `gerber paste+drill` bases, so no upgrade since v22 re-ran those 7 rows - fixed. Encore p1141
+  pinned in comp_pins.tsv. The three .ods rows match the cloud values with LibreOffice installed here.
+- 2026-10-23 (d): **handwritten-row stand-ins reviewed - the stand-ins' values stand.** The 37 field differences between
+  the 15 GitHub-backed handwritten rows and their stand-ins p1131-p1145 (handwritten-review.md, d17d8f3): schematic? 12
+  (deep links where the handwritten rows wrote x), License 10 (licences the repos state), components 7, layout 3, link 2,
+  creator 2 (Kra Pao 'Thomas White + Voxmachina', Leo Leo 'Serge + Voxmachina', from their READMEs), Type of Module 1
+  (Sigma). Rulings: the 30 differences outside components - d: 'All the rest look good' -> the stand-in value is kept.
+  Voxmachina components x6 - d: Cha Cha's EasyEDA, gerbers and BOM 'are all right in the repo' -> detector v26 reads the
+  zipped EasyEDA boards; all six now THT, equal to the handwritten rows. SampleHold p1144 components: stand-in `both`, the
+  handwritten row `SMD`; d asked which is correct - the board has 57 SMD parts and 16 real THT capacitors (9 radial
+  electrolytics, 7 film box caps), so the 2026-09-26 threshold (6+ THT passives beside SMD = both) gives `both`; d did not
+  override. When the handwritten rows are archived (retirement step 4), the stand-ins enter the CSV with these values.
+  handwritten-review.md deleted after this record (it is in git history at d17d8f3 / a4aa136).
+- 2026-10-23/24 (d): **retirement step 3 - web-sourced rows; handwritten rows 5 IN, 7 OUT, 3 and 25 left for a later ruling.**
+  The four off-GitHub handwritten rows' pages were fetched (this Mac reaches non-GitHub hosts). d: 'row 7 out', 'row 5 in',
+  'others go into the needs-ruling.tsv'. Row 7 (YuSynth Noise / S&H, +/-15 V, 5U, 'private use only') -> skips.tsv (it was
+  already in diy-commercial-excluded.tsv on claude/diy-commercial). Rows 3 (Schmitz YASH: +/-15 V schematic, page 'Will it also
+  run on 12V? Yes it does.') and 25 (Haible ASR: one +/-15 V schematic GIF) keep their needs-ruling lines, rewritten with the
+  fetched evidence. **Design** (proposed to d; d ruled row 5 IN on it without objection): `data/web_fetch.py` records each page
+  in `data/web-sources.tsv` (url, status, bytes, sha256, fetch date) and every link / image on it in `data/web-links.tsv`; a
+  linked file is fetched with `--from PAGE` and refused unless the page links it. Page bytes go to git-ignored
+  `data/web-cache/` (the pages assert copyright; the hash proves which bytes were read). A web row: repo = host, module_dir =
+  path, sha = 'sha256:' + 12 hex, date = fetch date; generate.py checks all of them against web-sources.tsv and that every
+  schematic / photo / build URL is a fetched link of the page. Not done: Wayback copies (an outward publish - d not asked).
+  **p1146** Rene Schmitz + Eddy Bergman YASH (modified), stand-in for handwritten row 5 (handwritten-map.tsv): stripboard, THT
+  (Stated: BOM and layout images, all DIP ICs / axial parts), schematic = the page's schematic JPG, photo = 'S-H finished.jpg';
+  Kosmo-format build, recorded in the follow-up. Differences from the handwritten row: schematic? x -> the JPG link, layout
+  'stipboard' -> 'stripboard', photo blank -> the finished-build photo; everything else equal. CSV unchanged (checked by cmp).
+- 2026-10-24 (d: 'why not go ahead with step 4 now? i think the four-step plan was formulated without any recognition that
+  needs-ruling.tsv exists as a valid location for modules'): **retirement step 4 done - the handwritten rows are out of the CSV.**
+  The 26 logical rows as last published (header, legend, 24 modules; prototype / Panel / photo / build cells and the Crimps
+  override included) are archived byte-for-byte in `data/handwritten-origin.csv`. generate.py copies only its first two lines
+  (header, legend) and projects every module row from modules.tsv: CURATED_OVERRIDES, the baseline commit read and
+  curated-panel-photos.tsv are no longer used; handwritten-map.tsv is a record (hrow -> id) and no longer keeps rows out.
+  CSV: 1053 -> 1045 logical rows; header, legend and every generated row unchanged; the 16 replacements (p1131-p1146)
+  appended. Fate of the 24: 16 replaced (p1131-p1146); row 9 Kinks = p699 (now in handwritten-map.tsv); OUT: 7 YuSynth
+  (skips.tsv), 26 Squid Axon (skips.tsv); in needs-ruling.tsv: 3 Schmitz YASH, 18 and 19 the modified VCF-1s, 25 Haible ASR,
+  and 17 Skull & Circuits VCF-1 (ruled OUT 2026-10-22, c770, but held out of the exclusion files until the licence-category
+  policy - so it went to needs-ruling.tsv rather than skips.tsv). Cell differences not reviewed before: p1146 photo (the
+  finished-build photo), p1143 m0xpd Sample and Hold panel `6HP · kicad` (handwritten row blank). CLAUDE.md rule 2 reworded
+  (never hand-edit the CSV; header + legend frozen; the archive is never edited); runlist.py reads the archive instead of
+  commit 6ce3817.
+- 2026-10-23 (d: 'Record the hosting-based description in STATE.md as the current state of the split (not a ruling),
+  with the counterexamples'): **how the open-source / commercial table split actually falls - a description, NOT a
+  ruling.** d's reading: it follows 'data availability and parsing' more than 'a coherent and unified position on
+  licence policy'. Checked against both tables, the deciding variable is hosting, not licence wording:
+  (1) a GitHub repo with design files -> open-source table, whatever the licence, including none (of 1,082 modules.tsv
+  rows, 332 have a blank licence and 63 'open source, no licence named'); GitHub repos were excluded for having no design
+  files (OmsInSerial), never for their licence. (2) Off GitHub with a public schematic -> commercial table, whatever the
+  licence; its `open_source` column labels rows already there, it did not sort them. (3) Exceptions: the off-GitHub
+  handwritten rows sit in the open-source table only as legacy (Schmitz YASH, Eddy Bergman YASH / VCF-1, YuSynth
+  noise, j. haible ASR); licence rulings moved Skull & Circuits VCF-1 (c770) and NLC Squid Axon (c145) out; Bastl's
+  GitHub-hosted CC-BY-SA schematics (7 rows) are in the commercial table under the 2026-09-26 closed-hardware ruling
+  (commercial product, schematics only, no layout).
+  Counterexamples to 'a standard licence -> open-source table': Befaco 53 rows CC-NC-SA (c299-c351), 4ms Looping Delay
+  c644 CC BY-NC-SA while 4ms RCD / SCM p321 / p322 (same licence, GitHub) are in the open-source table, North Coast
+  Synthesis ~14 rows GPL v3 / public domain, ILSE in both tables (p243 GitHub, c313 Befaco kit page).
+  Context: d said table placement is a holistic call - licence, production files (gerbers, KiCad / Eagle / EasyEDA,
+  stripboard layout), and whether the module is available only non-commercially (Befaco 'a thriving commercial
+  business'; many small NC makers have no distributor). Evidence list: nc-licensed-rows.xlsx (256 NC / personal-use rows
+  in both tables with a 'schematic only' column and shop links; uncommitted, repo root). Open: the licence / placement
+  policy itself, Skull & Circuits VCF-1 and its two modified versions (suessspeise, Eddy Bergman) - no ruling yet.
+- 2026-12-19: **star-list top-up 3** (branch claude/star-topup-3-6ee28d, from the work branch) - the eurorack list grew
+  360 -> 400. 63 starred repos were not in the inventory: 2 are d's earlier skips (Eurorack-Panel-Designer,
+  Seed3-DevKit-Eurorack), 4 are repos already listed under an older account name (skips.tsv), 57 added (page 14): 46 IN, 8 OUT,
+  3 REVIEW (kay-lpzw/TRAM8, Befaco/midithing, hermflink/3320VCF - needs-ruling.tsv).
+  **113 rows, p1147-p1259**; CSV now 1,156 module rows. Two collections make up over half: lennartquerter/euro-rack-synth (Lenimal, 35)
+  and bread-modular/big-modular (25; 23 of them marked X or ?, mostly not built yet). Most other repos are one row.
+  Folders without a row: 129 new lines in skips.tsv, plus 5 for renames (27 are batguitars/eurorack's copies of the Mutable folders).
+  needs-ruling.tsv: 8 new lines (the 3 REVIEW repos, 4 Lenimal bench tools / dev boards, MOD1 one row or one per firmware).
+  kstammits/Shady was renamed kstammits/Mutable and now holds several modules: p267 points to its Shades/ folder; Beads is
+  p1147; Jinx/ and Kinks/ are moved copies of p02 and p1137.
+  **Components checked by hand, detector v26 kept as it is** (v27 on claude/kicad-unclassified-56ca17 not merged). Wrong v26 verdicts
+  corrected, each with the reason in comp_basis: p1151, p1152, p1187 (v26 said both: its `DIP-` test also matches the SMD optocoupler
+  footprints SMDIP-4 / SMDIP-6 - not in v27's findings), p1155 (Eagle panel parts counted as THT passives), p1223 and p1242
+  (panel-only boards v26 drops; THT). p1202 and p1215 blank: their board file is the empty project template.
+  Scripts: panel_photos.py no longer reads KiCad DRC / ERC report .json files as EasyEDA panels; readme_links.py keeps the
+  links of a README that no longer downloads. Gone from GitHub since they were added: butchwarns/Eurorack_Bus_Board (p235),
+  DatanoiseTV/USB-C-Eurorack-PSU (p186), DatanoiseTV/PicoADK-Eurorack-Module; their rows and links are unchanged.
+  Photos checked by eye (5 real ones added back, 13 plots and screens excluded); 10 BOMs generated from schematics, 5 of them
+  with the schematic / board warning. Overlap with the commercial table on claude/diy-commercial to settle at the split: VCO Maximus
+  (p1190, c370). The new repos are not in the media mirror.
 
 ## Multi-board folders (prep for the bulk run)
 

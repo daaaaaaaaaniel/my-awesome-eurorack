@@ -381,3 +381,70 @@ user-added	poetaster/therack	The rack is a eurorack module which can be used as 
 12	wgd-modular/utf-8-samplified	Arduino nano sample based 8-channel drum module	C	Apr 6, 2025	3c81bd40f5	main
 12	wgd-modular/chambord	Berry based drums for eurorack!	C	Jul 6, 2026	888f8efef6	main
 user-added	craftbeat/Buchla-257-Voltage_Processor	Eurorack voltage processor / ring modulator inspired by the Buchla 257. Mirror of the deleted triglav-modular/Voltage_Processor at the same commit	NONE	Jul 18, 2026	7013e64a2a	main
+12	worldwideweasel/G.N.O.S.I.S.-General-Operator	Touch controller and sequencer eurorack module.	C++	Sep 28, 2026	49c3983	main
+12	Fihdi/LIN	6hp Stereo Headphone/Line level Input	NONE	Oct 22, 2026	7923403	main
+12	catrax/kilter	Resonant multimode eurorack filter loosely based on René Schmitz' MS-20 schematic	HTML	Feb 26, 2023	b9005ce	main
+12	finnglink/expressor	Eurorack expression pedal to CV utility, 2HP Intellijel 1U format	NONE	Sep 17, 2026	43595f0	main
+12	finnglink/jaspers-qr	Preliminary collection of CAD files for my Jaspers QR system + eurorack case	NONE	Dec 19, 2025	18efe3f	main
+12	finnglink/i2c2midi_w_backpack	ESP-based teletype backpack expander version of the i2c2midi, with OSC and MIDI over WiFi / BLE	C++	Jun 11, 2025	7b94935	main
+12	finnglink/euro-solar	A very simple DIY euro rack module to interact with the sun.	NONE	Feb 26, 2024	877d6dd	main
+user-added	m0xpd/sample-and-hold	A Sample & Hold module for Eurorack, based on the LF398	NONE	Aug 5, 2023	4b49a95	main
+user-added	thismatters/EurorackSampleHold	A 1U Eurorack random noise and sample hold module.	NONE	Nov 24, 2024	1873475	main
+user-added	yorkmodular/opto3.5	NONE	NONE	Mar 12, 2025	7f921bb	main
+14	kay-lpzw/TRAM8	NONE	C	Oct 15, 2026	282015e	master
+14	kay-lpzw/LPZW_TRS_MIDI	NONE	NONE	Aug 1, 2023	ee6db95	main
+14	StudioKAT/SRSH	NONE	C	Oct 31, 2026	8a05657	main
+14	StudioKAT/Joystick	NONE	NONE	Jul 2, 2025	d5057e2	main
+14	Eight4aWish/eurorack_electronics	Analogue designs and breadboard layouts: the Dual Pingable LPG, and the board behind Boy.	Python	Dec 17, 2026	a2f3a1e	main
+14	kallikak/EuroDrum	Firmware source and schematics for the 'Hit It!' Eurorack module	C++	Aug 1, 2021	cdd02ae	main
+14	kallikak/CLFM	Cherchez la FM - 4 operator Eurorack voice	C++	Aug 25, 2022	30515e4	main
+14	thorinside/uno-r4-wifi-ableton-link	Arduino UNO R4 WiFi firmware: Ableton Link to Eurorack clock (48 PPQN)	C++	Sep 9, 2026	80aad27	main
+14	CopycatMusic/ComposerMIDICV	4 HP Eurorack USB/TRS MIDI-to-CV module: RP2354A firmware, KiCad hardware and v1.0 manufacturing files.	HTML	Oct 28, 2026	533ff49	main
+14	Gianducaconte/algoradix-hardware	Open hardware for Algoradix, a 12 HP Eurorack module built around the Axoloti Core: interface and connector boards, panel, BOM, docs (CERN-OHL-S-2.0)	TypeScript	Nov 4, 2026	866371c	main
+14	Befaco/midithing	Befaco Midi interface	C++	Oct 14, 2026	cec6bd9	master
+14	Befaco/muxlicer	Befaco Muxlicer information	C++	Oct 4, 2026	10d2a9c	master
+14	Emute-Lab-Instruments/Myriad	NONE	Jupyter Notebook	Jul 6, 2026	b86ab1f	main
+14	jakplugg/Typhoon	Clouds variant	NONE	Sep 9, 2025	69a2fbc	master
+14	jakplugg/uTest	Eurorack version of the Mutable Instruments module tester.	NONE	Sep 15, 2020	95b8bbc	master
+14	TimbreIndustriesCo/BeatsAndBars	NONE	C++	Dec 12, 2026	17934b0	main
+14	ghostintranslation/ds1	Drums and percussive synthesis Eurorack module.	NONE	Nov 24, 2026	f28a348	main
+14	ghostintranslation/nrnss	Eurorack analog minimal stereo panning mixer	NONE	Nov 6, 2026	2988905	main
+14	ghostintranslation/proximity	Eurorack quadraphonic proximity mixer.	NONE	Dec 1, 2026	62b6fa7	main
+14	batguitars/eurorack	Eurorack modules	C++	Dec 3, 2026	1919b28	master
+14	batguitars/module_tester	Test signal generator for Eurorack module	C++	Dec 19, 2026	9f7f508	master
+14	clacktronics/EuroClack_GreenScreen_2350	NONE	C++	Sep 11, 2026	2f0c5d2	main
+14	clacktronics/EuroClack_mini_speaker_MKII	NONE	NONE	Sep 26, 2026	d0c3a20	main
+14	clacktronics/EuroClack_analoge_voltmeter	NONE	HTML	May 3, 2024	709dba1	main
+14	domesticmouse/konstruct-8-modules	Modernized Eurorack hardware rebuild of the Moritz Klein x Erica Synths EDU DIY Konstruct-8 drum Voices and Output Mixer 2	Python	Dec 16, 2026	23f3f7e	main
+14	clacktronics/EuroClack_Formant_LFO	NONE	NONE	Mar 28, 2024	e3fc1d0	main
+14	bread-modular/big-modular	NONE	Python	Dec 19, 2026	6622f59	main
+14	modulove/MOD1	A DIY general-purpose CV/Gate module for Eurorack Modular Synth. It is intended for users to program it themselves and implement functions as they wish.	C++	Dec 6, 2026	2bced92	main
+14	benjiaomodular/HackableDelay	NONE	HTML	Aug 27, 2026	f1c9493	main
+14	benjiaomodular/MiniDiv	A clock divider based on ther CD4040 CMOS IC	HTML	Sep 13, 2025	1427812	main
+14	benjiaomodular/MiniDelay	A simple PT2399 delay for modular synth	HTML	Nov 9, 2024	56cfb16	main
+14	benjiaomodular/MiniOSC	A schmitt-trigger inverter based sawtooth and pulse oscillator module	HTML	Oct 29, 2024	d2b44d0	main
+14	mzourack/TRIGGER-WARNING	passive 2HP Eurorack gate & trigger utility	NONE	Nov 16, 2023	7779dec	main
+14	mzourack/DIKTAAT	performance trigger sequencer	C++	Dec 7, 2026	c18f528	main
+14	benjiaomodular/MiniVerb	A through-hole reverb module for Eurorack based around the Daisy Seed by Electrosmith	HTML	Aug 24, 2023	4628405	main
+14	ErikOostveen/Fronttalk	The FrontTalk module brings retro speech synthesis to Eurorack in just 12HP. Powered by a tweaked Talkie Library, it delivers gritty 8-bit robo-phrases, full MIDI control, CV pitch/gate, and 4 digital glitch effects. Compact and bold, it gives your rack a voice with serious attitude.	C++	Aug 8, 2025	7a7d740	main
+14	ErikOostveen/EuroHiker	The EuroHiker module is designed to provide a programmable platform capable of executing various functions, fitting seamlessly into the world of EuroRack where modules are typically fine-tuned to excel in their designated tasks.	NONE	Jun 12, 2024	fd9aed8	main
+14	ErikOostveen/Dimensions	Dimensions is an open source ESP32-based MIDI sequencer that uses Parametric Equations to generate cool, unexpected musical patterns.	C++	Oct 13, 2023	576758e	main
+14	luislutz/BitMap	Multifunction Eurorack Module with 8 Bit ADC and DAC in the Guts	NONE	Feb 14, 2023	44de70e	main
+14	threedaymonk/pipistrelle	Multi-function Seeeduino XIAO based Eurorack module	C++	Feb 28, 2022	0a5b459	main
+14	xx0x/nano-supply	Compact open source Eurorack USB-C power supply.	NONE	Sep 8, 2026	43c6013	main
+14	lennartquerter/euro-rack-synth	Lenimal Github for DIY for a Eurorack Synth	HTML	Oct 18, 2026	b318f42	main
+14	josbouten/Bissel-Bouten-Envelope-O-Matic	This is my take on a designed published by Harry Bissel on Modwiggler (Harry Bissell's Fast Response Low Ripple Envelope Follower	NONE	Jun 29, 2026	7d4158d	main
+14	hermflink/VCO1	Kicad files of a Voltage controlled oscillator	NONE	Nov 9, 2019	58350f4	master
+14	hermflink/3320VCF	Kicad project files of a CEM/AS3320 based VCF	NONE	Nov 8, 2019	7cb4b37	master
+14	Schenktronics/ST04-quad-mixer	Four channel mixer for Eurorack (KiCad)	NONE	Dec 12, 2026	e1377f5	main
+14	eddybergman-rgb/VCO-MAXIMUS	Complete KiCad files for the VCO Maximus by Thomas Henry	NONE	Dec 11, 2026	5c6b168	main
+14	xdylanm/binary-clock-divider	NONE	Python	Oct 30, 2026	e7fc135	master
+14	xdylanm/shiftscaleinvert	NONE	Python	Oct 30, 2026	768aca2	master
+14	xdylanm/modular-output	NONE	NONE	Oct 20, 2026	0f655ad	master
+14	xdylanm/multiply-accumulate	A 4HP module with a four-quadrant multiplier	Python	Oct 17, 2026	037922e	master
+14	xdylanm/opamp-math	A 4HP module for opamp math	Python	Oct 17, 2026	e3cc0ff	master
+14	xdylanm/low-pass-gate	Bucla-style Sallen-Key VCF and VCA	NONE	May 26, 2026	3eafc5f	master
+14	xdylanm/state-variable-filter	A state variable filter module for Eurorack	NONE	Feb 13, 2026	1cf7f6f	master
+14	xdylanm/sample-and-hold	NONE	NONE	Dec 28, 2025	8a324fe	master
+14	xdylanm/usb-c-psu	Notes for USB-C PSU design	Jupyter Notebook	Jun 20, 2024	d14cf8e	master
+14	kstammits/Mutable	eurorack open source kicad from Mutable SHADES	HTML	Nov 4, 2026	b27c421	main

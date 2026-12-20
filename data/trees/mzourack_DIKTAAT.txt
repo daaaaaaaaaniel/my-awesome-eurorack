@@ -1,0 +1,10 @@
+.gitignore
+.vscode/extensions.json
+README.md
+hardware/DIKTAAT button solder helper v2.stl
+hardware/DIKTAAT_1V2.pdf
+include/README
+lib/README
+platformio.ini
+src/main.cpp
+test/README

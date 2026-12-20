@@ -1,0 +1,25 @@
+### repo: benjiaomodular/MiniDelay   branch: main   module: .
+### sha: 56cfb16 (files fetched at this commit)
+
+=== README: README.md ===
+3:A three-knob delay module based on Rene Schmitz' PT2399 delay design. It’s a simple setup with input and output sections designed to work with Eurorack modular synthesizer levels (10Vpp).
+--- brand/creator signals ---
+8:For more information about this project, check out my website: https://benjiaomodular.com/post/2022-09-11-mini-delay/
+--- README head ---
+# MiniDelay
+
+A three-knob delay module based on Rene Schmitz' PT2399 delay design. It’s a simple setup with input and output sections designed to work with Eurorack modular synthesizer levels (10Vpp).
+
+![MiniDelay](mini-delay1.jpg)
+
+# More info
+For more information about this project, check out my website: https://benjiaomodular.com/post/2022-09-11-mini-delay/
+
+=== LICENSE: LICENSE.md ===
+MIT License
+
+Copyright (c) 2023 Benjamin Joseph Jiao
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this hardware, software, and associated documentation files (the "Product"), to deal in the Product without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Product, and to permit persons to whom the Product is furnished to do so, subject to the following conditions:
+
+=== BOM: NONE IN MODULE ===

@@ -1,0 +1,38 @@
+board	qty	references	value	footprint	Mouser
+pipistrelle	9	C1, C2, C3, C4, C7, C10, C11, C15, C16	100n	Capacitor_SMD:C_0603_1608Metric	
+pipistrelle	5	C5, C8, C9, C12, C17	47p	Capacitor_SMD:C_0603_1608Metric	
+pipistrelle	1	C6	1u	Capacitor_SMD:C_Elec_4x5.4	667-EEE-HA1H1R0AR 
+pipistrelle	2	C13, C14	10u	Capacitor_SMD:C_Elec_4x5.4	 80-EEV106M035A9BAA 
+pipistrelle	3	C18, C19, C20	1n	Capacitor_SMD:C_1206_3216Metric	
+pipistrelle	2	C21, C22	22u	Capacitor_SMD:CP_Elec_5x5.9	 710-865060342002 
+pipistrelle	2	D1, D2	SM4007PL	Personal:SOD-123FL	
+pipistrelle	1	D3	LED	LED_THT:LED_D3.0mm	
+pipistrelle	2	H1, H2	Mousebite	Personal:Mouse_bite_2x5mm	
+pipistrelle	1	J1	C2M	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	
+pipistrelle	1	J2	C2F	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	
+pipistrelle	1	J3	Eurorack Power	Personal:Eurorack_10_pin_header	
+pipistrelle	1	J4	CV1	Personal:Thonkiconn	
+pipistrelle	1	J5	V/OCT	Personal:Thonkiconn	
+pipistrelle	1	J6	OUT	Personal:Thonkiconn	
+pipistrelle	1	J7	CV2	Personal:Thonkiconn	
+pipistrelle	1	J8	C1M	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	
+pipistrelle	1	J9	C1F	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	
+pipistrelle	1	JP1	5V	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	
+pipistrelle	1	JP2	Output range	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	
+pipistrelle	9	R1, R5, R6, R8, R9, R12, R16, R18, R21	100k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	2	R2, R7	200k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	2	R3, R10	33k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R4	2.2k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	2	R11, R15	1k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R13	180k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R14	56k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R17	300k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R19	13k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	R20	20k	Resistor_SMD:R_0603_1608Metric	
+pipistrelle	1	RV1	B10k	Personal:Alpha_9mm_Pot_Overhanging	
+pipistrelle	3	RV2, RV3, RV4	B10k	Personal:Alpha_9mm_Pot	
+pipistrelle	1	U1	SeeeduinoXIAO	Personal:Seeeduino_XIAO_THT	
+pipistrelle	2	U2, U3	MCP6002-xSN	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	
+pipistrelle	1	U4	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	
+pipistrelle	1	U5	LM1117-5.0	Package_TO_SOT_SMD:SOT-223-3_TabPin2	
+pipistrelle	1	U6	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23	 926-LM4040DIM3100NPB 

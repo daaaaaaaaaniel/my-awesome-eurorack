@@ -1,0 +1,28 @@
+3_5mm_Jack__Pot__Encoder__Boards/Mounting__3_5mm_Jack__Pot__Encoder__Boards.pdf
+BOM/BOM_Dimensions_2021-05-31.csv
+BOM/readme.txt
+Dimensions_Arduino_IDE_Libraries.zip
+Dimensions_December_18_2021/Dimensions_December_18_2021.ino
+Dimensions_December_18_2021/ParametricFunctions.ino
+Dimensions_Diagram/Schematic_Dimensions_2021-03-13.pdf
+EasyEDA_Gerber_Files/Gerber_BreakoutPCB_ENC - PCB 1_2021-05-30.zip
+EasyEDA_Gerber_Files/Gerber_BreakoutPCB_Jack - PCB 1_2021-05-30.zip
+EasyEDA_Gerber_Files/Gerber_Dimensions_Main_Board - PCB 1_2021-05-30.zip
+Export_EasyEDA_PCBs/3_5mm_Jacks_PCB_BACK.PNG
+Export_EasyEDA_PCBs/3_5mm_Jacks_PCB_FRONT.PNG
+Export_EasyEDA_PCBs/BreakoutPCB_ENC - PCB 1_2021-03-15.json
+Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json
+Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json
+Export_EasyEDA_PCBs/Enoder_and_Pot_PCB_BACK.PNG
+Export_EasyEDA_PCBs/Enoder_and_Pot_PCB_FRONT.PNG
+Export_EasyEDA_PCBs/MAIN_PCB_BACK.PNG
+Export_EasyEDA_PCBs/MAIN_PCB_FRONT.PNG
+Front_Panel_Cut_Out/DIMENSIONS_Front_Panel_CUTOUT_02_02_2021.fpd
+Front_Panels/Dimensions_Front_Panel_v14___04_02_2021_BLACK&WHITE___SCREEN_AND_SCREWHOLES_REMOVED.pdf
+Front_Panels/Dimensions_Front_Panel_v15___08_02_2021_PSYCHEDELIC___SCREEN_AND_SCREWHOLES_REMOVED_ADDED_2MM_ALL_ROUND.pdf
+Note_Regarding___ESP32_HAL_CPU___Library.docx
+Older_Versions/Dimensions_March_13_2021/Dimensions_March_13_2021.ino
+Older_Versions/Dimensions_March_13_2021/ParametricFunctions.ino
+Older_Versions/Versions.txt
+PCB_Modification_MIDI_IN/Modification_MIDI_IN_PCB_v3_1.pdf
+README.md

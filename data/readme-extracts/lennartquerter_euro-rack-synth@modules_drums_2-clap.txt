@@ -1,0 +1,108 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/drums/2-clap
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/drums/2-clap/README.md ===
+36:- Control: 4 layers, SMD
+43:[IBOM](./ibom.html)
+--- brand/creator signals ---
+--- README head ---
+# Encore (Snare / Clap)
+(Analog snare and clap, 808 style)
+
+!! Version 2 has not been built or tested
+
+One module with two voices: a snare (two tuned body oscillators + noise snap) and a clap (noise through a band-pass,
+with a multi-burst envelope). Noise comes from a piggyback noise board.
+
+## Current Version: 2
+
+| Field  | status                                   |
+|--------|------------------------------------------|
+| Tested | No                                       |
+| Built  | No                                       |
+| PCBs   | Routed (4 layers), not ordered — run_5   |
+
+## Inputs
+
+- Snare trigger (3.5mm)
+- Clap trigger (3.5mm, normalled to the snare trigger via jumper J3)
+- Shell decay CV (3.5mm)
+- Snap decay CV (3.5mm)
+- Clap decay CV (3.5mm)
+- Tune A / Tune B (knobs, body oscillators)
+- Shell decay, Snap decay, Clap decay (knobs)
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/drums/2-clap/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/drums/2-clap/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C12, C13, C2, C3, C4, C6",0805,7,10nF,
+"C10, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C9",0805,21,100nF,
+"C11, C5, C7",0805,3,1uF,
+"C15, C16, C17",C_RECT_MKT_1uF,3,1uF [Film],
+"C21, C22",CP_Radial_D6.3mm_P2.50mm,2,47uF,
+C8,0805,1,470nF,
+"D1, D2, D3, D4, D5, D6, D7, D8, D9",D_SOD-323_HandSoldering,9,1N4148,
+"D10, D11",D_SOD-323_HandSoldering,2,1N5819WS,
+"D12, D13",LED_D3.0mm,2,LED,
+H2,IDC-Header_2x05_P2.54mm_Vertical,1,POWER_CONN,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,SNARE_TRIG,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,CLAP_TRIG,
+J3,PinSocket_1x03_P2.54mm_Vertical,1,TRIG_NORM_JPR,
+J4,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,SNARE_OUT,
+J5,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,CLAP_OUT,
+J6,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,MIX_OUT,
+J7,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,SHELL_DECAY_CV,
+J8,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,SNAP_DECAY_CV,
+J9,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,CLAP_DECAY_CV,
+"R1, R13, R16, R17, R18, R19, R2, R22, R27, R3, R31, R32, R33, R34, R35, R37, R42, R48, R49, R5, R53, R57, R6, R60, R61, R62, R69, R7, R74, R80, R86, R9",0805,32,100K,
+R10,0805,1,135K,
+"R11, R12",0805,2,470R,
+"R14, R24",0805,2,4K7,
+"R15, R43, R44, R50, R59",0805,5,10K,
+"R25, R39",0805,2,75K,
+R26,0805,1,0R,
+"R29, R46, R51, R55, R58",0805,5,22K,
+"R30, R52, R56",0805,3,100R,
+"R36, R54, R63, R75, R81, R87, R91, R92",0805,8,1K,

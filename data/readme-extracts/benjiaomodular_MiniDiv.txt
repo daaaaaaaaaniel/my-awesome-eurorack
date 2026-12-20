@@ -1,0 +1,53 @@
+### repo: benjiaomodular/MiniDiv   branch: main   module: .
+### sha: 1427812 (files fetched at this commit)
+
+=== README: README.md ===
+2:[![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+4:A simple clock divider based on [HAGIWO's  design](https://note.com/solder_state/n/n7979cda44dcb).
+10:## Schematics
+11:![MiniDiv Schematics](docs/minidiv-schem1.png)
+12:![MiniDiv Schematics](docs/minidiv-schem2.png)
+28:## License
+30:This work is licensed under a
+31:[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
+33:[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+35:[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+36:[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
+37:[cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
+--- brand/creator signals ---
+16:See my full docs on my website: https://benjiaomodular.com/post/2024-11-22-minidiv-pcb/
+--- README head ---
+# MiniDiv
+[![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+
+A simple clock divider based on [HAGIWO's  design](https://note.com/solder_state/n/n7979cda44dcb).
+
+![](docs/minidiv-thumb.jpg)
+
+![MiniDiv Photo](docs/minidiv-v0.3-board.jpg)
+
+## Schematics
+![MiniDiv Schematics](docs/minidiv-schem1.png)
+![MiniDiv Schematics](docs/minidiv-schem2.png)
+
+Project sponsored by [PCBWay](https://pcbway.com).
+
+See my full docs on my website: https://benjiaomodular.com/post/2024-11-22-minidiv-pcb/
+
+## Versions
+#### v0.3 - Fixed LED clearance issue
+- To address LED clearance issues, I moved the LEDs to be mounted to the back, facing down, such that the LED shines through a hole on the board. 
+
+![MiniDiv Photo](docs/minidiv-v0.3-board2.jpg)
+
+#### v0.2 - Initial release
+- First working version
+
+=== LICENSE: LICENSE.md ===
+Attribution-ShareAlike 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+
+=== BOM: NONE IN MODULE ===

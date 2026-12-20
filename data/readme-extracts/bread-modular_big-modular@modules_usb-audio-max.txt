@@ -1,0 +1,112 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/usb-audio-max
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/usb-audio-max/README.md ===
+24:too), unconnected 0, parity 0. The carrier BOM has 16 JLCPCB Extended part types (`jlcpcb/README.md`).
+34:| `jlcpcb/` | JLCPCB sets: `main/` (carrier Gerbers + bottom BOM/CPL, panel Gerbers), `mcu/` (MCU board Gerbers + top BOM/CPL); upload map and parts audit in `jlcpcb/README.md` |
+39:| `docs/*-schematic.pdf`, `docs/erc/`, `docs/fit/` | Schematic PDFs, native ERC JSON, native DRC JSON and placement renders |
+46:python3 -B tools/build_schematic.py     # both schematics + pinned symbols, netlists asserted
+49:python3 -B tools/check_edges.py         # courtyards >= 1 mm from the edges, SMD >= 2 mm from jack pads
+54:kicad-cli pcb drc --severity-all --schematic-parity --refill-zones --format json -o docs/fit/carrier-drc.json hardware/usb-audio-max.kicad_pcb
+55:kicad-cli pcb drc --severity-all --schematic-parity --refill-zones --format json -o docs/fit/mcu-drc.json hardware/usb-audio-max-mcu.kicad_pcb
+--- brand/creator signals ---
+--- README head ---
+# USB-AUDIO-MAX — 6 in / 8 out USB audio interface, 96 kHz, DC coupled
+
+A Eurorack USB audio interface: a CH32V307 (USB 2.0 High-Speed, USB Audio Class 2) and a TI
+PCM3168A 24-bit codec in TDM mode. Six inputs and eight outputs, all DC coupled at about +/-5.9 V,
+so CV works too. No level controls. Same two-board build as [USB-AUDIO](../usb-audio/README.md).
+
+| Panel | Circuit |
+|---|---|
+| **USB** (USB-C through the panel) | MCU board: CH32V307RCT6, USBLC6-2SC6, data only (powered from the rack) |
+| **IN 1-6** | 100k -> inverting driver on +5 V (x -0.24) -> PCM3168A VIN+ (single-ended); +/-5.89 V = full scale |
+| **OUT 1-8** | PCM3168A VOUT+/- -> difference amplifier on +/-12 V (x 1.467) -> 1k; full scale +/-5.87 V |
+| (DC reference) | +5 V analog = the codec's full-scale reference: REF5050 (8 ppm/C) -> LM358 + BCP56 discrete regulator (current-limited), so calibrated CV levels don't drift |
+| (+3.3 V digital) | TPS562208 buck in forced-continuous mode (~580 kHz at every load, never in the audio band) behind a 2.2R + ferrite input filter, molded inductor; only the digital rail switches (+12 V ~0.34 A max). ngspice: ~50 uV on +12 V, 0.1 uV on +5 V analog, -142 dBFS at the jacks for USB load bursts |
+
+**Status: carrier S3 / R2 (2026-11-20) with the modules/multi-mix clock link, 12HP; MCU board S2 / R1
+unchanged; JLCPCB export in `jlcpcb/` (not supplier-accepted). The S3 carrier is not built.** CLK OUT
+(left edge) and CLK IN (right edge) are 2x5 headers on the back: a 10-way ribbon from one unit's CLK OUT
+to the next unit's CLK IN makes that unit run on the first one's audio clock (SCKI, BCK, LRCK; 48 kHz
+only). Works with a Multi Mix or another USB Audio Max at either end. The clocks switch in hardware; the
+firmware sees the link in the codec's I2C address. **Firmware 1.1.0 runs a unit as the clock master and
+does not start a linked (slave) unit yet** (`firmware/README.md`). 12HP panel: USB-C at the top, then
+IN 1-6 in two rows of three and OUT 1-8 in three rows (the ninth spot, bottom right, is empty; the power
+header sits behind it), all centred as on the 10HP panel. Both boards: native ERC 0, DRC 0 (saved fills
+too), unconnected 0, parity 0. The carrier BOM has 16 JLCPCB Extended part types (`jlcpcb/README.md`).
+First board (S2 carrier, 10HP): built, firmware 1.0.1 "Bread Modular 6x8" bench-tested
+
+=== LICENSE: modules/usb-audio-max/hardware/USBAUDIOMAX.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/usb-audio-max/jlcpcb/main/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C3, C11, C12, C13, C15, C18, C24, C25, C28, C40, C42, C43",C_0805_2012Metric,C15850,14,Samsung,CL21A106KAYNNNE
+100n,"C4, C5, C8, C14, C29, C30, C31, C32, C33, C34, C35, C36, C38, C41, C44, C45, C46, C47",C_0603_1608Metric,C14663,18,YAGEO,CC0603KRX7R9BB104
+10u,"C6, C7",C_1206_3216Metric,C13585,2,Samsung,CL31A106KBHNNNE
+22u,"C9, C10",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+1u,"C16, C17, C19, C20, C21, C22, C23, C26, C27",C_0603_1608Metric,C15849,9,Samsung,CL10A105KB8NNNC
+22n,C37,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+47p,"C201, C202, C203, C204, C205, C206, C301, C302, C303, C304, C305, C306, C307, C308, C311, C312, C313, C314, C315, C316, C317, C318",C_0603_1608Metric,C1671,22,Samsung,CL10C470JB8NNNC
+2.2n,"C211, C212, C213, C214, C215, C216",C_0603_1608Metric,C107043,6,YAGEO,CC0603JRNPO9BN222
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+BAT54S,D3,SOT-23,C47546,1,Nexperia,"BAT54S,215"
+GZ2012D121TF,"FB1, FB2",C_0805_2012Metric,C5671,2,Sunlord,GZ2012D121TF
+4.7u,L1,L_Sunlord_MWSA0402S,C408337,1,Sunlord,MWSA0402S-4R7MT
+BCP56-16,Q1,SOT-223,C92221,1,Nexperia,"BCP56-16,115"
+MMBT3904,Q2,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904
+33,"R1, R2",R_2512_6332Metric,C53728,2,UNI-ROYAL,25121WF330JT4E
+2.2,"R3, R8",R_1206_3216Metric,C144499,2,YAGEO,AC1206FR-072R2L
+100k,"R4, R52, R76, R77, R78, R84, R201, R202, R203, R204, R205, R206",R_0603_1608Metric,C25803,12,UNI-ROYAL,0603WAF1003T5E
+33k,R5,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+10k,"R6, R7, R15, R17, R20, R83",R_0603_1608Metric,C25804,6,UNI-ROYAL,0603WAF1002T5E
+150,"R9, R70, R71, R72",R_0603_1608Metric,C22808,4,UNI-ROYAL,0603WAF1500T5E
+33,"R10, R11, R12, R13, R14, R60",R_0603_1608Metric,C23140,6,UNI-ROYAL,0603WAF330JT5E
+47k,R16,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+2.2k,"R18, R19",R_0603_1608Metric,C4190,2,UNI-ROYAL,0603WAF2201T5E
+10,R21,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+100,"R50, R74, R75",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+24k,"R51, R211, R212, R213, R214, R215, R216",R_0603_1608Metric,C23352,7,UNI-ROYAL,0603WAF2402T5E
+4.7k,R82,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+470,"R221, R222, R223, R224, R225, R226",R_0603_1608Metric,C23179,6,UNI-ROYAL,0603WAF4700T5E
+15k,"R301, R302, R303, R304, R305, R306, R307, R308, R311, R312, R313, R314, R315, R316, R317, R318",R_0603_1608Metric,C22809,16,UNI-ROYAL,0603WAF1502T5E
+
+=== BOM: modules/usb-audio-max/jlcpcb/main/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C3, C11, C12, C13, C15, C18, C24, C25, C28, C40, C42, C43",C_0805_2012Metric,C15850,14,Samsung,CL21A106KAYNNNE
+100n,"C4, C5, C8, C14, C29, C30, C31, C32, C33, C34, C35, C36, C38, C41, C44, C45, C46, C47",C_0603_1608Metric,C14663,18,YAGEO,CC0603KRX7R9BB104
+10u,"C6, C7",C_1206_3216Metric,C13585,2,Samsung,CL31A106KBHNNNE
+22u,"C9, C10",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+1u,"C16, C17, C19, C20, C21, C22, C23, C26, C27",C_0603_1608Metric,C15849,9,Samsung,CL10A105KB8NNNC
+22n,C37,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+47p,"C201, C202, C203, C204, C205, C206, C301, C302, C303, C304, C305, C306, C307, C308, C311, C312, C313, C314, C315, C316, C317, C318",C_0603_1608Metric,C1671,22,Samsung,CL10C470JB8NNNC
+2.2n,"C211, C212, C213, C214, C215, C216",C_0603_1608Metric,C107043,6,YAGEO,CC0603JRNPO9BN222
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+BAT54S,D3,SOT-23,C47546,1,Nexperia,"BAT54S,215"
+GZ2012D121TF,"FB1, FB2",C_0805_2012Metric,C5671,2,Sunlord,GZ2012D121TF
+4.7u,L1,L_Sunlord_MWSA0402S,C408337,1,Sunlord,MWSA0402S-4R7MT
+BCP56-16,Q1,SOT-223,C92221,1,Nexperia,"BCP56-16,115"
+MMBT3904,Q2,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904
+33,"R1, R2",R_2512_6332Metric,C53728,2,UNI-ROYAL,25121WF330JT4E
+2.2,"R3, R8",R_1206_3216Metric,C144499,2,YAGEO,AC1206FR-072R2L
+100k,"R4, R52, R76, R77, R78, R84, R201, R202, R203, R204, R205, R206",R_0603_1608Metric,C25803,12,UNI-ROYAL,0603WAF1003T5E
+33k,R5,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+10k,"R6, R7, R15, R17, R20, R83",R_0603_1608Metric,C25804,6,UNI-ROYAL,0603WAF1002T5E
+150,"R9, R70, R71, R72",R_0603_1608Metric,C22808,4,UNI-ROYAL,0603WAF1500T5E
+33,"R10, R11, R12, R13, R14, R60",R_0603_1608Metric,C23140,6,UNI-ROYAL,0603WAF330JT5E
+47k,R16,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+2.2k,"R18, R19",R_0603_1608Metric,C4190,2,UNI-ROYAL,0603WAF2201T5E
+10,R21,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+100,"R50, R74, R75",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+24k,"R51, R211, R212, R213, R214, R215, R216",R_0603_1608Metric,C23352,7,UNI-ROYAL,0603WAF2402T5E
+4.7k,R82,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+470,"R221, R222, R223, R224, R225, R226",R_0603_1608Metric,C23179,6,UNI-ROYAL,0603WAF4700T5E
+15k,"R301, R302, R303, R304, R305, R306, R307, R308, R311, R312, R313, R314, R315, R316, R317, R318",R_0603_1608Metric,C22809,16,UNI-ROYAL,0603WAF1502T5E
+
+=== BOM: modules/usb-audio-max/jlcpcb/main/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

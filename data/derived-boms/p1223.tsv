@@ -1,0 +1,3 @@
+board	qty	references	value	footprint	Description
+passive-mult	2	J1, J2	INPUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_tight-fit	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)
+passive-mult	6	J3, J4, J5, J6, J7, J8	OUTPUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_tight-fit	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)

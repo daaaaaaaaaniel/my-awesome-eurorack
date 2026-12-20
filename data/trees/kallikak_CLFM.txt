@@ -1,0 +1,38 @@
+.gitignore
+Algorithms.png
+CLFM.png
+Demo v1.2.mp4
+Demo v1.mp4
+LICENSE
+Poly demo.mp4
+README.md
+code/CLFM-dexed.ino
+code/CLFM.h
+code/Utility.cpp
+code/Utility.h
+code/src/aligned_buf.h
+code/src/dexed.cpp
+code/src/dexed.h
+code/src/dx7note.cpp
+code/src/dx7note.h
+code/src/exp2.cpp
+code/src/exp2.h
+code/src/fast_log.h
+code/src/fenv.cpp
+code/src/fenv.h
+code/src/fm_core.cpp
+code/src/fm_core.h
+code/src/fm_op_kernel.cpp
+code/src/fm_op_kernel.h
+code/src/freqlut.cpp
+code/src/freqlut.h
+code/src/synth.h
+code/src/synth_dexed.cpp
+code/src/synth_dexed.h
+code/src/wavetables.cpp
+code/src/wavetables.h
+hardware/CLFM Parts.csv
+hardware/FM-1.2.1.brd
+hardware/FM-1.2.1.sch
+hardware/PCM5102A.png
+hardware/schematic.pdf

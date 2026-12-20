@@ -1,0 +1,64 @@
+board	qty	references	value	footprint	Description	MF	Description_1	Package	Price	SnapEDA_Link	MP	Availability	Check_prices
+VCO_Maximus	2	C1, C8	10nF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	10	C2, C9, C10, C11, C12, C13, C14, C15, C16, C19	100nF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	1	C3	47pF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	1	C4	820pF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	2	C5, C6	1nF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	1	C7	22pF	LibraryEddyFootprints:Small_Cap_5mm_Legwidth	Unpolarized capacitor								
+VCO_Maximus	2	C17, C18	10µF	LibraryEddyFootprints:Elco_5mm_P2.5mm	Polarized capacitor								
+VCO_Maximus	1	C21	220nF	LibraryEddyFootprints:Small_Cap_5+7mm_Leg	Unpolarized capacitor								
+VCO_Maximus	7	COARSE1, ExpFM1, FINE1, LinFM1, PWM1, PWM_CV1, Pulse/Sub_Blend1	100K	LibraryEddyFootprints:Potmeter_Alpha_Rk097_Single_Upright	Potentiometer								
+VCO_Maximus	1	D1	1N4148	LibraryEddyFootprints:Diode_A-405_P7.62mm_Horizontal	Diode								
+VCO_Maximus	9	ExpFMin1, LinFMin1, PWM_CVin1, SYNC1, SawOut1, SineOut1, SubOut1, TriOut1, V/Oct1		LibraryEddyFootprints:AUDIO_SOCKET_3.5mm									
+VCO_Maximus	2	HF_Trim1, V/Oct_Trim1	10k	LibraryEddyFootprints:Trimpot_Norm_and_Vertical	Trim-potentiometer								
+VCO_Maximus	1	J1	Eurorack_10pin_Shrouded_EB	LibraryEddyFootprints:Eurorack_10pin_Shrouded	Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)								
+VCO_Maximus	1	J2	Pins_Top_Left	LibraryEddyFootprints:12pin_Conn_Pinheader_male	Generic connector, single row, 01x12, script generated								
+VCO_Maximus	1	J3	Pins_Down_Left	LibraryEddyFootprints:12pin_Conn_Pinheader_female	Generic connector, single row, 01x12, script generated								
+VCO_Maximus	1	J4	Pins_Top_Right	LibraryEddyFootprints:12pin_Conn_Pinheader_male	Generic connector, single row, 01x12, script generated								
+VCO_Maximus	1	J5	Pins_Down_Right	LibraryEddyFootprints:12pin_Conn_Pinheader_female	Generic connector, single row, 01x12, script generated								
+VCO_Maximus	2	J6, J8	GROUND	LibraryEddyFootprints:3pin_Connector	Generic connector, single row, 01x03, script generated								
+VCO_Maximus	2	J7, J9	GROUND	LibraryEddyFootprints:3pin_Connector_female	Generic connector, single row, 01x03, script generated								
+VCO_Maximus	2	JP1, JP2	Jumper_2_wirebridge	LibraryEddyFootprints:Wirebridge_7.5mm	Jumper, 2-pole, closed/bridged								
+VCO_Maximus	2	Q1, Q2	2N3904	LibraryEddyFootprints:TO-92_BJT_Wide	0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92								
+VCO_Maximus	1	R1	390R	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	2	R2, R3	470R	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R4	680R	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R5	1k5	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R6	1k5	LibraryEddyFootprints:R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB	Resistor								
+VCO_Maximus	1	R7	1k8	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	3	R8, R11, R12	2k2	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	3	R9, R10, R15	2k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	2	R13, R14	3k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R16	5k6	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R17	5k6	LibraryEddyFootprints:R_Axial_EDDY_L6.3mm_D2.5mm_P9.1mm_Horizontal	Resistor								
+VCO_Maximus	8	R18, R20, R21, R22, R23, R25, R26, R27	10k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R30	15k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R31	18k	LibraryEddyFootprints:R_Axial_EDDY_L6.3mm_D2.5mm_P9.1mm_Horizontal	Resistor								
+VCO_Maximus	3	R32, R33, R34	20k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R35	22k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R36	24k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R37	30k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R38	47k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R39	47k	LibraryEddyFootprints:R_Axial_EDDY_L6.3mm_D2.5mm_P9.1mm_Horizontal	Resistor								
+VCO_Maximus	2	R42, R44	100k	LibraryEddyFootprints:R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB	Resistor								
+VCO_Maximus	1	R43	100k	LibraryEddyFootprints:R_Axial_EDDY_L6.3mm_D2.5mm_P9.1mm_Horizontal	Resistor								
+VCO_Maximus	1	R45	100k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R53	120k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R54	300k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R55	360k	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R56	1M	LibraryEddyFootprints:R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB	Resistor								
+VCO_Maximus	3	R57, R58, R59	1M	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R60	1M2	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	R61	3M3	LibraryEddyFootprints:R_DIN0207_L6.3mm_D2.5mm_P9.5mm_ExtraEB	Resistor								
+VCO_Maximus	1	R62	10M	LibraryEddyFootprints:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	Resistor								
+VCO_Maximus	1	SW1	SW_DPDT_x2	LibraryEddyFootprints:DPDT_Toggle_Switch	Switch, dual pole double throw, separate symbols								
+VCO_Maximus	1	SW2	Interval	LibraryEddyFootprints:SPDT_Toggle_Switch	Switch, single pole double throw								
+VCO_Maximus	1	SW3	Polarity	LibraryEddyFootprints:SPDT_Toggle_Switch	Switch, single pole double throw								
+VCO_Maximus	1	SW4	Octave	LibraryEddyFootprints:SPDT_Toggle_Switch	Switch, single pole double throw								
+VCO_Maximus	1	Sine_Offset_Trim1	1k	LibraryEddyFootprints:Trimpot_Norm_and_Vertical	Trim-potentiometer								
+VCO_Maximus	2	Sine_Round_Trim1, Sine_Symm_Trim1	50k	LibraryEddyFootprints:Trimpot_Norm_and_Vertical	Trim-potentiometer								
+VCO_Maximus	1	U1	AS3340	LibraryEddyFootprints:DIP-16_W7.62mm_Socket_LongPads		Alfa	Voltage Controlled Oscillator (VCO)	Package	None	https://www.snapeda.com/parts/AS3340/Alfa/view-part/?ref=snap	AS3340	Not in stock	https://www.snapeda.com/parts/AS3340/Alfa/view-part/?ref=eda
+VCO_Maximus	1	U2	TL071	LibraryEddyFootprints:DIP-8_W7.62mm_Socket_LongPads	Single Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8								
+VCO_Maximus	2	U3, U4	TL072	LibraryEddyFootprints:DIP-8_W7.62mm_Socket_LongPads	Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8								
+VCO_Maximus	1	U5	4070	LibraryEddyFootprints:DIP-14_W7.62mm_Socket_LongPads	Quad Xor 2 inputs								
+VCO_Maximus	1	U6	CD4013	LibraryEddyFootprints:DIP-14_W7.62mm_Socket_LongPads									

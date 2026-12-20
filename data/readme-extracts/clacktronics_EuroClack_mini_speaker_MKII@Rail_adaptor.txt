@@ -1,0 +1,10 @@
+### repo: clacktronics/EuroClack_mini_speaker_MKII   branch: main   module: Rail_adaptor
+### sha: d0c3a20 (files fetched at this commit)
+
+=== README: NONE IN TREE ===
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: Rail_adaptor/jlcpcb/production_files/BOM-Rail_adaptor.csv ===
+Comment,Designator,Footprint,LCSC
+EURO_PLUG,J1,PinSocket_2x08_P2.54mm_Vertical_SMD,C30734

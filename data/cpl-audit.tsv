@@ -213,7 +213,7 @@ p265	kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	no-smd	0	0	0	0	20171130
 p265	kraakenstuff/PSU-1.5A	PowerBus.kicad_pcb	no-smd	0	0	0	0	20171130		
 p266	kraakenstuff/Skis	Skis - panel.kicad_pcb	skipped-panel							
 p266	kraakenstuff/Skis	Skis.kicad_pcb	cpl-ready	73	0	0	0	20171130		
-p267	kstammits/Shady	Shady.kicad_pcb	no-smd	0	0	0	0	20211014		
+p267	kstammits/Mutable	Shades/Shady.kicad_pcb	no-smd	0	0	0	0	20211014		
 p275	m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	no-smd	0	0	0	0	20221018		
 p275	m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	no-smd	0	0	0	0	20221018		
 p278	mesotokyo/cheap-power-board	PowerBoard.kicad_pcb	needs-cleanup	17	0	0	0	4	issue[smd_pads,_no_smd_attr]=3	INDUCTOR:TAIYO_YUDEN_NR10050 x3

@@ -39,9 +39,9 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   photos and stay in `photo`. **Except a step image whose name contains finished / finish / complete(d) /
   done / final / assembled** (d, 2026-09-28 09:49; 18:47: any name containing the word, stage shots like
   `smt_done` included): it goes in `photo` as well and stays in the build folder; the content check still applies. All three from `data/panel_photos.py`;
-  evidence in `panel_basis` / `photos_basis` / `build_basis` (modules.tsv) and the audit's last column. **The curated rows
-  get these cells too** (d chose it): their first 10 cells stay byte-identical; values in
-  `data/curated-panel-photos.tsv` (GitHub-linked curated rows only). `commit_chunk.py` fills new rows.
+  evidence in `panel_basis` / `photos_basis` / `build_basis` (modules.tsv) and the audit's last column.
+  `commit_chunk.py` fills new rows. (`data/curated-panel-photos.tsv` holds the values the handwritten rows carried until
+  they were retired, 2026-10-24 - a record only.)
 
 - **`prototype`** (user, 2026-09-26; the 10th column): **blank by default**. **`X`** when the repo
   clearly labels the build a prototype or untested ("NOT TESTED", "not yet built and tested",
@@ -50,22 +50,23 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   worked", a known erratum on a built prototype. Never inferred from a version number or from
   the absence of a statement. The evidence goes in `prototype_basis` in `data/modules.tsv`
   (a quoted line or file name); `generate.py` refuses a mark without one and prints it in the
-  audit's Follow-up column. The curated 26 rows carry the column as an appended empty cell
-  (`generate.py` adds it to their frozen bytes; the legend cell reads `X | ?`).
+  audit's Follow-up column. The legend cell reads `X | ?`.
 
 ## Hard rules
 
 1. **Never invent a field value.** A blank cell is correct; a guessed one is a lie that gets
    acted on when ordering parts. Blank beats plausible, always.
-2. **Never edit existing rows**, or the header, or the legend row. Append only.
-   The curated prefix is **26 logical CSV rows** — which span **27 physical lines**,
-   because one `creator` field contains an embedded newline and the file has no trailing
-   newline. **Never slice it by line count**: `head -26` cuts into the last curated row.
-   `data/generate.py` copies the baseline commit's bytes instead, which is what makes
-   append-only mechanical rather than a thing to remember.
-   **The only exceptions are user-authorised edits listed in `CURATED_OVERRIDES` in
-   `generate.py`** (exact substring, must match once). First: Crimps `THT` → `SMD`
-   (user, 2026-09-26). Never add one without an explicit user ruling.
+2. **Never hand-edit the CSV**, and never change the header or the legend row. Every module
+   row is generated from `data/modules.tsv`; a row changes only by changing its source there,
+   with its evidence. The header and legend are copied as bytes from the first two lines of
+   `data/handwritten-origin.csv`.
+   **The handwritten rows are retired** (d, 2026-10-22 plan, step 4 done 2026-10-24: "why not go
+   ahead with step 4 now?"). The 24 module rows the table started with are archived in
+   `data/handwritten-origin.csv` exactly as last published (26 logical rows in 27 physical lines -
+   one `creator` field holds a newline, so never slice it by line count) and are never edited.
+   Each one's fate is recorded: a replacement row (`data/handwritten-map.tsv`, hrow -> id), an
+   exclusion (skips.tsv), or a needs-ruling.tsv line. Their judgement calls carried over with
+   `user: handwritten CSV row N` bases (Crimps `SMD`, user 2026-09-26, is p1137).
 3. **Preserve exact column order**, and keep the column count at 13.
 4. Every non-blank cell must be traceable to a file path in the repo tree or a quoted line
    of raw text. If neither exists, the cell is blank.
@@ -81,8 +82,8 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
    files with its reason and date (quote d when d ruled it); an exclusion that lives only in
    `STATE.md` prose does not count.
 
-Existing rows contain a few typos (`function generaor`, `kidcad`, `stipboard`). Rule 2 means
-they stay. New rows use correct spelling — do not replicate the typos.
+The archived handwritten rows contain a few typos (`function generaor`, `kidcad`, `stipboard`);
+they stay in the archive. Rows use correct spelling — do not replicate the typos.
 
 ## Table conventions
 
@@ -96,7 +97,7 @@ they stay. New rows use correct spelling — do not replicate the typos.
   `Rene Schmitz + Divergent Waves`, `YuSynth + thismatters`, `Mutable Instruments + Karltron`.
   Derived modules get `(modified)` appended in `Module Name`: `YASH (modified)`.
 - **Where `creator`'s maker name comes from**, in order: a brand stated in the repo
-  (README, LICENSE copyright line, shop links); the curated CSV's own rows for the same repo
+  (README, LICENSE copyright line, shop links); the archived handwritten rows (`data/handwritten-origin.csv`) for the same repo
   (`Voxmachina`); otherwise **the GitHub owner, spelled exactly as on GitHub** — never
   prettified (`508-loop-detected`, not `508 loop detected`). Record an owner fallback with a
   `creator_basis` containing "GitHub owner"; `generate.py` then flags it in the audit and
@@ -128,8 +129,7 @@ they stay. New rows use correct spelling — do not replicate the typos.
   schematic before linking it (an untitled PDF can be a placement drawing; a PNG a block
   diagram). Write **`x`** when the schematic is only implicit — packaged inside KiCad,
   Eagle or EasyEDA sources, or inside a zip — so there is no proper path to point to.
-  `n/a` / blank as before. The curated 26 rows keep their `x` (append-only); the legend
-  row is unchanged. `generate.py` rejects any other value.
+  `n/a` / blank as before. The legend row is unchanged. `generate.py` rejects any other value.
 - **Schematic split over several files** (user, 2026-09-26 05:51): a module with 2+ PCBs in the
   same revision (stacked boards) whose schematic is not one file keeps a single value in
   `schematic?` - `x`, or a link to one of the files (prefer the main board's; the column
@@ -316,6 +316,18 @@ drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai wi
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
 
+**Detector v26** (d, 2026-10-23, after the Voxmachina stand-ins read blank beside EasyEDA, gerbers and BOM.xlsx in the
+repo): with no loose EasyEDA JSON, the detector opens the scope's `.zip` files (`data/zip_json.py`, Python zipfile -
+never the `unzip` binary; one level of nesting: Mak Mak's `EasyEDA/main_pcb.zip` holds another zip) and reads the EasyEDA
+JSON inside; the basis says `(zipped)` and names members as `zip!member`. `easyeda_parts.py` now also reads each part's
+PCB pads: a package whose name says nothing (`2N3904`, `VTL5C4`, `CAP`) is counted by mounting (any pad on layer 1/2
+without a hole = SMD; all pads on layer 11 with holes = THT - U/IC with 4+ pads a THT IC, Q or 3 pads TO-92-style, else
+a passive), panel designators set aside first, as in the iBOM path. New package names: `DIL08` (THT IC), `RAD-0.x` and
+`RESISTOR-VERTICAL` (THT), `EURORACK` power headers and `RM-063` trimmers (panel). A spreadsheet BOM whose conversion
+crashes counts as a fetch failure, and **a fetch failure anywhere stops the gerber fallback** (a lower-preference source
+must not decide a row a failed file might have decided). Applied 2026-10-23 to the 11 rows it moved (p01, p217, p310, p623,
+p630, p1131-p1136); flat-folder rows re-run with `--pin-all` did not move.
+
 **Detector v25** (d, 2026-09-28 07:20): a BOM the filename rule misses - Mutable Instruments names it after the
 module (`plaits/hardware_design/Plaits.xlsx`) - is recorded in `data/html-boms.tsv` (despite the name, any BOM type
 now: csv / tsv / xlsx / ods / html) and the detector reads it; add it to `data/bom-links.tsv` too so the site links it,
@@ -354,6 +366,12 @@ ctrl) -> pooled into one row. `data/multiboard.tsv` holds a filename guess per f
 **After ANY change to the detector, re-run it over every affected row and bump
 `detector_version`.** Mixing results from two script versions once shipped a wrong value at
 `Strong` confidence — worse than a blank, and invisible. `generate.py` now refuses stale rows.
+**Per-row stamps** (d, 2026-10-23: 1,000+ stamp-only changes per upgrade hid the real ones): `detector_version` is
+the version a row was **last actually run at**. `rerun_rows.py` stamps only the rows it ran (never a row whose run
+ended in "fetch failed" - that row is kept as it was). Each new version adds one line to `CHANGED_PATHS` in
+`generate.py` naming the detector paths it changed (a regex on the start of `comp_basis`); `generate.py` refuses a
+row only when a version newer than its stamp changed that row's path. So: bump the version, write its
+`CHANGED_PATHS` line honestly (if unsure, it changed every path), then re-run every row the check refuses.
 
 ## CPL / SMT-assembly readiness (audit, read-only)
 
@@ -454,10 +472,18 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 `schematic` is left blank or `x`, open every PDF in the module folder — `cards.py` lists them as
 "OPEN THESE PDFs". `pdfinfo` Creator `Eeschema`/`EAGLE`/`DipTrace` or a rendered first page settles it;
 `PCBNEW` means a layout print.
-- **Rows that need a ruling from d: don't guess** (d, 2026-09-26 05:14). During the bulk run, when a
+- **Rows that need a ruling from d: don't guess** (d, 2026-09-26 05:14). When a
   module needs d's decision (scope, type, creator, IN/OUT, anything the rules don't settle), skip
   that row, log it in `data/needs-ruling.tsv` (repo, module_dir, question, evidence links, date),
   and move on. The already-pending rulings in STATE.md count: those repos are skipped too.
+  **This applies to every activity, not only the bulk run** (d, 2026-10-23: retiring the handwritten rows
+  and the licence discussion both left open questions only in STATE.md prose). Before a turn ends, every
+  question only d can settle is recorded: a **module question** as a needs-ruling.tsv line (`commit_chunk.py`
+  writes them for the bulk run; elsewhere add the line yourself); a **policy question** (a rule, not one
+  module) as a dated entry in STATE.md's "Open questions from the rulings" section, naming the needs-ruling
+  lines that wait on it. Prose elsewhere in STATE.md describes a question but never counts as its record.
+  **Keys are copied, never composed**: a GitHub repo and a folder that exists in its recorded tree, or off
+  GitHub the host and path split from the evidence URL. No invented repo names or labels.
 
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
@@ -478,6 +504,24 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 - Not adopted (user, 2026-09-26): per-repo token budgets / parking, and freezing the
   detector during a batch. A 10-module collection run is fine.
 
+## Running on macOS (since 2026-10-20; Sept / early Oct ran in Linux cloud containers)
+
+A rule change must come from a repo, never from the machine. When a script misbehaves only here, fix the portability
+(output must stay byte-identical on Linux) and do not re-run rows whose result depends on the missing tool.
+- Run the pipeline with `PATH="$PWD/.venv/bin:$PATH"` (git-ignored `.venv` with openpyxl + xlrd; Homebrew python has neither).
+- LibreOffice (`soffice`, for `.ods` BOMs), Docker and Colima are installed (2026-10-23). Without `soffice`, `.ods` BOMs
+  read as `fetch failed` and `rerun_rows.py` keeps the row as it was.
+- **`docker/linux.Dockerfile` is the reference environment** (Ubuntu, mawk, GNU tools, the Python packages, LibreOffice;
+  deliberately no `unzip`). Re-runs that will be applied go through it: `colima start`, then
+  `docker run --rm -v "$PWD":/repo -w /repo eurorack-linux python3 data/rerun_rows.py ...` (build once:
+  `docker build -t eurorack-linux -f docker/linux.Dockerfile docker`).
+- GNU-only commands fail silently on macOS: `xargs -d` (replaced by `bn` in components.sh), `mktemp --suffix`,
+  `split -n` (prefetch.sh - not ported: run components.sh / extract.sh directly), `timeout`. grep is ugrep.
+- Rows sharing a folder (GroundGrown, TINRS Production) or recorded with a one-off file filter must be re-run with
+  `rerun_rows.py --pin-all`; without it every board in the folder is pooled into each row. Rows with a folder to
+  themselves run unpinned: pinning drops boards the row only recorded as superseded-by (MI ripples_v90.brd), and with
+  them the `[superseded, not counted: ...]` note.
+
 ## Transport — verified facts about this environment
 
 - `curl`/MCP to `github.com` and `api.github.com` are **refused**; GitHub access is scoped to
@@ -497,11 +541,17 @@ WebFetch summarisation; read raw bytes.
 
 `data/modules.tsv` is the **source of truth**. Both outputs are projections of it:
 
-- `eurorack-open-source.csv` = the curated 26 logical rows, copied as bytes from the
-  baseline commit, + the 10-column projection appended.
+- `eurorack-open-source.csv` = header + legend (bytes from `data/handwritten-origin.csv`), then the
+  13-column projection of every row.
 - `enrichment-audit.md` = evidence/confidence projection of the same rows.
 
-They therefore cannot drift apart, and the append-only rule is enforced mechanically.
+They therefore cannot drift apart.
+**Web-sourced rows** (d, 2026-10-23, retiring the handwritten rows: 'if they have linked websites outside of github, its ok
+to use that'): `data/web_fetch.py PAGE` records the page (sha256, fetch date) in `data/web-sources.tsv` and its links in
+`data/web-links.tsv`; `--from PAGE FILE` fetches a file the page links. The row copies repo = host, module_dir = path,
+sha = `sha256:<12 hex>`, date = fetch date; generate.py checks them and that every schematic / photo / build URL is a
+fetched link of the page. Page bytes stay in git-ignored `data/web-cache/` (other people's copyright). Detector scripts
+skip these rows (no tree); components need a `Stated` basis quoting the page's BOM / layout.
 Likewise `triage.md` is generated from `data/triage.tsv` by `data/triage_md.py`, which
 refuses a triage file that misses, duplicates or invents an inventory repo.
 **Any field that exists in a file is copied by script, never typed:** `sha` comes from

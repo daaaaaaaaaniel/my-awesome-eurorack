@@ -1,0 +1,80 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/4mix
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/4mix/README.md ===
+9:**Status: S2 schematic + P6 placement + 2 M3 standoffs + R1 manual routing (4-layer, DRC 0 / unconnected 0 /
+15:| `hardware/channel.kicad_sch` | Channel strip, instantiated CH1..CH4 (PDF: `docs/4mix-schematic.pdf`) |
+16:| `hardware/4mix.kicad_{pro,pcb}` | 90 x 110 mm 4-layer carrier (In1 GND, In2 +12V): THT on F, SMD on B, routed (R1) |
+21:| `jlcpcb/` | Carrier and panel Gerber ZIPs, BOM/CPL, source manifest (`jlcpcb/README.md`) |
+24:| `tools/` | Footprint import, schematic and layout generators, shared-tool profile |
+30:`build_layout.py` (it would replace the routed carrier); the schematic generators stay valid:
+34:python3 -B tools/build_schematic.py
+--- brand/creator signals ---
+--- README head ---
+# 4mix — 4-channel mixer with sends/returns (18HP)
+
+Bread Modular `4mix` for Eurorack, without the overdrive. Audio only: every input is AC-coupled. Four channels, each with an
+input jack on top of its strip and SEND A, SEND B and VOL knobs; two post-fader send
+buses with their outs, two returns with level knobs, a MAIN knob and MAIN OUT. Each channel VOL has room
+for a big knob. A 2x3 EXP IN (top left) / EXP OUT (top right) header pair on the back chains more channels
+(another 4mix) into the MAIN and SEND buses without jacks.
+
+**Status: S2 schematic + P6 placement + 2 M3 standoffs + R1 manual routing (4-layer, DRC 0 / unconnected 0 /
+parity 0) + 18HP panel fit study + JLCPCB export (`jlcpcb/`, bottom Economic PCBA). Not supplier-accepted, not built.**
+
+| Path | Contents |
+|---|---|
+| `hardware/4mix.kicad_sch` | Root sheet: power, summers, master, returns, output, expansion |
+| `hardware/channel.kicad_sch` | Channel strip, instantiated CH1..CH4 (PDF: `docs/4mix-schematic.pdf`) |
+| `hardware/4mix.kicad_{pro,pcb}` | 90 x 110 mm 4-layer carrier (In1 GND, In2 +12V): THT on F, SMD on B, routed (R1) |
+| `panels/front-pcb/4mix-panel.kicad_{pro,pcb}` | 18HP (91.3 mm) FR4 panel: NPTH + silkscreen |
+| `panels/front-cad/` | FreeCAD printable panel (`.FCStd`, `.step`, `.stl`) generated from the panel PCB |
+| `mechanical/standoff-m3x10.step` | 10 mm M3 F-F hex standoff (x2, user stock): carrier 3D model |
+| `../../mechanical/knobs/` | Repo root, not in this module: 3D-printable push-on knobs for the four channel VOL pots in four widths, one folder each (`wide/` Ø16 mm, `slim/` Ø13, `slimmer/` Ø11.5, `slimmest/` Ø10), pointer pocket for a paint pen; eight tooth depths `t1` .. `t8` and a fit gauge per width (the eight knobs in one print, numbered by rim notches) + knob puller (spring tongs, `puller/`) (`README.md` there). Grip 4: solid knob, round bore with 20 teeth that key into the shaft's 40-tooth knurl (the user's prints of the two spring-finger grips were loose; grip 3, a plain tapered press fit, held but slipped at the end stop; the first grip 4 gauge's loosest tile `fit8` locked into the knurl, so the bore is now fixed at that tile's Ø6.2 and only the tooth depth varies, `t4` = old `fit8`; the tile gauge did not match the printed knobs, so the gauge is now made of the knobs themselves); slimmer / slimmest widths and the new gauges not test-printed |
+| `jlcpcb/` | Carrier and panel Gerber ZIPs, BOM/CPL, source manifest (`jlcpcb/README.md`) |
+| `docs/geometry.json` | Placement, panel, labels, big-knob reserve, headers, parking |
+| `docs/research.md` | Brief, Bread Modular baseline, circuit, decisions, open items |
+| `tools/` | Footprint import, schematic and layout generators, shared-tool profile |
+
+
+=== LICENSE: modules/4mix/hardware/4MIX.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/4mix/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C25, C26, C27, C104, C204, C304, C404",C_0805_2012Metric,C15850,9,Samsung,CL21A106KAYNNNE
+100n,"C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C102, C103, C202, C203, C302, C303, C402, C403",C_0603_1608Metric,C14663,18,YAGEO,CC0603KRX7R9BB104
+20p,"C13, C14, C15, C16, C17, C18, C19, C20, C101, C201, C301, C401",C_0603_1608Metric,C1648,12,Samsung,CL10C200JB8NNNC
+100p,"C21, C22",C_0603_1608Metric,C14858,2,Samsung,CL10C101JB8NNNC
+1u,"C23, C24",C_0603_1608Metric,C15849,2,Samsung,CL10A105KB8NNNC
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1M,"R1, R10, R14, R21, R25",R_0603_1608Metric,C22935,5,UNI-ROYAL,0603WAF1004T5E
+100k,"R2, R3, R4, R5, R8, R12, R16, R17, R18, R19, R22, R23, R24, R26, R27, R28, R29, R32, R101, R102, R104, R106, R108, R201, R202, R204, R206, R208, R301, R302, R304, R306, R308, R401, R402, R404, R406, R408",R_0603_1608Metric,C25803,38,UNI-ROYAL,0603WAF1003T5E
+1k,"R6, R31, R34",R_0603_1608Metric,C21190,3,UNI-ROYAL,0603WAF1001T5E
+100,"R7, R11, R15, R103, R105, R107, R203, R205, R207, R303, R305, R307, R403, R405, R407",R_0603_1608Metric,C22775,15,UNI-ROYAL,0603WAF1000T5E
+10k,"R9, R13",R_0603_1608Metric,C25804,2,UNI-ROYAL,0603WAF1002T5E
+1k,"R20, R30, R33",R_2512_6332Metric,C54315,3,UNI-ROYAL,25121WF1001T4E
+TL072CDT,"U1, U2, U3, U4, U5, U101, U201, U301, U401",SOIC-8_3.9x4.9mm_P1.27mm,C6961,9,STMicroelectronics,TL072CDT
+
+=== BOM: modules/4mix/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C25, C26, C27, C104, C204, C304, C404",C_0805_2012Metric,C15850,9,Samsung,CL21A106KAYNNNE
+100n,"C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C102, C103, C202, C203, C302, C303, C402, C403",C_0603_1608Metric,C14663,18,YAGEO,CC0603KRX7R9BB104
+20p,"C13, C14, C15, C16, C17, C18, C19, C20, C101, C201, C301, C401",C_0603_1608Metric,C1648,12,Samsung,CL10C200JB8NNNC
+100p,"C21, C22",C_0603_1608Metric,C14858,2,Samsung,CL10C101JB8NNNC
+1u,"C23, C24",C_0603_1608Metric,C15849,2,Samsung,CL10A105KB8NNNC
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1M,"R1, R10, R14, R21, R25",R_0603_1608Metric,C22935,5,UNI-ROYAL,0603WAF1004T5E
+100k,"R2, R3, R4, R5, R8, R12, R16, R17, R18, R19, R22, R23, R24, R26, R27, R28, R29, R32, R101, R102, R104, R106, R108, R201, R202, R204, R206, R208, R301, R302, R304, R306, R308, R401, R402, R404, R406, R408",R_0603_1608Metric,C25803,38,UNI-ROYAL,0603WAF1003T5E
+1k,"R6, R31, R34",R_0603_1608Metric,C21190,3,UNI-ROYAL,0603WAF1001T5E
+100,"R7, R11, R15, R103, R105, R107, R203, R205, R207, R303, R305, R307, R403, R405, R407",R_0603_1608Metric,C22775,15,UNI-ROYAL,0603WAF1000T5E
+10k,"R9, R13",R_0603_1608Metric,C25804,2,UNI-ROYAL,0603WAF1002T5E
+1k,"R20, R30, R33",R_2512_6332Metric,C54315,3,UNI-ROYAL,25121WF1001T4E
+TL072CDT,"U1, U2, U3, U4, U5, U101, U201, U301, U401",SOIC-8_3.9x4.9mm_P1.27mm,C6961,9,STMicroelectronics,TL072CDT
+
+=== BOM: modules/4mix/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
