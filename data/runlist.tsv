@@ -1385,7 +1385,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-8_SOT-23-6	49	1	todo
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/WSON-10_DIP-10	49	1	todo
 4	lennartquerter/euro-rack-synth	modules/active-mixers/1-distored-daisy	49	1	done
-4	lennartquerter/euro-rack-synth	modules/bus-board	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/bus-board	49	1	done
 4	lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]	49	2	done
 4	lennartquerter/euro-rack-synth	modules/clones/2-solina	49	1	done
 4	lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]	49	1	done
@@ -1415,11 +1415,11 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	lennartquerter/euro-rack-synth	modules/utility/8-precision-adder	49	1	done
 4	lennartquerter/euro-rack-synth	modules/utility/9-master-clock	49	1	done
 4	lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/1-sparkle	49	1	done
-4	lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/1-vixen	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/2-3340	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/3-lfo	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/4-ranged	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca	49	1	done
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/1-vixen	49	1	done
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/2-3340	49	1	done
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/3-lfo	49	1	done
+4	lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/4-ranged	49	1	done
 4	microresearch/allcolours	Offset_torework	36	1	done
 4	microresearch/allcolours	SR_segments	36	2	skip
 4	microresearch/allcolours	SR_segments/segments	36	2	skip
