@@ -1384,22 +1384,22 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-10	49	1	todo
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-8_SOT-23-6	49	1	todo
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/WSON-10_DIP-10	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/active-mixers/1-distored-daisy	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/active-mixers/1-distored-daisy	49	1	done
 4	lennartquerter/euro-rack-synth	modules/bus-board	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]	49	2	todo
-4	lennartquerter/euro-rack-synth	modules/clones/2-solina	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/clones/4-cats_eye [marbles]	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]	49	2	todo
-4	lennartquerter/euro-rack-synth	modules/drums/1-kick	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/drums/2-clap	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/drums/3-hats	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/drums/4-toms	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/effects/1-ricochet	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/envelope-generator/1-scribble	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/envelope-generator/2-7555	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/filters/1-3320	49	1	todo
-4	lennartquerter/euro-rack-synth	modules/filters/2-low-orbit	49	1	todo
+4	lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]	49	2	done
+4	lennartquerter/euro-rack-synth	modules/clones/2-solina	49	1	done
+4	lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]	49	1	done
+4	lennartquerter/euro-rack-synth	modules/clones/4-cats_eye [marbles]	49	1	done
+4	lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]	49	2	done
+4	lennartquerter/euro-rack-synth	modules/drums/1-kick	49	1	done
+4	lennartquerter/euro-rack-synth	modules/drums/2-clap	49	1	done
+4	lennartquerter/euro-rack-synth	modules/drums/3-hats	49	1	done
+4	lennartquerter/euro-rack-synth	modules/drums/4-toms	49	1	done
+4	lennartquerter/euro-rack-synth	modules/effects/1-ricochet	49	1	done
+4	lennartquerter/euro-rack-synth	modules/envelope-generator/1-scribble	49	1	done
+4	lennartquerter/euro-rack-synth	modules/envelope-generator/2-7555	49	1	done
+4	lennartquerter/euro-rack-synth	modules/filters/1-3320	49	1	done
+4	lennartquerter/euro-rack-synth	modules/filters/2-low-orbit	49	1	done
 4	lennartquerter/euro-rack-synth	modules/filters/3-state-variable-filter	49	1	todo
 4	lennartquerter/euro-rack-synth	modules/sequencers/1-sensei	49	1	todo
 4	lennartquerter/euro-rack-synth	modules/sequencers/2-cv-recorder	49	1	todo
