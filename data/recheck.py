@@ -12,11 +12,15 @@ Remembered in data/rechecks.tsv: repo, folder, the commit last looked at ('gone'
 marked line is added by itself, starting from its inventory commit, with no date.
 For a folder ('.' = whole repo) only changes inside that folder count. Reads file names only: nothing from the repos is
 opened or run. Files kept off GitHub (Dropbox, maker sites) are not seen and need a look by hand.
+A run that ends in 'nothing changed' is noted in data/recheck-done.tsv. After new starred repos enter the inventory,
+data/generate.py refuses to write until that has happened again (--skip-recheck lets one run through). So a change it lists
+blocks until it is recorded with --looked and recheck.py is run once more.
 Exit status: 0 nothing changed, 1 something to look at, 2 a check failed (network) - that repo's record is left alone."""
 import csv, os, re, subprocess, sys, tempfile
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__)); STORE = os.path.join(HERE, "rechecks.tsv")
+DONE = os.path.join(HERE, "recheck-done.tsv")
 COLS = ["repo", "folder", "looked_at", "date", "result"]
 ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0")
 HARDWARE = re.compile(r"\.(kicad_(pcb|sch)|sch|brd|pdf|zip|gbr|dch|diy|csv|xlsx|ods)$|schem|gerber|easyeda|hardware/|pcb|bom", re.I)
@@ -90,6 +94,9 @@ def main():
         print(f"            {len(ch)} file(s) changed, {len(hw)} look like hardware files")
         for s, p in show: print(f"              {({'A': 'new', 'M': 'edited', 'D': 'removed'}).get(s[0], s)}: {p}")
     save(store)
+    if not found and not failed:                     # nothing left open: generate.py may go on (it refuses after new stars)
+        stars = sum(r[0].isdigit() for r in read("inventory.tsv"))
+        with open(DONE, "w", encoding="utf-8") as f: f.write(f"date\tstarred_repos\n{today}\t{stars}\n")
     print(f"{len(m)} waiting, {found} to look at" + (f", {failed} could not be checked" if failed else "") if found or failed else f"nothing changed ({len(m)} waiting)")
     return 2 if failed else 1 if found else 0
 
