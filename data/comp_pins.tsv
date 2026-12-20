@@ -6,3 +6,4 @@ p1141	(^|/)encore Control Board\.brd$|(^|/)encore Main Board v2\.brd$	current bo
 p1147	beads_v51\.kicad_pcb$	two boards in the folder (beads_v51, beads_v51o); beads_v51 is the one the schematic is named after (2026-12-19)
 p1151	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was built; the other file is the unrouted placement (README, 2026-12-19)
 p1152	routed_trial/[^/]*\.kicad_pcb$	the routed board is the one that was ordered; the other file is the unrouted placement (README, 2026-12-19)
+p1193	output_[ab]\.kicad_pcb$	output_a + output_b are the two stacked boards that get built; output.kicad_pcb is the undivided design they were cut from (2026-12-19)
