@@ -207,6 +207,45 @@ Bucket `DEFERRED` in `data/triage.tsv` — excluded from the bulk run, not forgo
   if its three `biti:C286227` (KK1/3/4) parts and the Mean Well DC-DC brick count as THT
   soldering — needs a part lookup / ruling.**
 
+## Parts table - `data/part-observations.tsv` (design agreed with the user 2026-10-24; script `data/part_observations.py`)
+
+Purpose: a record of every part each source states, so a BOM line that names no package can later be settled from
+other boards that used the same part number (23 BOM rows are blank today for want of a package), and a first step
+towards purchase links. Recorded per source, never merged at write time: sources for one board disagree (schematic vs
+board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagreement is evidence.
+- **One line per group of identical parts per source file**: parts are grouped only when every other field is identical,
+  and `refs` lists every reference in full (`R1,R2,R3`, never ranges) - lossless, about 4.6x fewer lines than one per
+  reference (measured on the 26-module sample scaled to 766 rows: 14k lines / 2.5 MB vs 65k / 10 MB; every query under
+  1 s either way). A BOM line with a quantity but no references stays one line with that qty and blank `refs`.
+- **Fields** (21): `row_id, repo, sha, source_type, source_file, board, refs, qty, value, footprint, mount, pads,
+  manufacturer, mpn, lcsc, mouser, digikey, tayda, other_supplier, not_fitted, superseded`.
+  `source_type` is recorded by the reader (kicad / eagle / easyeda-pcb / easyeda-sch / ibom / bom) - never inferred from
+  the path (.html is iBOM or a table BOM, .json PCB or schematic). `mount` (smd / tht) and `pads` come only from
+  pad-bearing sources; BOM lines leave them blank. A part number goes in a supplier column only when its field name
+  names that supplier; an ambiguous field ('Part Number', 'PN', 'Order code') goes in `other_supplier` as `field:number`.
+  `not_fitted` = dnp / not in BOM / board only. `superseded` marks older revisions (still evidence about a part number,
+  not counted for the row). No URLs (built from repo + sha + path), no prices / stock / datasheets.
+- **Derived, never typed**: `data/part-mounts.tsv` (part number -> smd / tht) from pad-bearing lines only; supplier
+  numbers (LCSC, Mouser, Digi-Key, Tayda) may settle a mounting, bare MPNs are recorded but do not (TL072 is DIP and
+  SOIC) until d rules; a number seen with both mountings is flagged, not resolved; one board counts once however many
+  sources describe it. `data/known_parts.tsv` (hand rulings) overrides it. If the lookup ever feeds verdicts it is a
+  detector input: version it and re-run BOM rows when it changes.
+- Built 2026-10-24 (`data/part_observations.py`, `data/part_mounts.py`; documented in CLAUDE.md). Found while building:
+  **the detector's `easyeda_parts.py` reads no designators from EasyEDA schematic JSON** (the label is `T~P~...` with the
+  text in field 12; its patterns expect field 11 and at most 4 letters - 49 parts, 0 references on the USB-C PSU
+  schematic), so its "multi-unit parts counted once" cannot work there and schematic-only EasyEDA rows may be
+  over-counted. PCB JSON is read correctly. Detector change, not made: needs a version bump and a re-run (v27 candidate).
+  Also found: **KiCad autosave copies are counted as boards** - p247 HEAR and p300 Exits pool `_autosave-nearness.kicad_pcb`
+  into their tally (v27 candidate: treat `_autosave-*` like a backup copy).
+- First full run 2026-10-24 (Docker, all 1,042 rows with a tree): 41,946 lines / 7.7 MB from 732 rows (127,225 parts:
+  kicad 11,156 lines, kicad-sch 9,579, bom 8,712, eagle 6,922, ibom 4,411, easyeda-pcb 641, easyeda-sch 525); the rest
+  have no part source in scope. 74 rows that share a folder and whose comp_basis names no files get no lines (bastlSchematics
+  20, odeliy/schema-cave 42 ...): pooling gave each of them its neighbours' parts. p640 skipped: its EasyEDA zip is
+  password-protected. part-mounts.tsv: 1,300 numbers with a mounting (LCSC 611, Digi-Key 154, Mouser 78, Tayda 4, MPN 453);
+  12 conflicts, all real designer mismatches (NJM4556AV-TE1, an SMD op-amp, on a DIP socket footprint on p247; LCSC
+  C25803 0603 resistor on one through-hole footprint). Numbers on lines with no pad source to join (mostly BOMs of
+  multi-board rows) are kept in the observations but give no mounting.
+
 ## Open questions from the rulings
 
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
@@ -230,6 +269,109 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   Prototype.diy') count as a layout? Evidence: 22 rows whose own folder holds stripboard / perfboard files but whose
   `layout` does not say so (bummbummgarage 15, PierreIsCoding 3, VincentPeters 3+), and EuroPi's stripboard build has
   no row although CLAUDE.md names it. Nothing in needs-ruling.tsv waits on it yet.
+- 2026-10-24 **KiCad footprints that match no package pattern** (detector v27, not yet written). The KiCad path drops
+  them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
+  rule) moves 46 rows, mostly wrongly (custom pots, jacks, LEDs, trimmers, dev boards). Restricting it to circuit
+  references with an iBOM-style panel-name filter moves 9: genuine p31, p107, p180, p181, p278; false p243 (hybrid
+  smd+th footprints), p847 and p1111 (displays read as U parts); p918 is held by its hand note. Questions: (1) that
+  strict fallback, or blank/Weak '[unclassified]'? (2) do DC-DC modules and a wire-lead tube (p31, p107, p278) count
+  as a THT IC? (3) hybrid footprints? (4) components.sh drops a KiCad board whose matched parts are all panel (line
+  173), so the v22 'panel hardware only -> THT' rule has fired for 0 KiCad rows and p95, p251, p69 say 'no .kicad_pcb'
+  although one was fetched - fix? Evidence: side-session note kicad-unclassified-report.md; v26 re-run of all 893
+  detector rows gave 0 changes. No needs-ruling lines wait on it.
+  **Follow-up the same day**: the same check on the 265 rows decided by pads (EasyEDA, Eagle, iBOM) found EasyEDA and
+  iBOM clean but about 19 Eagle verdicts wrong - panel parts whose names Eagle's panel list misses (faders, PJ_301 jacks,
+  3386 trimmers, POWER_16 headers, buttons, switches, Teensy/Arduino boards, wire and touch pads), counted as THT parts.
+  Worst: p315 RIP and p947 TrinketTrigger read SMD although their only 'SMD parts' are solder pads. Row list in the same
+  note. Question: extend the Eagle panel list (and add a reference check, as iBOM has) as part of v27?
+  **Corrections and additions (2026-10-24, later)**: (a) the existing ruling 'only DIP/SIP are THT ICs' (2026-09-26
+  03:37-03:51, v17 entry below; CLAUDE.md 'What the labels are for') already answers question 2: a DC-DC module or a tube
+  is not a THT IC, so p31, p107 and p278 stay SMD and the genuine KiCad moves are p180 and p181 only - unless d rules that
+  a soldered-in converter adds meaningful THT soldering, the question left open since tiny_rack v2's Mean Well brick
+  (2026-09-26 entry below); p903 asks the same. The Teensy in p197 / p401 is not DIP/SIP either (Eagle reads 'DIL' in its
+  library name). (b) Proposed shape for v27 (parent session, from d's concern that simple rules became lists with
+  carve-outs): ONE shared panel-part check - names plus reference designators (J, SW, S, RV, VR, LED, H, MH, TP, FID, JP,
+  BAR, DS) - used by every path, instead of the separate KiCad PANEL, PANEL_BOM, E_PANEL, E2_PANEL and I_PANEL lists that
+  drifted apart (the Eagle errors come from that drift; Eagle has no designator check). (c) Line-173 history: fc6e6e5
+  (2026-09-25) drops a KiCad board with no counted parts so EasyEDA can decide (deliberate, Testbild headphone); b4f1d93
+  (v13) also cleared the file list, so the basis reads 'no .kicad_pcb'; v22 runs after it. (d) The same name gap skews
+  the panel=N count shown on the website: caseyjholmes ADSR (p236) counts 4 'panel parts' = 1 LED + 3 faceplate screw
+  holes ('Screw'), missing its custom-library pots, jacks and power header (8 real), and counts its faceplate PCB
+  ADSR-Panel.kicad_pcb as a second board. (e) Website bug, not a detector question: site/build.py board_parts_short()
+  shows SMD as smd + smd_ic, but smd_ic is a sub-count of smd on every path, so SMD ICs are counted twice on the 390
+  rows with smd_ic > 0 (p236: page says 37 SMD, board has 35). (f) Later: rerun_rows.py DET and generate.py
+  CHANGED_PATHS list detector paths by hand (DET missed v22's gerber path until 2026-10-23); a generate.py check that
+  refuses a detector-made row DET does not match would guard it.
+  **Shared-classifier test (2026-10-24, later; prototype in the untracked .measure/x, report classifier-test-report.md)**:
+  one classifier for every footprint source (KiCad reads pads like Eagle / iBOM / EasyEDA; one panel / not-a-part list
+  with reference designators; only a package that says DIP/SIP is a THT IC). On 26 modules sampled across all six sources:
+  no verdict got worse; p652, p94 (line 173) and p197 (Teensy) corrected; all 12 modules with two or more deciding
+  sources now agree (3 did not). Known problem rows: 11 of 16 now right. The user, on p1111 (a 7-segment display with a U
+  reference and a custom footprint): such a part would never decide SMD vs both in real life - so a through-hole part
+  whose package does not say DIP/SIP counts as one THT part (toward the 5), never as a THT IC and never blocking; p1111
+  and p31 then read SMD. Borderline left for d: p278 cheap-power-board has 3 DO-41 diodes, a fuse and an electrolytic
+  (5) plus the TDK DC-DC brick = 6 -> both (SMD without the brick). Still open: p243 hybrid footprints (board both, its
+  own iBOM THT).
+  **v27 built and previewed (2026-10-24; applied 2026-12-19, entry below)**: classifier in `data/part_class.py`, wired into components.sh
+  (CLAUDE.md 'Detector v27'). Full preview of all 901 detector rows in Docker (795 unpinned; --pin-all for the 90 sharing a
+  folder, 16 whose recorded files lie outside their folder, and 10 recorded from a subset of their folder's boards - run
+  unpinned, those pool variant boards, e.g. p866's three extra HAGIWO VCOs; zipped-EasyEDA rows p01, p630, p1131-p1136
+  unpinned as at v26): **36 verdict changes**, list in the side-session note v27-preview-changes.txt. Groups: KiCad panel-only
+  boards now decide (line 173) p95 SMD, p761 p69 p55 p251 p534 THT; Eagle drift fixed both->SMD p917 p272 p919 p197 p401
+  p928 p302 p361 p426 p271 p362 p768 (+ KiCad p305); SMD->THT p315 p947 (only 'SMD' parts were wire/touch pads); both->THT
+  p222 p862 (wire / test pads), p298 (RPi Pico castellated pads = dev board); pads reveal THT parts SMD->both p180 p181
+  (Europi), p853 (6N138 in DIP-8), p183 waft and p278 (6 THT, one over the limit - see below); both->SMD p850 (SMDIP-8 read
+  by its pads); p392 BOM->KiCad (SMD, Stated->Strong). Held by hand notes: p918, p930 (detector now says both).
+  Fixed during the preview (each found by checking a change by hand): vias placed as footprints (p314: 130), 1-pad parts,
+  SIL-n pin headers read as SIP chips (p381), displays in DIL packages (p306), 3-pin SIP regulators (p363), board-outline
+  footprints, knobs / torx screws / BluePill on a front panel (p845), values naming jacks / pots on custom footprints (p1080
+  'martin'), PTL20 faders (p1089), '3MMLED' (TINRS p914-916), Eagle FE08 / MA08 headers and PAK100 power headers (p853),
+  'eurorack' matched in library names (p917's tantalums read as panel). The v27 code is committed but generate.py refuses
+  every detector row until the preview is applied (DETECTOR_VERSION 27).
+  **Correction and second round (2026-12-19)**: the line above and commit 26a4c14e6 imply every change was checked part by
+  part; several had only been compared by totals. Opening those, then running the classifier over every board in
+  part-observations.tsv, found more misreads: p173, p303, p304 stayed both because of pots / switches / headers with unusual
+  names (SPDT-SUB, EVUF, 9MMPOT, bourns:91 / 308, Wuerth 613...); SIP resistor networks counted as chips (51 parts, no verdict
+  moved); 'Through-Hole' / 'thermal_hole' in a name dropped the part as a hole (p179, p305); headers called JP1 / H1 dropped as
+  non-parts (~570, panel count only); values like 'R-LED' or 'USBLC6' read as panel on a named package. All fixed;
+  `data/part_class_test.py` holds 41 cases, one per misread - run it after any change to part_class.py and add to it.
+  **New preview: 39 verdict changes** (the 36 + p173 p303 p304, all both->SMD), deciding parts opened for each; list in the
+  side-session note v27-preview-changes.txt. p186 and p235 cannot be re-run: both repos are gone from
+  GitHub (404, 2026-12-19; needs-ruling.tsv). Their saved parts (part-observations.tsv) give the same verdicts under v27, but
+  generate.py will refuse their v26 stamps once v27 is applied. The work branch's new row p1146 is web-sourced, not v27's.
+  p930 is NOT held by a ruling: rerun_rows.py reads its trailing '[Mod Matrix Mixer 2x4x2\.brd$]' file filter as a hand note.
+  Under v27 it reads both (6 DIL08 chips + 2 SMD trimmers, pot:3223W) and moves with p580 / p648 - a 40th change.
+  p918 Wobbler2 is blank on an agent's note (a4d5d041a) that its main board reads 0 parts; v27 reads that board: 123 SMD, and
+  36 THT that are 30 diodes valued 'yellow' and 6 'R' valued '10kB' - LEDs and pots by value. Proposal: SMD, by hand note.
+  Pinning for the re-run: --pin-all for rows sharing a folder, rows with files outside their folder and p851 p931 p1076
+  p1086 p866 p898 p1055 p554 p912 p930; everything else unpinned, the zipped-EasyEDA rows p01 p630 p1131-p1136 included.
+  **v27 APPLIED on branch claude/kicad-unclassified-56ca17 (user, 2026-12-19; not merged)**: all 901 detector rows re-run and
+  stamped 27; 38 verdict changes in modules.tsv (37 in the CSV: p392 only moved Stated -> Strong); only components, comp_conf,
+  comp_basis and detector_version changed. For whoever re-runs or merges:
+  - *Pinned* (`rerun_rows.py --pin-all`, 108 rows): rows sharing repo + module_dir with another row; rows whose recorded files
+    lie outside their folder (p329 p371 p431 p510 p511 p850 p1129 and the like); and p851 p931 p1076 p1086 p866 p898 p1055
+    p554 p912 p930, recorded from some of their folder's boards - unpinned, those pool variant boards. *Unpinned* (793 rows):
+    the rest, zipped-EasyEDA rows p01 p630 p1131-p1136 included (--pin-all cannot find `zip!member` names). Id lists:
+    side-session notes v27-pinned-ids.txt / v27-unpinned-ids.txt.
+  - `--apply` rewrites all of modules.tsv, so parallel runs overwrite each other. Each group ran on its own copy, mounted over
+    data/modules.tsv in Docker, and the groups' rows were merged by id.
+  - *Hand notes*, verdict kept against the detector: p243, p1085, p359 (THT) and p918 (SMD). Format ` - reason (v27 reads X; user
+    DATE)` at the end of comp_basis: rerun_rows.py then reports HELD, and generate.py accepts the row only if X is what the
+    recorded tally gives. p930's file filter moved from comp_basis to comp_pins.tsv; it now reads both.
+  - *p186, p235* (repos gone from GitHub): run once with curl pointed at copies holding the same commit (Metamorphart/
+    USB-C-Eurorack-PSU ec739e5, brianmacf/Eurorack_Bus_Board 8403155). Their rows and links are unchanged; where they should
+    point is in needs-ruling.tsv, set aside by the user. A plain re-run reports FAILED for both and keeps them.
+  - rerun_rows.py no longer takes the detector's own remarks ('; backup copy not counted ...') for hand notes; they doubled up.
+- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both, p243 p1085
+  p359 stay THT)**: (1) **SMD panel parts count as 'SMD
+  present'** (v27 as built; v22 already refused THT for panel-only boards with SMD panel parts): moves p1085 THT->SMD (16
+  hole-less SMD-pad jacks), p580 THT->both (SMD 2x5 power header), p648 THT->both (1 mm SMD JST), p359 THT->blank (pots with
+  SMD back pads, gerbers show no paste); p282 (8 SMD LEDs beside a THT circuit) stays both because of it. (2) **p278**
+  cheap-power-board: 3 DO-41 diodes + fuse + electrolytic + TDK DC-DC brick = 6 THT -> both (SMD without the brick); **p183**
+  waft: 6 THT incl. a VL6180x sensor carrier -> both. (3) **p243 hybrid footprints** (smd+th pads read as SMD): THT -> both.
+  Looked at again 2026-12-19, proposal: keep THT on three of these. p243 ILSE REV2's 42 resistors and 11 capacitors are
+  'hybrid' footprints taking either an SMD or a through-hole part, so it can be built with no SMD tools; p1085 and p359 use
+  ordinary jacks / pots on flat pads (NOHOLES, back_pad_mount), not SMD components. p580 and p648 have true SMD connectors.
 - 2026-09-28 **CPL readiness grade as a table column** (CLAUDE.md, CPL section: 'whether the grade becomes a column is
   d's call'). Evidence: `data/cpl-rows.tsv`.
 - 2026-10-23 **Reorganise STATE.md** so distinct things (status, rulings, the dated log, environment notes, open

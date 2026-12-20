@@ -298,7 +298,8 @@ holes (0.6-1.6 mm) present, no SMD pads -> `THT`. SMD pads found -> blank: gerbe
 No paste layer -> blank (Eagle's default CAM never writes one). d's idea of subtracting known panel holes
 (jacks 3, header 10) from the hole count works as a hand check, not yet as a detector.
 `rerun_rows.py` never overwrites a row whose basis carries a hand-written note after the tally: it keeps
-the old verdict and reports `HELD` (v22 re-set p918, which had been blanked by hand).
+the old verdict and reports `HELD`. A note that overrules the tally ends `(v27 reads both; user 2026-12-19)`, naming what the
+tally gives; `generate.py` refuses it otherwise (v22 re-set p918, which had been blanked by hand).
 `rerun_rows.py --part=i/n` now slices by row id: position slices skipped rows once applying a part changed
 which rows matched `--basis`.
 
@@ -315,6 +316,29 @@ its basis. A file of 100 bytes or more with no footprints (an LFS pointer, say) 
 drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai widths may run up to 0.7 mm over
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
+
+**Detector v27** (user, 2026-10-24; tested on 26 modules across all six sources, STATE.md "Shared-classifier test"):
+**one part classifier for every footprint source**, `data/part_class.py`. Before v27 the KiCad, EasyEDA, Eagle and iBOM
+paths each kept their own panel-name list, IC test and not-a-part filter; the lists drifted apart (Eagle misread ~19
+rows: faders, PJ_301 jacks, 3386 trimmers, power headers, wire pads counted as circuit parts; a Teensy's 'DIL' library
+name read as a DIP chip). Now every path sends name / reference / mounting / pads / value to the same tests: not a part
+(no pads or ONE pad, holes, vias, wire / test pads, logos, board outlines), then mechanical, then THT IC (a package that
+SAYS DIP/DIL/SIP with a pin count, socketed or not; not SIL, a pin header in older libraries), then panel hardware (one
+name list tested on the footprint name, and on the value when the name gives no package, plus panel references J, SW, S, RV, VR, LED, BAR, DS, BTN, P, CN,
+CON, FADE, FDR, JACK, POT, SWITCH, BUTTON), then SMD / THT from the pads. **An SMD panel part (SMD LED, SMD switch) counts as "SMD present"** in the
+verdict but not in the smd count: it needs SMD tools, which is what a THT label promises a builder will not need (v22
+already refused THT for a panel-only board with SMD panel parts). Dev boards (Pico, Teensy, Arduino, BluePill) are panel
+parts whatever their pads - they go on with pin headers.
+**A through-hole part whose package does not say DIP/SIP is one THT part, never a THT IC** (user, on p1111's 7-segment
+display: such a part never decides SMD vs both) - DC-DC bricks, tubes and unnamed U parts count toward the 5.
+`kicad_parts.py` now reads each footprint's pads (any smd pad = SMD, as Eagle and iBOM always did): footprint names that
+matched no package pattern are no longer dropped. Also: a KiCad board holding only panel parts is set aside for the other
+footprint sources and decides when none does (v22 THT) - before v27 it was dropped and the basis said "no .kicad_pcb"
+(line 173; p95, p251, p69); a faceplate PCB (panel / faceplate / frontplate / plate in the name, or a folder ending
+"panel") with no circuit parts is not counted as a board and is named in the basis; a KiCad `_autosave-*` copy is not
+counted beside a real board. The BOM and gerber paths are unchanged. `eagle_parts.py` and `ibom_parts.py` print a pad
+count. **After any change to part_class.py run
+`python3 data/part_class_test.py`** (one case per misread found so far) and add a case for each new misread. Known gap, not fixed: `easyeda_parts.py` reads no designators from EasyEDA schematic JSON (STATE.md).
 
 **Detector v26** (d, 2026-10-23, after the Voxmachina stand-ins read blank beside EasyEDA, gerbers and BOM.xlsx in the
 repo): with no loose EasyEDA JSON, the detector opens the scope's `.zip` files (`data/zip_json.py`, Python zipfile -
@@ -586,6 +610,17 @@ disagree - ...` naming the references that differ. Rows with no BOM file and a K
 board were all run on 2026-09-28 (85 + elektrophon 15 = 100; 88 match their board, 12 carry the warning).
 First use: spielhuus/elektrophon (15 rows), whose own index.rmd builds each module's BOM from main/mount
 schematics + lib/partlist.yaml; checked against its 3 shipped BOM.md files (resonanz: all 133 parts identical).
+
+**The parts table** (user, 2026-10-24; design in STATE.md "Parts table"). `data/part_observations.py` records what every
+source in a row's scope states about its parts - KiCad board and root schematic, Eagle .brd, EasyEDA PCB / schematic JSON,
+iBOM, BOM files - in `data/part-observations.tsv`: one line per group of identical parts per source file (grouped only when
+every field but refs/qty matches; refs written out in full), never merged across sources. `mount` comes only from pads; a
+part number goes in a supplier column (lcsc / mouser / digikey / tayda) only when its field name names that supplier and the
+value fits its format, otherwise into `other_supplier` as `field:number`. `data/part_mounts.py` derives
+`data/part-mounts.tsv` (part number -> smd / tht / conflict, one board one witness; MPNs listed with lookup = no until d
+rules). Neither feeds the components verdict; if one ever does, it is a detector input (version it, re-run the BOM rows).
+Run: `CACHE=<dir> python3 data/part_observations.py --part=i/n --out=F` per part (Docker), then `--merge F...`, then
+`python3 data/part_mounts.py`.
 
 **iBOM and other HTML BOMs count as a BOM** (d, 2026-09-26 15:44). KiCad's Interactive HTML BOM
 writes `bom/<board>.html`, so the file name need not contain "bom": `cards.py` also takes any HTML in a

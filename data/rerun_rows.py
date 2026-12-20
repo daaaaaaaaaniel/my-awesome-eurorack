@@ -22,6 +22,9 @@ h = L[0].split("\t"); ix = {k: h.index(k) for k in h}
 DV = open("data/generate.py").read().split('DETECTOR_VERSION = "')[1].split('"')[0]
 # gerber paste+drill (v22) was missing until 2026-10-23: no upgrade from v22 to v26 re-ran those rows
 DET = re.compile(r"^(kicad footprints|BOM[ (]|easyeda|eagle|ibom|gerber paste\+drill|no \.kicad_pcb|fetch failed|\d+ \.kicad_pcb fetched)")
+# remarks components.sh writes after the tally itself: re-made by every run, never a hand note (v27: kept, they doubled up)
+MACHINE = re.compile(r"^(; (fetch failed for \d+ other|\d+ \.kicad_pcb under 100 bytes|stencil copy not counted|backup copy not counted|"
+                     r"backup counted|autosave copy not counted|faceplate PCB not counted)[^;]*)+")
 TALLY = re.compile(r"smd_ic=\d+(?: panel=\d+)?")   # panel=N (PANEL_COUNT) is part of the tally, not a hand note
 jobs = []; KEPT = []
 # --basis=REGEX: re-run only rows whose comp_basis matches (a change confined to one detector
@@ -89,7 +92,7 @@ for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):
     c = o.split("\t"); f = qsplit(L[n])
     suf = ""
     m = TALLY.search(oldb)
-    if m: suf = oldb[m.end():]
+    if m: suf = MACHINE.sub("", oldb[m.end():])
     newb = c[3] + (suf if suf and not TALLY.search(suf) else "")
     # a fetch that failed proves nothing: keep the row and its stamp (a network blip once could blank a good row)
     if c[3].startswith("fetch failed"):
