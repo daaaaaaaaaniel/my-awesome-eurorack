@@ -177,3 +177,8 @@ c770. d: "exclude the VCF-1 from Skull & Circuits - but it can be included in th
 source modules". It was one of the open-source table's original handwritten rows; the maker's terms
 (skullandcircuits.com/terms-and-conditions, Intellectual Property) allow building and personal use of the schematics but
 require permission for public use and forbid selling the schematics or replicas without written consent.
+
+## TRAM8 and MIDI Thing V1 (2026-12-20)
+
+c771, c772, from star-list top-up 3. Both GitHub repos hold the schematic and firmware but no board files, so the closed-hardware
+rule above applies; d agreed on 2026-12-19 ("your suggestions are good"). TRAM8 was found on sale only as a finished module.
