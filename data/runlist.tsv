@@ -38,8 +38,8 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	Center-Abstract-Concrete-Machines/estuary-hardware	.	1	0	done
 1	chairaudio/ILSE	.	1	2	done
 1	charonme/heptaphasis	.	1	1	done
-1	clacktronics/EuroClack_analoge_voltmeter	.	1	1	todo
-1	clacktronics/EuroClack_GreenScreen_2350	.	1	1	todo
+1	clacktronics/EuroClack_analoge_voltmeter	.	1	1	done
+1	clacktronics/EuroClack_GreenScreen_2350	.	1	1	done
 1	cob333/Eurorack_PD_USB	.	1	0	done
 1	coredon17/Octofex	GIT	1	1	done
 1	craftbeat/Buchla-257-Voltage_Processor	.	1	1	done
@@ -136,7 +136,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	minisystem/860	.	1	5	done
 1	minisystem/JOVE	.	1	1	done
 1	minisystem/VXO-PSU	.	1	1	done
-1	modulove/MOD1	.	1	0	todo
+1	modulove/MOD1	.	1	0	done
 1	moffenzeefmodular/1800	.	1	0	done
 1	moffenzeefmodular/badidea18214	.	1	0	done
 1	moffenzeefmodular/count	.	1	0	done
@@ -262,7 +262,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	BelaPlatform/gliss-hardware	gliss_faceplate	3	0	skip
 2	BelaPlatform/gliss-hardware	gliss_led	3	1	skip
 2	BelaPlatform/gliss-hardware	gliss_main	3	1	done
-2	benjiaomodular/HackableDelay	.	2	1	todo
+2	benjiaomodular/HackableDelay	.	2	1	done
 2	benjiaomodular/HackableDelay	Legacy Versions/v1.0	2	1	todo
 2	benjiaomodular/MiniDelay	Fabrication	2	0	todo
 2	benjiaomodular/MiniDelay	MiniDelay v1.0	2	1	todo
@@ -287,13 +287,13 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 2	bmoren/two-tone	rev2_panel_PCB/twotone_rev2_panel	4	0	skip
 2	bpcmusic/telex	hardware/TELEXi	2	1	done
 2	bpcmusic/telex	hardware/TELEXo	2	1	done
-2	clacktronics/EuroClack_Formant_LFO	.	3	1	todo
+2	clacktronics/EuroClack_Formant_LFO	.	3	1	done
 2	clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_main_board	3	1	todo
 2	clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_panel	3	0	todo
-2	clacktronics/EuroClack_mini_speaker_MKII	.	5	2	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	.	5	2	done
 2	clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel	5	0	todo
 2	clacktronics/EuroClack_mini_speaker_MKII	EuroClack_Mini_speaker_MKII_panel/jlcpcb	5	0	todo
-2	clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor	5	1	todo
+2	clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor	5	1	skip
 2	clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor/jlcpcb	5	0	todo
 2	ctag-fh-kiel/ctag-tbd	.	2	1	done
 2	ctag-fh-kiel/ctag-tbd	hw/frontplate	2	0	skip
@@ -639,17 +639,17 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 3	domesticmouse/konstruct-8-modules	.agents/skills	15	0	todo
 3	domesticmouse/konstruct-8-modules	.agents/skills/skidl/references	15	0	todo
 3	domesticmouse/konstruct-8-modules	.agents/skills/tayda-tht-bom/references	15	0	todo
-3	domesticmouse/konstruct-8-modules	modules/combined-unit	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/drum-sequencer	15	2	todo
-3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis	15	0	todo
-3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis_riser	15	0	todo
-3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/kicad_riser	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/production_riser	15	0	todo
-3	domesticmouse/konstruct-8-modules	modules/fm-drum	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/hi-hat	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/kick-drum	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/output-mixer-2	15	1	todo
-3	domesticmouse/konstruct-8-modules	modules/snare-drum	15	1	todo
+3	domesticmouse/konstruct-8-modules	modules/combined-unit	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer	15	2	done
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis	15	0	done
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/analysis_riser	15	0	done
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/kicad_riser	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/drum-sequencer/production_riser	15	0	done
+3	domesticmouse/konstruct-8-modules	modules/fm-drum	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/hi-hat	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/kick-drum	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/output-mixer-2	15	1	done
+3	domesticmouse/konstruct-8-modules	modules/snare-drum	15	1	done
 3	drChungus/VCSequentialSwitch	.	10	4	done
 3	drChungus/VCSequentialSwitch	hardware/_archive	10	2	skip
 3	drChungus/VCSequentialSwitch	resources/tinrsTools/CaseBuilder	10	0	skip
