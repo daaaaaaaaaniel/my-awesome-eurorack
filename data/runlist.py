@@ -19,7 +19,8 @@ nothing is dropped. `status` is derived, never typed:
 
 Rebuild after every batch: python3 data/runlist.py   (idempotent; status refreshes)
 """
-import csv, os, re, subprocess
+import csv, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import scope
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "runlist.tsv")
@@ -58,9 +59,7 @@ for r in repos:
         tree = open(os.path.join(HERE, "trees", f"{key}.txt")).read().splitlines()
     except FileNotFoundError:
         tree = []
-    out = subprocess.run(["bash", os.path.join(HERE, "moduledirs.sh"), r],
-                         capture_output=True, text=True).stdout
-    dirs = [l.split(maxsplit=1)[1] for l in out.splitlines() if l.strip() and l.strip() != "NO_TREE"]
+    dirs = [d for _, d in scope.moduledirs(r) or []]
     if not dirs:
         dirs = ["."]
     n = len(dirs)
