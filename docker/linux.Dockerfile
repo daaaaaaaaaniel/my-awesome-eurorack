@@ -2,7 +2,7 @@
 # GNU coreutils, python3 with openpyxl / xlrd / Pillow, LibreOffice for .ods BOMs. Deliberately no `unzip` binary
 # (scripts read zips with Python zipfile). Used to check that a rule change made on macOS leaves Linux output unchanged.
 #   docker build -t eurorack-linux -f docker/linux.Dockerfile docker
-#   docker run --rm -v "$PWD":/repo -w /repo eurorack-linux python3 data/rerun_rows.py --ids=p01,p217
+#   docker/run.sh python3 data/rerun_rows.py --ids=p01,p217
 FROM ubuntu:24.04
 ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8
 RUN apt-get update && apt-get install -y --no-install-recommends \
