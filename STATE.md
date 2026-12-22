@@ -269,6 +269,9 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   Prototype.diy') count as a layout? Evidence: 22 rows whose own folder holds stripboard / perfboard files but whose
   `layout` does not say so (bummbummgarage 15, PierreIsCoding 3, VincentPeters 3+), and EuroPi's stripboard build has
   no row although CLAUDE.md names it. Nothing in needs-ruling.tsv waits on it yet.
+  **Answered 2026-12-22**: perfboard is written `protoboard` (d: use the precedent), a drawn breadboard plan counts (d: 'yes'). Still to do in the
+  cleanup, not by hand: the folder finder should read `.diy` files. All 61 in the trees name their board type inside (57 VeroBoard, 1 PerfBoard,
+  3 Breadboard); 6 repos. Then the EuroPi stripboard row and the 22 layout cells follow from the script.
 - 2026-10-24 **KiCad footprints that match no package pattern** (detector v27, not yet written). The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
   rule) moves 46 rows, mostly wrongly (custom pots, jacks, LEDs, trimmers, dev boards). Restricting it to circuit
