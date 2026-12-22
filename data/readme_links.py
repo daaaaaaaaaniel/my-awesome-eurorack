@@ -254,10 +254,10 @@ def readme_jobs():
             trees[repo] = open(tp, encoding="utf-8").read().splitlines() if os.path.exists(tp) else []
         scope, fs = SC.modulefiles(repo, x["module_dir"])
         if scope is None: scope = x["module_dir"] or "."
-        own = [f for f in fs if not repofile.for_agents(f) and RD.search(f) and not SKIP.search(f)]
+        own = [f for f in fs if RD.search(f) and not SKIP.search(f) and not repofile.for_agents(f)]
         anc = []; d = scope if scope not in (".", "") else ""
         while True:                                   # the scope folder and every folder above it, up to the root
-            anc += [f for f in trees[repo] if not repofile.for_agents(f) and RD.search(f) and (f.rsplit("/", 1)[0] if "/" in f else "") == d]
+            anc += [f for f in trees[repo] if (f.rsplit("/", 1)[0] if "/" in f else "") == d and RD.search(f) and not repofile.for_agents(f)]
             if not d: break
             d = d.rsplit("/", 1)[0] if "/" in d else ""
         for f in set(own + anc): found[(repo, x["sha"], f)].add(x["id"])
