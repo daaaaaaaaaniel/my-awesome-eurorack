@@ -29,7 +29,7 @@ p1147	KiCad	pinned to one of two boards
 p1165	KiCad	falsely changed 2026-12-22
 p1166	KiCad	ordinary
 p1175	KiCad	stopped the script on the Mac 2026-12-22; pinned file outside the module's folder, old version under the same name
-p1186	KiCad	ordinary
+p1186	KiCad	ordinary; TEXT is normal here: a run also names the faceplate board, the table does not yet (same verdict)
 p1193	KiCad	pinned to two stacked boards
 p1199	KiCad	stopped the script on the Mac 2026-12-22
 p1223	KiCad	stopped the script on the Mac 2026-12-22; panel parts only
@@ -96,6 +96,6 @@ p542	gerbers	the only one decided by gerbers
 p185	none	empty KiCad board (under 100 bytes)
 p201	none	ordinary: nothing to read
 p207	none	gerbers without a paste layer
-p229	none	Eagle board in a format that cannot be read
+p229	none	Eagle board in a format that cannot be read; TEXT is normal on the Mac only: extra spaces before the file size
 p257	none	gerbers show SMD pads
 p416	none	ordinary: nothing to read
