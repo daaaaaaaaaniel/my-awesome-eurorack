@@ -42,6 +42,7 @@ bn(){ while IFS= read -r l; do [ -n "$l" ] && printf '%s\n' "${l##*/}"; done; }
 PANEL_COUNT=${PANEL_COUNT:-1}   # v24 (d 2026-09-28 06:38): on by default
 
 DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = repo/data
+python3 "$DATA/sheets.py" --require .xlsx || exit 3   # before the first line of output (d 2026-12-21)
 INV="${INV:-$DATA/inventory.tsv}"
 TREES="${TREES:-$DATA/trees}"
 
@@ -290,7 +291,10 @@ while IFS=$'\t' read -r r dir filt extra; do
         td=$(mktemp -d); tf="$td/bom.${b##*.}"   # not mktemp --suffix: GNU-only, fails on macOS
         fetch "$b" > "$tf" || { nfail=$((nfail+1)); rm -rf "$td"; continue; }
         # a conversion that crashes (openpyxl missing on macOS Homebrew python, 2026-10-23) is a failure, not an absence
-        body=$(python3 "$DATA/xl2tsv.py" "$tf" 2>/dev/null) || { nfail=$((nfail+1)); rm -rf "$td"; continue; }; rm -rf "$td"
+        # a missing tool stops the run instead (d 2026-12-21): exit 3, message on stderr
+        body=$(python3 "$DATA/xl2tsv.py" "$tf" 2>"$td/err"); rc=$?
+        [ $rc = 3 ] && { cat "$td/err" >&2; rm -rf "$td"; exit 3; }
+        [ $rc = 0 ] || { echo "unreadable: $r $b - $(tail -1 "$td/err")" >&2; nfail=$((nfail+1)); rm -rf "$td"; continue; }; rm -rf "$td"
       elif [[ "${b,,}" =~ \.html?$ ]]; then                    # v21: HTML table BOMs (KiCad exports)
         body=$(fetch "$b" | python3 "$DATA/html2tsv.py" 2>/dev/null)
       else body=$(fetch "$b") || { nfail=$((nfail+1)); continue; }; fi

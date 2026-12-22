@@ -11,10 +11,26 @@ import csv, os, re, subprocess, sys, urllib.parse, concurrent.futures as cf
 from collections import Counter
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); import cpl_check as C
+sys.path.insert(0, HERE); import cpl_check as C, cpl_shipped as S, sheets
+sheets.require(".xlsx", ".xls")   # a missing tool stops the run before anything is written (d 2026-12-21)
 inv = {l.split("\t")[1]: l.rstrip("\r\n").split("\t") for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8").read().splitlines()[1:]}
-rows = [m for m in csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t")
-        if m["comp_basis"].startswith("kicad footprints")]
+# --rows p536,p1218: audit only these rows and merge them into the three files. Every count over the table (rows per repo,
+# rows per folder) still reads the WHOLE modules.tsv - never run this on a cut-down copy: a repo then looks like a one-row
+# repo and the row takes in its neighbours' placement files (p536, p851, p1218, 2026-12-21)
+full = list(csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t"))
+ONLY = set(",".join(a.split("=", 1)[1] if "=" in a else sys.argv[n + 1] for n, a in enumerate(sys.argv) if re.match(r"--rows(=|$)", a)).split(",")) - {""}
+if len(sys.argv) > 1 and not ONLY: sys.exit("usage: cpl_audit.py [--rows p536,p1218]   (no option: every row)")
+if ONLY - {m["id"] for m in full}: sys.exit(f"cpl_audit.py: not in modules.tsv: {sorted(ONLY - {m['id'] for m in full})}")
+picked = [m for m in full if not ONLY or m["id"] in ONLY]
+rows = [m for m in picked if m["comp_basis"].startswith("kicad footprints")]
+def save(name, head, new, key):
+    """write one output file; with --rows the lines of every other row stay as they are"""
+    if ONLY: new = [o for o in prev(name) if o[0] not in ONLY] + new
+    f = os.path.join(HERE, name)
+    with open(f + ".tmp", "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, delimiter="\t", lineterminator="\n"); w.writerow(head); w.writerows(sorted(new, key=key))
+    os.replace(f + ".tmp", f)
+idn = lambda x: int(re.sub(r"\D", "", x[0]) or 0)
 def prev(name):   # what the last run wrote: kept for a row whose files can no longer be fetched (repo gone: p186, p235)
     f = os.path.join(HERE, name)
     return list(csv.reader(open(f, encoding="utf-8", newline=""), delimiter="\t"))[1:] if os.path.exists(f) else []
@@ -68,8 +84,6 @@ for rid in sorted({o[0] for o in out if o[3] == "fetch-failed"}):
     was = [o for o in OLD_AUDIT if o[0] == rid and o[3] != "fetch-failed"]
     if was: out = [o for o in out if o[0] != rid] + was; KEPT.append(rid)
 H = ["id", "repo", "board", "grade", "smd", "smd_with_pn", "smd_with_lcsc", "back_side_smd", "kicad_version", "issues", "issue_footprints"]
-with open(os.path.join(HERE, "cpl-audit.tsv"), "w", encoding="utf-8", newline="") as fh:
-    w = csv.writer(fh, delimiter="\t", lineterminator="\n"); w.writerow(H); w.writerows(sorted(out, key=lambda x: (int(re.sub(r"\D", "", x[0]) or 0), x[2])))
 RANK = ["needs-cleanup", "cpl-ready", "parts-identified"]
 def pnsrc(nl, n):   # which kind of part numbers: recorded beside the grade, never ranked (d 05:48)
     return "" if not n else "LCSC" if nl == n else "MPN/SKU" if nl == 0 else "mixed"
@@ -86,14 +100,13 @@ print("back-side SMD boards:", sum(1 for o in out if o[7] not in ("", "0")))
 for u in unres[:5]: print("  unresolved:", *u)
 
 # --- shipped placement files (d 05:17) ---------------------------------------------------------
-import cpl_shipped as S
-allrows = [m for m in csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t")
-           if not m["sha"].startswith("sha256:")]   # web-sourced rows (p1146) have no repo tree to read
+allrows = [m for m in full if not m["sha"].startswith("sha256:")]   # web-sourced rows (p1146) have no repo tree to read
 NROWS = Counter(m["repo"] for m in allrows)
 SHARED = Counter((m["repo"], m["module_dir"] or ".") for m in allrows)
 def fetch(repo, sha, path):
     r = subprocess.run(["curl", "-sS", "--retry", "4", "--retry-connrefused", "--fail", "-m", "90", f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"], capture_output=True)
     return None if r.returncode else r.stdout
+BAD = {}   # row id -> placement / BOM files that could not be read
 def shipped(m):
     tree = open(os.path.join(HERE, "trees", m["repo"].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
     if not any(S.is_place(p) for p in tree): return None
@@ -126,14 +139,15 @@ def shipped(m):
     if cur_bf: bf = cur_bf
     sha = inv[m["repo"]][5] or inv[m["repo"]][6]
     refs, sides, bom, bad = set(), {}, {}, []
-    boards = {b: r for (rid, b), r in BOARDREFS.items() if rid == m["id"] and r}
+    boards = {b: r for (rid, b), r in sorted(BOARDREFS.items()) if rid == m["id"] and r}   # sorted: BOARDREFS is in download order
+    own = {}   # reference -> what the board ITS placement file belongs to says; R1 can be SMD on one board and THT on another
     stale, judged, unpaired = 0, False, []
     pkgs = {}; bomfp = {}
     for p in pf:
         d = fetch(m["repo"], sha, p)
-        if d is None: bad.append(p); continue
+        if d is None: bad.append(f"{p}: could not be fetched"); continue
         try: r, sd = S.placements(p, d, pkgs)
-        except Exception as e: bad.append(p); continue
+        except Exception as e: bad.append(f"{p}: {type(e).__name__}: {e}"); continue
         b = S.pair(p, boards)
         if not b and r and not re.search(r"experiment|variant", p, re.I):
             # names/folders do not pair it (StudioKAT Gerber_for_JLCPCB/ vs KiCAD/, CATs Gerber/): take the board
@@ -142,6 +156,8 @@ def shipped(m):
             if ov[0] >= 0.9: b = ov[1]
         if boards and not b: unpaired.append(p); continue   # a variant / other board the row does not count (moduleur experimental/)
         refs |= r
+        for x in (r & set(boards[b])) if b else ():
+            if x not in own or (boards[b][x][2] and not own[x][2]): own[x] = boards[b][x]
         if b and r: judged = True; stale += len(r - set(boards[b]))
         for x in r:   # a part number on the board counts too: shipped files add evidence, never remove it
             bp = (boards[b].get(x) if b else None) or next((v[x] for v in boards.values() if x in v), (False, False, True))
@@ -150,16 +166,17 @@ def shipped(m):
         for k, v in sd.items(): sides[k] = sides.get(k, 0) + v
     for p in bf:
         d = fetch(m["repo"], sha, p)
-        if d is None: continue
+        if d is None: bad.append(f"{p}: could not be fetched"); continue
         try: bm = S.bom_parts(p, d, bomfp)
-        except Exception: continue
+        except Exception as e: bad.append(f"{p}: {type(e).__name__}: {e}"); continue
         for k, (a, b) in bm.items():
             x, y = bom.get(k, (False, False)); bom[k] = (x or a, y or b)
     pf = [p for p in pf if p not in unpaired] + [f"(not this row's board: {p})" for p in unpaired]
-    if not refs: return [m["id"], m["repo"], "; ".join(pf), 0, "", "; ".join(bf), "", "", "", "shipped-unreadable" if bad else "shipped-other-board" if unpaired else "shipped-empty", ""]
+    if bad: BAD[m["id"]] = bad   # never graded on the files that happened to open
+    if bad or not refs: return [m["id"], m["repo"], "; ".join(pf), 0, "", "; ".join(bf), "", "", "", "shipped-unreadable" if bad else "shipped-other-board" if unpaired else "shipped-empty", ""]
     # judge the SMD parts only: "all parts" position exports also list the hand-soldered THT jacks and pots.
     # A reference no board knows (EasyEDA / Eagle rows, stale files) is kept in.
-    info = lambda x: next((v[x] for v in boards.values() if x in v), None)
+    info = lambda x: own[x] if x in own else next((v[x] for v in boards.values() if x in v), None)
     # a placement file without a package column (JLCPCB XY/CPL): the paired BOM's footprint column describes its
     # parts instead - 2OPFM's XY lists the Thonkiconn jacks, LED and pots too, which are not SMD (d 07:16)
     for x in refs:
@@ -181,13 +198,11 @@ def shipped(m):
     return [m["id"], m["repo"], "; ".join(pf), f"{len(refs)} ({len(smdrefs)} SMD" + (f", {uncl} unclassified" if uncl else "") + ")", " ".join(f"{k}={v}" for k, v in sorted(sides.items())),
             "; ".join(bf), nl if bom else "", npn if bom else "", stale, g, pnsrc(nl, len(smdrefs)) if g == "parts-identified" else ""]
 with cf.ThreadPoolExecutor(12) as ex:
-    sh = [x for x in ex.map(shipped, allrows) if x]
+    sh = [x for x in ex.map(shipped, [m for m in allrows if not ONLY or m["id"] in ONLY]) if x]
 for x in [x for x in sh if x[9] == "shipped-unreadable"]:
     was = [o for o in OLD_SHIPPED if o[0] == x[0] and o[9] != "shipped-unreadable"]
     if was: sh[sh.index(x)] = was[0][:8] + [int(was[0][8]) if was[0][8].isdigit() else was[0][8]] + was[0][9:]; KEPT.append(x[0])
 SH = ["id", "repo", "placement_files", "placed_refs", "sides", "bom_files", "smd_with_lcsc", "smd_with_pn", "refs_not_on_board", "grade", "part_numbers"]
-with open(os.path.join(HERE, "cpl-shipped.tsv"), "w", encoding="utf-8", newline="") as fh:
-    w = csv.writer(fh, delimiter="\t", lineterminator="\n"); w.writerow(SH); w.writerows(sorted(sh, key=lambda x: int(re.sub(r"\D", "", x[0]) or 0)))
 # per-row result: shipped files decide where present, else the board grade
 bgrade = {}
 for rid, gs in byrow.items():
@@ -197,19 +212,24 @@ shd = {x[0]: x for x in sh}
 bsrc = {}
 for o in out:
     if o[3] == "parts-identified": a = bsrc.setdefault(o[0], [0, 0]); a[0] += int(o[6] or 0); a[1] += int(o[4] or 0)
-with open(os.path.join(HERE, "cpl-rows.tsv"), "w", encoding="utf-8", newline="") as fh:
-    w = csv.writer(fh, delimiter="\t", lineterminator="\n")
-    w.writerow(["id", "repo", "module_name", "grade", "source", "part_numbers", "board_grade", "shipped_grade", "shipped_refs_not_on_board"])
-    for m in allrows:
-        b, x = bgrade.get(m["id"], ""), shd.get(m["id"])
-        if not b and (not x or x[9] in ("shipped-empty", "shipped-other-board")): continue   # not checked
-        use_x = bool(x) and (not x[9].startswith("shipped-") or not b)   # shipped files decide unless empty / unreadable / another board's
-        g = x[9] if use_x else b
-        src = x[10] if use_x else (pnsrc(*bsrc[m["id"]]) if g == "parts-identified" and m["id"] in bsrc else "")
-        w.writerow([m["id"], m["repo"], m["module_name"], g, "shipped files" if use_x else "board", src, b, x[9] if x else "", x[8] if x else ""])
+final = []
+for m in [m for m in allrows if not ONLY or m["id"] in ONLY]:
+    b, x = bgrade.get(m["id"], ""), shd.get(m["id"])
+    if not b and (not x or x[9] in ("shipped-empty", "shipped-other-board")): continue   # not checked
+    use_x = bool(x) and (not x[9].startswith("shipped-") or not b)   # shipped files decide unless empty / unreadable / another board's
+    g = x[9] if use_x else b
+    src = x[10] if use_x else (pnsrc(*bsrc[m["id"]]) if g == "parts-identified" and m["id"] in bsrc else "")
+    final.append([m["id"], m["repo"], m["module_name"], g, "shipped files" if use_x else "board", src, b, x[9] if x else "", x[8] if x else ""])
+order = {m["id"]: n for n, m in enumerate(allrows)}
+save("cpl-audit.tsv", H, out, lambda x: (idn(x), x[2]))   # all three together, at the end: a run that stops leaves them as they were
+save("cpl-shipped.tsv", SH, sh, idn)
+save("cpl-rows.tsv", ["id", "repo", "module_name", "grade", "source", "part_numbers", "board_grade", "shipped_grade", "shipped_refs_not_on_board"],
+     final, lambda x: order.get(x[0], len(order)))
 fin = Counter(l.split("\t")[3] for l in open(os.path.join(HERE, "cpl-rows.tsv"), encoding="utf-8").read().splitlines()[1:])
 print("shipped placement files: rows", len(sh), dict(Counter(x[9] for x in sh).most_common()))
 print("stale (refs not on the board):", sum(1 for x in sh if isinstance(x[8], int) and x[8] > 0), "of", sum(1 for x in sh if isinstance(x[8], int)), "checkable")
 print("final rows:", dict(fin.most_common()))
 print("parts-identified by part-number source:", dict(Counter((l.split("\t")[5]) for l in open(os.path.join(HERE, "cpl-rows.tsv"), encoding="utf-8").read().splitlines()[1:] if l.split("\t")[3] == "parts-identified").most_common()))
-if KEPT: print("files no longer fetchable, the last run's result kept:", ", ".join(sorted(set(KEPT))))
+for i, fs in sorted(BAD.items()):
+    for f in fs: print(f"UNREADABLE {i} {f}" + (" - the row keeps its previous result" if i in KEPT else " - no earlier result; graded from its board only"))
+if KEPT: print("files not fetchable or not readable, the last run's result kept:", ", ".join(sorted(set(KEPT))))
