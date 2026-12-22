@@ -6,9 +6,11 @@ to use that').
   python3 data/web_fetch.py PAGE_URL                  fetch a page; record it and every link / image on it
   python3 data/web_fetch.py --from PAGE_URL FILE_URL  fetch a file the page links (schematic, photo, ...);
                                                       refused unless FILE_URL was found on that page
+  An address already in web-sources.tsv is not downloaded again: the script says where the saved copy is. --again
+  downloads it anyway (d, 2026-12-22); if it changed, the row that rests on it needs another look.
 
 Writes data/web-sources.tsv (url, final_url, status, content_type, bytes, sha256, fetched, found_on) and, for
-HTML pages, data/web-links.tsv (page, link) - every a href / img src, resolved against the page. A re-fetch
+HTML pages, data/web-links.tsv (page, link) - every a href / img src, resolved against the page. A re-fetch (--again)
 replaces the url's lines. The bytes go to data/web-cache/<sha256> in the MAIN checkout, whichever worktree runs this
 (GitHub issue #10: they used to end up spread over old worktrees), git-ignored: these pages are other people's
 copyright work; the hash proves which bytes the row's evidence was read from. They are evidence, not a cache to
@@ -62,11 +64,17 @@ def links_of(body, base, ctype):
     return out
 
 
-def fetch(url, found_on=""):
+def fetch(url, found_on="", again=False):
     cache = cache_dir()
     if cache is None:
         sys.exit("web_fetch.py: STOPPED, nothing downloaded: saved pages belong in data/web-cache/ of the main project folder, and that "
                  f"folder can't be reached from here ({repofile._lost[0]}). Run it on the Mac itself, not in the Linux container.")
+    old = next((r for r in read(SRC, SRC_COLS) if r["url"] == url), None)
+    if old and not again:
+        f = os.path.join(cache, old["sha256"])
+        print(f"not downloaded, already read on {old['fetched']}: {url}\n  " + (f"saved copy: {f}" if os.path.isfile(f) else
+              f"its saved copy is missing from {cache}: look for {old['sha256']} first, the page may have changed") + "\n  to download it again anyway: --again")
+        return
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (eurorack-open-source table; evidence fetch)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         body, status, final, ctype = r.read(), r.status, r.geturl(), r.headers.get("Content-Type", "")
@@ -84,13 +92,13 @@ def fetch(url, found_on=""):
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:]
+    a = [x for x in sys.argv[1:] if x != "--again"]; again = "--again" in sys.argv[1:]
     if a[:1] == ["--from"]:
         page, files = a[1], a[2:]
         known = {r["link"] for r in read(LINKS, ["page", "link"]) if r["page"] == page}
         if not known: sys.exit(f"web_fetch.py: fetch the page first: {page}")
         for u in files:
             if u not in known: sys.exit(f"web_fetch.py: not a link on {page}: {u}")
-            fetch(u, page)
+            fetch(u, page, again)
     else:
-        for u in a: fetch(u)
+        for u in a: fetch(u, again=again)
