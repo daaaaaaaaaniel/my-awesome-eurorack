@@ -251,7 +251,7 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
 an answer wait. Real blockers go in "Blocking decisions" above.
 
-**Module questions** live in `data/needs-ruling.tsv` (136 lines on 2026-12-20), one line per repo + folder - or, off
+**Module questions** live in `data/needs-ruling.tsv` (132 lines on 2026-12-21), one line per repo + folder - or, off
 GitHub, host + path split from the line's own URL. Keys are copied from a source, never composed. Groups: Rebel / TiNRS /
 allcolours (98 lines: prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
 `claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs incl. 6 Fuzz pedal
@@ -1124,7 +1124,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   Daisy, Scribble, Sensei, Vixen) or where an earlier revision was built and the current one was not (Big Modular 12bit, usb-audio,
   usb-audio-max, usb-power-45w); HP `?` where the measured panel and the README disagree (p1210 Ricochet measures 12HP, p1217 Midas 10HP, both
   READMEs read as 4HP); p1173 MOD1 licence conflict (LICENSE CC0, README MIT).
-  **For the v27 re-run (these rows are all at v26):**
+  **For the v27 re-run (these rows are all at v26):** *done 2026-12-21 at v28, see the 2026-12-21 entry; kept as the record of file scopes*
   - *Corrected or read by hand* (note in comp_basis, so rerun_rows.py reports HELD; check v27 gives the same, then drop the note):
     p1151, p1152, p1187 -> SMD (v26 `both`: `DIP-` matches the SMD opto footprints SMDIP-4 / SMDIP-6; make sure v27 fixes that regex);
     p1187 also has two through-hole DC-DC modules, not ICs; p1155 -> SMD (Eagle: wire pads, trimmer, switches, USB jack counted as passives);
@@ -1158,6 +1158,23 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   last looked at; a standard top-up step (CLAUDE.md, Working habits). First run over the 7 marked lines: nothing can be added.
   `generate.py` refuses after new stars until it has run; `--skip-recheck` bypasses one run (both d 2026-12-20).
   Three North Coast Synthesis modules marked the same way in the commercial table's excluded list are not covered (maker's site, not GitHub).
+- 2026-12-21: **detector v28 + star top-up 3 + d's rulings of 2026-12-20 combined** (branch claude/combine-finish-9040b9, local only until d
+  approves; preview on claude/combined-preview). **1,162 module rows, p1-p1265** (work branch before: 1,043 rows, before the top-up).
+  - *v28 applied by row id* from finished runs (754 old rows, 112 new), plus p186, p235, p1260 run today. Old rows: 0 verdict changes. New rows:
+    SMD -> both on p1207, p1208, p1209, p1229, p1233. 111 of the new rows were run a second time with the final code: same tallies. p186 / p235 again
+    with curl pointed at the surviving copies; a plain re-run reports FAILED and keeps them.
+  - *Not run (288 rows), on purpose*: bases a person wrote ('schematic PDF only', 'PDF parts list', 'BOMs in ...' ...), 'no board / BOM in scope',
+    '.kicad_pcb fetched' without parts, and gerbers - none of them classifies parts, so v28 cannot move them. p1202 / p1215 stay blank by hand
+    (board = the author's template; v28 alone would say THT).
+  - *d's rulings done*: p1261 cable tester, p1262 Euro Mate, p1263 / p1264 STM32 proto boards (Lenimal helpers); p1265 YASH, web-sourced from
+    schmitzbits.de (handwritten row 3); MOD1 stays one row; p186 / p235 keep their links ('the fix will come when i put my backup online').
+  - *Euro Mate reads THT by hand*: the detector says both because the board carries a printed size guide of SMD footprints with no schematic symbol.
+  - p1185 BitMap: licence from GERBER/README (non-commercial, contact before selling). p1161: one of two copies of the BOM pinned.
+  - *Hand checks*: 39 new KiCad rows counted independently from the pads (the 5 changed ones and 34 others), p1183's BOM, p1184's EasyEDA boards:
+    all agree. p1153, p1159, p1160, p1188 read by hand and stay blank (no package names / a Google Sheets link / no usable gerbers).
+    **p1207 Encore is borderline**: exactly 6 through-hole parts, one of them the noise daughterboard; without it the row would be SMD.
+  - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
+  - *Open, small*: rows p1200-p1234 do not record the gerber zips in the repo's pcb_finals/ folder (outside the module folders); p1261-p1263 do.
 
 ## Multi-board folders (prep for the bulk run)
 
