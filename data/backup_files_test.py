@@ -15,10 +15,10 @@ def rule(p, ev=False, dirs=("Mods/Jump/hardware", "Mods/Slow", "Mods/Wave", "OLD
     t = {q: (1, "h", "100644") for q in TREE + [p]}; got = B.Repo(repo, t, set(dirs), {"Mods/Other"}).judge(p, ev); return got[1] if got[0] else None
 D = "Mods/Jump/hardware/"
 for p, want in {D + "jump.kicad_pcb": "design", D + "strip.diy": "design", D + "old eagle.dch": "design", D + "lib/x.kicad_mod": None, D + "x-cache.lib": None, "Mods/Wave/wave-cache.lib": "library", "Mods/Wave/lib/other.lib": None, D + "gerbers/drill.TXT": "gerbers",
-                D + "bom/ibom.html": "partslist", D + "bill_of_materials.md": "document", D + "build guide.md": "document", D + "worklog.md": None, D + "part.step": None, D + "panel/front.step": "panel", D + "photo.jpg": None, D + "vcf.ai": "panel", "Mods/Wave/WAVEFORMER/saw.pdf": "document", D + "waveforms.zip": None, D + "Schematic.png": "picture",
+                D + "bom/ibom.html": "partslist", D + "bill_of_materials.md": "document", D + "build guide.md": "document", D + "worklog.md": None, D + "part.step": None, D + "panel/front.step": None, D + "jump_panel.kicad_pcb": None, D + "front.kicad_pcb": "design", D + "jump_panelized.kicad_pcb": "design", D + "panel/gerbers/top.gtl": "gerbers", D + "photo.jpg": None, D + "vcf.ai": None, "Mods/Wave/WAVEFORMER/saw.pdf": "document", D + "waveforms.zip": None, D + "Schematic.png": "picture",
                 D + "SCH_main.json": "json", D + "fabrication-toolkit-options.json": None, D + "firmware/updater.zip": None, D + "SUPRA firmware source 3.zip": None, D + "datasheets/tl072.pdf": None,
                 D + "jump-backups/jump-2024.zip": None, D + "_autosave-jump.kicad_pcb": None, D + "old/jump.kicad_pcb": None, D + "LICENSE": "credits", D + "CLAUDE.md": None, D + ".claude/x.csv": None,
-                "Mods/Jump/panel/panel.kicad_pcb": "neighbours", "Mods/Other/other.brd": None, "gerbers/jump.zip": "archive", "OLD/Kept/kept.kicad_pcb": "design", "OLD/gone/x.kicad_pcb": None}.items():
+                "Mods/Jump/panel/panel.kicad_pcb": None, "Mods/Jump/back/back.kicad_pcb": "neighbours", "Mods/Other/other.brd": None, "gerbers/jump.zip": "archive", "OLD/Kept/kept.kicad_pcb": "design", "OLD/gone/x.kicad_pcb": None}.items():
     ok.append((f"rule: {p} -> {want or 'left out'}", rule(p) == want))
 ok += [("evidence is taken whatever its type or folder", rule(D + "old/notes.html", True) == "evidence"), ("... but never a file for AI agents", rule(D + "AGENTS.md", True) is None),
        ("... nor a module d set aside", rule("OLD/GateOmatix/a.sch", True, ("OLD/GateOmatix",), "Pl0p/Modular_Synth") is None)]
@@ -26,13 +26,7 @@ ok.append(("a repo with one table module: the folder beside it is taken", rule("
 take, leave = {}, {("o/r", "m/backup/a.kicad_sch"): ("automatic copies and hidden files", 1, "h", "100644")}
 B.Repo("o/r", {"m/backup/a.kicad_sch": (1, "h", "100644")}, {"m"}, set()).only_copies(take, leave, "o/r"); ok.append(("a module's only schematic is kept though it is in a backup folder", list(take) == [("o/r", "m/backup/a.kicad_sch")]))
 
-def panels(*files, have=()):
-    t = {f: (1, "h", "100644") for f in files}; X = B.Repo("o/r", t, {"m"}, set()); tk = {("o/r", f): (X.judge(f, False)[1], *t[f]) for f in files if X.judge(f, False)[0] and f not in have}
-    X.one_panel(tk, {}, "o/r", set(have)); return sorted(p for _, p in tk)
-ok += [("panel: a KiCad panel is there, so no drawing or 3D model of it", panels("m/panel.kicad_pcb", "m/panel.svg", "m/panel.step") == ["m/panel.kicad_pcb"]),
-       ("panel: a drawing is already in the backup", panels("m/panel.svg", "m/panel.dxf", have=("m/panel.svg",)) == []),
-       ("panel: none yet, so one version in the best format", panels("m/panel.svg", "m/panel.stl", "m/panel.dxf") == ["m/panel.dxf"]),
-       ("panel: only a 3D model exists", panels("m/panel.step") == ["m/panel.step"])]
+ok.append(("a panel the table names is taken", rule(D + "jump_panel.kicad_pcb", True) == "evidence"))
 
 # ---------- adding ----------
 T = tempfile.mkdtemp(); R.STORE, R.BACK = T + "/store", T + "/stages/backup"; PIN = "b" * 40; got = []
@@ -60,5 +54,14 @@ ok.append(("--verify reports a file without an entry", quiet(B.verify) is False)
 open(R.BACK + "/sources/o/r/bad.brd", "wb").write(b"right"); got.clear(); ok.append(("a run that was cut short is taken up: right file in place, only the entry is added", quiet(B.add, s("bad.brd"), ["all"], 1) is True and not got and len(M()) == n + 1))
 open(R.BACK + "/sources/o/r/a.kicad_pcb", "wb").write(b"b0ard"); ok.append(("--verify reports a damaged file", quiet(B.verify) is False))
 ok.append(("no temporary files left", not [f for d, _, fs in os.walk(R.BACK) for f in fs if ".adding" in f or f.endswith(".tmp")]))
+# ---------- the pipeline check ----------
+B.HERE = T + "/data"; B.DONE = B.HERE + "/backup-done.tsv"; sys.argv = ["x"]
+def state(recheck, backup): put(B.HERE + "/recheck-done.tsv", f"date\tstarred_repos\n2026-01-01\t{recheck}\n".encode()); put(B.DONE, f"date\tstarred_repos\n2026-01-01\t{backup}\n".encode())
+state(411, 400); ok.append(("a new top-up stops while the last one is not in the backup", quiet(B.gate) == "stopped"))
+sys.argv = ["x", "--skip-backup"]; ok.append(("... unless it is let through", quiet(B.gate) is None)); sys.argv = ["x"]
+R.BACK, keep = None, R.BACK; ok.append(("... and only reminds on a machine without the backup", quiet(B.gate) is None)); R.BACK = keep
+state(411, 411); ok.append(("backup complete: goes on", quiet(B.gate) is None))
+put(B.HERE + "/inventory.tsv", b"page\trepo\n1\ta/a\n1\ta/b\nuser-added\ta/c\n"); quiet(B.stamp, {"miss": {1: 1}}); ok.append(("no note while files are missing", "411" in open(B.DONE).read()))
+quiet(B.stamp, {"miss": {}}); ok.append(("noted when nothing is missing", open(B.DONE).read().endswith("\t2\n")))
 for name, r in ok: print("ok  " if r else "FAIL", name)
 bad = sum(not r for _, r in ok); print(f"{len(ok) - bad} of {len(ok)} ok"); sys.exit(1 if bad else 0)

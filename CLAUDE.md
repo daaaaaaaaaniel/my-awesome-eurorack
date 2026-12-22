@@ -578,6 +578,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   has ended in 'nothing changed' (stamp: `data/recheck-done.tsv`, written by the script, never by hand). Bypass, for when it
   holds up work: `python3 data/generate.py --skip-recheck` - one run only, and it prints a reminder each time. If a top-up ends with
   the recheck still skipped, say so in the report to d.
+- **The private backup is topped up with `data/backup_files.py`** (d, 2026-12-22): it decides which files belong there. `recheck.py` and `generate.py` stop a new star-list
+  top-up until the one before is in the backup (`--skip-backup` lets one run through). Every download needs d's yes, with the number of files and the size.
 - **Read spreadsheets only through `data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'). A file that cannot be read
   must stop the script or be named, never count as empty. How it works is in that file.
 - **Cap every command's output.** Anything that can be long ends in `| head -N`; comparisons
