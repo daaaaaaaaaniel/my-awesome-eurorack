@@ -141,7 +141,8 @@ they stay in the archive. Rows use correct spelling — do not replicate the typ
   `commercially available`, `n/a`. **Gerber availability is recorded here as `+ gerbers`** —
   there is deliberately no separate column for it.
   Hand-wired builds (d, 2026-12-22): stripboard / veroboard is `stripboard`, perfboard is `protoboard` (d's own word in the original table),
-  and a drawn breadboard plan is a layout too, `breadboard` (as p06); a photo of a breadboard is not a plan. A DIY Layout Creator file
+  and a breadboard layout is `breadboard` (as p06), whether drawn or photographed. A photo counts when the wiring can be followed: sharp, and
+  nothing cropped out or hidden (d, 2026-12-22). A DIY Layout Creator file
   (`.diy`) names its board type inside: `VeroBoard`, `PerfBoard` or `Breadboard`.
   **`layout` describes the circuit board, not the panel** (d, 2026-09-28): a KiCad panel beside an
   EasyEDA board is `easyEDA + gerbers`, with `kicad` in the Panel column (Krach HP).
