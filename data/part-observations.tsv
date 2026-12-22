@@ -37262,6 +37262,24 @@ p1048	L71/0x01_max261	8d8f279dc4	eagle	Hardware/PCBs/Max2_PWR_CPU.brd	Hardware/P
 p1048	L71/0x01_max261	8d8f279dc4	eagle	Hardware/PCBs/Max2_PWR_CPU.brd	Hardware/PCBs/Max2_PWR_CPU.brd	R1,R3,R7,R8,R11,R12,R15,R16	8	100K	rcl:0207/2V	tht	2									
 p1048	L71/0x01_max261	8d8f279dc4	eagle	Hardware/PCBs/Max2_PWR_CPU.brd	Hardware/PCBs/Max2_PWR_CPU.brd	R2	1	1K	rcl:0207/2V	tht	2									
 p1048	L71/0x01_max261	8d8f279dc4	eagle	Hardware/PCBs/Max2_PWR_CPU.brd	Hardware/PCBs/Max2_PWR_CPU.brd	R17	1	10K	rcl:0207/2V	tht	2									
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods			3	pin headers												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		C1,C4,C5,C6	4	22uF												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		C2,C3	2	22pF												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		C7,C8,C13,C21,C22,C23,C24,C27,C28,C33,C34	11	100nF												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		C9,C10,C11,C12	4	10nF												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		C15,C16	2	4,7uF												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		D1,D2	2	1N4004												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		IC1	1	MAX261												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		IC2	1	ATmega328P												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		IC3	1	7805												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		IC4	1	7905												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		IC5,IC6	2	MCP6002												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		ISP,LED1	2													
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		JP1	1	Eurorack power												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		Q1	1	20MHz												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		R1,R3,R7,R8,R11,R12,R15,R16	8	100K												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		R2	1	1K												
+p1048	L71/0x01_max261	8d8f279dc4	bom	Hardware/PCBs/Max2_PWR_CPU_BOM.ods		R17	1	10K												
 p1049	L71/0x02_env	d4204fb98e	eagle	Hardware/PCBs/0x02.brd	Hardware/PCBs/0x02.brd	C1,C2,C4,C7,C11,C12	6	100n	rcl:C025-025X050	tht	2									
 p1049	L71/0x02_env	d4204fb98e	eagle	Hardware/PCBs/0x02.brd	Hardware/PCBs/0x02.brd	C3,C5,C6	3	10u	rcl:E2,5-5	tht	2									
 p1049	L71/0x02_env	d4204fb98e	eagle	Hardware/PCBs/0x02.brd	Hardware/PCBs/0x02.brd	C8,C9	2	470p	rcl:C025-025X050	tht	2									

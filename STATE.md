@@ -1182,6 +1182,11 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *`cpl_audit.py --ids=p1,p2`* audits chosen rows and merges them by id, counting rows per repo from the full table. Never use a cut-down
     modules.tsv: it gave p536 and p1218 their neighbours' placement files. Also fixed: parts are looked up on the placement file's own board
     (R1 can be SMD on one board, THT on another); before, the first board to download answered and p537, p656, p665 varied per run.
+    A placement file that fits two boards equally goes to the one holding its parts (p845, p540 had false mismatches).
+  - *Lost since October, found by the new reader*: p1048's Max2_PWR_CPU_BOM.ods (18 parts-table lines). An .ods can convert to a million empty rows; they
+    are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
+  - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536
+    parts-identified -> cpl-ready (its main board is now found: 95 SMD parts, 94 with a number; October had seen 1).
   - *Known gap, parts table*: p1156, p1158, p1165, p1175, p1176, p1182, p1183, p1190, p1199 have no lines - their files lie outside the row's folder scope.
   - *Open, small*: rows p1200-p1234 do not record the gerber zips in the repo's pcb_finals/ folder (outside the module folders); p1261-p1263 do.
 
