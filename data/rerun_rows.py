@@ -92,7 +92,10 @@ if pa:
     # position slices then skip or repeat rows (seen 2026-09-26 on the v21 re-run)
     i, n_ = map(int, pa[0][7:].split("/")); jobs = [j for j in jobs if int(re.sub(r"\D", "", qsplit(L[j[0]])[0]) or 0) % n_ == i]
 inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for _, r, md, flt, _, ex in jobs)
-out = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True).stdout.splitlines()
+run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
+if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
+for l in run.stderr.splitlines():
+    if l.startswith("unreadable: "): print(l)
 assert len(out) == len(jobs), (len(out), len(jobs))
 changed = 0; rep = []; ran = set()
 for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):

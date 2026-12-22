@@ -12,7 +12,8 @@ and sides, pairs them with a BOM in the same folder for LCSC / other part number
   shipped-cpl   a placement file, but part numbers missing (or no BOM beside it)
 
 `stale` = placed references that no board of the row has (a file generated from an older board)."""
-import csv, io, os, re, subprocess, tempfile, urllib.parse
+import csv, io, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import sheets
 
 PLACE = re.compile(r"(^|[-_ .])(cpl|pnp|pick[-_ ]?(and|n|&)?[-_ ]?place|centroid|xyrs|placement|positions?)([-_ .]|$)"
                    r"|[-_](all|top|bottom|both|front|back)[-_]pos\.|(^|[-_ ])pos\.(csv|txt)$|\.pos$"
@@ -52,15 +53,8 @@ def pair(pfile, boards):
 
 def table(path, data):
     """rows (list of lists) from csv / tsv / KiCad .pos / xlsx bytes"""
-    if path.lower().endswith(".xls"):   # old binary Excel (CATs Eurosynth position files)
-        import xlrd
-        sh = xlrd.open_workbook(file_contents=data).sheet_by_index(0)
-        return [[str(c).strip() for c in sh.row_values(i)] for i in range(sh.nrows)]
-    if re.search(r"\.xlsx$", path, re.I):
-        with tempfile.NamedTemporaryFile(suffix=os.path.splitext(path)[1], delete=False) as t: t.write(data)
-        r = subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "xl2tsv.py"), t.name], capture_output=True, text=True)
-        os.unlink(t.name)
-        return [l.split("\t") for l in r.stdout.splitlines()]
+    if path.lower().endswith(".xls"): return sheets.rows(path, data)   # old binary Excel (CATs Eurosynth position files)
+    if path.lower().endswith(".xlsx"): return sheets.table(path, data)   # raises when it cannot be read (d 2026-12-21)
     # EasyEDA writes its pick-and-place CSV as UTF-16 (508-loop-detected, DatanoiseTV)
     txt = data.decode("utf-16") if data[:2] in (b"\xff\xfe", b"\xfe\xff") else data.decode("utf-8-sig", "replace")
     lines = [l for l in txt.splitlines() if l.strip()]

@@ -27,7 +27,7 @@ import collections, csv, hashlib, io, json, os, re, subprocess, sys, tempfile, u
 import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import derive_bom as DB
+import derive_bom as DB, sheets
 COLS = ["row_id", "repo", "sha", "source_type", "source_file", "board", "refs", "qty", "value", "footprint", "mount", "pads",
         "manufacturer", "mpn", "lcsc", "mouser", "digikey", "tayda", "other_supplier", "not_fitted", "superseded"]
 OUT = os.path.join(HERE, "part-observations.tsv")
@@ -369,10 +369,8 @@ def run_row(r, flat, sha):
     for p, sup in boms.items():
         if p.lower().endswith((".xlsx", ".ods")):
             raw = fetch_bytes(repo, sha, p)
-            if not raw: continue
-            d = tempfile.mkdtemp(); tf = os.path.join(d, "bom" + os.path.splitext(p)[1].lower()); open(tf, "wb").write(raw)
-            t = subprocess.run(["python3", os.path.join(HERE, "xl2tsv.py"), tf], capture_output=True, text=True).stdout
-            subprocess.run(["rm", "-rf", d])
+            if not raw: raise sheets.Unreadable(f"{p}: could not be fetched")   # the row keeps its previous lines (d 2026-12-21)
+            s = io.StringIO(newline=""); csv.writer(s, delimiter="\t", lineterminator="\n").writerows(sheets.table(p, raw)); t = s.getvalue()
         else: t = fetch_text(repo, sha, p)
         if t: out.append(("bom", p, "", sup, read_bom(t)))
     # a BOM, iBOM or EasyEDA schematic describes the row's one current board when there is exactly one
@@ -417,11 +415,19 @@ if __name__ == "__main__":
             and (not ids or r["id"] in ids)]
     if pa:
         i, n = map(int, pa[0][7:].split("/")); todo = [r for r in todo if int(re.sub(r"\D", "", r["id"]) or 0) % n == i]
+    sheets.require(".xlsx", *([".ods"] if any(re.search(r"\.ods$", l.strip(), re.I) for r in todo
+                   for l in open(os.path.join(HERE, "trees", r["repo"].replace("/", "_") + ".txt"), encoding="utf-8")) else []))   # before --out is opened
+    prev = collections.defaultdict(list)   # what the table holds now: a row with an unreadable spreadsheet keeps it
+    if os.path.exists(OUT):
+        for l in open(OUT, encoding="utf-8").read().splitlines()[1:]: prev[l.split("\t")[0]].append(l.split("\t"))
     of = next((a[6:] for a in sys.argv if a.startswith("--out=")), None)
     out = open(of, "w", encoding="utf-8") if of else sys.stdout
     for r in todo:
         flat = share[(r["repo"], r["module_dir"] or ".")] > 1 or r["module_name"].endswith(("(SMD)", "(THT)")) or r["id"] in pins
         try: lines, note = run_row(r, flat, inv[r["repo"]])
+        except sheets.Unreadable as e:
+            lines, note = prev[r["id"]], ""
+            print(f"{r['id']} {r['repo']}: UNREADABLE spreadsheet {e} - the row keeps its previous {len(lines)} lines", file=sys.stderr)
         except Exception as e: print(f"{r['id']}: {type(e).__name__}: {e}", file=sys.stderr); continue
         out.writelines("\t".join(clean(x) for x in l) + "\n" for l in lines); out.flush()
         if note: print(f"{r['id']}: {note} - shares its folder with other rows and its comp_basis names no files", file=sys.stderr)
