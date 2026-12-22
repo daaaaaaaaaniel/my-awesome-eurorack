@@ -17,6 +17,7 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
 | 3b — THT/SMD Pass B | not started | |
 | 4 — dedupe + merge | not started | |
+| private backup of makers' files | **complete** for the table as of 2026-12-22; nothing the rule asks for is missing. Open: panels (issue #17), unnamed `.json` rejects (issue #24) | rule, list and check: `data/backup_files.py` (tests: `backup_files_test.py`); `generate.py` reminds when files are missing; `CLAUDE.md` tells sessions to use it |
 
 ## Who runs what
 
