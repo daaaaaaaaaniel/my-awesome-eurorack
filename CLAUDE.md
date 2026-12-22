@@ -604,7 +604,7 @@ cost no tokens — only what is printed into context does. Never route enrichmen
 WebFetch summarisation; read raw bytes.
 
 **One file lookup, `data/repofile.py`** (2026-12-22, issue #1 part 2). Every script that reads a file of a maker's repo gets it there:
-(1) the October backup, read-only; (2) the local store; (3) a download, which goes into the store. Never `curl` a repo file in a script.
+(1) the private backup (made in October 2026, topped up 2026-12-22), read-only; (2) the local store; (3) a download, which goes into the store. Never `curl` a repo file in a script.
 - Files are known by their git blob hash in the pinned commit and checked against it on every use, so moving a pin fetches only what changed.
 - The store is `.file-store/` in the main checkout: git-ignored, shared by all worktrees, files named by hash, only ever added to. Not kept:
   images and zips over 5 MB (d, 2026-12-22). It fetches only what a script asks for. `python3 data/repofile.py --stats` prints its size.

@@ -8,7 +8,7 @@
   exit codes: 0 found, 22 no such file at that commit, 4 skipped (addressed to AI agents), 1 could not be fetched
 In Python: get(repo, ref, path) -> bytes, or raises Missing / Skipped / Failed; get_or_none() reports those and returns None.
 
-Order: (1) the October backup, only ever opened for reading, (2) the local store, (3) a download, kept in the store - except
+Order: (1) the private backup, only ever opened for reading, (2) the local store, (3) a download, kept in the store - except
 images and zips over 5 MB, which are not kept (d, 2026-12-22). Only what a script asks for is ever fetched.
 A file is identified by its git blob hash in the pinned commit and checked against it on every use, so moving a pin fetches
 only what changed and a wrong or damaged copy is never used. Hash lists: <store>/trees/<owner>/<repo>@<ref>, one git clone
