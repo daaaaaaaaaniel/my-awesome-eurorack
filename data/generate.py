@@ -314,3 +314,12 @@ if os.path.exists(_cpl):
     _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
     _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
     if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")
+# Saved copies of the web pages (issue #10): evidence kept only on the computer that read them, never in git. A note, not an
+# error: a fresh clone never has them.
+sys.path.insert(0, os.path.join(REPO, "data")); import web_fetch
+_gone = web_fetch.missing()
+if _gone is None: print("note: saved web pages not checked: the main project folder can't be reached from here")
+elif _gone:
+    print(f"note: {len(_gone)} of {len(WEB_SRC)} saved web pages listed in data/web-sources.tsv are not in {web_fetch.cache_dir()}: "
+          f"{', '.join(u[:70] for u, _ in _gone[:3])}{' ...' if len(_gone) > 3 else ''}. Normal in a fresh clone; "
+          "otherwise look for the copies before fetching again (a page may have changed)")

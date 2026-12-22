@@ -9,18 +9,34 @@ to use that').
 
 Writes data/web-sources.tsv (url, final_url, status, content_type, bytes, sha256, fetched, found_on) and, for
 HTML pages, data/web-links.tsv (page, link) - every a href / img src, resolved against the page. A re-fetch
-replaces the url's lines. The bytes go to data/web-cache/<sha256> (git-ignored: these pages are other people's
-copyright work; the hash proves which bytes the row's evidence was read from).
+replaces the url's lines. The bytes go to data/web-cache/<sha256> in the MAIN checkout, whichever worktree runs this
+(GitHub issue #10: they used to end up spread over old worktrees), git-ignored: these pages are other people's
+copyright work; the hash proves which bytes the row's evidence was read from. They are evidence, not a cache to
+clear: a page can change or disappear. Where the main checkout is out of reach (the Linux container, started from a
+worktree) nothing is downloaded and the script stops.
 
 A web row in modules.tsv copies from here, never types: repo = the host, module_dir = the path, sha =
 'sha256:' + the first 12 hex, date = the fetch date. generate.py checks all three, and that every URL in
 schematic / photos / build is a fetched link of the row's page.
 """
 import csv, datetime, hashlib, html, os, re, sys, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import repofile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC, LINKS, CACHE = (os.path.join(HERE, n) for n in ("web-sources.tsv", "web-links.tsv", "web-cache"))
+SRC, LINKS = (os.path.join(HERE, n) for n in ("web-sources.tsv", "web-links.tsv"))
 SRC_COLS = ["url", "final_url", "status", "content_type", "bytes", "sha256", "fetched", "found_on"]
+
+
+def cache_dir():
+    """data/web-cache in the main checkout; None in a worktree whose main checkout is out of reach"""
+    main = repofile._main_checkout()
+    return None if repofile._lost[0] else os.path.join(main, "data", "web-cache")
+
+
+def missing():
+    """[(url, sha256)] of web-sources.tsv whose saved copy is not in cache_dir(), or None when that is out of reach"""
+    d = cache_dir()
+    return None if d is None else [(r["url"], r["sha256"]) for r in read(SRC, SRC_COLS) if not os.path.isfile(os.path.join(d, r["sha256"]))]
 
 
 def read(path, cols):
@@ -47,12 +63,15 @@ def links_of(body, base, ctype):
 
 
 def fetch(url, found_on=""):
+    cache = cache_dir()
+    if cache is None:
+        sys.exit("web_fetch.py: STOPPED, nothing downloaded: saved pages belong in data/web-cache/ of the main project folder, and that "
+                 f"folder can't be reached from here ({repofile._lost[0]}). Run it on the Mac itself, not in the Linux container.")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (eurorack-open-source table; evidence fetch)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         body, status, final, ctype = r.read(), r.status, r.geturl(), r.headers.get("Content-Type", "")
     sha = hashlib.sha256(body).hexdigest()
-    os.makedirs(CACHE, exist_ok=True)
-    open(os.path.join(CACHE, sha), "wb").write(body)
+    repofile._add(os.path.join(cache, sha), body)   # whole or not at all; a copy already there is left as it is
     rec = {"url": url, "final_url": final, "status": str(status), "content_type": ctype, "bytes": str(len(body)),
            "sha256": sha, "fetched": datetime.date.today().isoformat(), "found_on": found_on}
     src = [r for r in read(SRC, SRC_COLS) if r["url"] != url] + [rec]

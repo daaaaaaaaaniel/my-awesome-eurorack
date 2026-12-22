@@ -656,7 +656,10 @@ They therefore cannot drift apart.
 to use that'): `data/web_fetch.py PAGE` records the page (sha256, fetch date) in `data/web-sources.tsv` and its links in
 `data/web-links.tsv`; `--from PAGE FILE` fetches a file the page links. The row copies repo = host, module_dir = path,
 sha = `sha256:<12 hex>`, date = fetch date; generate.py checks them and that every schematic / photo / build URL is a
-fetched link of the page. Page bytes stay in git-ignored `data/web-cache/` (other people's copyright). Detector scripts
+fetched link of the page. The saved pages and images are in `data/web-cache/` of the **main project folder**, whichever worktree
+fetched them (GitHub issue #10), named by the sha256 that `data/web-sources.tsv` lists beside each address. **Look there before
+downloading a page again.** They are evidence, not a cache to clear: a page can change or disappear. Git-ignored (other people's
+copyright), so a fresh clone has none; `generate.py` prints a note when a listed one is missing. Detector scripts
 skip these rows (no tree); components need a `Stated` basis quoting the page's BOM / layout.
 Likewise `triage.md` is generated from `data/triage.tsv` by `data/triage_md.py`, which
 refuses a triage file that misses, duplicates or invents an inventory repo.
