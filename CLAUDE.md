@@ -576,6 +576,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   GitHub would close the issue by itself when the commit reaches `main`.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
   and lets not run the full check until substantial work has been done to warrant that'). `main` can be brought up to date at any time: it publishes nothing.
+- **`main` moves along with every push of the work branch** (d, 2026-12-22: 'sounds good to me, though there might be exceptions that i am not considering right now').
+  Claude on GitHub starts from `main`. The push still needs d's yes, which should name `main` too; if something speaks against moving it, say so when asking.
 - **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
   GitHub whether the repos marked `RECHECK ALLOWED` in `triage.tsv` / `skips.tsv` changed since they were last looked at, and
   lists only those. Look at each one listed, then record it: `python3 data/recheck.py --looked REPO [FOLDER] 'RESULT'`
