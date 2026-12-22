@@ -40,12 +40,15 @@ def for_agents(path):
             or any(a == ".github" and b in ("prompts", "instructions", "agents", "skills", "chatmodes") for a, b in zip(p, p[1:]))
             or any(a == "docs" and b == "agents" for a, b in zip(p, p[1:-1])))
 
+_lost = [None]   # a worktree whose main checkout cannot be reached
 def _main_checkout():
     """the main checkout's folder: a worktree's .git is a file naming it (no git process needed)"""
     top = os.path.dirname(HERE); g = os.path.join(top, ".git")
     if os.path.isfile(g):
         d = open(g).read().split("gitdir:", 1)[-1].strip()
-        if "/.git/worktrees/" in d and os.path.isdir(d.split("/.git/worktrees/")[0]): return d.split("/.git/worktrees/")[0]
+        if "/.git/worktrees/" in d:
+            if os.path.isdir(d.split("/.git/worktrees/")[0]): return d.split("/.git/worktrees/")[0]
+            _lost[0] = d.split("/.git/worktrees/")[0]
     return top
 def _setting(name, default):
     v = os.environ.get(name) or default
@@ -58,12 +61,20 @@ if BACK and not os.path.isfile(os.path.join(BACK, "ASSET-MANIFEST.json")):
 
 _ready = [False, False]; _said = threading.Lock()
 def ready():
-    """Stop before anything is downloaded when the store is missing, or was used with a backup that is now missing: the scripts
-    would quietly download everything again (d, 2026-12-22; e.g. a container started without docker/run.sh)"""
+    """A new copy of the repo has no store: start one and say so. But stop before anything is downloaded when there should be one -
+    EURORACK_STORE names it, or this is a worktree whose main checkout is out of reach (a container started without
+    docker/run.sh) - or when the backup it was used with is gone: everything would be downloaded again unseen (d, 2026-12-22)"""
     if _ready[0] or not STORE: return
     mark = os.path.join(STORE, "used-with-backup"); why = None
     if not os.path.isdir(os.path.join(STORE, "trees")):
-        why = f"no file store at {STORE}" + ("" if BACK else ", and no backup") + ". If a new, empty one is right: python3 data/repofile.py --new-store"
+        if os.environ.get("EURORACK_STORE") or _lost[0]:
+            why = f"no file store at {STORE}" + ("" if BACK else ", and no backup") + ". If a new, empty one is right: python3 data/repofile.py --new-store"
+        else:
+            with _said:
+                if not os.path.isdir(os.path.join(STORE, "trees")):
+                    os.makedirs(os.path.join(STORE, "trees"), exist_ok=True)
+                    print(f"note: new file store at {STORE}: " + ("files the backup lacks are" if BACK else "there is no backup, so all files are") +
+                          " downloaded the first time a script needs them", file=sys.stderr, flush=True)
     elif not BACK and os.path.exists(mark) and os.environ.get("EURORACK_BACKUP") != "none":
         why = "the backup this store was used with is not there. If going on without it is right: set EURORACK_BACKUP=none"
     if why:

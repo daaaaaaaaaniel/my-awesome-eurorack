@@ -96,7 +96,7 @@ inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n
 run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
 if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
 for l in run.stderr.splitlines():
-    if l.startswith(("unreadable: ", "not fetched: ", "skipped: ")): print(l)
+    if l.startswith(("unreadable: ", "not fetched: ", "skipped: ", "note: ")): print(l)
 assert len(out) == len(jobs), (len(out), len(jobs))
 changed = 0; rep = []; ran = set()
 for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):

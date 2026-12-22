@@ -35,7 +35,10 @@ def stops():
 S, B = R.STORE, R.BACK; os.environ.pop("EURORACK_BACKUP", None); sys.stderr = open(os.devnull, "w")
 ok.append(("store and backup present: runs, and remembers the backup", not stops() and os.path.exists(S + "/used-with-backup")))
 R.BACK = None; ok.append(("backup gone since: stops", stops())); os.environ["EURORACK_BACKUP"] = "none"; ok.append(("... unless it is switched off on purpose", not stops()))
-R.STORE = T + "/elsewhere"; ok.append(("no store: stops and makes none", stops() and not os.path.exists(R.STORE))); R.STORE, R.BACK = S, B; sys.stderr = sys.__stderr__
+R.STORE = T + "/elsewhere"
+os.environ["EURORACK_STORE"] = R.STORE; ok.append(("named store missing: stops and makes none", stops() and not os.path.exists(R.STORE))); del os.environ["EURORACK_STORE"]
+R._lost[0] = "/x"; ok.append(("main checkout out of reach: stops and makes none", stops() and not os.path.exists(R.STORE))); R._lost[0] = None
+ok.append(("new copy of the repo: starts a store by itself", not stops() and os.path.isdir(R.STORE + "/trees"))); R.STORE, R.BACK = S, B; sys.stderr = sys.__stderr__
 AI = ["CLAUDE.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
 NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml"]
 ok.append(("paths for AI agents", all(map(R.for_agents, AI)) and not any(map(R.for_agents, NOT))))
