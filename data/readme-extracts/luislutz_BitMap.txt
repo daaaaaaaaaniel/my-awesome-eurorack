@@ -1,0 +1,44 @@
+### repo: luislutz/BitMap   branch: main   module: .
+### sha: 44de70e (files fetched at this commit)
+
+=== README: README.md ===
+12:Conversion of analog voltage in 8 Bit digital value
+15:Reconversion of digital 8 Bit value in analog voltage
+19:ADC: 1 analog input, 8 digital bit outputs derived from the input voltage (Gates), additional Clip output wich goes high when the input voltage is bigger than the ADC range, this produces hard clipping
+21:DAC: 8 digital inputs (Gates), 1 analog output derived from the digital input values. Possibitlity to set the refence voltage of the DAC externally via an analog gain input, works as a VCA with unipolar Voltage or Ringmodulator with bipolar Voltage
+56:This is no easy build! Althought it is mostly throughhole, the Module is really packed with Components and ICs.
+57:The hardest part is to solder the 0603 SMD Resistors and keep them unharmed during the rest of the soldering
+59:Start with the 0603 SMD resistors on the backside of the front PCB!
+63:Before soldering the Thonkiconn Jacks (3.5mm mono jacks) make sure to solder the Leibniz Headers first. Make sure the pins of the Leibniz connector is flush with the Frontside of the PCB, that way they dont interfere with the 3.5mm Mono Jacks on the oter side of the PCB.
+--- brand/creator signals ---
+25:Because the value of the incoming analog voltage is stored in Digital realm. The module does act as a Sample and Hold circuit with infinite holding time and zero voltage drop. Using this module to sample and hold pitch CV is no problem.
+--- README head ---
+# BitMap
+Multifunction Eurorack Module with 8 Bit parallel ADC and DAC in the Heart. Main selling points:
+- most versatile Bitcrusher in Eurorack with passive LPF
+- infinite Sample and Hold with slew, works with 1v/oct pitch CV!
+- Halftone Chromatic, Chromatic and weird scales Quantizer (every 2nd, 4th, 8th, 16th)
+- inspiring Drum/Gate Sequencer with 8 Channels
+- VCA and Ringmodulator
+- White Noise, 8 types of digital noise and processed White Noise (Bitcrushed, Sample Rate reduced and Filtered to your taste)
+
+## Features and Functions:
+
+Conversion of analog voltage in 8 Bit digital value
+Possibility of swapping individual bits and switching them off manually, 
+aswell as removing the bits in order via the voltage controlled Bitcrush-Knob
+Reconversion of digital 8 Bit value in analog voltage
+
+ADC and DAC can be used as seperate units with the same clock (onboard pulsegenerator or external trigger/gates):
+
+ADC: 1 analog input, 8 digital bit outputs derived from the input voltage (Gates), additional Clip output wich goes high when the input voltage is bigger than the ADC range, this produces hard clipping
+
+DAC: 8 digital inputs (Gates), 1 analog output derived from the digital input values. Possibitlity to set the refence voltage of the DAC externally via an analog gain input, works as a VCA with unipolar Voltage or Ringmodulator with bipolar Voltage
+
+Normalled white noise to the analog input of the ADC aswell as a seperate unprocessed noise output. This gives direct access to 9 flavours of Digital Noise at the ADC Bit outputs and Clip output and a processed white noise at the analog output of the DAC without having to add some other modules or cables. The processed white noise can of course be bitcrushed and samplerate reduced as you wish aswell. Random Voltages in S and Hold style are achievable too with really slow clock rate. With the passive Slew limiter (LPF) at the output the noise can be filtered too and it is possible to slew the Sample and Hold Voltages.
+
+Because the value of the incoming analog voltage is stored in Digital realm. The module does act as a Sample and Hold circuit with infinite holding time and zero voltage drop. Using this module to sample and hold pitch CV is no problem.
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: NONE IN MODULE ===

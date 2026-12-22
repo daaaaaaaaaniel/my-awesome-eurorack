@@ -1,0 +1,138 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/usb-power
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/usb-power/README.md ===
+1:> **Status: SR2 schematic + current carrier/panel sources. Current native review
+22:3D-print front panel (no labels) and L bracket; see [panels/README.md](panels/README.md). Routing is derived from the 084 review baseline and carries 695 track segments and
+42:Design detail and limits: `docs/sr2-schematic.md`; screening arithmetic:
+43:`docs/sr2-schematic-budget.json`; engineering constraints: `docs/engineering.md`;
+--- brand/creator signals ---
+--- README head ---
+> **Status: SR2 schematic + current carrier/panel sources. Current native review
+> is clean (ERC/DRC/parity 0); manufacturing exports are complete and
+> regenerated; NOT supplier-accepted or order-approved. Prototype bench
+> performance is NOT claimed.** See the [current review](docs/current-review/REPORT.md).
+
+# usb-power
+
+USB-C PD Eurorack supply: 9 V PD input, protected 9 V rail, positive boost,
+TPS54302 inverting buck-boost for the negative rail, TPS7A4700/TPS7A3301 quiet
+±12 V, and an independent +5 V buck.
+
+```
+USB-C PD 9V -> TPS26600 eFuse -> 9V -> TPS55340 -> PRAW (+13.5V nom)
+                                   -> U3 TPS54302 IBB -> NRAW (-14.08V nom)
+PRAW -> TPS7A4700 -> +12V (P12)    NRAW -> TPS7A3301 -> -12V (N12)
+9V    -> U5 TPS54302 buck -> +5V (P5)
+```
+
+Canonical sources: `hardware/usb-power.kicad_{pro,sch,pcb}`,
+`panels/front-pcb/usb-power-panel.kicad_{pro,pcb}`, seven hierarchical sheets and
+local libraries. `panels/front-cad/` and `panels/bracket/` hold the FreeCAD
+3D-print front panel (no labels) and L bracket; see [panels/README.md](panels/README.md). Routing is derived from the 084 review baseline and carries 695 track segments and
+249 through vias (carrier 100.5 x 35 mm; J7 2x8 IDC box header, -12 V pin 1 toward the module bottom); the current carrier SHA and review status are recorded only in
+`docs/current-review/REPORT.md`.
+
+
+=== LICENSE: LICENSE (repo root - none in module) ===
+MIT License
+
+Copyright (c) 2026 Bread Modular
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/usb-power/BOM.csv ===
+Reference,Value,MPN,Footprint,LCSC,Manufacturer,Classification,DNP,Sourcing,Notes,Block
+J1,TYPE-C-31-M-12,TYPE-C-31-M-12,BigModular:HRO-TYPE-C-31-M-12,C165948,HRO (Korean Hroparts Elec),Extended,no,Catalog candidate; no allocation/qualification guarantee,HRO C165948; Bread local land. A1 includes B12; A4 includes B9; A9 includes B4; A12 includes B1; S1 shell=GND. USB data/SBU NC. No verified 3D model; see docs/usb-hro-review.md. Economy catalog candidate; front SMT contacts with four plated shell slots requiring explicit supplier solder-process review; not quote approval.,01_input_protection
+F1,3A 32V candidate,0466003.NRHF,BigModular:Fuse_1206_3216Metric,C14165,Littelfuse,Extended,no,Catalog candidate; no allocation/qualification guarantee,0466003.NRHF catalog candidate only; source/fuse/eFuse thermal and I2t coordination NOT qualified.,01_input_protection
+U1,CH224A,CH224A,BigModular:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm,C42459160,WCH(Jiangsu Qin Heng),Extended,no,Catalog candidate; no allocation/qualification guarantee,"WCH V2 table4-1; VHV1 is high-voltage input. EP0 mapped to pad11. Section7.1 typo resolved against pin table4-1, app6.1 and rating8.1.1; see engineering note.",01_input_protection
+C1,1u 50V X7R,CL21B105KBFNNNE,BigModular:C_0805_2012Metric,C28323,Samsung Electro-Mechanics,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,01_input_protection
+R2,6.8k 1%,0603WAF6801T5E,BigModular:R_0603_1608Metric,C23212,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",01_input_protection
+U2,TPS26600PWPR,TPS26600PWPR,BigModular:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm,C544399,Texas Instruments,Extended,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",02_hardgate
+R5,100k 1%,0603WAF1003T5E,BigModular:R_0603_1608Metric,C25803,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",02_hardgate
+R6,806k 1%,0603WAF8063T5E,BigModular:R_0603_1608Metric,C23250,UNI-ROYAL(Uniroyal Elec),Extended,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",02_hardgate
+R7,100k 1%,0603WAF1003T5E,BigModular:R_0603_1608Metric,C25803,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",02_hardgate
+R31,10k 1%,0603WAF1002T5E,BigModular:R_0603_1608Metric,C25804,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",02_hardgate
+R4,470k 1%,0603WAF4703T5E,BigModular:R_0603_1608Metric,C23178,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R77,82k 1%,0603WAF8202T5E,BigModular:R_0603_1608Metric,C23254,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R78,10k 1%,0603WAF1002T5E,BigModular:R_0603_1608Metric,C25804,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R8,5.6k 1%,0603WAF5601T5E,BigModular:R_0603_1608Metric,C23189,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R79,220 1%,0603WAF2200T5E,BigModular:R_0603_1608Metric,C22962,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R80,220 1%,0603WAF2200T5E,BigModular:R_0603_1608Metric,C22962,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R36,300k 1%,0603WAF3003T5E,BigModular:R_0603_1608Metric,C23024,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R81,100k 1%,0603WAF1003T5E,BigModular:R_0603_1608Metric,C25803,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+R82,2k 1%,0603WAF2001T5E,BigModular:R_0603_1608Metric,C22975,UNI-ROYAL(Uniroyal Elec),Basic,no,Catalog candidate; no allocation/qualification guarantee,"Basic/Economy series member: R4+R77+R78=562k; R8+R79+R80=6.04k; R36+R81+R82=402k. Each 1%, 100ppm/K, 100mW/75V. See basic-passives-disposition.md for independent corners, fault/derating and local RTN review.",02_hardgate
+C2,100n 50V X7R,CC0603KRX7R9BB104,BigModular:C_0603_1608Metric,C14663,YAGEO,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,02_hardgate
+C3,100n 50V X7R,CC0603KRX7R9BB104,BigModular:C_0603_1608Metric,C14663,YAGEO,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,02_hardgate
+C4,10u 50V X5R,CL31A106KBHNNNE,BigModular:C_1206_3216Metric,C13585,Samsung Electro-Mechanics,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,02_hardgate
+SW1,TL3340AF160QG,TL3340AF160QG,BigModular:SW_TL3340AF160QG_HandSolder,C2886925,E-Switch,Extended,no,Catalog candidate; no allocation/qualification guarantee,P021301 Rev B contacts1+3 common; contact2 RTN. Press disables eFuse; release retries latch-off subject to UV/OV. Internal SHDN pullup only; no downstream EN or external supply load. Case MP floating. Extended/Economy catalog candidate; SMT J-leads/case paste retained. No supplier process/quote approval.,02_hardgate
+U5,TPS54302DDCR,TPS54302DDCR,BigModular:SOT-23-6,C311983,Texas Instruments,Extended,no,Catalog candidate; no allocation/qualification guarantee,"Prototype candidate; qualify ratings, land pattern and operating corners.",03_bucks
+L4,6.8uH 20% shielded,SLO1040H6R8MTT,BigModular:L_SLO1040H6R8MTT,C207852,Sunltech,Extended,no,Catalog candidate; no allocation/qualification guarantee,"Sunltech SLO1040H6R8MTT; 6.8uH +/-20%; DCR22mohm typ/25mohm max. Isat typ10A at approx20% L drop/25C; Idc typ7A at approx40C rise. Height4.0mm max. Land engineering-defined, pending vendor drawing: 2 rectangular pads3.5(X)x4.0(Y)mm, 5.0mm gap, 12.0mm overall. Stock4991 observed2026-10-17, not reserved or guaranteed. No guaranteed hot-lot minimum; PCB fit/stack/saturation/thermal qualification pending.",03_bucks
+C18,22u 25V X5R,CL31A226KAHNNNE,BigModular:C_1206_3216Metric,C12891,Samsung Electro-Mechanics,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,03_bucks
+C19,22u 25V X5R,CL31A226KAHNNNE,BigModular:C_1206_3216Metric,C12891,Samsung Electro-Mechanics,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,03_bucks
+C20,100n 50V X7R,CC0603KRX7R9BB104,BigModular:C_0603_1608Metric,C14663,YAGEO,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,03_bucks
+C36,100n 50V X7R,CC0603KRX7R9BB104,BigModular:C_0603_1608Metric,C14663,YAGEO,Basic,no,Catalog candidate; no allocation/qualification guarantee,Effective capacitance under DC bias and temperature must be verified; no automatic reuse approval.,03_bucks
+
+=== BOM: modules/usb-power/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+1u 50V X7R,"C1, C60, C86",C_0805_2012Metric,C28323,3,Samsung Electro-Mechanics,CL21B105KBFNNNE
+100n 50V X7R,"C2, C3, C20, C36",C_0603_1608Metric,C14663,4,,CC0603KRX7R9BB104
+10u 50V X5R,C4,C_1206_3216Metric,C13585,1,Samsung Electro-Mechanics,CL31A106KBHNNNE
+22u 25V X5R,"C5, C6, C9, C18, C19, C37, C38, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C76, C77, C78, C79, C80, C82, C83, C84",C_1206_3216Metric,C12891,40,Samsung Electro-Mechanics,CL31A226KAHNNNE
+100n 50V X7R,"C7, C35, C61, C85, C88",C_0603_1608Metric,C14663,5,YAGEO,CC0603KRX7R9BB104
+100p 50V C0G,C87,C_0603_1608Metric,C14858,1,Samsung Electro-Mechanics,CL10C101JB8NNNC
+2.2u 50V X7R,"C89, C90, C91, C92",C_1206_3216Metric,C50254,4,Samsung Electro-Mechanics,CL31B225KBHNNNE
+SS34 40V,"D27, D28, D29, D30",D_SMA,C8678,4,MDD(Microdiode Semiconductor),SS34
+3A 32V candidate,F1,Fuse_1206_3216Metric,C14165,1,,0466003.NRHF
+TYPE-C-31-M-12,J1,HRO-TYPE-C-31-M-12,C165948,1,HRO (Korean Hroparts Elec),TYPE-C-31-M-12
+22uH 20% shielded,L1,L_TMPC1205HP_220M,C357250,1,TAI-TECH,TMPC1205HP-220MG-D
+6.8uH 20% shielded,"L4, L5",L_SLO1040H6R8MTT,C207852,2,Sunltech,SLO1040H6R8MTT
+6.8k 1%,R2,R_0603_1608Metric,C23212,1,,0603WAF6801T5E
+470k 1%,R4,R_0603_1608Metric,C23178,1,UNI-ROYAL(Uniroyal Elec),0603WAF4703T5E
+100k 1%,"R5, R7, R17",R_0603_1608Metric,C25803,3,,0603WAF1003T5E
+806k 1%,R6,R_0603_1608Metric,C23250,1,,0603WAF8063T5E
+5.6k 1%,R8,R_0603_1608Metric,C23189,1,UNI-ROYAL(Uniroyal Elec),0603WAF5601T5E
+100k 0.1%,"R9, R86",R_0603_1608Metric,C122538,2,YAGEO,RT0603BRD07100KL
+10k 0.1%,"R10, R74, R87",R_0603_1608Metric,C95204,3,YAGEO,RT0603BRD0710KL
+120k 0.1%,R15,R_0603_1608Metric,C705720,1,YAGEO,RT0603BRD07120KL
+13k 1%,R18,R_0603_1608Metric,C22797,1,UNI-ROYAL(Uniroyal Elec),0603WAF1302T5E
+10k 1%,"R25, R26, R27, R31",R_0603_1608Metric,C25804,4,,0603WAF1002T5E
+1k 1%,R32,R_0603_1608Metric,C21190,1,,0603WAF1001T5E
+300k 1%,R36,R_0603_1608Metric,C23024,1,UNI-ROYAL(Uniroyal Elec),0603WAF3003T5E
+90.9k 0.1%,R72,R_0603_1608Metric,C728600,1,YAGEO,RT0603BRD0790K9L
+1.2k 1%,R73,R_0603_1608Metric,C22765,1,UNI-ROYAL(Uniroyal Elec),0603WAF1201T5E
+82k 1%,R77,R_0603_1608Metric,C23254,1,UNI-ROYAL(Uniroyal Elec),0603WAF8202T5E
+10k 1%,R78,R_0603_1608Metric,C25804,1,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E
+220 1%,"R79, R80",R_0603_1608Metric,C22962,2,UNI-ROYAL(Uniroyal Elec),0603WAF2200T5E
+
+=== BOM: modules/usb-power/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+1u 50V X7R,"C1, C60, C86",C_0805_2012Metric,C28323,3,Samsung Electro-Mechanics,CL21B105KBFNNNE
+100n 50V X7R,"C2, C3, C20, C36",C_0603_1608Metric,C14663,4,,CC0603KRX7R9BB104
+10u 50V X5R,C4,C_1206_3216Metric,C13585,1,Samsung Electro-Mechanics,CL31A106KBHNNNE
+22u 25V X5R,"C5, C6, C9, C18, C19, C37, C38, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C76, C77, C78, C79, C80, C82, C83, C84",C_1206_3216Metric,C12891,40,Samsung Electro-Mechanics,CL31A226KAHNNNE
+100n 50V X7R,"C7, C35, C61, C85, C88",C_0603_1608Metric,C14663,5,YAGEO,CC0603KRX7R9BB104
+100p 50V C0G,C87,C_0603_1608Metric,C14858,1,Samsung Electro-Mechanics,CL10C101JB8NNNC
+2.2u 50V X7R,"C89, C90, C91, C92",C_1206_3216Metric,C50254,4,Samsung Electro-Mechanics,CL31B225KBHNNNE
+SS34 40V,"D27, D28, D29, D30",D_SMA,C8678,4,MDD(Microdiode Semiconductor),SS34
+3A 32V candidate,F1,Fuse_1206_3216Metric,C14165,1,,0466003.NRHF
+TYPE-C-31-M-12,J1,HRO-TYPE-C-31-M-12,C165948,1,HRO (Korean Hroparts Elec),TYPE-C-31-M-12
+22uH 20% shielded,L1,L_TMPC1205HP_220M,C357250,1,TAI-TECH,TMPC1205HP-220MG-D
+6.8uH 20% shielded,"L4, L5",L_SLO1040H6R8MTT,C207852,2,Sunltech,SLO1040H6R8MTT
+6.8k 1%,R2,R_0603_1608Metric,C23212,1,,0603WAF6801T5E
+470k 1%,R4,R_0603_1608Metric,C23178,1,UNI-ROYAL(Uniroyal Elec),0603WAF4703T5E
+100k 1%,"R5, R7, R17",R_0603_1608Metric,C25803,3,,0603WAF1003T5E
+806k 1%,R6,R_0603_1608Metric,C23250,1,,0603WAF8063T5E
+5.6k 1%,R8,R_0603_1608Metric,C23189,1,UNI-ROYAL(Uniroyal Elec),0603WAF5601T5E
+100k 0.1%,"R9, R86",R_0603_1608Metric,C122538,2,YAGEO,RT0603BRD07100KL
+10k 0.1%,"R10, R74, R87",R_0603_1608Metric,C95204,3,YAGEO,RT0603BRD0710KL
+120k 0.1%,R15,R_0603_1608Metric,C705720,1,YAGEO,RT0603BRD07120KL
+13k 1%,R18,R_0603_1608Metric,C22797,1,UNI-ROYAL(Uniroyal Elec),0603WAF1302T5E
+10k 1%,"R25, R26, R27, R31",R_0603_1608Metric,C25804,4,,0603WAF1002T5E
+1k 1%,R32,R_0603_1608Metric,C21190,1,,0603WAF1001T5E
+300k 1%,R36,R_0603_1608Metric,C23024,1,UNI-ROYAL(Uniroyal Elec),0603WAF3003T5E
+90.9k 0.1%,R72,R_0603_1608Metric,C728600,1,YAGEO,RT0603BRD0790K9L
+1.2k 1%,R73,R_0603_1608Metric,C22765,1,UNI-ROYAL(Uniroyal Elec),0603WAF1201T5E
+82k 1%,R77,R_0603_1608Metric,C23254,1,UNI-ROYAL(Uniroyal Elec),0603WAF8202T5E
+10k 1%,R78,R_0603_1608Metric,C25804,1,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E
+220 1%,"R79, R80",R_0603_1608Metric,C22962,2,UNI-ROYAL(Uniroyal Elec),0603WAF2200T5E

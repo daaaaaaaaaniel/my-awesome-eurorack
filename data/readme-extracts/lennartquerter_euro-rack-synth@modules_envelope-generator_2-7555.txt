@@ -1,0 +1,81 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/envelope-generator/2-7555
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/envelope-generator/2-7555/README.md ===
+4:Based on [Fastest Envelope in the west](https://www.schmitzbits.de/adsr.html)
+15:| HP     | 8      |
+39:- Potentiometers: I use the Alpha (D-shaft) 9mm fom THONKICONN (https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/)
+40:- Jacks: I use the PJ398SM from THONKICONN (https://www.thonk.co.uk/shop/thonkiconn/)
+45:[IBOM](./ibom.html)
+--- brand/creator signals ---
+39:- Potentiometers: I use the Alpha (D-shaft) 9mm fom THONKICONN (https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/)
+40:- Jacks: I use the PJ398SM from THONKICONN (https://www.thonk.co.uk/shop/thonkiconn/)
+--- README head ---
+# 7555
+(Envelope Generator)
+
+Based on [Fastest Envelope in the west](https://www.schmitzbits.de/adsr.html)
+
+
+## Current Version: 1
+
+| Field  | status |
+|--------|--------|
+| Tested | Yes    |
+| Built  | Yes    |
+| Length | 110 mm |
+| Width  | 40 mm  |
+| HP     | 8      |
+
+
+## Issues
+
+The inverting output does not work in my first build, I have not had the time to debug this and fix it.
+
+## Inputs
+
+- Trigger (3.5mm)
+- Attack (knob)
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/envelope-generator/2-7555/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}

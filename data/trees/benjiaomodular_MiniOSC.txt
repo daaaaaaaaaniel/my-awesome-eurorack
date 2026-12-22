@@ -1,0 +1,193 @@
+.gitignore
+CHANGELOG.md
+LICENSE.md
+README.md
+docs/MiniOSC v2.1 - Schematics.png
+docs/miniosc-v2-thumb.jpg
+fabrication/MiniOSC v2.1 - BOM.csv
+fabrication/MiniOSC v2.1 - Front.zip
+fabrication/MiniOSC v2.1 - Main.zip
+hardware/kicad/MiniOSC/MiniOSC
+hardware/kicad/MiniOSC/MiniOSC.kicad_pcb
+hardware/kicad/MiniOSC/MiniOSC.kicad_prl
+hardware/kicad/MiniOSC/MiniOSC.kicad_pro
+hardware/kicad/MiniOSC/MiniOSC.kicad_sch
+hardware/kicad/MiniOSC/MiniOSC.svg
+hardware/kicad/MiniOSC/MiniOSC.xml
+hardware/kicad/MiniOSC/bom/MiniOSC - v2.1.html
+hardware/kicad/MiniOSC/fp-info-cache
+hardware/kicad/MiniOSC/svg/MiniOSC-B_Cu.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-B_Mask.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-B_Paste.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-B_Silkscreen.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-Edge_Cuts.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-F_Cu.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-F_Mask.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-F_Paste.svg
+hardware/kicad/MiniOSC/svg/MiniOSC-F_Silkscreen.svg
+hardware/kicad/MiniOSC/sym-lib-table
+hardware/legacy_versions/simplified/MiniOSC - Simplified/FrontPanel.pro
+hardware/legacy_versions/simplified/MiniOSC - Simplified/FrontPanel.sch
+hardware/legacy_versions/simplified/MiniOSC - Simplified/FrontPanel.sch-bak
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC-cache.lib
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.csv
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.kicad_pcb
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.pdf
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.pro
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.sch
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.sch-bak
+hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.xml
+hardware/legacy_versions/simplified/MiniOSC - Simplified/Power.sch
+hardware/legacy_versions/simplified/MiniOSC - Simplified/Power.sch-bak
+hardware/legacy_versions/simplified/MiniOSC - Simplified/Unused.sch
+hardware/legacy_versions/simplified/MiniOSC - Simplified/Unused.sch-bak
+hardware/legacy_versions/simplified/MiniOSC - Simplified/fp-info-cache
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0.zip
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-B_Cu.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-B_Mask.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-B_Paste.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-B_SilkS.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-Edge_Cuts.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-F_Cu.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-F_Mask.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-F_Paste.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-F_SilkS.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-drl_map.gbr
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC-job.gbrjob
+hardware/legacy_versions/v1.0/fabrication/MiniOSC-rev1.0/MiniOSC.drl
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/FrontPanel.pro
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/FrontPanel.sch
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/FrontPanel.sch-bak
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC-cache.lib
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC.kicad_pcb
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC.pro
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC.sch
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC.sch-bak
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/Power.sch
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/Power.sch-bak
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/Unused.sch
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/Unused.sch-bak
+hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/fp-info-cache
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1.zip
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC - BOM.csv
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-B_Cu.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-B_Mask.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-B_Paste.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-B_SilkS.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-Edge_Cuts.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-F_Cu.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-F_Mask.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-F_Paste.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-F_SilkS.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-drl_map.gbr
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC-job.gbrjob
+hardware/legacy_versions/v1.1/fabrication/MiniOSC-rev1.1/MiniOSC.drl
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1.zip
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/FrontPanel.pro
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/FrontPanel.sch
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/FrontPanel.sch-bak
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC-cache.lib
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.csv
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.kicad_pcb
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.kicad_prl
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.kicad_pro
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.pdf
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.pro
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.sch
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.sch-bak
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.xml
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/Power.sch
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/Power.sch-bak
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/Unused.sch
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/Unused.sch-bak
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/bom/MiniOSC - v1.1.html
+hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/fp-info-cache
+hardware/legacy_versions/v1.2/fabrication/MiniOSC-rev1.2/MiniOSC-rev1.2 - Control.zip
+hardware/legacy_versions/v1.2/fabrication/MiniOSC-rev1.2/MiniOSC-rev1.2 - Front.zip
+hardware/legacy_versions/v1.2/fabrication/MiniOSC-rev1.2/MiniOSC-rev1.2 - Main.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/FrontPanel.kicad_sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/FrontPanel.pro
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/FrontPanel.sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/FrontPanel.sch-bak
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2022-10-07_170557.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2022-10-07_211603.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2022-11-16_235805.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2022-11-17_050744.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2022-11-17_234138.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-backups/MiniOSC-2023-04-18_125118.zip
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-cache.lib
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-rescue.dcm
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC-rescue.lib
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.csv
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.kicad_pcb
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.kicad_prl
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.kicad_pro
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.kicad_sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.pdf
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.pro
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.sch-bak
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.xml
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Power.kicad_sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Power.sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Power.sch-bak
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Unused.kicad_sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Unused.sch
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/Unused.sch-bak
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/fp-info-cache
+hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/sym-lib-table
+hardware/legacy_versions/v2.0/fabrication/MiniOSC v2.0 - Main.kicad_pcb
+hardware/legacy_versions/v2.0/fabrication/MiniOSC v2.0 - Main.zip
+hardware/legacy_versions/v2.0/fabrication/MiniOSC v2.0 - Panel.kicad_pcb
+hardware/legacy_versions/v2.0/fabrication/MiniOSC v2.0 - Panel.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-07_231845.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-07_232509.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-07_233053.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-07_233829.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-07_234434.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-08_202322.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-08_202950.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-08_215321.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-08_234240.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-08_234943.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-09_024832.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-09_035923.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-10_212136.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-10_212956.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-10_213510.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-10_214038.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-10_214713.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-11_082108.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-11_085057.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_142543.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_143200.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_144540.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_145132.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_150339.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC-backups/MiniOSC-2024-09-12_153519.zip
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.csv
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.kicad_pcb
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.kicad_prl
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.kicad_pro
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.kicad_sch
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.xml
+hardware/legacy_versions/v2.0/kicad/MiniOSC/bom/ibom.html
+hardware/legacy_versions/v2.0/kicad/MiniOSC/fp-info-cache
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-B_Cu.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-B_Mask.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-B_Paste.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-B_Silkscreen.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-Edge_Cuts.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-F_Cu.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-F_Mask.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-F_Paste.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/svg/MiniOSC-F_Silkscreen.svg
+hardware/legacy_versions/v2.0/kicad/MiniOSC/sym-lib-table
+hardware/panel/MiniOSC - Panel with Holes.png
+hardware/panel/MiniOSC - Panel.png
+hardware/panel/MiniOSC - Panel.svg

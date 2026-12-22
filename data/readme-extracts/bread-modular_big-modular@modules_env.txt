@@ -1,0 +1,88 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/env
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/env/README.md ===
+15:**Status: S5 schematic (ERC 0, every net wired; adds R20 470k from ENV OUT to -12 V so a silent envelope idles at about -25 mV) + P7 THT placement + R2 manual routing (R1 + R20) (2 layers,
+26:python3 -B tools/build_schematic.py     # schematic (placement by hand, wires by its router)
+27:python3 -B tools/build_layout.py        # P7: THT placement + parked SMD. Do NOT rerun: the board is routed
+--- brand/creator signals ---
+--- README head ---
+# ENV: MIDI envelope (6HP)
+
+The ACID envelope on its own module: Bread Modular **ENV** on one ATtiny1616 at 5 V (the same HT7550-1 supply as our 8bit),
+triggered by MIDI notes, with three envelope models, knob recording and a protected 0..5 V
+output.
+
+| Panel (top to bottom) | Circuit |
+|---|---|
+| **GATE IN**, **MIDI IN** (top row) | GATE: NPN buffer (~1.9 V threshold, ±12 V safe) + jack detect: a patched GATE IN bypasses MIDI notes. MIDI: 8bit / ACID NPN front end, JP1 protected/direct jumper |
+| **ATTACK**, **RELEASE** | BM ENV time knobs, 50k dividers (attack = hold in HR mode), 30 mm apart |
+| **MODE** button + **HR / AR / ASR** LEDs (one row) | Envelope model select (BM ENV algorithms); the selected LED stays lit |
+| **REC** button + LED | Records the knob positions (4-bar loop on MIDI clock) |
+| **ENV OUT**, **ENV** LED, **MIDI OUT** (bottom row) | Scaled DAC ~0..3.3 V (INT43V, codes 0..194) -> TL072 x1.51 -> 0..5 V, 1k 0.5 W series; the LED shows the envelope level (driven by the output amp). MIDI OUT is a passive thru wired to MIDI IN (daisy chain) |
+
+**Status: S5 schematic (ERC 0, every net wired; adds R20 470k from ENV OUT to -12 V so a silent envelope idles at about -25 mV) + P7 THT placement + R2 manual routing (R1 + R20) (2 layers,
+DRC 0, unconnected 0, parity 0; B silk JP1 / UPDI labels); 6HP panel. JLCPCB export in
+[`jlcpcb/`](jlcpcb/README.md) (S5/R2, 2026-11-18, bottom Economic, 37 parts / 19 rows), not supplier-accepted, not built.
+Firmware in [`firmware/`](firmware/README.md) (JP1 p/d builds), compiled, not bench-tested.** R5-R8 (HR/AR/ASR/REC indicators) are now 1k; R13 (ENV LED) was already 1k.
+
+**Firmware contract:** 4.34 V DAC setting at a 5 V supply, scale the envelope to DAC codes
+0..194; use VDD for the knob ADC reference. Use JP1 **P/protected** for 3.3 V MIDI senders
+(direct mode is 5 V logic only) and a 5 V-compatible UPDI programmer.
+
+```sh
+python3 -B tools/import_footprints.py   # one-time library import (pcbnew)
+
+=== LICENSE: modules/env/hardware/ENV.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/env/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,C3,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+100u,C5,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+100n,"C6, C7, C8",C_0603_1608Metric,C14663,3,YAGEO,CC0603KRX7R9BB104
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,"D3, D9",D_SOD-123,C81598,2,ST(Semtech),1N4148W
+MMBT3904,"Q1, Q2",SOT-23,C20526,2,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R11, R14, R15",R_0603_1608Metric,C25803,4,UNI-ROYAL,0603WAF1003T5E
+10k,R2,R_0603_1608Metric,C25804,1,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R17",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+4.7k,R4,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+1k,"R5, R6, R7, R8, R9, R13",R_0603_1608Metric,C21190,6,UNI-ROYAL,0603WAF1001T5E
+51k,"R10, R16, R18",R_0603_1608Metric,C23196,3,UNI-ROYAL,0603WAF5102T5E
+1k,R12,R_1206_3216Metric,C2074262,1,ROHM,ESR18EZPF1001
+1M,R19,R_0603_1608Metric,C22935,1,UNI-ROYAL,0603WAF1004T5E
+470k,R20,R_0603_1608Metric,C23178,1,UNI-ROYAL,0603WAF4703T5E
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+TL072,U3,SOIC-8_3.9x4.9mm_P1.27mm,C6961,1,STMicroelectronics,TL072CDT
+
+=== BOM: modules/env/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,C3,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+100u,C5,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+100n,"C6, C7, C8",C_0603_1608Metric,C14663,3,YAGEO,CC0603KRX7R9BB104
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,"D3, D9",D_SOD-123,C81598,2,ST(Semtech),1N4148W
+MMBT3904,"Q1, Q2",SOT-23,C20526,2,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R11, R14, R15",R_0603_1608Metric,C25803,4,UNI-ROYAL,0603WAF1003T5E
+10k,R2,R_0603_1608Metric,C25804,1,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R17",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+4.7k,R4,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+1k,"R5, R6, R7, R8, R9, R13",R_0603_1608Metric,C21190,6,UNI-ROYAL,0603WAF1001T5E
+51k,"R10, R16, R18",R_0603_1608Metric,C23196,3,UNI-ROYAL,0603WAF5102T5E
+1k,R12,R_1206_3216Metric,C2074262,1,ROHM,ESR18EZPF1001
+1M,R19,R_0603_1608Metric,C22935,1,UNI-ROYAL,0603WAF1004T5E
+470k,R20,R_0603_1608Metric,C23178,1,UNI-ROYAL,0603WAF4703T5E
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+TL072,U3,SOIC-8_3.9x4.9mm_P1.27mm,C6961,1,STMicroelectronics,TL072CDT
+
+=== BOM: modules/env/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

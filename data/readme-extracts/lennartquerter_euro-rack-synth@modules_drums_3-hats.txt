@@ -1,0 +1,46 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/drums/3-hats
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/drums/3-hats/README.md ===
+16:| HP     | 12                                  |
+42:- Control: 60 x 110 mm, 2 layers, SMD
+--- brand/creator signals ---
+--- README head ---
+# Coliseum (Cymbals & Hats)
+(Analog 808-style closed hat, open hat and cymbal)
+
+!! The current version has not been built or tested
+
+Three metal voices on one board. Six square-wave oscillators (40106) make the metallic core, which is shared by all
+three voices; each voice has its own filter, envelope and VCA. A closed hat chokes the open hat.
+
+## Current Version: 1
+
+| Field  | status                              |
+|--------|-------------------------------------|
+| Tested | No                                  |
+| Built  | No                                  |
+| PCBs   | Layout in progress — run_5          |
+| HP     | 12                                  |
+
+## Inputs
+
+- CH trigger (3.5mm)
+- OH trigger (3.5mm)
+- Cymbal trigger (3.5mm)
+- CH decay CV (3.5mm)
+- OH decay CV (3.5mm)
+- Cymbal decay CV (3.5mm)
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: NONE IN MODULE ===

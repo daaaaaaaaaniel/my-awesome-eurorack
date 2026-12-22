@@ -1,0 +1,11 @@
+board	qty	references	value	footprint	Description
+cable-tester	2	C1, C2	47uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	Polarized capacitor
+cable-tester	15	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15	LED	Synth:LED_D3.0mm	Light emitting diode
+cable-tester	2	D16, D17	1N5819	Diode_SMD:D_SOD-123	20V 1A Schottky Barrier Rectifier Diode, DO-41
+cable-tester	3	H1, H2, H4	Conn_02x05_PWR_Eurorack	Synth:IDC-Header_2x05_P2.54mm_Vertical	
+cable-tester	2	J1, J2	PWR	Synth:IDC-Header_2x08_P2.54mm_Vertical	
+cable-tester	1	J3	220-3342-00-0602J	Synth:DIP_tester_20pos	
+cable-tester	2	J4, J5	Conn_01x10_Pin	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical	Generic connector, single row, 01x10, script generated
+cable-tester	1	R1	10K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+cable-tester	2	R2, R3	10R	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	Resistor
+cable-tester	1	SW1	SW_SPDT	Synth:SW_default	Switch, single pole double throw

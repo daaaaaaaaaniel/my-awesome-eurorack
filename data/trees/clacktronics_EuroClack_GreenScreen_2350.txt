@@ -1,0 +1,37 @@
+.gitignore
+DESIGN_REVIEW.md
+EuroClack - Green_Screen_2350.kicad_pcb
+EuroClack - Green_Screen_2350.kicad_pro
+EuroClack - Green_Screen_2350.kicad_sch
+PERIPHERALS.md
+README.MD
+analysis/.gitignore
+analysis/manifest.json
+cli-test/diagnostic-erc.json
+cli-test/pcb-drc.json
+cli-test/schematic-erc.json
+demo_scripts/nv3030b_pendulum/nv3030b_pendulum.ino
+demo_scripts/nv3030b_tempest/nv3030b_tempest.ino
+fp-lib-table
+libraries/EuroClack.kicad_sym
+libraries/EuroClack.pretty/AUDIO-TH_PJ-301C.kicad_mod
+libraries/EuroClack.pretty/CONN-TH_8P-P1.27_DEALON_DW127R-11-08-34.kicad_mod
+libraries/EuroClack.pretty/C_0402_1005Metric.kicad_mod
+libraries/EuroClack.pretty/C_0805_2012Metric.kicad_mod
+libraries/EuroClack.pretty/FPC-SMD_40P-P0.50_XUNPU_FPC-05FB-40PH20.kicad_mod
+libraries/EuroClack.pretty/FPC-SMD_F1004-H-08-20G-R.kicad_mod
+libraries/EuroClack.pretty/FXL0630-100-M.kicad_mod
+libraries/EuroClack.pretty/HDR-TH_8P-P1.27-H-M_1271WR-8P.kicad_mod
+libraries/EuroClack.pretty/L_pol_2016.kicad_mod
+libraries/EuroClack.pretty/RP2350-QFN-80-1EP_10x10_P0.4mm_EP3.4x3.4mm_ThermalVias.kicad_mod
+libraries/EuroClack.pretty/R_0402_1005Metric.kicad_mod
+libraries/EuroClack.pretty/SW-TH_4P-L5.0-W5.0-P4.50-LS6.5.kicad_mod
+libraries/EuroClack.pretty/SW-TH_EC11XXXXXXXX.kicad_mod
+libraries/EuroClack.pretty/SW-TH_PS-8556DVA-6PN.kicad_mod
+libraries/EuroClack.pretty/TF-SMD_TF-123-ARP9H15.kicad_mod
+libraries/EuroClack.pretty/USB-A-TH_C42536.kicad_mod
+libraries/EuroClack.pretty/USB-C-TH_TYPE-C-USB-14P.kicad_mod
+libraries/EuroClack.pretty/mouse-bite-2mm-slot.kicad_mod
+libraries/README.md
+prototype/panel_tests.svg
+sym-lib-table

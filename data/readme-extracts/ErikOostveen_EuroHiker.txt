@@ -1,0 +1,48 @@
+### repo: ErikOostveen/EuroHiker   branch: main   module: .
+### sha: fd9aed8 (files fetched at this commit)
+
+=== README: README.md ===
+18:The EuroHiker module is based on the popular (Linux) Unihiker single board computer by [DFRobot](https://www.dfrobot.com/product-2691.html)
+60:By far the best place to get these jack sockets is THONK.<br>
+61:Link: https://www.thonk.co.uk/shop/3-5mm-jacks/<br><br>
+120:Have a look at these colouful Jack nuts for inspiration: https://www.thonk.co.uk/shop/bananuts/<br>
+--- brand/creator signals ---
+14:The EuroHiker module is the core module in the [STEAM Modular series](https://www.erikoostveen.co.uk/SteamModular.html)
+49:Link: https://kitronik.co.uk/products/4148-edge-connector-header-for-bbc-microbit<br><br>
+61:Link: https://www.thonk.co.uk/shop/3-5mm-jacks/<br><br>
+67:Link: https://www.digikey.co.uk/en/products/detail/e-switch/100SP1T1B4M2QE/378824?s=N4IgTCBcDaIIwAYEGUAKcAqcBCAWAsmAIoCiIAugL5A<br>
+72:Link: https://uk.robotshop.com/products/rotary-rgb-encoder-illuminated<br><br>
+87:Link: https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/5180/15287551?s=N4IgTCBcDaIIwFYwA4C0C7IAyoHIBEQBdAXyA<br>
+120:Have a look at these colouful Jack nuts for inspiration: https://www.thonk.co.uk/shop/bananuts/<br>
+122:My UK frontpanel supplier of choice is: https://www.meface.co.uk/  
+144:Link: https://www.mouser.co.uk/ProductDetail/Harwin/M7582-05?qs=ulE8k0yEMYZPqg5dozLsXw%3D%3D<br><br><br>
+--- README head ---
+### Index
+
+<a href="#eurohiker">EuroHiker</a><br>
+<a href="#assemble1">Let's Assemble! - Part I - EuroHiker PCB 1 of 2</a><br>
+<a href="#assemble2">Let's Assemble! - Part II - EuroHiker PCB 2 of 2</a><br>
+<a href="#divinginto1">Diving into the EuroHiker module | Setup</a><br>
+<a href="#divinginto2">Diving into the EuroHiker module | Testing</a><br>
+<a href="#supercollider">SuperCollider (audio synthesis)</a><br>
+<a id="eurohiker"></a>
+# EuroHiker
+
+The EuroHiker module is designed to provide a programmable platform capable of executing various functions, fitting seamlessly into the world of EuroRack where modules are typically fine-tuned to excel in their designated tasks.
+
+The EuroHiker module is the core module in the [STEAM Modular series](https://www.erikoostveen.co.uk/SteamModular.html)
+
+![EuroHiker_With_Exp_Cable](https://github.com/ErikOostveen/EuroHiker/assets/40121318/e78d3542-780f-490a-b9b9-739aca90ba37)
+
+The EuroHiker module is based on the popular (Linux) Unihiker single board computer by [DFRobot](https://www.dfrobot.com/product-2691.html)
+
+The UniHiker board comes standard with WiFi/Bluetooth, Light Sensor, Microphone, Accelerometer sensor, Gyroscope sensor, Buzzer, MicroSD card slot and Various I/O connectivity (PWM, ADC, I2C, UART, USB, SPI)
+
+The EuroHiker module adds to this already impressive list of features MIDI IN/OUT, Gate IN/OUT, Control Voltage IN/OUT, two push buttons, a Rotary Encoder with built in Red/Green/Blue LEDs plus another push button. The module also has an ON/OFF switch - and last but not least, offers an expansion interface (26pins) for you to experiment and interact with the EuroHiker module through your own designs!
+
+Download the [EuroHiker Visual Summary (PDF | 19Mb) here](https://github.com/user-attachments/files/15792319/EuroHiker_OnePager.pdf)
+
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: NONE IN MODULE ===

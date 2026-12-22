@@ -1,0 +1,88 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/line-in-6
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/line-in-6/README.md ===
+8:**Status: S2 schematic + P3 side board with R3 manual routing + P2 12HP panel (FR4 + printed) +
+10:panel Gerbers). Not supplier-accepted, not built, not measured; the backer is not printed and the jack
+13:- Schematic: ERC 0; the generator asserts the native netlist equals its circuit table.
+16:  unconnected 0 / parity 0, no exclusions; 479 tracks / 77 vias (0.3 / 0.6 mm), no via in an SMD
+79:| `hardware/line-in-6.kicad_{pro,sch,pcb}` | Schematic S2, board P3 / R3 (routed) |
+80:| `hardware/LineIn6.kicad_sym`, `LineIn6.pretty` | Pinned stock symbols / footprints (`docs/schematic-symbols.json`, `PROVENANCE.json`) |
+82:| `jlcpcb/` | Carrier Gerbers + BOM / CPL, panel Gerbers, source manifest (`jlcpcb/README.md`) |
+84:| `docs/line-in-6-schematic.pdf`, `docs/fit/` | Schematic PDF, ERC / DRC JSON, renders |
+87:| `tools/` | Footprint import, schematic / layout / panel generators, `route.py` (the hand-drawn R3 copper), checks, `build_assembly.py` + `render_assembly.py` (review renders), `build_concepts.py` (the A / B / C study) |
+93:python3 -B tools/build_schematic.py
+99:python3 -B tools/check_board.py           # vias vs SMD pads, pour pieces, courtyard to edge
+--- brand/creator signals ---
+--- README head ---
+# line-in-6 — 12HP: six 1/4" line inputs to Eurorack level, two Eurorack-to-line outputs
+
+A 12HP module for modules/multi-mix. Eight 1/4" mono panel jacks (six LINE IN, two LINE OUT) are
+wired to the board with IDC ribbons; the Eurorack side leaves through a slot at the top of the
+panel as eight 3.5 mm patch-cable pigtails (one end soldered to the board, a 3.5 mm plug on the
+other). No MCU.
+
+**Status: S2 schematic + P3 side board with R3 manual routing + P2 12HP panel (FR4 + printed) +
+printed backer; JLCPCB export in `jlcpcb/` (carrier top Economic, 129 parts / 15 rows, all Basic;
+panel Gerbers). Not supplier-accepted, not built, not measured; the backer is not printed and the jack
+depth and fit are from the Switchcraft #11 drawing, not checked on the user's jacks.**
+
+- Schematic: ERC 0; the generator asserts the native netlist equals its circuit table.
+- Board: 44 x 110 mm, 2 layers, 1.6 mm, every part on F. It stands on edge at the right side of the
+  module, at right angles to the panel, so nothing sits behind the jacks. DRC 0 (all severities) /
+  unconnected 0 / parity 0, no exclusions; 479 tracks / 77 vias (0.3 / 0.6 mm), no via in an SMD
+  pad, courtyards >= 1.0 mm from the edge.
+- Shared `check`: ERC 0, DRC 0, unconnected 0, native and independent parity equal, source manifest equal.
+
+## Signal path
+
+- **LINE IN n (n = 1..6):** jack tip and sleeve on two ribbon wires -> 10u each (1M bleed on the
+  tip) -> NE5532 A difference amplifier (out = tip - sleeve, G = 1). The sleeve wire is tied to GND
+  through 10R on the board, so a ground-loop voltage between the source and the Eurorack ground is
+  rejected (about 35 dB). -> NE5532 B gain stage (jumpers below) -> 1k -> pigtail n.
+
+=== LICENSE: LICENSE (repo root - none in module) ===
+MIT License
+
+Copyright (c) 2026 Bread Modular
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/line-in-6/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C101, C102, C201, C202, C301, C302, C401, C402, C501, C502, C601, C602, C702, C802",C_0805_2012Metric,C15850,16,Samsung,CL21A106KAYNNNE
+100p,"C103, C104, C105, C203, C204, C205, C303, C304, C305, C403, C404, C405, C503, C504, C505, C603, C604, C605, C701, C801",C_0603_1608Metric,C14858,20,Samsung,CL10C101JB8NNNC
+100n,"C106, C107, C206, C207, C306, C307, C406, C407, C506, C507, C606, C607, C706, C707",C_0603_1608Metric,C14663,14,YAGEO,CC0603KRX7R9BB104
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1M,"R101, R201, R301, R401, R501, R601",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+10,"R102, R202, R302, R402, R502, R602",R_0603_1608Metric,C22859,6,UNI-ROYAL,0603WAF100JT5E
+10k,"R103, R104, R105, R106, R107, R203, R204, R205, R206, R207, R303, R304, R305, R306, R307, R403, R404, R405, R406, R407, R503, R504, R505, R506, R507, R603, R604, R605, R606, R607, R703, R803",R_0603_1608Metric,C25804,32,UNI-ROYAL,0603WAF1002T5E
+3.3k,"R108, R208, R308, R408, R508, R608",R_0603_1608Metric,C22978,6,UNI-ROYAL,0603WAF3301T5E
+1.5k,"R109, R209, R309, R409, R509, R609",R_0603_1608Metric,C22843,6,UNI-ROYAL,0603WAF1501T5E
+1k,"R110, R210, R310, R410, R510, R610",R_1206_3216Metric,C4410,6,UNI-ROYAL,1206W4F1001T5E
+68k,"R701, R801",R_0603_1608Metric,C23231,2,UNI-ROYAL,0603WAF6802T5E
+33k,"R702, R802",R_0603_1608Metric,C4216,2,UNI-ROYAL,0603WAF3302T5E
+100,"R704, R804",R_1206_3216Metric,C17901,2,UNI-ROYAL,1206W4F1000T5E
+100k,"R705, R805",R_0603_1608Metric,C25803,2,UNI-ROYAL,0603WAF1003T5E
+NE5532DR,"U1, U2, U3, U4, U5, U6, U7",SOIC-8_3.9x4.9mm_P1.27mm,C7426,7,Texas Instruments,NE5532DR
+
+=== BOM: modules/line-in-6/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C101, C102, C201, C202, C301, C302, C401, C402, C501, C502, C601, C602, C702, C802",C_0805_2012Metric,C15850,16,Samsung,CL21A106KAYNNNE
+100p,"C103, C104, C105, C203, C204, C205, C303, C304, C305, C403, C404, C405, C503, C504, C505, C603, C604, C605, C701, C801",C_0603_1608Metric,C14858,20,Samsung,CL10C101JB8NNNC
+100n,"C106, C107, C206, C207, C306, C307, C406, C407, C506, C507, C606, C607, C706, C707",C_0603_1608Metric,C14663,14,YAGEO,CC0603KRX7R9BB104
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1M,"R101, R201, R301, R401, R501, R601",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+10,"R102, R202, R302, R402, R502, R602",R_0603_1608Metric,C22859,6,UNI-ROYAL,0603WAF100JT5E
+10k,"R103, R104, R105, R106, R107, R203, R204, R205, R206, R207, R303, R304, R305, R306, R307, R403, R404, R405, R406, R407, R503, R504, R505, R506, R507, R603, R604, R605, R606, R607, R703, R803",R_0603_1608Metric,C25804,32,UNI-ROYAL,0603WAF1002T5E
+3.3k,"R108, R208, R308, R408, R508, R608",R_0603_1608Metric,C22978,6,UNI-ROYAL,0603WAF3301T5E
+1.5k,"R109, R209, R309, R409, R509, R609",R_0603_1608Metric,C22843,6,UNI-ROYAL,0603WAF1501T5E
+1k,"R110, R210, R310, R410, R510, R610",R_1206_3216Metric,C4410,6,UNI-ROYAL,1206W4F1001T5E
+68k,"R701, R801",R_0603_1608Metric,C23231,2,UNI-ROYAL,0603WAF6802T5E
+33k,"R702, R802",R_0603_1608Metric,C4216,2,UNI-ROYAL,0603WAF3302T5E
+100,"R704, R804",R_1206_3216Metric,C17901,2,UNI-ROYAL,1206W4F1000T5E
+100k,"R705, R805",R_0603_1608Metric,C25803,2,UNI-ROYAL,0603WAF1003T5E
+NE5532DR,"U1, U2, U3, U4, U5, U6, U7",SOIC-8_3.9x4.9mm_P1.27mm,C7426,7,Texas Instruments,NE5532DR
+
+=== BOM: modules/line-in-6/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

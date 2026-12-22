@@ -1,0 +1,116 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/utility/9-master-clock
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/utility/9-master-clock/README.md ===
+17:| HP       | 6                           |
+18:| Panel    | PCB panel (Gerber)          |
+42:The labels follow the BOM.
+59:- [Interactive BOM](./ibom.html)
+64:- Size: 31 x 128.5 mm (6 HP)
+68:- (panel) The panel is 31 mm wide instead of 30.48 mm (6 HP). It is 0.5 mm too wide and may touch the module next to it.
+--- brand/creator signals ---
+--- README head ---
+# Master Clock
+(Clock generator)
+
+!! The current version has not been built or tested
+
+A master clock for the rack, built around an Arduino Nano. Tempo is set with the encoder and shown on a 3-digit
+7-segment display. Four clock outputs, each with its own LED, plus buttons for play/pause, swing, duty cycle and reset.
+
+## Current Version: 1
+
+| Field    | status                      |
+|----------|-----------------------------|
+| Tested   | No                          |
+| Built    | No                          |
+| PCBs     | Ordered (run_4, 2026-10-10) |
+| Firmware | Written, not tested on HW   |
+| HP       | 6                           |
+| Panel    | PCB panel (Gerber)          |
+
+## Firmware
+
+Clockfall (Arduino Nano). Source and documentation in [firmware/clockfall](../../../firmware/clockfall). Builds and
+passes a simulated test run; not yet flashed to a built board.
+
+## Inputs
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/utility/9-master-clock/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/utility/9-master-clock/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,Arduino_Nano_MOD,1,Arduino_Nano_v3.x,
+"C1, C5",CP_Radial_D5.0mm_P2.50mm,2,47uF,
+"C10, C2, C3, C4, C6, C7, C9",0805,7,100nF,
+C8,0805,1,10uF,
+"D1, D2, D3, D4",LED_D3.0mm,4,LED,
+"D5, D6",D_SOD-323_HandSoldering,2,1N5819WS,
+H1,PinSocket_2x05_P2.54mm_Vertical,1,Conn_02x05_PWR_Eurorack,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,CLK_OUT,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,x2_OUT,
+J3,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,x4_OUT,
+J4,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,x8_OUT,
+J5,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,RESET_IN,
+J6,PinSocket_1x03_P2.54mm_Vertical,1,SYNC,
+Q1,SOT-23_Handsoldering,1,MMBT3904,
+"R1, R25, R27",0805,3,100K,
+"R10, R12, R16, R20, R23",0805,5,470R,
+"R11, R14, R15, R18, R19, R2, R21, R24, R26, R3, R30, R31, R4, R5, R6, R8, R9",0805,17,10K,
+"R13, R17, R22, R32, R33, R34, R35, R36, R37, R38, R39, R7",0805,12,1K,
+"R28, R29",0805,2,10R,
+SW1,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,1,RotaryEncoder_Switch,
+SW2,ML6-H2T2GQA,1,PLAY_PAUSE,
+SW3,SW_PUSH_6mm,1,SWING,
+SW4,SW_PUSH_6mm,1,DUTY_CYCLE,
+SW5,SW_PUSH_6mm,1,Reset,
+U1,3x7-segment-display_SP410361N,1,3x7-segment_display,
+U2,SOIC-16,1,74HC595,
+U3,SOIC-14,1,TL074,
+
+=== BOM: modules/utility/9-master-clock/kiCad/panel/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+,,1,,
+J1,jack-input,1,Conn_01x01_Socket,
+"J2, J3, J4, J5",jack-output,4,Conn_01x01_Socket,

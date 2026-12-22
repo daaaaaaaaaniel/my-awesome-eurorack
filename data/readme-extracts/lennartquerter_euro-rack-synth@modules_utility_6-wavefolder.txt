@@ -1,0 +1,80 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/utility/6-wavefolder
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/utility/6-wavefolder/README.md ===
+2:(6-stage diode wavefolder, based on the Yusynth wave-multiplier by Yves Usson)
+14:| HP     | 4                      |
+15:| Panel  | PCB (Gerber)           |
+36:[IBOM](./ibom.html)
+38:## Differences from the Yusynth reference
+68:- Q1, Q2, Q3 (BC847, SOT-23) are easy to place rotated. Pin 1 (base) on the silkscreen mark.
+--- brand/creator signals ---
+--- README head ---
+# WaveFolder (SuperNova)
+(6-stage diode wavefolder, based on the Yusynth wave-multiplier by Yves Usson)
+
+!! Built, but not working correctly yet: it makes sound, but the tone is off compared to the reference.
+
+## Current Version: 1
+
+| Field  | status                 |
+|--------|------------------------|
+| Tested | Yes                    |
+| Built  | Yes                    |
+| Works  | Partly (see debugging) |
+| Size   | 20 x 110 mm            |
+| HP     | 4                      |
+| Panel  | PCB (Gerber)           |
+
+## Inputs
+
+- Wave in (3.5mm, audio)
+- CV in (3.5mm, fold amount)
+- Input level (knob, attenuates the CV)
+- Range (knob, static fold amount)
+- Shape (knob)
+
+## Output
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/utility/6-wavefolder/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}

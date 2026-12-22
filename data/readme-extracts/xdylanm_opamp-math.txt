@@ -1,0 +1,52 @@
+### repo: xdylanm/opamp-math   branch: master   module: .
+### sha: e3cc0ff (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+--- README head ---
+# OpAmp Math
+
+A simple module for linear math with opamps.
+
+=== FRONT MATTER: docs/index.md ===
+(no YAML front matter)
+
+=== LICENSE: LICENSE ===
+MIT License
+
+Copyright (c) 2025-2026 xdylanm
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: docs/assets/bom.csv ===
+"Reference","Qty","Value","Footprint"
+"C1,C2,C3,C4,C5,C6,C7,C8","8","100n","0805"
+"C9,C10","2","10u","Radial D5.0mm P2.00mm"
+"D1,D2","2","B140-E3","SMA"
+"D3,D4","2","1N4148W","SOD-123"
+"FB1,FB2","2","470","0805"
+"J1","1","10P IDC","IDC Header 02x05 P2.54mm Vertical"
+"J2,J3,J4,J5,J6,J7,J8","7","Mono Jack","WQP-PJ301M-12"
+"R1,R2,R3,R4,R5,R8,R9,R11,R12,R13,R14,R15,R16,R18,R20","15","100k","0805"
+"R6,R7,R10,R17,R21","5","1k","0805"
+"R19","1","49.9k","0805"
+"R22,R23","2","1M","0805"
+"U1,U2","2","TL072","SOIC-8"
+"U3","1","TL074","SOIC-14"
+
+=== BOM: docs/assets/bom.md ===
+| Reference                                            | Qty | Value     | Footprint                         |
+| ---------------------------------------------------- | --- | --------- | --------------------------------- |
+| C1,C2,C3,C4,C5,C6,C7,C8                              | 8   | 100n      | 0805                              |
+| C9,C10                                               | 2   | 10u       | Radial D5.0mm P2.00mm             |
+| D1,D2                                                | 2   | B140-E3   | SMA                               |
+| D3,D4                                                | 2   | 1N4148W   | SOD-123                           |
+| FB1,FB2                                              | 2   | 470       | 0805                              |
+| J1                                                   | 1   | 10P IDC   | IDC Header 02x05 P2.54mm Vertical |
+| J2,J3,J4,J5,J6,J7,J8                                 | 7   | Mono Jack | WQP-PJ301M-12                     |
+| R1,R2,R3,R4,R5,R8,R9,R11,R12,R13,R14,R15,R16,R18,R20 | 15  | 100k      | 0805                              |
+| R6,R7,R10,R17,R21                                    | 5   | 1k        | 0805                              |
+| R19                                                  | 1   | 49.9k     | 0805                              |
+| R22,R23                                              | 2   | 1M        | 0805                              |
+| U1,U2                                                | 2   | TL072     | SOIC-8                            |
+| U3                                                   | 1   | TL074     | SOIC-14                           |

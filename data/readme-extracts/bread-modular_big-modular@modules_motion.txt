@@ -1,0 +1,82 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/motion
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/motion/README.md ===
+11:| **REC** LED + button (left), **±5V** LED + button (right) | 6 x 6 mm THT tact switches with the `modules/8bit` printed cap; LED on = -5..+5 V |
+19:**Status: S1 schematic + R1 hand-routed 2-layer carrier, JLCPCB export in `jlcpcb/`;
+25:| `hardware/` | KiCad project `motion.kicad_{pro,sch,pcb}` (29 x 110 mm carrier, 2 layers, routed, SMD on the back), pinned symbols, footprints and models |
+30:| `docs/motion-schematic.pdf`, `docs/fit/` | Schematic PDF; native ERC/DRC JSON and renders (`overview.png`) |
+32:| `jlcpcb/` | Upload-ready carrier + panel Gerbers, BOM and CPL (`jlcpcb/README.md`) |
+--- brand/creator signals ---
+--- README head ---
+# MOTION — 4-knob motion recorder (6HP)
+
+Four knobs, four CV outputs. Hold **REC** and move a knob: its motion is recorded and
+then loops on that knob's output. With a take playing, the knob moves the take up or
+down. Hold REC for 5 s without moving a knob to erase every take. **±5V** switches all
+four outputs between 0..+5 V and -5..+5 V.
+
+| Panel (top to bottom) | Circuit |
+|---|---|
+| Knobs **1-4**, zigzag, each with its motion LED beside it | 50k linear dividers into the ATtiny1616 ADC; LEDs on PWM pins through 10k |
+| **REC** LED + button (left), **±5V** LED + button (right) | 6 x 6 mm THT tact switches with the `modules/8bit` printed cap; LED on = -5..+5 V |
+| **OUT 1-4** | MCP4728 12-bit DAC -> 160 Hz low-pass -> TL074 (gain 2 around +5VA) -> 1k; DC coupled |
+
+- Takes are recorded straight into an MB85RC256V I2C FRAM (~81 s per knob), so they are
+  kept through power-off with no save step.
+- Power: Eurorack 10-pin header on the back between the lower jacks (a 16-pin IDC fits),
+  ±12 V through series Schottkys, +5 V from an HT7550-1. UPDI on a 2-pin header.
+
+**Status: S1 schematic + R1 hand-routed 2-layer carrier, JLCPCB export in `jlcpcb/`;
+firmware written (compiled + host-tested, not flashed), not built.** ERC 0; DRC 0 / unconnected 0 / parity 0 (`docs/fit/`).
+Panel P2 (2026-11-24) adds the M3 hole for the printed top clip (`panels/top-clip/`).
+
+| Path | Contents |
+|---|---|
+| `hardware/` | KiCad project `motion.kicad_{pro,sch,pcb}` (29 x 110 mm carrier, 2 layers, routed, SMD on the back), pinned symbols, footprints and models |
+
+=== LICENSE: modules/motion/hardware/MOTION.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/motion/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C5, C6",C_0805_2012Metric,C15850,5,Samsung,CL21A106KAYNNNE
+1u,C3,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+100n,"C7, C8, C9, C14, C15, C16, C17, C18, C19",C_0603_1608Metric,C14663,9,YAGEO,CC0603KRX7R9BB104
+10n,"C10, C11, C12, C13",C_0603_1608Metric,C57112,4,FH (Guangdong Fenghua),0603B103K500NT
+B5819W,"D7, D8",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+10R,R1,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+4.7k,R2,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+2.2k,"R3, R4",R_0603_1608Metric,C4190,2,UNI-ROYAL,0603WAF2201T5E
+10k,"R5, R6, R7, R8, R9, R10, R11, R12, R13, R15, R16, R17, R19, R20, R21, R23, R24, R25",R_0603_1608Metric,C25804,18,UNI-ROYAL,0603WAF1002T5E
+1k,"R14, R18, R22, R26",R_1206_3216Metric,C2074262,4,ROHM Semicon,ESR18EZPF1001
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+MCP4728,U3,TSSOP-10_3x3mm_P0.5mm,C478093,1,Microchip,MCP4728T-E/UN
+MB85RC256V,U4,SOIC-8_3.9x4.9mm_P1.27mm,C45273903,1,RAMXEED/FUJITSU,MB85RC256VPNF-G-AMERE2
+TL074,U5,SOIC-14_3.9x8.7mm_P1.27mm,C12594,1,Texas Instruments,TL074CDR
+
+=== BOM: modules/motion/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C5, C6",C_0805_2012Metric,C15850,5,Samsung,CL21A106KAYNNNE
+1u,C3,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+100n,"C7, C8, C9, C14, C15, C16, C17, C18, C19",C_0603_1608Metric,C14663,9,YAGEO,CC0603KRX7R9BB104
+10n,"C10, C11, C12, C13",C_0603_1608Metric,C57112,4,FH (Guangdong Fenghua),0603B103K500NT
+B5819W,"D7, D8",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+10R,R1,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+4.7k,R2,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+2.2k,"R3, R4",R_0603_1608Metric,C4190,2,UNI-ROYAL,0603WAF2201T5E
+10k,"R5, R6, R7, R8, R9, R10, R11, R12, R13, R15, R16, R17, R19, R20, R21, R23, R24, R25",R_0603_1608Metric,C25804,18,UNI-ROYAL,0603WAF1002T5E
+1k,"R14, R18, R22, R26",R_1206_3216Metric,C2074262,4,ROHM Semicon,ESR18EZPF1001
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+MCP4728,U3,TSSOP-10_3x3mm_P0.5mm,C478093,1,Microchip,MCP4728T-E/UN
+MB85RC256V,U4,SOIC-8_3.9x4.9mm_P1.27mm,C45273903,1,RAMXEED/FUJITSU,MB85RC256VPNF-G-AMERE2
+TL074,U5,SOIC-14_3.9x8.7mm_P1.27mm,C12594,1,Texas Instruments,TL074CDR
+
+=== BOM: modules/motion/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

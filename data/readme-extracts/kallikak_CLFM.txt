@@ -1,0 +1,23 @@
+### repo: kallikak/CLFM   branch: main   module: .
+### sha: 30515e4 (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+--- README head ---
+# CLFM
+Cherchez la FM - 4 operator Eurorack voice
+
+<img src="CLFM.png" alt="Panel" width=635>
+
+<img src="Algorithms.png" alt="Algorithms" width=635>
+
+See the build guide http://thewessens.net/CLFM/CLFMbuild.html for more information.
+
+=== LICENSE: LICENSE ===
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+
+=== BOM: NONE IN MODULE ===

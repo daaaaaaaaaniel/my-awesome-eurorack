@@ -1,0 +1,123 @@
+### repo: Eight4aWish/eurorack_electronics   branch: main   module: hardware/analogue_board/teensy_core_midi
+### sha: a2f3a1e (files fetched at this commit)
+
+=== README: README.md (repo root - none in module) ===
+3:Analog Eurorack breadboard layouts, a dual-channel low-pass gate, a mixed-signal MOD2 design (not built yet), a build-phase schematic generator, and a layout visualiser. Originally lived inside [Eight4aWish/eurorack_modules](https://github.com/Eight4aWish/eurorack_modules) — split out so that repo can stay focused on firmware.
+11:- `4HP Template.n8layout`, `6HP_Template.n8layout`, `10HP Template.n8layout`, `10HPS Template.n8layout` — official blank templates (10HPS = 10HP with a second stacked breadboard). These are the **source of truth for board geometry** — `tools/visualizer/gen_board_profiles.py` parses them into board-profile JSON.
+16:A browser-based layout viewer that renders breadboard placements from JSON, plus Python helpers for netlist → layout conversion and placement validation.
+18:MIT ([LICENSE](tools/visualizer/LICENSE)), shared as it is. The exception is `layouts/boy_*`: they draw the analogue board, so they keep its CC BY-SA 4.0.
+36:1. **Reference review** — survey published schematics for the topology, compare sources, pick component values. Output: `docs/<module>_reference_review.md` + `docs/<module>_netlist.md` with named nets and per-source confidence tags.
+58:- `hardware/analogue_board/`: the KiCad 9 project, the schematic PDF and the check results. Hardware licence CC BY-SA 4.0.
+59:- `tools/analogue_board/build.py`: generates the schematic, runs KiCad's ERC, exports the PDF, netlist and BOM, and checks every IC pin against its datasheet, the netlist against intent, decoupling and diode orientation. See [`hardware/analogue_board/README.md`](hardware/analogue_board/README.md).
+65:### `tools/schematic/`
+67:Build-phase schematic generator for the **Dual Pingable LPG**. Produces per-phase PNGs (Phase 1 / Phase 2 / Mix) into `docs/schematics/`, with component values read live from the LPG layout JSON so the diagrams stay in sync with the design. Built on [Schemdraw](https://schemdraw.readthedocs.io/). See [`tools/schematic/README.md`](tools/schematic/README.md).
+75:- `public_tool_plan.md` — plan for a third-party-usable version of the placement/visualisation
+82:- `n8synth_platform.md` — verified electrical behaviour of the n8synth breadboards and control
+89:- `lpg_published_schematics.md` — comparison of the source schematics that informed the design
+91:- `lpg_breadboard_placement.md` — n8synth placement, panel layout, build-phase order
+93:- `lpg_bom.csv` — bill of materials
+94:- `schematics/` — generated build-phase PNGs
+98:## Credits
+105:- **Nonlinear Circuits (NLC) [Low Pass Gate](https://www.nonlinearcircuits.com/modules/p/low-pass-gate)** — Rα = 4M7, 470R LED current limit, the zener clamp on the LED-drive node (VD5 / VD6).
+109:- **Doepfer [A-101-2 Low Pass Gate](https://doepfer.de/a1012.htm)** — the "status LED tracks vactrol drive" concept (adapted here to a parallel branch off the driver, rather than series, for compatibility across vactrol / LED options).
+111:Target feature set (dual-channel, Strike-pingable, no DAMP / mode-switch in the day-one core) follows the **Make Noise Optomix / LxD** shape; see [lpg_reference_review.md](docs/lpg_reference_review.md) for the topology survey and trade-offs. Per-source confidence tags and the rationale for each block are in [lpg_netlist.md](docs/lpg_netlist.md) and [lpg_published_schematics.md](docs/lpg_published_schematics.md).
+--- brand/creator signals ---
+102:The audio path is the canonical **Buchla 292** Lopass Gate, originally designed by **Don Buchla** (~1971). The topology, component values, and driver structure of this build were cross-validated against multiple independent published sources, each linked at its original home:
+--- README head ---
+# Eurorack Electronics
+
+Analog Eurorack breadboard layouts, a dual-channel low-pass gate, a mixed-signal MOD2 design (not built yet), a build-phase schematic generator, and a layout visualiser. Originally lived inside [Eight4aWish/eurorack_modules](https://github.com/Eight4aWish/eurorack_modules) — split out so that repo can stay focused on firmware.
+
+## What's here
+
+### `tools/n8layout/`
+
+[n8synth](https://www.n8synth.com/) platform layout files: the official blank module templates (SVG with embedded n8 metadata) plus one worked example.
+
+- `4HP Template.n8layout`, `6HP_Template.n8layout`, `10HP Template.n8layout`, `10HPS Template.n8layout` — official blank templates (10HPS = 10HP with a second stacked breadboard). These are the **source of truth for board geometry** — `tools/visualizer/gen_board_profiles.py` parses them into board-profile JSON.
+- `808_Kick_Example.n8layout` — example 808-style kick layout
+
+### `tools/visualizer/`
+
+A browser-based layout viewer that renders breadboard placements from JSON, plus Python helpers for netlist → layout conversion and placement validation.
+
+MIT ([LICENSE](tools/visualizer/LICENSE)), shared as it is. The exception is `layouts/boy_*`: they draw the analogue board, so they keep its CC BY-SA 4.0.
+
+- `index.html` — main visualiser; opens any layout from `layouts/`
+- `check.sh` — **one-command check**: geometry → net identity → browser wrapper regeneration → doc maps → doc-position cross-check. Refuses to regenerate docs from a failing layout.
+- `netlist_to_layout.py` — netlist → layout JSON converter
+- `smoke_test.py` — executes the visualiser's scripts against a stub DOM and asserts a layout registers; catches load-time errors that silently empty the layout picker
+- `check_doc_positions.py` — every control position a doc names by hand must exist in the layout
+- `edit_layout.py` — **hand-edit a layout from the bench**: move an endpoint (`b10 > g12`), set a component (`C15 = g12 g13`), mirror left/right, shift rows or ICs. Refuses any edit that would collide, then you re-run `check.sh`
+
+=== README above the module: hardware/analogue_board/README.md ===
+56:| ↳ `output/erc.rpt`, `output/*.net`, `output/*_bom.csv` | KiCad's ERC report, netlist and grouped BOM with LCSC numbers |
+60:| [`LICENSE`](LICENSE) | CC BY-SA 4.0 |
+75:PDF, netlist and BOM through `kicad-cli`, and runs the checks. It exits non-zero if any check
+94:| `fab.py` | JLCPCB files from a finished board: Gerbers and drill zipped, BOM and placement (CPL) in JLC's format, into `<board>/fab/` |
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: hardware/analogue_board/teensy_core_midi/fab/analogue_board_teensy_core_midi_jlc_bom.csv ===
+Comment,Designator,Footprint,LCSC Part #
+10u 50V,"C201,C203,C205,C206",C_1206_3216Metric,C13585
+100n 50V,"C202,C204,C207,C215,C319,C320,C415,C416,C418,C419,C511,C512,C513,C514,C801,C802,C1003",C_0603_1608Metric,C14663
+100n 16V,"C208,C212,C217,C302,C304,C306,C309,C312,C405,C417,C420,C502,C602,C604,C605,C606,C607,C608,C609,C610,C611,C701,C702,C703,C704,C705,C710,C711,C712,C803,C1001,C1002",C_0402_1005Metric,C1525
+22u 25V,"C210,C211,C407",C_1206_3216Metric,C12891
+10u 25V,"C213,C216,C219,C221,C222,C301,C303,C305,C403,C404,C408,C501,C603",C_0805_2012Metric,C15850
+1u 50V,"C214,C401,C402,C406",C_0603_1608Metric,C15849
+1u 25V,"C218,C220,C503,C601",C_0402_1005Metric,C52923
+100p 50V,"C307,C310,C313,C314,C316,C317,C505,C506,C507,C508,C509,C510",C_0402_1005Metric,C1546
+1u 50V,"C308,C311",C_0805_2012Metric,C28323
+1n C0G 50V,"C315,C318",C_0603_1608Metric,C106246
+1n 50V,"C409,C410,C411,C412,C413,C414,C504",C_0402_1005Metric,C1523
+10n 50V,"C706,C707,C708,C709",C_0402_1005Metric,C15195
+47u 10V,C713,C_1206_3216Metric,C96123
+SS34,"D201,D202,D203",D_SMA,C8678
+BAT54S,"D301,D302,D801,D802,D803,D804,D1001",SOT-23,C408389
+PESD15VL1BA,"D401,D402,D403,D404,D405,D406",D_SOD-323,C85378
+BAV99,"D601,D602,D603,D604",SOT-23,C2500
+1N4148WS,D1002,D_SOD-323,C2128
+BLM18PG121,"FB201,FB202,FB203,FB301",L_0603_1608Metric,C14709
+15uH,L201,L_Sunlord_SWPA5040S,C44888
+510k,R201,R_0603_1608Metric,C23192
+75k,R202,R_0603_1608Metric,C23242
+15k,"R203,R307,R311",R_0402_1005Metric,C25756
+2k,R204,R_0402_1005Metric,C4109
+0R,R206,R_0805_2012Metric,C17477
+0R,"R207,R208,R209",R_0603_1608Metric,C21189
+680R,R210,R_0603_1608Metric,C23228
+10k,"R301,R302,R303,R401,R402,R403,R501,R504,R506,R508,R510,R512,R514,R602,R615,R616,R701,R703,R705,R707,R709,R711,R713,R715,R717,R719,R801,R804,R805,R808,R809,R812,R813,R816,R817,R818,R1002",R_0402_1005Metric,C25744
+5.1R,R304,R_0603_1608Metric,C25197
+
+=== BOM: hardware/analogue_board/teensy_core_midi/output/analogue_board_teensy_core_midi_bom.csv ===
+"Refs","Value","Footprint","LCSC","MPN","JLC","Qty"
+"A101","Teensy 4.1","analogue_board:Teensy41_Socket","","PJRC Teensy 4.1 on 2x24 female headers","hand-soldered","1"
+"C201,C203,C205,C206","10u 50V","Capacitor_SMD:C_1206_3216Metric","C13585","","Basic","4"
+"C202,C204,C207,C215,C319,C320,C415,C416,C418,C419,C511-C514,C801,C802,C1003","100n 50V","Capacitor_SMD:C_0603_1608Metric","C14663","","Basic","17"
+"C208,C212,C217,C302,C304,C306,C309,C312,C405,C417,C420,C502,C602,C604-C611,C701-C705,C710-C712,C803,C1001,C1002","100n 16V","Capacitor_SMD:C_0402_1005Metric","C1525","","Basic","32"
+"C210,C211,C407","22u 25V","Capacitor_SMD:C_1206_3216Metric","C12891","","Basic","3"
+"C213,C216,C219,C221,C222,C301,C303,C305,C403,C404,C408,C501,C603","10u 25V","Capacitor_SMD:C_0805_2012Metric","C15850","","Basic","13"
+"C214,C401,C402,C406","1u 50V","Capacitor_SMD:C_0603_1608Metric","C15849","","Basic","4"
+"C218,C220,C503,C601","1u 25V","Capacitor_SMD:C_0402_1005Metric","C52923","","Basic","4"
+"C307,C310,C313,C314,C316,C317,C505-C510","100p 50V","Capacitor_SMD:C_0402_1005Metric","C1546","","Basic","12"
+"C308,C311","1u 50V","Capacitor_SMD:C_0805_2012Metric","C28323","","Basic","2"
+"C315,C318","1n C0G 50V","Capacitor_SMD:C_0603_1608Metric","C106246","","Extended","2"
+"C409-C414,C504","1n 50V","Capacitor_SMD:C_0402_1005Metric","C1523","","Basic","7"
+"C706-C709","10n 50V","Capacitor_SMD:C_0402_1005Metric","C15195","","Basic","4"
+"C713","47u 10V","Capacitor_SMD:C_1206_3216Metric","C96123","","Basic","1"
+"D201-D203","SS34","Diode_SMD:D_SMA","C8678","SS34","Basic","3"
+"D301,D302,D801-D804,D1001","BAT54S","Package_TO_SOT_SMD:SOT-23","C408389","BAT54S","Extended","7"
+"D401-D406","PESD15VL1BA","Diode_SMD:D_SOD-323","C85378","PESD15VL1BA,115","Extended","6"
+"D601-D604","BAV99","Package_TO_SOT_SMD:SOT-23","C2500","BAV99,215","Basic","4"
+"D1002","1N4148WS","Diode_SMD:D_SOD-323","C2128","1N4148WS","Basic","1"
+"FB201-FB203,FB301","BLM18PG121","Inductor_SMD:L_0603_1608Metric","C14709","BLM18PG121SN1D","Basic","4"
+"J201","Eurorack power 2x5 shrouded","Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical","","2x5 2.54 mm shrouded box header","hand-soldered","1"
+"L201","15uH","Inductor_SMD:L_Sunlord_SWPA5040S","C44888","SWPA5040S150MT","Extended","1"
+"R201","510k","Resistor_SMD:R_0603_1608Metric","C23192","","Basic","1"
+"R202","75k","Resistor_SMD:R_0603_1608Metric","C23242","","Basic","1"
+"R203,R307,R311","15k","Resistor_SMD:R_0402_1005Metric","C25756","","Basic","3"
+"R204","2k","Resistor_SMD:R_0402_1005Metric","C4109","","Basic","1"
+"R206","0R","Resistor_SMD:R_0805_2012Metric","C17477","","Basic","1"
+"R207-R209","0R","Resistor_SMD:R_0603_1608Metric","C21189","","Basic","3"
+"R210","680R","Resistor_SMD:R_0603_1608Metric","C23228","","Basic","1"

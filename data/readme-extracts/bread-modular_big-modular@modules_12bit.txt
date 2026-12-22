@@ -1,0 +1,103 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/12bit
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/12bit/README.md ===
+10:| **P1**, **P2** / **MODE**, LED, **P3** | 50k linear RV09 dividers (on the +3V0 reference) into PA1 / PA6 / PA7. MODE: 8bit 6 x 6 x 7 mm THT switch (PB4) with the 8bit printed cap; 3 mm LED beside it on the same row (PB5, PWM) |
+19:**Status: S3 schematic (ERC 0) + P3 placement + R3 2-layer hand routing (DRC 0, unconnected 0,
+29:| `docs/12bit-schematic.pdf`, `docs/fit/` | Schematic PDF; native ERC/DRC JSON and renders |
+30:| `docs/schematic-symbols.json`, `docs/sourcing-candidates.json` | Pinned-symbol provenance; dated live JLCPCB lookups |
+37:python3 -B tools/build_schematic.py     # schematic + pinned symbols, netlist asserted
+38:python3 -B tools/build_layout.py        # THT placement + parked SMD + nets, UNROUTED; panel
+--- brand/creator signals ---
+--- README head ---
+# 12bit — STM32G071 two-channel DAC voice (6HP)
+
+modules/8bit moved from the ATtiny1616 to an **STM32G071C8T6**: its two 12-bit DAC channels
+drive two outputs and the passive low-pass is gone (knob 3 is a plain knob). 6HP. (The S1
+gate output was removed in S2. S3 adds a 3.0 V reference rail for the DACs, the ADC and the knobs.)
+
+| Panel (top to bottom) | Circuit |
+|---|---|
+| **MIDI** in (TS) / **CV** in | 8bit MIDI V2 NPN front end, JP1 on the back (shipped open): `P` = protected (USART1 RX inverted in firmware), `D` = direct. CV: -5.9..+6.0 V -> 0..3.0 V (Zin 134k), BAT54SW clamp, MCP6001 follower into PA0; unpatched = 0 V |
+| **P1**, **P2** / **MODE**, LED, **P3** | 50k linear RV09 dividers (on the +3V0 reference) into PA1 / PA6 / PA7. MODE: 8bit 6 x 6 x 7 mm THT switch (PB4) with the 8bit printed cap; 3 mm LED beside it on the same row (PB5, PWM) |
+| **OUT 1**, **OUT 2** | DAC1_OUT1 / DAC1_OUT2 -> 1k/4.7n step smoothing (34 kHz) -> TL074 x3.7 around a 2.06 V offset -> ±4.8 V, DC coupled (audio, CV or LFO), 1k 0.5 W |
+
+Power: Eurorack 10-pin (16-pin IDC fits) on B, upright at the right edge above OUT 2, ±12 V through series
+Schottkys, +3V3 from an HT7533-1 for the MCU only. **+3V0** (S3): an LM4040 3.0 V shunt reference from
++12V_F for VREF+, the knobs, the output offset, the CV input and the MIDI pull-ups, so the MCU's supply
+current no longer reaches the DAC reference (the first board buzzed with the knob ADC scan). SWD on a 1x5
+header on B (1 3V3 sense, 2 SWDIO, 3 SWCLK, 4 GND, 5 NRST).
+
+**Status: S3 schematic (ERC 0) + P3 placement + R3 2-layer hand routing (DRC 0, unconnected 0,
+parity 0) + JLCPCB export in `jlcpcb/` (48 parts / 25 rows), 2026-11-19; not supplier-accepted, not built.
+The first board (S2 / R2) is built and runs.** Firmware in `firmware/` (`clapsnare` drum voice, `osc3` test mixer, `humtest`); the same builds run on both boards. See `docs/research.md` for decisions and open items.
+
+| Path | Contents |
+|---|---|
+| `hardware/` | KiCad project `12bit.kicad_{pro,sch,pcb}` (29 x 110 mm carrier, 2 layers, routed R3), pinned symbols/footprints/models |
+
+=== LICENSE: modules/12bit/hardware/12BIT.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/12bit/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C17",C_0805_2012Metric,C15850,4,Samsung,CL21A106KAYNNNE
+1u,"C3, C10",C_0805_2012Metric,C28323,2,Samsung,CL21B105KBFNNNE
+1n,C5,C_0603_1608Metric,C1588,1,Samsung,CL10B102KB8NNNC
+100n,"C6, C11, C12, C14, C18, C19",C_0603_1608Metric,C14663,6,YAGEO,CC0603KRX7R9BB104
+10n,"C7, C8, C9",C_0603_1608Metric,C57112,3,FH (Guangdong Fenghua),0603B103K500NT
+4.7u,C13,C_0603_1608Metric,C19666,1,Samsung,CL10A475KO8NNNC
+4.7n,"C15, C16",C_0603_1608Metric,C53987,2,FH (Guangdong Fenghua),0603B472K500NT
+B5819W,"D2, D3",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D4,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,D5,SOT-323_SC-70,C78260,1,onsemi,BAT54SWT1G
+600R@100MHz,FB1,L_0603_1608Metric,C1002,1,Sunlord,GZ1608D601TF
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R4, R6",R_0603_1608Metric,C25803,3,UNI-ROYAL,0603WAF1003T5E
+10k,"R2, R11, R13, R14",R_0603_1608Metric,C25804,4,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R15",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+51k,R5,R_0603_1608Metric,C23196,1,UNI-ROYAL,0603WAF5102T5E
+1k,"R7, R8, R9",R_0603_1608Metric,C21190,3,UNI-ROYAL,0603WAF1001T5E
+27k,"R10, R12",R_0603_1608Metric,C22967,2,UNI-ROYAL,0603WAF2702T5E
+1k,"R16, R17",R_1206_3216Metric,C2074262,2,ROHM,ESR18EZPF1001
+2.2k,R18,R_0603_1608Metric,C4190,1,UNI-ROYAL,0603WAF2201T5E
+HT7533-1,U1,SOT-89-3,C14289,1,Holtek,HT7533-1
+MCP6001,U2,SOT-23-5,C29429,1,Microchip,MCP6001T-E/OT
+STM32G071C8T6,U3,LQFP-48_7x7mm_P0.5mm,C529341,1,STMicroelectronics,STM32G071C8T6
+TL074,U4,SOIC-14_3.9x8.7mm_P1.27mm,C12594,1,Texas Instruments,TL074CDR
+LM4040B30,U5,SOT-23,C460604,1,Diodes Incorporated,LM4040B30FTA
+
+=== BOM: modules/12bit/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C17",C_0805_2012Metric,C15850,4,Samsung,CL21A106KAYNNNE
+1u,"C3, C10",C_0805_2012Metric,C28323,2,Samsung,CL21B105KBFNNNE
+1n,C5,C_0603_1608Metric,C1588,1,Samsung,CL10B102KB8NNNC
+100n,"C6, C11, C12, C14, C18, C19",C_0603_1608Metric,C14663,6,YAGEO,CC0603KRX7R9BB104
+10n,"C7, C8, C9",C_0603_1608Metric,C57112,3,FH (Guangdong Fenghua),0603B103K500NT
+4.7u,C13,C_0603_1608Metric,C19666,1,Samsung,CL10A475KO8NNNC
+4.7n,"C15, C16",C_0603_1608Metric,C53987,2,FH (Guangdong Fenghua),0603B472K500NT
+B5819W,"D2, D3",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D4,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,D5,SOT-323_SC-70,C78260,1,onsemi,BAT54SWT1G
+600R@100MHz,FB1,L_0603_1608Metric,C1002,1,Sunlord,GZ1608D601TF
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R4, R6",R_0603_1608Metric,C25803,3,UNI-ROYAL,0603WAF1003T5E
+10k,"R2, R11, R13, R14",R_0603_1608Metric,C25804,4,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R15",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+51k,R5,R_0603_1608Metric,C23196,1,UNI-ROYAL,0603WAF5102T5E
+1k,"R7, R8, R9",R_0603_1608Metric,C21190,3,UNI-ROYAL,0603WAF1001T5E
+27k,"R10, R12",R_0603_1608Metric,C22967,2,UNI-ROYAL,0603WAF2702T5E
+1k,"R16, R17",R_1206_3216Metric,C2074262,2,ROHM,ESR18EZPF1001
+2.2k,R18,R_0603_1608Metric,C4190,1,UNI-ROYAL,0603WAF2201T5E
+HT7533-1,U1,SOT-89-3,C14289,1,Holtek,HT7533-1
+MCP6001,U2,SOT-23-5,C29429,1,Microchip,MCP6001T-E/OT
+STM32G071C8T6,U3,LQFP-48_7x7mm_P0.5mm,C529341,1,STMicroelectronics,STM32G071C8T6
+TL074,U4,SOIC-14_3.9x8.7mm_P1.27mm,C12594,1,Texas Instruments,TL074CDR
+LM4040B30,U5,SOT-23,C460604,1,Diodes Incorporated,LM4040B30FTA
+
+=== BOM: modules/12bit/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

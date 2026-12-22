@@ -1,0 +1,95 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/vca-mix
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/vca-mix/README.md ===
+15:**Status: S6 schematic + P6 8HP placement + R3 manual routing, fab-reviewed and exported
+18:- Schematic drawn with wired nets (native ERC 0).
+20:- Carrier 39.3 x 110 mm, 4 layers (In1 GND, In2 +12V), all SMD on the back. Per channel:
+24:- Routed by hand, divide and conquer: 0 unconnected, parity 0, no vias in SMD pads,
+25:  SMD >= 2 mm from pot / jack pads, 1 mm edge keep-out. Native DRC: 0 active findings; the
+30:  BOM rows), 8HP panel Gerbers. Jacks, pots, vactrols and the power header are
+35:- All SMD parts are JLCPCB-sourced: Basic except the four 1 W 2512 resistors, the
+41:| `hardware/vca-mix.kicad_sch` | Flat root schematic (S6); PDF in `docs/vca-mix-schematic.pdf` |
+43:| `hardware/VCA_MIX.kicad_sym`, `sym-lib-table` | Pinned stock symbols (`docs/schematic-symbols.json`) |
+52:| `jlcpcb/` | JLCPCB upload set (S6 / P6 / R3): Gerber ZIPs, BOM / CPL, manifest, README |
+53:| `tools/` | Footprint import, schematic and layout generators (`build_layout.py` writes the unrouted base and the panel), fit check, `d10_exclusions.py` (the 15 approved vactrol / VOL-pot DRC exclusions), `kicad-project.json` |
+72:the SMD placement and the copper: `build_layout.py` refuses to overwrite it. Run the full
+77:python3 -B tools/build_schematic.py            # schematic + pinned symbols
+85:A rebuild is reproducible except for UUIDs that KiCad assigns itself (schematic
+--- brand/creator signals ---
+--- README head ---
+# vca-mix — 3 x vactrol VCA + 3-channel mixer (8HP)
+
+Each channel is a Bread Modular V2CA vactrol VCA with IN, CV and OUT jacks, a RANGE
+knob and a VOL knob. The CV (0..5 V) is scaled to 3.3 V and drives the vactrol through
+the modules/acid CV pipeline (Bread Modular LOW/SVF vactrol driver on +3V3), so the
+response follows the CV from 0 V with no dead zone. **RANGE** is the V2CA CURVE pot: at 0
+the LED sense resistor is 330 R (the punchy, fully open response); turning it up adds up
+to 8.33k (50k pot ∥ 10k), so the same CV gives less LED current and the VCA opens less.
+A volume pot after each VCA sets the channel level: OUT follows it, and the three
+channels sum into a MIX output (the Bread Modular imix mixer). With no CV plugged in and
+RANGE at 0 the VCA is fully open, so VCA-MIX also works as a plain 3-channel mixer. Power
+is Eurorack ±12 V (7 x TL072 for the audio, 3 x MCP6002 on a local +3V3 for the CV).
+Inputs and CVs are buffered; OUT and MIX drive through 1 W 1k resistors.
+
+**Status: S6 schematic + P6 8HP placement + R3 manual routing, fab-reviewed and exported
+for JLCPCB (2026-11-14, `jlcpcb/`). Not supplier-accepted (no JLCPCB preview / DFM yet), not
+built.**
+- Schematic drawn with wired nets (native ERC 0).
+- 8HP panels (FR4 + printed) generated: six pot holes, four rail holes.
+- Carrier 39.3 x 110 mm, 4 layers (In1 GND, In2 +12V), all SMD on the back. Per channel:
+  IN and CV jacks, OUT under CV, RANGE under IN, VOL alone in the right column (no cable
+  over the knob you turn most); MIX jack under the last RANGE knob; vactrols on B under
+  their VOL pot.
+- Routed by hand, divide and conquer: 0 unconnected, parity 0, no vias in SMD pads,
+  SMD >= 2 mm from pot / jack pads, 1 mm edge keep-out. Native DRC: 0 active findings; the
+
+=== LICENSE: modules/vca-mix/hardware/VCA_MIX.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/vca-mix/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+20p,"C101, C201, C301, C401, C402",C_0603_1608Metric,C1648,5,Samsung,CL10C200JB8NNNC
+100n,"C103, C104, C105, C107, C108, C203, C204, C205, C207, C208, C303, C304, C305, C307, C308, C403, C404",C_0603_1608Metric,C14663,17,YAGEO,CC0603KRX7R9BB104
+10u,"C501, C502, C504",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,C503,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+BAT54SW,"D101, D201, D301",SOT-323_SC-70,C78260,3,onsemi,BAT54SWT1G
+B5819W,"D501, D502",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+100k,"R101, R102, R106, R111, R201, R202, R206, R211, R301, R302, R306, R311, R401, R402, R403",R_0603_1608Metric,C25803,15,UNI-ROYAL,0603WAF1003T5E
+10k,"R103, R104, R114, R203, R204, R214, R303, R304, R314",R_0603_1608Metric,C25804,9,UNI-ROYAL,0603WAF1002T5E
+1k,"R105, R205, R305, R404",R_2512_6332Metric,C54315,4,UNI-ROYAL,25121WF1001T4E
+200k,"R107, R207, R307",R_0603_1608Metric,C25811,3,UNI-ROYAL,0603WAF2003T5E
+51k,"R108, R208, R308",R_0603_1608Metric,C23196,3,UNI-ROYAL,0603WAF5102T5E
+330,"R109, R209, R309",R_0603_1608Metric,C23138,3,UNI-ROYAL,0603WAF3300T5E
+100,"R110, R210, R310",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+1M,"R112, R113, R212, R213, R312, R313",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+TL072CDT,"U101, U103, U201, U203, U301, U303, U401",SOIC-8_3.9x4.9mm_P1.27mm,C6961,7,STMicroelectronics,TL072CDT
+MCP6002,"U102, U202, U302",SOIC-8_3.9x4.9mm_P1.27mm,C7377,3,Microchip,MCP6002T-I/SN
+HT7533-1,U501,SOT-89-3,C14289,1,Holtek,HT7533-1
+
+=== BOM: modules/vca-mix/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+20p,"C101, C201, C301, C401, C402",C_0603_1608Metric,C1648,5,Samsung,CL10C200JB8NNNC
+100n,"C103, C104, C105, C107, C108, C203, C204, C205, C207, C208, C303, C304, C305, C307, C308, C403, C404",C_0603_1608Metric,C14663,17,YAGEO,CC0603KRX7R9BB104
+10u,"C501, C502, C504",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,C503,C_0805_2012Metric,C28323,1,Samsung,CL21B105KBFNNNE
+BAT54SW,"D101, D201, D301",SOT-323_SC-70,C78260,3,onsemi,BAT54SWT1G
+B5819W,"D501, D502",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+100k,"R101, R102, R106, R111, R201, R202, R206, R211, R301, R302, R306, R311, R401, R402, R403",R_0603_1608Metric,C25803,15,UNI-ROYAL,0603WAF1003T5E
+10k,"R103, R104, R114, R203, R204, R214, R303, R304, R314",R_0603_1608Metric,C25804,9,UNI-ROYAL,0603WAF1002T5E
+1k,"R105, R205, R305, R404",R_2512_6332Metric,C54315,4,UNI-ROYAL,25121WF1001T4E
+200k,"R107, R207, R307",R_0603_1608Metric,C25811,3,UNI-ROYAL,0603WAF2003T5E
+51k,"R108, R208, R308",R_0603_1608Metric,C23196,3,UNI-ROYAL,0603WAF5102T5E
+330,"R109, R209, R309",R_0603_1608Metric,C23138,3,UNI-ROYAL,0603WAF3300T5E
+100,"R110, R210, R310",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+1M,"R112, R113, R212, R213, R312, R313",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+TL072CDT,"U101, U103, U201, U203, U301, U303, U401",SOIC-8_3.9x4.9mm_P1.27mm,C6961,7,STMicroelectronics,TL072CDT
+MCP6002,"U102, U202, U302",SOIC-8_3.9x4.9mm_P1.27mm,C7377,3,Microchip,MCP6002T-I/SN
+HT7533-1,U501,SOT-89-3,C14289,1,Holtek,HT7533-1
+
+=== BOM: modules/vca-mix/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

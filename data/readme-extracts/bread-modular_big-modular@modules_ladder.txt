@@ -1,0 +1,109 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/ladder
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/ladder/README.md ===
+33:**Status: S5 schematic (ERC 0, netlist asserted) + P4 placement + R1 manual routing: 6HP,
+34:4 layers (In1 GND, In2 +12V_F), 95 SMD parts and the 3 solder jumpers on the back (ERC 0 /
+42:python3 -B tools/build_schematic.py   # schematic (placement by hand, wires by its router)
+48:Schematic PDF: [`docs/ladder-schematic.pdf`](docs/ladder-schematic.pdf). Design notes:
+--- brand/creator signals ---
+--- README head ---
+# LADDER: pure-analog 6HP transistor ladder filter
+
+A classic Moog 4-pole transistor ladder low-pass, analog from jack to jack: no MIDI, no MCU, no
+firmware. OTA (LM13700) resonance with the modules/16bit `PolyFilter` makeup (the dry level
+holds as resonance goes up), an attenuated CV input for the cutoff and two dim LEDs that show
+it.
+
+| Control / jack | Function |
+|---|---|
+| **IN** | Audio in, 10 Vpp |
+| **RES CV** | Adds to RES, +5 V = the knob's full range, negative subtracts; no attenuator; audio rate works |
+| **CV** | Cutoff modulation, DC coupled: positive opens the filter, negative closes it |
+| **DEPTH** | Attenuates the CV: 0 .. +8.3 octaves for a 5 V CV |
+| CV LEDs `-` / `+` | Show the CV after DEPTH, one per polarity, dim and linear from 0 V |
+| **CUTOFF** | ~55 Hz .. ~17 kHz, exponential, CW = open (main knob) |
+| **RES** | 0 .. self-oscillation from about 60 % of the travel; dry level kept (main knob) |
+| **OUT** | Filter output, 10 Vpp for 10 Vpp in |
+
+LED brightness: three solder jumpers on the back beside the CUTOFF pot (silk `LED`, `1` `2` `3`
+= JP1..JP3), open as shipped (dimmest).
+
+| JP1 | JP2 | JP3 | LED current at +/-5 V CV, DEPTH full |
+|---|---|---|---|
+| open | open | open | 0.06 mA |
+| closed | open | open | 0.12 mA |
+
+=== LICENSE: modules/ladder/hardware/LADDER.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/ladder/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C14, C15, C16, C17, C18, C20, C22",C_0805_2012Metric,C15850,10,Samsung,CL21A106KAYNNNE
+1u,"C3, C23",C_0805_2012Metric,C28323,2,Samsung,CL21B105KBFNNNE
+100n,"C5, C6, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33",C_0603_1608Metric,C14663,12,YAGEO,CC0603KRX7R9BB104
+100p,"C7, C8, C9, C21",C_0603_1608Metric,C14858,4,Samsung,CL10C101JB8NNNC
+47n,"C10, C11, C12, C13",C_1206_3216Metric,C20617849,4,Holy Stone (IHHEC),C1206N473J101T
+20p,C19,C_0603_1608Metric,C1648,1,Samsung,CL10C200JB8NNNC
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,"D6, D7, D8",D_SOD-123,C81598,3,ST(Semtech),1N4148W
+DMMT3904W,"Q3, Q4, Q5, Q6, Q7, Q8",SOT-363_SC-70-6,C155305,6,Diodes Incorporated,DMMT3904W-7-F
+MMBT5401,Q9,SOT-23,C8326,1,CJ (Jiangsu Changjing),MMBT5401
+47k,"R6, R14, R49",R_0603_1608Metric,C25819,3,UNI-ROYAL,0603WAF4702T5E
+22k,R7,R_0603_1608Metric,C31850,1,UNI-ROYAL,0603WAF2202T5E
+10k,"R8, R32, R34, R39",R_0603_1608Metric,C25804,4,UNI-ROYAL,0603WAF1002T5E
+39k,R9,R_0603_1608Metric,C23153,1,UNI-ROYAL,0603WAF3902T5E
+100k,"R12, R30, R31, R33, R35, R40, R41, R44, R45, R48",R_0603_1608Metric,C25803,10,UNI-ROYAL,0603WAF1003T5E
+82k,R13,R_0603_1608Metric,C23254,1,UNI-ROYAL,0603WAF8202T5E
+200k,"R15, R28, R29",R_0603_1608Metric,C25811,3,UNI-ROYAL,0603WAF2003T5E
+3.9k,R16,R_0603_1608Metric,C23018,1,UNI-ROYAL,0603WAF3901T5E
+100,R17,R_0603_1608Metric,C22775,1,UNI-ROYAL,0603WAF1000T5E
+9.1k,"R18, R50",R_0603_1608Metric,C23260,2,UNI-ROYAL,0603WAF9101T5E
+4.7k,"R19, R20, R38",R_0603_1608Metric,C23162,3,UNI-ROYAL,0603WAF4701T5E
+1.5k,"R21, R22, R23, R24, R25",R_0603_1608Metric,C22843,5,UNI-ROYAL,0603WAF1501T5E
+1k,"R26, R27, R42, R43",R_0603_1608Metric,C21190,4,UNI-ROYAL,0603WAF1001T5E
+3.3k,R36,R_0603_1608Metric,C22978,1,UNI-ROYAL,0603WAF3301T5E
+68k,R37,R_0603_1608Metric,C23231,1,UNI-ROYAL,0603WAF6802T5E
+5.1k,R46,R_0603_1608Metric,C23186,1,UNI-ROYAL,0603WAF5101T5E
+1k,R47,R_1206_3216Metric,C2074262,1,ROHM,ESR18EZPF1001
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+TL072,"U4, U5, U6, U7, U9",SOIC-8_3.9x4.9mm_P1.27mm,C6961,5,STMicroelectronics,TL072CDT
+
+=== BOM: modules/ladder/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4, C14, C15, C16, C17, C18, C20, C22",C_0805_2012Metric,C15850,10,Samsung,CL21A106KAYNNNE
+1u,"C3, C23",C_0805_2012Metric,C28323,2,Samsung,CL21B105KBFNNNE
+100n,"C5, C6, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33",C_0603_1608Metric,C14663,12,YAGEO,CC0603KRX7R9BB104
+100p,"C7, C8, C9, C21",C_0603_1608Metric,C14858,4,Samsung,CL10C101JB8NNNC
+47n,"C10, C11, C12, C13",C_1206_3216Metric,C20617849,4,Holy Stone (IHHEC),C1206N473J101T
+20p,C19,C_0603_1608Metric,C1648,1,Samsung,CL10C200JB8NNNC
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,"D6, D7, D8",D_SOD-123,C81598,3,ST(Semtech),1N4148W
+DMMT3904W,"Q3, Q4, Q5, Q6, Q7, Q8",SOT-363_SC-70-6,C155305,6,Diodes Incorporated,DMMT3904W-7-F
+MMBT5401,Q9,SOT-23,C8326,1,CJ (Jiangsu Changjing),MMBT5401
+47k,"R6, R14, R49",R_0603_1608Metric,C25819,3,UNI-ROYAL,0603WAF4702T5E
+22k,R7,R_0603_1608Metric,C31850,1,UNI-ROYAL,0603WAF2202T5E
+10k,"R8, R32, R34, R39",R_0603_1608Metric,C25804,4,UNI-ROYAL,0603WAF1002T5E
+39k,R9,R_0603_1608Metric,C23153,1,UNI-ROYAL,0603WAF3902T5E
+100k,"R12, R30, R31, R33, R35, R40, R41, R44, R45, R48",R_0603_1608Metric,C25803,10,UNI-ROYAL,0603WAF1003T5E
+82k,R13,R_0603_1608Metric,C23254,1,UNI-ROYAL,0603WAF8202T5E
+200k,"R15, R28, R29",R_0603_1608Metric,C25811,3,UNI-ROYAL,0603WAF2003T5E
+3.9k,R16,R_0603_1608Metric,C23018,1,UNI-ROYAL,0603WAF3901T5E
+100,R17,R_0603_1608Metric,C22775,1,UNI-ROYAL,0603WAF1000T5E
+9.1k,"R18, R50",R_0603_1608Metric,C23260,2,UNI-ROYAL,0603WAF9101T5E
+4.7k,"R19, R20, R38",R_0603_1608Metric,C23162,3,UNI-ROYAL,0603WAF4701T5E
+1.5k,"R21, R22, R23, R24, R25",R_0603_1608Metric,C22843,5,UNI-ROYAL,0603WAF1501T5E
+1k,"R26, R27, R42, R43",R_0603_1608Metric,C21190,4,UNI-ROYAL,0603WAF1001T5E
+3.3k,R36,R_0603_1608Metric,C22978,1,UNI-ROYAL,0603WAF3301T5E
+68k,R37,R_0603_1608Metric,C23231,1,UNI-ROYAL,0603WAF6802T5E
+5.1k,R46,R_0603_1608Metric,C23186,1,UNI-ROYAL,0603WAF5101T5E
+1k,R47,R_1206_3216Metric,C2074262,1,ROHM,ESR18EZPF1001
+HT7550-1,U1,SOT-89-3,C16106,1,Holtek,HT7550-1
+TL072,"U4, U5, U6, U7, U9",SOIC-8_3.9x4.9mm_P1.27mm,C6961,5,STMicroelectronics,TL072CDT
+
+=== BOM: modules/ladder/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

@@ -1,0 +1,26 @@
+board	qty	references	value	footprint
+EuroClack_Formant_LFO_main_board	15	C1, C2, C3, C4, C5, C6, C7, C8, C9, C12, C13, C14, C101, C201, C302	1μF	Clacktronics:C_0805_2012Metric
+EuroClack_Formant_LFO_main_board	2	C10, C11	C_Polarized	Capacitor_SMD:CP_Elec_4x3
+EuroClack_Formant_LFO_main_board	2	D1, D2	D_Schottky	Diode_SMD:D_SMA
+EuroClack_Formant_LFO_main_board	3	D101, D202, D303	1N4148	Diode_SMD:D_SOD-123
+EuroClack_Formant_LFO_main_board	3	D102, D201, D304	LED	LED_THT:LED_D5.0mm
+EuroClack_Formant_LFO_main_board	3	IC101, IC201, IC303	LM741	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+EuroClack_Formant_LFO_main_board	3	IC102, IC202, IC304	LM324	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+EuroClack_Formant_LFO_main_board	1	J10	Conn_02x05_Counter_Clockwise	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+EuroClack_Formant_LFO_main_board	3	J101, J201, J302	RISING_RAMP	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+EuroClack_Formant_LFO_main_board	2	J102, J202	SQUARE	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+EuroClack_Formant_LFO_main_board	3	J103, J203, J303	TRIANGLE	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+EuroClack_Formant_LFO_main_board	1	J301	FALLING_RAMP	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+EuroClack_Formant_LFO_main_board	3	P101, P201, P308	100K	Clacktronics:POT_TH_Alps_RK09K_Single_Vertical
+EuroClack_Formant_LFO_main_board	9	P102, P103, P104, P202, P203, P204, P305, P306, P307	10kΩ	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical
+EuroClack_Formant_LFO_main_board	6	R101, R102, R201, R202, R319, R320	68kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	15	R103, R104, R106, R108, R109, R203, R204, R206, R208, R209, R321, R322, R324, R330, R331	100kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	3	R105, R205, R323	47kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	9	R107, R112, R113, R207, R212, R213, R328, R329, R334	1kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	3	R110, R210, R332	3k9Ω	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	6	R111, R115, R211, R215, R333, R335	470Ω	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	3	R114, R214, R318	22kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	3	R116, R216, R317	47Ω	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	2	R325, R327	10kΩ	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	1	R326	4k7Ω	Clacktronics:R_0603_1608Metric
+EuroClack_Formant_LFO_main_board	3	T101, T201, T302	BC847	Package_TO_SOT_SMD:SOT-23

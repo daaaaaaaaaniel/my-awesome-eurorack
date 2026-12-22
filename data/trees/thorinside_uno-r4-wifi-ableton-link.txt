@@ -1,0 +1,11 @@
+.gitignore
+CLAUDE.md
+LICENSE
+Makefile
+README.md
+hardware/link_clock_shield.scad
+hardware/link_clock_shield.stl
+link_clock/arduino_secrets.h.example
+link_clock/link_clock.ino
+test/Makefile
+test/test_link_clock.cpp

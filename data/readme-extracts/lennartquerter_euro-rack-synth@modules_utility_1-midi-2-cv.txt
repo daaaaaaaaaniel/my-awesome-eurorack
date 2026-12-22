@@ -1,0 +1,77 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/utility/1-midi-2-cv
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/utility/1-midi-2-cv/README.md ===
+21:Panel: Available as Gerber file
+23:HP: 10
+50:- I2C pull-up resistors are missing on the schematic. This is solved by setting the internal pull-up resistors in the
+--- brand/creator signals ---
+--- README head ---
+# Midas
+
+*!! Please read the Issues at the end of the file before starting the build !!*
+
+This module is one of my first designs that include a MCU. I first designed the software around a STM32 Blackpill board,
+which I hooked up to some proto-type boards. The software was written in C and used the STM32 HAL library. I used the
+MCP4728 DAC to output the CV signals. Each DAC has 4 output channels and is driven by an I2C bus. The DAC 12-bit ranging
+from 0 to 2V. I use an OpAmp to amplify the signal to 0-8V.
+
+The module has 4 gate outputs, 4 CV outputs, 4 Velocity outputs, and 4 Mod outputs. It contains a switch for the
+following 3 modes:
+
+- Monophonic (4 midi channels, independently working)
+- Polyphonic (1 midi channel, 4 voices)
+- Sequence (each note triggers the next channel)
+
+## Information
+
+Current Version: 2
+Status: Completed
+Panel: Available as Gerber file
+Layers: 4
+HP: 10
+PCB Size: 60mm x 110mm
+
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/utility/1-midi-2-cv/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
