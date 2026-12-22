@@ -35,9 +35,10 @@ def is_place(path):
     b = path.rsplit("/", 1)[-1]
     return bool(EXT.search(b) and PLACE.search(b) and not BOMF.search(b) and not BOMDIR.search(path))
 
-def pair(pfile, boards):
+def pair(pfile, boards, refs=()):
     """the board a placement file was exported from: same folder, or one folder apart, or the board's
-    name inside the file name; None when nothing pairs (then staleness is not judged)"""
+    name inside the file name; None when nothing pairs (then staleness is not judged). Equal matches: the board that holds most
+    of the file's references, then the nearest folder (p845: front_pcb/ lies inside the main board's folder, 2026-12-21)"""
     pd = pfile.rsplit("/", 1)[0] if "/" in pfile else ""
     # drop the side suffix first: fjol-top-pos.csv is board "fjol" (top side), not board "fjol-top"
     pb = re.sub(r"[-_ ](all|top|bottom|both|front|back)[-_ ]?(pos|positions?|cpl|pnp)\b.*$|\.[a-z]+$", "", pfile.rsplit("/", 1)[-1].lower())
@@ -48,7 +49,8 @@ def pair(pfile, boards):
         near = bd == pd or (pd.startswith(bd + "/") and pd.count("/") - bd.count("/") <= 2) or (bd.startswith(pd + "/") and bd.count("/") - pd.count("/") <= 1)
         named = len(stem) >= 3 and stem in pb
         score = (2 if named else 0) + (1 if near else 0)
-        if score and (best is None or score > best[0]): best = (score, b)
+        key = (score, len(set(refs) & set(boards[b])) / max(1, len(refs)), len(bd))
+        if score and (best is None or key > best[0]): best = (key, b)
     return best[1] if best else None
 
 def table(path, data):

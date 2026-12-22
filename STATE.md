@@ -1179,7 +1179,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. A missing openpyxl /
     xlrd / soffice stops the script before it writes; a damaged file is named and its row keeps its previous result. Tested without openpyxl,
     without xlrd, without soffice and with a corrupt .xlsx: no output file changed.
-  - *`cpl_audit.py --rows p1,p2`* audits chosen rows and merges them by id, counting rows per repo from the full table. Never use a cut-down
+  - *`cpl_audit.py --ids=p1,p2`* audits chosen rows and merges them by id, counting rows per repo from the full table. Never use a cut-down
     modules.tsv: it gave p536 and p1218 their neighbours' placement files. Also fixed: parts are looked up on the placement file's own board
     (R1 can be SMD on one board, THT on another); before, the first board to download answered and p537, p656, p665 varied per run.
   - *Known gap, parts table*: p1156, p1158, p1165, p1175, p1176, p1182, p1183, p1190, p1199 have no lines - their files lie outside the row's folder scope.

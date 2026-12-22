@@ -357,7 +357,7 @@ def run_row(r, flat, sha):
                 if dt: got.append(("easyeda-" + dt, f"{z}!{name}", f"{z}!{name}" if dt == "pcb" else "", False, parts))
     out += got
     htmls = latest([f for f in files if re.search(r"\.html?$", f, re.I)][:12])
-    boms = latest([f for f in files if (BOMF.search(f) or f in xb) and not re.search(r"\.html?$", f, re.I)])
+    boms = latest([f for f in files if (BOMF.search(f) or f in xb) and not re.search(r"(^|/)~\$", f) and not re.search(r"\.html?$", f, re.I)])
     for p, sup in htmls.items():
         t = fetch_text(repo, sha, p)
         if t is None: continue
