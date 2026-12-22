@@ -327,9 +327,7 @@ name is known; the `DIP` test had matched inside the word. (2) A footprint's **l
 for words that name a panel-part library: a project library called `usb`, `midi` or `USBPOWER45` had made every resistor in it panel
 hardware. (3) A device with 3+ soldered pads is the device whatever its name says about its holes or outline. (4) Plug-in sound cards and
 XIAO boards are dev boards. Known gap: **a printed footprint ruler is counted as parts** (p1262 Euro Mate: one each of 0402 ... TQFP32 with no
-schematic symbol made a through-hole board read `both`; read by hand). Spreadsheets have **one reader,
-`data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'): a missing openpyxl / xlrd / soffice stops the script before it
-writes, a damaged file is named and its row keeps its previous result - never read as empty. Run in Docker, or with the .venv on PATH.
+schematic symbol made a through-hole board read `both`; read by hand).
 
 **Detector v27** (user, 2026-10-24; tested on 26 modules across all six sources, STATE.md "Shared-classifier test"):
 **one part classifier for every footprint source**, `data/part_class.py`. Before v27 the KiCad, EasyEDA, Eagle and iBOM
@@ -548,6 +546,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   has ended in 'nothing changed' (stamp: `data/recheck-done.tsv`, written by the script, never by hand). Bypass, for when it
   holds up work: `python3 data/generate.py --skip-recheck` - one run only, and it prints a reminder each time. If a top-up ends with
   the recheck still skipped, say so in the report to d.
+- **Read spreadsheets only through `data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'). A file that cannot be read
+  must stop the script or be named, never count as empty. How it works is in that file.
 - **Cap every command's output.** Anything that can be long ends in `| head -N`; comparisons
   across repos print a count plus a few examples, never the full listing. (Two uncapped
   outputs cost ~13k tokens in the pilot for nothing.)

@@ -1172,7 +1172,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     with the detector. p1153, p1159, p1160, p1188 stay blank.
   - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
   - *SMT-assembly audit re-run* (in Docker): every KiCad row graded, 373 -> 500 graded rows. KiCad's own backup copies no longer hide a board (p536, p851,
-    p1218). Gap: p1172's placement file reads as empty because its references carry no numbers (C_DEC_F_N); its grade comes from the board.
+    p1218). Script gaps left: GitHub issue #2.
   - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. Tested without openpyxl,
     without xlrd, without soffice and with a corrupt .xlsx: no output file changed.
   - *`cpl_audit.py --ids=`* added after a run on a cut-down modules.tsv gave p536 and p1218 their neighbours' placement files. Also fixed: parts are
@@ -1182,8 +1182,6 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
   - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536
     parts-identified -> cpl-ready (its main board is now found: 95 SMD parts, 94 with a number; October had seen 1).
-  - *Known gap, parts table*: p1156, p1158, p1165, p1175, p1176, p1182, p1183, p1190, p1199 have no lines - their files lie outside the row's folder scope.
-  - *Open, small*: rows p1200-p1234 do not record the gerber zips in the repo's pcb_finals/ folder (outside the module folders); p1261-p1263 do.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
