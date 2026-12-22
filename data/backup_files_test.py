@@ -20,8 +20,7 @@ for p, want in {D + "jump.kicad_pcb": "design", D + "strip.diy": "design", D + "
                 D + "jump-backups/jump-2024.zip": None, D + "_autosave-jump.kicad_pcb": None, D + "old/jump.kicad_pcb": None, D + "LICENSE": "credits", D + "CLAUDE.md": None, D + ".claude/x.csv": None,
                 "Mods/Jump/panel/panel.kicad_pcb": None, "Mods/Jump/back/back.kicad_pcb": "neighbours", "Mods/Other/other.brd": None, "gerbers/jump.zip": "archive", "OLD/Kept/kept.kicad_pcb": "design", "OLD/gone/x.kicad_pcb": None}.items():
     ok.append((f"rule: {p} -> {want or 'left out'}", rule(p) == want))
-ok += [("evidence is taken whatever its type or folder", rule(D + "old/notes.html", True) == "evidence"), ("... but never a file for AI agents", rule(D + "AGENTS.md", True) is None),
-       ("... nor a module d set aside", rule("OLD/GateOmatix/a.sch", True, ("OLD/GateOmatix",), "Pl0p/Modular_Synth") is None)]
+ok += [("evidence is taken whatever its type or folder", rule(D + "old/notes.html", True) == "evidence"), ("... but never a file for AI agents", rule(D + "AGENTS.md", True) is None)]
 ok.append(("a repo with one table module: the folder beside it is taken", rule("back/back.kicad_pcb", dirs=("main",)) == "neighbours"))
 take, leave = {}, {("o/r", "m/backup/a.kicad_sch"): ("automatic copies and hidden files", 1, "h", "100644")}
 B.Repo("o/r", {"m/backup/a.kicad_sch": (1, "h", "100644")}, {"m"}, set()).only_copies(take, leave, "o/r"); ok.append(("a module's only schematic is kept though it is in a backup folder", list(take) == [("o/r", "m/backup/a.kicad_sch")]))

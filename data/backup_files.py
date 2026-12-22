@@ -11,7 +11,7 @@
 
 THE RULE. Every file of every table repo, at its pinned commit, is judged one by one, so a repo that is already in the backup
 is judged again when a new module of it joins the table (the 2026-12 top-up did not do that). First match decides:
-  never     addressed to AI agents (by path, unopened); a module d has set aside (WAITS)
+  never     addressed to AI agents (by path, unopened)
   evidence  files the table's answers were read from or link to, whatever their type or folder (see evidence())
   credits   licence and README files
   never     firmware, automatic copies, folders of old versions - counted from the module's folder down, so that a module
@@ -34,7 +34,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import repofile as RF, scope
 csv.field_size_limit(10**9); HERE = RF.HERE
 
-WAITS = {("Pl0p/Modular_Synth", "OLD/GateOmatix")}   # p887, set aside by d 2026-12-22 (needs-ruling.tsv)
 SKIP = re.compile(r"(^|/)(\.git|node_modules|__pycache__|[^/]*[-_]?backups?([-_][^/]*)?|firmware|software|releases|build|\.pio|vendor|examples|tests?|"
                   r"old|older|obsolete|deprecated|archive|Demonstrations\+HelloWorlds)(/|$)|(^|/)\.[^/]|(^|/)_autosave-|(^|/)~|~$|[-.](bak|bck)\d*$", re.I)
 FIRM = re.compile(r"(^|/)(firmware|software|releases|build|vendor|node_modules|__pycache__|Demonstrations\+HelloWorlds)/", re.I)
@@ -159,7 +158,7 @@ class Repo:
         s.tree = tree; s.dirs = sorted(dirs, key=len, reverse=True); s.others = others
         s.home = {d: scope._s(scope._dir((d + "/x.kicad_pcb").encode())) if d not in ("", ".") else "." for d in dirs}
         s.gerb = {posixpath.dirname(p) for p in tree if TYPE.get(posixpath.splitext(p)[1].lower()) == "gerbers"}
-        s.waits = [d for r, d in WAITS if r == repo]; s.old = None
+        s.old = None
     def place(s, p):
         """(where, the path from there down)"""
         for d in s.dirs:
@@ -185,7 +184,6 @@ class Repo:
     def judge(s, p, ev):
         """(True, group) or (False, reason)"""
         if RF.for_agents(p): return False, "addressed to AI agents"
-        if any(under(p, d) for d in s.waits): return False, "module set aside by d"
         if ev: return True, "evidence"
         b = p.rsplit("/", 1)[-1].lower(); where, rel = s.place(p); e = posixpath.splitext(b)[1]; k = TYPE.get(e)
         if b.startswith(("license", "licence", "copying", "copyright", "notice")) and e in ("", ".md", ".txt", ".pdf", ".rst", ".html"): return True, "credits"
@@ -228,7 +226,7 @@ class Repo:
         """a module whose only schematic, or only board, sits in a folder of copies or old versions keeps those"""
         for d in s.dirs:
             for kind in ((".sch", ".kicad_sch", ".dch"), (".kicad_pcb", ".brd", ".dip")):
-                L = [p for p in s.tree if p.lower().endswith(kind) and under(p, d) and not any(under(p, x) for x in s.waits)]
+                L = [p for p in s.tree if p.lower().endswith(kind) and under(p, d)]
                 if L and not any((repo, p) in take for p in L):
                     for p in L:
                         if leave[repo, p][0] in ("automatic copies and hidden files", "old versions, tests, examples"): take[repo, p] = ("design", *leave.pop((repo, p))[1:])
@@ -309,7 +307,7 @@ def survey():
             (take if ok else leave)[r, p] = (g, n, h, mode)
         R.only_copies(take, leave, r)
     for (r, p), by in references(have, trees, take).items():
-        if RF.for_agents(p) or any(r == x and under(p, d) for x, d in WAITS) or trees[r][p][2] not in ("100644", "100755"): continue
+        if RF.for_agents(p) or trees[r][p][2] not in ("100644", "100755"): continue
         leave.pop((r, p), None); take[r, p] = ("referenced", *trees[r][p])
     miss = {k: v for k, v in take.items() if k[1] not in have[k[0]]}
     webmiss = {u: i for u, i in W.items() if u not in web}
@@ -416,7 +414,7 @@ def brief():
     if not RF.BACK: return None
     rows = modules(); more, companions = companion_repos(rows); have, _ = backup()
     trees = {r: dict.fromkeys(map(scope._s, scope._tree(r) or ())) or None for r in {x["repo"] for x in rows} | set(more)}
-    n = sum(p not in have[r] and not any(r == x and under(p, d) for x, d in WAITS) and not RF.for_agents(p) for r, p in evidence(rows, trees, companions)[0])
+    n = sum(p not in have[r] and not RF.for_agents(p) for r, p in evidence(rows, trees, companions)[0])
     return f"note: {n} files the table's answers rest on are not in the private backup: python3 data/backup_files.py" if n else None
 
 def main(a):
