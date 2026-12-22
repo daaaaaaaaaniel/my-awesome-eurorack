@@ -1223,8 +1223,9 @@ p27 carries a note too, but its verdict is the detector's own.
 | rows | source | what would read it |
 |---|---|---|
 | p14-p23, p25 | .xls BOMs inside zips (Erica) | open BOMs in zips and .xls files (`sheets.py` now reads .xls) |
+| p119, p120, p122-p125 | Eagle boards inside zips (GMSN Pure) | open boards in zips, as v26 does for EasyEDA |
 | p28, p32-p35, p489-p498 | BOMs as PDF | a PDF table reader (pdftotext) for files named as BOM / parts list |
-| p29, p119, p120, p122-p125 | boards not in the repo's own file tree (git submodules / separate copies) | follow submodules at their pinned commit |
+| p29 | boards in git submodules | follow submodules at their pinned commit |
 | p904-p910 | boards in the shared ForgeSeries-Hardware repo | a hardware-repo column for rows whose board is elsewhere |
 | p328, p357 | KiCad schematic with footprints, no usable board | read the schematic's footprints when no board has parts |
 | p36 | BOM column 'Tech.' says SMT / THT | read a mounting column |
