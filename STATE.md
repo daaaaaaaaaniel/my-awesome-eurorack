@@ -265,7 +265,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (uncommitted). Waiting on it: needs-ruling rows 18 and 19 (the modified VCF-1s; row 7 YuSynth noise was ruled OUT 2026-10-23); the Skull &
   Circuits VCF-1 exclusion is not recorded in the exclusion files until this is settled (needs-ruling line for
   handwritten row 17 since it left the CSV, 2026-10-24).
-- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a clear photo). Rule: CLAUDE.md, `layout`.
+- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a photo). Rule: CLAUDE.md, `layout`.
   The work it leaves (EuroPi's stripboard row, 22 layout cells) is in GitHub issue #2.
 - 2026-10-24 **KiCad footprints that match no package pattern** - answered by detector v27 (CLAUDE.md, applied 2026-12-19); kept as the evidence. The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
