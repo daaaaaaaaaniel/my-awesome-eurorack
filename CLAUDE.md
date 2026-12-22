@@ -13,6 +13,8 @@ this file, open policy questions in `STATE.md`, questions about one module in `d
 **When you open an issue, write in it which branch and commit you found the problem on** (d, 2026-12-22), on its own line under the status:
 '**Checked against:** branch `NAME`, commit HASH, on DATE.' The code may have changed since then, so file names and other details in an
 issue can be out of date. When they are, work from the current code.
+**Never write `@claude` in an issue, a comment or a pull request unless d asks for it** (d, 2026-12-22: 'ok. we can review this rule later'). Since that day it starts
+Claude on GitHub (`.github/workflows/claude.yml`), which uses d's subscription and publishes its answer and its branch at once.
 
 ## The deliverable
 
