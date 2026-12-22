@@ -82,7 +82,9 @@ if bad:
 # Panel and photo columns (d 2026-09-26 16:52): filled for every new row by panel_photos.py
 if new and "panel" in cols:
     inp = "".join(f"{r['id']}\t{r['repo']}\t{r.get('module_dir') or '.'}\n" for r in new)
-    pp = subprocess.run(["python3", os.path.join(HERE, "panel_photos.py")], input=inp, capture_output=True, text=True, timeout=900).stdout
+    pp = subprocess.run(["python3", os.path.join(HERE, "panel_photos.py")], input=inp, capture_output=True, text=True, timeout=900)
+    if pp.returncode: sys.exit(f"commit_chunk.py: nothing written - {pp.stderr.strip()[-300:]}")
+    pp = pp.stdout
     got = {l.split("\t")[0]: l.rstrip("\n").split("\t") for l in pp.splitlines() if l.strip()}
     for r in new:
         o = got.get(r["id"])

@@ -35,10 +35,11 @@ import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfi
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); import repofile, scope as SCOPE
-try:
-    import photo_check as PC; CHECK = "--no-content-check" not in sys.argv
-except ImportError:          # no Pillow: name rules only, and photos_basis says so
-    CHECK = False
+CHECK = "--no-content-check" not in sys.argv
+if CHECK:
+    try: import photo_check as PC
+    except ImportError as e:   # a missing tool stops the run (d 2026-12-21); until 2026-12-22 the check was skipped without a word
+        sys.exit(f"panel_photos.py: {e.name} is not installed, so photos cannot be checked. Nothing written. Use docker/run.sh, or --no-content-check on purpose")
 CHECKS = []   # (row, file, keep|drop, measurements) -> data/photo-checks.tsv
 EXCL = set()
 if os.path.exists(os.path.join(HERE, "photo-excludes.tsv")):
