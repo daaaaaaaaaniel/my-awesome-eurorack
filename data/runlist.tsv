@@ -70,6 +70,7 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 1	gerb-ster/Vulcan-DCO	.	1	2	done
 1	Gianducaconte/algoradix-hardware	.	1	0	done
 1	GroundGrown/eurorack-modules	.	1	39	done
+1	hermflink/3320VCF	.	1	1	done
 1	ishkabbible/TAM_V3	.	1	1	done
 1	jacobbarssbailey/active-multiples	.	1	1	done
 1	jakplugg/Neutron-Sound-Dust-of-Time	.	1	0	done
@@ -1372,15 +1373,15 @@ tier	repo	module_dir	dirs_in_repo	boards	status
 4	FuturePresentLabs/mia-eurorack	warps/hardware_design	27	1	skip
 4	FuturePresentLabs/mia-eurorack	yarns/hardware_design	27	1	skip
 4	lennartquerter/euro-rack-synth	.	49	50	skip
-4	lennartquerter/euro-rack-synth	helpers/cable-tester	49	1	todo
-4	lennartquerter/euro-rack-synth	helpers/euro-mate	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/cable-tester	49	1	done
+4	lennartquerter/euro-rack-synth	helpers/euro-mate	49	1	done
 4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-smd	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32F411	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-stm32G474	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/kiCad-templates/synth-module-tht	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/noise-board	49	1	skip
-4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32F411	49	1	todo
-4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32G474	49	1	todo
+4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32F411	49	1	done
+4	lennartquerter/euro-rack-synth	helpers/proto-boards/stm32G474	49	1	done
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-10	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/MSSOP-8_SOT-23-6	49	1	skip
 4	lennartquerter/euro-rack-synth	helpers/smd-adaptors/WSON-10_DIP-10	49	1	skip

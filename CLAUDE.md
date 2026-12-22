@@ -513,6 +513,15 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
+- **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
+  GitHub whether the repos marked `RECHECK ALLOWED` in `triage.tsv` / `skips.tsv` changed since they were last looked at, and
+  lists only those. Look at each one listed, then record it: `python3 data/recheck.py --looked REPO [FOLDER] 'RESULT'`
+  (kept in `data/rechecks.tsv`). If a module now qualifies, take it through triage as usual and tell d; nothing is added by the
+  script. New files off GitHub (a Dropbox manual, a maker's site) are not seen: check those by hand.
+  **Enforced** (d, 2026-12-20): once new starred repos are in `inventory.tsv`, `generate.py` refuses to write until `recheck.py`
+  has ended in 'nothing changed' (stamp: `data/recheck-done.tsv`, written by the script, never by hand). Bypass, for when it
+  holds up work: `python3 data/generate.py --skip-recheck` - one run only, and it prints a reminder each time. If a top-up ends with
+  the recheck still skipped, say so in the report to d.
 - **Cap every command's output.** Anything that can be long ends in `| head -N`; comparisons
   across repos print a count plus a few examples, never the full listing. (Two uncapped
   outputs cost ~13k tokens in the pilot for nothing.)

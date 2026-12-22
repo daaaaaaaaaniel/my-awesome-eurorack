@@ -12,3 +12,4 @@ p1153	docs/lpg_bom\.csv$	the Dual Pingable LPG's own BOM; docs/mod2_bom.csv in t
 p1175	hardware/circuit/MiniDiv/MiniDiv\.kicad_pcb$	the current board; hardware/old_versions/ holds v0.2 under the same file name (2026-12-19)
 p1237	hardware/s4/32bit(-mcu)?\.kicad_pcb$	S4 = carrier + MCU board, the version the README describes; s3 and es1 are separate one-board designs (2026-12-19)
 p1252	hardware/v2/midi\.kicad_pcb$	current version; v1 has the same file name (README, 2026-12-19)
+p1161	BOM_BeatsAndBars\.xlsx$	JLCPCBBOMSMD.xlsx is a second copy of the same BOM; counting both doubled the tally (2026-12-21)

@@ -11,7 +11,7 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 |---|---|---|
 | 0 — conventions | done | `CLAUDE.md` |
 | 1 — harvest | done | `data/inventory.tsv` — 331 star-list repos (+ user-added ones, `page = user-added`), all resolve via `git ls-remote`, SHAs pinned. **Top-up 2026-10-08:** the list now holds 351; 16 new repos added as page 12, 2 kept off by d (`data/skips.tsv`), 3 poetaster repos already user-added. **Top-up 2026-10-22:** 360 starred; 7 more added (page 12), 1 rename logged. **Top-up 2026-12-19:** 400 starred; 57 more added (page 14), 4 account renames logged |
-| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, 3 of them REVIEW, waiting on d | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 399 IN / 44 OUT / 3 DEFERRED / 3 REVIEW of 449 repos (2026-12-19); 1,468 module dirs detected (upper bound) |
+| 2 — triage | **done** — all rulings in (2026-10-08 top-up: d ruled the 4 REVIEW rows IN; 2026-10-22: 7 more, d's rulings in); 2026-12-19: 57 more, d's rulings on the last 3 in 2026-12-20 | `data/triage.tsv` → `triage.md` (`python3 data/triage_md.py`) — 400 IN / 46 OUT / 3 DEFERRED of 449 repos (2026-12-20); 1,468 module dirs detected (upper bound) |
 | pilot | done, corrected once | 13 rows from a 31-repo seeded sample (`data/pilot-sample.tsv`) |
 | 3 — bulk enrich | **done** except d's rulings — 993 rows (2026-09-26 12:55); 131 questions wait in `data/needs-ruling.tsv` | `data/modules.tsv` |
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
@@ -251,7 +251,7 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
 an answer wait. Real blockers go in "Blocking decisions" above.
 
-**Module questions** live in `data/needs-ruling.tsv` (139 lines on 2026-12-19), one line per repo + folder - or, off
+**Module questions** live in `data/needs-ruling.tsv` (136 lines on 2026-12-20), one line per repo + folder - or, off
 GitHub, host + path split from the line's own URL. Keys are copied from a source, never composed. Groups: Rebel / TiNRS /
 allcolours (98 lines: prototype rule answers "row it"; X-vs-? marks await d's OK, review branch
 `claude/review-rebel-erd-tinrs` holds the drafted rows), elektrophon content/old (27 legacy designs incl. 6 Fuzz pedal
@@ -1112,6 +1112,52 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   Photos checked by eye (5 real ones added back, 13 plots and screens excluded); 10 BOMs generated from schematics, 5 of them
   with the schematic / board warning. Overlap with the commercial table on claude/diy-commercial to settle at the split: VCO Maximus
   (p1190, c370). The new repos are not in the media mirror.
+  Overlap with the commercial table, all found: p1190 VCO Maximus / c370 (fonitronik's different build of the same Thomas Henry
+  design); Befaco/muxlicer / c337 (OUT here, already there); Befaco/midithing V1 (REVIEW; only V2, c312, is there).
+  **Repos with no row (11 of 57), each with its reason in triage.tsv:** OUT - thorinside/uno-r4-wifi-ableton-link,
+  ghostintranslation/ds1, /nrnss, /proximity, kay-lpzw/LPZW_TRS_MIDI, batguitars/module_tester, Befaco/muxlicer,
+  hermflink/VCO1; REVIEW (question in needs-ruling.tsv) - kay-lpzw/TRAM8, Befaco/midithing, hermflink/3320VCF.
+  **Judgement calls d may want to overrule:** creator of the xdylanm repos is `idyllm` (company in the KiCad title blocks), of
+  euro-rack-synth `Lenimal` (README and board logo, not the owner name); p1153's licence stays blank (the repo's CC BY-SA and MIT each
+  name other folders); p1147's CC BY-SA comes from text in the design files; unfinished designs with a started schematic but no laid-out board
+  are rows (p1202, p1215, p1219); prototype `?` where a collection's root README and the module's own README disagree (p1200 Distorted
+  Daisy, Scribble, Sensei, Vixen) or where an earlier revision was built and the current one was not (Big Modular 12bit, usb-audio,
+  usb-audio-max, usb-power-45w); HP `?` where the measured panel and the README disagree (p1210 Ricochet measures 12HP, p1217 Midas 10HP, both
+  READMEs read as 4HP); p1173 MOD1 licence conflict (LICENSE CC0, README MIT).
+  **For the v27 re-run (these rows are all at v26):**
+  - *Corrected or read by hand* (note in comp_basis, so rerun_rows.py reports HELD; check v27 gives the same, then drop the note):
+    p1151, p1152, p1187 -> SMD (v26 `both`: `DIP-` matches the SMD opto footprints SMDIP-4 / SMDIP-6; make sure v27 fixes that regex);
+    p1187 also has two through-hole DC-DC modules, not ICs; p1155 -> SMD (Eagle: wire pads, trimmer, switches, USB jack counted as passives);
+    p1223, p1242 -> THT (boards of jacks / IDC headers only, which v26 drops).
+  - *Blank*: p1153 (BOM names no package for 44 parts), p1159 (same, 25 parts), p1160 (BOM.txt only links a Google sheet), p1173 (board gerbers not in
+    the repo), p1181 (schematic only), p1188 (gerbers with no usable paste layer), p1202 and p1215 (board file is the empty template -
+    the detector counts the template's parts, so a re-run must NOT fill these in), p1219 (board file empty).
+  - *Board in a subfolder the repo-root row does not scope* (passed as an explicit file; an unpinned re-run finds nothing, use `--pin-all`):
+    p1156, p1158, p1165, p1176, p1180, p1182, p1183, p1189, p1190, p1191, p1192, p1194-p1199. p1175 too, but `--pin-all` will report it KEPT:
+    two MiniDiv.kicad_pcb in the tree; the counted one is hardware/circuit/MiniDiv/MiniDiv.kicad_pcb, not old_versions/.
+  - *File filter inside the folder* (`--pin-all`): p1153, p1164, p1177, p1186, p1201, p1203-p1205, and all 25 Big Modular rows p1235-p1259 (their own board in
+    hardware/; panels/ left out). In comp_pins.tsv: p1147, p1151, p1152, p1193, p1237 (hardware/s4) and p1252 (hardware/v2) - the last two hold
+    two boards with the SAME file name, so without the pin `--pin-all` pools both versions. p1178 / p1179 are the THT / SMD builds of one repo in separate folders.
+  - *Doubtful or near the limit of 5 THT passives*: p1154 Hit It! (Eagle, exactly 5), p1155 (exactly 5 after correction), p1205 (6 -> both), p1204 (7), p1220 (8),
+    p1217 Midas (`both` rests on one THT IC), p1147 (panel parts are custom footprints, panel=0), p1148 (Eagle).
+  **Website preview: handed to a fresh session, not finished here.** Pushed branch claude/star-topup-3-preview = website + this branch at
+  bbfb0d896 + draft tags for 117 new type strings and the new licence strings (data/type-categories.tsv, data/license-map.tsv, made with
+  the two *_draft.py scripts, 13 entries by hand); without them the new rows land under 'not mapped'. Seen there: 1,156 pages build, five pages,
+  the index and the search were opened and looked right, all 276 GitHub links of the new rows resolve. Merging into website conflicts in .gitignore only (keep both
+  sides). Not done: data/cpl_audit.py was last run before October's rows, so pages of rows since then say 'not checked - no KiCad
+  board or placement file to read' even when there is a board; it now crashes on the web-sourced row p1146 (no tree file) and needs to skip
+  rows whose repo is not in the inventory, and a fresh run loses p235's line (repo gone). Prototypes are hidden by default on the site:
+  40 of the 113 new rows are marked X.
+- 2026-12-20 (d): **the 3 REVIEW repos of top-up 3 are settled.** hermflink/3320VCF IN -> p1260 (d: 'we can leave it in since it says it'll
+  work at +/-12V. that makes it eurorack-compatable'; so a README that says a +/-15 V circuit works at +/-12 V counts as eurorack-compatible).
+  kay-lpzw/TRAM8 and Befaco/midithing OUT here, rows c771 and c772 of the commercial table (branch claude/diy-commercial-topup3, not yet
+  merged into claude/diy-commercial). p1260 is at detector v26 like the rest of the top-up; its 54 THT passives and 3 DIP sockets were checked
+  against the footprints by hand. Rows of top-up 3: 114, p1147-p1260; the CSV has 1,157 module rows.
+  ghostintranslation/drone (RECHECK ALLOWED since 2026-09-26) had changed: its new schematic is the same partial front board as ds1 -> still OUT.
+- 2026-12-20 (d: 'ok yes this sounds good'): **`data/recheck.py`** reports which 'for now' exclusions changed on GitHub since they were
+  last looked at; a standard top-up step (CLAUDE.md, Working habits). First run over the 7 marked lines: nothing can be added.
+  `generate.py` refuses after new stars until it has run; `--skip-recheck` bypasses one run (both d 2026-12-20).
+  Three North Coast Synthesis modules marked the same way in the commercial table's excluded list are not covered (maker's site, not GitHub).
 
 ## Multi-board folders (prep for the bulk run)
 

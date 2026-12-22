@@ -10,6 +10,22 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The handwritten rows as last published (header, legend, 24 module rows), archived when they were retired
 # (d 2026-10-24: retirement step 4). Only its first two lines - header and legend - still reach the CSV.
 ARCHIVE = "data/handwritten-origin.csv"
+# New starred repos -> first look again at the ones left out 'for now' (d 2026-12-20). data/recheck.py writes
+# data/recheck-done.tsv (date, number of starred repos in the inventory) when every change it found is recorded.
+# --skip-recheck bypasses the refusal for this one run only (d: 'give an option to bypass because it could slow down work').
+def recheck_due():
+    with open(os.path.join(REPO, "data", "inventory.tsv"), encoding="utf-8") as f:
+        stars = sum(1 for l in f if l.split("\t")[0].isdigit())
+    done = os.path.join(REPO, "data", "recheck-done.tsv")
+    last = open(done, encoding="utf-8").read().splitlines()[1].split("\t") if os.path.exists(done) else ["never", "0"]
+    return (stars - int(last[1]), last[0]) if stars > int(last[1]) else None
+_due = recheck_due()
+if _due:
+    _msg = f"{_due[0]} starred repo(s) added since the last recheck ({_due[1]})"
+    if "--skip-recheck" not in sys.argv:
+        raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
+                         "  (to go on without it, for this run only: python3 data/generate.py --skip-recheck)")
+    print(f"REMINDER: recheck skipped for this run - {_msg}; still to do: python3 data/recheck.py")
 COLS = ["creator","module_name","type","license","schematic","layout","components","link","notes","prototype","panel","photos","build"]
 # 10th column (user, 2026-09-26): "prototype" - X when the repo clearly labels the build a prototype /
 # untested, ? when the wording is ambiguous, blank otherwise. The legend row reads "X | ?".

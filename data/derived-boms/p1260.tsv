@@ -1,0 +1,27 @@
+board	qty	references	value	footprint
+vcf1	4	C1, C6, C11, C12	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.00mm
+vcf1	4	C2, C3, C4, C5	150pF	Resistors_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P2.54mm_Vertical
+vcf1	2	C7, C8	33p	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+vcf1	2	C9, C10	100n	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+vcf1	2	C13, C14	100nF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+vcf1	2	F1, F2	100mA	Capacitors_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm
+vcf1	2	J1, J3	CONN_01X04	Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+vcf1	2	J2, J4	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+vcf1	1	J5	CONN_01X03_MALE	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+vcf1	2	L1, L2	1uH	Inductors_THT:L_Axial_L9.5mm_D4.0mm_P2.54mm_Vertical_Fastron_SMCC
+vcf1	1	R1	150k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	16	R2, R7, R8, R10, R11, R12, R13, R14, R17, R18, R28, R31, R32, R33, R35, R37	100k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	1	R4	300k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	8	R5, R6, R9, R15, R16, R22, R34, R38	51k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	1	R19	33K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	4	R20, R24, R26, R29	91K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+vcf1	3	R21, R23, R30	220K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	2	R27, R36	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+vcf1	5	RV1, RV3, RV4, RV6, RV7	100K	Potentiometers:Potentiometer_WirePads_Small
+vcf1	1	RV5	100k	Potentiometers:Potentiometer_WirePads_Small
+vcf1	1	RV8	20K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W
+vcf1	1	RV9	2K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W
+vcf1	5	SW1a1, SW1b1, SW2a1, SW2b1, SW2c1	SW_3PDT	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+vcf1	1	U1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket
+vcf1	1	U2	TL072	Housings_DIP:DIP-8_W7.62mm_Socket
+vcf1	1	U3	AS3320	Package_DIP:DIP-18_W7.62mm
