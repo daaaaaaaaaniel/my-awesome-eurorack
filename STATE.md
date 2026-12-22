@@ -1212,6 +1212,14 @@ new detector version, a re-run of its path, and dropping the hand text where the
 
 p27 carries a note too, but its verdict is the detector's own.
 
+**Rulings waiting for the next detector version (v29)** - decided, not applied yet; no row has been changed for them:
+- **Plug-in boards** (d, 2026-12-22: "'yes' is the right answer, insofar as they should, like panel hardware, not be counted towards the THT/SMD
+  verdict"): a small ready-made board that goes on with pin headers (Lenimal's noise board, a 'brain' board) is counted like a Pico or Teensy.
+  Looked up in part-observations.tsv: p1207 Encore 6 -> 5 THT parts, both -> SMD. Count falls by one, verdict stays both: p1201, p1205, p1208, p1220.
+  Open: p183 waft (6 THT, one of them a VL6180x sensor carrier board) would become SMD too, but d ruled it both on 2026-12-19.
+  DC-DC bricks (p278) are parts, not plug-in boards.
+- **Printed footprint guides** (p1262, table A): proposed to the coordinating session 2026-12-22, not ruled yet.
+
 **B. The file to count was chosen by hand (`comp_pins.tsv`, 14 rows)**
 
 | rows | script gap | general rule |
