@@ -91,15 +91,29 @@ if TEST: sys.exit(f"rerun_rows.py: data/test-rows.tsv names rows the detector do
 for w in rows:   # rows whose files were picked by hand from a folder holding more: never judged on a search
     w.fixed = w.id in PINS or len(FOLDER[w.key]) > 1 or bool(re.search(r"\((SMD|THT)\)$", w.f[ix["module_name"]]))
 
-def detect(jobs):
-    """run components.sh once over [(repo, module_dir, file filter, extra paths)] -> its output columns, one list per job"""
+def detect(jobs, ids):
+    """run components.sh once over [(repo, module_dir, file filter, extra paths)] -> its output columns, one list per job.
+    ids: the row ids of each job, to name the module when the run fails"""
     if not jobs: return []
     inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for r, md, flt, ex in jobs)
-    run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
-    if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
-    for l in run.stderr.splitlines():
+    run = subprocess.run(["bash", "data/components.sh"], input=inp.encode("utf-8"), capture_output=True)
+    err = run.stderr.decode("utf-8", "replace"); raw = run.stdout.split(b"\n")   # messages can quote a parts list in any encoding
+    if raw[-1] == b"": raw.pop()
+    if run.returncode == 3: sys.exit(err.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
+    for l in err.splitlines():
         if l.startswith(("unreadable: ", "not fetched: ", "skipped: ", "note: ")): print(l)
-    assert len(out) == len(jobs), (len(out), len(jobs))
+    out = []
+    def stop(why):
+        n = len(out); at = f"{ids[n]} {jobs[n][0]} [{jobs[n][1]}]" if n < len(jobs) else "the end, after the last module"
+        sys.exit(f"rerun_rows.py: STOPPED at {at}: {why}. {n} of {len(jobs)} were done before it; no result was kept, nothing was applied. "
+                 "Last messages:\n" + "\n".join("  " + l[:300] for l in err.splitlines()[-4:]))
+    for l in raw:   # one line per job, in order: the first one that is missing or unreadable names the module
+        try: l = l.decode("utf-8")
+        except UnicodeDecodeError: stop("its result is not readable as UTF-8")
+        if len(out) == len(jobs): stop(f"components.sh gave {len(raw)} results for {len(jobs)} modules")
+        if l.count("\t") != 5: stop("its result is not one line of 6 columns: " + l[:120])
+        out.append(l)
+    if run.returncode or len(out) < len(jobs): stop(f"components.sh ended with exit code {run.returncode}")
     return [o.split("\t") for o in out]
 
 def tree(repo): return open(os.path.join("data", "trees", repo.replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
@@ -129,7 +143,8 @@ def pin(w):
 
 # 1. search each folder once, whatever the rows recorded
 keys = list(dict.fromkeys(w.key for w in rows))
-FOUND = dict(zip(keys, detect([(r, md, "", "") for r, md in keys])))
+SEL = {k: ",".join(w.id for w in rows if w.key == k) for k in keys}
+FOUND = dict(zip(keys, detect([(r, md, "", "") for r, md in keys], [SEL[k] for k in keys])))
 # 2. a row is judged on that search only when it found exactly the recorded files; otherwise on the recorded files
 rep = []; again = []; new = {}; nrec = 0
 def keep(w, why, tag="KEPT   "): w.res = None; rep.append(f"{tag} {w.id} {w.repo}: {why} - row kept, not stamped")
@@ -148,7 +163,7 @@ for w in rows:
         else: again.append((w, flt, extra))
         if failed: rep.append(f"SEARCH  {w.id} {w.repo}: not searched for new files, {s[3][:60]}")
     elif not same and (w.fixed or not SEARCH): keep(w, "no files recorded, but the search now finds some (see New files)")
-for (w, _, _), c in zip(again, detect([(w.repo, w.md, flt, ex) for w, flt, ex in again])):
+for (w, _, _), c in zip(again, detect([(w.repo, w.md, flt, ex) for w, flt, ex in again], [w.id for w, _, _ in again])):
     w.res = c; over = Counter(counted(c[3])) - Counter(w.rec)
     if over and w.id not in PINS:   # same file name twice in the folder, or a BOM since added to html-boms.tsv
         keep(w, f"cannot be run on its recorded files alone, also read: {', '.join(over)} (pin it in data/comp_pins.tsv)"); continue

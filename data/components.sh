@@ -41,6 +41,10 @@ bn(){ while IFS= read -r l; do [ -n "$l" ] && printf '%s\n' "${l##*/}"; done; }
 # the default, bump to v24, re-run every row, check no components verdict moved.
 PANEL_COUNT=${PANEL_COUNT:-1}   # v24 (d 2026-09-28 06:38): on by default
 
+# awk reads every file as plain bytes. macOS awk stops with "illegal byte sequence" on a parts list in a Chinese text encoding
+# (p1199, 2026-12-22) when the language setting is UTF-8, which Python sets for the programs it starts; mawk in the Linux
+# container always reads bytes. Only awk: grep -i, sort and the Python helpers keep the language setting they had.
+awk(){ LC_ALL=C command awk "$@"; }
 DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = repo/data
 python3 "$DATA/sheets.py" --require .xlsx || exit 3   # before the first line of output (d 2026-12-21)
 INV="${INV:-$DATA/inventory.tsv}"

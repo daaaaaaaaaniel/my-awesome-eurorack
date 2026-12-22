@@ -610,6 +610,9 @@ A rule change must come from a repo, never from the machine. When a script misbe
 - `.venv` has no Pillow (2026-12-22): `panel_photos.py` stops and says so; run it, and `commit_chunk.py`, through `docker/run.sh`.
 - GNU-only commands fail silently on macOS: `xargs -d` (replaced by `bn` in components.sh), `mktemp --suffix`,
   `split -n` (prefetch.sh - not ported: run components.sh / extract.sh directly), `timeout`. grep is ugrep.
+- macOS `awk` stops with 'illegal byte sequence' on a parts list in another text encoding (p1199, Chinese), so `components.sh` runs `awk`,
+  and only `awk`, with `LC_ALL=C` (2026-12-22). Not the whole script: `grep -i` would then miss accented names (FJÖL / fjöl). When
+  `components.sh` stops, `rerun_rows.py` names the module it stopped at.
 - `--pin-all` is gone: `rerun_rows.py` uses each row's recorded files by itself (see "Re-running rows").
 
 ## Transport — verified facts about this environment
