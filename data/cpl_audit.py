@@ -139,7 +139,8 @@ def shipped(m):
     if cur_bf: bf = cur_bf
     sha = inv[m["repo"]][5] or inv[m["repo"]][6]
     refs, sides, bom, bad = set(), {}, {}, []
-    boards = {b: r for (rid, b), r in BOARDREFS.items() if rid == m["id"] and r}
+    boards = {b: r for (rid, b), r in sorted(BOARDREFS.items()) if rid == m["id"] and r}   # sorted: BOARDREFS is in download order
+    own = {}   # reference -> what the board ITS placement file belongs to says; R1 can be SMD on one board and THT on another
     stale, judged, unpaired = 0, False, []
     pkgs = {}; bomfp = {}
     for p in pf:
@@ -155,6 +156,8 @@ def shipped(m):
             if ov[0] >= 0.9: b = ov[1]
         if boards and not b: unpaired.append(p); continue   # a variant / other board the row does not count (moduleur experimental/)
         refs |= r
+        for x in (r & set(boards[b])) if b else ():
+            if x not in own or (boards[b][x][2] and not own[x][2]): own[x] = boards[b][x]
         if b and r: judged = True; stale += len(r - set(boards[b]))
         for x in r:   # a part number on the board counts too: shipped files add evidence, never remove it
             bp = (boards[b].get(x) if b else None) or next((v[x] for v in boards.values() if x in v), (False, False, True))
@@ -173,7 +176,7 @@ def shipped(m):
     if bad or not refs: return [m["id"], m["repo"], "; ".join(pf), 0, "", "; ".join(bf), "", "", "", "shipped-unreadable" if bad else "shipped-other-board" if unpaired else "shipped-empty", ""]
     # judge the SMD parts only: "all parts" position exports also list the hand-soldered THT jacks and pots.
     # A reference no board knows (EasyEDA / Eagle rows, stale files) is kept in.
-    info = lambda x: next((v[x] for v in boards.values() if x in v), None)
+    info = lambda x: own[x] if x in own else next((v[x] for v in boards.values() if x in v), None)
     # a placement file without a package column (JLCPCB XY/CPL): the paired BOM's footprint column describes its
     # parts instead - 2OPFM's XY lists the Thonkiconn jacks, LED and pots too, which are not SMD (d 07:16)
     for x in refs:
