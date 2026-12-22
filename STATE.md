@@ -267,7 +267,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   handwritten row 17 since it left the CSV, 2026-10-24).
 - 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a clear photo). Rule: CLAUDE.md, `layout`.
   The work it leaves (EuroPi's stripboard row, 22 layout cells) is in GitHub issue #2.
-- 2026-10-24 **KiCad footprints that match no package pattern** (detector v27, not yet written). The KiCad path drops
+- 2026-10-24 **KiCad footprints that match no package pattern** - answered by detector v27 (CLAUDE.md, applied 2026-12-19); kept as the evidence. The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
   rule) moves 46 rows, mostly wrongly (custom pots, jacks, LEDs, trimmers, dev boards). Restricting it to circuit
   references with an iBOM-style panel-name filter moves 9: genuine p31, p107, p180, p181, p278; false p243 (hybrid
@@ -360,7 +360,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     USB-C-Eurorack-PSU ec739e5, brianmacf/Eurorack_Bus_Board 8403155). Their rows and links are unchanged; where they should
     point is in needs-ruling.tsv, set aside by the user. A plain re-run reports FAILED for both and keeps them.
   - rerun_rows.py no longer takes the detector's own remarks ('; backup copy not counted ...') for hand notes; they doubled up.
-- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both, p243 p1085
+- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both - p183 since ruled SMD, 2026-12-22, issue #4 - p243 p1085
   p359 stay THT)**: (1) **SMD panel parts count as 'SMD
   present'** (v27 as built; v22 already refused THT for panel-only boards with SMD panel parts): moves p1085 THT->SMD (16
   hole-less SMD-pad jacks), p580 THT->both (SMD 2x5 power header), p648 THT->both (1 mm SMD JST), p359 THT->blank (pots with
