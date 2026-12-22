@@ -14,7 +14,7 @@ Mods/Slow/slow.brd Mods/Wave/wave.sch Mods/Other/other.brd OLD/Kept/kept.kicad_p
 def rule(p, ev=False, dirs=("Mods/Jump/hardware", "Mods/Slow", "Mods/Wave", "OLD/Kept"), repo="o/r"):
     t = {q: (1, "h", "100644") for q in TREE + [p]}; got = B.Repo(repo, t, set(dirs), {"Mods/Other"}).judge(p, ev); return got[1] if got[0] else None
 D = "Mods/Jump/hardware/"
-for p, want in {D + "jump.kicad_pcb": "design", D + "strip.diy": "design", D + "old eagle.dch": "design", D + "lib/x.kicad_mod": "library", D + "sym-lib-table": "library", D + "gerbers/drill.TXT": "gerbers",
+for p, want in {D + "jump.kicad_pcb": "design", D + "strip.diy": "design", D + "old eagle.dch": "design", D + "lib/x.kicad_mod": None, D + "x-cache.lib": None, "Mods/Wave/wave-cache.lib": "library", "Mods/Wave/lib/other.lib": None, D + "gerbers/drill.TXT": "gerbers",
                 D + "bom/ibom.html": "partslist", D + "bill_of_materials.md": "document", D + "build guide.md": "document", D + "worklog.md": None, D + "part.step": None, D + "panel/front.step": "panel", D + "photo.jpg": None, D + "vcf.ai": "panel", "Mods/Wave/WAVEFORMER/saw.pdf": "document", D + "waveforms.zip": None, D + "Schematic.png": "picture",
                 D + "SCH_main.json": "json", D + "fabrication-toolkit-options.json": None, D + "firmware/updater.zip": None, D + "SUPRA firmware source 3.zip": None, D + "datasheets/tl072.pdf": None,
                 D + "jump-backups/jump-2024.zip": None, D + "_autosave-jump.kicad_pcb": None, D + "old/jump.kicad_pcb": None, D + "LICENSE": "credits", D + "CLAUDE.md": None, D + ".claude/x.csv": None,
@@ -25,6 +25,14 @@ ok += [("evidence is taken whatever its type or folder", rule(D + "old/notes.htm
 ok.append(("a repo with one table module: the folder beside it is taken", rule("back/back.kicad_pcb", dirs=("main",)) == "neighbours"))
 take, leave = {}, {("o/r", "m/backup/a.kicad_sch"): ("automatic copies and hidden files", 1, "h", "100644")}
 B.Repo("o/r", {"m/backup/a.kicad_sch": (1, "h", "100644")}, {"m"}, set()).only_copies(take, leave, "o/r"); ok.append(("a module's only schematic is kept though it is in a backup folder", list(take) == [("o/r", "m/backup/a.kicad_sch")]))
+
+def panels(*files, have=()):
+    t = {f: (1, "h", "100644") for f in files}; X = B.Repo("o/r", t, {"m"}, set()); tk = {("o/r", f): (X.judge(f, False)[1], *t[f]) for f in files if X.judge(f, False)[0] and f not in have}
+    X.one_panel(tk, {}, "o/r", set(have)); return sorted(p for _, p in tk)
+ok += [("panel: a KiCad panel is there, so no drawing or 3D model of it", panels("m/panel.kicad_pcb", "m/panel.svg", "m/panel.step") == ["m/panel.kicad_pcb"]),
+       ("panel: a drawing is already in the backup", panels("m/panel.svg", "m/panel.dxf", have=("m/panel.svg",)) == []),
+       ("panel: none yet, so one version in the best format", panels("m/panel.svg", "m/panel.stl", "m/panel.dxf") == ["m/panel.dxf"]),
+       ("panel: only a 3D model exists", panels("m/panel.step") == ["m/panel.step"])]
 
 # ---------- adding ----------
 T = tempfile.mkdtemp(); R.STORE, R.BACK = T + "/store", T + "/stages/backup"; PIN = "b" * 40; got = []
@@ -41,6 +49,10 @@ ok.append(("adds, and all entries match", quiet(B.add, s("a.kicad_pcb", "sch.jso
 ok.append(("a .json that is no design and a Git LFS note are not stored", not had("other.json") and not had("lfs.zip")))
 ok.append(("... and are remembered", not B.settled("other.json", 7, R.blob_hash(F["other.json"])) and not B.settled("lfs.zip", 43, R.blob_hash(F["lfs.zip"]))))
 ok.append(("the old manifest is kept", any(json.load(open(f"{T}/stages/{n}")) == [first] for n in os.listdir(T + "/stages") if n.startswith("ASSET-MANIFEST.before"))))
+F["pic.png"], F["deep.png"] = b"pic", b"deep"; R._trees.clear(); os.unlink(f"{R.STORE}/trees/o/r@{PIN[:7]}"); put(f"{R.STORE}/trees/o/r@{PIN[:7]}", (f"# {PIN}\n" + "".join(f"{R.blob_hash(d)}\t{p}\n" for p, d in F.items())).encode())
+later = [["pic.png"], ["deep.png"], []]
+def again(): x = s(*later.pop(0)); x["miss"] = {k: ("referenced", *v[1:]) for k, v in x["miss"].items()}; return x
+ok.append(("--add repeats itself until nothing new is found", quiet(B.add, s("pic.png") | {"miss": {}}, ["all"], 0, again) is True and had("pic.png") and had("deep.png") and not later))
 n = len(M()); ok.append(("a download that does not match the maker's hash is refused and reported", quiet(B.add, s("bad.brd"), ["all"], 1) is False and not had("bad.brd") and len(M()) == n))
 ok.append(("a name that differs only in capitals from a folder is not written", quiet(B.add, s("SUB"), ["all"], 1) is True and len(M()) == n))
 put(R.BACK + "/sources/o/r/bad.brd", b"someone else's"); quiet(B.add, s("bad.brd"), ["all"], 1); ok.append(("an existing file is never replaced", open(R.BACK + "/sources/o/r/bad.brd", "rb").read() == b"someone else's" and len(M()) == n))

@@ -22,8 +22,9 @@ is judged again when a new module of it joins the table (the 2026-12 top-up did 
             second board, a panel, another version, a pooled folder of gerbers or libraries). Designs of modules that are not in
             the table are left out (OTHER_MODULES).
 A .json is only taken when its contents are a design (EasyEDA, or iBOM data), so those are opened while adding.
-Pictures inside a README, sheets of a schematic and libraries it names are found by reading files already in the backup: run
-again after --add until nothing is missing.
+Of the panel one version is enough, and of the part libraries only what an old KiCad schematic cannot be drawn without.
+Pictures inside a README and sheets of a schematic are found by reading files already in the backup, so --add repeats itself
+until it finds no more.
 --add only ever adds. Every file is checked against the maker's own git hash, written under a temporary name and linked into
 place (an existing file is never replaced), the old manifest is kept beside the backup, the new one replaces it in one step, and
 then all entries are checked. It ends with --check. The backup is private (licences not checked) and is never pushed from here."""
@@ -61,10 +62,11 @@ SETTINGS = re.compile(r"(^|/)(package(-lock)?|tsconfig[^/]*|plugin|manifest|sett
 DESIGNJSON = re.compile(r"(^|/)(easy ?eda|pcb-?data)|easyeda|schematic|(^|[/_ -])(sch|pcb)[_ .-]", re.I)
 PROGRAM = re.compile(r"firmware|(^|[^a-z])fw([^a-z]|$)|updater|source[-_ ]?code|bootloader|(^|/)partitions[^/]*\.csv$|"
                      r"(^|/)(DaisySP|libDaisy|DaisyExamples|pico-sdk|CMSIS|Drivers|STM32[^/]*HAL[^/]*)/", re.I)   # programs and sounds inside archives, copies of firmware libraries
-POOL = re.compile(r"librar|footprint|symbol|\.pretty$|custom parts|schemati|instruction|gerber|face[-_ ]?plate|panels?$|pdfs?$|boms?$", re.I)
+POOL = re.compile(r"librar|footprint|symbol|\.pretty$|custom parts|schemati|instruction|gerber|face[-_ ]?plate|panels?([-_ ]?src)?$|pdfs?$|boms?$", re.I)
 OTHER_MODULES = False   # also take the designs of modules that are not in the table? They are judged again when one joins the table
 SOUNDS = re.compile(r"wave?forms?|wavetable|samples|_signed_int_", re.I)   # tested on the names of archives only
-LIBTABLE = ("fp-lib-table", "sym-lib-table")
+FORMATS = (".dxf", ".svg", ".ai", ".fpd", ".eps", ".cdr", ".afdesign", ".dwg", ".fcstd", ".f3d", ".f3z", ".scad", ".step", ".stp", ".skp", ".stl", ".3mf")
+PARTOF = re.compile(r"sub-?board|daughterboard|pooled|part of|covered by", re.I); NOTPART = re.compile(r"copy|duplicate|superseded|backup|older|old version|piggyback", re.I)
 
 def tsv(name):
     p = os.path.join(HERE, name)
@@ -148,11 +150,12 @@ def evidence(rows, trees, companions):
 
 # ---------- the rule for one file ----------
 class Repo:
-    def __init__(s, repo, tree, dirs, others):
+    def __init__(s, repo, tree, dirs, others, parts=()):
+        s.parts = [d for d in parts if d]
         s.tree = tree; s.dirs = sorted(dirs, key=len, reverse=True); s.others = others
         s.home = {d: scope._s(scope._dir((d + "/x.kicad_pcb").encode())) if d not in ("", ".") else "." for d in dirs}
         s.gerb = {posixpath.dirname(p) for p in tree if TYPE.get(posixpath.splitext(p)[1].lower()) == "gerbers"}
-        s.waits = [d for r, d in WAITS if r == repo]
+        s.waits = [d for r, d in WAITS if r == repo]; s.old = None
     def place(s, p):
         """(where, the path from there down)"""
         for d in s.dirs:
@@ -166,14 +169,15 @@ class Repo:
     def near(s, p):
         """probably part of a table module. No script can tell for certain. True when the repo has only one or two table modules;
         when the file sits beside just one, in a folder of their own (X/X_panel beside X/X_main); or when it is in a folder of
-        gerbers, libraries, build instructions ... kept next to the table modules' folders for all of them"""
-        if len(s.dirs) <= 2: return True
+        gerbers, libraries, build instructions ... kept next to the table modules' folders for all of them. s.parts are the
+        folders known to belong to a module: one of its answers was read there, or skips.tsv calls the folder its sub-board"""
+        if len(s.dirs) <= 2 or any(under(p, d) for d in s.parts): return True
         for d in s.dirs:
             up = posixpath.dirname(d.rstrip("/"))
             while up and scope._norm(up.rsplit("/", 1)[-1].encode()) in scope.CONT: up = posixpath.dirname(up)
             if up and under(p, up) and sum(under(x, up) for x in s.dirs) == 1: return True
         q = p.split("/")[:-1]
-        return any(POOL.search(x) and (i == 0 or any(under(d, "/".join(q[:i])) for d in s.dirs)) for i, x in enumerate(q))
+        return any(POOL.search(x) and (i == 0 or any(under(d, "/".join(q[:i])) for d in s.dirs) or scope._norm(q[i - 1].encode()) in scope.CONT) for i, x in enumerate(q))
     def judge(s, p, ev):
         """(True, group) or (False, reason)"""
         if RF.for_agents(p): return False, "addressed to AI agents"
@@ -194,9 +198,9 @@ class Repo:
         return False, "modules not in the table: papers, pictures, 3D"
     def bytype(s, p, rel, b, e, k):
         if b.startswith("readme"): return True, "credits"
-        if b in LIBTABLE or ".pretty/" in rel and e == ".mod": return True, "library"
+        if k == "library": return (True, "library") if s.needs_lib(p) else (False, "part libraries")
         if k == "document" and re.search(r"data[-_ ]?sheets?", rel, re.I): return False, "chip makers' datasheets"
-        if k in ("design", "library", "gerbers", "partslist", "archive", "document"): return True, k
+        if k in ("design", "gerbers", "partslist", "archive", "document"): return True, k
         if k == "text":
             if e == ".txt" and posixpath.dirname(p) in s.gerb and not GUIDE.search(b): return True, "gerbers"   # drill files named .TXT
             return (True, "document") if GUIDE.search(b) else (False, "notes and logs")
@@ -207,6 +211,25 @@ class Repo:
         if k == "panel": return (True, "panel") if e in (".fpd", ".ai", ".dxf", ".cdr", ".eps") or PANEL.search(rel) else (False, "3D models of parts, cases, drawings")
         if k == "picture": return (True, "picture") if DRAWING.search(rel) else (False, "pictures the table does not link")
         return False, "type of file not needed"
+    def needs_lib(s, p):
+        """boards, Eagle files and KiCad 6+ schematics carry their own footprints and symbols; a KiCad 4 / 5 schematic does not. It is
+        drawn from the -cache.lib beside it, or without one from the .lib files in its folder (d 2026-12-22: collections are not needed)"""
+        d = posixpath.dirname(p); n = p.lower()
+        if not n.endswith(".lib"): return False
+        if s.old is None:
+            s.old = {posixpath.dirname(q) for q in s.tree if q.endswith(".sch") and q[:-4] + ".brd" not in s.tree}; s.cache = {posixpath.dirname(q) for q in s.tree if q.lower().endswith("-cache.lib")}
+        return d in s.old and (n.endswith(("-cache.lib", "-rescue.lib")) or d not in s.cache)
+    def one_panel(s, take, leave, repo, have):
+        """one version of a panel is enough to build it (d 2026-12-22). A module that has its panel as a board, gerbers or a drawing gets no
+        other version; one that has none gets one file per name, the best format first. Versions the table names are evidence and stay"""
+        def key(p): return next((d for d in s.dirs if d not in ("", ".") and under(p, d)), None) or ("." if set(s.dirs) & {"", "."} else posixpath.dirname(p))
+        X = {k: v for k, v in take.items() if k[0] == repo and v[0] in ("panel", "neighbours") and TYPE.get(posixpath.splitext(k[1])[1].lower()) == "panel" and k[1] not in have}
+        if not X: return
+        got = {key(p) for p in s.tree if ((repo, p) in take or p in have) and (repo, p) not in X and PANEL.search(p) and TYPE.get(posixpath.splitext(p)[1].lower()) in ("design", "gerbers", "archive", "panel") and not p.lower().endswith((".sch", ".kicad_sch", ".kicad_pro", ".pro", ".stl", ".step", ".stp"))}
+        best = {}; rank = lambda p: next((i for i, e in enumerate(FORMATS) if p.lower().endswith(e)), 99)
+        for _, p in sorted(X): k = key(p), posixpath.splitext(p.rsplit("/", 1)[-1])[0].lower(); best[k] = min(best.get(k, p), p, key=rank)
+        for r, p in X:
+            if key(p) in got or p not in best.values(): leave[r, p] = ("another version of the panel", *take.pop((r, p))[1:])
     def only_copies(s, take, leave, repo):
         """a module whose only schematic, or only board, sits in a folder of copies or old versions keeps those"""
         for d in s.dirs:
@@ -218,30 +241,28 @@ class Repo:
 
 ORDER = ["evidence", "credits", "design", "gerbers", "archive", "library", "partslist", "json", "document", "panel", "picture", "referenced", "neighbours", "othermodules"]
 WHY = {"evidence": "read for or linked from the table", "credits": "licences and READMEs", "design": "boards, schematics, projects, stripboard drawings", "gerbers": "gerber, drill and placement files",
-       "archive": "zips", "library": "footprints and symbols", "partslist": "parts lists and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides", "panel": "panel drawings",
+       "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "parts lists and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides", "panel": "panel drawings, one version each",
        "picture": "pictures of schematics, layouts, wiring", "referenced": "pictures in READMEs, sheets of schematics", "neighbours": "designs beside a table module: second boards, panels, other versions",
        "othermodules": "designs of modules that are not in the table"}
 
 def references(have, trees, take):
-    """files named inside READMEs, schematics and library tables that are in the backup"""
+    """files named inside READMEs and schematics that are in the backup"""
     out = {}
     def one(job):
         repo, p, dst = job; d = posixpath.dirname(p); b = RF._read(os.path.join(RF.BACK, dst)) or b""; e = posixpath.splitext(p)[1].lower(); f = []
         if e == ".md": f = re.findall(rb"!\[[^\]]*\]\(<?([^)\s>]+)", b) + re.findall(rb"<img[^>]*?src\s*=\s*[\"']([^\"']+)", b, re.I)
         elif e == ".kicad_sch": f = re.findall(rb'\(property\s+"Sheet ?file"\s+"([^"]+)"', b, re.I)
-        elif e == ".sch": f = re.findall(rb'^F1\s+"([^"]+\.sch)"', b, re.M)
-        else: f = [x.replace(b"${KIPRJMOD}/", b"") for x in re.findall(rb'\(uri\s*"?([^")]+)', b)]
+        else: f = re.findall(rb'^F1\s+"([^"]+\.sch)"', b, re.M)
         for x in f:
             u = urlsplit(x.decode("utf-8", "replace"))
             if u.scheme or u.netloc or not u.path or u.path.startswith("$"): continue
             q = unquote(u.path); q = posixpath.normpath(q.lstrip("/") if q.startswith("/") else posixpath.join(d, q))
             yield repo, q, p
-    jobs = [(r, p, x["destination"]) for r, f in have.items() if trees.get(r) for p, x in f.items() if p.lower().endswith((".md", ".kicad_sch", ".sch")) or p.endswith(LIBTABLE)]
+    jobs = [(r, p, x["destination"]) for r, f in have.items() if trees.get(r) for p, x in f.items() if p.lower().endswith((".md", ".kicad_sch", ".sch"))]
     with cf.ThreadPoolExecutor(8) as ex:
         for L in ex.map(lambda j: list(one(j)), jobs):
             for repo, q, p in L:
-                for f in ([q] if q in trees[repo] else [x for x in trees[repo] if x.startswith(q + "/") and x.endswith(".kicad_mod")] if q.endswith(".pretty") else []):
-                    if (repo, f) not in take: out[repo, f] = p
+                if q in trees[repo] and (repo, q) not in take: out[repo, q] = p
     return out
 
 def companion_repos(rows):
@@ -279,17 +300,20 @@ def survey():
     dirs = collections.defaultdict(set); [dirs[r["repo"]].add(r["module_dir"] or ".") for r in rows]; [dirs[r].add(".") for r in more]
     skipped = collections.defaultdict(set); [skipped[l["repo"]].add(l["module_dir"]) for l in tsv("skips.tsv") if l["module_dir"] not in (None, "", ".")]
     panels = {(l["repo"], l["skip_dir"]) for l in tsv("skip-panels.tsv")}   # folders set aside whose panel files count for a row
+    parts = collections.defaultdict(set); [parts[l["repo"]].add(l["module_dir"]) for l in tsv("skips.tsv") if PARTOF.search(l["reason"] or "") and not NOTPART.search(l["reason"]) and l["module_dir"] not in ("", ".")]
     E, W, lost = evidence(rows, trees, companions); take = {}; leave = {}
+    for (r, p), i in E.items():
+        if not any(under(p, d) for d in dirs[r]): parts[r].add(posixpath.dirname(p))
     for r, t in trees.items():
         if t is None: continue
         o = {d for _, d in scope.moduledirs(r) or () if d not in ("", ".") and not any(under(x, d) for x in dirs[r])} | {d for d in skipped[r] - dirs[r] if (r, d) not in panels}
-        R = Repo(r, t, dirs[r], o)
+        R = Repo(r, t, dirs[r], o, parts[r])
         for p, (n, h, mode) in t.items():
             ok, g = R.judge(p, (r, p) in E)
             if ok and mode not in ("100644", "100755"): ok, g = False, "links inside the repo"
             if ok and g != "evidence" and p not in have[r] and not settled(p, n, h): ok, g = False, "opened: not a design"
             (take if ok else leave)[r, p] = (g, n, h, mode)
-        R.only_copies(take, leave, r)
+        R.only_copies(take, leave, r); R.one_panel(take, leave, r, have[r])
     for (r, p), by in references(have, trees, take).items():
         if RF.for_agents(p) or any(r == x and under(p, d) for x, d in WAITS) or trees[r][p][2] not in ("100644", "100755"): continue
         leave.pop((r, p), None); take[r, p] = ("referenced", *trees[r][p])
@@ -313,13 +337,23 @@ def check(s):
     return not m
 
 def is_lfs(b): return b.startswith(b"version https://git-lfs")
-def add(s, groups, approved):
-    """one run at a time"""
+def add(s, groups, approved, again=None):
+    """one run at a time. Some files are only known once others are there (pictures in a README, sheets of a schematic): again() looks for
+    them after each round, and they are added without asking again unless they are many"""
     import fcntl
     with open(os.path.join(os.path.dirname(RF.BACK), ".adding.lock"), "w") as lock:
         try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError: sys.exit("another run is adding files: nothing done")
-        return _add_files(s, groups, approved)
+        ok = _add_files(s, groups, approved); tried = set(s["miss"])
+        for n in range(2, 9) if again else ():
+            s = again(); more = {k: v for k, v in s["miss"].items() if v[0] == "referenced" and k not in tried}; mb = sum(v[1] for v in more.values()) / 1e6
+            if not more: break
+            print(f"round {n}: {len(more)} more files, {mb:.1f} MB, named inside the files just added")
+            if len(more) > 500 or mb > 200: print("  that is a lot: not added, ask d"); ok = False; break
+            tried |= set(more); ok = _add_files({**s, "miss": more}, ["all"], len(more)) and ok
+        else:
+            if again: print("still finding more after 8 rounds: run again"); ok = False
+    return verify() and ok
 def _add_files(s, groups, approved):
     """see the last paragraph at the top. approved = the number of files d said yes to: when the list has grown or shrunk since, stop"""
     B = RF.BACK; MF = os.path.join(B, "ASSET-MANIFEST.json"); norm = lambda d: unicodedata.normalize("NFC", d).casefold()
@@ -370,7 +404,7 @@ def _add_files(s, groups, approved):
         with open(tmp, "xb") as f: f.write(enc(old + new))
         os.replace(tmp, MF)
     print(f"added {len(new)} files, {sum(x['bytes'] for x in new) / 1e6:.1f} MB; opened and not a design: {no}; not fetched: {len(failed)}; same name on this disk: {len(clash)}", *failed[:10], *clash[:10], sep="\n  ")
-    return verify() and not failed
+    return not failed
 def verify():
     """every manifest entry against its file, and every file against the manifest"""
     B = RF.BACK; M = json.load(open(os.path.join(B, "ASSET-MANIFEST.json"), encoding="utf-8")); norm = lambda d: unicodedata.normalize("NFC", d).casefold()
@@ -388,7 +422,7 @@ def main(a):
     if a[:1] == ["--check"]: return 0 if check(s) else 1
     if a[:1] == ["--add"]:
         if len(a) < 3 or not a[-1].isdigit() or set(a[1:-1]) - set(ORDER) - {"all"}: sys.exit("--add GROUP ... NUMBER, groups: all " + " ".join(ORDER))
-        ok = add(s, a[1:-1], int(a[-1])); return 0 if check(survey()) and ok else 1
+        ok = add(s, a[1:-1], int(a[-1]), survey); return 0 if check(survey()) and ok else 1
     if a[:1] == ["--left-out"]: write(a[1], {k: v for k, v in s["leave"].items() if k[1] not in s["have"][k[0]]})
     if a[:1] == ["--list"]: write(a[1], s["miss"])
     show("MISSING from the backup, by the rule:", s["miss"], ORDER)
