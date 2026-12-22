@@ -133,7 +133,7 @@ def shipped(m):
         pf = keep
         if not pf: return [m["id"], m["repo"], "; ".join(f"(not this row's board: {p})" for p in othr), 0, "", "", "", "", "", "shipped-other-board", ""]
     dirs = {p.rsplit("/", 1)[0] if "/" in p else "" for p in pf}
-    bf = [p for p in scope if re.search(r"\.(csv|tsv|txt|xlsx?)$", p, re.I) and (
+    bf = [p for p in scope if re.search(r"\.(csv|tsv|txt|xlsx?)$", p, re.I) and not re.search(r"(^|/)~\$", p) and (   # ~$x.xlsx: Excel's lock file
           ((p.rsplit("/", 1)[0] if "/" in p else "") in dirs and S.BOMF.search(p.rsplit("/", 1)[-1])) or S.BOMDIR.search(p))]
     cur_bf = [p for p in bf if not S.OLD.search(p)]
     if cur_bf: bf = cur_bf
