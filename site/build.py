@@ -347,7 +347,7 @@ ul.files code{font-size:12.5px}
   padding:2px 4px;border:1px solid var(--mute);border-radius:2px;color:var(--mute);margin-right:5px;vertical-align:1px}
 .ft.dir{border-style:dashed}
 .prender{margin:0;padding-left:20px;border-left:var(--hair);text-align:center}
-.prender img{display:block;height:210px;width:auto;max-width:120px;border-radius:3px;margin:0 auto}
+.prender img{display:block;width:auto;height:auto;max-width:120px;max-height:210px;border-radius:3px;margin:0 auto}
 .prender figcaption{margin-top:4px}
 .pbox .sub+.sub{margin-top:14px;padding-top:12px;border-top:var(--hair)}
 .pbox h3{font-size:12px;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--mute);margin:0 0 4px;font-weight:600}
@@ -393,7 +393,7 @@ table.bomtable td a{word-break:break-all}
   .fbox .fcols,.fbox .fcols.r3{grid-template-columns:1fr}
   .fbox ul.pcol{border-left:0;padding-left:0;margin-top:14px;padding-top:12px;border-top:2px solid var(--line)}
   .prender{border-left:0;padding-left:0;margin-top:12px;display:flex;gap:12px;align-items:center;text-align:left}
-  .prender img{height:160px;margin:0}
+  .prender img{max-height:160px;margin:0}
 }
 @media(max-width:800px){
   .wrap{padding:16px}
