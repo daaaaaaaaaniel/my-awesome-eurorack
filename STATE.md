@@ -1174,6 +1174,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     all agree. p1153, p1159, p1160, p1188 read by hand and stay blank (no package names / a Google Sheets link / no usable gerbers).
     **p1207 Encore is borderline**: exactly 6 through-hole parts, one of them the noise daughterboard; without it the row would be SMD.
   - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
+  - *SMT-assembly audit re-run* (in Docker): every KiCad row graded, 373 -> 500 graded rows. KiCad's own backup copies no longer hide a board (p536, p851,
+    p1218). Gap: p1172's placement file reads as empty because its references carry no numbers (C_DEC_F_N); its grade comes from the board.
   - *Open, small*: rows p1200-p1234 do not record the gerber zips in the repo's pcb_finals/ folder (outside the module folders); p1261-p1263 do.
 
 ## Multi-board folders (prep for the bulk run)

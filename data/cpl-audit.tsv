@@ -292,6 +292,7 @@ p533	rheslip/2HPico-Eurorack-Module-Hardware	4HPico KiCad design files/4HPico.ki
 p534	shmoergh/moduleur	accessories/multiples-attenuator/attenuator-multiple.kicad_pcb	no-smd	0	0	0	0	20241229		
 p535	shmoergh/moduleur	modules/01-psu/electronics/psu.kicad_pcb	no-smd	0	0	0	0	20260206		
 p535	shmoergh/moduleur	modules/01-psu/supplementary/eurorack-psu/psu.kicad_pcb	no-smd	0	0	0	0	20241229		
+p536	shmoergh/moduleur	modules/02-vco/electronics/core/vco-core.kicad_pcb	cpl-ready	95	94	94	0	20260206		
 p536	shmoergh/moduleur	modules/02-vco/electronics/ui/vco-ui.kicad_pcb	cpl-ready	1	0	0	0	20260206		
 p537	shmoergh/moduleur	modules/03-sidechain-mixer/electronics/core/sidechain-mixer-core.kicad_pcb	parts-identified	46	46	46	0	20260206		
 p537	shmoergh/moduleur	modules/03-sidechain-mixer/electronics/ui/sidechain-mixer-ui.kicad_pcb	no-smd	0	0	0	0	20260206		
@@ -441,6 +442,7 @@ p849	niektb/sluisbrinkie-eurorack-published	Sluisbrinkie Shannon/kicad/fv1_front
 p849	niektb/sluisbrinkie-eurorack-published	Sluisbrinkie Shannon/kicad/fv1_module/fv1_module.kicad_pcb	cpl-ready	65	9	3	64	20241229		
 p850	niektb/sluisbrinkie-eurorack-published	Sluisbrinkie Toepler+/Hardware/toepler_plus/toepler_plus.kicad_pcb	needs-cleanup	109	9	0	0	20240108	issue[smd_pads,_no_smd_attr]=5	toepler_pro:SOT95P280X145-6N x1, toepler_pro:SOIC127P790X216-8N x1, toepler_pro:QFN40P700X700X90-57N x1, toepler_pro:CHIP-LED0603 x1
 p850	niektb/sluisbrinkie-eurorack-published	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpcb/toepler_plus_frontpcb.kicad_pcb	cpl-ready	3	0	0	0	20240108		
+p851	hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	needs-cleanup	161	0	0	2	20211014	issue[smd_pads,_no_smd_attr]=1	VesturSynthesis:DIL8-SMD x1
 p851	hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	cpl-ready	97	0	0	0	20211014		
 p853	hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	needs-cleanup	72	0	0	38	20211014	issue[smd_pads,_no_smd_attr]=72; issue[no_schematic_link]=72	boards:M1206 x74, boards:C1206 x26, boards:153CLV-0505 x8, boards:L2012C x6
 p866	mzuelch/CATs-Eurosynth	Modules/HAGIWO/Arduino VCO/Electronics/Main/Arduino VCO Main.kicad_pcb	cpl-ready	34	0	0	34	20171130		
@@ -559,6 +561,8 @@ p1213	lennartquerter/euro-rack-synth	modules/filters/1-3320/kiCad/3320.kicad_pcb
 p1214	lennartquerter/euro-rack-synth	modules/filters/2-low-orbit/kiCad/low-orbit.kicad_pcb	no-smd	0	0	0	0	20241229		
 p1216	lennartquerter/euro-rack-synth	modules/sequencers/1-sensei/kiCad/sensei.kicad_pcb	no-smd	0	0	0	0	20241229		
 p1217	lennartquerter/euro-rack-synth	modules/utility/1-midi-2-cv/kiCad/control/midi-2-cv.kicad_pcb	needs-cleanup	113	0	0	95	20260206	issue[bad/duplicate_ref]=2	Package_TO_SOT_SMD:SOT-23 x2
+p1218	lennartquerter/euro-rack-synth	modules/utility/10-folder-sampler/kiCad/brain/sample-player-brain.kicad_pcb	cpl-ready	132	0	0	0	20260901		
+p1218	lennartquerter/euro-rack-synth	modules/utility/10-folder-sampler/kiCad/control/folder-sample-player.kicad_pcb	cpl-ready	144	0	0	15	20260901		
 p1220	lennartquerter/euro-rack-synth	modules/utility/2-quantizer/kiCad/quantizer_brain/quantizer_brain.kicad_pcb	cpl-ready	69	0	0	49	20260901		
 p1220	lennartquerter/euro-rack-synth	modules/utility/2-quantizer/kiCad/quantizer_control/quantizer_control.kicad_pcb	cpl-ready	68	0	0	40	20260901		
 p1221	lennartquerter/euro-rack-synth	modules/utility/3-clock-divider/kiCad/chrono-divider.kicad_pcb	no-smd	0	0	0	0	20240108		

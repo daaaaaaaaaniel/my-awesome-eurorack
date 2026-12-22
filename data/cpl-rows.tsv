@@ -247,7 +247,7 @@ p532	rheslip/2HPico-Eurorack-Module-Hardware	4HPico DSP	cpl-ready	shipped files	
 p533	rheslip/2HPico-Eurorack-Module-Hardware	4HPico	cpl-ready	board		cpl-ready		
 p534	shmoergh/moduleur	Multiples x Attenuator	no-smd	shipped files		no-smd	no-smd	0
 p535	shmoergh/moduleur	PSU	no-smd	shipped files		no-smd	no-smd	0
-p536	shmoergh/moduleur	VCO	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
+p536	shmoergh/moduleur	VCO	cpl-ready	shipped files		cpl-ready	cpl-ready	18
 p537	shmoergh/moduleur	Sidechain Mixer	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
 p538	shmoergh/moduleur	VCF	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p539	shmoergh/moduleur	ADSR + VCA	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
@@ -341,7 +341,7 @@ p847	niektb/sluisbrinkie-eurorack-published	Braun	cpl-ready	shipped files		cpl-r
 p848	niektb/sluisbrinkie-eurorack-published	DIVN	cpl-ready	board		cpl-ready		
 p849	niektb/sluisbrinkie-eurorack-published	Shannon	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p850	niektb/sluisbrinkie-eurorack-published	Toepler+	cpl-ready	shipped files		needs-cleanup	cpl-ready	0
-p851	hallmar/Eurorack-Modules	Fjöl	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p851	hallmar/Eurorack-Modules	Fjöl	cpl-ready	shipped files		needs-cleanup	cpl-ready	25
 p853	hallmar/Eurorack-Modules	Polyg v2	needs-cleanup	board		needs-cleanup		
 p858	supersynthesis/eurorack	PHRSR	cpl-ready	shipped files			cpl-ready	
 p859	supersynthesis/eurorack	ROOM	cpl-ready	shipped files			cpl-ready	
@@ -454,6 +454,7 @@ p1213	lennartquerter/euro-rack-synth	3320	no-smd	board		no-smd
 p1214	lennartquerter/euro-rack-synth	Low Orbit	no-smd	board		no-smd		
 p1216	lennartquerter/euro-rack-synth	Sensei	no-smd	board		no-smd		
 p1217	lennartquerter/euro-rack-synth	Midas	needs-cleanup	board		needs-cleanup		
+p1218	lennartquerter/euro-rack-synth	Sample Folder Player	cpl-ready	shipped files		cpl-ready	cpl-ready	2
 p1220	lennartquerter/euro-rack-synth	Magician / Rota Fortunae	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p1221	lennartquerter/euro-rack-synth	Chrono Divider	no-smd	board		no-smd		
 p1222	lennartquerter/euro-rack-synth	Active Mult	no-smd	board		no-smd		

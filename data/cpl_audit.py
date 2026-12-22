@@ -34,6 +34,8 @@ for m in rows:
         hit = [p for p in scope if at(p, x)] or [p for p in tree if at(p, x)]
         if len(hit) > 1 and m["id"] in PINS:   # two versions with one file name (p1252 hardware/v1, v2): the pinned one counts
             hit = [p for p in hit if re.search(PINS[m["id"]], p, re.I)] or hit
+        if len(hit) > names.count(x):   # KiCad's own backup copies beside the board (p1218 _restore_backup_*/) never count
+            hit = [p for p in hit if not re.search(r"backup[^/]*/", p, re.I)] or hit
         # the same file name counted more than once (Moduleur PSU: files=2: psu.kicad_pcb, psu.kicad_pcb)
         # = that many boards of that name: take them all when the numbers agree
         if len(hit) != 1 and len(hit) != names.count(x): unres.append((m["id"], x, len(hit))); continue
