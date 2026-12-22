@@ -45,6 +45,7 @@ DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = rep
 python3 "$DATA/sheets.py" --require .xlsx || exit 3   # before the first line of output (d 2026-12-21)
 INV="${INV:-$DATA/inventory.tsv}"
 TREES="${TREES:-$DATA/trees}"
+python3 -S -E "$DATA/repofile.py" --check || exit 3   # store or backup missing: stop before anything is downloaded or written
 
 # panel hardware / mechanical — never counted as THT passives (KiCad footprint names)
 PANEL='Potentiometer|LED_THT|LED_D|Connector|PinHeader|Pin_Header|Jack|Switch|Button|MountingHole|TestPoint|Fiducial|Screw|Socket|Terminal|Encoder|Display|Buttons|NetTie|Logo|Symbol|WEEE|ROHS|SLOT'

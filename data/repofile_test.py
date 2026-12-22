@@ -28,6 +28,14 @@ def broken(*a): raise R.Failed("no network")
 R._download = broken; os.unlink(q); ok.append(("failed download is an error and is not stored", fails("small.zip", R.Failed) and not os.path.exists(q)))
 R._download = lambda *a: b"<html>"; ok.append(("download with the wrong contents refused", fails("small.zip", R.Failed) and not os.path.exists(q)))
 ok.append(("backup untouched", before == sorted((p, os.stat(p).st_mtime_ns) for d, _, fs in os.walk(R.BACK) for p in (os.path.join(d, f) for f in fs))))
+def stops():
+    R._ready[0] = False
+    try: R.ready(); return False
+    except SystemExit as e: return e.code == 3
+S, B = R.STORE, R.BACK; os.environ.pop("EURORACK_BACKUP", None); sys.stderr = open(os.devnull, "w")
+ok.append(("store and backup present: runs, and remembers the backup", not stops() and os.path.exists(S + "/used-with-backup")))
+R.BACK = None; ok.append(("backup gone since: stops", stops())); os.environ["EURORACK_BACKUP"] = "none"; ok.append(("... unless it is switched off on purpose", not stops()))
+R.STORE = T + "/elsewhere"; ok.append(("no store: stops and makes none", stops() and not os.path.exists(R.STORE))); R.STORE, R.BACK = S, B; sys.stderr = sys.__stderr__
 AI = ["CLAUDE.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
 NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml"]
 ok.append(("paths for AI agents", all(map(R.for_agents, AI)) and not any(map(R.for_agents, NOT))))

@@ -5,6 +5,8 @@
   python3 data/repofile.py --size REPO REF PATH   its size in bytes (nothing downloaded: a file on disk, else an HTTP HEAD)
   python3 data/repofile.py --index [REPO...]      fetch the hash lists of the pinned commits (default: every table repo)
   python3 data/repofile.py --stats                what the store holds
+  python3 data/repofile.py --check                exit 3 with a message when the store or the backup is not where it was (see ready)
+  python3 data/repofile.py --new-store            start an empty store, on purpose
   exit codes: 0 found, 22 no such file at that commit, 4 skipped (addressed to AI agents), 1 could not be fetched
 In Python: get(repo, ref, path) -> bytes, or raises Missing / Skipped / Failed; get_or_none() reports those and returns None.
 
@@ -50,9 +52,26 @@ def _setting(name, default):
     return None if v == "none" else v
 STORE = _setting("EURORACK_STORE", os.path.join(_main_checkout(), ".file-store"))
 BACK = _setting("EURORACK_BACKUP", BACKUP)
-if BACK and not os.path.isdir(BACK):
-    if os.environ.get("EURORACK_BACKUP"): sys.exit(f"repofile.py: EURORACK_BACKUP is not a folder: {BACK}")   # asked for by name: say so
+if BACK and not os.path.isfile(os.path.join(BACK, "ASSET-MANIFEST.json")):
+    if os.environ.get("EURORACK_BACKUP"): sys.exit(f"repofile.py: EURORACK_BACKUP holds no backup (no ASSET-MANIFEST.json): {BACK}")   # asked for by name: say so
     BACK = None
+
+_ready = [False, False]; _said = threading.Lock()
+def ready():
+    """Stop before anything is downloaded when the store is missing, or was used with a backup that is now missing: the scripts
+    would quietly download everything again (d, 2026-12-22; e.g. a container started without docker/run.sh)"""
+    if _ready[0] or not STORE: return
+    mark = os.path.join(STORE, "used-with-backup"); why = None
+    if not os.path.isdir(os.path.join(STORE, "trees")):
+        why = f"no file store at {STORE}" + ("" if BACK else ", and no backup") + ". If a new, empty one is right: python3 data/repofile.py --new-store"
+    elif not BACK and os.path.exists(mark) and os.environ.get("EURORACK_BACKUP") != "none":
+        why = "the backup this store was used with is not there. If going on without it is right: set EURORACK_BACKUP=none"
+    if why:
+        with _said:   # once, however many threads ask
+            if not _ready[1]: _ready[1] = True; print(f"repofile.py: STOPPED, nothing downloaded: {why}\n  In the Linux container, start with docker/run.sh, which connects both.", file=sys.stderr, flush=True)
+        sys.exit(3)
+    if BACK and not os.path.exists(mark): _add(mark, b"")
+    _ready[0] = True
 
 def blob_hash(d): return hashlib.sha1(b"blob %d\0" % len(d) + d).hexdigest()
 def _read(p):
@@ -166,7 +185,7 @@ def _download(repo, ref, path):
 def _pinned(ref): return len(ref) >= 7 and all(c in "0123456789abcdef" for c in ref)   # a branch name can move: never stored
 def get(repo, ref, path):
     if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")
-    t = tree(repo, ref) if STORE and _pinned(ref) else None
+    ready(); t = tree(repo, ref) if STORE and _pinned(ref) else None
     if t is None: return _download(repo, ref, path)
     h = _hash_of(t, path)
     if h is None:
@@ -186,7 +205,7 @@ def get_or_none(repo, ref, path):
 def say(e): print(("skipped: " if isinstance(e, Skipped) else "not fetched: ") + str(e), file=sys.stderr, flush=True)
 def size(repo, ref, path):
     if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")
-    t = tree(repo, ref) if STORE and _pinned(ref) else None; h = _hash_of(t, path) if t else None
+    ready(); t = tree(repo, ref) if STORE and _pinned(ref) else None; h = _hash_of(t, path) if t else None
     if h:
         d = _on_disk(repo, path, h)[0]
         if d is not None: return len(d)
@@ -198,6 +217,10 @@ def size(repo, ref, path):
     return int(n[-1])
 
 def main(a):
+    if a[:1] == ["--check"]: ready(); return 0
+    if a[:1] == ["--new-store"]:
+        if not STORE: sys.exit("no store")
+        os.makedirs(os.path.join(STORE, "trees"), exist_ok=True); print("store:", STORE); return 0
     if a[:1] == ["--stats"]:
         if not STORE: sys.exit("no store")
         for k in ("blobs", "trees", "backup-index"):
@@ -206,7 +229,7 @@ def main(a):
         print("store:", STORE); print("backup:", BACK or "none"); return 0
     if a[:1] == ["--index"]:
         if not STORE: sys.exit("no store")
-        import concurrent.futures as cf
+        ready(); import concurrent.futures as cf
         L = [l.rstrip("\r\n").split("\t") for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8")][1:]
         want = set(a[1:])
         if not want:

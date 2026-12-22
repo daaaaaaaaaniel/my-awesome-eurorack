@@ -13,6 +13,7 @@
 #   A board whose size cannot be had is reported on stderr and the file is left in the tree.
 DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TREES="${TREES:-$DATA/trees}"; INV="${INV:-$DATA/inventory.tsv}"; OUT="$DATA/kicad-stubs.tsv"
+python3 -S -E "$DATA/repofile.py" --check || exit 3   # store or backup missing: stop before anything is downloaded or written
 [ -s "$OUT" ] || printf 'repo\tsha\tpath\tbytes\n' > "$OUT"
 if [ $# -eq 0 ]; then set -- $(tail -n +2 "$INV" | cut -f2 | tr -d '\r'); fi
 for r in "$@"; do
