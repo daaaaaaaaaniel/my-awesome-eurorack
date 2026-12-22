@@ -402,8 +402,21 @@ and set `bom` = y. Only rows with a non-HTML html-boms entry could change at v25
 (`[superseded, not counted: ...]`). That is a guess from names - a "v2" can be a different
 circuit (bummbummgarage `vca-0.1` / `vca-0.2`) - so `generate.py` puts every such row on the
 "review components" queue. Bare numbers without `v`/`rev` are never read as versions.
-`data/rerun_rows.py [--apply]` re-runs every detector-derived row (preview without `--apply`);
-it pins hand-split rows (`(SMD)` / `(THT)` names) to their recorded files.
+
+**Re-running rows** (GitHub issue #6, 2026-12-22). `data/rerun_rows.py [--apply]` re-runs every detector-derived row (a preview
+without `--apply`). **A row's verdict comes from the files it recorded in `comp_basis`.** Each folder is searched first; where
+the search finds other files than a row recorded, the row is run again on the recorded ones and that result counts. So a run with
+no options and no detector change must report 0 changed verdicts.
+- **`New files`** at the end of the report lists what a search counts and no row of the folder recorded. They never change a
+  verdict by themselves; many were left out on purpose (another version, another row's board). Look at them after a repo's pinned
+  commit moves, or after an update that adds a new kind of file.
+- **`--search`** takes what the search finds: `rerun_rows.py --search --ids=p1,p2` for the rows whose new files should count. It
+  never applies to rows that share a folder, are one build of a split folder (name ends in `(SMD)` / `(THT)`) or are in
+  `data/comp_pins.tsv`: a search would pool other boards into them. Change such a row's files with a line in `comp_pins.tsv`.
+- `KEPT` / `FAILED` rows were not judged and keep their old stamp: a recorded file is missing or its name is there twice, or a row
+  that recorded no files now has some. After a detector change `generate.py` refuses them until each is settled, as above.
+- Superseded files are never passed on as recorded files (without the newer one beside them they would count, p705); their
+  `[superseded, not counted: ...]` note is carried over.
 
 **Multi-board folders are always flagged** (d's ruling relayed by Fable, messages/2026-09-26-0130;
 applied 2026-09-26 pending d's direct yes; the board + panel PCB exemption is Opus's proposal).
@@ -586,10 +599,7 @@ A rule change must come from a repo, never from the machine. When a script misbe
 - `.venv` has no Pillow (2026-12-22): `panel_photos.py` stops and says so; run it, and `commit_chunk.py`, through `docker/run.sh`.
 - GNU-only commands fail silently on macOS: `xargs -d` (replaced by `bn` in components.sh), `mktemp --suffix`,
   `split -n` (prefetch.sh - not ported: run components.sh / extract.sh directly), `timeout`. grep is ugrep.
-- Rows sharing a folder (GroundGrown, TINRS Production) or recorded with a one-off file filter must be re-run with
-  `rerun_rows.py --pin-all`; without it every board in the folder is pooled into each row. Rows with a folder to
-  themselves run unpinned: pinning drops boards the row only recorded as superseded-by (MI ripples_v90.brd), and with
-  them the `[superseded, not counted: ...]` note.
+- `--pin-all` is gone: `rerun_rows.py` uses each row's recorded files by itself (see "Re-running rows").
 
 ## Transport — verified facts about this environment
 

@@ -1,10 +1,22 @@
 #!/usr/bin/env python3
-"""Re-run components.sh over every detector-derived row of data/modules.tsv at the current
-DETECTOR_VERSION, pinned to the files each row recorded (files=N: a, b -> filter), keeping any
-hand-written suffix after the tally. Writes a report; applies changes only with --apply."""
-import csv, os, re, subprocess, sys
+"""Re-run components.sh over every detector-derived row of data/modules.tsv at the current DETECTOR_VERSION. A report;
+changes are applied only with --apply. Hand-written notes after the tally are kept, and so is the verdict they defend (HELD).
+
+A row's verdict comes from the files it recorded in comp_basis (issue #6, 2026-12-22). Each folder is searched first; when the
+search finds other files than the row recorded, the row is run again on the recorded ones and that result counts. Files the
+row did not record are listed under "New files", as something to look at: they never change a verdict by themselves.
+  --search      take what the search finds, for updates that add a new kind of file and for new files that were looked at
+                (use it with --ids). Rows that share a folder, are one build of a split folder (name ends in (SMD) / (THT)) or
+                are pinned in data/comp_pins.tsv stay on their own files even then: a search would pool other boards into them.
+  --ids=p1,p2   only these rows          --basis=REGEX  only rows whose comp_basis starts so
+  --blank       only rows with no verdict          --part=i/n  every n-th row by id"""
+import os, re, subprocess, sys
+from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import scope as SC
-APPLY = "--apply" in sys.argv
+for a in sys.argv[1:]:   # a mistyped option must not pass unnoticed
+    if a == "--pin-all": print("note: --pin-all is no longer needed; recorded files are always used")
+    elif not re.match(r"--(apply|search|blank)$|--(ids|basis|part)=", a): sys.exit(f"rerun_rows.py: unknown option {a}")
+APPLY = "--apply" in sys.argv; SEARCH = "--search" in sys.argv
 def qsplit(x):
     """split a record on tabs outside double-quoted fields (licence quotes can hold tabs)"""
     out, cur, q = [], [], False
@@ -27,105 +39,154 @@ DET = re.compile(r"^(kicad footprints|BOM[ (]|easyeda|eagle|ibom|gerber paste\+d
 MACHINE = re.compile(r"^(; (fetch failed for \d+ other|\d+ \.kicad_pcb under 100 bytes|stencil copy not counted|backup copy not counted|"
                      r"backup counted|autosave copy not counted|faceplate PCB not counted)[^;]*)+")
 TALLY = re.compile(r"smd_ic=\d+(?: panel=\d+)?")   # panel=N (PANEL_COUNT) is part of the tally, not a hand note
-jobs = []; KEPT = []
 # --basis=REGEX: re-run only rows whose comp_basis matches (a change confined to one detector
 # path cannot move rows decided by another; only rows actually re-run get the new detector_version)
 BA = [a[8:] for a in sys.argv if a.startswith("--basis=")]
 IDS = set(",".join(a[6:] for a in sys.argv if a.startswith("--ids=")).split(",")) - {""}
+PA = [a for a in sys.argv if a.startswith("--part=")]
 # data/comp_pins.tsv (id, file_filter, basis): rows pinned to named board files by a ruling
 PINS = {}
 if os.path.exists("data/comp_pins.tsv"):
     for pl in open("data/comp_pins.tsv").read().splitlines()[1:]:
         if pl.strip(): pid, pf = pl.split("\t")[:2]; PINS[pid] = pf
+
+def hand_note(rest):
+    """what a person wrote after the tally, without components.sh's own remarks. A note right after such a remark starts at
+    the ' - ' that follows its last file name (p243: the remark swallowed the note up to its ';', found 2026-12-22)"""
+    if not MACHINE.match(rest): return rest
+    m = re.search(r"\.\w+( - .*\(v\d+ reads [^()]*\))$", rest)
+    return m.group(1) if m else MACHINE.sub("", rest)
+def counted(basis):
+    """the files a basis says were counted; [] when it names none. Names may hold ( ) and ,"""
+    m = re.search(r"\(files=\d+: (.*?)\): smd=", basis) or re.search(r"\(files=\d+: ([^)]*)\)", basis)
+    return [x.strip() for x in m.group(1).split(", ") if x.strip()] if m else []
+SUP = re.compile(r" \[superseded, not counted: ([^\]]*)\]")
+def superseded(basis):
+    m = SUP.search(basis); return m.group(1).split(", ") if m else []
+
+class Row: pass
+FOLDER = {}; rows = []   # FOLDER: (repo, module_dir) -> every row of the table in it, re-run or not
 for n, l in enumerate(L[1:], 1):
     if not l: continue
-    f = qsplit(l); b = f[ix["comp_basis"]]
-    if not DET.match(b): continue
-    if BA and not re.match(BA[0], b): continue
-    if IDS and f[ix["id"]] not in IDS: continue   # --ids=p1,p2: re-run only these rows (v23)
+    f = qsplit(l); w = Row(); w.n, w.f, w.id, w.repo, w.basis = n, f, f[ix["id"]], f[ix["repo"]], f[ix["comp_basis"]]
+    w.md = f[ix["module_dir"]] or "."   # never an empty field: bash read collapses empty TSV fields
+    w.key = (w.repo, w.md); FOLDER.setdefault(w.key, []).append(w)
+    if not DET.match(w.basis): continue
+    w.rec = counted(w.basis)
+    if BA and not re.match(BA[0], w.basis): continue
+    if IDS and w.id not in IDS: continue   # --ids=p1,p2: re-run only these rows (v23)
     if "--blank" in sys.argv and f[ix["components"]]: continue   # v22: only rows with no verdict can change
-    fm = re.search(r"\(files=\d+: (.*?)\): smd=", b) or re.search(r"\(files=\d+: ([^)]*)\)", b)   # names may hold ( ) and ,
-    # pin to the recorded files only for rows split by hand from one folder (their name says
-    # which build); otherwise re-run unpinned so new sources (e.g. Eagle, v15) are seen
-    split = re.search(r"\((SMD|THT)\)$", f[ix["module_name"]]) and fm
-    filt = "|".join(re.escape(x.strip()) + "$" for x in fm.group(1).split(",")) if split else ""
-    # --pin-all: a change to how files are COUNTED (not which are found) re-runs each row on the
-    # files it recorded, counted and superseded alike, so flat-folder board rows keep their scope
-    if "--pin-all" in sys.argv and fm:
-        sm = re.search(r"\[superseded, not counted: ([^\]]*)\]", b)
-        names = fm.group(1).split(", ") + (sm.group(1).split(", ") if sm else [])
-        # (^|/): a name matches at a path boundary only - "minion.kicad_pcb$" also matched
-        # midi_minion.kicad_pcb and pooled the MIDI Minion into p181 (found 2026-09-28)
-        filt = "|".join("(^|/)" + re.escape(x.strip()) + "$" for x in names if x.strip())
-        if "--with-html" in sys.argv: filt += r"|\.html?$"
-    filt = PINS.get(f[ix["id"]], filt)
-    md = f[ix["module_dir"]] or "."   # never an empty field: bash read collapses empty TSV fields
-    # Recorded files outside the row's folder (sub-boards pooled from sibling folders, p511) are
-    # passed as components.sh's 4th column; one that cannot be found exactly once in the repo tree
-    # keeps the row as it is (reported), so a re-run never silently drops a board (2026-09-28).
-    extra = ""
-    if "--pin-all" in sys.argv and fm and f[ix["id"]] not in PINS:
-        scope = SC.modulefiles(f[ix["repo"]], md)[1]
-        tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
-        at = lambda p, x: p == x or p.endswith("/" + x)
-        xb = [l.split("\t")[3] for l in open("data/html-boms.tsv", encoding="utf-8").read().splitlines()[1:]
-              if l.count("\t") >= 3 and l.split("\t")[1] == f[ix["repo"]] and l.split("\t")[2] == md]   # components.sh adds these itself
-        out_ = [x.strip() for x in names if x.strip() and not any(at(p, x.strip()) for p in scope + xb)]
-        hits = {x: [p for p in tree if at(p, x)] for x in out_}
-        if any(len(v) != 1 for v in hits.values()):
-            KEPT.append(f"KEPT    {f[ix['id']]} {f[ix['repo']]}: recorded file(s) not found once in the tree: "
-                        + ", ".join(f"{x} ({len(v)})" for x, v in hits.items() if len(v) != 1))
-            continue
-        extra = "|".join(v[0] for v in hits.values())
-    if f[ix["id"]] in PINS:
+    # --part=i/n: only every n-th row (run the parts one after another, each with --apply). By row id, not list position:
+    # applying one part changes which rows match --basis, and position slices then skip or repeat rows (seen 2026-09-26)
+    if PA:
+        i, n_ = map(int, PA[0][7:].split("/"))
+        if int(re.sub(r"\D", "", w.id) or 0) % n_ != i: continue
+    rows.append(w)
+for w in rows:   # rows whose files were picked by hand from a folder holding more: never judged on a search
+    w.fixed = w.id in PINS or len(FOLDER[w.key]) > 1 or bool(re.search(r"\((SMD|THT)\)$", w.f[ix["module_name"]]))
+
+def detect(jobs):
+    """run components.sh once over [(repo, module_dir, file filter, extra paths)] -> its output columns, one list per job"""
+    if not jobs: return []
+    inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for r, md, flt, ex in jobs)
+    run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
+    if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
+    for l in run.stderr.splitlines():
+        if l.startswith(("unreadable: ", "not fetched: ", "skipped: ", "note: ")): print(l)
+    assert len(out) == len(jobs), (len(out), len(jobs))
+    return [o.split("\t") for o in out]
+
+def tree(repo): return open(os.path.join("data", "trees", repo.replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
+def pin(w):
+    """(filter, extra paths, None) that make components.sh read the row's own files only, or (None, None, why not)"""
+    scope = SC.modulefiles(w.repo, w.md)[1]
+    if w.id in PINS:
         # a pin naming a board outside the row's folder (p1175 MiniDiv: hardware/circuit/ is a module folder of its own,
         # and an old version has the same file name): pass the tree's matches, only when the folder itself has none
-        scope = SC.modulefiles(f[ix["repo"]], md)[1]
-        if not any(re.search(filt, x, re.I) for x in scope):
-            tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
-            extra = "|".join(x for x in tree if re.search(filt, x, re.I))
-    jobs.append((n, f[ix["repo"]], md, filt, b, extra))
-# --part=i/n: only every n-th job starting at i (a sandboxed shell call has a time limit;
-# run the parts one after another, each with --apply)
-pa = [a for a in sys.argv if a.startswith("--part=")]
-if pa:
-    # by row id, not list position: applying one part changes which rows match --basis, and
-    # position slices then skip or repeat rows (seen 2026-09-26 on the v21 re-run)
-    i, n_ = map(int, pa[0][7:].split("/")); jobs = [j for j in jobs if int(re.sub(r"\D", "", qsplit(L[j[0]])[0]) or 0) % n_ == i]
-inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for _, r, md, flt, _, ex in jobs)
-run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
-if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
-for l in run.stderr.splitlines():
-    if l.startswith(("unreadable: ", "not fetched: ", "skipped: ", "note: ")): print(l)
-assert len(out) == len(jobs), (len(out), len(jobs))
-changed = 0; rep = []; ran = set()
-for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):
-    c = o.split("\t"); f = qsplit(L[n])
+        flt = PINS[w.id]; inside = any(re.search(flt, x, re.I) for x in scope)
+        return flt, "" if inside else "|".join(x for x in tree(w.repo) if re.search(flt, x, re.I)), None
+    # Superseded files are left out: without the newer file beside them they would count (p705 ripples_v40.brd, whose
+    # ripples_v90.brd is named nowhere). A file inside a zip ("x.zip!board.json") is pinned by its zip.
+    names = list(dict.fromkeys(x.split("!")[0] for x in w.rec))
+    # (^|/): a name matches at a path boundary only - "minion.kicad_pcb$" also matched
+    # midi_minion.kicad_pcb and pooled the MIDI Minion into p181 (found 2026-09-28)
+    flt = "|".join("(^|/)" + re.escape(x) + "$" for x in names)
+    # Recorded files outside the row's folder (sub-boards pooled from sibling folders, p511) are passed as components.sh's
+    # 4th column; one that is not found exactly once in the repo tree keeps the row as it is (2026-09-28)
+    at = lambda p, x: p == x or p.endswith("/" + x)
+    xb = [l.split("\t")[3] for l in open("data/html-boms.tsv", encoding="utf-8").read().splitlines()[1:]
+          if l.count("\t") >= 3 and l.split("\t")[1] == w.repo and l.split("\t")[2] == w.md]   # components.sh adds these itself
+    hits = {x: [p for p in tree(w.repo) if at(p, x)] for x in names if not any(at(p, x) for p in scope + xb)}
+    lost = [f"{x} ({len(v)})" for x, v in hits.items() if len(v) != 1]
+    if lost: return None, None, "recorded file(s) not found once in the tree: " + ", ".join(lost)
+    return flt, "|".join(v[0] for v in hits.values()), None
+
+# 1. search each folder once, whatever the rows recorded
+keys = list(dict.fromkeys(w.key for w in rows))
+FOUND = dict(zip(keys, detect([(r, md, "", "") for r, md in keys])))
+# 2. a row is judged on that search only when it found exactly the recorded files; otherwise on the recorded files
+rep = []; again = []; new = {}; nrec = 0
+def keep(w, why, tag="KEPT   "): w.res = None; rep.append(f"{tag} {w.id} {w.repo}: {why} - row kept, not stamped")
+for w in rows:
+    s = FOUND[w.key]; have = counted(s[3]); failed = s[3].startswith("fetch failed"); w.res = s
+    if failed and not w.rec: keep(w, s[3][:120], "FAILED "); continue
+    same = Counter(have) == Counter(w.rec) and not failed
+    if not same and not failed:
+        known = Counter()   # per file name, the most often any one row of this folder recorded it
+        for o in FOLDER[w.key]: known |= Counter(counted(o.f[ix["comp_basis"]])) | Counter(superseded(o.f[ix["comp_basis"]]))
+        more = Counter(have) - known
+        if more: new.setdefault(w.key, (more, known, []))[2].append(w)
+    if w.id in PINS or not same and w.rec and (w.fixed or failed or not SEARCH):
+        nrec += 1; flt, extra, why = pin(w)
+        if why: keep(w, why)
+        else: again.append((w, flt, extra))
+        if failed: rep.append(f"SEARCH  {w.id} {w.repo}: not searched for new files, {s[3][:60]}")
+    elif not same and (w.fixed or not SEARCH): keep(w, "no files recorded, but the search now finds some (see New files)")
+for (w, _, _), c in zip(again, detect([(w.repo, w.md, flt, ex) for w, flt, ex in again])):
+    w.res = c; over = Counter(counted(c[3])) - Counter(w.rec)
+    if over and w.id not in PINS:   # same file name twice in the folder, or a BOM since added to html-boms.tsv
+        keep(w, f"cannot be run on its recorded files alone, also read: {', '.join(over)} (pin it in data/comp_pins.tsv)"); continue
+    m = SUP.search(w.basis)   # still true of the recorded files, but only a search can say it
+    if m and not SUP.search(c[3]) and counted(c[3]):
+        c[3] = re.sub(r"(?= \[(?:panel hardware only|unclassified:|no package named)| \(files=)", lambda _: m.group(0), c[3], count=1)
+
+changed = 0; ran = set()
+for w in rows:
+    c, f, oldb = w.res, w.f, w.basis
+    if c is None: continue
     suf = ""
     m = TALLY.search(oldb)
-    if m: suf = MACHINE.sub("", oldb[m.end():])
+    if m: suf = hand_note(oldb[m.end():])
     newb = c[3] + (suf if suf and not TALLY.search(suf) else "")
     # a fetch that failed proves nothing: keep the row and its stamp (a network blip once could blank a good row)
-    if c[3].startswith("fetch failed"):
-        rep.append(f"FAILED  {f[ix['id']]} {r}: {c[3][:120]} - row kept, not stamped"); continue
-    ran.add(n)
-    nf = lambda x: (re.search(r"\(files=(\d+)", x) or [0, "?"])[1]
-    if nf(oldb) != nf(c[3]) and f[ix["id"]] not in PINS:
-        rep.append(f"FILES   {f[ix['id']]} {r}: files {nf(oldb)} -> {nf(c[3])}")
+    if c[3].startswith("fetch failed"): keep(w, c[3][:120], "FAILED "); continue
+    ran.add(w.n)
+    if Counter(counted(c[3])) != Counter(w.rec):
+        rep.append(f"FILES   {w.id} {w.repo}: counted {', '.join(counted(c[3])) or 'none'}; recorded {', '.join(w.rec) or 'none'}")
     # a hand-written note after the tally means a person judged this row: never overwrite its
     # verdict mechanically (p918 was blanked by hand and v22 re-set it) - report it instead
     if suf.strip() and (f[ix["components"]], f[ix["comp_conf"]]) != (c[2], c[4]):
-        rep.append(f"HELD    {f[ix['id']]} {r}: hand note kept, detector now says {c[2] or '-'}/{c[4]} - review")
+        rep.append(f"HELD    {w.id} {w.repo}: hand note kept, detector now says {c[2] or '-'}/{c[4]} - review")
         c = c[:2] + [f[ix["components"]], c[3], f[ix["comp_conf"]]] + c[5:]; newb = oldb
     if (f[ix["components"]], f[ix["comp_conf"]]) != (c[2], c[4]):
-        changed += 1; rep.append(f"CHANGED {f[ix['id']]} {r} [{md or '.'}]: {f[ix['components']] or '-'}/{f[ix['comp_conf']]} -> {c[2] or '-'}/{c[4]} | {c[3][:160]}")
-    elif "superseded" in c[3] or "eagle brd" in c[3]:
-        rep.append(f"same    {f[ix['id']]} {r}: {c[3][:160]}")
+        changed += 1; rep.append(f"CHANGED {w.id} {w.repo} [{w.md}]: {f[ix['components']] or '-'}/{f[ix['comp_conf']]} -> {c[2] or '-'}/{c[4]} | {c[3][:160]}")
+    elif newb != oldb: rep.append(f"TEXT    {w.id} {w.repo}: same verdict, basis now reads: {newb[:300]}")
     f[ix["components"]], f[ix["comp_conf"]], f[ix["comp_basis"]] = c[2], c[4], newb
-    L[n] = "\t".join(f)
-# per-row stamps (d 2026-10-23): only rows actually re-run get the current version
-L = [L[0]] + ["\t".join(qsplit(x)[:ix["detector_version"]] + [DV] + qsplit(x)[ix["detector_version"] + 1:]) if x and k in ran else x
-              for k, x in enumerate(L[1:], 1)]
-print(f"{pa[0] if pa else 'all'}: rows re-run: {len(jobs)}; verdict/confidence changed: {changed}")
-print("\n".join(rep + KEPT))
+    f[ix["detector_version"]] = DV   # per-row stamps (d 2026-10-23): only rows actually re-run get the current version
+    L[w.n] = "\t".join(f)
+print(f"{PA[0] if PA else 'all'}: rows re-run: {len(ran)} of {len(rows)}; verdict/confidence changed: {changed}; "
+      f"judged on their recorded files because the search found others: {nrec}")
+if rep: print("\n".join(rep))
+if new: print(f"New files (counted by a search, recorded by no row of the folder; {len(new)} folders): look at them, no verdict was changed by them"
+              if not SEARCH else f"New files ({len(new)} folders):")
+IN = {}   # (repo, file name) -> ids of the rows that counted it: a new file here can be another row's board
+for ws in FOLDER.values():
+    for w in ws:
+        for x in counted(w.basis): IN.setdefault((w.repo, x), []).append(w.id)
+for (r, md), (more, known, ws) in new.items():
+    s = FOUND[(r, md)]; w = ws[0]
+    names = [("another " if known[x] else "") + x + (f" x{k}" if k > 1 else "")
+             + (f" (in {', '.join(IN[r, x][:3])})" if (r, x) in IN and not known[x] else "") for x, k in more.items()]
+    print(f"NEW     {', '.join(w.id for w in ws)} {r} [{md}]: {', '.join(names[:8])}{f' and {len(names) - 8} more' if len(names) > 8 else ''}"
+          + ("" if w.fixed else f" | the search reads {s[2] or '-'}/{s[4]}, the row {w.f[ix['components']] or '-'}/{w.f[ix['comp_conf']]}"))
 if APPLY: open(p, "w", newline="").write(NL.join(L)); print("applied")
