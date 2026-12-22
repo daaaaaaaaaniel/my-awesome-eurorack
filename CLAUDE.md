@@ -570,14 +570,18 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
 - **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
-  checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, repeats a short check and asks d for the
-  merge, the push and the issue to close. After d's yes: merge, test again, push, close the issue with a comment (what changed, commit, how checked, what is
+  checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, merges it in a throwaway copy, runs a
+  short check there and asks d for the merge, the push and the issue to close. After d's yes: merge, make sure the result is identical to the tested copy (only
+  if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
-  and lets not run the full check until substantial work has been done to warrant that'). `main` can be brought up to date at any time: it publishes nothing.
-- **`main` moves along with every push of the work branch** (d, 2026-12-22: 'sounds good to me, though there might be exceptions that i am not considering right now').
-  Claude on GitHub starts from `main`. The push still needs d's yes, which should name `main` too; if something speaks against moving it, say so when asking.
+  and lets not run the full check until substantial work has been done to warrant that').
+- **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
+  version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website').
+  So a push normally goes to the work branch only. After a full check (every module re-run, 0 unexplained changes; tests pass; the table builds) `main` moves to
+  exactly the commit that was checked, and the website is then updated from `main`. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
+  workflow files) can go to `main` earlier if d says so.
 - **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
   GitHub whether the repos marked `RECHECK ALLOWED` in `triage.tsv` / `skips.tsv` changed since they were last looked at, and
   lists only those. Look at each one listed, then record it: `python3 data/recheck.py --looked REPO [FOLDER] 'RESULT'`
