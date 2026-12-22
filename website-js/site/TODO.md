@@ -1,0 +1,99 @@
+# Website — next steps
+
+Branch `website`, generator `site/build.py`, output `docs/` (GitHub Pages, branch `website` / `docs`).
+Live: https://daaaaaaaaaniel.github.io/my-awesome-eurorack/
+Modelled on https://signalfunctionset.com/builds/ . Kept current by whichever session works on the site.
+
+Rulings recorded here are d's; dates are Helsinki.
+
+## Branch `website-js` (experiment, 2026-09-28)
+
+Module pages are `docs/m/<slug>.html` (flat, no per-module folders; d 03:48) stubs (static `<head>` + the module's record as inline JSON) drawn by `docs/module.js`
+(source `site/module.js`); "More by" cards load from `docs/cards.json`. Python decides what is shown,
+module.js how. `node site/render_pages.js --out DIR` renders all pages without a browser;
+`--compare <website-branch docs/>` checked all 1001 byte-identical to the static pages at 9e9d3047.
+
+- [ ] d: keep, merge into `website`, or drop. Merging means later `website` changes to module-page layout go
+      into `site/module.js` instead of `build_detail` (gone on this branch).
+- Known costs: no-JS visitors get only title, maker and source link; site.css / module.js are not
+      version-stamped in stubs (GitHub Pages caches them 10 min after a deploy); "More by" appears after a
+      second request (~175 KB cards.json, cached across pages).
+
+## Needs d's ruling (data layer)
+
+- [x] **Type categories, multi-tag or primary bucket?** — *multiple tags* (d, 2026-09-26 13:20).
+- [ ] **Review `data/type-categories.tsv`** — 753 draft rows, now in ModularGrid vocabulary (48 + 5 extras; d 2026-09-28 01:18); mark `status` `ok` (or fix `tags`) row by row or in bulk.
+      Vocabulary and soft spots in `data/type-categories.md`. The site already shows the draft tags,
+      labelled "draft", so they can be reviewed in context.
+- [x] **Licences as grants, several per module** (hardware / firmware / panel) — d, 2026-09-26 13:37.
+      Plan and rules in `data/licenses.md`; draft `data/license-map.tsv` (54 grants from 42 strings).
+- [x] Waft: "Creative Commons / MIT" → MIT (software) + CC BY-SA (docs) per OSHWA UK000005; `source` column added,
+      external evidence rule in `data/licenses.md` §8 (d, 2026-09-26 14:15).
+- [ ] **Review `data/license-map.tsv`** — mark `status` `ok` (3 of 55 done). Judgement calls are only the `custom`,
+      `unclear` and `not-open` rows and the scope readings listed at the end of `data/licenses.md`.
+- [ ] **Terms vocabulary** — as drafted (permissive · copyleft/share-alike · non-commercial · public domain ·
+      custom · none named · none found · not open · unclear), or fewer buckets? No "open source yes/no" boolean
+      unless d wants one defined as "names an OSI/OSHWA-approved licence".
+- [x] Sidebar shows **License terms (draft)** only; the per-family License facet is hidden (`?lic=` still works). UI spelling: "License" (d, 2026-09-26 14:17).
+- [ ] **Split the license facet by scope** (hardware licence / software licence)? Only ~60 rows state a
+      scope; unstated-scope grants would have to count under both. Deferred until the single facet annoys.
+- [ ] **Difficulty tier** — derive SFS-style tiers (🧊…🌋) from the footprint counts in `comp_basis`
+      (`smd=75 tht_passive=4 …`, ~550 Strong rows; blank otherwise)? Needs thresholds d agrees with and a
+      decision that a *derived* value may appear on the site at all (first thing there that isn't a quote from a repo).
+- [x] **Maker facet splits "A + B" creators** into separate makers, exact strings, deduplicated (d, 2026-09-26 13:26).
+- [x] `Rene Schmitz` → `René Schmitz` merged via `data/maker-aliases.tsv` (d, 2026-09-26 13:29).
+- [x] `mysticcircuits` → `Mystic Circuits`, `Allen-Synthesis` → `Allen Synthesis`, `nanassound` → `Nanas Sound` (d, 2026-09-26 13:29).
+- [ ] **Remaining maker near-duplicate** — `gerb-ster` / `gerbster` (only as "Roland + …", 1 + 8 rows). Data as recorded; merging is a row in
+      `data/maker-aliases.tsv` (site-side only; the CSV stays append-only), one ruling per pair.
+- [ ] **Scope** — include the non-open-source makers table from `claude/diy-commercial` as a second section
+      with a License filter (SFS does), or keep the site open-source only?
+
+## Data gaps the pipeline owes (working branch, not the site)
+
+- [ ] 337 rows with no mounting → phase 3b (Deferred pass). The site reflects whatever lands.
+- [ ] 131 rows in `data/needs-ruling.tsv` — d's queue.
+
+## Site work (no rulings needed)
+
+- [x] Type facet with a "not mapped" bucket, reading `data/type-categories.tsv` (2026-09-26, draft tags).
+- [x] Licence + Licence terms facets, grant table on module pages, scope-suffixed chips (2026-09-26, draft).
+- [ ] Maker pages `/maker/<slug>/` — one linkable page per maker with their repos and modules.
+- [ ] Polish: facet-collapse threshold (currently ≤800 px, collapses in narrow desktop panes); schematic chip
+      "schematic (PDF)" vs "schematic (in repo)"; favicon; "report a problem" link per module page → repo issues.
+- [x] any/all toggle on the multi-valued facets (Type, Licence, Licence terms, Files, Maker); `<facet>_mode=all` in the URL (d, 2026-09-26 14:03).
+- [x] Build status: prototypes hidden by default (both marks), "prototypes hide | show" toggle, checking a mark shows
+      only that mark and greys the toggle; counter says how many are hidden within the current filter (d, 2026-09-26 14:22).
+- [x] Board part counts from `comp_basis` (Strong rows, 548): Parts column + sort, breakdown on module pages, `*` when
+      several board files were summed (d, 2026-09-26 14:46). Pin counts don't exist; would be a new detector pass.
+- [x] Maker names in the index (table and grid) link to `?maker=<name>`, one link per " + " part, alias-folded; module-page maker links now URL-encoded (fixes "Ornament & Crime") (d, 2026-09-26 15:17).
+- [x] Schematic shown inline on module pages (d, 2026-09-26 15:41): images via raw.githubusercontent.com `<img>`; PDFs drawn with PDF.js 4.10.38
+      (jsDelivr) from raw.githubusercontent.com (CORS *; GitHub forbids iframing both blob pages and raw files). 543 of 557 schematic URLs
+      (486 PDF + 57 image; the 14 `.sch` stay links); all 543 returned 200, none LFS pointers, max 4.7 MB. Plain URL link kept.
+      15:59 (d): desktop browsers with a built-in PDF viewer (`navigator.pdfViewerEnabled`, fine pointer) get the native
+      viewer via a blob: iframe of the fetched bytes (zoom/search/pages); touch devices keep the PDF.js canvases. The blob
+      URL is minted per page view. Viewer title shows the PDF's own title, or the blob id when it has none.
+- [x] BOM row on module pages links the BOM files (d, 2026-09-26 16:07): label = type (iBOM, CSV, XLSX, PDF...), path beside it;
+      iBOMs open via htmlpreview.github.io (GitHub shows HTML as source; githack dropped 16:27 - first-visit interstitial). Files from data/trees with cards.py's BOM rule; comp_basis-named
+      file wins; a folder shared by several modules links only name-matched BOMs (none rather than wrong); old/obsolete/backup
+      dirs dropped; rule also matches "bill of materials" / singular "part list" (16:32, EuroPi); each iBOM also gets a small "source" link to its GitHub file page (d 16:21). 449 pages linked, 76 bom=y rows keep the text (shared folders with unmatched names, BOMs inside zips).
+- [x] Panel / HP / photos / build guides on the site (d, 2026-09-26 17:21), from the panel, photos, build columns (working
+      branch 968cfd9 + d5953b8): index HP column + sort ("?" = panel files, HP not settled), "only modules with panel source
+      files" checkbox (`?panel=1`; 411 rows; in the Build status section since 17:49); module pages get HP (measured/stated, from panel_basis), Panel files (design
+      files linked, gerber layers collapsed per folder), Build guide and Photos boxes, and their evidence. About page explains them.
+      One photo thumbnail per module (d 18:00/18:01): the likeliest front view by filename (front/faceplate/assembled up;
+      back/side/pcb/board/soldered down; (SMD)/(THT) rows prefer their variant; else the first photo), resized on request by
+      wsrv.nl (fit inside 400x360, webp, 2x srcset, lazy); nothing stored. Other photos stay links. Originals total 1.9 GB.
+      Index table: first column shows the same front photo, 56x64 via wsrv.nl, lazy, links to the module page (d 19:42).
+      Possible next: HP facet (ranges).
+- [ ] Parts count incl. panel parts (d, 2026-09-28 00:37): site ready - counts_of() adds `panel=N` from comp_basis when
+      present (module page shows the split, index tooltip says which). Needs the detector to record panel=N (spec sent to
+      the data session, messages/2026-09-28-0045); d wants the full 700+ row rerun held until d says (00:39). Verdicts unaffected.
+- [ ] "Download CSV of current filter" button on the index.
+- [ ] Rebuild automation: GitHub Action on push to `website` runs `site/build.py` and commits `docs/`, so the site
+      can't drift from the TSV. Tradeoff: the Action needs `contents: write`, and `docs/` becomes bot-committed.
+- [ ] Panel images — last and optional. One image per repo README, licensing per image; a separate harvest task.
+
+## Deliberately not on the list
+
+SEO work, comments, a corrections form (repo issues do that).
+- 2026-09-28 02:04 (d): STL panel files get a "View in 3D" viewer on module pages (three.js 0.170 from jsdelivr, loaded on click; model from raw.githubusercontent.com, Git LFS pointers retried on media.githubusercontent.com). 19 pages / 21 files. STEP (occt-import-js, several MB wasm) and 3MF not done.

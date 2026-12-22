@@ -1,0 +1,839 @@
+#!/usr/bin/env python3
+"""Build the static site from data/modules.tsv into docs/.
+
+    python3 site/build.py            # writes docs/
+
+Raw data only: every value shown comes straight from a column of
+data/modules.tsv. Nothing is normalised or guessed here; a blank cell
+renders as "not determined" and gets its own filter bucket. The mapping
+tables (type -> category, license -> family) are a later layer.
+
+No dependencies beyond the standard library. Output is plain HTML + one
+vanilla-JS filter script; the index embeds the table as JSON.
+
+Branch website-js: module pages (docs/m/<slug>.html) are small stubs (static <head> + the
+module's data as inline JSON) drawn by docs/module.js, whose source is
+site/module.js. `node site/render_pages.js` renders them all to plain
+HTML without a browser, for checking a change across every page.
+"""
+import csv, hashlib, html, json, os, re, shutil, sys
+from collections import Counter, defaultdict
+from urllib.parse import quote
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TSV = os.path.join(ROOT, "data", "modules.tsv")
+TYPEMAP = os.path.join(ROOT, "data", "type-categories.tsv")
+ALIASES = os.path.join(ROOT, "data", "maker-aliases.tsv")   # site-side only: alias -> maker
+LICMAP = os.path.join(ROOT, "data", "license-map.tsv")      # raw license string -> grants
+
+FAMILY_LABEL = {"none-found": "no license found", "none-named": "open source, no license named",
+                "not-open": "not open source", "custom": "custom terms", "unclear": "unclear"}
+TERMS_LABEL = {"permissive": "permissive", "copyleft": "copyleft / share-alike", "non-commercial": "non-commercial",
+               "public-domain": "public domain", "custom": "custom terms", "none-named": "open source, no license named",
+               "none-found": "no license found", "not-open": "not open source", "unclear": "unclear"}
+SCOPE_LABEL = {"unstated": "whole repository (scope not stated)", "hardware": "hardware", "software": "software / firmware",
+               "panel": "panel", "docs": "documentation", "hardware+software": "hardware and software"}
+SCOPE_SHORT = {"hardware": "hw", "software": "sw", "panel": "panel", "docs": "docs", "hardware+software": "hw+sw"}
+OUT = os.path.join(ROOT, "docs")
+REPO_URL = "https://github.com/daaaaaaaaaniel/my-awesome-eurorack"
+SITE_TITLE = "Open-source Eurorack modules"
+
+# ---------------------------------------------------------------- data
+
+def url_maker(r):
+    """Maker used in a module page's URL: the last " + " part of the credit, as spelled in the data."""
+    parts = [m.strip() for m in re.split(r"\s+\+\s+", r["creator"]) if m.strip()]
+    return parts[-1] if parts else r["creator"]
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
+
+SHARED = Counter()   # (repo, module_dir) -> number of rows sharing that folder
+
+def load():
+    with open(TSV, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    for r in rows:
+        for k, v in r.items():
+            r[k] = (v or "").strip()
+    # slug: maker + module name; append id only on collision. With several makers ("Original + Porter")
+    # the URL uses only the last one - the maker of this build (d, 2026-09-26 15:32); displayed fields keep the full credit.
+    seen = Counter(slugify(url_maker(r) + " " + r["module_name"]) for r in rows)
+    for r in rows:
+        s = slugify(url_maker(r) + " " + r["module_name"])
+        r["slug"] = s if seen[s] == 1 else f"{s}-{r['id']}"
+    SHARED.update(Counter((r["repo"], r["module_dir"]) for r in rows))
+    return rows
+
+def load_typemap():
+    """type string -> (tags, status). Missing file = no Type facet."""
+    if not os.path.exists(TYPEMAP):
+        return {}
+    with open(TYPEMAP, newline="", encoding="utf-8") as f:
+        return {r["type"]: ([t.strip() for t in r["tags"].split(",") if t.strip()], r["status"])
+                for r in csv.DictReader(f, delimiter="\t")}
+
+def tags_of(r, typemap):
+    tags, _ = typemap.get(r["type"], ([], "UNMAPPED"))
+    return tags or ["not mapped"]
+
+def load_licmap():
+    """raw license string -> [grant dicts], from data/license-map.tsv (empty = no license facets)."""
+    if not os.path.exists(LICMAP):
+        return {}
+    out = defaultdict(list)
+    with open(LICMAP, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            out[r["license"]].append({k: (v or "").strip() for k, v in r.items()})
+    for k in out:
+        out[k].sort(key=lambda g: int(g["seq"] or 0))
+    return dict(out)
+
+def grants_of(r, licmap):
+    gs = licmap.get(r["license"])
+    if gs is None:   # string not in the map yet
+        return [dict(family="not mapped", version="", scope="unstated", scope_raw="", terms="not mapped", status="", note="")]
+    return gs
+
+def family_label(g):
+    return FAMILY_LABEL.get(g["family"], g["family"])
+
+def version_label(g):
+    """As the repos write it: 'GPL v3', 'CERN-OHL-P v2', 'CC BY-SA 4.0'."""
+    if not g["version"]:
+        return ""
+    return ("v" if g["family"] in ("GPL", "CERN-OHL-P", "CERN-OHL-S", "CERN-OHL-W") and "." not in g["version"] else "") + g["version"]
+
+def grant_chip(g):
+    lab = family_label(g) + (f' {version_label(g)}' if g["version"] else "")
+    if g["scope"] in SCOPE_SHORT:
+        lab += f' · {SCOPE_SHORT[g["scope"]]}'
+    cls = "chip lic" + (" warn" if g["terms"] in ("not-open",) else " dim" if g["terms"] in ("none-found", "not mapped") else "")
+    return f'<span class="{cls}">{e(lab)}</span>'
+
+def load_aliases():
+    if not os.path.exists(ALIASES):
+        return {}
+    with open(ALIASES, newline="", encoding="utf-8") as f:
+        return {r["alias"].strip(): r["maker"].strip() for r in csv.DictReader(f, delimiter="\t") if r["alias"].strip()}
+
+MAKER_ALIAS = load_aliases()
+
+COUNTS = re.compile(r"smd=(\d+)\s+tht_passive=(\d+)\s+tht_to=(\d+)\s+tht_ic=(\d+)(?:\s*\(panel excluded\))?\s*smd_ic=(\d+)")
+
+def counts_of(r):
+    """Board component counts from comp_basis, only when the detector counted them from a board
+    file or machine-readable BOM (comp_conf = Strong). Panel hardware (pots, jacks, switches,
+    LEDs, headers) is excluded by the detector, so this is board parts, not a shopping list."""
+    if r["comp_conf"] != "Strong":
+        return None
+    m = COUNTS.search(r["comp_basis"])
+    if not m:
+        return None
+    smd, thtp, thto, thtic, smdic = map(int, m.groups())
+    f = re.search(r"files=(\d+)", r["comp_basis"])
+    # d, 2026-09-28 00:37: the displayed count includes panel parts (jacks, pots, switches, LEDs, headers) where the
+    # detector recorded them as panel=N (planned v24; not yet run). The THT/SMD/both verdict never uses this number.
+    pm = re.search(r"\bpanel=(\d+)", r["comp_basis"])
+    board = smd + smdic + thtp + thto + thtic
+    panel = int(pm.group(1)) if pm else None
+    return dict(smd=smd, smd_ic=smdic, tht=thtp, tht_to=thto, tht_ic=thtic, board=board, panel=panel,
+                total=board + (panel or 0), files=int(f.group(1)) if f else 1)
+
+def makers_of(r):
+    """Split a joined creator string ("Sluisbrinkie + poetaster") into its makers,
+    exact strings, deduplicated, order kept (d, 2026-09-26 13:26). The raw creator
+    string is still what the card and page show."""
+    out = []
+    for m in re.split(r"\s+\+\s+", r["creator"]):
+        m = MAKER_ALIAS.get(m.strip(), m.strip())
+        if m and m not in out:
+            out.append(m)
+    return out
+
+def credit_parts(r):
+    """The creator string as shown, one [shown, maker] pair per " + " part: `shown` keeps the
+    repo's spelling, `maker` is the alias-folded name the Maker filter uses (so the link lands)."""
+    return [[m.strip(), MAKER_ALIAS.get(m.strip(), m.strip())] for m in re.split(r"\s+\+\s+", r["creator"]) if m.strip()]
+
+def maker_href(m, prefix=""):
+    return f"{prefix}?maker={quote(m, safe='')}"
+
+def bucket_components(v):
+    return v if v in ("SMD", "THT", "both") else "not determined"
+
+def files_of(r):
+    """Which kinds of files the row records. Raw column semantics:
+    schematic: URL or 'x' = present; layout: free text naming EDA tool /
+    gerbers; bom: 'y' / '-'."""
+    out = []
+    if r["schematic"] and r["schematic"] not in ("n/a",):
+        out.append("schematic")
+    lay = r["layout"].lower()
+    if "kicad" in lay: out.append("kicad")
+    if "eagle" in lay: out.append("eagle")
+    if "gerber" in lay: out.append("gerbers")
+    if lay and not any(t in lay for t in ("kicad", "eagle", "gerber")):
+        out.append("other layout")
+    if r["bom"] == "y": out.append("bom")
+    return out
+
+# ---------------------------------------------------------------- html
+
+CSS = r"""
+:root{--bg:#fbfaf7;--fg:#1d1c1a;--mute:#6b6862;--line:#e3e0d8;--card:#fff;--acc:#b5451b;--chip:#f1eee6;--chip-on:#1d1c1a;--chip-on-fg:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171614;--fg:#ebe8e1;--mute:#9b978e;--line:#2c2a26;--card:#1f1e1b;--acc:#f08a5b;--chip:#26241f;--chip-on:#ebe8e1;--chip-on-fg:#171614}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}a:hover{color:var(--acc)}
+header.top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;padding:14px 16px;border-bottom:1px solid var(--line)}
+header.top h1{font-size:18px;margin:0;font-weight:650}header.top h1 a{text-decoration:none}
+header.top .sub{color:var(--mute);font-size:13px}
+header.top nav{margin-left:auto;font-size:13px}header.top nav a{margin-left:14px}
+.wrap{max-width:1400px;margin:0 auto;padding:16px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px}
+#out{overflow-x:auto}
+@media(max-width:640px){.layout{grid-template-columns:1fr}}
+aside{font-size:13px}aside details{border-top:1px solid var(--line);padding:6px 0}
+aside summary{cursor:pointer;font-weight:600;padding:4px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:6px}
+aside summary>span:first-child{flex:1}aside summary::-webkit-details-marker{display:none}
+.moderow{font-size:11px;margin:2px 0 4px}
+.moderow .mode{margin-right:8px}
+.seg{display:inline-flex;vertical-align:middle;border:1px solid var(--mute);border-radius:6px;overflow:hidden;font-weight:400;font-size:11px;line-height:1}
+.seg label{display:inline-flex;padding:0;margin:0;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:0;height:0;margin:0;-webkit-appearance:none;appearance:none}
+.seg span{display:block;padding:3px 8px;color:var(--mute);background:var(--card);transition:background .12s,color .12s}
+.seg label+label span{border-left:1px solid var(--mute)}
+.seg input:checked+span{background:var(--chip-on);color:var(--chip-on-fg)}
+.seg input:focus-visible+span{outline:2px solid var(--acc);outline-offset:-2px}
+.seg.off{opacity:.45;pointer-events:none}
+
+aside summary::after{content:"▾";color:var(--mute)}details[open]>summary::after{content:"▴"}
+aside label{display:flex;gap:6px;align-items:center;padding:2px 0;cursor:pointer}
+aside label .n{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+aside input[type=search]{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit;margin-bottom:10px}
+.maker-list{max-height:260px;overflow:auto}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px;font-size:13px;color:var(--mute)}
+.toolbar select,.toolbar button{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer;-webkit-appearance:none;appearance:none}
+.toolbar button[aria-pressed=true]{background:var(--chip-on);color:var(--chip-on-fg);border-color:var(--chip-on)}
+.toolbar .clear{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.card .name{font-weight:650;font-size:15px}.card .name a{text-decoration:none}
+.card .maker{color:var(--mute);font-size:13px}.card .parts{float:right;color:var(--mute);font-size:12px;font-variant-numeric:tabular-nums}
+.card .type{font-size:13px;margin:2px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.chip{font-size:11px;padding:2px 7px;border-radius:999px;background:var(--chip);color:var(--fg);white-space:nowrap}
+.chip.warn{background:var(--acc);color:#fff}.chip.tag{background:transparent;border:1px solid var(--line)}.chip.lic{background:var(--chip);border:1px dashed var(--mute)}
+table.grants{border-collapse:collapse;font-size:13px;width:100%;margin:6px 0 0}table.grants th,table.grants td{text-align:left;padding:4px 8px 4px 0;border-bottom:1px solid var(--line);vertical-align:top}table.grants th{color:var(--mute);font-weight:500}.chip.dim{color:var(--mute)}
+table.list{width:100%;border-collapse:collapse;font-size:13px}
+table.list th,table.list td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.list td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}table.list td:nth-child(9){white-space:nowrap}table.list td.im{width:56px;padding:3px 6px 3px 0;vertical-align:middle}
+table.list td.im img{display:block;max-width:56px;max-height:64px;border-radius:3px}table.list th[data-k=img]{cursor:default}table.list th[data-k=parts],table.list th[data-k=hp]{text-align:right}
+aside label.solo{margin-top:4px;padding-top:6px;border-top:1px dashed var(--line)}.links li{margin:2px 0;word-break:break-word}
+table.list th{position:sticky;top:0;background:var(--bg);cursor:pointer;white-space:nowrap}
+table.list th[data-dir]::after{content:" ▴"}table.list th[data-dir=desc]::after{content:" ▾"}
+.mute{color:var(--mute)}.small{font-size:13px}
+.nd{color:var(--mute);font-style:italic}
+/* detail page */
+.detail h1{font-size:26px;margin:4px 0 2px}.detail .maker{font-size:16px;color:var(--mute);margin-bottom:16px}
+.detail .cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px}
+@media(max-width:800px){.detail .cols{grid-template-columns:minmax(0,1fr)}}
+dl.spec{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 20px;font-size:14px}
+dl.spec dt{color:var(--mute)}dl.spec dd{margin:0;overflow-wrap:anywhere}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:14px}
+.box h2{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:0 0 8px}
+.box ul{margin:0;padding-left:18px}.box li{margin:3px 0;overflow-wrap:anywhere}
+.ev dt{font-weight:600;font-size:13px;margin-top:8px}.ev dd{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:var(--fg)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.thumb{display:block;min-height:60px}.thumb img{display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:360px;object-fit:contain;background:var(--chip);border-radius:4px}
+.thumb.broken{display:flex;background:var(--chip);border-radius:4px;align-items:center;justify-content:center;padding:6px;font-size:12px;text-align:center;word-break:break-all}
+/* photo gallery (d 04:28, experiment) */
+.gal{position:relative;touch-action:pan-y}.gnav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font:22px/1 system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.8}.gnav:hover,.gnav:focus-visible{opacity:1}.gnav:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.gnav.prev{left:4px}.gnav.next{right:4px}
+.gcap{margin:6px 0 0;display:flex;gap:6px;align-items:baseline;min-width:0}.gcap a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit}.gcount{white-space:nowrap;font-variant-numeric:tabular-nums}
+.strip{position:relative;display:flex;gap:6px;overflow-x:auto;padding:8px 2px 6px;scroll-snap-type:x proximity;scrollbar-width:thin}.strip a{flex:0 0 auto;width:56px;height:56px;border-radius:5px;overflow:hidden;background:var(--chip);scroll-snap-align:center;opacity:.7;outline:2px solid transparent;outline-offset:-2px;transition:opacity .12s}.strip a:hover{opacity:1}.strip a.on{opacity:1;outline-color:var(--acc)}.strip a:focus-visible{opacity:1;outline-color:var(--fg)}.strip img{display:block;width:100%;height:100%;object-fit:cover}.gnote{font-size:11.5px;margin:2px 0 0}
+#photos details{margin-top:8px}.stlbtn{display:block;width:100%;text-align:left;margin:0 0 6px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg);font:inherit;font-size:13px;cursor:pointer;overflow-wrap:anywhere}.stlbtn.on{border-color:currentColor}.stlview{margin-top:6px;border-radius:6px;overflow:hidden;background:linear-gradient(#f3f1ec,#e3e0d8);touch-action:none}.stlview canvas{display:block}.stlstatus:empty{display:none}.stlhint{margin:6px 0 0}
+details.evbox>summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);font-weight:600}
+details.evbox>summary::-webkit-details-marker{display:none}details.evbox>summary::before{content:"▸";text-transform:none}details.evbox[open]>summary::before{content:"▾"}details.evbox[open]>summary::after{content:none}
+details.evbox>summary .small{text-transform:none;letter-spacing:0;font-weight:400}details.evbox .fu,details.evbox .ev{margin-top:12px}details.evbox .fu+.ev{border-top:1px solid var(--line);padding-top:10px}.schem .url{word-break:break-all;margin:0 0 8px}.schem .view{background:#fff;border-radius:4px;overflow:hidden}
+.schem img{display:block;max-width:100%;height:auto;margin:0 auto}.pdfpage{background:#fff}.pdfpage+.pdfpage{border-top:1px solid #d8d4ca}
+.pdfpage canvas{display:block;width:100%;height:auto}.pdfframe{display:block;width:100%;height:min(85vh,1100px);min-height:480px;border:0;background:#525659}.pdfstatus{margin:0;padding:10px 12px;color:#6b6862;font-size:13px}
+.notice{border-left:3px solid var(--acc);padding:8px 12px;font-size:13px;color:var(--mute);margin:20px 0}
+footer{padding:24px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;text-align:center}
+"""
+
+BUILT = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+
+def _h(text):
+    """Short content hash for cache-busting asset URLs (site.css?v=..., site.js?v=...)."""
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+CSS_V = _h(CSS)
+
+def page(title, body, rel, desc="", stamp=False, head=""):
+    """rel = relative path prefix back to docs/ root ('' for the index and about pages).
+    stamp: put the build time in the footer. Only the index and about pages get it, so an
+    unchanged module page produces an identical file (and no new git object) on rebuild."""
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="stylesheet" href="{rel}site.css?v={CSS_V}">{head}
+</head><body>
+<header class="top"><h1><a href="{rel or "./"}">{SITE_TITLE}</a></h1>
+<span class="sub">a reference table of buildable DIY modules, every cell traced to a file in its repo</span>
+<nav><a href="{rel}about.html">about</a><a href="{REPO_URL}">data on GitHub</a></nav></header>
+<div class="wrap">{body}</div>
+<footer>Generated{(" " + BUILT) if stamp else ""} from <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a>.
+Third-party designs: check the source repository before ordering parts.</footer>
+</body></html>"""
+
+def e(s):
+    return html.escape(s)
+
+# ---- Panel / HP / photos / build guides (d, 2026-09-26 17:21), from the panel, photos, build columns
+# (working branch 968cfd9 / d5953b8; rules in CLAUDE.md "The deliverable", evidence in *_basis).
+def hp_of(r):
+    """(number or None, display text): '12HP', '1U 22HP', '?' (panel files but HP not determined), '' (no panel files)."""
+    p = (r.get("panel") or "").strip()
+    m = re.match(r"(?:(1U)\s+)?(\d+(?:\.\d+)?)HP\b", p)
+    if m:
+        return float(m.group(2)), (m.group(1) + " " if m.group(1) else "") + m.group(2) + "HP"
+    return (None, "?") if p else (None, "")
+
+def panel_sources(r):
+    p = r.get("panel") or ""
+    return [x.strip() for x in p.split("·", 1)[1].split("+") if x.strip()] if "·" in p else []
+
+def panel_files(r):
+    """Panel file paths (repo-relative) listed in panel_basis, and the total the basis states."""
+    # the list ends at the next " | " section (e.g. "| svg by panel outline: ...", added 2026-09-28)
+    m = re.search(r"panel files \((\d+)\): (.*?)(?: \| |$)", r.get("panel_basis") or "")
+    if not m:
+        return [], 0
+    n, files = int(m.group(1)), [x.strip() for x in m.group(2).split(", ") if x.strip()]
+    if len(files) > n:                       # a comma inside a filename: don't guess
+        return [], n
+    if len(files) < n and files and files[-1].endswith(("…", "...")):
+        files = files[:-1]
+    return files, n
+
+def gh_blob(r, path):
+    return f"https://github.com/{r['repo']}/blob/{repo_branch(r['repo'])}/{quote(path, safe='/')}"
+
+def link_name(u):
+    from urllib.parse import unquote
+    return unquote(u.rstrip("/").split("/")[-1])
+
+# ---- BOM files (d, 2026-09-26 16:07): link the actual BOM files instead of "machine-readable BOM in repo".
+# Same filename rule as data/cards.py (which set bom=y), over the repo file listings in data/trees/.
+BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|pdf|html?)$|ibom[^/]*\.html?$", re.I)
+OLD_DIR = re.compile(r"(^|/)(old|obsolete|zzz[^/]*obsolete[^/]*|archive|archived|deprecated|[^/]*backup[^/]*)(/|$)", re.I)
+_trees, _branch = {}, {}
+
+def repo_tree(repo):
+    if repo not in _trees:
+        f = os.path.join(ROOT, "data", "trees", repo.replace("/", "_") + ".txt")
+        _trees[repo] = open(f, encoding="utf-8").read().splitlines() if os.path.exists(f) else []
+    return _trees[repo]
+
+def repo_branch(repo):
+    if not _branch:
+        for l in open(os.path.join(ROOT, "data", "inventory.tsv"), encoding="utf-8"):
+            f = l.rstrip("\r\n").split("\t")
+            if len(f) >= 7 and f[1] != "repo":
+                _branch[f[1]] = f[6] or "main"
+    return _branch.get(repo, "main")
+
+def _norm(x):
+    return re.sub(r"[^a-z0-9]", "", x.lower())
+
+def _bom_stem(path):
+    b = os.path.splitext(os.path.basename(path))[0]
+    return _norm(re.sub(r"(?i)interactive|i?bom|parts[ _-]?list|stückliste|full assembly", "", b))
+
+def _module_keys(r):
+    ks = {_norm(r["module_name"])}
+    m = re.search(r"files=\d+: ([^)]*)\)", r["comp_basis"])
+    if m:
+        ks |= {_norm(os.path.splitext(x.strip())[0]) for x in m.group(1).split(",")}
+    from urllib.parse import unquote
+    ks.add(_norm(os.path.splitext(unquote(r["link"].rstrip("/").split("/")[-1].split("#")[-1]))[0]))
+    ks |= {re.sub(r"v\d+$", "", k) for k in list(ks)}
+    return {k for k in ks if len(k) >= 3}
+
+def bom_files(r, shared):
+    """BOM files for a bom=y row. A BOM path named in comp_basis wins; a folder with only this module gives all
+    its BOMs; a folder shared with other modules gives only BOMs whose name matches this module or its board
+    file (none rather than a wrong one). BOMs under old/obsolete/archive dirs are dropped when others exist."""
+    if r["bom"] != "y":
+        return []
+    d = r["module_dir"]
+    c = [p for p in repo_tree(r["repo"]) if (d == "." or p.startswith(d + "/")) and BOMF.search(os.path.basename(p))]
+    cur = [p for p in c if not OLD_DIR.search(p)]
+    c = cur or c
+    named = [p for p in c if p in r["comp_basis"] or os.path.basename(p) in r["comp_basis"]]
+    if named:
+        return named
+    if not shared:
+        return c
+    ks = _module_keys(r)
+    return [p for p in c if (st := _bom_stem(p)) and any(k == st or (len(k) >= 5 and len(st) >= 4 and (k in st or st in k)) for k in ks)]
+
+_bomlinks = None
+def bom_links(r):
+    """data/bom-links.tsv (working branch): BOM tables inside other documents and off-GitHub iBOMs linked from
+    the repo - things the filename rule cannot see (d, 2026-09-28 00:49). [(label, url, note)]"""
+    global _bomlinks
+    if _bomlinks is None:
+        _bomlinks = {}
+        f = os.path.join(ROOT, "data", "bom-links.tsv")
+        if os.path.exists(f):
+            for l in open(f, encoding="utf-8"):
+                x = l.rstrip("\n").split("\t")
+                if len(x) < 4 or l.startswith("#") or x[0] == "id":
+                    continue
+                label = {"md": "MD"}.get(x[2], x[2].replace("ibom", "iBOM"))
+                note = link_name(x[1]) if x[1].startswith("https://github.com/") else x[1].split("//", 1)[-1].split("/", 1)[0]
+                if x[2] == "md":
+                    note += " (BOM table inside)"
+                _bomlinks.setdefault(x[0], []).append((label, x[1], note))
+    return _bomlinks.get(r["id"], [])
+
+# ---- 3D view of STL panel files (d, 2026-09-28 02:04). three.js from jsdelivr, loaded only on click;
+# the model is fetched from raw.githubusercontent.com (Git LFS pointers retried on media.githubusercontent.com).
+THREE_V = "0.170.0"
+def stl_files(r):
+    return [f for f in panel_files(r)[0] if f.lower().endswith(".stl")]
+
+STL_JS = r"""
+// STL panel viewer (d, 2026-09-28 02:04): three.js is fetched only when a button is clicked.
+let lib;
+const libs = () => lib ||= Promise.all([import("three"), import("three/addons/loaders/STLLoader.js"), import("three/addons/controls/OrbitControls.js")]);
+async function getStl(raw, media) {
+  let r = await fetch(raw);
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  let b = await r.arrayBuffer();
+  if (b.byteLength < 400 && new TextDecoder().decode(b).startsWith("version https://git-lfs")) {   // Git LFS pointer
+    r = await fetch(media);
+    if (!r.ok) throw new Error("Git LFS file, HTTP " + r.status);
+    b = await r.arrayBuffer();
+  }
+  return b;
+}
+function show(view, [THREE, { STLLoader }, { OrbitControls }], buf) {
+  if (view._dispose) view._dispose();
+  const g = new STLLoader().parse(buf);
+  g.computeBoundingBox();
+  let s = g.boundingBox.getSize(new THREE.Vector3());
+  // a panel is a plate: turn its thinnest axis toward the viewer, then stand its long side upright
+  if (s.x <= s.y && s.x <= s.z) g.rotateY(Math.PI / 2); else if (s.y <= s.x && s.y <= s.z) g.rotateX(Math.PI / 2);
+  g.computeBoundingBox(); s = g.boundingBox.getSize(new THREE.Vector3());
+  if (s.x > s.y) g.rotateZ(Math.PI / 2);
+  g.center(); g.computeBoundingBox(); s = g.boundingBox.getSize(new THREE.Vector3());
+  const w = view.clientWidth, h = Math.max(260, Math.min(460, Math.round(w * 1.3)));
+  const ren = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  ren.setPixelRatio(Math.min(devicePixelRatio, 2)); ren.setSize(w, h);
+  view.replaceChildren(ren.domElement);
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, w / h, 0.1, 100000);
+  const fit = Math.max(s.y, s.x * h / w) / 2 / Math.tan(Math.PI * 15 / 180) * 1.15 + s.z;
+  cam.position.set(fit * 0.25, fit * 0.12, fit);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x445066, 1.6));
+  const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(0.6, 0.8, 1); cam.add(key); scene.add(cam);
+  scene.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0xb9bdc4, metalness: 0.25, roughness: 0.55, side: THREE.DoubleSide })));
+  const ctl = new OrbitControls(cam, ren.domElement);
+  const draw = () => ren.render(scene, cam);
+  ctl.addEventListener("change", draw); draw();
+  const ro = new ResizeObserver(() => { const w2 = view.clientWidth; if (w2 && w2 !== ren.domElement.width / ren.getPixelRatio()) { ren.setSize(w2, h); cam.aspect = w2 / h; cam.updateProjectionMatrix(); draw(); } });
+  ro.observe(view);
+  view._dispose = () => { ro.disconnect(); ctl.dispose(); g.dispose(); ren.dispose(); };
+}
+document.querySelectorAll(".stl").forEach(box => box.querySelectorAll(".stlbtn").forEach(btn => btn.addEventListener("click", async () => {
+  const view = box.querySelector(".stlview"), st = box.querySelector(".stlstatus"), hint = box.querySelector(".stlhint");
+  box.querySelectorAll(".stlbtn").forEach(b => b.classList.toggle("on", b === btn));
+  st.textContent = "Loading " + btn.dataset.name + "…"; view.hidden = false;
+  try {
+    const [three, buf] = await Promise.all([libs(), getStl(btn.dataset.raw, btn.dataset.media)]);
+    show(view, three, buf); st.textContent = ""; hint.hidden = false;
+  } catch (err) {
+    view.hidden = true; hint.hidden = true;
+    st.textContent = "Could not show the model here (" + err.message + "). ";
+    const a = document.createElement("a"); a.href = btn.dataset.href; a.textContent = "Open it on GitHub"; st.append(a);
+  }
+})));
+"""
+
+# ---------------------------------------------------------------- index
+
+SCHEM_JS = r"""
+// Module pages: show a PDF schematic inline (d, 2026-09-26 15:59).
+// GitHub serves raw PDFs as octet-stream with X-Frame-Options: deny, so they can't be iframed directly. The raw
+// host allows CORS, so we fetch the bytes and:
+//  - desktop browsers with a built-in PDF viewer: wrap them as an application/pdf File, iframe its blob: URL
+//    (native zoom / search / pages). The blob URL is made fresh on every page view and dies with the page.
+//  - touch devices, or no built-in viewer: draw each page to a canvas with PDF.js, lazily.
+const PDFJS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/";
+const box = document.querySelector(".pdfview");
+if (box) {
+  const st = box.querySelector(".pdfstatus");
+  const fail = () => { st.innerHTML = 'Couldn’t show this PDF here. <a href="' + box.dataset.href + '">Open it on GitHub</a>.'; };
+  const near = (el, fn) => { const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); fn(); } }, { rootMargin: "800px" }); io.observe(el); };
+  const native = navigator.pdfViewerEnabled === true && !matchMedia("(pointer: coarse)").matches;
+  near(box, async () => {
+    try {
+      const res = await fetch(box.dataset.src);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const buf = await res.arrayBuffer();
+      if (native) {
+        const name = decodeURIComponent(box.dataset.src.split("/").pop());
+        const url = URL.createObjectURL(new File([buf], name, { type: "application/pdf" }));
+        const f = document.createElement("iframe");
+        f.className = "pdfframe"; f.title = "Schematic: " + name; f.src = url;
+        st.remove(); box.appendChild(f);
+        return;
+      }
+      await canvases(buf);
+    } catch (err) { console.error(err); fail(); }
+  });
+  async function canvases(buf) {
+    const lib = await import(PDFJS + "pdf.min.mjs");
+    lib.GlobalWorkerOptions.workerSrc = PDFJS + "pdf.worker.min.mjs";
+    const doc = await lib.getDocument({ data: new Uint8Array(buf) }).promise;
+    const first = (await doc.getPage(1)).getViewport({ scale: 1 });
+    st.textContent = doc.numPages > 1 ? doc.numPages + " pages" : "";
+    if (!st.textContent) st.remove();
+    for (let i = 1; i <= doc.numPages; i++) {
+      const wrap = document.createElement("div"); wrap.className = "pdfpage";
+      wrap.style.aspectRatio = first.width + " / " + first.height;
+      box.appendChild(wrap);
+      near(wrap, async () => {
+        try {
+          const page = await doc.getPage(i), v1 = page.getViewport({ scale: 1 });
+          wrap.style.aspectRatio = v1.width + " / " + v1.height;
+          // sharp enough to read part values: 2x the shown width, capped at ~16 Mpx (iOS canvas limit)
+          let scale = wrap.clientWidth * Math.max(2, window.devicePixelRatio || 1) / v1.width;
+          scale = Math.min(scale, Math.sqrt(16e6 / (v1.width * v1.height)));
+          const vp = page.getViewport({ scale }), c = document.createElement("canvas");
+          c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+          c.setAttribute("aria-label", "Schematic page " + i);
+          wrap.appendChild(c);
+          await page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise;
+        } catch (err) { console.error(err); wrap.remove(); }
+      });
+    }
+  }
+}
+"""
+
+JS = r"""
+(function(){
+const rows=window.__ROWS__;
+const $=s=>document.querySelector(s), $$=(s,el=document)=>[...el.querySelectorAll(s)];
+const FACETS=["tags","lic","terms","mount","files","license","proto","maker"];
+const state={q:"",tags:new Set(),lic:new Set(),terms:new Set(),mount:new Set(),files:new Set(),license:new Set(),proto:new Set(),maker:new Set(),mode:{},fsort:{},pmode:"hide",panelOnly:false,view:"table",sort:"name",dir:"asc"};
+// --- read URL
+const sp=new URLSearchParams(location.search);
+for(const k of FACETS){for(const v of sp.getAll(k))state[k].add(v);if(sp.get(k+"_mode")==="all")state.mode[k]="all";const fs=sp.get(k+"_sort");if(fs==="name"||fs==="count")state.fsort[k]=fs;}
+if(sp.get("proto_mode")==="show")state.pmode="show";if(sp.get("panel")==="1")state.panelOnly=true;if(sp.get("q"))state.q=sp.get("q");if(sp.get("view"))state.view=sp.get("view");if(sp.get("sort"))state.sort=sp.get("sort");if(sp.get("dir"))state.dir=sp.get("dir");
+function writeURL(){const p=new URLSearchParams();if(state.q)p.set("q",state.q);for(const k of FACETS){for(const v of state[k])p.append(k,v);if(state.mode[k]==="all")p.set(k+"_mode","all");if(state.fsort[k])p.set(k+"_sort",state.fsort[k]);}
+ if(state.pmode==="show")p.set("proto_mode","show");if(state.panelOnly)p.set("panel","1");if(state.view!=="table")p.set("view",state.view);if(state.sort!=="name")p.set("sort",state.sort);if(state.dir!=="asc")p.set("dir",state.dir);
+ history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:""));}
+// --- facets
+const facetDefault={maker:"name"};
+function facetHTML(name,key,counts){const by=state.fsort[name]||facetDefault[name]||"count";
+ const vals=[...counts.keys()].sort((a,b)=>by==="name"?a.localeCompare(b):counts.get(b)-counts.get(a)||a.localeCompare(b));
+ return vals.map(v=>`<label><input type="checkbox" value="${esc(v)}" ${state[key].has(v)?"checked":""}><span>${esc(v)}</span><span class="n">${counts.get(v)}</span></label>`).join("");}
+function facet(name,key,getter){const box=$("#f-"+name);const counts=new Map();
+ for(const r of rows){for(const v of getter(r))counts.set(v,(counts.get(v)||0)+1);}
+ box.innerHTML=facetHTML(name,key,counts);
+ box.addEventListener("change",ev=>{const v=ev.target.value;ev.target.checked?state[key].add(v):state[key].delete(v);render();});
+ const fs=$(`.fsort[data-f=${name}]`);if(fs){$$("input",fs).forEach(i=>i.checked=(state.fsort[name]||facetDefault[name]||"count")===i.value);
+  fs.addEventListener("change",ev=>{state.fsort[name]=ev.target.value;box.innerHTML=facetHTML(name,key,counts);
+   const q=$("#maker-q");if(name==="maker"&&q&&q.value){q.dispatchEvent(new Event("input"));}writeURL();});}}
+function makerLinks(r){return r.mk.map(([s,m])=>`<a class="mk" href="?maker=${encodeURIComponent(m)}">${esc(s)}</a>`).join(" + ");}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+const G={tags:r=>r.tags,lic:r=>r.lic||[],terms:r=>r.terms||[],mount:r=>[r.mount],files:r=>r.files,license:r=>[r.license||"not determined"],proto:r=>r.proto==="X"?["prototype"]:r.proto==="?"?["prototype?"]:[],maker:r=>r.makers};
+if($("#f-tags"))facet("tags","tags",G.tags);if($("#f-lic"))facet("lic","lic",G.lic);if($("#f-terms"))facet("terms","terms",G.terms);facet("mount","mount",G.mount);facet("files","files",G.files);if($("#f-license"))facet("license","license",G.license);facet("proto","proto",G.proto);facet("maker","maker",G.maker);
+$("#maker-q").addEventListener("input",ev=>{const q=ev.target.value.toLowerCase();$$("#f-maker label").forEach(l=>l.style.display=l.textContent.toLowerCase().includes(q)?"":"none");});
+// --- filter
+function match(r,ignoreProto){
+ if(state.q){const q=state.q.toLowerCase();if(!(r.name+" "+r.creator+" "+r.type+" "+r.notes+" "+r.license).toLowerCase().includes(q))return false;}
+ if(state.panelOnly&&!r.pnl)return false;
+ if(!ignoreProto&&!state.proto.size&&state.pmode==="hide"&&r.proto)return false;
+ for(const k of FACETS){if(state[k].size){const vs=G[k](r);const ok=state.mode[k]==="all"?[...state[k]].every(v=>vs.includes(v)):vs.some(v=>state[k].has(v));if(!ok)return false;}}
+ return true;}
+function sorted(list){const k=state.sort,d=state.dir==="asc"?1:-1;
+ const key=r=>k==="name"?r.name.toLowerCase():k==="maker"?r.creator.toLowerCase():k==="date"?r.date:k==="type"?r.type.toLowerCase():k==="mount"?r.mount:k==="parts"?(r.parts==null?(d>0?1e9:-1):r.parts):k==="hp"?(r.hp==null?(d>0?1e9:-1):r.hp):r.name.toLowerCase();
+ return list.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-d:x>y?d:a.name.localeCompare(b.name);});}
+// --- render
+function chip(r){let s=r.tags.filter(t=>t!=="not mapped").map(t=>`<span class="chip tag">${esc(t)}</span>`).join("");s+=r.licchips||"";s+=`<span class="chip${r.components?"":" dim"}">${r.components?esc(r.components):"mounting n/d"}</span>`;
+ for(const f of r.files)s+=`<span class="chip">${esc(f)}</span>`;
+ if(r.proto==="X")s+='<span class="chip warn">prototype</span>';else if(r.proto==="?")s+='<span class="chip warn">prototype?</span>';return s;}
+function card(r){const meta=[r.hpt&&r.hpt!=="?"?r.hpt:"",r.parts==null?"":r.parts+" parts"].filter(Boolean).join(" · ");return `<div class="card">${meta?`<div class="parts">${esc(meta)}</div>`:""}<div class="name"><a href="m/${r.slug}.html">${esc(r.name)}</a></div><div class="maker">${makerLinks(r)}</div><div class="type">${r.type?esc(r.type):'<span class="nd">type not determined</span>'}</div><div class="chips">${chip(r)}</div></div>`;}
+const TH=(p,d)=>"https://wsrv.nl/?url="+encodeURIComponent(/^https?:/.test(p)?p:"https://raw.githubusercontent.com/"+p)+(/\.svg$/i.test(p)?"&trim=10&bg=d6d2c8":"")+"&w=56&h=64&fit=inside"+(/\.svg$/i.test(p)?"":"&we")+"&output=webp&q=75"+(d>1?"&dpr=2":"");
+function pic(r){return r.ph?`<a href="m/${r.slug}.html" tabindex="-1"><img loading="lazy" decoding="async" alt="" src="${TH(r.ph,1)}" srcset="${TH(r.ph,1)} 1x, ${TH(r.ph,2)} 2x" onerror="this.remove()"></a>`:"";}
+function table(list){const h=[["img",""],["name","Module"],["maker","Maker"],["type","Type"],["mount","Mounting"],["hp","HP"],["parts","Parts"],["files","Files"],["license","License"],["date","Date"]];
+ return `<table class="list"><thead><tr>${h.map(([k,l])=>`<th data-k="${k}" ${state.sort===k?`data-dir="${state.dir}"`:""}>${l}</th>`).join("")}</tr></thead><tbody>${list.map(r=>`<tr><td class="im">${pic(r)}</td><td><a href="m/${r.slug}.html">${esc(r.name)}</a>${r.proto?` <span class="chip warn">${r.proto==="X"?"prototype":"prototype?"}</span>`:""}</td><td>${makerLinks(r)}</td><td>${esc(r.type)}</td><td>${r.components?esc(r.components):'<span class="nd">n/d</span>'}</td><td class="num">${r.hpt&&r.hpt!=="?"?esc(r.hpt):r.hpt==="?"?'<span class="nd" title="panel files present, HP not determined">?</span>':'<span class="nd">—</span>'}</td><td class="num" title="${r.parts==null?"":r.pp==null?"board parts only; panel hardware not counted":"includes "+r.pp+" panel parts"}">${r.parts==null?'<span class="nd">—</span>':r.parts+(r.pooled?'<span class="mute" title="summed over several board files in the folder — variants may be pooled">*</span>':'')}</td><td>${r.files.join(", ")}</td><td>${r.licchips||(r.license?esc(r.license):'<span class="nd">n/d</span>')}</td><td class="mute">${esc(r.date)}</td></tr>`).join("")}</tbody></table>`;}
+function render(){const list=sorted(rows.filter(r=>match(r)));const hid=(!state.proto.size&&state.pmode==="hide")?rows.filter(r=>r.proto&&match(r,true)).length:0;
+ $("#count").textContent=`${list.length} of ${rows.length} modules`+(hid?` · ${hid} prototypes hidden`:"");
+ const pm=$(".pmode");if(pm)pm.classList.toggle("off",state.proto.size>0);
+ const out=$("#out");out.innerHTML=state.view==="grid"?`<div class="grid">${list.map(card).join("")}</div>`:table(list);
+ if(state.view==="table")$$("#out th").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.k;if(k==="files"||k==="img")return;if(state.sort===k)state.dir=state.dir==="asc"?"desc":"asc";else{state.sort=k;state.dir="asc";}$("#sort").value=state.sort;render();}));
+ $$(".toolbar [data-view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===state.view));writeURL();}
+$("#q").value=state.q;$("#q").addEventListener("input",ev=>{state.q=ev.target.value.trim();render();});
+$("#sort").value=state.sort;$("#sort").addEventListener("change",ev=>{state.sort=ev.target.value;state.dir=ev.target.value==="date"?"desc":"asc";render();});
+$$(".toolbar [data-view]").forEach(b=>b.addEventListener("click",()=>{state.view=b.dataset.view;render();}));
+$$(".mode").forEach(m=>{const k=m.dataset.f;const sync=()=>$$("input",m).forEach(i=>i.checked=(state.mode[k]||"any")===i.value);sync();
+ m.addEventListener("change",ev=>{state.mode[k]=ev.target.value;render();});});
+const po=$("#panel-only");if(po){po.checked=state.panelOnly;po.addEventListener("change",ev=>{state.panelOnly=ev.target.checked;render();});}
+const pm=$(".pmode");if(pm){$$("input",pm).forEach(i=>i.checked=state.pmode===i.value);pm.addEventListener("change",ev=>{state.pmode=ev.target.value;render();});}
+$("#clear").addEventListener("click",()=>{state.q="";state.mode={};state.pmode="hide";state.panelOnly=false;$$(".pmode input").forEach(i=>i.checked=i.value==="hide");$$(".mode input").forEach(i=>i.checked=i.value==="any");for(const k of FACETS)state[k].clear();$("#q").value="";$$("aside input[type=checkbox]").forEach(c=>c.checked=false);render();});
+if(matchMedia("(max-width:640px)").matches)$$("aside details").forEach(d=>d.open=false);
+if(matchMedia("(max-width:640px)").matches)$$("aside details").forEach(d=>d.open=false);
+render();
+})();
+"""
+
+def build_index(rows, typemap, licmap):
+    data = [dict(tags=tags_of(r, typemap), makers=makers_of(r), mk=credit_parts(r), parts=(counts_of(r) or {}).get("total"), pp=(counts_of(r) or {}).get("panel"), pooled=(counts_of(r) or {}).get("files", 1) > 1,
+        lic=[family_label(g) for g in grants_of(r, licmap)], terms=[TERMS_LABEL.get(g["terms"], g["terms"]) for g in grants_of(r, licmap)],
+        licchips="".join(grant_chip(g) for g in grants_of(r, licmap)) if licmap else "",
+        id=r["id"], slug=r["slug"], name=r["module_name"], creator=r["creator"], type=r["type"],
+        license=r["license"], components=r["components"], mount=bucket_components(r["components"]),
+        files=files_of(r), proto=r["prototype"], date=r["date"], notes=r["notes"],
+        hp=hp_of(r)[0], hpt=hp_of(r)[1], pnl=bool((r.get("panel") or "").strip()),
+        ph=front_raw(r),
+    ) for r in rows]
+    n_pnl = sum(1 for d in data if d["pnl"])
+    MULTI = {"tags", "lic", "terms", "files", "maker"}   # a module can carry several values -> any/all makes sense
+    SORTABLE = {"maker", "tags"}                                   # facets with a name/count sort switch
+    def facet(name, label, extra="", after=""):
+        sw = ""
+        if name in MULTI:
+            sw += (f'<span class="mute">match</span> <span class="seg mode" data-f="{name}" title="Checked values: match any of them, or all of them">'
+                   f'<label><input type="radio" name="mode-{name}" value="any" checked><span>any</span></label>'
+                   f'<label><input type="radio" name="mode-{name}" value="all"><span>all</span></label></span>')
+        if name in SORTABLE:
+            sw += (f' <span class="mute">sort</span> <span class="seg fsort" data-f="{name}" title="Order the list by name or by number of modules">'
+                   f'<label><input type="radio" name="sort-{name}" value="name"{" checked" if name == "maker" else ""}><span>a–z</span></label>'
+                   f'<label><input type="radio" name="sort-{name}" value="count"{"" if name == "maker" else " checked"}><span>count</span></label></span>')
+        if name == "proto":
+            sw = (f'<span class="mute">prototypes</span> <span class="seg pmode" title="Hide prototype-marked modules, or show them alongside the rest. Ignored while a mark is checked.">'
+                  f'<label><input type="radio" name="pmode" value="hide" checked><span>hide</span></label>'
+                  f'<label><input type="radio" name="pmode" value="show"><span>show</span></label></span>')
+        if sw:
+            sw = f'<div class="moderow">{sw}</div>'
+        return f'<details open><summary><span>{label}</span></summary>{sw}{extra}<div id="f-{name}" class="{"maker-list" if name=="maker" else ""}"></div>{after}</details>'
+    aside = (
+        '<input id="q" type="search" placeholder="Search name, maker, type, notes…" aria-label="Search">'
+        + (facet("tags", "Type <span class=\"mute\" style=\"font-weight:400\">(draft tags)</span>") if typemap else "")
+        + facet("mount", "Mounting")
+        + facet("files", "Files in repo")
+        + (facet("terms", "License terms <span class=\"mute\" style=\"font-weight:400\">(draft)</span>") if licmap else facet("license", "License (as recorded)"))
+        # the per-family "License" facet is hidden (d, 2026-09-26 14:17); ?lic=<family> in the URL still filters
+        + facet("maker", "Maker", '<input id="maker-q" type="search" placeholder="filter makers" aria-label="Filter makers">')
+        # panel checkbox lives in Build status (d, 2026-09-26 17:49)
+        + facet("proto", "Build status", after=f'<label class="solo" title="Modules that ship panel files: kicad, eagle, easyeda, gerbers, svg, dxf, ai, pdf, Front Panel Designer or 3D"><input type="checkbox" id="panel-only"><span>only modules with panel source files</span><span class="n">{n_pnl}</span></label>')
+    )
+    body = f"""<div class="layout"><aside>{aside}</aside><main>
+<div class="toolbar"><span id="count"></span>
+<label>sort <select id="sort"><option value="name">name</option><option value="maker">maker</option><option value="type">type</option><option value="mount">mounting</option><option value="hp">HP (narrowest)</option><option value="date">date (newest)</option><option value="parts">parts (fewest)</option></select></label>
+<span><button data-view="table" aria-pressed="true">table</button> <button data-view="grid">grid</button></span>
+<button id="clear" class="clear">clear filters</button></div>
+<div id="out"></div></main></div>
+<script>window.__ROWS__={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
+<script src="site.js?v={_h(JS)}"></script>"""
+    return page(SITE_TITLE, body, "", f"{len(rows)} buildable open-source Eurorack modules, filterable by mounting, files, license and maker.", stamp=True)
+
+# ---------------------------------------------------------------- detail
+
+# Photo thumbnail (d, 2026-09-26 18:00; one per module, the front view if the name says so - d 18:01): resized
+# on request by wsrv.nl (open-source image proxy, Cloudflare-cached) from the raw GitHub file - nothing stored.
+# Originals total 1.9 GB (p90 3.9 MB each), so they are never loaded as thumbnails. Other photos stay links.
+FRONT_PLUS = {"front": 10, "frontpanel": 10, "faceplate": 8, "panel": 3, "assembled": 3, "finished": 3, "built": 2,
+              "module": 1, "render": 1, "rendering": 1, "f": 2, "photo": 1}
+FRONT_MINUS = {"back": 10, "rear": 10, "bottom": 8, "side": 8, "pcb": 6, "board": 5, "boards": 5, "inside": 6,
+               "internal": 6, "top": 3, "detail": 4, "closeup": 4, "solder": 5, "soldering": 5, "soldered": 5, "bb": 5, "breadboard": 6,
+               "proto": 3, "prototype": 3, "tutorial": 4, "handbuch": 4, "seite": 4, "screen": 5, "scope": 6,
+               "result": 3, "b": 2, "power": 2, "usb": 2, "din": 2}
+
+def front_photo(urls, name="", basis=""):
+    # photos picked by hand (data/photo-includes.tsv, first in the list) are used as given (d, 2026-09-28 01:45)
+    if "photo-includes" in basis:
+        return urls[0]
+    return _front_photo(urls, name)
+
+def _front_photo(urls, name=""):
+    """Pick the photo most likely to show the module's front: scored on filename words, ties keep list order.
+    An (SMD)/(THT) row prefers photos of its own variant."""
+    other = {"smd": "tht", "tht": "smd"}.get(next((v for v in ("smd", "tht") if f"({v})" in name.lower()), ""), "")
+    def score(u):
+        words = re.findall(r"[a-z]+", link_name(u).lower().rsplit(".", 1)[0])
+        return (sum(FRONT_PLUS.get(w, 0) for w in words) - sum(FRONT_MINUS.get(w, 0) for w in words)
+                - (6 if other and other in words else 0))
+    return urls[max(range(len(urls)), key=lambda i: (score(urls[i]), -i))]
+
+def fallback_thumb(r):
+    """No photo: a panel drawing instead (d, 2026-09-28 00:49) - the first .svg among the recorded panel files
+    (hand additions such as Lights' drawing live in data/panel-includes.tsv on the working branch, d 00:57).
+    Returns a github.com /blob/ URL or ''."""
+    svg = [p for p in panel_files(r)[0] if p.lower().endswith(".svg")]
+    return gh_blob(r, svg[0]) if svg else ""
+
+def front_raw(r):
+    """Index image column (d, 2026-09-26 19:42): 'owner/repo/branch/path' of the module's front photo, or ''."""
+    urls = (r.get("photos") or "").split()
+    if not urls:
+        fb = fallback_thumb(r)
+        return re.sub(r"^https://github\.com/([^/]+)/([^/]+)/blob/", r"\1/\2/", fb) if fb else ""
+    return re.sub(r"^https://github\.com/([^/]+)/([^/]+)/blob/", r"\1/\2/", front_photo(urls, r["module_name"], r.get("photos_basis") or ""))
+
+
+# ---- Module pages as data (branch website-js, 2026-09-28). Each m/<slug>.html is a stub: a static <head>
+# (title, description, Open Graph tags, so search and link previews see the module) plus the module's record as
+# inline JSON; site/module.js draws the page from it. Python decides WHAT is shown (which BOM files, which photo is
+# the front one, licence grants - these need data/trees, the maps and the aliases, which the browser never gets);
+# module.js decides HOW (markup, links, truncation). A layout change then rewrites docs/module.js, not 1001 pages,
+# and a stub changes only when its own module's data does. "More by <maker>" comes from docs/cards.json, loaded
+# lazily, so adding a module doesn't rewrite its siblings' stubs.
+
+BASIS_KEYS = ["comp_basis", "type_basis", "creator_basis", "license_basis", "prototype_basis",
+              "panel_basis", "photos_basis", "build_basis"]   # labels live in module.js
+
+def _compact(d):
+    """Drop empty values so the inline JSON stays small; module.js reads a missing key as empty."""
+    return {k: v for k, v in d.items() if v not in ("", None, [], {})}
+
+def view(r, typemap, licmap):
+    """The module page's data: raw cells plus the values Python derives."""
+    urls = (r.get("photos") or "").split()
+    pfiles, pn = panel_files(r)
+    grants = grants_of(r, licmap) if licmap else []
+    return _compact(dict(
+        id=r["id"], slug=r["slug"], name=r["module_name"], creator=r["creator"], makers=makers_of(r),
+        type=r["type"], tags=[t for t in tags_of(r, typemap) if t != "not mapped"],
+        components=r["components"], comp_conf=r["comp_conf"], counts=counts_of(r),
+        hp=hp_of(r)[1], hp_why=(r.get("panel_basis") or "").split(" | ")[0].strip(),
+        panel_src=panel_sources(r), panel_files=pfiles, panel_n=pn,
+        layout=r["layout"], schematic=r["schematic"],
+        bom=r["bom"], bom_files=bom_files(r, SHARED[(r["repo"], r["module_dir"])] > 1),
+        bom_extra=[list(x) for x in bom_links(r)],
+        license=r["license"],
+        grants=[_compact(dict(scope=SCOPE_LABEL.get(g["scope"], g["scope"]),
+                              lic=family_label(g) + (" " + version_label(g) if g["version"] else ""),
+                              terms=TERMS_LABEL.get(g["terms"], g["terms"]),
+                              note=g["note"].replace("qualifier: ", "").replace("scope text: ", ""),
+                              source=g["source"] if g.get("source") and g["source"] != "repo" else ""))
+                for g in grants],
+        grants_draft=any(g["status"] != "ok" for g in grants),
+        prototype=r["prototype"], date=r["date"], notes=r["notes"], followup=r["followup"],
+        basis={k: r[k] for k in BASIS_KEYS if r[k]},
+        link=r["link"], repo=r["repo"], branch=repo_branch(r["repo"]), sha=r["sha"], dir=r["module_dir"],
+        photos=urls, photo=front_photo(urls, r["module_name"], r.get("photos_basis") or "") if urls else "",
+        drawing="" if urls else fallback_thumb(r),
+        stl=[f for f in panel_files(r)[0] if f.lower().endswith(".stl")][:4],
+        build=(r.get("build") or "").split(), detector=r["detector_version"],
+    ))
+
+def card(r):
+    """One entry of docs/cards.json, for the "More by <maker>" cards (short keys: ~1000 entries)."""
+    return _compact(dict(i=r["id"], s=r["slug"], n=r["module_name"], c=r["creator"], m=makers_of(r),
+                         t=r["type"], k=r["components"], f=files_of(r), p=r["prototype"]))
+
+def og_image(u):
+    """Link-preview image: the page's front photo (or panel drawing) resized by wsrv.nl, as JPEG for old crawlers."""
+    raw = re.sub(r"^https://github\.com/([^/]+)/([^/]+)/blob/", r"https://raw.githubusercontent.com/\1/\2/", u)
+    svg = raw.lower().endswith(".svg")
+    return f"https://wsrv.nl/?url={quote(raw, safe='')}{'&trim=10&bg=d6d2c8' if svg else ''}&w=1200&h=630&fit=inside{'' if svg else '&we'}&output=jpg&q=80"
+
+def build_stub(r, vm):
+    title = f"{r['module_name']} — {r['creator']}"
+    desc = f"{r['module_name']} by {r['creator']}" + (f" — {r['type']}" if r["type"] else "") + (f", {r['components']}" if r["components"] else "")
+    img = vm.get("photo") or vm.get("drawing")
+    og = (f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="{e(SITE_TITLE)}">\n'
+          f'<meta property="og:title" content="{e(title)}">\n<meta property="og:description" content="{e(desc)}">\n'
+          + (f'<meta property="og:image" content="{e(og_image(img))}">\n<meta name="twitter:card" content="summary_large_image">\n' if img
+             else '<meta name="twitter:card" content="summary">\n'))
+    data = json.dumps(vm, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    # site.css / module.js are not version-stamped here: a stamp would rewrite every stub on each layout change.
+    # GitHub Pages caches them for 10 minutes (Cache-Control: max-age=600), so a deploy is fully live after that.
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+{og}<link rel="stylesheet" href="../site.css">
+</head><body>
+<noscript><div class="wrap"><div class="detail"><p class="small"><a href="../">← all modules</a></p>
+<h1>{e(r["module_name"])}</h1><div class="maker">{e(r["creator"])}</div>
+<p>This page is drawn by JavaScript. The design files are at <a href="{e(r["link"])}">{e(r["link"])}</a>; the full record is row
+<code>{e(r["id"])}</code> of <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a>.</p></div></div></noscript>
+<script type="application/json" id="module-data">{data}</script>
+<script src="../module.js"></script>
+</body></html>
+"""
+
+MODULE_JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "module.js"), encoding="utf-8").read()
+
+def module_js():
+    """docs/module.js = the settings it shares with this file, then site/module.js."""
+    cfg = dict(title=SITE_TITLE, repo=REPO_URL, three=THREE_V, schem=_h(SCHEM_JS), stl=_h(STL_JS))
+    return f"var SITE = {json.dumps(cfg)};\n" + MODULE_JS
+
+# ---------------------------------------------------------------- about
+
+def build_about(rows):
+    n_repo = len({r["repo"] for r in rows}); n_mk = len({m for r in rows for m in makers_of(r)})
+    body = f"""<div class="detail" style="max-width:760px"><h1>About</h1>
+<p>{len(rows)} buildable open-source Eurorack modules from {n_repo} GitHub repositories by {n_mk} makers.
+The table behind this site is <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a> in
+<a href="{REPO_URL}">daaaaaaaaaniel/my-awesome-eurorack</a>; the site is regenerated from it and adds nothing.</p>
+<h2>What the fields mean</h2>
+<dl class="spec">
+<dt>Type</dt><dd>The raw type string from the repo, plus <b>tags</b> from <a href="{REPO_URL}/blob/website/data/type-categories.tsv">data/type-categories.tsv</a> (multi-function modules get several). Tags marked <i>draft</i> are keyword-rule proposals awaiting review.</dd>
+<dt>Maker</dt><dd>As recorded in the repo. A clone or port is credited "Original + Porter" (e.g. "Mutable Instruments + Sluisbrinkie"); the Maker filter lists each name separately, so the module appears under both. Spelling variants of one maker are folded together by <a href="{REPO_URL}/blob/website/data/maker-aliases.tsv">data/maker-aliases.tsv</a>; the credit line keeps the repo's spelling.</dd>
+<dt>Mounting</dt><dd><b>SMD</b>, <b>THT</b> or <b>both</b>, read from the board files' footprints or from a statement in the repo. Blank means neither was available in scope — it is <i>not</i> a guess. "Component confidence" says which: <b>Strong</b> (footprints counted), <b>Stated</b> (repo says so in text), <b>Weak</b>, <b>Deferred</b> (no machine-readable board file or BOM found).</dd>
+<dt>Board parts</dt><dd>Footprint counts from the board file or a machine-readable BOM, shown only for rows whose component confidence is <b>Strong</b> (548 of 993; another 114 rows have a tally but from weaker evidence and are not shown). The number <b>includes panel parts</b> (jacks, pots, switches, LEDs, headers; not mounting holes) where the detector recorded a panel count; elsewhere it is board parts only, and the module page and the tooltip say which. This number never feeds the THT / SMD / both call, which ignores panel hardware. A <b>*</b> after the number means the folder held several board files and the detector summed them, so alternate versions may be pooled (the module page says how many). Pin counts are not recorded.</dd>
+<dt>HP</dt><dd>Panel width. <b>Measured</b> from the panel outline when it is 3U (127.5–129.5 mm) or 1U high and the width is a whole number of HP (5.08 mm each, minus up to 1 mm); otherwise <b>stated</b> in a panel file name or the README. <b>?</b> = panel files exist but no width could be settled (no measurable outline, or measured and stated disagree). The module page says which.</dd>
+<dt>Panel files</dt><dd>The panel's source files: KiCad, Eagle, EasyEDA, gerbers, SVG, DXF, Illustrator, PDF, Front Panel Designer or 3D (STL/STEP/…). Photos of a panel don't count. "Only modules with panel source files" keeps the modules that have any.</dd>
+<dt>Photos, Build guide</dt><dd>Links to photos and renders in the module's folder, and to build/assembly documents or a folder of build-step photos. Schematics, diagrams and screenshots are left out.</dd>
+<dt>Files in repo</dt><dd>Which design files exist: a schematic (linked when it's a single PDF), KiCad / Eagle / other layout sources, gerbers, a machine-readable BOM.</dd>
+<dt>License</dt><dd>The raw statement is kept as recorded. On top of it, <a href="{REPO_URL}/blob/website/data/license-map.tsv">data/license-map.tsv</a> splits each statement into <b>grants</b> — a module can carry one license for hardware and another for firmware — each with a version-free family (filterable by <code>?lic=</code> in the URL) and a <b>terms</b> class that describes the license family, never the module (the <b>License terms</b> filter). Versions are shown only when the repo states one. A blank cell means <b>no license found</b> in the files checked, which is not the same as the repo saying there is none. Rules in <a href="{REPO_URL}/blob/website/data/licenses.md">data/licenses.md</a>.</dd>
+<dt>Build status</dt><dd><b>prototype</b> when the repo clearly labels the build untested or in progress; <b>prototype?</b> when the wording is ambiguous. Never inferred from a version number.</dd>
+<dt>Evidence</dt><dd>Each module page quotes the file path or README line every non-blank cell came from.</dd>
+</dl>
+<h2>Rules the data follows</h2>
+<ul><li>Never invent a value. A blank cell is correct; a plausible guess would be acted on when ordering parts.</li>
+<li>Every non-blank cell traces to a file path in the repository tree or a quoted line of text.</li>
+<li>One row per buildable module variant, not per repository.</li></ul>
+<p class="small mute">Modelled loosely on <a href="https://signalfunctionset.com/builds/">signalfunctionset.com/builds</a>, whose catalogue is curated by hand; this one is extracted from the repos and shows its working.</p></div>"""
+    return page("About — " + SITE_TITLE, body, "", "How the module table is built and what its fields mean.", stamp=True)
+
+# ---------------------------------------------------------------- main
+
+def main():
+    rows = load()
+    typemap = load_typemap()
+    licmap = load_licmap()
+
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    os.makedirs(os.path.join(OUT, "m"))
+    open(os.path.join(OUT, ".nojekyll"), "w").close()
+    with open(os.path.join(OUT, "site.css"), "w", encoding="utf-8") as f: f.write(CSS.strip() + "\n")
+    with open(os.path.join(OUT, "site.js"), "w", encoding="utf-8") as f: f.write(JS.strip() + "\n")
+    with open(os.path.join(OUT, "schem.js"), "w", encoding="utf-8") as f: f.write(SCHEM_JS.strip() + "\n")
+    with open(os.path.join(OUT, "stl.js"), "w", encoding="utf-8") as f: f.write(STL_JS.strip() + "\n")
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f: f.write(build_index(rows, typemap, licmap))
+    with open(os.path.join(OUT, "about.html"), "w", encoding="utf-8") as f: f.write(build_about(rows))
+    with open(os.path.join(OUT, "module.js"), "w", encoding="utf-8") as f: f.write(module_js())
+    with open(os.path.join(OUT, "cards.json"), "w", encoding="utf-8") as f:
+        # sorted by name as the "More by" lists show them (stable, so ties keep table order)
+        json.dump([card(r) for r in sorted(rows, key=lambda r: r["module_name"].lower())], f, ensure_ascii=False, separators=(",", ":"))
+    for r in rows:
+        with open(os.path.join(OUT, "m", r["slug"] + ".html"), "w", encoding="utf-8") as f: f.write(build_stub(r, view(r, typemap, licmap)))
+    print(f"wrote {len(rows)} module stubs + module.js, cards.json, index/about to {os.path.relpath(OUT, ROOT)}/")
+
+if __name__ == "__main__":
+    main()
