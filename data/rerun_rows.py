@@ -46,7 +46,12 @@ BA = [a[8:] for a in sys.argv if a.startswith("--basis=")]
 IDS = set(",".join(a[6:] for a in sys.argv if a.startswith("--ids=")).split(",")) - {""}
 # --test-set: data/test-rows.tsv holds no expected answers; the table's own rows are what a run is compared with
 TEST = [l.split("\t")[0] for l in open("data/test-rows.tsv", encoding="utf-8").read().splitlines()[1:]] if "--test-set" in sys.argv else []
-if TEST: IDS = IDS & set(TEST) if IDS else set(TEST)
+if TEST and any(a.startswith("--ids=") for a in sys.argv):
+    out = sorted(IDS - set(TEST)); IDS &= set(TEST)
+    if out: print(f"note: not in the test set (data/test-rows.tsv), so not run with --test-set: {', '.join(out)}", flush=True)
+elif TEST: IDS = set(TEST)
+if not IDS and any(a == "--test-set" or a.startswith("--ids=") for a in sys.argv):   # an empty choice must never mean every row
+    sys.exit("rerun_rows.py: STOPPED: --ids / --test-set select no module; nothing was run")
 PA = [a for a in sys.argv if a.startswith("--part=")]
 # data/comp_pins.tsv (id, file_filter, basis): rows pinned to named board files by a ruling
 PINS = {}
