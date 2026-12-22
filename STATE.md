@@ -17,7 +17,6 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
 | 3b — THT/SMD Pass B | not started | |
 | 4 — dedupe + merge | not started | |
-| shared file lookup (issue #1 part 2) | **built** 2026-12-22 on `claude/caching-84c96b`; `CLAUDE.md` 'One file lookup'. Same output as the old scripts on 26 rows (Mac and container), the detector on 100 more, README links and module folders on every row, `peek.py` and `kicad_stubs.sh` on a few. **Not done: a full run of every row** - due before publishing | `data/repofile.py`, `data/scope.py`, `docker/run.sh` |
 
 ## Who runs what
 

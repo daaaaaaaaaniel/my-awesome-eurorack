@@ -66,8 +66,9 @@ def ready():
     docker/run.sh) - or when the backup it was used with is gone: everything would be downloaded again unseen (d, 2026-12-22)"""
     if _ready[0] or not STORE: return
     mark = os.path.join(STORE, "used-with-backup"); why = None
+    git = os.path.join(_main_checkout(), ".git"); had = os.path.join(git, "file-store-used-with-backup")   # outlives the store; a new clone has none
     if not os.path.isdir(os.path.join(STORE, "trees")):
-        if os.environ.get("EURORACK_STORE") or _lost[0]:
+        if os.environ.get("EURORACK_STORE") or _lost[0] or (not BACK and os.path.exists(had) and os.environ.get("EURORACK_BACKUP") != "none"):
             why = f"no file store at {STORE}" + ("" if BACK else ", and no backup") + ". If a new, empty one is right: python3 data/repofile.py --new-store"
         else:
             with _said:
@@ -81,7 +82,9 @@ def ready():
         with _said:   # once, however many threads ask
             if not _ready[1]: _ready[1] = True; print(f"repofile.py: STOPPED, nothing downloaded: {why}\n  In the Linux container, start with docker/run.sh, which connects both.", file=sys.stderr, flush=True)
         sys.exit(3)
-    if BACK and not os.path.exists(mark): _add(mark, b"")
+    if BACK:
+        if not os.path.exists(mark): _add(mark, b"")
+        if os.path.isdir(git) and not os.path.exists(had): _add(had, b"")
     _ready[0] = True
 
 def blob_hash(d): return hashlib.sha1(b"blob %d\0" % len(d) + d).hexdigest()

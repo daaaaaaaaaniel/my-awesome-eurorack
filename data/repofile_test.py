@@ -38,6 +38,8 @@ R.BACK = None; ok.append(("backup gone since: stops", stops())); os.environ["EUR
 R.STORE = T + "/elsewhere"
 os.environ["EURORACK_STORE"] = R.STORE; ok.append(("named store missing: stops and makes none", stops() and not os.path.exists(R.STORE))); del os.environ["EURORACK_STORE"]
 R._lost[0] = "/x"; ok.append(("main checkout out of reach: stops and makes none", stops() and not os.path.exists(R.STORE))); R._lost[0] = None
+R._main_checkout = lambda: T; os.makedirs(T + "/.git"); os.environ.pop("EURORACK_BACKUP"); had = T + "/.git/file-store-used-with-backup"
+open(had, "w").close(); ok.append(("store and backup both gone since: stops and makes none", stops() and not os.path.exists(R.STORE))); os.unlink(had)
 ok.append(("new copy of the repo: starts a store by itself", not stops() and os.path.isdir(R.STORE + "/trees"))); R.STORE, R.BACK = S, B; sys.stderr = sys.__stderr__
 AI = ["CLAUDE.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
 NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml"]
