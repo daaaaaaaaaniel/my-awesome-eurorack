@@ -633,7 +633,9 @@ def bom_files(r, shared):
     c = [p for p in repo_tree(r["repo"]) if (d == "." or p.startswith(d + "/")) and is_bom_file(p)]
     cur = [p for p in c if not OLD_DIR.search(p)]
     c = cur or c
-    named = [p for p in c if p in r["comp_basis"] or os.path.basename(p) in r["comp_basis"]]
+    # the detector's remarks about backup copies name files too; those are not this row's BOMs (Moduleur VCO, 2026-12-22)
+    basis = re.sub(r"; (?:backup|autosave) [^;]*", "", r["comp_basis"])
+    named = [p for p in c if p in basis or os.path.basename(p) in basis]
     if named:
         return named
     if not shared:
@@ -1078,6 +1080,7 @@ def schem_raw(u):
 # fitted to their outline). KiCad 4/5 boards are left out: their footprints do not draw and some crash the viewer.
 # data/kicad-versions.tsv = the "(version N)" in each .kicad_pcb header, read with a range request.
 KC_MIN = 20211014          # KiCad 6.0 file format
+KC_MAX = 20260206          # newest board format the viewer draws; 20260901 boards open black (Encore, 2026-12-22)
 _kcver = {}
 def kicad_version(repo, path):
     if not _kcver:
@@ -1112,8 +1115,14 @@ def kicad_files(r, shared):
     stems = {p[:-len(".kicad_pcb")] for p in pcb}
     sch.sort(key=lambda x: (x[:-len(".kicad_sch")] not in stems, x.count("/"), x.lower()))   # root sheet first
     pcb.sort(key=lambda p: ("panel" in p.lower(), p.lower()))
-    ok = [p for p in pcb if (kicad_version(r["repo"], p) or 0) >= KC_MIN]
+    ok = [p for p in pcb if KC_MIN <= (kicad_version(r["repo"], p) or 0) <= KC_MAX]
     return sch[:16], ok[:3], [p for p in pcb if p not in ok]
+
+def why_old(r, old):
+    v = {kicad_version(r["repo"], p) for p in old}
+    if None in v or 0 in v or (min(v) < KC_MIN and max(v) > KC_MAX): return "the viewer can't show this board file."
+    if max(v) > KC_MAX: return "saved by a newer KiCad version than the viewer can read."
+    return "KiCad 5 or older board file; the viewer reads KiCad 6 and newer."
 
 def kicanvas_listed(r, shared):
     """The files the viewer box lists. KiCanvas keys loaded files by basename: a second file with the same name
@@ -1137,7 +1146,7 @@ def kicanvas_box(r, shared):
     items = "".join(f'<li><a class="kcfile small" href="{e(gh_blob(r, p))}" data-raw="{e(raw(p))}">{e(p)}</a> '
                     f'<a class="kcgh small mute" href="{e(gh_blob(r, p))}" title="Open on GitHub">↗</a><span class="kcerr small"></span></li>' for p in files)
     skip = (f'<p class="small mute">Not shown: {", ".join(e(os.path.basename(p)) for p in old[:4])}{" …" if len(old) > 4 else ""}'
-            f' — KiCad 5 or older board file; the viewer reads KiCad 6 and newer.</p>') if old else ""
+            f' — {why_old(r, old)}</p>') if old else ""
     return (f'<div class="box kc" id="kicanvas"><h2>Schematic &amp; board viewer</h2>'
             f'<button type="button" class="kcbtn">Open {what} in KiCanvas</button>'
             f'<p class="small mute">KiCanvas is an open-source KiCad viewer; opening it loads the viewer (≈480 KB) and the design files from GitHub. '
@@ -1468,7 +1477,8 @@ render();
 # d's wording rules: part-number kinds rank equal (no LCSC-first order, no "JLCPCB-ready"); say "parts identified", never
 # "assembly-ready"; no-smd is neutral; rows the audit could not read are "not checked", never a negative.
 SMT_LABEL = {"parts-identified": "Parts identified", "cpl-ready": "Placement-ready",
-             "needs-cleanup": "Needs footprint cleanup", "no-smd": "No SMD parts", "unclassified": "Not classified"}
+             "needs-cleanup": "Needs footprint cleanup", "no-smd": "No SMD parts", "unclassified": "Not classified",
+             "no-placements": "No SMD parts"}   # a board with only connectors / panel parts: nothing to place either
 SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No SMD parts", "Not classified", "Not checked"]
 def smt_rank(label):   # a grade the audit adds later sorts after the known ones instead of breaking the build (07:50)
     return SMT_ORDER.index(label) if label in SMT_ORDER else len(SMT_ORDER)
@@ -1512,13 +1522,13 @@ def smt_cell(r):
         return nd("not checked yet" if r["comp_basis"].startswith("kicad footprints") else "not checked — no KiCad board or placement file to read")
     lab, pn = smt_of(r)
     src = "from the designer's placement files" if x["source"] == "shipped files" else "from the KiCad board"
-    more = "" if x["grade"] == "no-smd" else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
+    more = "" if x["grade"] in ("no-smd", "no-placements") else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
     return (f'{e(lab)}{f" ({e(pn)})" if pn else ""} <span class="mute small">· {src}{more}</span>')
 
 def smt_box(r):
     rows_, shipped, boards = _smt_load()
     x = rows_.get(r["id"])
-    if not x or x["grade"] == "no-smd":   # d 08:48: nothing to say about assembly when there are no SMD parts
+    if not x or x["grade"] in ("no-smd", "no-placements"):   # d 08:48: nothing to say about assembly when there are no SMD parts
         return ""
     lab, pn = smt_of(r)
     sha = r.get("sha") or repo_branch(r["repo"])
@@ -2021,12 +2031,13 @@ def build_detail(r, by_maker, typemap, licmap):
 # ---------------------------------------------------------------- about
 
 def build_about(rows):
-    n_repo = len({r["repo"] for r in rows}); n_mk = len({m for r in rows for m in makers_of(r)})
+    n_repo = len({r["repo"] for r in rows if not is_web(r)}); n_web = len({r["repo"] for r in rows if is_web(r)})
+    n_mk = len({m for r in rows for m in makers_of(r)})
     cnt = [counts_of(r) for r in rows]
     n_cnt_strong = sum(1 for c in cnt if c and not c["bom"]); n_cnt_bom = sum(1 for c in cnt if c and c["bom"])
     n_cnt_weak = sum(1 for r, c in zip(rows, cnt) if not c and not_counted_reason(r).startswith("counted, but"))
     body = f"""<div class="detail" style="max-width:760px"><h1>About</h1>
-<p>{len(rows)} buildable open-source Eurorack modules from {n_repo} GitHub repositories by {n_mk} makers.
+<p>{len(rows)} buildable open-source Eurorack modules from {n_repo} GitHub repositories{f" and {n_web} websites" if n_web > 1 else " and 1 website" if n_web else ""} by {n_mk} makers.
 The table behind this site is <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a> in
 <a href="{REPO_URL}">daaaaaaaaaniel/my-awesome-eurorack</a>; the site is regenerated from it and adds nothing.</p>
 <h2>What the fields mean</h2>

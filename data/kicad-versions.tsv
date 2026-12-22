@@ -672,3 +672,180 @@ yorkmodular-cc/resonant-filters	2hp-bpf-panel.kicad_pcb	20171130
 yorkmodular-cc/resonant-filters	mfrhp.kicad_pcb	20171130
 yorkmodular-cc/resonant-filters	resonant-bp.kicad_pcb	20171130
 yorkmodular-cc/resonant-filters	rhpf.kicad_pcb	20171130
+kstammits/Mutable	Shades/Shady.kicad_pcb	20211014
+PaulStoffregen/O_C_T41	hardware/control_rev3/control_rev3.kicad_pcb	20241229
+matthewcieplak/super-sixteen	kicad-cpu-board/kicad-cpu-board.kicad_pcb	20171130
+matthewcieplak/super-sixteen	kicad-cpu-board-smt/kicad-cpu-board-smt.kicad_pcb	20171130
+niektb/sluisbrinkie-eurorack-published	Sluisbrinkie Toepler+/Hardware/toepler_plus_frontpcb/toepler_plus_frontpcb.kicad_pcb	20240108
+craftbeat/Buchla-257-Voltage_Processor	kicad/voltage_processor.kicad_pcb	20210424
+mattybrad/drumkid2	pcb/dk2_07/dk2_07.kicad_pcb	20241229
+wgd-modular/chambord	pcb/pcb.kicad_pcb	20241229
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	20221018
+fablabnk/DaisyDelayHardware	KiCad_SingleBoard/DaisyDelayHardware.kicad_pcb	20240108
+catrax/kilter	board/kilter.kicad_pcb	20211014
+Fihdi/LIN	LIN.kicad_pcb	20260206
+kstammits/crimps	crimps/k2.kicad_pcb	20221018
+tpcarlson/synth-diy	yash/yash-board.kicad_pcb	20171130
+tpcarlson/synth-diy	yash/yash.kicad_pcb	20171130
+m0xpd/FLIP	Eurorack/Control Board/Files/Flip Control Board.kicad_pcb	20221018
+m0xpd/FLIP	Eurorack/Main Board/Files/Flip Main Board.kicad_pcb	20221018
+thismatters/EurorackGateDelay	gate-delay.kicad_pcb	20221018
+thismatters/EurorackSampleHold	sample-hold.kicad_pcb	20221018
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	20260206
+StudioKAT/SRSH	v1.0/KiCAD/SRSH_v1.0/SRSH_v1.0.kicad_pcb	20260206
+StudioKAT/Joystick	v3.0/KiCAD/Joystick_v3.0/Joystick_v3.0.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy_core_midi/routed_trial/analogue_board_teensy_core_midi_routed.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/routed_trial/analogue_board_pico_revb_routed.kicad_pcb	20241229
+CopycatMusic/ComposerMIDICV	hardware/ComposerMIDICV/ComposerMIDICV.kicad_pcb	20260206
+Emute-Lab-Instruments/Myriad	hardware/myriad_0.5/myriad_0.5.kicad_pcb	20241229
+clacktronics/EuroClack_GreenScreen_2350	EuroClack - Green_Screen_2350.kicad_pcb	20260206
+clacktronics/EuroClack_mini_speaker_MKII	main_board/main_board.kicad_pcb	20241229
+clacktronics/EuroClack_analoge_voltmeter	PCB Files/EuroClack_voltage_meter_main/EuroClack_voltage_meter_main.kicad_pcb	20240108
+clacktronics/EuroClack_Formant_LFO	EuroClack_Formant_LFO_main_board/EuroClack_Formant_LFO_main_board.kicad_pcb	20240108
+domesticmouse/konstruct-8-modules	modules/kick-drum/kicad/kick_drum.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/snare-drum/kicad/snare_drum.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/hi-hat/kicad/hi_hat.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/fm-drum/kicad/fm_drum.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/output-mixer-2/kicad/output_mixer_2.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/drum-sequencer/kicad/drum_sequencer.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/drum-sequencer/kicad_riser/drum_sequencer_riser.kicad_pcb	20260206
+domesticmouse/konstruct-8-modules	modules/combined-unit/kicad/combined_unit.kicad_pcb	20260206
+benjiaomodular/HackableDelay	HackableDelay.kicad_pcb	20241229
+benjiaomodular/MiniDiv	hardware/circuit/MiniDiv/MiniDiv.kicad_pcb	20241229
+benjiaomodular/MiniDelay	MiniDelay v1.0/MiniDelay.kicad_pcb	20211014
+benjiaomodular/MiniOSC	hardware/kicad/MiniOSC/MiniOSC.kicad_pcb	20240108
+benjiaomodular/MiniVerb	Hardware/MiniVerb v1.1/Circuit/MiniVerb.kicad_pcb	20211014
+benjiaomodular/MiniVerb	Hardware/MiniVerb v2.1/Circuit/MiniVerb.kicad_pcb	20211014
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	20211014
+threedaymonk/pipistrelle	hardware/pipistrelle.kicad_pcb	20211014
+xx0x/nano-supply	pcb/nano-supply-v2b/nano-supply-v2b.kicad_pcb	20260206
+Schenktronics/ST04-quad-mixer	hardware/mixer/4ch Mixer.kicad_pcb	20260206
+eddybergman-rgb/VCO-MAXIMUS	VCO_Maximus/VCO_Maximus.kicad_pcb	20260206
+xdylanm/binary-clock-divider	hardware/binaryclkdiv/binaryclkdiv.kicad_pcb	20241229
+xdylanm/shiftscaleinvert	hardware/ssi/ssi.kicad_pcb	20241229
+xdylanm/modular-output	hardware/output/output_a.kicad_pcb	20240108
+xdylanm/modular-output	hardware/output/output_b.kicad_pcb	20240108
+xdylanm/multiply-accumulate	hardware/multiplier/multiplier.kicad_pcb	20241229
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	20241229
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	20240108
+xdylanm/state-variable-filter	hardware/svf-1/svf-1.kicad_pcb	20241229
+xdylanm/sample-and-hold	hardware/snh/snh.kicad_pcb	20240108
+xdylanm/usb-c-psu	hardware/dualrailusbc/dualrailusbc.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/active-mixers/1-distored-daisy/kiCad/distorted_daisy.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]/kiCad/brain/wolkje-brain.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]/kiCad/control/wolkje.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]/kiCad/control/basari.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/clones/4-cats_eye [marbles]/kiCad/control/cats-eye.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]/kiCad/brain/plaits_brain.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]/kiCad/control/plaits_clone.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/1-kick/kiCad/control/kicks.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/drums/2-clap/kiCad/control/encore.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/3-hats/kiCad/control/mad-hatter.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/4-toms/kiCad/control/toms.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/effects/1-ricochet/kiCad/control/ricochet.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/envelope-generator/1-scribble/kiCad/scribble.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/envelope-generator/2-7555/kiCad/7555.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/filters/1-3320/kiCad/3320.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/filters/2-low-orbit/kiCad/low-orbit.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/sequencers/1-sensei/kiCad/sensei.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/utility/1-midi-2-cv/kiCad/control/midi-2-cv.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/utility/10-folder-sampler/kiCad/brain/sample-player-brain.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/10-folder-sampler/kiCad/control/folder-sample-player.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/2-quantizer/kiCad/quantizer_brain/quantizer_brain.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/2-quantizer/kiCad/quantizer_control/quantizer_control.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/3-clock-divider/kiCad/chrono-divider.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/4-active-mult/kiCad/active-mult.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/5-passive-mult/kiCad/passive-mult.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/6-wavefolder/kiCad/control/wavefolder.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/7-compressor/kiCad/control/compressor.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/8-precision-adder/kiCad/control/precision-adder.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/9-master-clock/kiCad/control/master-clock.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/1-sparkle/kiCad/sparkle.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/control/quad-vca.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/1-vixen/kiCad/vixen.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/2-3340/kiCad/3340.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/3-lfo/kiCad/XOF.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/voltage-controlled-oscillators/4-ranged/kiCad/complex-vco_ranged/complex-vco_ranged.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/bus-board/kiCad/bus-board.kicad_pcb	20260901
+bread-modular/big-modular	modules/12bit/hardware/12bit.kicad_pcb	20260206
+bread-modular/big-modular	modules/16bit/hardware/16bit.kicad_pcb	20260206
+bread-modular/big-modular	modules/32bit/hardware/s4/32bit-mcu.kicad_pcb	20260206
+bread-modular/big-modular	modules/32bit/hardware/s4/32bit.kicad_pcb	20260206
+bread-modular/big-modular	modules/4mix/hardware/4mix.kicad_pcb	20260206
+bread-modular/big-modular	modules/8bit/hardware/8bit.kicad_pcb	20260206
+bread-modular/big-modular	modules/acid/hardware/acid.kicad_pcb	20260206
+bread-modular/big-modular	modules/audio-out/hardware/audio-out.kicad_pcb	20260206
+bread-modular/big-modular	modules/busboard/hardware/busboard.kicad_pcb	20260206
+bread-modular/big-modular	modules/drive/hardware/drive.kicad_pcb	20260206
+bread-modular/big-modular	modules/env/hardware/env.kicad_pcb	20260206
+bread-modular/big-modular	modules/hats/hardware/hats.kicad_pcb	20260206
+bread-modular/big-modular	modules/imix/hardware/imix.kicad_pcb	20260206
+bread-modular/big-modular	modules/ladder/hardware/ladder.kicad_pcb	20260206
+bread-modular/big-modular	modules/line-in/hardware/line-in.kicad_pcb	20260206
+bread-modular/big-modular	modules/line-in-6/hardware/line-in-6.kicad_pcb	20260206
+bread-modular/big-modular	modules/low/hardware/low.kicad_pcb	20260206
+bread-modular/big-modular	modules/mcc/hardware/mcc.kicad_pcb	20260206
+bread-modular/big-modular	modules/midi/hardware/v2/midi.kicad_pcb	20260206
+bread-modular/big-modular	modules/motion/hardware/motion.kicad_pcb	20260206
+bread-modular/big-modular	modules/multi-mix/hardware/multi-mix-mcu.kicad_pcb	20260206
+bread-modular/big-modular	modules/multi-mix/hardware/multi-mix.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-audio/hardware/usb-audio-mcu.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-audio/hardware/usb-audio.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-audio-max/hardware/usb-audio-max-mcu.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-audio-max/hardware/usb-audio-max.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-power/hardware/usb-power.kicad_pcb	20260206
+bread-modular/big-modular	modules/usb-power-45w/hardware/usb-power-45w.kicad_pcb	20260206
+bread-modular/big-modular	modules/vca-mix/hardware/vca-mix.kicad_pcb	20260206
+hermflink/3320VCF	vcf1.kicad_pcb	4
+lennartquerter/euro-rack-synth	helpers/cable-tester/kiCad/cable-tester.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	helpers/proto-boards/stm32F411/kiCad/stm32_template.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	helpers/proto-boards/stm32G474/kiCad/STM32G474_dev.kicad_pcb	20241229
+Testbild-synth/headphone	design files/panel.kicad_pcb	4
+bartinstruments/open-source	MATRIX MIXER/(400) MATRIX MIXER.kicad_pcb	20241229
+fablabnk/DaisyDelayHardware	KiCad_SingleBoard/DaisyDelayHardware_Panel.kicad_pcb	20240108
+fablabnk/DaisyDelayHardware	KiCad_SingleBoard/DaisyDelayHardware_Panel_Basic.kicad_pcb	20240108
+keeos-io/ogham	hardware/panel/PanelPCB-v2/Ogham Panel Graphics (JLCPCB) v2.kicad_pcb	20260206
+catrax/kilter	panel/pcb/panel_pcb.kicad_pcb	20211014
+finnglink/expressor	hardware/panel/source/2HP_EXP_Panel.kicad_pcb	20240108
+tpcarlson/synth-diy	yash/yash-panel.kicad_pcb	20171130
+m0xpd/encore	FrontPanel/encore.kicad_pcb	20211014
+m0xpd/sample-and-hold	FrontPanel/Sample & Hold.kicad_pcb	20211014
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico/analogue_board_pico.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core/analogue_board_pico_core.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core/routed_trial/analogue_board_pico_core_routed.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi/analogue_board_pico_core_midi.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_core_midi/routed_trial/analogue_board_pico_core_midi_routed.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/pico_revb/analogue_board_pico_revb.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared/analogue_board_shared.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core/analogue_board_shared_core.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/shared_core/routed_trial/analogue_board_shared_core_routed.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy/analogue_board_teensy.kicad_pcb	20241229
+Eight4aWish/eurorack_electronics	hardware/analogue_board/teensy_core_midi/analogue_board_teensy_core_midi.kicad_pcb	20241229
+benjiaomodular/HackableDelay	Legacy Versions/v1.0/HackableDelay.kicad_pcb	20241229
+benjiaomodular/MiniDiv	hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/MiniDiv.kicad_pcb	20240108
+benjiaomodular/MiniOSC	hardware/legacy_versions/simplified/MiniOSC - Simplified/MiniOSC.kicad_pcb	20171130
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.0/kicad/MiniOSC 1.0/MiniOSC.kicad_pcb	20171130
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.1/kicad/MiniOSC 1.1/MiniOSC.kicad_pcb	20211014
+benjiaomodular/MiniOSC	hardware/legacy_versions/v1.2/kicad/MiniOSC 1.2/MiniOSC.kicad_pcb	20171130
+benjiaomodular/MiniOSC	hardware/legacy_versions/v2.0/kicad/MiniOSC/MiniOSC.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/clones/1-storm [clouds]/kiCad/panel/wolkje-panel.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/clones/2-solina/kiCad/solina_strings.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/clones/3-basari [basari]/kiCad/panel/panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/clones/4-cats_eye [marbles]/kiCad/panel/panel.kicad_pcb	20241229
+lennartquerter/euro-rack-synth	modules/clones/5-pattern_wheel [plaits]/kiCad/panel/panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/1-kick/kiCad/panel/kicks-panel.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/drums/2-clap/kiCad/panel/encore-panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/3-hats/kiCad/control/hats_panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/drums/4-toms/kiCad/panel/toms-panel.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	modules/effects/1-ricochet/kiCad/panel/ricochet_panel.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/filters/3-state-variable-filter/kiCad/strain.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/1-midi-2-cv/kiCad/panel/midi-2-cv-panel.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/2-quantizer/kiCad/quantizer_front-panel/quantizer_front-panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/6-wavefolder/kiCad/panel/wavefolder-panel.kicad_pcb	20240108
+lennartquerter/euro-rack-synth	modules/utility/7-compressor/kiCad/panel/panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/8-precision-adder/kiCad/panel/panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/utility/9-master-clock/kiCad/panel/panel.kicad_pcb	20260901
+lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca/kiCad/panel/panel.kicad_pcb	20260901
+bread-modular/big-modular	modules/32bit/hardware/s3/32bit.kicad_pcb	20260206
+bread-modular/big-modular	modules/midi/hardware/v1/midi.kicad_pcb	20260206
+lennartquerter/euro-rack-synth	helpers/euro-mate/kiCad/euro-mate.kicad_pcb	20240108
