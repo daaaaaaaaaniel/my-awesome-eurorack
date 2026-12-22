@@ -14,17 +14,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); import cpl_check as C, cpl_shipped as S, sheets
 sheets.require(".xlsx", ".xls")   # a missing tool stops the run before anything is written (d 2026-12-21)
 inv = {l.split("\t")[1]: l.rstrip("\r\n").split("\t") for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8").read().splitlines()[1:]}
-# --rows p536,p1218: audit only these rows and merge them into the three files. Every count over the table (rows per repo,
+# --ids=p536,p1218: audit only these rows and merge them into the three files. Every count over the table (rows per repo,
 # rows per folder) still reads the WHOLE modules.tsv - never run this on a cut-down copy: a repo then looks like a one-row
 # repo and the row takes in its neighbours' placement files (p536, p851, p1218, 2026-12-21)
 full = list(csv.DictReader(open(os.path.join(HERE, "modules.tsv"), encoding="utf-8"), delimiter="\t"))
-ONLY = set(",".join(a.split("=", 1)[1] if "=" in a else sys.argv[n + 1] for n, a in enumerate(sys.argv) if re.match(r"--rows(=|$)", a)).split(",")) - {""}
-if len(sys.argv) > 1 and not ONLY: sys.exit("usage: cpl_audit.py [--rows p536,p1218]   (no option: every row)")
+ONLY = set(",".join(a[6:] for a in sys.argv if a.startswith("--ids=")).split(",")) - {""}   # same form as rerun_rows.py, part_observations.py
+if any(not a.startswith("--ids=") for a in sys.argv[1:]) or (len(sys.argv) > 1 and not ONLY): sys.exit("usage: cpl_audit.py [--ids=p536,p1218]   (no option: every row)")
 if ONLY - {m["id"] for m in full}: sys.exit(f"cpl_audit.py: not in modules.tsv: {sorted(ONLY - {m['id'] for m in full})}")
 picked = [m for m in full if not ONLY or m["id"] in ONLY]
 rows = [m for m in picked if m["comp_basis"].startswith("kicad footprints")]
 def save(name, head, new, key):
-    """write one output file; with --rows the lines of every other row stay as they are"""
+    """write one output file; with --ids= the lines of every other row stay as they are"""
     if ONLY: new = [o for o in prev(name) if o[0] not in ONLY] + new
     f = os.path.join(HERE, name)
     with open(f + ".tmp", "w", encoding="utf-8", newline="") as fh:
@@ -148,7 +148,7 @@ def shipped(m):
         if d is None: bad.append(f"{p}: could not be fetched"); continue
         try: r, sd = S.placements(p, d, pkgs)
         except Exception as e: bad.append(f"{p}: {type(e).__name__}: {e}"); continue
-        b = S.pair(p, boards)
+        b = S.pair(p, boards, r)
         if not b and r and not re.search(r"experiment|variant", p, re.I):
             # names/folders do not pair it (StudioKAT Gerber_for_JLCPCB/ vs KiCAD/, CATs Gerber/): take the board
             # that already holds >= 90% of its references; a file for another board (moduleur ui/) will not reach it
