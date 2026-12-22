@@ -60,6 +60,7 @@ bitcrusher / LFO / output (overdrive)	1	LFO, Effect, Distortion	draft
 bitcrusher / quantizer / S&H (8-bit ADC + DAC)	1	Sample and Hold, Quantizer, Effect, Utility	draft	
 bitcrusher / sample-rate reducer	1	Effect	draft	
 breadboard dev tool (power)	1	Power, Other	draft	
+breadboard dev tool (power, pots, buffered jacks)	1	Power, Other	draft	
 breadboard interface (mixers)	1	Other	draft	
 buffered mult (dual)	1	Utility	draft	
 buffered multiple	8	Utility	draft	
@@ -82,7 +83,7 @@ bus board (8-way, passive)	1	Power	draft
 bus board (passive power distribution)	1	Power	draft	
 bus board (powered, DC-DC)	1	Power	draft	
 bytebeat synthesizer (dual-voice, Daisy Seed)	1	Dev Board / Platform	draft	
-cable tester	1	Scope / Meter, Other	draft	
+cable tester	2	Scope / Meter, Other	draft	
 chaos / modulation source (dual strange attractor)	1	LFO, Random	draft	
 chaos / random voltage source	1	Random, Utility	draft	
 chaos CV generator	1	Random	draft	
@@ -151,6 +152,8 @@ delay (tape / digital, tap tempo)	1	Clock, Delay	draft
 delay / chorus (PT2399)	1	Delay, Effect	draft	
 dev board (Daisy Seed)	2	Dev Board / Platform	draft	
 dev board (Pico 2 / ESP32-P4)	1	Dev Board / Platform	draft	
+dev board (STM32F411)	1	Dev Board / Platform	draft	
+dev board (STM32G474)	1	Dev Board / Platform	draft	
 dev board (Teensy 4.1)	1	Dev Board / Platform	draft	
 digital platform (sequencer / MIDI / digital voices)	1	Sequencer, MIDI, Dev Board / Platform	draft	
 digital synth platform (Kastle 2)	1	Dev Board / Platform	draft	
@@ -599,7 +602,7 @@ ring modulator	3	Ring Modulator	draft
 ring modulator (balanced)	1	Ring Modulator	draft	
 ring modulator / four-quadrant multiplier (MC1496)	1	Ring Modulator	draft	
 ring modulator / wave folder	1	Waveshaper, Ring Modulator	draft	
-S&H	11	Sample and Hold	draft	
+S&H	12	Sample and Hold	draft	
 S&H (analog) / random gates	1	Random, Sample and Hold	draft	
 S&H (digital)	1	Sample and Hold	draft	
 S&H (LF398)	1	Sample and Hold	draft	
@@ -805,6 +808,7 @@ VCF (Moog ladder)	1	Filter	draft
 VCF (MS-20 style)	2	Filter	draft	
 VCF (MS-20)	1	Filter	draft	
 VCF (multimode)	2	Filter	draft	
+VCF (multimode, AS3320)	1	Filter	draft	
 VCF (multimode, diode)	1	Filter	draft	
 VCF (multimode, Jupiter-6 style)	1	Filter	draft	
 VCF (multimode, MS-20 style)	1	Filter	draft	
