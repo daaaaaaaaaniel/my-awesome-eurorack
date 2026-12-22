@@ -578,7 +578,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
   and lets not run the full check until substantial work has been done to warrant that').
 - **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
-  version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website').
+  version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
   So a push normally goes to the work branch only. After a full check (every module re-run, 0 unexplained changes; tests pass; the table builds) `main` moves to
   exactly the commit that was checked, and the website is then updated from `main`. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
