@@ -265,13 +265,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (uncommitted). Waiting on it: needs-ruling rows 18 and 19 (the modified VCF-1s; row 7 YuSynth noise was ruled OUT 2026-10-23); the Skull &
   Circuits VCF-1 exclusion is not recorded in the exclusion files until this is settled (needs-ruling line for
   handwritten row 17 since it left the CSV, 2026-10-24).
-- 2026-10-23 **Layout vocabulary**: is perfboard written `protoboard`, and does a breadboard plan ('Breadboard
-  Prototype.diy') count as a layout? Evidence: 22 rows whose own folder holds stripboard / perfboard files but whose
-  `layout` does not say so (bummbummgarage 15, PierreIsCoding 3, VincentPeters 3+), and EuroPi's stripboard build has
-  no row although CLAUDE.md names it. Nothing in needs-ruling.tsv waits on it yet.
-  **Answered 2026-12-22**: perfboard is written `protoboard` (d: use the precedent), a drawn breadboard plan counts (d: 'yes'). Still to do in the
-  cleanup, not by hand: the folder finder should read `.diy` files. All 61 in the trees name their board type inside (57 VeroBoard, 1 PerfBoard,
-  3 Breadboard); 6 repos. Then the EuroPi stripboard row and the 22 layout cells follow from the script.
+- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a drawn breadboard plan counts). Rule: CLAUDE.md, `layout`.
+  The work it leaves (EuroPi's stripboard row, 22 layout cells) is in GitHub issue #2.
 - 2026-10-24 **KiCad footprints that match no package pattern** (detector v27, not yet written). The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
   rule) moves 46 rows, mostly wrongly (custom pots, jacks, LEDs, trimmers, dev boards). Restricting it to circuit
@@ -1173,20 +1168,16 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     schmitzbits.de (handwritten row 3); MOD1 stays one row; p186 / p235 keep their links ('the fix will come when i put my backup online').
   - *Euro Mate reads THT by hand*: the detector says both because the board carries a printed size guide of SMD footprints with no schematic symbol.
   - p1185 BitMap: licence from GERBER/README (non-commercial, contact before selling). p1161: one of two copies of the BOM pinned.
-  - *Checks* (a one-off: the hand-off asked for a fixed number of hand checks, which d called wrong on 2026-12-22 - do not repeat it, see the
-    hand-checking rule in CLAUDE.md; the throwaway counting script was never committed and is deleted): 39 new KiCad rows (the 5 changed, 34 others), p1183's BOM, p1184's EasyEDA boards:
-    all agree. p1153, p1159, p1160, p1188 read by hand and stay blank (no package names / a Google Sheets link / no usable gerbers).
-    **p1207 Encore is borderline**: exactly 6 through-hole parts, one of them the noise daughterboard; without it the row would be SMD.
+  - *Checks* (a one-off; not to be repeated, see the hand-checking rule in CLAUDE.md): 39 new KiCad rows, p1183's BOM and p1184's EasyEDA boards agree
+    with the detector. p1153, p1159, p1160, p1188 stay blank.
   - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
   - *SMT-assembly audit re-run* (in Docker): every KiCad row graded, 373 -> 500 graded rows. KiCad's own backup copies no longer hide a board (p536, p851,
     p1218). Gap: p1172's placement file reads as empty because its references carry no numbers (C_DEC_F_N); its grade comes from the board.
-  - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. A missing openpyxl /
-    xlrd / soffice stops the script before it writes; a damaged file is named and its row keeps its previous result. Tested without openpyxl,
+  - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. Tested without openpyxl,
     without xlrd, without soffice and with a corrupt .xlsx: no output file changed.
-  - *`cpl_audit.py --ids=p1,p2`* audits chosen rows and merges them by id, counting rows per repo from the full table. Never use a cut-down
-    modules.tsv: it gave p536 and p1218 their neighbours' placement files. Also fixed: parts are looked up on the placement file's own board
-    (R1 can be SMD on one board, THT on another); before, the first board to download answered and p537, p656, p665 varied per run.
-    A placement file that fits two boards equally goes to the one holding its parts (p845, p540 had false mismatches).
+  - *`cpl_audit.py --ids=`* added after a run on a cut-down modules.tsv gave p536 and p1218 their neighbours' placement files. Also fixed: parts are
+    looked up on the placement file's own board, not the first one downloaded (p537, p656, p665 varied per run); a file that fits two boards goes
+    to the one holding its parts (p845, p540).
   - *Lost since October, found by the new reader*: p1048's Max2_PWR_CPU_BOM.ods (18 parts-table lines). An .ods can convert to a million empty rows; they
     are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
   - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536

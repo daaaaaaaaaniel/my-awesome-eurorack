@@ -326,8 +326,9 @@ name is known; the `DIP` test had matched inside the word. (2) A footprint's **l
 for words that name a panel-part library: a project library called `usb`, `midi` or `USBPOWER45` had made every resistor in it panel
 hardware. (3) A device with 3+ soldered pads is the device whatever its name says about its holes or outline. (4) Plug-in sound cards and
 XIAO boards are dev boards. Known gap: **a printed footprint ruler is counted as parts** (p1262 Euro Mate: one each of 0402 ... TQFP32 with no
-schematic symbol made a through-hole board read `both`; read by hand). `cpl_audit.py`, `components.sh` and `part_observations.py` read `.xlsx`
-files with openpyxl: run them in Docker (or with the .venv on PATH). Without it an `.xlsx` placement file reads as empty, with no error.
+schematic symbol made a through-hole board read `both`; read by hand). Spreadsheets have **one reader,
+`data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'): a missing openpyxl / xlrd / soffice stops the script before it
+writes, a damaged file is named and its row keeps its previous result - never read as empty. Run in Docker, or with the .venv on PATH.
 
 **Detector v27** (user, 2026-10-24; tested on 26 modules across all six sources, STATE.md "Shared-classifier test"):
 **one part classifier for every footprint source**, `data/part_class.py`. Before v27 the KiCad, EasyEDA, Eagle and iBOM
@@ -417,7 +418,8 @@ row only when a version newer than its stamp changed that row's path. So: bump t
 
 `data/cpl_audit.py` (with `cpl_check.py`, `cpl_shipped.py`) grades whether a module can be ordered
 machine-assembled. Outputs `data/cpl-audit.tsv` (per board), `data/cpl-shipped.tsv` (shipped placement
-files), `data/cpl-rows.tsv` (final per-row grade). **It never touches `modules.tsv` or the CSV**; whether
+files), `data/cpl-rows.tsv` (final per-row grade). `--ids=p1,p2` re-runs chosen rows;
+never run it on a cut-down `modules.tsv` (it counts rows per repo). **It never touches `modules.tsv` or the CSV**; whether
 the grade becomes a column is d's call (open as of 2026-09-28).
 
 - **Board grade** from the `.kicad_pcb` footprints: `needs-cleanup` (SMD pads but a through-hole
