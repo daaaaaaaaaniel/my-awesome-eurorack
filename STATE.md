@@ -1216,8 +1216,13 @@ p27 carries a note too, but its verdict is the detector's own.
 - **Plug-in boards** (d, 2026-12-22: "'yes' is the right answer, insofar as they should, like panel hardware, not be counted towards the THT/SMD
   verdict"): a small ready-made board that goes on with pin headers (Lenimal's noise board, a 'brain' board) is counted like a Pico or Teensy.
   Looked up in part-observations.tsv: p1207 Encore 6 -> 5 THT parts, both -> SMD. Count falls by one, verdict stays both: p1201, p1205, p1208, p1220.
-  Open: p183 waft (6 THT, one of them a VL6180x sensor carrier board) would become SMD too, but d ruled it both on 2026-12-19.
+  p183 waft: 6 -> 5 (one is a VL6180x sensor carrier board), both -> SMD - d 2026-12-22: 'good call yes'; replaces d's 2026-12-19 'both'.
+  Teensy, Pico, Raspberry Pi, Daisy, Arduino, ESP32, XIAO and Blue Pill boards are left out already (part_class.py). Two are missed and count as
+  one THT part each, verdict unchanged either way: Adafruit Trinket M0 (p947, 3 -> 2, stays THT), BeagleBone (p919, 3 -> 2, stays SMD) - add both.
   DC-DC bricks (p278) are parts, not plug-in boards.
+- **For the cleanup session** (d, 2026-12-22: versions of one module are its job): p174 Bounce Sequencer pools three BOMs. 'io-v3-pushbuttons' and
+  'io-v4-toggles' look like alternatives of one board; latest_files.py keeps both because the words after the version differ. The verdict
+  rests on exactly 6 THT parts, so it could change. Not checked.
 - **Printed footprint guides** (p1262, table A): proposed to the coordinating session 2026-12-22, not ruled yet.
 
 **B. The file to count was chosen by hand (`comp_pins.tsv`, 14 rows)**
