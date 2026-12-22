@@ -338,6 +338,10 @@ CON, FADE, FDR, JACK, POT, SWITCH, BUTTON), then SMD / THT from the pads. **An S
 verdict but not in the smd count: it needs SMD tools, which is what a THT label promises a builder will not need (v22
 already refused THT for a panel-only board with SMD panel parts). Dev boards (Pico, Teensy, Arduino, BluePill) are panel
 parts whatever their pads - they go on with pin headers.
+**So are other plug-in boards** (d, 2026-12-22: 'like panel hardware, not be counted towards the THT/SMD verdict'): a small ready-made
+board that goes on with pin headers - a noise board, a 'brain' board, a sensor carrier - in the same test. DC-DC bricks stay parts.
+Decided for detector v29; v28 still counts them (STATE.md, "Rulings waiting").
+
 **A through-hole part whose package does not say DIP/SIP is one THT part, never a THT IC** (user, on p1111's 7-segment
 display: such a part never decides SMD vs both) - DC-DC bricks, tubes and unnamed U parts count toward the 5.
 `kicad_parts.py` now reads each footprint's pads (any smd pad = SMD, as Eagle and iBOM always did): footprint names that
