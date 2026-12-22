@@ -140,6 +140,10 @@ they stay in the archive. Rows use correct spelling — do not replicate the typ
   fabrication files too: `easyEDA + gerbers`, `kicad + stripboard`, `stripboard`, `protoboard`,
   `commercially available`, `n/a`. **Gerber availability is recorded here as `+ gerbers`** —
   there is deliberately no separate column for it.
+  Hand-wired builds (d, 2026-12-22): stripboard / veroboard is `stripboard`, perfboard is `protoboard` (d's own word in the original table),
+  and a breadboard layout is `breadboard` (as p06), whether drawn or photographed. A photo counts when the wiring can be followed: sharp, and
+  nothing cropped out or hidden (d, 2026-12-22). A DIY Layout Creator file
+  (`.diy`) names its board type inside: `VeroBoard`, `PerfBoard` or `Breadboard`.
   **`layout` describes the circuit board, not the panel** (d, 2026-09-28): a KiCad panel beside an
   EasyEDA board is `easyEDA + gerbers`, with `kicad` in the Panel column (Krach HP).
 - **`notes` carries cross-references only**: "See alt. versions from…", "based on X design",
@@ -323,8 +327,7 @@ name is known; the `DIP` test had matched inside the word. (2) A footprint's **l
 for words that name a panel-part library: a project library called `usb`, `midi` or `USBPOWER45` had made every resistor in it panel
 hardware. (3) A device with 3+ soldered pads is the device whatever its name says about its holes or outline. (4) Plug-in sound cards and
 XIAO boards are dev boards. Known gap: **a printed footprint ruler is counted as parts** (p1262 Euro Mate: one each of 0402 ... TQFP32 with no
-schematic symbol made a through-hole board read `both`; read by hand). `cpl_audit.py`, `components.sh` and `part_observations.py` read `.xlsx`
-files with openpyxl: run them in Docker (or with the .venv on PATH). Without it an `.xlsx` placement file reads as empty, with no error.
+schematic symbol made a through-hole board read `both`; read by hand).
 
 **Detector v27** (user, 2026-10-24; tested on 26 modules across all six sources, STATE.md "Shared-classifier test"):
 **one part classifier for every footprint source**, `data/part_class.py`. Before v27 the KiCad, EasyEDA, Eagle and iBOM
@@ -338,6 +341,10 @@ CON, FADE, FDR, JACK, POT, SWITCH, BUTTON), then SMD / THT from the pads. **An S
 verdict but not in the smd count: it needs SMD tools, which is what a THT label promises a builder will not need (v22
 already refused THT for a panel-only board with SMD panel parts). Dev boards (Pico, Teensy, Arduino, BluePill) are panel
 parts whatever their pads - they go on with pin headers.
+**So are other plug-in boards** (d, 2026-12-22: 'like panel hardware, not be counted towards the THT/SMD verdict'): a small ready-made
+board that goes on with pin headers - a noise board, a 'brain' board, a sensor carrier - in the same test. DC-DC bricks stay parts.
+Decided for detector v29; v28 still counts them (GitHub issue #4).
+
 **A through-hole part whose package does not say DIP/SIP is one THT part, never a THT IC** (user, on p1111's 7-segment
 display: such a part never decides SMD vs both) - DC-DC bricks, tubes and unnamed U parts count toward the 5.
 `kicad_parts.py` now reads each footprint's pads (any smd pad = SMD, as Eagle and iBOM always did): footprint names that
@@ -410,7 +417,8 @@ row only when a version newer than its stamp changed that row's path. So: bump t
 
 `data/cpl_audit.py` (with `cpl_check.py`, `cpl_shipped.py`) grades whether a module can be ordered
 machine-assembled. Outputs `data/cpl-audit.tsv` (per board), `data/cpl-shipped.tsv` (shipped placement
-files), `data/cpl-rows.tsv` (final per-row grade). **It never touches `modules.tsv` or the CSV**; whether
+files), `data/cpl-rows.tsv` (final per-row grade). `--ids=p1,p2` re-runs chosen rows;
+never run it on a cut-down `modules.tsv` (it counts rows per repo). **It never touches `modules.tsv` or the CSV**; whether
 the grade becomes a column is d's call (open as of 2026-09-28).
 
 - **Board grade** from the `.kicad_pcb` footprints: `needs-cleanup` (SMD pads but a through-hole
@@ -538,6 +546,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   has ended in 'nothing changed' (stamp: `data/recheck-done.tsv`, written by the script, never by hand). Bypass, for when it
   holds up work: `python3 data/generate.py --skip-recheck` - one run only, and it prints a reminder each time. If a top-up ends with
   the recheck still skipped, say so in the report to d.
+- **Read spreadsheets only through `data/sheets.py`** (d, 2026-12-21: 'we shouldn't let this happen again'). A file that cannot be read
+  must stop the script or be named, never count as empty. How it works is in that file.
 - **Cap every command's output.** Anything that can be long ends in `| head -N`; comparisons
   across repos print a count plus a few examples, never the full listing. (Two uncapped
   outputs cost ~13k tokens in the pilot for nothing.)

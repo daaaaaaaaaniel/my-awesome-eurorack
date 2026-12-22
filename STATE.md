@@ -265,11 +265,9 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (uncommitted). Waiting on it: needs-ruling rows 18 and 19 (the modified VCF-1s; row 7 YuSynth noise was ruled OUT 2026-10-23); the Skull &
   Circuits VCF-1 exclusion is not recorded in the exclusion files until this is settled (needs-ruling line for
   handwritten row 17 since it left the CSV, 2026-10-24).
-- 2026-10-23 **Layout vocabulary**: is perfboard written `protoboard`, and does a breadboard plan ('Breadboard
-  Prototype.diy') count as a layout? Evidence: 22 rows whose own folder holds stripboard / perfboard files but whose
-  `layout` does not say so (bummbummgarage 15, PierreIsCoding 3, VincentPeters 3+), and EuroPi's stripboard build has
-  no row although CLAUDE.md names it. Nothing in needs-ruling.tsv waits on it yet.
-- 2026-10-24 **KiCad footprints that match no package pattern** (detector v27, not yet written). The KiCad path drops
+- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a clear photo). Rule: CLAUDE.md, `layout`.
+  The work it leaves (EuroPi's stripboard row, 22 layout cells) is in GitHub issue #2.
+- 2026-10-24 **KiCad footprints that match no package pattern** - answered by detector v27 (CLAUDE.md, applied 2026-12-19); kept as the evidence. The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA
   rule) moves 46 rows, mostly wrongly (custom pots, jacks, LEDs, trimmers, dev boards). Restricting it to circuit
   references with an iBOM-style panel-name filter moves 9: genuine p31, p107, p180, p181, p278; false p243 (hybrid
@@ -362,7 +360,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     USB-C-Eurorack-PSU ec739e5, brianmacf/Eurorack_Bus_Board 8403155). Their rows and links are unchanged; where they should
     point is in needs-ruling.tsv, set aside by the user. A plain re-run reports FAILED for both and keeps them.
   - rerun_rows.py no longer takes the detector's own remarks ('; backup copy not counted ...') for hand notes; they doubled up.
-- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both, p243 p1085
+- 2026-10-24 **v27 judgement calls (settled by the user 2026-12-19: SMD panel parts count, p278 and p183 read both - p183 since ruled SMD, 2026-12-22, issue #4 - p243 p1085
   p359 stay THT)**: (1) **SMD panel parts count as 'SMD
   present'** (v27 as built; v22 already refused THT for panel-only boards with SMD panel parts): moves p1085 THT->SMD (16
   hole-less SMD-pad jacks), p580 THT->both (SMD 2x5 power header), p648 THT->both (1 mm SMD JST), p359 THT->blank (pots with
@@ -1170,80 +1168,33 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     schmitzbits.de (handwritten row 3); MOD1 stays one row; p186 / p235 keep their links ('the fix will come when i put my backup online').
   - *Euro Mate reads THT by hand*: the detector says both because the board carries a printed size guide of SMD footprints with no schematic symbol.
   - p1185 BitMap: licence from GERBER/README (non-commercial, contact before selling). p1161: one of two copies of the BOM pinned.
-  - *Checks* (a one-off: the hand-off asked for a fixed number of hand checks, which d called wrong on 2026-12-22 - do not repeat it, see the
-    hand-checking rule in CLAUDE.md; the throwaway counting script was never committed and is deleted): 39 new KiCad rows (the 5 changed, 34 others), p1183's BOM, p1184's EasyEDA boards:
-    all agree. p1153, p1159, p1160, p1188 read by hand and stay blank (no package names / a Google Sheets link / no usable gerbers).
-    **p1207 Encore is borderline**: exactly 6 through-hole parts, one of them the noise daughterboard; without it the row would be SMD.
+  - *Checks* (a one-off; not to be repeated, see the hand-checking rule in CLAUDE.md): 39 new KiCad rows, p1183's BOM and p1184's EasyEDA boards agree
+    with the detector. p1153, p1159, p1160, p1188 stay blank.
   - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
   - *SMT-assembly audit re-run* (in Docker): every KiCad row graded, 373 -> 500 graded rows. KiCad's own backup copies no longer hide a board (p536, p851,
-    p1218). Gap: p1172's placement file reads as empty because its references carry no numbers (C_DEC_F_N); its grade comes from the board.
-  - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. A missing openpyxl /
-    xlrd / soffice stops the script before it writes; a damaged file is named and its row keeps its previous result. Tested without openpyxl,
+    p1218). Script gaps left: GitHub issue #2.
+  - *Spreadsheets never fail silently* (d: 'fix this. we shouldn't let this happen again'): `data/sheets.py` is the one reader. Tested without openpyxl,
     without xlrd, without soffice and with a corrupt .xlsx: no output file changed.
-  - *`cpl_audit.py --ids=p1,p2`* audits chosen rows and merges them by id, counting rows per repo from the full table. Never use a cut-down
-    modules.tsv: it gave p536 and p1218 their neighbours' placement files. Also fixed: parts are looked up on the placement file's own board
-    (R1 can be SMD on one board, THT on another); before, the first board to download answered and p537, p656, p665 varied per run.
-    A placement file that fits two boards equally goes to the one holding its parts (p845, p540 had false mismatches).
+  - *`cpl_audit.py --ids=`* added after a run on a cut-down modules.tsv gave p536 and p1218 their neighbours' placement files. Also fixed: parts are
+    looked up on the placement file's own board, not the first one downloaded (p537, p656, p665 varied per run); a file that fits two boards goes
+    to the one holding its parts (p845, p540).
   - *Lost since October, found by the new reader*: p1048's Max2_PWR_CPU_BOM.ods (18 parts-table lines). An .ods can convert to a million empty rows; they
     are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
   - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536
     parts-identified -> cpl-ready (its main board is now found: 95 SMD parts, 94 with a number; October had seen 1).
-  - *Known gap, parts table*: p1156, p1158, p1165, p1175, p1176, p1182, p1183, p1190, p1199 have no lines - their files lie outside the row's folder scope.
-  - *Open, small*: rows p1200-p1234 do not record the gerber zips in the repo's pcb_finals/ folder (outside the module folders); p1261-p1263 do.
 
-## Rows that rest on a hand correction or a hand reading (2026-12-21; asked for with d's hand-checking rule)
+## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
-Found by script: every row whose `comp_basis` is not detector output, carries a note after the tally, or is pinned in `comp_pins.tsv`;
-detector v28 was then run over the hand-read ones to see what it says by itself. List only - no detector change made. Closing a gap means a
-new detector version, a re-run of its path, and dropping the hand text where the detector then agrees.
+The script fault behind each, the rule that would remove it, d's rulings waiting for detector v29 and the ten new blank rows are in
+GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4; d 2026-12-22). Update that issue, not this list.
 
-**A. The detector gives an answer and a person overruled it**
+- Verdict overruled by hand: p1202, p1215, p1262, p918, p243, p359, p1085, p1065-p1067, p1068, p695.
+- File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153.
+- Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
+  p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
+- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109.
 
-| rows | detector says -> table says | script gap | general rule that would remove it |
-|---|---|---|---|
-| p1202, p1215 | THT -> blank | the board file is still the author's module template | skip a board whose parts equal a template board of the same repo, or that has no tracks and lacks most of its schematic's parts |
-| p1262 | both -> THT | a printed size guide of SMD footprints counts as parts | in a board with a schematic, a footprint with no schematic link is not a part |
-| p918 | both -> SMD | LEDs and pots in one library with no part names | recognise panel parts by value + reference (D 'yellow', R '10kB') when the footprint name says nothing |
-| p243 | both -> THT | 'hybrid' footprints with flat and drilled pads read as SMD | a passive with both pad kinds can be built through-hole: count it as THT |
-| p359, p1085 | blank, SMD -> THT | pots / jacks soldered to flat pads count as SMD parts | hand-soldered panel hardware (pot, jack) on flat pads does not make a board SMD |
-| p1065-p1067 | SMD -> blank | one board holds three modules | flag a board counted by several rows; the same verdict could stand for all of them (needs a rule from d) |
-| p1068 | both -> blank | 12 unrelated boards in one folder are pooled | a row in a flat folder counts only the boards whose name matches the module |
-| p695 | SMD, chosen source | another maker's expander board lies in the folder | the module's own BOM or board goes before a board whose name says expander |
-
-p27 carries a note too, but its verdict is the detector's own.
-
-**B. The file to count was chosen by hand (`comp_pins.tsv`, 14 rows)**
-
-| rows | script gap | general rule |
-|---|---|---|
-| p410, p882 | a version in the middle of a file name is not read (`DistortionV2BOM`) | read `V<n>` anywhere in the name |
-| p1175, p1237, p1252 | the same file name in version folders (v1 / v2, s3 / s4, old_versions) | read versions from folder names as from file names |
-| p1141 | a folder named Faulty | treat faulty / old / broken folders like backups |
-| p1151, p1152 | an unrouted copy beside the routed board | of two boards with the same parts, keep the one with tracks |
-| p1161 | two copies of one BOM | count BOMs with the same references once |
-| p1193 | the undivided design beside the two boards cut from it | a board whose references are the union of two others is the same design |
-| p596, p930, p1147, p1153 | several boards or BOMs of different modules (or variants) in one folder | match the file name to the module name or its schematic; otherwise flag |
-
-**C. Read by hand because the detector cannot read the source (it says blank)**
-
-| rows | source | what would read it |
-|---|---|---|
-| p14-p23, p25 | .xls BOMs inside zips (Erica) | open BOMs in zips and .xls files (`sheets.py` now reads .xls) |
-| p119, p120, p122-p125 | Eagle boards inside zips (GMSN Pure) | open boards in zips, as v26 does for EasyEDA |
-| p28, p32-p35, p489-p498 | BOMs as PDF | a PDF table reader (pdftotext) for files named as BOM / parts list |
-| p29 | boards in git submodules | follow submodules at their pinned commit |
-| p904-p910 | boards in the shared ForgeSeries-Hardware repo | a hardware-repo column for rows whose board is elsewhere |
-| p328, p357 | KiCad schematic with footprints, no usable board | read the schematic's footprints when no board has parts |
-| p36 | BOM column 'Tech.' says SMT / THT | read a mounting column |
-| p73, p75 | BOM names no package for 12 parts (panel hardware) | more panel words in the BOM path |
-| p06, p76, p134, p135, p324, p343 | a sentence, folder or file name says through-hole / SMD | accept a stated THT / SMD word when no part list exists |
-| p137 | packages printed on a schematic PDF | text search in schematic PDFs |
-| p1146 | stripboard BOM as an image on a web page | none sensible; one of a kind |
-
-**D. The detector now gets these right by itself**: p07, p08, p74, p1109 - the hand text can go at the next re-run.
-
-Rows blank with a hand-written reason, where the detector also says blank, are not listed (they carry no correction). Other hand tables:
-`photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
+Other hand tables: `photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
 
 ## Multi-board folders (prep for the bulk run)
 
