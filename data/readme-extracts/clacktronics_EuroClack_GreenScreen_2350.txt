@@ -1,0 +1,40 @@
+### repo: clacktronics/EuroClack_GreenScreen_2350   branch: main   module: .
+### sha: 2f0c5d2 (files fetched at this commit)
+
+=== README: README.MD ===
+47:The supplied sketches target an **NV3030B colour TFT at 280 × 240 pixels in landscape orientation**. The schematic provides parallel eight-pin header and FFC display connections; the fitted panel must match the driver and pinout.
+69:- `EuroClack - Green_Screen_2350.kicad_sch` — current circuit schematic.
+71:- [libraries/README.md](libraries/README.md) — bundled custom libraries and dependencies. The schematic uses KiCad 10 format; the PCB uses KiCad 9 format.
+76:The root PDF represents an older RP2040 design; use the native RP2350 KiCad schematic as the source for this revision.
+--- brand/creator signals ---
+14:| Program storage | U4, W25Q128JVS | External 128-Mbit / 16-MiB flash for firmware and stored data. |
+--- README head ---
+# EuroClack Green Screen 2350
+
+EuroClack Green Screen 2350 is a **programmable Eurorack synthesizer module built around the Raspberry Pi RP2350B**. It combines stereo audio input/output, control-voltage (CV) and gate interfaces, a colour display, hands-on controls, microSD storage and USB connectivity.
+
+The module provides a general-purpose platform for developing digital instruments, audio effects, sequencers and modulation tools within a Eurorack system. Application firmware defines its musical behaviour, while the audio, CV and gate interfaces connect it to the rest of the patch. The display and physical controls support interactive visual instruments and direct parameter editing.
+
+The included firmware demonstrates a Tempest-inspired game and a double-pendulum simulation with sound. Effects processing, sampling and sequencing require their own application firmware.
+
+## Main functions
+
+| Function | Circuit | Purpose |
+|---|---|---|
+| Processing | U1, RP2350B in an 80-pin package | Runs the application, processes audio and CV, generates gates and manages the interface. |
+| Program storage | U4, W25Q128JVS | External 128-Mbit / 16-MiB flash for firmware and stored data. |
+| Additional memory provision | U15, labelled `SRAM` | Shares the QSPI data/clock bus with a separate chip select. The actual memory part and capacity are unspecified. |
+| Two audio inputs | U6 TL072 stages and U5 PCM1808 | Condition analog signals and convert them to digital audio for the processor over I²S. |
+| Two audio outputs | U2 PCM5102 and output filters | Convert the processor's I²S stream into left/right analog audio. |
+| Four CV inputs | U13/U20 amplifier stages and MCU ADC inputs | Scale and offset external control voltages for measurement by the processor. |
+| Four gate-sensing paths | U19/U21 LM393 comparators | Detect gate/trigger levels: two share CV inputs and two use dedicated gate jacks. |
+| Four CV outputs | U3 MCP4728 and U8/U17 amplifier stages | Convert four digitally programmed values into analog control voltages. |
+| Two gate outputs | U18/U22 SN74LVC1T45 | Translate processor logic into nominal 0/5-V gate signals through series output resistors. |
+| Display and controls | SPI display connections, two push encoders and buttons | Provide graphical feedback, parameter editing and navigation. |
+| Storage and expansion | microSD, external I²C, USB-C device and USB-A host connections | Provide hardware paths for files, peripherals and computer/device communication, subject to firmware support. |
+
+There are **six physical CV/gate input jacks**: two CV-only, two shared CV/gate and two gate-only. The shared inputs are measured by both an ADC path and a comparator path, allowing firmware to read a control voltage and detect gate transitions from the same connection.
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: NONE IN MODULE ===

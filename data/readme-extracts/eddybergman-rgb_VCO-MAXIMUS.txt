@@ -1,0 +1,18 @@
+### repo: eddybergman-rgb/VCO-MAXIMUS   branch: main   module: .
+### sha: 5c6b168 (files fetched at this commit)
+
+=== README: README.md ===
+5:KiCad schematic and PCB design files with Gerber files.
+--- brand/creator signals ---
+--- README head ---
+# VCO MAXIMUS
+
+Analog synthesizer VCO project by Eddy Bergman.
+
+KiCad schematic and PCB design files with Gerber files.
+
+Project sponsored by PCBWay.
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: NONE IN MODULE ===

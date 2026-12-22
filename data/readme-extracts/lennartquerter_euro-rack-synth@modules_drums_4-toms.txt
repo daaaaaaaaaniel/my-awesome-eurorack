@@ -1,0 +1,46 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/drums/4-toms
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/drums/4-toms/README.md ===
+16:| HP     | 12                                      |
+38:- Control: 60 x 110 mm, 4 layers, SMD
+--- brand/creator signals ---
+--- README head ---
+# Heartbeat (Toms / Subkick)
+(Three analog 808-style toms)
+
+!! The current version has not been built or tested
+
+Three pinged bridged-T voices: Hi, Mid and Low. The Low tom has a Sub mode that turns it into a subkick, and a drone
+gate input to hold it ringing. Tune and Decay CV go to all three voices.
+
+## Current Version: 1
+
+| Field  | status                                  |
+|--------|-----------------------------------------|
+| Tested | No                                      |
+| Built  | No                                      |
+| PCBs   | Parts placed, not routed — run_5        |
+| HP     | 12                                      |
+
+## Inputs
+
+- Hi, Mid, Low trigger (3.5mm)
+- Tune CV (3.5mm, all voices) + amount (knob)
+- Decay CV (3.5mm, all voices) + amount (knob)
+- Drone gate (3.5mm, Low tom)
+- Tune and Decay per voice (knobs)
+- Bend (knob, pitch drop on trigger)
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: NONE IN MODULE ===

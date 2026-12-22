@@ -21,3 +21,10 @@ p776	https://synthcube.com/cart/lorenz-neumann-diy-transistor-ladder-filter	READ
 *	https://electricdruid.net/product/oneshot-event-generator/		d 2026-09-29 00:13: a chip the build needs: parts, not the module
 *	http://www.modulargrid.net/e/racks/view/30175		d 2026-09-29 00:17: ondesModulaire planned-rack view - the whole system, not a module
 *	http://www.modulargrid.net/e/racks/view/61770		d 2026-09-29 00:17: ondesModulaire current-rack view - the whole system, not a module
+p1183	https://kitronik.co.uk/products/4148-edge-connector-header-for-bbc-microbit		a component, not the module (parts links are left out, d 2026-09-28 23:38; 2026-12-19)
+p1183	https://uk.robotshop.com/products/rotary-rgb-encoder-illuminated		a component, not the module (parts links are left out, d 2026-09-28 23:38; 2026-12-19)
+p1183	https://www.thonk.co.uk/shop/bananuts/		jack nuts, not the module (parts links are left out, d 2026-09-28 23:38; 2026-12-19)
+p1258	https://www.we-online.com/components/products/datasheet/61201021621.pdf		a component drawing (parts links are left out, d 2026-09-28 23:38; 2026-12-19)
+*	https://shop.musicfromouterspace.com/cart/ray-wilson-make-analog-synthesizers		a book the Lenimal README mentions, not a place to buy the modules (2026-12-19)
+*	https://aisynthesis.com/product/ai017-low-pass-gate/		another maker's LPG that the Eight4aWish README compares with (2026-12-19)
+p1192	https://bartinstruments.com/products/b-10		another maker's module the page lists as a reference (2026-12-19)

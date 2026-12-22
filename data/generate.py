@@ -10,6 +10,22 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The handwritten rows as last published (header, legend, 24 module rows), archived when they were retired
 # (d 2026-10-24: retirement step 4). Only its first two lines - header and legend - still reach the CSV.
 ARCHIVE = "data/handwritten-origin.csv"
+# New starred repos -> first look again at the ones left out 'for now' (d 2026-12-20). data/recheck.py writes
+# data/recheck-done.tsv (date, number of starred repos in the inventory) when every change it found is recorded.
+# --skip-recheck bypasses the refusal for this one run only (d: 'give an option to bypass because it could slow down work').
+def recheck_due():
+    with open(os.path.join(REPO, "data", "inventory.tsv"), encoding="utf-8") as f:
+        stars = sum(1 for l in f if l.split("\t")[0].isdigit())
+    done = os.path.join(REPO, "data", "recheck-done.tsv")
+    last = open(done, encoding="utf-8").read().splitlines()[1].split("\t") if os.path.exists(done) else ["never", "0"]
+    return (stars - int(last[1]), last[0]) if stars > int(last[1]) else None
+_due = recheck_due()
+if _due:
+    _msg = f"{_due[0]} starred repo(s) added since the last recheck ({_due[1]})"
+    if "--skip-recheck" not in sys.argv:
+        raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
+                         "  (to go on without it, for this run only: python3 data/generate.py --skip-recheck)")
+    print(f"REMINDER: recheck skipped for this run - {_msg}; still to do: python3 data/recheck.py")
 COLS = ["creator","module_name","type","license","schematic","layout","components","link","notes","prototype","panel","photos","build"]
 # 10th column (user, 2026-09-26): "prototype" - X when the repo clearly labels the build a prototype /
 # untested, ? when the wording is ambiguous, blank otherwise. The legend row reads "X | ?".
@@ -42,7 +58,7 @@ WEB_LINKS = {}
 for _r in _tsv("web-links.tsv"): WEB_LINKS.setdefault(_r["page"], set()).add(_r["link"])
 def is_web(m): return m["sha"].startswith("sha256:")
 
-DETECTOR_VERSION = "26"
+DETECTOR_VERSION = "28"
 # Per-row stamps (d 2026-10-23): detector_version is the version a row was last actually run at, so an
 # upgrade rewrites only the rows it re-ran. Each version names the detector paths it changed, as a regex on
 # the start of comp_basis; a row is stale only when a version newer than its stamp changed its row's path.
@@ -52,6 +68,15 @@ CHANGED_PATHS = {
     "25": r"BOM[ (]",                     # BOMs recorded in html-boms.tsv, any file type (MI <Module>.xlsx)
     "26": r"(BOM[ (]|easyeda|eagle|ibom|gerber paste\+drill|no \.kicad_pcb|fetch failed|\d+ \.kicad_pcb fetched)",
                                           # zipped EasyEDA precedes Eagle / iBOM / BOM / gerbers; pad-read packages
+    "27": r"(kicad footprints|BOM[ (]|easyeda|eagle|ibom|gerber paste\+drill|no \.kicad_pcb|fetch failed|\d+ \.kicad_pcb fetched)",
+                                          # every detector path: one shared part classifier (part_class.py) for KiCad /
+                                          # EasyEDA / Eagle / iBOM, KiCad pads read, a KiCad board of panel parts now
+                                          # decides when nothing else does (so BOM / gerber rows can move), faceplate
+                                          # PCBs and KiCad autosave copies not counted
+    "28": r"(kicad footprints|BOM[ (]|easyeda|eagle|ibom)",
+                                          # SMDIP-4 / SMDIP-6 optocouplers are SMD where only the name is known; a
+                                          # project library called usb / midi / power no longer makes its parts panel
+                                          # hardware; plug-in sound cards are dev boards
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""
@@ -118,11 +143,15 @@ def validate(mods):
         mt = re.search(r"smd=(\d+) tht_passive=(\d+) tht_to=(\d+) tht_ic=(\d+)", m["comp_basis"])
         if mt and m["comp_conf"] in OK_CONF:
             smd, tp, tq, ic = map(int, mt.groups())   # tq (TO-92/TO-220) never decides
-            want = ("both" if smd and (ic or tp > 5) else "SMD" if smd else "THT" if (tp or tq or ic) else "")
+            # v27: SMD panel parts (SMD LED, header) mean SMD soldering too; the basis says so when only they are SMD
+            sp = smd or "[SMD only in panel parts:" in m["comp_basis"]
+            want = ("both" if sp and (ic or tp > 5) else "SMD" if sp else "THT" if (tp or tq or ic) else "")
             # v22 (d 2026-09-26 16:23): verified no SMD parts -> THT, even with panel hardware only
             if not want and re.search(r"\[panel hardware only: \d+ through-hole parts, no SMD\]|^gerber paste\+drill \[no SMD pads", m["comp_basis"]):
                 want = "THT"
-            if want != m["components"]:
+            # a hand note may overrule the tally only by saying what the tally gives: '(v27 reads both; user 2026-12-19)'
+            note = re.search(r"\(v\d+ reads (both|SMD|THT|blank); (?:user|d) \d{4}-\d\d-\d\d\)$", m["comp_basis"])
+            if want != m["components"] and not (note and note.group(1).replace("blank", "") == want):
                 errs.append(f"{i}: components {m['components']!r} but the recorded tally "
                             f"(smd={smd} tht={tp} tht_ic={ic}) gives {want!r}")
         if m["date"] and inv_month.get(m["repo"]) and m["date"][:7] != inv_month[m["repo"]]:
@@ -239,7 +268,7 @@ for i,m in enumerate(mods, start=n_frozen+1):
     # never decide (user, 2026-09-26); from 10 of them on an SMD row a note is added so the
     # THT effort gets a look (user, 03:51) - informational, the verdict stays SMD.
     mt = re.search(r"smd=(\d+) tht_passive=\d+ tht_to=(\d+) tht_ic=(\d+)", m["comp_basis"])
-    if mt and int(mt.group(1)) > 0 and int(mt.group(3)) > 0:
+    if mt and (int(mt.group(1)) > 0 or "[SMD only in panel parts:" in m["comp_basis"]) and int(mt.group(3)) > 0:
         fu = (f"**review components**: {mt.group(3)} THT IC(s) (DIP/SIP) beside SMD parts -> both. " + fu).strip()
     if mt and m["components"] == "SMD" and int(mt.group(2)) >= 10:
         fu = (f"**review components**: {mt.group(2)} TO-92/TO-220 parts on an SMD row (they never "
@@ -278,3 +307,10 @@ for i,m in enumerate(mods, start=n_frozen+1):
         cell(((m.get("panel") or "") + " — " + (m.get("panel_basis") or "")) if m.get("panel") else "—")))
 open("enrichment-audit.md","w").write("\n".join(lines)+"\n")
 print(f"header + legend from {ARCHIVE}; generated: {len(mods)} (of which replace handwritten rows: {len(_hw)})")
+# The website reads each KiCad row's SMT-assembly grade from cpl-rows.tsv; a row the audit has not seen yet shows as 'not
+# checked' there (p1109-p1259 did, found 2026-12-20). A reminder, not an error: the audit needs the network.
+_cpl = os.path.join(REPO, "data", "cpl-audit.tsv")
+if os.path.exists(_cpl):
+    _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
+    _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
+    if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")

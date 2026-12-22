@@ -1,0 +1,15 @@
+BOM_BeatsAndBars.xlsx
+BeatsAndBarsFrontPanel.zip
+BeatsAndBarsSMD.zip
+BeatsAndBarsTH.zip
+Beats_and_Bars_programming_guide.pdf
+FP_CAD.step
+JLCPCBBOMSMD.xlsx
+JLCPCBPickAndPlaceSMD.xlsx
+LICENSE
+README.md
+SMD_CAD.zip
+Schematic_BeatsAndBars_SMD.pdf
+Schematic_BeatsAndBars_TH.pdf
+TH_CAD.step
+beat_counter/beat_counter.ino

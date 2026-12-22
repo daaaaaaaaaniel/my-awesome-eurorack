@@ -1,0 +1,25 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/sequencers/2-cv-recorder
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/sequencers/2-cv-recorder/README.md ===
+--- brand/creator signals ---
+--- README head ---
+# CV Recorder (and playback sequencer)
+
+## Description
+
+The CV Recorder module allows you to record and playback CV signals. It can be used to create complex sequences of
+control voltages that can be triggered by a clock signal or manually.
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: NONE IN MODULE ===

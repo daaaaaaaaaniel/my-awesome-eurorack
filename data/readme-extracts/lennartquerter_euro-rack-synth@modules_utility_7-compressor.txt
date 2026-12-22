@@ -1,0 +1,119 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/utility/7-compressor
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/utility/7-compressor/README.md ===
+6:A eurorack module to compress audio signals. It is based on the Compressor module by MKI.
+19:| HP     | 12                          |
+20:| Panel  | PCB panel (Gerber)          |
+45:J3 must be a **stereo** Thonkiconn. It uses the same footprint as the mono jacks, but the pin that is the switch (TN)
+60:- [Interactive BOM](./ibom.html)
+65:- Size: 60.6 x 128.5 mm (12 HP)
+--- brand/creator signals ---
+--- README head ---
+# Xpander
+(Dual / stereo compressor)
+
+!! The current version has not been built or tested
+
+A eurorack module to compress audio signals. It is based on the Compressor module by MKI.
+
+This compressor has two channels (left and right), each with its own set of controls and its own sidechain input.
+
+Yes, the name is a reference to the song Xpander by Sasha, for some reason I found it a fitting name.
+
+## Current Version: 1
+
+| Field  | status                      |
+|--------|-----------------------------|
+| Tested | No                          |
+| Built  | No                          |
+| PCBs   | Ordered (run_4, 2026-10-10) |
+| HP     | 12                          |
+| Panel  | PCB panel (Gerber)          |
+
+## Controls (per channel)
+
+- **Gain**: Sets the input level of the channel.
+- **Threshold**: Sets the level at which the compressor starts to work. Signals above this level will be compressed.
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/utility/7-compressor/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/utility/7-compressor/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C19, C2, C20, C22, C24",0805,6,1.5uF,
+"C10, C12, C13, C14, C15, C16, C17, C18, C4, C5, C6, C7, C8, C9",0805,14,100nF,
+"C11, C3",CP_Radial_D6.3mm_P2.50mm,2,47uF,
+"C21, C23",0805,2,680pF,
+"D1, D10, D15, D16, D17, D18, D19, D2, D20, D21, D22, D23, D24, D25, D26, D28, D29, D30, D31, D32, D34, D35, D36, D37, D38, D9",D_SOD-323_HandSoldering,26,1N4148WS,
+"D11, D12, D13, D14, D27, D3, D33, D4, D5, D6",LED_D3.0mm,10,LED,
+"D7, D8",D_SOD-323_HandSoldering,2,1N5819WS,
+H1,IDC-Header_2x05_P2.54mm_Vertical,1,Conn_02x05_PWR_Eurorack,
+J1,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,LEFT_OUT,
+J2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,RIGHT_OUT,
+J3,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,STEREO_OUT,
+"J4, J5",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,2,INPUT,
+"J6, J7",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,2,SIDECHAIN_IN,
+"Q1, Q10, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9",SOT-23_Handsoldering,10,MMBT3904,
+"R1, R3, R52, R67",0805,4,1K,
+"R10, R13, R16, R21, R24, R27, R30, R7",0805,8,33K,
+"R11, R14, R19, R22, R25, R28, R5, R8",0805,8,3K3,
+"R12, R26",0805,2,220K,
+"R15, R29",0805,2,330K,
+"R17, R18",0805,2,10R,
+"R2, R4",0805,2,20K,
+"R20, R6",0805,2,47K,
+"R23, R9",0805,2,120K,
+"R31, R32, R34, R35, R37, R38, R39, R41, R42, R44, R48, R50, R51, R53, R54, R58, R63, R65, R66, R68, R69, R73",0805,22,100K,
+"R33, R36, R40, R43, R46, R47, R61, R62",0805,8,10K,
+"R45, R60",0805,2,470R,
+"R49, R64",0805,2,0R,
+"R55, R59, R70, R74",0805,4,470K,
+"R56, R71",0805,2,2K,
+
+=== BOM: modules/utility/7-compressor/kiCad/panel/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"_5, _3",70c48374-1f3d-47c1-9ab1-ae3180f47f37,2,,
+"_4, _2, ",,3,,
+"J1, J2, J3, J4",jack-input,4,Conn_01x01_Socket,
+"J5, J6, J7",jack-output,3,Conn_01x01_Socket,

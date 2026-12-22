@@ -1,0 +1,99 @@
+.gitignore
+DaisyVerb.png
+Hardware/MiniVerb v1.0/Circuit/CV Inputs.kicad_sch
+Hardware/MiniVerb v1.0/Circuit/MiniVerb.kicad_pcb
+Hardware/MiniVerb v1.0/Circuit/MiniVerb.kicad_pro
+Hardware/MiniVerb v1.0/Circuit/MiniVerb.kicad_sch
+Hardware/MiniVerb v1.0/Circuit/MiniVerb.pdf
+Hardware/MiniVerb v1.0/Circuit/MiniVerb.svg
+Hardware/MiniVerb v1.0/Circuit/SVG/MiniVerb-F_Fab.svg
+Hardware/MiniVerb v1.0/Circuit/power.kicad_sch
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb - Back.kicad_pcb
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb - Front.kicad_pcb
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb - Front.kicad_pro
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back.zip
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-B_Cu.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-B_Mask.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-B_Paste.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-B_Silkscreen.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-Edge_Cuts.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-F_Cu.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-F_Mask.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-F_Paste.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-F_Silkscreen.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-NPTH-drl_map.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-NPTH.drl
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-PTH-drl_map.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-PTH.drl
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Back/MiniVerb - Back-job.gbrjob
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front.zip
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-B_Cu.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-B_Mask.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-B_Paste.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-B_Silkscreen.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-Edge_Cuts.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-F_Cu.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-F_Mask.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-F_Paste.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-F_Silkscreen.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-NPTH-drl_map.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-NPTH.drl
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-PTH-drl_map.gbr
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-PTH.drl
+Hardware/MiniVerb v1.0/Fabrication/MiniVerb 1.0 - Front/MiniVerb - Front-job.gbrjob
+Hardware/MiniVerb v1.0/Panel/MiniVerb - Labels Only.svg
+Hardware/MiniVerb v1.0/Panel/MiniVerb.svg
+Hardware/MiniVerb v1.1/Circuit/CV Inputs.kicad_sch
+Hardware/MiniVerb v1.1/Circuit/MiniVerb v1.1 - Schematic.png
+Hardware/MiniVerb v1.1/Circuit/MiniVerb v1.1/MiniVerb.svg
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.kicad_pcb
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.kicad_pro
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.kicad_sch
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.pdf
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.svg
+Hardware/MiniVerb v1.1/Circuit/MiniVerb.xml
+Hardware/MiniVerb v1.1/Circuit/power.kicad_sch
+Hardware/MiniVerb v1.1/Fabrication/MiniVerb v1.1 - BOM.csv
+Hardware/MiniVerb v1.1/Fabrication/MiniVerb v1.1 - BOM.zip
+Hardware/MiniVerb v1.1/Fabrication/MiniVerb v1.1 - Front.zip
+Hardware/MiniVerb v1.1/Fabrication/MiniVerb v1.1 - Main.zip
+Hardware/MiniVerb v1.1/Panel/MiniVerb - Labels Only.svg
+Hardware/MiniVerb v1.1/Panel/MiniVerb.svg
+Hardware/MiniVerb v2.0/Circuit/CV Inputs.kicad_sch
+Hardware/MiniVerb v2.0/Circuit/MiniVerb - Labels.svg
+Hardware/MiniVerb v2.0/Circuit/MiniVerb - Panel.svg
+Hardware/MiniVerb v2.0/Circuit/MiniVerb v2.0 - BOM.csv
+Hardware/MiniVerb v2.0/Circuit/MiniVerb v2.0 - Schematic.svg
+Hardware/MiniVerb v2.0/Circuit/MiniVerb v2.0 - Schematic/MiniVerb.pdf
+Hardware/MiniVerb v2.0/Circuit/MiniVerb v2.0 - Schematics.png
+Hardware/MiniVerb v2.0/Circuit/MiniVerb.csv
+Hardware/MiniVerb v2.0/Circuit/MiniVerb.kicad_pcb
+Hardware/MiniVerb v2.0/Circuit/MiniVerb.kicad_pro
+Hardware/MiniVerb v2.0/Circuit/MiniVerb.kicad_sch
+Hardware/MiniVerb v2.0/Circuit/MiniVerb.xml
+Hardware/MiniVerb v2.0/Circuit/power.kicad_sch
+Hardware/MiniVerb v2.0/Fabrication/(BROKEN) MiniVerb v2.0 - Front.zip
+Hardware/MiniVerb v2.0/Fabrication/(BROKEN) MiniVerb v2.0 - Main.zip
+Hardware/MiniVerb v2.1/Circuit/MiniVerb - Labels.svg
+Hardware/MiniVerb v2.1/Circuit/MiniVerb - Panel Back Graphics.svg
+Hardware/MiniVerb v2.1/Circuit/MiniVerb - Panel.svg
+Hardware/MiniVerb v2.1/Circuit/MiniVerb v2.0 - BOM.csv
+Hardware/MiniVerb v2.1/Circuit/MiniVerb v2.1.svg
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.csv
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.kicad_pcb
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.kicad_pro
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.kicad_sch
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.pdf
+Hardware/MiniVerb v2.1/Circuit/MiniVerb.xml
+Hardware/MiniVerb v2.1/Circuit/bom/MiniVerb - v2.1.html
+Hardware/MiniVerb v2.1/Circuit/power.kicad_sch
+Hardware/MiniVerb v2.1/Fabrication/MiniVerb v2.1 - Front.zip
+Hardware/MiniVerb v2.1/Fabrication/MiniVerb v2.1 - Main.zip
+LICENSE.md
+MiniVerb v1.1 - Schematic.png
+MiniVerb v2.1 - Schematic.png
+README.md
+Software/v1.x/MiniVerb/MiniVerb.ino
+Software/v2.x/Delay/Delay.ino
+Software/v2.x/Jitter/Jitter.ino
+Software/v2.x/Octave/Octave.ino

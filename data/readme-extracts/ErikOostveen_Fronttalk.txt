@@ -1,0 +1,41 @@
+### repo: ErikOostveen/Fronttalk   branch: main   module: .
+### sha: 7a7d740 (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+2:![Fronttalk Module Front Panel](https://www.erikoostveen.co.uk/assets/img/Fronttalk/FrontTalkModule.jpg)
+24:![Fronttalk Module Quick Guide](https://www.erikoostveen.co.uk/assets/doc/FrontTalk/FrontTalkQuickGuide_v1.jpg)
+--- README head ---
+# Fronttalk
+![Fronttalk Module Front Panel](https://www.erikoostveen.co.uk/assets/img/Fronttalk/FrontTalkModule.jpg)
+▪ Introduction
+
+The FrontTalk module brings retro speech synthesis to Eurorack in just 3U/12HP. Powered by a tweaked Talkie Library (source: https://github.com/ArminJo/Talkie), it delivers gritty 8-bit robo-phrases, full MIDI control, CV pitch/gate, and 4 digital glitch effects. Compact and bold, it gives your rack a voice with serious attitude.
+
+▪ Demo
+
+[https://www.youtube.com/shorts/0T1OGHjvQ3k](https://www.youtube.com/embed/Jn0J3L5IREQ?list=PL4E2GvauW2YyjbONkQYfGXUd8wcl_UDnw)
+
+▪ Specs
+
+• 3U/12HP = H129mm x W61mm<br/>
+• Depth approx. 30mm<br/>
+• +12V = 80mA, -12V = 0mA, +5V = 0mA<br/>
+• Mono Audio Out<br/>
+• Misc.:<br/>
+&nbsp;• 2 x Rotary Encoder - turn/press<br/>
+&nbsp;• 3 x Toggle switch - control various modes<br/>
+&nbsp;• 3 x Dial - Filter & Volume
+
+▪ Quick Guide
+
+![Fronttalk Module Quick Guide](https://www.erikoostveen.co.uk/assets/doc/FrontTalk/FrontTalkQuickGuide_v1.jpg)
+
+=== LICENSE: Software/libraries/Talkie/LICENSE.txt ===
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+
+=== BOM: NONE IN MODULE ===

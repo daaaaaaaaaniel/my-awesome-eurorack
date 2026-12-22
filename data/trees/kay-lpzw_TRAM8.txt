@@ -1,0 +1,162 @@
+.gitignore
+FW SYSEX FILES/README.md
+FW SYSEX FILES/Tram8_16gates_firmware_BETA.syx
+FW SYSEX FILES/Tram8_MultiPitch_firmware.syx
+FW SYSEX FILES/Tram8_Random_firmware.syx
+FW SYSEX FILES/Tram8_Stock_WIP_firmware.syx
+FW SYSEX FILES/Tram8_Stock_firmware.syx
+FW SYSEX FILES/Tram8tester_firmware.syx
+HEX_2_SYX Formating/Tram8_16gates.hex
+HEX_2_SYX Formating/Tram8_16gates_firmware.syx
+HEX_2_SYX Formating/Tram8_MultiPitch.hex
+HEX_2_SYX Formating/Tram8_MultiPitch_firmware.syx
+HEX_2_SYX Formating/Tram8_Random.hex
+HEX_2_SYX Formating/Tram8_Random_firmware.syx
+HEX_2_SYX Formating/Tram8_Stock.hex
+HEX_2_SYX Formating/Tram8_Stock_WIP.hex
+HEX_2_SYX Formating/Tram8_Stock_WIP_firmware.syx
+HEX_2_SYX Formating/Tram8_Stock_firmware.syx
+HEX_2_SYX Formating/Tram8tester.hex
+HEX_2_SYX Formating/Tram8tester_firmware.syx
+HEX_2_SYX Formating/hex_2_syx.py
+MultiPitch/Tram8/.vs/Tram8/v14/.atsuo
+MultiPitch/Tram8/Debug/Makefile
+MultiPitch/Tram8/Debug/Tram8_CC.eep
+MultiPitch/Tram8/Debug/Tram8_CC.elf
+MultiPitch/Tram8/Debug/Tram8_CC.hex
+MultiPitch/Tram8/Debug/Tram8_CC.lss
+MultiPitch/Tram8/Debug/Tram8_CC.map
+MultiPitch/Tram8/Debug/Tram8_CC.srec
+MultiPitch/Tram8/Debug/makedep.mk
+MultiPitch/Tram8/LEDs.c
+MultiPitch/Tram8/LEDs.h
+MultiPitch/Tram8/MAX5825.c
+MultiPitch/Tram8/MAX5825.h
+MultiPitch/Tram8/MIDI.h
+MultiPitch/Tram8/Tram8.atsln
+MultiPitch/Tram8/Tram8_CC.componentinfo.xml
+MultiPitch/Tram8/Tram8_CC.cproj
+MultiPitch/Tram8/buttons.c
+MultiPitch/Tram8/buttons.h
+MultiPitch/Tram8/general_twi.c
+MultiPitch/Tram8/general_twi.h
+MultiPitch/Tram8/main.c
+RANDOM_FW/.vs/Tram8_Random/v14/.atsuo
+RANDOM_FW/Tram8_Random.atsln
+RANDOM_FW/Tram8_Random/Debug/Makefile
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.eep
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.elf
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.hex
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.lss
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.map
+RANDOM_FW/Tram8_Random/Debug/Tram8_Random.srec
+RANDOM_FW/Tram8_Random/Debug/makedep.mk
+RANDOM_FW/Tram8_Random/LEDs.c
+RANDOM_FW/Tram8_Random/LEDs.h
+RANDOM_FW/Tram8_Random/MAX5825.c
+RANDOM_FW/Tram8_Random/MAX5825.h
+RANDOM_FW/Tram8_Random/MIDI.h
+RANDOM_FW/Tram8_Random/Tram8_Random.componentinfo.xml
+RANDOM_FW/Tram8_Random/Tram8_Random.cproj
+RANDOM_FW/Tram8_Random/buttons.c
+RANDOM_FW/Tram8_Random/buttons.h
+RANDOM_FW/Tram8_Random/general_twi.c
+RANDOM_FW/Tram8_Random/general_twi.h
+RANDOM_FW/Tram8_Random/main.c
+README.md
+SixteenGates/Tram8/.vs/Tram8/v14/.atsuo
+SixteenGates/Tram8/Debug/Makefile
+SixteenGates/Tram8/Debug/Tram8_16gates.eep
+SixteenGates/Tram8/Debug/Tram8_16gates.elf
+SixteenGates/Tram8/Debug/Tram8_16gates.hex
+SixteenGates/Tram8/Debug/Tram8_16gates.lss
+SixteenGates/Tram8/Debug/Tram8_16gates.map
+SixteenGates/Tram8/Debug/Tram8_16gates.srec
+SixteenGates/Tram8/Debug/makedep.mk
+SixteenGates/Tram8/LEDs.c
+SixteenGates/Tram8/LEDs.h
+SixteenGates/Tram8/MAX5825.c
+SixteenGates/Tram8/MAX5825.h
+SixteenGates/Tram8/MIDI.h
+SixteenGates/Tram8/Tram8.atsln
+SixteenGates/Tram8/Tram8_16gates.componentinfo.xml
+SixteenGates/Tram8/Tram8_16gates.cproj
+SixteenGates/Tram8/buttons.c
+SixteenGates/Tram8/buttons.h
+SixteenGates/Tram8/general_twi.c
+SixteenGates/Tram8/general_twi.h
+SixteenGates/Tram8/main.c
+Stock Release/Older/StockFW V1.2/Tram8/.vs/Tram8/v14/.atsuo
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Makefile
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.eep
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.elf
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.hex
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.lss
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.map
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8.srec
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.eep
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.elf
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.hex
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.lss
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.map
+Stock Release/Older/StockFW V1.2/Tram8/Debug/Tram8_CC.srec
+Stock Release/Older/StockFW V1.2/Tram8/Debug/makedep.mk
+Stock Release/Older/StockFW V1.2/Tram8/LEDs.c
+Stock Release/Older/StockFW V1.2/Tram8/LEDs.h
+Stock Release/Older/StockFW V1.2/Tram8/MAX5825.c
+Stock Release/Older/StockFW V1.2/Tram8/MAX5825.h
+Stock Release/Older/StockFW V1.2/Tram8/MIDI.h
+Stock Release/Older/StockFW V1.2/Tram8/Tram8.atsln
+Stock Release/Older/StockFW V1.2/Tram8/Tram8_CC.componentinfo.xml
+Stock Release/Older/StockFW V1.2/Tram8/Tram8_CC.cproj
+Stock Release/Older/StockFW V1.2/Tram8/buttons.c
+Stock Release/Older/StockFW V1.2/Tram8/buttons.h
+Stock Release/Older/StockFW V1.2/Tram8/general_twi.c
+Stock Release/Older/StockFW V1.2/Tram8/general_twi.h
+Stock Release/Older/StockFW V1.2/Tram8/main.c
+Stock Release/StockFW V1.3/Tram8/.vs/Tram8/v14/.atsuo
+Stock Release/StockFW V1.3/Tram8/Debug/Makefile
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.eep
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.elf
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.hex
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.lss
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.map
+Stock Release/StockFW V1.3/Tram8/Debug/Tram8_CC.srec
+Stock Release/StockFW V1.3/Tram8/Debug/makedep.mk
+Stock Release/StockFW V1.3/Tram8/LEDs.c
+Stock Release/StockFW V1.3/Tram8/LEDs.h
+Stock Release/StockFW V1.3/Tram8/MAX5825.c
+Stock Release/StockFW V1.3/Tram8/MAX5825.h
+Stock Release/StockFW V1.3/Tram8/MIDI.h
+Stock Release/StockFW V1.3/Tram8/Tram8.atsln
+Stock Release/StockFW V1.3/Tram8/Tram8_CC.componentinfo.xml
+Stock Release/StockFW V1.3/Tram8/Tram8_CC.cproj
+Stock Release/StockFW V1.3/Tram8/buttons.c
+Stock Release/StockFW V1.3/Tram8/buttons.h
+Stock Release/StockFW V1.3/Tram8/general_twi.c
+Stock Release/StockFW V1.3/Tram8/general_twi.h
+Stock Release/StockFW V1.3/Tram8/main.c
+Stock Release/StockFW V1.4 WIP/Tram8/.vs/Tram8/v14/.atsuo
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Makefile
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Tram8_CC.eep
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Tram8_CC.elf
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Tram8_CC.lss
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Tram8_CC.map
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/Tram8_CC.srec
+Stock Release/StockFW V1.4 WIP/Tram8/Debug/makedep.mk
+Stock Release/StockFW V1.4 WIP/Tram8/LEDs.c
+Stock Release/StockFW V1.4 WIP/Tram8/LEDs.h
+Stock Release/StockFW V1.4 WIP/Tram8/MAX5825.c
+Stock Release/StockFW V1.4 WIP/Tram8/MAX5825.h
+Stock Release/StockFW V1.4 WIP/Tram8/MIDI.h
+Stock Release/StockFW V1.4 WIP/Tram8/Tram8.atsln
+Stock Release/StockFW V1.4 WIP/Tram8/Tram8_CC.componentinfo.xml
+Stock Release/StockFW V1.4 WIP/Tram8/Tram8_CC.cproj
+Stock Release/StockFW V1.4 WIP/Tram8/buttons.c
+Stock Release/StockFW V1.4 WIP/Tram8/buttons.h
+Stock Release/StockFW V1.4 WIP/Tram8/general_twi.c
+Stock Release/StockFW V1.4 WIP/Tram8/general_twi.h
+Stock Release/StockFW V1.4 WIP/Tram8/main.c
+TRAM8_v1.1_schematics.PDF
+TRAM8_v1.2_schematics.PDF
+TRAM8_v1.5_schematics.PDF

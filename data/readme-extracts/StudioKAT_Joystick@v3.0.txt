@@ -1,0 +1,71 @@
+### repo: StudioKAT/Joystick   branch: main   module: v3.0
+### sha: d5057e2 (files fetched at this commit)
+
+=== README: README.md (repo root - none in module) ===
+22:- Width: 6 HP
+35:## ライセンス / License
+37:この作品は [Creative Commons 表示 - 継承 4.0 国際 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) の下でライセンスされています。  
+38:This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
+--- brand/creator signals ---
+43:- Designed by : StudioKAT
+47:- Instagram : https://www.instagram.com/studiokat_modular/
+--- README head ---
+# Joystick
+![Joystick Front](Images/Joystick_Front_v3.0.jpg)
+
+
+## 概要 / Overview
+
+**Joystick** は、6HPサイズの片手操作に特化したマニュアルCV/Gate生成モジュールです。  
+XY入力端子に外部CVを接続することで、アッテネーターやインバーターとしても利用可能です。  
+CVレンジとオフセットはX軸・Y軸ごとに個別に調整でき、最大±10Vの範囲で任意のCVを生成できます。  
+スティックを押し込むと、+10VのGate信号が出力されます。
+
+**Joystick** is a 6HP manual CV/Gate generator module designed for one-handed operation.  
+By connecting external CV signals to the X and Y inputs, it can also function as an attenuator or inverter.  
+Each axis (X and Y) features independent control over CV range and offset, allowing for custom voltage outputs up to ±10V.  
+Pressing the joystick down outputs a +10V Gate signal.
+
+
+## 仕様 / Spec
+- Format: Eurorack
+- Function: Attenuator-Inverter joystick controller and Gate Generator.
+- Current needs: +12V: 35mA, -12V: 35mA
+- Width: 6 HP
+- Depth: 25mm (including power connector)
+
+## 動画 / Movie
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: v3.0/Gerber_for_JLCPCB/Main/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C9",0805,2,22uF,C45783
+"C10, C11, C12, C13, C14, C15, C16, C2, C3, C4, C5, C6, C7, C8",0603,14,100nF,C14663
+C17,0603,1,22nF,C21122
+"D1, D2",D_SOD-323,2,1N5819WS,C191023
+D3,D_SOD-323,1,1N4148WS,C2128
+D4,LED_D3.0mm,1,LED,
+"D5, D6",LED_D3.0mm,2,LED_RED_GREEN,
+J1,BoxHeader_2x05_2.54mm_Europower,1,POWER,
+J2,AudioJack_PJ301M-12,1,GATE,
+J3,AudioJack_PJ301M-12,1,X_OUT,
+J4,AudioJack_PJ301M-12,1,X_IN,
+J5,AudioJack_PJ301M-12,1,Y_OUT,
+J6,AudioJack_PJ301M-12,1,Y_IN,
+JS1,Joystick_RKJXV122400R,1,RKJXV122400R,
+"R1, R18, R38",0603,3,1M,C22935
+"R10, R12, R15, R20, R25, R27, R29, R30, R32, R35, R40, R45, R6, R7, R9",0603,15,10K,C25804
+"R11, R2, R26, R31, R46",0603,5,100K,C25803
+"R13, R23, R24, R33, R43, R44",0603,6,1K,C21190
+"R14, R34",0603,2,22K,C31850
+"R16, R36",0603,2,5.1K,C23186
+"R17, R37",0603,2,39K,C23153
+"R19, R39",0603,2,3.3K,C22978
+"R21, R41",0603,2,8.2K,C25981
+"R22, R42",0603,2,82K,C23254
+"R28, R8",0603,2,150K,C22807
+R3,0603,1,470K,C23178
+R4,0603,1,6.8K,C23212
+R5,0603,1,4.7K,C23162
+"RV1, RV4",Potentiometer_Bourns_3296W_Vertical,2,5kΩ 502,

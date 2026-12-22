@@ -1,0 +1,26 @@
+.gitignore
+README.md
+docs/Midi_Thing _V2_User_Manual .pdf
+firmware/BitField128.h
+firmware/Blinker.h
+firmware/Blinker.ino
+firmware/MIDIClass.h
+firmware/MIDIClass.ino
+firmware/MIDIHandle.ino
+firmware/MIDILearn.ino
+firmware/MultiPointConv.h
+firmware/MultiPointConv.ino
+firmware/firmware.h
+firmware/firmware.ino
+firmware/src/MIDI/LICENSE
+firmware/src/MIDI/MIDI.cpp
+firmware/src/MIDI/MIDI.h
+firmware/src/MIDI/MIDI.hpp
+firmware/src/MIDI/library.properties
+firmware/src/MIDI/midi_Defs.h
+firmware/src/MIDI/midi_Message.h
+firmware/src/MIDI/midi_Namespace.h
+firmware/src/MIDI/midi_Platform.h
+firmware/src/MIDI/midi_Settings.h
+firmware/src/MIDI/serialMIDI.h
+hardware/Midi_Thing _V1_Schematic.pdf

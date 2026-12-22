@@ -1,0 +1,19 @@
+### repo: clacktronics/EuroClack_Formant_LFO   branch: main   module: .
+### sha: e3fc1d0 (files fetched at this commit)
+
+=== README: README.md ===
+--- brand/creator signals ---
+--- README head ---
+# EuroClack Formant LFO clone
+
+A copy of the Elektor Formant LFO modified for Eurorack
+
+**STILL WIP** This text will be gone when it is tested and working
+
+![](EuroClack_Formant_LFO_panel.png)
+
+![](EuroClack_Formant_LFO_main_board.png)
+
+=== LICENSE: NONE IN TREE ===
+
+=== BOM: NONE IN MODULE ===

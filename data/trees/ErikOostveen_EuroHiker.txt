@@ -1,0 +1,37 @@
+1 - Diagram_1_of_2__UniHiker_Board_and_FrontPanel_Components/Schematic_EuroHiker-FrontPanel-Components_2024-05-27.pdf
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/BOM_EuroHiker-FrontPanel-Components_2024-05-27.csv
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/Gerber_EuroHiker-FrontPanel-Components_EuroHiker-FrontPanel-PCB-Ver-1.2_2024-05-27.zip
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/PCB_1_of_2__FRONT.png
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/PCB_1_of_2__REAR.png
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/PickAndPlace_EuroHiker-FrontPanel-PCB-Ver-1.2_2024-05-27.csv
+2 - PCB_1_of_2__UniHiker_Board_and_FrontPanel_Components/README.txt
+3 - Diagram_2_of_2__Active_Components_and_Outboard_Connectivity/Schematic_EuroHiker_2024-05-27.pdf
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/BOM_EuroHiker_2024-05-27.csv
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/Gerber_EuroHiker_PCB_EuroHiker_2024-05-27.zip
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/PCB_2_of_2__FRONT_A.png
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/PCB_2_of_2__FRONT_B.png
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/PCB_2_of_2__FRONT_C.png
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/PCB_2_of_2__REAR.png
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/PickAndPlace_PCB_EuroHiker_2024-05-27.csv
+4 - PCB_2_of_2__Active_Components_and_Outboard_Connectivity/README.txt
+5 - FrontPanel_ArtWork/EuroHiker_FrontPanel_Final_April_21_2024_with_3mm_margin.pdf
+6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024.fpd
+6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024.pdf
+6 - FrontPanel_CutOut/EuroHiker_FINAL_MAY_27_2024_with_ref_points.pdf
+6 - FrontPanel_CutOut/README.txt
+7 - EuroHiker_Images_Videos/EuroHiker_Exp_Cable_A.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_Exp_Cable_B.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_Exp_Cable_C.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_FrontPanel.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_Left.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_REAR.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_Right.jpg
+7 - EuroHiker_Images_Videos/EuroHiker_Rotate.mp4
+7 - EuroHiker_Images_Videos/Example_Screen_Demo_A.jpg
+7 - EuroHiker_Images_Videos/Example_Screen_Demo_B.jpg
+7 - EuroHiker_Images_Videos/Example_Screen_Demo_C.jpg
+7 - EuroHiker_Images_Videos/Main_Items.jpg
+7 - EuroHiker_Images_Videos/USB_A-UART__USB_C-POWER__BOTTOM.jpg
+7 - EuroHiker_Images_Videos/USB_A-UART__USB_C-POWER__TOP.jpg
+8 - Software - TBC/README.txt
+README.md

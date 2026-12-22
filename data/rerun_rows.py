@@ -22,6 +22,9 @@ h = L[0].split("\t"); ix = {k: h.index(k) for k in h}
 DV = open("data/generate.py").read().split('DETECTOR_VERSION = "')[1].split('"')[0]
 # gerber paste+drill (v22) was missing until 2026-10-23: no upgrade from v22 to v26 re-ran those rows
 DET = re.compile(r"^(kicad footprints|BOM[ (]|easyeda|eagle|ibom|gerber paste\+drill|no \.kicad_pcb|fetch failed|\d+ \.kicad_pcb fetched)")
+# remarks components.sh writes after the tally itself: re-made by every run, never a hand note (v27: kept, they doubled up)
+MACHINE = re.compile(r"^(; (fetch failed for \d+ other|\d+ \.kicad_pcb under 100 bytes|stencil copy not counted|backup copy not counted|"
+                     r"backup counted|autosave copy not counted|faceplate PCB not counted)[^;]*)+")
 TALLY = re.compile(r"smd_ic=\d+(?: panel=\d+)?")   # panel=N (PANEL_COUNT) is part of the tally, not a hand note
 jobs = []; KEPT = []
 # --basis=REGEX: re-run only rows whose comp_basis matches (a change confined to one detector
@@ -73,6 +76,13 @@ for n, l in enumerate(L[1:], 1):
                         + ", ".join(f"{x} ({len(v)})" for x, v in hits.items() if len(v) != 1))
             continue
         extra = "|".join(v[0] for v in hits.values())
+    if f[ix["id"]] in PINS:
+        # a pin naming a board outside the row's folder (p1175 MiniDiv: hardware/circuit/ is a module folder of its own,
+        # and an old version has the same file name): pass the tree's matches, only when the folder itself has none
+        scope = subprocess.run(["bash", "data/modulefiles.sh", f[ix["repo"]], md], capture_output=True, text=True).stdout.splitlines()[1:]
+        if not any(re.search(filt, x, re.I) for x in scope):
+            tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
+            extra = "|".join(x for x in tree if re.search(filt, x, re.I))
     jobs.append((n, f[ix["repo"]], md, filt, b, extra))
 # --part=i/n: only every n-th job starting at i (a sandboxed shell call has a time limit;
 # run the parts one after another, each with --apply)
@@ -82,14 +92,17 @@ if pa:
     # position slices then skip or repeat rows (seen 2026-09-26 on the v21 re-run)
     i, n_ = map(int, pa[0][7:].split("/")); jobs = [j for j in jobs if int(re.sub(r"\D", "", qsplit(L[j[0]])[0]) or 0) % n_ == i]
 inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for _, r, md, flt, _, ex in jobs)
-out = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True).stdout.splitlines()
+run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
+if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
+for l in run.stderr.splitlines():
+    if l.startswith("unreadable: "): print(l)
 assert len(out) == len(jobs), (len(out), len(jobs))
 changed = 0; rep = []; ran = set()
 for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):
     c = o.split("\t"); f = qsplit(L[n])
     suf = ""
     m = TALLY.search(oldb)
-    if m: suf = oldb[m.end():]
+    if m: suf = MACHINE.sub("", oldb[m.end():])
     newb = c[3] + (suf if suf and not TALLY.search(suf) else "")
     # a fetch that failed proves nothing: keep the row and its stamp (a network blip once could blank a good row)
     if c[3].startswith("fetch failed"):

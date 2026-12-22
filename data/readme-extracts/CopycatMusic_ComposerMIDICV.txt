@@ -1,0 +1,47 @@
+### repo: CopycatMusic/ComposerMIDICV   branch: main   module: .
+### sha: 533ff49 (files fetched at this commit)
+
+=== README: README.md ===
+24:| Format | 3U Eurorack, 4 HP |
+115:| Mainboard schematic | [ComposerMIDICV.kicad_sch](hardware/ComposerMIDICV/ComposerMIDICV.kicad_sch) |
+117:| v1.0 production BOM | [COMPOSERv1.0_bom.csv](hardware/ComposerMIDICV/production/COMPOSERv1.0_bom.csv) |
+118:| v1.0 Gerber and drill files | [COMPOSERv1.0Gerber.zip](hardware/ComposerMIDICV/production/COMPOSERv1.0Gerber.zip) |
+125:Use the **v1.0 production BOM** linked above for the current revision. Some BOM entries require separate sourcing, including the jacks and RP2354A; the L3 supplier field contains a manufacturer part number rather than an LCSC `C...` identifier.
+129:## License
+131:The author's original source and design files use **AGPL-3.0-only**; see [LICENSE](LICENSE). Third-party material retains its own licence; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+--- brand/creator signals ---
+--- README head ---
+# Composer MIDICV
+
+**A four-channel MIDI-to-CV/Gate Eurorack module, built around the RP2354A.**
+
+Composer connects a DAW or MIDI instrument to analog synthesizers through USB MIDI or a 3.5 mm TRS MIDI input. Four CV outputs and four Gate outputs provide pitch, velocity, modulation, random voltages and clock signals across six hardware-selected modes.
+
+![Prototype](docs/pictures/Prototype.png)
+
+[USER_MANUAL](docs/USER_MANUAL.md) · [Firmware guide](firmware/README.md) · [ManufacturingGuide](docs/ManufacturingGuide.md)
+
+## Features
+
+- USB MIDI input and TRS MIDI input
+- Four unipolar CV outputs, with a firmware range of **0–8 V**
+- Four nominal **0/5 V** Gate outputs
+- Mono, dual-voice and four-voice MIDI modes, plus three dual-voice clock/transport modes.
+- RGB note feedback, out-of-range indication and mode-change feedback.
+
+## Specifications
+
+| Parameter | Specification |
+| --- | --- |
+| Hardware revision | v1.0 |
+| Format | 3U Eurorack, 4 HP |
+| Front-panel dimensions | 20.3 × 128.5 mm |
+
+=== LICENSE: LICENSE ===
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
+
+
+=== BOM: NONE IN MODULE ===

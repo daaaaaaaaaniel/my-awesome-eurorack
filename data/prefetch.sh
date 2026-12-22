@@ -37,6 +37,7 @@ EOF
 n=$(grep -c . "$work"); echo "prefetch: $n module dirs to fetch (tiers: $tiers, jobs: $JOBS)" >&2
 [ "$n" -gt 0 ] || { rm -f "$work"; exit 0; }
 
+python3 "$DATA/sheets.py" --require .xlsx .ods || exit 3   # a missing tool stops the run, nothing written (d 2026-12-21)
 # 1. components: parallel workers (see below for durability)
 parts=$(mktemp -d)
 split -n l/"$JOBS" "$work" "$parts/w."

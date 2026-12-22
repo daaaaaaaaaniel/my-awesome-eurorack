@@ -1,0 +1,107 @@
+### repo: lennartquerter/euro-rack-synth   branch: main   module: modules/utility/8-precision-adder
+### sha: b318f42 (files fetched at this commit)
+
+=== README: modules/utility/8-precision-adder/README.md ===
+6:A eurorack module to add and subtract CV signals. It is based on the Precision Adder module by Doepfer, the A-185-2.
+15:| HP     | 6                           |
+16:| Panel  | PCB panel (Gerber)          |
+54:- [Interactive BOM](./ibom.html)
+59:- Size: 30 x 128.5 mm (6 HP)
+--- brand/creator signals ---
+--- README head ---
+# Numica Core
+(Precision adder)
+
+!! The current version has not been built or tested
+
+A eurorack module to add and subtract CV signals. It is based on the Precision Adder module by Doepfer, the A-185-2.
+
+## Current Version: 1
+
+| Field  | status                      |
+|--------|-----------------------------|
+| Tested | No                          |
+| Built  | No                          |
+| PCBs   | Ordered (run_4, 2026-10-10) |
+| HP     | 6                           |
+| Panel  | PCB panel (Gerber)          |
+
+## Features
+
+- **Four inputs**: Each input is buffered. If an input is not patched, it is set to exactly 1V, so the module can add or
+  subtract octaves (1V/Oct) without any cable.
+- **Level knob on input 1**: Scales input 1 from 0 to 100%. With nothing patched this gives a fine adjustment between
+  0V and 1V.
+- **Four toggles (ON-OFF-ON)**: Each input can be added (+), left out (middle) or subtracted (−).
+- **Three outputs**: All three carry the same sum.
+
+=== README above the module: README.md ===
+187:The best I can found are the ALPHA 9mm (I buy them on thonk.co.uk). You can find some on digiKey,
+282:I use Fusion 360 for the designs (there is a free non-commercial license!).
+
+=== LICENSE: LICENSE.md (repo root - none in module) ===
+# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build
+upon the material in any medium or format, for noncommercial purposes only. If others modify or adapt the material, they
+must license the modified material under identical terms.
+
+=== BOM: modules/utility/8-precision-adder/ibom.html ===
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive BOM for KiCAD</title>
+  <style type="text/css">
+:root {
+  --pcb-edge-color: black;
+  --pad-color: #878787;
+  --pad-hole-color: #CCCCCC;
+  --pad-color-highlight: #D04040;
+  --pad-color-highlight-both: #D0D040;
+  --pad-color-highlight-marked: #44a344;
+  --pin1-outline-color: #ffb629;
+  --pin1-outline-color-highlight: #ffb629;
+  --pin1-outline-color-highlight-both: #fcbb39;
+  --pin1-outline-color-highlight-marked: #fdbe41;
+  --silkscreen-edge-color: #aa4;
+  --silkscreen-polygon-color: #4aa;
+  --silkscreen-text-color: #4aa;
+  --fabrication-edge-color: #907651;
+  --fabrication-polygon-color: #907651;
+  --fabrication-text-color: #a27c24;
+  --track-color: #def5f1;
+  --track-color-highlight: #D04040;
+  --zone-color: #def5f1;
+  --zone-color-highlight: #d0404080;
+}
+
+=== BOM: modules/utility/8-precision-adder/kiCad/control/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C3, C4, C5, C6, C7, C9",0805,7,100nF,
+"C2, C8",CP_Radial_D6.3mm_P2.50mm,2,47uF,
+"D1, D2",D_SOD-323_HandSoldering,2,1N5819WS,
+H1,IDC-Header_2x05_P2.54mm_Vertical,1,Conn_02x05_PWR_Eurorack,
+"J1, J3, J5",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,3,OUT,
+"J2, J4, J6, J8",Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,4,INPUT,
+J7,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,1,INV_OUT,
+"R1, R11, R13, R15, R2, R3, R5, R7, R8",0805,9,100K [0.1%],
+"R10, R12, R14, R4, R6, R9",0805,6,100R [0.1%],
+R16,0805,1,47K,
+R17,0805,1,10K [0.1%],
+R18,0805,1,5K1 [0.1%],
+"R19, R20",0805,2,10R,
+RV1,Potentiometer_Bourns_3296W_Vertical,1,1K [25 TURN],
+RV2,Potentiometer_TT_P0915N,1,B100K,
+RV3,Potentiometer_Bourns_3296W_Vertical,1,10K [25 TURN],
+"SW1, SW2, SW3, SW4",SW_default,4,ON_OFF_ON,
+"U1, U2",SOIC-14,2,OPA4171,
+U3,SOT-23,1,LM4040DBZ-2.0,
+
+=== BOM: modules/utility/8-precision-adder/kiCad/panel/production/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+,,1,,
+"J1, J2, J3, J4",jack-input,4,Conn_01x01_Socket,
+"J5, J6, J7, J8",jack-output,4,Conn_01x01_Socket,

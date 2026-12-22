@@ -30,7 +30,8 @@ nid = max(int(m["id"][1:]) for m in mods if re.fullmatch(r"p\d+", m["id"])) + 1
 
 def comp_for(repo, d, filt):
     line = f"{repo}\t{d}\t{filt}\n"
-    out = subprocess.run(["bash", os.path.join(HERE, "components.sh")], input=line, capture_output=True, text=True, timeout=150).stdout
+    run = subprocess.run(["bash", os.path.join(HERE, "components.sh")], input=line, capture_output=True, text=True, timeout=150); out = run.stdout
+    if run.returncode == 3: sys.exit(run.stderr.strip())   # a spreadsheet tool is missing (sheets.py): nothing written
     f = (out.strip().splitlines() or [""])[-1].split("\t")
     return {"components": f[2], "comp_basis": f[3], "comp_conf": f[4], "detector_version": f[5]} if len(f) >= 6 else None
 

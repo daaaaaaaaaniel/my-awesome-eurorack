@@ -1,0 +1,98 @@
+### repo: StudioKAT/SRSH   branch: main   module: v1.0
+### sha: 8a05657 (files fetched at this commit)
+
+=== README: v1.0/Firmware/README.md ===
+168:[MIT License](./LICENSE) です。
+170:ビルドに使う [ch32fun](https://github.com/cnlohr/ch32fun) も MIT License です（このリポジトリには含みません）。
+--- brand/creator signals ---
+--- README head ---
+# SRSH Firmware
+
+[English](./README_EN.md)
+
+StudioKAT の Eurorack モジュール **SRSH**（8bit シフトレジスタ + 8 段 S&H、CH32V003F4U6）のファームウェアのソースコードです。
+[ch32fun](https://github.com/cnlohr/ch32fun) を使い、C で書いています。
+
+ソースを書き換えてビルドすれば、自分のモジュールに好きなファームウェア（カスタムファームウェア）を書き込めます。
+書き込みには、製品と同じオーディオでの更新（WAV の再生）か、WCH-LinkE を使えます。
+操作方法と更新の手順は、製品のマニュアルを参照してください。
+
+## ビルド済みのファイル
+
+`release/` に、このソースからビルドした公式ファームウェア（バージョン 1.0.0）があります。ソースを書き換えずに使うなら、ビルドは不要です。
+
+| ファイル | 内容 |
+|---|---|
+| `release/srsh_update.wav` | オーディオでの更新に使う WAV |
+| `release/srsh_factory.bin` | WCH-LinkE で書き込むイメージ（アプリ + 起動時の確認に使う情報） |
+| `release/bootloader.bin` | オーディオでの更新に使うブートローダ（出荷時に書き込み済み。書き直すときだけ使う） |
+
+書き込みの手順は、下の「書き込み」と製品のマニュアルを参照してください。
+
+## 必要なもの
+
+
+=== README above the module: README.md ===
+38:## ライセンス / License
+40:この作品は [Creative Commons 表示 - 継承 4.0 国際 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) の下でライセンスされています。  
+41:This work is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
+
+=== LICENSE: v1.0/Firmware/LICENSE ===
+MIT License
+
+Copyright (c) 2026 StudioKAT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: v1.0/Gerber_for_JLCPCB/Main_A/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C12, C13, C20, C21, C26, C27, C5, C6",0603,8,100nF,C14663
+C25,0603,1,330nF,C1615
+C28,0603,1,1uF,C15849
+C29,0603,1,10pF,C1634
+"C3, C4",0805,2,22uF,C45783
+"D1, D2",D_SOD-323,2,1N5819WS,C191023
+"D10, D11, D12, D13, D14, D15, D16, D8, D9",LED_D3.0mm_2hp,9,LED,
+"D17, D18, D19, D20, D21, D22, D23, D24",LED_D3.0mm_2hp,8,LED_Dual_Bidirectional,
+"D3, D4, D5, D6",D_SOD-323,4,1N4148WS,C2128
+J1,BoxHeader_2x05_2.54mm_Europower,1,POWER,
+J10,AudioJack_PJ301M-12,1,RESET_IN,
+J11,AudioJack_PJ301M-12,1,DATA_IN,
+J12,AudioJack_PJ301M-12,1,XOR_IN,
+J13,AudioJack_PJ301M-12,1,R2R_OUT,
+J14,AudioJack_PJ301M-12,1,GATE_OUT_1,
+J15,AudioJack_PJ301M-12,1,GATE_OUT_2,
+J16,AudioJack_PJ301M-12,1,GATE_OUT_3,
+J17,AudioJack_PJ301M-12,1,GATE_OUT_4,
+J18,AudioJack_PJ301M-12,1,GATE_OUT_5,
+J19,AudioJack_PJ301M-12,1,GATE_OUT_6,
+"J2, J5",PinHeader_1x15_P2.54mm_Vertical,2,Conn_01x15_Pin,
+J20,AudioJack_PJ301M-12,1,GATE_OUT_7,
+J21,AudioJack_PJ301M-12,1,GATE_OUT_8,
+J22,AudioJack_PJ301M-12,1,SOURCE,
+J23,AudioJack_PJ301M-12,1,S&H_OUT_1,
+J24,AudioJack_PJ301M-12,1,S&H_OUT_2,
+J25,AudioJack_PJ301M-12,1,S&H_OUT_3,
+J26,AudioJack_PJ301M-12,1,S&H_OUT_4,
+J27,AudioJack_PJ301M-12,1,S&H_OUT_5,
+
+=== BOM: v1.0/Gerber_for_JLCPCB/Main_B/bom.csv ===
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C10, C11, C14, C15, C16, C17, C18, C19, C2, C22, C23, C24, C7, C8, C9",0603,16,100nF,C14663
+"C30, C31, C32, C33, C34, C35, C36, C37",0603,8,10nF,C57112
+D7,D_SOD-323,1,1N4148WS,C2128
+"J3, J6",PinSocket_1x15_P2.54mm_Vertical,2,Conn_01x15_Socket,
+J4,PinHeader_1x05_P2.54mm_Vertical,1,EXT_Pinouts,
+J8,PinSocket_1x03_P2.54mm_Vertical,1,Conn_01x03_Socket,
+Q3,SOT-23,1,BC847B,C20069135
+"R1, R2, R3, R4, R7",0603,5,100,C22775
+"R14, R15, R16, R17, R18, R19, R20, R21, R30",0603,9,30k,C22984
+"R23, R24, R25, R26, R27, R28, R29",0603,7,15k,C22809
+"R38, R5, R6",0603,3,10k,C25804
+"R45, R8, R9",0603,3,1k,C21190
+SW1,SW_Push_TS-1088-AR02016,1,TS-1088-AR02016,C720477
+"U1, U2",SOIC-14_3.9x8.7mm_P1.27mm,2,TL074IDR,C6964
+U4,SOIC-8_3.9x4.9mm_P1.27mm,1,TL072CDT,C6961
+U5,QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm,1,CH32V003F4U6,C5299908
+"U6, U7",SOIC-16_3.9x9.9mm_P1.27mm,2,74HC595D,C5947
+"U8, U9",SOIC-16_3.9x9.9mm_P1.27mm,2,DG411DY-T1-E3,C17218

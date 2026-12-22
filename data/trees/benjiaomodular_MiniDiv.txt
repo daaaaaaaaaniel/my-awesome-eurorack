@@ -1,0 +1,84 @@
+.gitignore
+LICENSE.md
+README.md
+docs/minidiv-drc-warnings.png
+docs/minidiv-on-rack.jpg
+docs/minidiv-pcbs.jpg
+docs/minidiv-schem1.png
+docs/minidiv-schem2.png
+docs/minidiv-thumb.jpg
+docs/minidiv-v0.1-schematics.png
+docs/minidiv-v0.3-board.jpg
+docs/minidiv-v0.3-board2.jpg
+hardware/circuit/MiniDiv/MiniDiv.kicad_pcb
+hardware/circuit/MiniDiv/MiniDiv.kicad_pro
+hardware/circuit/MiniDiv/MiniDiv.kicad_sch
+hardware/circuit/MiniDiv/MiniDiv.pdf
+hardware/circuit/MiniDiv/Outputs.kicad_sch
+hardware/circuit/MiniDiv/bom/MiniDiv - v0.3.html
+hardware/circuit/MiniDiv/svg-schematics/MiniDiv-Outputs.svg
+hardware/circuit/MiniDiv/svg-schematics/MiniDiv.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-B_Cu.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-B_Mask.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-B_Paste.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-B_Silkscreen.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-Edge_Cuts.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-F_Cu.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-F_Mask.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-F_Paste.svg
+hardware/circuit/MiniDiv/svg/MiniDiv-F_Silkscreen.svg
+hardware/fabrication/MiniDiv v0.3 - Front.zip
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-B_Cu.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-B_Mask.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-B_Paste.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-B_Silkscreen.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-Edge_Cuts.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-F_Cu.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-F_Mask.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-F_Paste.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-F_Silkscreen.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-NPTH-drl_map.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-NPTH.drl
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-PTH-drl_map.gbr
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-PTH.drl
+hardware/fabrication/MiniDiv v0.3 - Front/MiniDiv v0.3 - Front-job.gbrjob
+hardware/fabrication/MiniDiv v0.3 - Main.zip
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-B_Cu.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-B_Mask.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-B_Paste.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-B_Silkscreen.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-Edge_Cuts.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-F_Cu.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-F_Mask.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-F_Paste.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-F_Silkscreen.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-NPTH-drl_map.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-NPTH.drl
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-PTH-drl_map.gbr
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-PTH.drl
+hardware/fabrication/MiniDiv v0.3 - Main/MiniDiv v0.3 - Main-job.gbrjob
+hardware/old_versions/MiniDiv v0.1/Eurorack Power.kicad_sch
+hardware/old_versions/MiniDiv v0.1/MiniDiv.kicad_pro
+hardware/old_versions/MiniDiv v0.1/MiniDiv.kicad_sch
+hardware/old_versions/MiniDiv v0.1/MiniDiv.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/MiniDiv.kicad_pcb
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/MiniDiv.kicad_pro
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/MiniDiv.kicad_sch
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/MiniDiv.pdf
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/Outputs.kicad_sch
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/bom/MiniDiv - v0.2.html
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg-schematics/MiniDiv-Outputs.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg-schematics/MiniDiv.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-B_Cu.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-B_Mask.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-B_Paste.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-B_Silkscreen.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-Edge_Cuts.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-F_Cu.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-F_Mask.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-F_Paste.svg
+hardware/old_versions/MiniDiv v0.2/circuit/MiniDiv/svg/MiniDiv-F_Silkscreen.svg
+hardware/old_versions/MiniDiv v0.2/fabrication/MiniDiv v0.2 - Front.zip
+hardware/old_versions/MiniDiv v0.2/fabrication/MiniDiv v0.2 - Main.zip
+hardware/panel/MiniDiv - Panel.png
+hardware/panel/MiniDiv - Panel.svg

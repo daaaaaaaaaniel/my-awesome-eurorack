@@ -1,0 +1,93 @@
+### repo: Gianducaconte/algoradix-hardware   branch: main   module: .
+### sha: 866371c (files fetched at this commit)
+
+=== README: README.md ===
+7:**Algoradix** is a 12 HP Eurorack synth voice by **Roffa Logics**. It turns an
+13:Core, the **front panel** (two colour variants), the BOM, the extracted netlist, assembly notes and photos. The
+18:| Format | Eurorack, 3U, 12 HP (panel 60.2 × 128.75 mm) |
+29:- **Compact.** A full Axoloti Core plus every jack, pot and the display fit in 12 HP: three boards stacked behind
+48:The PCBs were designed **in one week, in one go**, with a schematic covering only the fundamentals. The first
+50:Thonk, and everything was **assembled by hand**, including the tiny 0805 and SOIC parts on the back of the interface
+54:sell them.** The design depends on the Axoloti Core, so it's published here instead: take it, learn from it, build on it. The [licence](#licence) keeps your derivatives open too.
+63:| [`docs/build-guide.md`](docs/build-guide.md) | ordering the boards and the panel, parts outside the BOM, assembly order, first power-up |
+64:| [`pcb/interface-board/gerbers/`](pcb/interface-board/gerbers/) | Gerbers and drills, interface board (52.7 × 110.2 mm, 2 layers, SMD on the back) |
+65:| [`pcb/connector-board/gerbers/`](pcb/connector-board/gerbers/) | Gerbers and drills, connector board (109.8 × 23.1 mm, 2 layers) |
+66:| [`panel/variant-A/`](panel/variant-A/), [`panel/variant-B/`](panel/variant-B/) | front panel Gerbers, two artwork variants |
+67:| [`bom/interface-board-bom.csv`](bom/interface-board-bom.csv) | interface board bill of materials (106 parts) |
+68:| [`schematic/interface-board-netlist.txt`](schematic/interface-board-netlist.txt) | full netlist of the interface board |
+69:| [`images/`](images/) | photos of the build, and renders of the boards and panels made from the Gerbers |
+102:| ![](images/photos/11-interface-smd-side.jpg) | ![](images/photos/13-interface-populated.jpg) | ![](images/photos/14-assembly-behind-panel.jpg) |
+103:| interface board, SMD side | interface board populated | behind the panel |
+111:## Licence
+115:This hardware is licensed under the **CERN Open Hardware Licence Version 2 – Strongly Reciprocal**
+116:(CERN-OHL-S-2.0). See [LICENSE](LICENSE). You may redistribute and modify this documentation and make products
+117:using it under the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt). This documentation is
+119:FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+122:It isn't part of this repository and isn't covered by this licence. Algoradix is independent of the Axoloti project,
+--- brand/creator signals ---
+113:Copyright © 2025–2026 Roffa Logics. Designed by Gianluca Simonelli.
+121:The **Axoloti Core v1.2** is a separate open-hardware design by Johannes Taelman, published by the Axoloti project.
+--- README head ---
+# Algoradix hardware
+
+<p align="center">
+  <img src="images/front-panel.png" width="280" alt="Algoradix front panel">
+</p>
+
+**Algoradix** is a 12 HP Eurorack synth voice by **Roffa Logics**. It turns an
+[Axoloti Core v1.2](https://github.com/axoloti/axoloti) into a playable module, with eight pots, six CV inputs, stereo
+audio in and out, TRS MIDI in and out, a gate/function button, an encoder with four ring LEDs, and a small OLED. The
+Core's own line jacks, headphone output, micro-SD, mini-USB and USB host port come through the panel.
+
+This repository holds the open hardware: the **interface board**, the **connector board** that joins it to the
+Core, the **front panel** (two colour variants), the BOM, the extracted netlist, assembly notes and photos. The
+firmware is in the companion repository **[algoradix-firmware](https://github.com/Gianducaconte/algoradix-firmware)**.
+
+| | |
+|---|---|
+| Format | Eurorack, 3U, 12 HP (panel 60.2 × 128.75 mm) |
+| Brain | Axoloti Core v1.2: STM32F427 at 168 MHz, ADAU1961 24-bit codec at 48 kHz, 8 MB SDRAM, micro-SD |
+| Controls | 8 pots (f1, f2, TUNE, OCT, A, D, FILT, LEVELS), EC11 encoder with push, GATE/FUNC button |
+| CV inputs | f1, f2, TUNE (1 V/oct), D, FILT, ASSIGN. Summed with the pot in analog, 400 ADC counts per volt |
+| Audio | stereo IN (attenuated to line level, right normalled to left), stereo OUT (amplified to Eurorack level) |
+| MIDI | TRS IN and OUT on the panel, plus USB host (USB-A) on the Core |
+| Display | SSD1306 OLED, 64 × 32, I2C |
+| Power | Eurorack 10-pin, ±12 V |
+
+=== LICENSE: LICENSE ===
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+
+
+Preamble
+
+
+=== BOM: bom/interface-board-bom.csv ===
+Qty,Designators,Value / Part,Description,Package,Manufacturer part,LCSC
+5,R1 R38 R39 R46 R47,330Ω,Resistor,0805,,
+13,R2 R6 R7 R8 R13 R25 R26 R29 R30 R33 R34 R36 R37,100k,Resistor,0805,,
+1,R3,200k,Resistor,0805,,
+6,R4 R5 R27 R31 R32 R35,33k,Resistor,0805,,
+2,R9 R12,300k,Resistor,0805,,
+4,R10 R11 R15 R18,12k,Resistor,0805,,
+2,R14 R19,75k,Resistor,0805,,
+6,R16 R17 R20 R21 R22 R50,1k,Resistor,0805,,
+2,R23 R24,10k,Resistor,0805,,
+6,C1 C4 C20 C22 C23 C25,4.7n,Capacitor (ceramic),0805,,
+21,C2 C3 C5 C6 C7 C10 C11 C16 C17 C18 C19 C21 C24 C26 C27 C28 C29 C31 C32 C33 C34,100n,Capacitor (ceramic),0805,,
+2,C12 C13,220p,Capacitor (ceramic),0805,,
+2,C14 C15,100p,Capacitor (ceramic),0805,,
+6,ASSIGN_CV DECAY_CV EFFECT_CV F1_CV F2_CV TUNE_CV,PJ301M,"3.5 mm mono jack, CV inputs (Thonkiconn PJ301M-12 style)",THT,,
+1,U18,OUTL,"3.5 mm mono jack, audio",THT,,
+1,U19,OUTR,"3.5 mm mono jack, audio",THT,,
+1,U30,INR,"3.5 mm mono jack, audio",THT,,
+1,U54,INL,"3.5 mm mono jack, audio",THT,,
+2,M_IN M_OUT,PJ366ST,3.5 mm stereo TRS jack (MIDI),THT,,
+2,U1 U2,TL072CM/TR,"Dual JFET op-amp, ±12 V",SOIC-8,TL072CM/TR,C5310783
+3,0 1 2,MCP6002T-E/SN,"Dual op-amp, rail-to-rail, 3.3 V",SOIC-8,MCP6002T-E/SN,C125816
+1,FPC1,1.0-B-30PBG,"FPC connector, 30 pins, 1.0 mm pitch",SMD,1.0-B-30PBG,C2914061
+1,S1,D6C90_F1_LFS,"C&K D6 series tactile switch (blue GATE / FUNC button)",THT,D6C90 F1 LFS,
+4,LD1 LD2 LD3 LD4,LEDSQR2X5,"LED, 2×5 mm rectangular",THT,,
+8,ATT DECAY EFFECT F1 F2 LEVELS OCT TUNE,T18 alpha 9mm,"Potentiometer, Alpha 9 mm vertical, T18 knurled shaft",THT,,
+1,U3,2.54-3P ZZDK,"Power connector, 3 pins, 2.54 mm",THT,2.54-3P ZZDK,C18185650
+1,SW1,Rotary Encoder,"Rotary encoder with push switch (EC11, 20 detents)",THT,,
+1,D1,LM4040DBZ-2.0,Shunt voltage reference 2.0 V,SOT-23,LM4040DBZ-2.0,

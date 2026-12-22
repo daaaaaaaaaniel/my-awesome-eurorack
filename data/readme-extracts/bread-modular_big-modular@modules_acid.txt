@@ -1,0 +1,106 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/acid
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/acid/README.md ===
+4:filter, LP / HP / BP outs) on one Eurorack module, at Bread Modular's 3.3 V signal level. Each
+17:| **LP**, **HP**, **BP**, **ENV OUT** (bottom row) | Gain jumper JP2 / JP3 / JP4 on the back: open x3.0 (shipped), `M` x3.9, `H` x11.1; ~10 Vpp ceiling (TL072 clip), 500R. ENV OUT: envelope 0..3.3 V -> 0..5 V (protected) |
+19:**Status: S3 schematic (gain jumpers; every net wired, ERC 0) + P4/R3 10HP re-layout (2026-11-06),
+27:python3 -B tools/build_schematic.py     # schematic (placement by hand, wires by its router)
+29:kicad-cli pcb drc --format json --units mm --severity-all --schematic-parity \
+--- brand/creator signals ---
+--- README head ---
+# ACID: MIDI oscillator + envelope + vactrol SVF (10HP)
+
+Bread Modular **MCO** + **ENV** (one ATtiny1616) and **SVF** (two-vactrol state-variable
+filter, LP / HP / BP outs) on one Eurorack module, at Bread Modular's 3.3 V signal level. Each
+output is one TL072 stage with a gain solder jumper on the back: x3 (shipped, the LOW level),
+x3.9, or x11.1 (the user's BM DRIVE at 75 %).
+
+| Panel (top to bottom) | Circuit |
+|---|---|
+| **MIDI** in, **AUDIO** in, **CV** in (top row) | MIDI: 8bit / LOW NPN front end, JP1 protected/direct jumper. Bypasses: AUDIO 10 Vpp -> 0..3.3 V (clips), unpatched = MCO; CV 0..5 V -> 0..3.3 V, unpatched = envelope |
+| **DETUNE**, **MIX** | BM MCO knobs |
+| **ATTACK**, **RELEASE** | BM ENV time knobs (attack = hold in HR mode), 4 mm lower than DETUNE / MIX |
+| **HR / AR / ASR** LEDs, **MODE** button | Envelope model select (BM ENV algorithms) |
+| **REC** button + LED (LED right of the button) | Records the envelope knob positions |
+| **FREQ** | BM SVF cutoff/CV amount |
+| **RES**, **CURVE** | BM SVF resonance (500k), freq curve (on the DETUNE/ATTACK and MIX/RELEASE columns) |
+| **LP**, **HP**, **BP**, **ENV OUT** (bottom row) | Gain jumper JP2 / JP3 / JP4 on the back: open x3.0 (shipped), `M` x3.9, `H` x11.1; ~10 Vpp ceiling (TL072 clip), 500R. ENV OUT: envelope 0..3.3 V -> 0..5 V (protected) |
+
+**Status: S3 schematic (gain jumpers; every net wired, ERC 0) + P4/R3 10HP re-layout (2026-11-06),
+manual divide-and-conquer routing, 4-layer (every net routed; DRC 0 + 22 user-approved
+vactrol-under-pot exclusions, 0 unconnected, parity 0); 10HP panel. JLCPCB export in
+[`jlcpcb/`](jlcpcb/README.md): S3/R3 10HP set (2026-11-06), not supplier-accepted.
+Not built.**
+
+```sh
+
+=== LICENSE: modules/acid/hardware/ACID.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/acid/jlcpcb/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,"C3, C8, C15, C16, C17",C_0805_2012Metric,C28323,5,Samsung,CL21B105KBFNNNE
+100u,C5,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+100n,"C6, C7, C9, C12, C13, C14, C18, C19, C20, C21",C_0603_1608Metric,C14663,10,YAGEO,CC0603KRX7R9BB104
+10n,"C10, C11",C_0603_1608Metric,C57112,2,FH (Guangdong Fenghua),0603B103K500NT
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D3,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,D8,SOT-323_SC-70,C78260,1,onsemi,BAT54SWT1G
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R17, R18, R22, R40, R41, R45, R46, R50, R51, R56",R_0603_1608Metric,C25803,11,UNI-ROYAL,0603WAF1003T5E
+10k,"R2, R26, R27, R28, R58, R60, R62",R_0603_1608Metric,C25804,7,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R25",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+4.7k,"R4, R42, R47, R52",R_0603_1608Metric,C23162,4,UNI-ROYAL,0603WAF4701T5E
+1M,"R5, R6, R20, R23, R35, R36",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+200k,"R7, R8",R_0603_1608Metric,C25811,2,UNI-ROYAL,0603WAF2003T5E
+1k,"R9, R10, R11, R12, R29, R30, R31, R34, R38, R39",R_0603_1608Metric,C21190,10,UNI-ROYAL,0603WAF1001T5E
+330,"R13, R14, R15, R16",R_0603_1608Metric,C23138,4,UNI-ROYAL,0603WAF3300T5E
+33k,R19,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+47k,R21,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+51k,"R24, R32, R33, R55",R_0603_1608Metric,C23196,4,UNI-ROYAL,0603WAF5102T5E
+5.1k,"R37, R59, R61, R63",R_0603_1608Metric,C23186,4,UNI-ROYAL,0603WAF5101T5E
+1k,"R43, R44, R48, R49, R53, R54, R57",R_1206_3216Metric,C2074262,7,ROHM,ESR18EZPF1001
+HT7533-1,U1,SOT-89-3,C14289,1,Holtek,HT7533-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+MCP6002,"U3, U5, U6, U9",SOIC-8_3.9x4.9mm_P1.27mm,C7377,4,Microchip,MCP6002T-I/SN
+TS5A23157,U4,TSSOP-10_3x3mm_P0.5mm,C11133,1,Texas Instruments,TS5A23157DGSR
+TL072,"U10, U11",SOIC-8_3.9x4.9mm_P1.27mm,C6961,2,STMicroelectronics,TL072CDT
+
+=== BOM: modules/acid/jlcpcb/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C4",C_0805_2012Metric,C15850,3,Samsung,CL21A106KAYNNNE
+1u,"C3, C8, C15, C16, C17",C_0805_2012Metric,C28323,5,Samsung,CL21B105KBFNNNE
+100u,C5,C_1206_3216Metric,C15008,1,Samsung,CL31A107MQHNNNE
+100n,"C6, C7, C9, C12, C13, C14, C18, C19, C20, C21",C_0603_1608Metric,C14663,10,YAGEO,CC0603KRX7R9BB104
+10n,"C10, C11",C_0603_1608Metric,C57112,2,FH (Guangdong Fenghua),0603B103K500NT
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+1N4148W,D3,D_SOD-123,C81598,1,ST(Semtech),1N4148W
+BAT54SW,D8,SOT-323_SC-70,C78260,1,onsemi,BAT54SWT1G
+MMBT3904,Q1,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904(RANGE:100-300)
+100k,"R1, R17, R18, R22, R40, R41, R45, R46, R50, R51, R56",R_0603_1608Metric,C25803,11,UNI-ROYAL,0603WAF1003T5E
+10k,"R2, R26, R27, R28, R58, R60, R62",R_0603_1608Metric,C25804,7,UNI-ROYAL,0603WAF1002T5E
+22k,"R3, R25",R_0603_1608Metric,C31850,2,UNI-ROYAL,0603WAF2202T5E
+4.7k,"R4, R42, R47, R52",R_0603_1608Metric,C23162,4,UNI-ROYAL,0603WAF4701T5E
+1M,"R5, R6, R20, R23, R35, R36",R_0603_1608Metric,C22935,6,UNI-ROYAL,0603WAF1004T5E
+200k,"R7, R8",R_0603_1608Metric,C25811,2,UNI-ROYAL,0603WAF2003T5E
+1k,"R9, R10, R11, R12, R29, R30, R31, R34, R38, R39",R_0603_1608Metric,C21190,10,UNI-ROYAL,0603WAF1001T5E
+330,"R13, R14, R15, R16",R_0603_1608Metric,C23138,4,UNI-ROYAL,0603WAF3300T5E
+33k,R19,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+47k,R21,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+51k,"R24, R32, R33, R55",R_0603_1608Metric,C23196,4,UNI-ROYAL,0603WAF5102T5E
+5.1k,"R37, R59, R61, R63",R_0603_1608Metric,C23186,4,UNI-ROYAL,0603WAF5101T5E
+1k,"R43, R44, R48, R49, R53, R54, R57",R_1206_3216Metric,C2074262,7,ROHM,ESR18EZPF1001
+HT7533-1,U1,SOT-89-3,C14289,1,Holtek,HT7533-1
+ATtiny1616-MNR,U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,C507118,1,Microchip,ATTINY1616-MNR
+MCP6002,"U3, U5, U6, U9",SOIC-8_3.9x4.9mm_P1.27mm,C7377,4,Microchip,MCP6002T-I/SN
+TS5A23157,U4,TSSOP-10_3x3mm_P0.5mm,C11133,1,Texas Instruments,TS5A23157DGSR
+TL072,"U10, U11",SOIC-8_3.9x4.9mm_P1.27mm,C6961,2,STMicroelectronics,TL072CDT
+
+=== BOM: modules/acid/jlcpcb/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN

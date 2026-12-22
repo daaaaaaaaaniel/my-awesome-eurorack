@@ -1,0 +1,43 @@
+### repo: kallikak/EuroDrum   branch: main   module: .
+### sha: cdd02ae (files fetched at this commit)
+
+=== README: README.md ===
+2:Firmware source and schematics for the "Hit It!" Eurorack module.
+--- brand/creator signals ---
+29:  - Continuing to hold ADJUST will restore a default set of connections.
+30:- Levels mode for setting the level of each instrument. A long press of ADJUST will restore the default levels.
+--- README head ---
+# EuroDrum
+Firmware source and schematics for the "Hit It!" Eurorack module.
+
+<table>
+  <tr>
+    <td><img src="Pics/IMG_0159.jpeg" alt="The module" width="150px" height="280px"></td>
+    <td><img src="Pics/IMG_0160.jpeg" alt="The module" width="150px" height="280px"></td>
+    <td><img src="Pics/IMG_0163.jpeg" alt="The module" width="150px" height="280px"></td>
+  </tr>  
+</table>
+
+This YouTube video gives a [brief overview](https://youtu.be/IKqNawbhtcc), and this one shows the [pitch CV mode](https://youtu.be/h47teE46W28).
+
+The two encoders on the left let you move a cursor around the LED matrix, and the SET button toggles a connection between a beat (along the top) and a drum sample (down the side).
+
+In "Bar" mode, the bar length is up to 8 beats, and the lit LEDs connect a beat to the instruments to be played on that beat.
+In "Poly" mode, the lit LEDs mean play the corresponding instrument once every *n* beats.
+
+Tone controls a LP filter, increasing cutoff until 12 o'clock, then decreasing while adding resonance. Decay is a simple decay envelope, and drive adds waveshaper distortion. Each control has an associated CV input below.
+
+For timing, there is external gate in, as well as an internally generated clock (that is normalled to the gate in), and of course the audio out.
+
+Hitting adjust switches between control modes:
+
+- Normal mode as shown in the images where the encoders and SET button make and break connections.
+
+=== LICENSE: LICENSE ===
+MIT License
+
+Copyright (c) 2021 kallikak
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: NONE IN MODULE ===

@@ -1,0 +1,111 @@
+### repo: bread-modular/big-modular   branch: main   module: modules/multi-mix
+### sha: 6622f59 (files fetched at this commit)
+
+=== README: modules/multi-mix/README.md ===
+12:**Status: carrier S5 / MCU S4 schematics (ERC 0, netlists asserted) + manual routing of both boards at 20HP (carrier R4, MCU board R3: DRC 0 / unconnected 0 / parity 0; single-sided MCU board on two 1x12 strips, three standoffs, panel P7). Datasheet review done (`docs/research.md` 6a); fab-review fixes applied (section 10); TS MIDI IN jack J11 above USB 1 -> PA10 USART1_RX, CLK IN J7 an unshrouded 2x5 header moved up (section 11, 2026-11-11). R4 / P5 (section 12, 2026-11-19): carrier B.Cu GND pour for the codec heat and the USB-C slot 1.5 mm longer downwards, both from the first modules/usb-audio-max board. JLCPCB export in `jlcpcb/` (carrier bottom Economic 203 parts / 46 rows, MCU board top Economic 25 / 13, panel), not supplier-accepted. C211-C216 = C107043 (C33353 was pre-order only, section 12b). J101 / MS3 courtyards user-accepted for the prototype. Open: 10 Extended R/C placements (user decision). First board on the bench (pots and jacks soldered, audio patched). Firmware 0.3.0 in `firmware/` (2026-12-01): USB audio 6 in / 4 out + USB-MIDI + console, the mixer (SEND A, SEND B, OUT), the 15 knobs as MIDI CCs (SysEx dump request, no backlog while unread); flashed and bench-tested; `firmware/monitor/` is a PC web page with the 6 input meters, the knobs, MIDI IN and a PC copy of the mix on USB 1 / USB 2; MIDI IN not tried with a source, no patch detect or clock-slave start yet (`firmware/README.md`).**
+16:| `hardware/multi-mix.kicad_sch` | Carrier: power, codec, inputs, outputs, knobs + mux, clock link, MIDI IN, MCU strips (PDF: `docs/multi-mix-schematic.pdf`) |
+17:| `hardware/multi-mix-mcu.kicad_sch` | MCU board: CH32V307RCT6, USB-C, strips J112/J113 (PDF: `docs/multi-mix-mcu-schematic.pdf`) |
+18:| `hardware/multi-mix.kicad_pcb`, `hardware/multi-mix-mcu.kicad_pcb` | Carrier R4 / MCU board R3, 4 layers, placed and routed by hand (carrier: all SMD on B; MCU board: every part on F) |
+23:| `tools/` | Schematic generator + circuit tables, footprint import, project files, shared-tool profiles, `check_usb.py` (MCU USB routing check) |
+29:python3 -B tools/build_schematic.py
+--- brand/creator signals ---
+--- README head ---
+# multi-mix — digital 4-channel mixer with USB audio and MIDI (20HP)
+
+modules/4mix's panel (4 channels with IN, SEND A, SEND B, VOL; RETURN A/B with levels; SEND A/B outs; OUT
+jack over the MAIN knob, plus two host-assigned USB 1 / USB 2 outputs), widened to 20HP for the MCU board and its USB-C, rebuilt as a digital mixer: a PCM3168A codec and a CH32V307 MCU (both from modules/usb-audio-max)
+do the mixing. Every knob is a DC divider read through a 74HC4067 mux and sent as MIDI CC (VOL as CC7; MAIN has none, turning it sends all the others). A TS MIDI IN jack
+above the USB outs takes the rack's internal MIDI (controller modules) and passes it to the DAW as USB-MIDI. Over
+USB the computer gets the 4 inputs and 2 returns (24-bit / 48 kHz) and can feed the returns. Units daisy-chain
+through 2x5 CLK OUT -> CLK IN ribbons that share the codec clocks only, so stems recorded from several units
+over their own USB ports stay sample-locked; each unit keeps its own MAIN OUT and sends (up to 4 units until
+bench-tested).
+
+**Status: carrier S5 / MCU S4 schematics (ERC 0, netlists asserted) + manual routing of both boards at 20HP (carrier R4, MCU board R3: DRC 0 / unconnected 0 / parity 0; single-sided MCU board on two 1x12 strips, three standoffs, panel P7). Datasheet review done (`docs/research.md` 6a); fab-review fixes applied (section 10); TS MIDI IN jack J11 above USB 1 -> PA10 USART1_RX, CLK IN J7 an unshrouded 2x5 header moved up (section 11, 2026-11-11). R4 / P5 (section 12, 2026-11-19): carrier B.Cu GND pour for the codec heat and the USB-C slot 1.5 mm longer downwards, both from the first modules/usb-audio-max board. JLCPCB export in `jlcpcb/` (carrier bottom Economic 203 parts / 46 rows, MCU board top Economic 25 / 13, panel), not supplier-accepted. C211-C216 = C107043 (C33353 was pre-order only, section 12b). J101 / MS3 courtyards user-accepted for the prototype. Open: 10 Extended R/C placements (user decision). First board on the bench (pots and jacks soldered, audio patched). Firmware 0.3.0 in `firmware/` (2026-12-01): USB audio 6 in / 4 out + USB-MIDI + console, the mixer (SEND A, SEND B, OUT), the 15 knobs as MIDI CCs (SysEx dump request, no backlog while unread); flashed and bench-tested; `firmware/monitor/` is a PC web page with the 6 input meters, the knobs, MIDI IN and a PC copy of the mix on USB 1 / USB 2; MIDI IN not tried with a source, no patch detect or clock-slave start yet (`firmware/README.md`).**
+
+| Path | Contents |
+|---|---|
+| `hardware/multi-mix.kicad_sch` | Carrier: power, codec, inputs, outputs, knobs + mux, clock link, MIDI IN, MCU strips (PDF: `docs/multi-mix-schematic.pdf`) |
+| `hardware/multi-mix-mcu.kicad_sch` | MCU board: CH32V307RCT6, USB-C, strips J112/J113 (PDF: `docs/multi-mix-mcu-schematic.pdf`) |
+| `hardware/multi-mix.kicad_pcb`, `hardware/multi-mix-mcu.kicad_pcb` | Carrier R4 / MCU board R3, 4 layers, placed and routed by hand (carrier: all SMD on B; MCU board: every part on F) |
+| `panels/front-pcb/multi-mix-panel.kicad_pcb` | 20HP passive PCB panel P7 (NPTH holes, 11.0 x 5.2 mm USB-C slot, exposed F.Cu + F.Mask signal-flow buses & white Michroma F.SilkS artwork) |
+| `jlcpcb/` | JLCPCB export: `main/` carrier + panel, `mcu/` MCU board (`jlcpcb/README.md`: upload map, hand-soldered parts, audit, order gates) |
+| `docs/geometry.json` | Placement contract (panel frame) |
+| `docs/research.md` | Brief, architecture, decisions, clock-link pinout, MCU pins and strip maps, sourcing, datasheet review, placement, S2/S3 changes and R1 routing, fab-review fixes (S4/R2), MIDI IN (S5/R3), usb-audio-max carry-over (R4/P5), open items |
+| `tools/` | Schematic generator + circuit tables, footprint import, project files, shared-tool profiles, `check_usb.py` (MCU USB routing check) |
+
+Rebuild (from `modules/multi-mix`):
+
+=== LICENSE: modules/multi-mix/hardware/MULTIMIX.3dshapes/LICENSE-AudioJacks-MIT.txt ===
+MIT License
+
+Copyright (c) 2021 Barwise
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+
+=== BOM: modules/multi-mix/jlcpcb/main/assembly/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C3, C11, C12, C13, C15, C18, C24, C25, C28, C40, C43, C48, C50, C221, C222, C223, C224, C225, C226",C_0805_2012Metric,C15850,21,Samsung,CL21A106KAYNNNE
+100n,"C4, C5, C8, C14, C29, C30, C31, C32, C33, C34, C35, C36, C38, C41, C44, C45, C46, C47, C49, C701, C702, C703, C704, C705, C706, C707, C708, C709, C710, C711, C712, C713, C714, C715",C_0603_1608Metric,C14663,34,YAGEO,CC0603KRX7R9BB104
+10u,"C6, C7",C_1206_3216Metric,C13585,2,Samsung,CL31A106KBHNNNE
+22u,"C9, C10",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+1u,"C16, C17, C19, C20, C22, C23, C26",C_0603_1608Metric,C15849,7,Samsung,CL10A105KB8NNNC
+1u,"C21, C27",C_0402_1005Metric,C52923,2,Samsung,CL05A105KA5NQNC
+22n,C37,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+47p,"C201, C202, C203, C204, C205, C206, C301, C302, C303, C304, C305, C311, C312, C313, C314, C315",C_0603_1608Metric,C1671,16,Samsung,CL10C470JB8NNNC
+2.2n,"C211, C212, C213, C214, C215, C216",C_0603_1608Metric,C107043,6,YAGEO,CC0603JRNPO9BN222
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+BAT54S,"D3, D4",SOT-23,C47546,2,Nexperia,"BAT54S,215"
+GZ2012D121TF,"FB1, FB2",C_0805_2012Metric,C5671,2,Sunlord,GZ2012D121TF
+4.7u,L1,L_Sunlord_MWSA0402S,C408337,1,Sunlord,MWSA0402S-4R7MT
+BCP56-16,Q1,SOT-223,C92221,1,Nexperia,"BCP56-16,115"
+MMBT3904,Q2,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904
+33,"R1, R2",R_2512_6332Metric,C53728,2,UNI-ROYAL,25121WF330JT4E
+2.2,"R3, R8",R_1206_3216Metric,C144499,2,YAGEO,AC1206FR-072R2L
+100k,"R4, R63, R76, R77, R78, R84, R85, R201, R202, R203, R204, R205, R206",R_0603_1608Metric,C25803,13,UNI-ROYAL,0603WAF1003T5E
+33k,R5,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+10k,"R6, R7, R15, R17, R20, R83, R86",R_0603_1608Metric,C25804,7,UNI-ROYAL,0603WAF1002T5E
+150,"R9, R70, R71, R72",R_0603_1608Metric,C22808,4,UNI-ROYAL,0603WAF1500T5E
+33,"R10, R11, R12, R13, R60",R_0603_1608Metric,C23140,5,UNI-ROYAL,0603WAF330JT5E
+47k,R16,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+10,R21,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+100,"R50, R74, R75",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+1k,"R61, R64",R_0603_1608Metric,C21190,2,UNI-ROYAL,0603WAF1001T5E
+47,"R62, R65",R_0603_1608Metric,C23182,2,UNI-ROYAL,0603WAF470JT5E
+4.7k,R82,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+20k,"R211, R212, R213, R214, R215, R216",R_0603_1608Metric,C4184,6,UNI-ROYAL,0603WAF2002T5E
+
+=== BOM: modules/multi-mix/jlcpcb/main/carrier/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
+10u,"C1, C2, C3, C11, C12, C13, C15, C18, C24, C25, C28, C40, C43, C48, C50, C221, C222, C223, C224, C225, C226",C_0805_2012Metric,C15850,21,Samsung,CL21A106KAYNNNE
+100n,"C4, C5, C8, C14, C29, C30, C31, C32, C33, C34, C35, C36, C38, C41, C44, C45, C46, C47, C49, C701, C702, C703, C704, C705, C706, C707, C708, C709, C710, C711, C712, C713, C714, C715",C_0603_1608Metric,C14663,34,YAGEO,CC0603KRX7R9BB104
+10u,"C6, C7",C_1206_3216Metric,C13585,2,Samsung,CL31A106KBHNNNE
+22u,"C9, C10",C_0805_2012Metric,C45783,2,Samsung,CL21A226MAQNNNE
+1u,"C16, C17, C19, C20, C22, C23, C26",C_0603_1608Metric,C15849,7,Samsung,CL10A105KB8NNNC
+1u,"C21, C27",C_0402_1005Metric,C52923,2,Samsung,CL05A105KA5NQNC
+22n,C37,C_0603_1608Metric,C21122,1,Samsung,CL10B223KB8NNNC
+47p,"C201, C202, C203, C204, C205, C206, C301, C302, C303, C304, C305, C311, C312, C313, C314, C315",C_0603_1608Metric,C1671,16,Samsung,CL10C470JB8NNNC
+2.2n,"C211, C212, C213, C214, C215, C216",C_0603_1608Metric,C107043,6,YAGEO,CC0603JRNPO9BN222
+B5819W,"D1, D2",D_SOD-123,C8598,2,CJ (Jiangsu Changjing),B5819W SL
+BAT54S,"D3, D4",SOT-23,C47546,2,Nexperia,"BAT54S,215"
+GZ2012D121TF,"FB1, FB2",C_0805_2012Metric,C5671,2,Sunlord,GZ2012D121TF
+4.7u,L1,L_Sunlord_MWSA0402S,C408337,1,Sunlord,MWSA0402S-4R7MT
+BCP56-16,Q1,SOT-223,C92221,1,Nexperia,"BCP56-16,115"
+MMBT3904,Q2,SOT-23,C20526,1,CJ (Jiangsu Changjing),MMBT3904
+33,"R1, R2",R_2512_6332Metric,C53728,2,UNI-ROYAL,25121WF330JT4E
+2.2,"R3, R8",R_1206_3216Metric,C144499,2,YAGEO,AC1206FR-072R2L
+100k,"R4, R63, R76, R77, R78, R84, R85, R201, R202, R203, R204, R205, R206",R_0603_1608Metric,C25803,13,UNI-ROYAL,0603WAF1003T5E
+33k,R5,R_0603_1608Metric,C4216,1,UNI-ROYAL,0603WAF3302T5E
+10k,"R6, R7, R15, R17, R20, R83, R86",R_0603_1608Metric,C25804,7,UNI-ROYAL,0603WAF1002T5E
+150,"R9, R70, R71, R72",R_0603_1608Metric,C22808,4,UNI-ROYAL,0603WAF1500T5E
+33,"R10, R11, R12, R13, R60",R_0603_1608Metric,C23140,5,UNI-ROYAL,0603WAF330JT5E
+47k,R16,R_0603_1608Metric,C25819,1,UNI-ROYAL,0603WAF4702T5E
+10,R21,R_0603_1608Metric,C22859,1,UNI-ROYAL,0603WAF100JT5E
+100,"R50, R74, R75",R_0603_1608Metric,C22775,3,UNI-ROYAL,0603WAF1000T5E
+1k,"R61, R64",R_0603_1608Metric,C21190,2,UNI-ROYAL,0603WAF1001T5E
+47,"R62, R65",R_0603_1608Metric,C23182,2,UNI-ROYAL,0603WAF470JT5E
+4.7k,R82,R_0603_1608Metric,C23162,1,UNI-ROYAL,0603WAF4701T5E
+20k,"R211, R212, R213, R214, R215, R216",R_0603_1608Metric,C4184,6,UNI-ROYAL,0603WAF2002T5E
+
+=== BOM: modules/multi-mix/jlcpcb/main/panel/bom.csv ===
+﻿Comment,Designator,Footprint,LCSC Part #,Quantity,Manufacturer,MPN
