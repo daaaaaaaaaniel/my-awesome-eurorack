@@ -314,6 +314,11 @@ if os.path.exists(_cpl):
     _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
     _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
     if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")
+# How many files the answers rest on are not in the private backup (d 2026-12-22). A reminder: it never stops anything, and says
+# nothing on a machine without the backup.
+sys.path.insert(0, os.path.join(REPO, "data")); import backup_files
+_b = backup_files.brief()
+if _b: print(_b)
 # Saved copies of the web pages (issue #10): evidence kept only on the computer that read them, never in git. A note, not an
 # error: a fresh clone never has them.
 sys.path.insert(0, os.path.join(REPO, "data")); import web_fetch
