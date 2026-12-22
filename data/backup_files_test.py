@@ -54,14 +54,5 @@ ok.append(("--verify reports a file without an entry", quiet(B.verify) is False)
 open(R.BACK + "/sources/o/r/bad.brd", "wb").write(b"right"); got.clear(); ok.append(("a run that was cut short is taken up: right file in place, only the entry is added", quiet(B.add, s("bad.brd"), ["all"], 1) is True and not got and len(M()) == n + 1))
 open(R.BACK + "/sources/o/r/a.kicad_pcb", "wb").write(b"b0ard"); ok.append(("--verify reports a damaged file", quiet(B.verify) is False))
 ok.append(("no temporary files left", not [f for d, _, fs in os.walk(R.BACK) for f in fs if ".adding" in f or f.endswith(".tmp")]))
-# ---------- the pipeline check ----------
-B.HERE = T + "/data"; B.DONE = B.HERE + "/backup-done.tsv"; sys.argv = ["x"]
-def state(recheck, backup): put(B.HERE + "/recheck-done.tsv", f"date\tstarred_repos\n2026-01-01\t{recheck}\n".encode()); put(B.DONE, f"date\tstarred_repos\n2026-01-01\t{backup}\n".encode())
-state(411, 400); ok.append(("a new top-up stops while the last one is not in the backup", quiet(B.gate) == "stopped"))
-sys.argv = ["x", "--skip-backup"]; ok.append(("... unless it is let through", quiet(B.gate) is None)); sys.argv = ["x"]
-R.BACK, keep = None, R.BACK; ok.append(("... and only reminds on a machine without the backup", quiet(B.gate) is None)); R.BACK = keep
-state(411, 411); ok.append(("backup complete: goes on", quiet(B.gate) is None))
-put(B.HERE + "/inventory.tsv", b"page\trepo\n1\ta/a\n1\ta/b\nuser-added\ta/c\n"); quiet(B.stamp, {"miss": {1: 1}}); ok.append(("no note while files are missing", "411" in open(B.DONE).read()))
-quiet(B.stamp, {"miss": {}}); ok.append(("noted when nothing is missing", open(B.DONE).read().endswith("\t2\n")))
 for name, r in ok: print("ok  " if r else "FAIL", name)
 bad = sum(not r for _, r in ok); print(f"{len(ok) - bad} of {len(ok)} ok"); sys.exit(1 if bad else 0)

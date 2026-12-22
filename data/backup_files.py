@@ -410,25 +410,9 @@ def verify():
     stray = [p for top in ("sources", "external") for d, _, f in os.walk(os.path.join(B, top)) for n in f for p in [os.path.relpath(os.path.join(d, n), B)] if n != ".DS_Store" and norm(p) not in names]
     print(f"backup: {len(M)} entries, {len(bad)} that do not match their file, {len(stray)} files without an entry", *bad[:5], *stray[:5], sep="\n  "); return not bad and not stray
 
-DONE = os.path.join(HERE, "backup-done.tsv")   # date and number of starred repos in the inventory when the backup last held everything the rule takes
-def stamp(s):
-    if s["miss"]: return
-    stars = sum(l["page"].isdigit() for l in tsv("inventory.tsv"))
-    with open(DONE, "w", encoding="utf-8") as f: f.write(f"date\tstarred_repos\n{time.strftime('%Y-%m-%d')}\t{stars}\n")
-    print("nothing is missing: noted in data/backup-done.tsv")
-def behind():
-    """a sentence when the last top-up is not in the backup yet, else None. recheck-done.tsv holds the number of starred repos at the last top-up"""
-    r, b = (int(open(f, encoding="utf-8").read().splitlines()[1].split("\t")[1]) if os.path.exists(f) else 0 for f in (os.path.join(HERE, "recheck-done.tsv"), DONE))
-    return f"the backup does not hold everything of the last star-list top-up yet ({b} of {r} starred repos)" if b < r else None
-def gate(flag="--skip-backup"):
-    """d 2026-12-22: built into the pipeline. Called where a NEW top-up starts (recheck.py before it notes the new repos, generate.py): the one
-    before must be in the backup first. The top-up in progress is never blocked. Only a machine that has the backup can do anything about it"""
-    w = behind()
-    if not w: return
-    if RF.BACK and flag not in sys.argv: sys.exit(f"stopped before a new top-up: {w}.\n  Show d the list: python3 data/backup_files.py\n  (to go on without it, for this run only: {flag})")
-    print(f"REMINDER: {w}; still to do: python3 data/backup_files.py")
 def brief():
-    """for generate.py, no network, a second or two: how many of the files the answers rest on are missing, by the saved lists in data/trees/"""
+    """for generate.py: a reminder, it never stops anything (d 2026-12-22: there can be good reasons not to wait for the backup, such as a
+    full disk). No network, a few seconds: how many of the files the answers rest on are missing, by the saved lists in data/trees/"""
     if not RF.BACK: return None
     rows = modules(); more, companions = companion_repos(rows); have, _ = backup()
     trees = {r: dict.fromkeys(map(scope._s, scope._tree(r) or ())) or None for r in {x["repo"] for x in rows} | set(more)}
@@ -441,12 +425,12 @@ def main(a):
     if a[:1] == ["--check"]: return 0 if check(s) else 1
     if a[:1] == ["--add"]:
         if len(a) < 3 or not a[-1].isdigit() or set(a[1:-1]) - set(ORDER) - {"all"}: sys.exit("--add GROUP ... NUMBER, groups: all " + " ".join(ORDER))
-        ok = add(s, a[1:-1], int(a[-1]), survey); s = survey(); stamp(s); return 0 if check(s) and ok else 1
+        ok = add(s, a[1:-1], int(a[-1]), survey); return 0 if check(survey()) and ok else 1
     if a[:1] == ["--left-out"]: write(a[1], {k: v for k, v in s["leave"].items() if k[1] not in s["have"][k[0]]})
     if a[:1] == ["--list"]: write(a[1], s["miss"])
     show("MISSING from the backup, by the rule:", s["miss"], ORDER)
     show("LEFT OUT by the rule (and not in the backup):", {k: v for k, v in s["leave"].items() if k[1] not in s["have"][k[0]]})
-    check(s); stamp(s); print(f"free disk space: {shutil.disk_usage(RF.BACK).free / 1e9:.0f} GB")
+    check(s); print(f"free disk space: {shutil.disk_usage(RF.BACK).free / 1e9:.0f} GB")
     if s["gone"]: print("gone from GitHub, only what the backup already holds:", ", ".join(s["gone"]))
     if s["web"]: print(f"photos and schematics on other websites, not in the backup: {len(s['web'])}", *list(s["web"])[:5])
     if s["lost"]: print(f"names in the table that match no file of the repo: {len(s['lost'])}", *s["lost"][:5], sep="\n  ")

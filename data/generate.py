@@ -20,9 +20,7 @@ def recheck_due():
     last = open(done, encoding="utf-8").read().splitlines()[1].split("\t") if os.path.exists(done) else ["never", "0"]
     return (stars - int(last[1]), last[0]) if stars > int(last[1]) else None
 _due = recheck_due()
-sys.path.insert(0, os.path.join(REPO, "data")); import backup_files
 if _due:
-    backup_files.gate()   # a new top-up starts only when the one before is in the private backup (d 2026-12-22)
     _msg = f"{_due[0]} starred repo(s) added since the last recheck ({_due[1]})"
     if "--skip-recheck" not in sys.argv:
         raise SystemExit(f"generate.py: {_msg}. Run the recheck first: python3 data/recheck.py\n"
@@ -316,6 +314,8 @@ if os.path.exists(_cpl):
     _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
     _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
     if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")
-# Which files of the makers' repos the private backup lacks (d 2026-12-22). Says nothing on a machine without the backup.
+# How many files the answers rest on are not in the private backup (d 2026-12-22). A reminder: it never stops anything, and says
+# nothing on a machine without the backup.
+sys.path.insert(0, os.path.join(REPO, "data")); import backup_files
 _b = backup_files.brief()
 if _b: print(_b)

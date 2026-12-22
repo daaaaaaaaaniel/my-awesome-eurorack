@@ -14,8 +14,7 @@ For a folder ('.' = whole repo) only changes inside that folder count. Reads fil
 opened or run. Files kept off GitHub (Dropbox, maker sites) are not seen and need a look by hand.
 A run that ends in 'nothing changed' is noted in data/recheck-done.tsv. After new starred repos enter the inventory,
 data/generate.py refuses to write until that has happened again (--skip-recheck lets one run through). So a change it lists
-blocks until it is recorded with --looked and recheck.py is run once more. With new repos it also stops while the top-up before
-is not in the private backup yet (data/backup_files.py; --skip-backup lets one run through).
+blocks until it is recorded with --looked and recheck.py is run once more.
 Exit status: 0 nothing changed, 1 something to look at, 2 a check failed (network) - that repo's record is left alone."""
 import csv, os, re, subprocess, sys, tempfile
 from datetime import date
@@ -97,8 +96,6 @@ def main():
     save(store)
     if not found and not failed:                     # nothing left open: generate.py may go on (it refuses after new stars)
         stars = sum(r[0].isdigit() for r in read("inventory.tsv"))
-        if os.path.exists(DONE) and stars > int(read("recheck-done.tsv")[1][1]):   # a new top-up: the one before must be in the private backup
-            sys.path.insert(0, HERE); import backup_files; backup_files.gate()
         with open(DONE, "w", encoding="utf-8") as f: f.write(f"date\tstarred_repos\n{today}\t{stars}\n")
     print(f"{len(m)} waiting, {found} to look at" + (f", {failed} could not be checked" if failed else "") if found or failed else f"nothing changed ({len(m)} waiting)")
     return 2 if failed else 1 if found else 0
