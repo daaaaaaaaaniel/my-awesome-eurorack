@@ -534,6 +534,14 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   correction with its evidence, what the script says, and why the script wasn't changed, and list it in `STATE.md` so it can be
   reviewed later.
 
+- **How much to check after a change to the scripts** (d, 2026-12-22: 'this is important and ought to be recorded'). In force until d changes it.
+  1. *Small fix*: the quick tests (`data/part_class_test.py`, `data/repofile_test.py`) and the fixed set of test modules.
+  2. *Change to how one kind of source file is read*: the same, and every module that uses that kind (`rerun_rows.py --basis=REGEX`).
+  3. *New detector rules, or a rebuilt detector*: every module.
+  Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
+  quick while building, thorough when it matters. The fixed set is still being made (2026-12-22): until it exists, choose modules from
+  `data/test-set-candidates.tsv` and add some ordinary ones. Say in the report which modules were run.
+
 **No straight double quotes inside fields of the small TSVs** (`needs-ruling.tsv`, `skips.tsv`,
 `triage.tsv`; d, 2026-09-26): GitHub's TSV viewer stops with "Illegal quoting" on a `"` inside an
 unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
