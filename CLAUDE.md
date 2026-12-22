@@ -317,6 +317,15 @@ drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai wi
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
 
+**Detector v28** (2026-12-20; found while combining v27 with star top-up 3; every classifier path re-run, 0 verdict changes among the old
+rows, SMD -> both on p1207, p1208, p1209, p1229, p1233): (1) `SMDIP-4` / `SMDIP-6` (gull-wing optocouplers) are SMD parts where only the
+name is known; the `DIP` test had matched inside the word. (2) A footprint's **library name is tested apart from its own name**, and only
+for words that name a panel-part library: a project library called `usb`, `midi` or `USBPOWER45` had made every resistor in it panel
+hardware. (3) A device with 3+ soldered pads is the device whatever its name says about its holes or outline. (4) Plug-in sound cards and
+XIAO boards are dev boards. Known gap: **a printed footprint ruler is counted as parts** (p1262 Euro Mate: one each of 0402 ... TQFP32 with no
+schematic symbol made a through-hole board read `both`; read by hand). `cpl_audit.py`, `components.sh` and `part_observations.py` read `.xlsx`
+files with openpyxl: run them in Docker (or with the .venv on PATH). Without it an `.xlsx` placement file reads as empty, with no error.
+
 **Detector v27** (user, 2026-10-24; tested on 26 modules across all six sources, STATE.md "Shared-classifier test"):
 **one part classifier for every footprint source**, `data/part_class.py`. Before v27 the KiCad, EasyEDA, Eagle and iBOM
 paths each kept their own panel-name list, IC test and not-a-part filter; the lists drifted apart (Eagle misread ~19
@@ -468,7 +477,8 @@ outputs, "video" in the product name. So are standalone non-eurorack devices
 
 **Rulings of 2026-09-26 (d):** *closed-hardware* modules (firmware/manual only) are OUT unless the
 maker provides a schematic — then they go in the non-open-source table on `claude/diy-commercial`,
-not here. Circuits on **+/-15 V** rails are OUT unless explicitly marked eurorack-compatible.
+not here. Circuits on **+/-15 V** rails are OUT unless explicitly marked eurorack-compatible. A README or page that
+says the circuit also works on +/-12 V counts as marked (d, 2026-12-20: p1260 3320VCF, p1265 YASH).
 **Prototypes / untested / unfinished designs are IN**, marked in the `prototype` column — but an
 empty KiCad template (no parts on the schematic, empty board) is not a design and gets no row.
 Guitar pedals and standalone instruments are OUT (vauxflores XT-09, Eyecillator, XimeTron).

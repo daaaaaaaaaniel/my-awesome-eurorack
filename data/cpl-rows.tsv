@@ -24,6 +24,7 @@ p50	spielhuus/elektrophon	Bass++ (modified)	no-smd	board		no-smd
 p51	spielhuus/elektrophon	CP3 (modified)	needs-cleanup	board		needs-cleanup		
 p53	spielhuus/elektrophon	Echo	no-smd	board		no-smd		
 p54	spielhuus/elektrophon	Resonant Equalizer (modified)	cpl-ready	board		cpl-ready		
+p55	spielhuus/elektrophon	Funktion	no-smd	board		no-smd		
 p56	spielhuus/elektrophon	Hall	cpl-ready	board		cpl-ready		
 p57	Thorinair/Avalon-Harmonics	AxB	cpl-ready	board		cpl-ready		
 p58	Thorinair/Avalon-Harmonics	CVMod4	cpl-ready	board		cpl-ready		
@@ -36,6 +37,7 @@ p64	Thorinair/Avalon-Harmonics	LOGx	no-smd	board		no-smd
 p65	Thorinair/Avalon-Harmonics	MiX	no-smd	board		no-smd		
 p66	Thorinair/Avalon-Harmonics	MiniDJ	cpl-ready	board		cpl-ready		
 p67	Thorinair/Avalon-Harmonics	Nucleus	no-smd	board		no-smd		
+p69	ltrooney/diy-synth	Passive Multiple	no-placements	board		no-placements		
 p70	ltrooney/diy-synth	Sequencer	cpl-ready	board		cpl-ready		
 p71	kevinkewang/tiny_rack	tiny_rack PSU v1	cpl-ready	shipped files			cpl-ready	
 p72	kevinkewang/tiny_rack	tiny_rack PSU v2	parts-identified	shipped files	LCSC		parts-identified	
@@ -59,6 +61,8 @@ p90	BruteClaw/Analog-Synth	NOR Gate (SMD)	cpl-ready	board		cpl-ready
 p91	BruteClaw/Analog-Synth	NOT Gate (SMD)	cpl-ready	board		cpl-ready		
 p92	BruteClaw/Analog-Synth	OR Gate (SMD)	cpl-ready	board		cpl-ready		
 p93	BruteClaw/Analog-Synth	XOR Gate (SMD)	cpl-ready	board		cpl-ready		
+p94	BruteClaw/Analog-Synth	Patch Bay	no-smd	board		no-smd		
+p95	BruteClaw/Analog-Synth	Power Distribution (SMD)	needs-cleanup	board		needs-cleanup		
 p96	BruteClaw/Analog-Synth	Power Supply (SMD)	needs-cleanup	board		needs-cleanup		
 p97	BruteClaw/Analog-Synth	AND Gate (THT)	no-smd	board		no-smd		
 p98	BruteClaw/Analog-Synth	NAND Gate (THT)	no-smd	board		no-smd		
@@ -121,9 +125,10 @@ p238	caseyjholmes/HMLFO	HMLFO	cpl-ready	shipped files			cpl-ready
 p240	caseyjholmes/MMPV3	MMPV3	cpl-ready	shipped files			cpl-ready	
 p243	chairaudio/ILSE	ILSE	no-smd	board		no-smd		
 p246	coredon17/Octofex	Octofex	cpl-ready	board		cpl-ready		
-p247	crowselectromusic/HEAR	HEAR	parts-identified	shipped files	LCSC	needs-cleanup	parts-identified	0
+p247	crowselectromusic/HEAR	HEAR	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
 p249	dchwebb/Ampelope	Ampelope	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p250	drahosj/VCO-1	VCO-1	cpl-ready	board		cpl-ready		
+p251	fablabnk/EuroTubeScreamer	EuroTubeScreamer	no-smd	board		no-smd		
 p252	fablabnk/HeadPho	HeadPho	no-smd	shipped files		no-smd	no-smd	0
 p255	ishkabbible/TAM_V3	TAM v3	cpl-ready	board		cpl-ready		
 p258	jeanpri/303	303 interface	cpl-ready	board		cpl-ready		
@@ -162,13 +167,16 @@ p340	Pl0p/Modular_Synth	Drum_H Hi Hats	no-smd	board		no-smd
 p341	Pl0p/Modular_Synth	Drum K MkII	no-smd	board		no-smd		
 p342	Pl0p/Modular_Synth	Drum_S Snare Drum	no-smd	board		no-smd		
 p344	Quinienl/Basic-Modules	Mixer	no-smd	board		no-smd		
+p345	Quinienl/Basic-Modules	Multiple	no-placements	board		no-placements		
 p346	Quinienl/Basic-Modules	Multiple Buffered	no-smd	board		no-smd		
+p347	Quinienl/Basic-Modules	Switch	no-smd	board		no-smd		
 p348	Quinienl/LittleBen	LittleBen	no-smd	board		no-smd		
 p351	StudioKAT/DualTimbre	Dual Timbre	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p352	StudioKAT/R2R-DAC	R2R DAC	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
 p353	StudioKAT/Toolbox	Toolbox	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p355	VoltageFoundryMod/IRONMix	IRONMix	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p358	benjiaomodular/MiniSNH	MiniSNH	cpl-ready	board		cpl-ready		
+p359	bmoren/Stereo-Output-2hp	Passive Stereo Output 2hp	no-placements	board		no-placements		
 p360	bmoren/two-tone	two tone	no-smd	board		no-smd		
 p363	ctag-fh-kiel/ctag-tbd	CTAG TBD	parts-identified	shipped files	LCSC	needs-cleanup	parts-identified	0
 p364	dchwebb/DisPhaze	Dis Phaze	needs-cleanup	board		needs-cleanup		
@@ -186,7 +194,7 @@ p376	jsenzel1/supra	SUPRA	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p381	microresearch/WORM	WORM (revival)	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p382	mohoyt/2600ish_vcf	2600ish VCF	no-smd	board		no-smd		
 p383	mohoyt/output_mixer	Output mixer	parts-identified	board	LCSC	parts-identified		
-p392	oamodular/uncertainty	Uncertainty (2hp SMT)	parts-identified	shipped files	MPN/SKU		parts-identified	
+p392	oamodular/uncertainty	Uncertainty (2hp SMT)	parts-identified	shipped files	MPN/SKU	needs-cleanup	parts-identified	0
 p393	oamodular/uncertainty	Uncertainty (4hp DIY)	no-smd	board		no-smd		
 p394	odeliy/noise-reap	3xVCA	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p395	seismicindustries/spink0	spink0	needs-cleanup	board		needs-cleanup		
@@ -211,6 +219,8 @@ p436	QuinnFreedman/modular	Offset / Atten	no-smd	board		no-smd
 p437	QuinnFreedman/modular	Quantizer	cpl-ready	board		cpl-ready		
 p438	QuinnFreedman/modular	RNG	cpl-ready	board		cpl-ready		
 p459	coriolisinstruments/EurorackModules	1U LPG	no-smd	board		no-smd		
+p460	coriolisinstruments/EurorackModules	1U Mult	no-placements	board		no-placements		
+p461	coriolisinstruments/EurorackModules	1U Mute	no-placements	board		no-placements		
 p462	coriolisinstruments/EurorackModules	PSU Companion	no-smd	board		no-smd		
 p463	coriolisinstruments/EurorackModules	SnackBus PSU	no-smd	board		no-smd		
 p473	drChungus/VCSequentialSwitch	Coupled Sequential Switch	parts-identified	shipped files	LCSC		parts-identified	
@@ -235,9 +245,9 @@ p530	rheslip/2HPico-Eurorack-Module-Hardware	2HPico DSP	parts-identified	shipped
 p531	rheslip/2HPico-Eurorack-Module-Hardware	2HPico	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p532	rheslip/2HPico-Eurorack-Module-Hardware	4HPico DSP	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p533	rheslip/2HPico-Eurorack-Module-Hardware	4HPico	cpl-ready	board		cpl-ready		
-p534	shmoergh/moduleur	Multiples x Attenuator	unclassified	shipped files			unclassified	
+p534	shmoergh/moduleur	Multiples x Attenuator	no-smd	shipped files		no-smd	no-smd	0
 p535	shmoergh/moduleur	PSU	no-smd	shipped files		no-smd	no-smd	0
-p536	shmoergh/moduleur	VCO	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
+p536	shmoergh/moduleur	VCO	cpl-ready	shipped files		cpl-ready	cpl-ready	18
 p537	shmoergh/moduleur	Sidechain Mixer	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
 p538	shmoergh/moduleur	VCF	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
 p539	shmoergh/moduleur	ADSR + VCA	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
@@ -314,6 +324,7 @@ p757	tpcarlson/synth-diy	Pentanoise	no-smd	board		no-smd
 p758	tpcarlson/synth-diy	Rowan	cpl-ready	board		cpl-ready		
 p759	tpcarlson/synth-diy	Sloth (Slew Limiter)	cpl-ready	board		cpl-ready		
 p760	tpcarlson/synth-diy	Sycamore	cpl-ready	board		cpl-ready		
+p761	tpcarlson/synth-diy	Through/Links	no-smd	board		no-smd		
 p762	tpcarlson/synth-diy	Twoshot	cpl-ready	board		cpl-ready		
 p763	tpcarlson/synth-diy	VCADSR	cpl-ready	board		cpl-ready		
 p764	tpcarlson/synth-diy	YARM+	no-smd	board		no-smd		
@@ -330,7 +341,7 @@ p847	niektb/sluisbrinkie-eurorack-published	Braun	cpl-ready	shipped files		cpl-r
 p848	niektb/sluisbrinkie-eurorack-published	DIVN	cpl-ready	board		cpl-ready		
 p849	niektb/sluisbrinkie-eurorack-published	Shannon	cpl-ready	shipped files		cpl-ready	cpl-ready	0
 p850	niektb/sluisbrinkie-eurorack-published	Toepler+	cpl-ready	shipped files		needs-cleanup	cpl-ready	0
-p851	hallmar/Eurorack-Modules	Fjöl	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p851	hallmar/Eurorack-Modules	Fjöl	cpl-ready	shipped files		needs-cleanup	cpl-ready	25
 p853	hallmar/Eurorack-Modules	Polyg v2	needs-cleanup	board		needs-cleanup		
 p858	supersynthesis/eurorack	PHRSR	cpl-ready	shipped files			cpl-ready	
 p859	supersynthesis/eurorack	ROOM	cpl-ready	shipped files			cpl-ready	
@@ -372,3 +383,119 @@ p1083	microresearch/allcolours	ERD/FUSE	cpl-ready	board		cpl-ready
 p1084	ThisIsNotRocketScience/Eurorack-Modules	Ardabil	cpl-ready	shipped files			cpl-ready	
 p1089	BruteClaw/Analog-Synth	Comb Filter	needs-cleanup	board		needs-cleanup		
 p1096	apfaudio/eurorack-pmod	eurorack-pmod (R3.5)	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	5
+p1108	craftbeat/Buchla-257-Voltage_Processor	Voltage Processor	cpl-ready	board		cpl-ready		
+p1111	mattybrad/drumkid2	Drumkid 2	cpl-ready	board		cpl-ready		
+p1121	wgd-modular/chambord	Chambord	cpl-ready	board		cpl-ready		
+p1122	wgd-modular/utf-8-samplified	utf-8-samplified	no-smd	board		no-smd		
+p1123	fablabnk/DaisyDelayHardware	Daisy Delay	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1124	keeos-io/ogham	Ogham	parts-identified	shipped files	LCSC		parts-identified	
+p1125	catrax/kilter	kilter	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
+p1126	Fihdi/LIN	LIN	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1129	finnglink/expressor	Expressor	cpl-ready	shipped files			cpl-ready	
+p1137	kstammits/crimps	Crimps	cpl-ready	board		cpl-ready		
+p1138	tpcarlson/synth-diy	YASH (modified)	no-smd	board		no-smd		
+p1140	m0xpd/FLIP	Flip	no-smd	board		no-smd		
+p1142	thismatters/EurorackGateDelay	GateDelay	cpl-ready	board		cpl-ready		
+p1144	thismatters/EurorackSampleHold	SampleHold	cpl-ready	board		cpl-ready		
+p1147	kstammits/Mutable	Beads	needs-cleanup	board		needs-cleanup		
+p1149	StudioKAT/SRSH	SRSH	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1150	StudioKAT/Joystick	Joystick	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1151	Eight4aWish/eurorack_electronics	Analogue Board Rev A	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
+p1152	Eight4aWish/eurorack_electronics	Analogue Board Rev B	parts-identified	shipped files	LCSC	cpl-ready	parts-identified	0
+p1156	CopycatMusic/ComposerMIDICV	Composer MIDICV	parts-identified	shipped files	mixed	needs-cleanup	parts-identified	10
+p1158	Emute-Lab-Instruments/Myriad	Myriad	needs-cleanup	board		needs-cleanup		
+p1159	jakplugg/Typhoon	Typhoon	cpl-ready	shipped files			cpl-ready	
+p1162	clacktronics/EuroClack_GreenScreen_2350	EuroClack Green Screen 2350	needs-cleanup	board		needs-cleanup		
+p1163	clacktronics/EuroClack_mini_speaker_MKII	EuroClack Mini Speaker MKII	parts-identified	shipped files	LCSC	needs-cleanup	parts-identified	0
+p1164	clacktronics/EuroClack_analoge_voltmeter	Analogue Voltmeter	cpl-ready	board		cpl-ready		
+p1165	clacktronics/EuroClack_Formant_LFO	Formant LFO (modified)	cpl-ready	board		cpl-ready		
+p1166	domesticmouse/konstruct-8-modules	Konstruct-8 Kick Drum	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1167	domesticmouse/konstruct-8-modules	Konstruct-8 Snare Drum	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1168	domesticmouse/konstruct-8-modules	Konstruct-8 Hi-Hat	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1169	domesticmouse/konstruct-8-modules	Konstruct-8 FM Drum	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1170	domesticmouse/konstruct-8-modules	Konstruct-8 Output Mixer 2	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1171	domesticmouse/konstruct-8-modules	Konstruct-8 Drum Sequencer	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1172	domesticmouse/konstruct-8-modules	Konstruct-8 Combined Unit	parts-identified	board	LCSC	parts-identified	shipped-empty	
+p1174	benjiaomodular/HackableDelay	Hackable Delay	needs-cleanup	board		needs-cleanup		
+p1175	benjiaomodular/MiniDiv	MiniDiv	parts-identified	board	mixed	parts-identified		
+p1176	benjiaomodular/MiniDelay	MiniDelay	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1177	benjiaomodular/MiniOSC	MiniOSC	parts-identified	board	MPN/SKU	parts-identified		
+p1178	benjiaomodular/MiniVerb	MiniVerb v1.1 (THT)	no-smd	board		no-smd		
+p1179	benjiaomodular/MiniVerb	MiniVerb v2.1 (SMD)	cpl-ready	board		cpl-ready		
+p1180	mzourack/TRIGGER-WARNING	Trigger Warning	no-smd	board		no-smd		
+p1182	ErikOostveen/Fronttalk	FrontTalk	cpl-ready	shipped files			cpl-ready	
+p1183	ErikOostveen/EuroHiker	EuroHiker	cpl-ready	shipped files			cpl-ready	
+p1186	threedaymonk/pipistrelle	Pipistrelle	cpl-ready	board		cpl-ready		
+p1187	xx0x/nano-supply	Nano Supply	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1189	Schenktronics/ST04-quad-mixer	ST-04 Quad Mixer	cpl-ready	board		cpl-ready		
+p1190	eddybergman-rgb/VCO-MAXIMUS	VCO Maximus	no-smd	board		no-smd		
+p1191	xdylanm/binary-clock-divider	Binary Clock Divider	cpl-ready	board		cpl-ready		
+p1192	xdylanm/shiftscaleinvert	Shift Scale Invert (SSI)	cpl-ready	board		cpl-ready		
+p1193	xdylanm/modular-output	Output Module	no-smd	board		no-smd		
+p1194	xdylanm/multiply-accumulate	Multiply Accumulate	cpl-ready	board		cpl-ready		
+p1195	xdylanm/opamp-math	OpAmp Math	cpl-ready	board		cpl-ready		
+p1196	xdylanm/low-pass-gate	Low Pass Gate	no-smd	board		no-smd		
+p1197	xdylanm/state-variable-filter	State Variable Filter	cpl-ready	board		cpl-ready		
+p1198	xdylanm/sample-and-hold	Sample and Hold	no-smd	board		no-smd		
+p1199	xdylanm/usb-c-psu	USB-C PSU	cpl-ready	board		cpl-ready		
+p1200	lennartquerter/euro-rack-synth	Distorted Daisy	no-smd	board		no-smd		
+p1201	lennartquerter/euro-rack-synth	Storm	cpl-ready	board		cpl-ready		
+p1203	lennartquerter/euro-rack-synth	Basari	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1204	lennartquerter/euro-rack-synth	Cat's Eye	cpl-ready	board		cpl-ready		
+p1205	lennartquerter/euro-rack-synth	The Wheel / The Pattern	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1206	lennartquerter/euro-rack-synth	Muay Thai	cpl-ready	board		cpl-ready		
+p1207	lennartquerter/euro-rack-synth	Encore	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1208	lennartquerter/euro-rack-synth	Coliseum	cpl-ready	board		cpl-ready		
+p1209	lennartquerter/euro-rack-synth	Heartbeat	cpl-ready	board		cpl-ready		
+p1210	lennartquerter/euro-rack-synth	Ricochet	cpl-ready	board		cpl-ready		
+p1211	lennartquerter/euro-rack-synth	Scribble	no-smd	board		no-smd		
+p1212	lennartquerter/euro-rack-synth	7555	no-smd	board		no-smd		
+p1213	lennartquerter/euro-rack-synth	3320	no-smd	board		no-smd		
+p1214	lennartquerter/euro-rack-synth	Low Orbit	no-smd	board		no-smd		
+p1216	lennartquerter/euro-rack-synth	Sensei	no-smd	board		no-smd		
+p1217	lennartquerter/euro-rack-synth	Midas	needs-cleanup	board		needs-cleanup		
+p1218	lennartquerter/euro-rack-synth	Sample Folder Player	cpl-ready	shipped files		cpl-ready	cpl-ready	2
+p1220	lennartquerter/euro-rack-synth	Magician / Rota Fortunae	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1221	lennartquerter/euro-rack-synth	Chrono Divider	no-smd	board		no-smd		
+p1222	lennartquerter/euro-rack-synth	Active Mult	no-smd	board		no-smd		
+p1223	lennartquerter/euro-rack-synth	Passive Mult	no-smd	board		no-smd		
+p1224	lennartquerter/euro-rack-synth	WaveFolder (SuperNova)	cpl-ready	board		cpl-ready		
+p1225	lennartquerter/euro-rack-synth	Xpander	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1226	lennartquerter/euro-rack-synth	Numica Core	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1227	lennartquerter/euro-rack-synth	Clockfall (Master Clock)	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1228	lennartquerter/euro-rack-synth	Sparkle	cpl-ready	board		cpl-ready		
+p1229	lennartquerter/euro-rack-synth	MLK	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1230	lennartquerter/euro-rack-synth	Vixen	no-smd	board		no-smd		
+p1231	lennartquerter/euro-rack-synth	CHAIN (CEM-3340)	no-smd	board		no-smd		
+p1232	lennartquerter/euro-rack-synth	XOF LFO	no-smd	board		no-smd		
+p1233	lennartquerter/euro-rack-synth	Ranged	cpl-ready	board		cpl-ready		
+p1234	lennartquerter/euro-rack-synth	Bus Board	cpl-ready	shipped files		cpl-ready	cpl-ready	0
+p1235	bread-modular/big-modular	Big Modular 12bit	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1236	bread-modular/big-modular	Big Modular 16bit	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1237	bread-modular/big-modular	Big Modular 32bit	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1238	bread-modular/big-modular	Big Modular 4mix	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1239	bread-modular/big-modular	Big Modular 8bit	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1240	bread-modular/big-modular	Big Modular ACID	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1241	bread-modular/big-modular	Big Modular audio-out	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1242	bread-modular/big-modular	Big Modular busboard	no-smd	board		no-smd	shipped-other-board	
+p1243	bread-modular/big-modular	Big Modular DRIVE	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1244	bread-modular/big-modular	Big Modular ENV	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1245	bread-modular/big-modular	Big Modular HATS	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1246	bread-modular/big-modular	Big Modular imix	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1247	bread-modular/big-modular	Big Modular LADDER	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1248	bread-modular/big-modular	Big Modular line-in	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1249	bread-modular/big-modular	Big Modular line-in-6	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1250	bread-modular/big-modular	Big Modular LOW	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1251	bread-modular/big-modular	Big Modular MCC	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1252	bread-modular/big-modular	Big Modular midi	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1253	bread-modular/big-modular	Big Modular MOTION	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1254	bread-modular/big-modular	Big Modular multi-mix	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1255	bread-modular/big-modular	Big Modular USB-AUDIO	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1256	bread-modular/big-modular	Big Modular USB-AUDIO-MAX	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1257	bread-modular/big-modular	Big Modular usb-power	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1258	bread-modular/big-modular	Big Modular usb-power-45w	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1259	bread-modular/big-modular	Big Modular vca-mix	parts-identified	shipped files	LCSC	parts-identified	parts-identified	0
+p1260	hermflink/3320VCF	3320VCF	no-smd	board		no-smd		
+p1261	lennartquerter/euro-rack-synth	Eurorack Cable Tester	cpl-ready	board		cpl-ready		
+p1263	lennartquerter/euro-rack-synth	STM32F411 Proto Board	cpl-ready	board		cpl-ready		
+p1264	lennartquerter/euro-rack-synth	STM32G474 Proto Board	cpl-ready	shipped files		cpl-ready	cpl-ready	0
