@@ -347,7 +347,7 @@ ul.files code{font-size:12.5px}
   padding:2px 4px;border:1px solid var(--mute);border-radius:2px;color:var(--mute);margin-right:5px;vertical-align:1px}
 .ft.dir{border-style:dashed}
 .prender{margin:0;padding-left:20px;border-left:var(--hair);text-align:center}
-.prender img{display:block;width:auto;height:auto;max-width:120px;max-height:210px;border-radius:3px;margin:0 auto}
+.prender img{display:block;width:auto;height:auto;max-width:180px;max-height:210px;border-radius:3px;margin:0 auto}
 .prender figcaption{margin-top:4px}
 .pbox .sub+.sub{margin-top:14px;padding-top:12px;border-top:var(--hair)}
 .pbox h3{font-size:12px;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--mute);margin:0 0 4px;font-weight:600}
@@ -1970,7 +1970,7 @@ def build_detail(r, by_maker, typemap, licmap):
         if drw:
             u, n = gh_blob(r, drw[0]), link_name(gh_blob(r, drw[0]))
             render = (f'<figure class="prender"><a href="{e(u)}" title="{e(n)}"><img loading="lazy" decoding="async" alt="panel: {e(n)}" '
-                      f'src="{e(thumb_src(u, 160, 420))}" srcset="{e(thumb_src(u, 160, 420))} 1x, {e(thumb_src(u, 160, 420, 2))} 2x" '
+                      f'src="{e(thumb_src(u, 180, 420))}" srcset="{e(thumb_src(u, 180, 420))} 1x, {e(thumb_src(u, 180, 420, 2))} 2x" '
                       f'onerror="this.closest(\'figure\').remove()"></a><figcaption class="small mute">{e(n)}</figcaption></figure>')
     cls = " r3" if render else "" if right else " r1"
     files_box = (f'<section class="box fbox"><h2>Files &amp; links</h2><div class="fcols{cls}"><ul class="files">{"".join(left)}</ul>'
