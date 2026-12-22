@@ -498,6 +498,11 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
 
 ## Working habits — keeping batches predictable
 
+- **Hand-checking** (d, 2026-12-22: 'this is perfect for CLAUDE.md'). Hand-checking is mainly for finding problems in the scripts
+  and workflows, so that less of it is needed next time. Fix the script when the problem could affect other modules. Correct a single
+  module by hand only when it is a true one-off, or when a script change would cost more or risk more than it solves. Record each hand
+  correction with its evidence, what the script says, and why the script wasn't changed, and list it in `STATE.md` so it can be
+  reviewed later.
 **No straight double quotes inside fields of the small TSVs** (`needs-ruling.tsv`, `skips.tsv`,
 `triage.tsv`; d, 2026-09-26): GitHub's TSV viewer stops with "Illegal quoting" on a `"` inside an
 unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).

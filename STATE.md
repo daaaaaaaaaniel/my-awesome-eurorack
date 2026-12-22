@@ -1170,7 +1170,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     schmitzbits.de (handwritten row 3); MOD1 stays one row; p186 / p235 keep their links ('the fix will come when i put my backup online').
   - *Euro Mate reads THT by hand*: the detector says both because the board carries a printed size guide of SMD footprints with no schematic symbol.
   - p1185 BitMap: licence from GERBER/README (non-commercial, contact before selling). p1161: one of two copies of the BOM pinned.
-  - *Hand checks*: 39 new KiCad rows counted independently from the pads (the 5 changed ones and 34 others), p1183's BOM, p1184's EasyEDA boards:
+  - *Checks* (a one-off: the hand-off asked for a fixed number of hand checks, which d called wrong on 2026-12-22 - do not repeat it, see the
+    hand-checking rule in CLAUDE.md; the throwaway counting script was never committed and is deleted): 39 new KiCad rows (the 5 changed, 34 others), p1183's BOM, p1184's EasyEDA boards:
     all agree. p1153, p1159, p1160, p1188 read by hand and stay blank (no package names / a Google Sheets link / no usable gerbers).
     **p1207 Encore is borderline**: exactly 6 through-hole parts, one of them the noise daughterboard; without it the row would be SMD.
   - *readme_links.py* checked: retries an unstable network, reports a missing file as gone, refuses when its output is redirected into its own file.
