@@ -140,6 +140,11 @@ def counts_of(r):
     return dict(smd=smd, smd_ic=smdic, tht=thtp, tht_to=thto, tht_ic=thtic, board=board, panel=panel,
                 total=board + (panel or 0), files=int(f.group(1)) if f else 1, bom=bom, unit="parts" if bom else "footprints")
 
+def is_web(r):
+    """a row whose source is a web page, not a repository: repo = the host, sha = sha256 of the page, date = the day it was
+    fetched (data/web_fetch.py). Its page must not speak of repositories or commits (2026-12-21; p1146, p1265)"""
+    return r["sha"].startswith("sha256:")
+
 def not_counted_reason(r):
     """Why a module page shows no part count (d 10:41 via the data session's 10:45 note): accurate per case."""
     b, conf = r["comp_basis"].strip(), r["comp_conf"]
@@ -153,7 +158,7 @@ def not_counted_reason(r):
     if not b or b.startswith("no "):
         return "not counted (no KiCad, Eagle or EasyEDA board, iBOM or machine-readable BOM in scope)"
     if conf == "Stated":
-        return "not counted — mounting is stated in the repo, not tallied part by part (see Evidence)"
+        return f"not counted — mounting is stated {'on the page' if is_web(r) else 'in the repo'}, not tallied part by part (see Evidence)"
     return "not counted — see Evidence for why"
 
 def makers_of(r):
@@ -722,6 +727,7 @@ def bom_cell(r, shared):
     if extra and not files:
         return "<br>".join([f'<a href="{e(u)}">{e(lab)}</a> <span class="mute small">{e(n)}</span>' for lab, u, n in extra] + gen)
     if not files:
+        if is_web(r) and r["bom"] == "y": return "on the web page (not a machine-readable file)"
         return "machine-readable BOM in repo" if r["bom"] == "y" else nd("none found" if r["bom"] == "-" else "")
     files = sorted(files, key=lambda p: (BOM_ORDER.index(bom_label(p)) if bom_label(p) in BOM_ORDER else 99, p.lower()))
     d = r["module_dir"]
@@ -1421,7 +1427,7 @@ function match(r,ignoreProto,skip){
  for(const k of FACETS){if(k!==skip&&state[k].size){const vs=G[k](r);const ok=state.mode[k]==="all"?[...state[k]].every(v=>vs.includes(v)):vs.some(v=>state[k].has(v));if(!ok)return false;}}
  return true;}
 function sorted(list){const k=state.sort,d=state.dir==="asc"?1:-1;
- const key=r=>k==="name"?r.name.toLowerCase():k==="maker"?r.creator.toLowerCase():k==="date"?r.date:k==="type"?r.type.toLowerCase():k==="mount"?r.mount:k==="parts"?(r.parts==null?(d>0?1e9:-1):r.parts):k==="hp"?(r.hp==null?(d>0?1e9:-1):r.hp):k==="smt"?r.so:r.name.toLowerCase();
+ const key=r=>k==="name"?r.name.toLowerCase():k==="maker"?r.creator.toLowerCase():k==="date"?(r.date||(d>0?"9999":"")):k==="type"?r.type.toLowerCase():k==="mount"?r.mount:k==="parts"?(r.parts==null?(d>0?1e9:-1):r.parts):k==="hp"?(r.hp==null?(d>0?1e9:-1):r.hp):k==="smt"?r.so:r.name.toLowerCase();
  return list.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-d:x>y?d:a.name.localeCompare(b.name);});}
 // --- render
 function chip(r){let s=r.tags.filter(t=>t!=="not mapped").map(t=>`<span class="chip tag">${esc(t)}</span>`).join("");s+=r.licchips||"";s+=`<span class="chip${r.components?"":" dim"}">${r.components?esc(r.components):"mounting n/d"}</span>`;
@@ -1431,7 +1437,7 @@ function card(r){const meta=[r.hpt&&r.hpt!=="?"?r.hpt:"",r.parts==null?"":r.part
 const TH=(p,d)=>"https://wsrv.nl/?url="+encodeURIComponent(/^https?:/.test(p)?p:"https://raw.githubusercontent.com/"+p)+(/\.(svg|ai)$/i.test(p)?"&trim=10&bg=d6d2c8":"")+"&w=56&h=64&fit=inside"+(/\.(svg|ai)$/i.test(p)?"":"&we")+"&output=webp&q=75"+(d>1?"&dpr=2":"");
 function pic(r){return r.ph?`<a href="m/${r.slug}/" tabindex="-1"><img loading="lazy" decoding="async" alt="" src="${TH(r.ph,1)}" srcset="${TH(r.ph,1)} 1x, ${TH(r.ph,2)} 2x" onerror="this.remove()"></a>`:"";}
 function table(list){const h=[["img",""],["name","Module"],["maker","Maker"],["type","Type"],["mount","Mounting"],["smt","SMT"],["hp","HP"],["parts","Parts"],["files","Files"],["license","License"],["date","Date"]];
- return `<table class="list"><thead><tr>${h.map(([k,l])=>`<th data-k="${k}" ${state.sort===k?`data-dir="${state.dir}"`:""}>${l}</th>`).join("")}</tr></thead><tbody>${list.map(r=>`<tr><td class="im">${pic(r)}</td><td><a href="m/${r.slug}/">${esc(r.name)}</a>${r.proto?` <span class="chip warn">${r.proto==="X"?"prototype":"prototype?"}</span>`:""}</td><td>${makerLinks(r)}</td><td>${esc(r.type)}</td><td>${r.components?esc(r.components):'<span class="nd">n/d</span>'}</td><td class="small nw" title="${esc(r.smt+(r.pn.length?" ("+r.pn[0]+" part numbers)":"")+(r.smt==="Not checked"?": no KiCad board or placement file to read":""))}">${r.smt==="Not checked"?'<span class="nd">not checked</span>':esc(SMTSHORT[r.smt]||r.smt)}</td><td class="num">${r.hpt&&r.hpt!=="?"?esc(r.hpt):r.hpt==="?"?'<span class="nd" title="panel files present, HP not determined">?</span>':'<span class="nd">—</span>'}</td><td class="num" title="${r.parts==null?"":r.pp==null?"board parts only; panel hardware not counted":"includes "+r.pp+" panel parts"}">${r.parts==null?'<span class="nd">—</span>':r.parts+(r.pooled?'<span class="mute" title="summed over several board files in the folder — variants may be pooled">*</span>':'')}</td><td>${r.files.join(", ")}</td><td>${r.licchips||(r.license?esc(r.license):'<span class="nd">n/d</span>')}</td><td class="mute">${esc(r.date)}</td></tr>`).join("")}</tbody></table>`;}
+ return `<table class="list"><thead><tr>${h.map(([k,l])=>`<th data-k="${k}" ${state.sort===k?`data-dir="${state.dir}"`:""}>${l}</th>`).join("")}</tr></thead><tbody>${list.map(r=>`<tr><td class="im">${pic(r)}</td><td><a href="m/${r.slug}/">${esc(r.name)}</a>${r.proto?` <span class="chip warn">${r.proto==="X"?"prototype":"prototype?"}</span>`:""}</td><td>${makerLinks(r)}</td><td>${esc(r.type)}</td><td>${r.components?esc(r.components):'<span class="nd">n/d</span>'}</td><td class="small nw" title="${esc(r.smt+(r.pn.length?" ("+r.pn[0]+" part numbers)":"")+(r.smt==="Not checked"?": no KiCad board or placement file to read":""))}">${r.smt==="Not checked"?'<span class="nd">not checked</span>':esc(SMTSHORT[r.smt]||r.smt)}</td><td class="num">${r.hpt&&r.hpt!=="?"?esc(r.hpt):r.hpt==="?"?'<span class="nd" title="panel files present, HP not determined">?</span>':'<span class="nd">—</span>'}</td><td class="num" title="${r.parts==null?"":r.pp==null?"board parts only; panel hardware not counted":"includes "+r.pp+" panel parts"}">${r.parts==null?'<span class="nd">—</span>':r.parts+(r.pooled?'<span class="mute" title="summed over several board files in the folder — variants may be pooled">*</span>':'')}</td><td>${r.files.join(", ")}</td><td>${r.licchips||(r.license?esc(r.license):'<span class="nd">n/d</span>')}</td><td class="mute">${r.pg?`<span title="web page, fetched ${esc(r.pg)}">web page</span>`:esc(r.date)}</td></tr>`).join("")}</tbody></table>`;}
 // values of the same filter don't narrow each other ("any"); a filter set to "all" does narrow itself
 function recount(){for(const f of REG){const skip=state.mode[f.name]==="all"?null:f.name;const c=new Map();
   for(const r of rows){if(!match(r,false,skip))continue;for(const v of f.getter(r))c.set(v,(c.get(v)||0)+1);}
@@ -1555,7 +1561,8 @@ def build_index(rows, typemap, licmap):
         licchips=" ".join(grant_chip(g) for g in grants_of(r, licmap)) if licmap else "",   # spaces: wrap between chips (d 21:24)
         id=r["id"], slug=r["slug"], name=r["module_name"], creator=r["creator"], type=r["type"],
         license=r["license"], components=r["components"], mount=bucket_components(r["components"]),
-        files=files_of(r), proto=r["prototype"], date=r["date"], notes=r["notes"],
+        files=files_of(r), proto=r["prototype"], date="" if is_web(r) else r["date"], notes=r["notes"],
+        **({"pg": r["date"]} if is_web(r) else {}),   # web page: the day it was fetched says nothing about the design
         hp=hp_of(r)[0], hpt=hp_of(r)[1], pnl=bool(panel_sources(r)),   # ships panel files; a bare "0HP" (d 08:24) has none
         ph=front_raw(r),
         smt=smt_of(r)[0], so=smt_rank(smt_of(r)[0]), pn=[smt_of(r)[1]] if smt_of(r)[1] else [],
@@ -1904,6 +1911,8 @@ def build_detail(r, by_maker, typemap, licmap):
     c = counts_of(r)
     not_counted = nd(not_counted_reason(r))
     ptypes = panel_sources(r)
+    web = is_web(r)
+    no_lic = "no license stated on the page" if web else "no LICENSE file or README statement found in the files checked"
     facts = [   # order: d 09:56
         ("Mounting", nd(r["components"])),
         ("HP", hp_cell(r)),
@@ -1914,10 +1923,10 @@ def build_detail(r, by_maker, typemap, licmap):
         ("Board parts", board_parts_short(c) if c else not_counted),
         ("Component confidence", (e(r["comp_conf"]) if r["comp_conf"] else nd(""))),
         ("SMT assembly", smt_cell(r)),
-        ("License (as recorded)", nd(r["license"], "blank — no LICENSE file or README statement found in the files checked")),
+        ("License (as recorded)", nd(r["license"], "blank — " + no_lic)),
         ("Build status", {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
                           "?": '<span class="chip warn">prototype?</span> — wording is ambiguous'}.get(r["prototype"], "no prototype mark")),
-        ("Last commit seen", nd(r["date"])),
+        ("Page fetched" if web else "Last commit seen", nd(r["date"])),
     ]
     dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts)
 
@@ -1932,6 +1941,8 @@ def build_detail(r, by_maker, typemap, licmap):
     left = [row("Source", "dir" if "/tree/" in r["link"] else "repo", f'<a href="{e(r["link"])}">{e(short_url(r["link"], 90))}</a>'),
             row("Repository", "git", f'<a href="https://github.com/{e(r["repo"])}">{e(r["repo"])}</a> at <code>{e(r["sha"])}</code>'
                 + (f' (folder <code>{e(r["module_dir"])}</code>)' if r["module_dir"] else ""))]
+    if web:
+        left = [row("Web page", "", f'<a href="{e(r["link"])}">{e(short_url(r["link"], 90))}</a> · fetched {e(r["date"])}')]
     bom = bom_cell(r, shared)
     if "<a " in bom:
         left += [row("BOM" if i == 0 else "", "", x) for i, x in enumerate(bom.split("<br>"))]
@@ -1971,11 +1982,11 @@ def build_detail(r, by_maker, typemap, licmap):
 
     ev = "".join(f"<dt>{lab}</dt><dd>{e(r[k])}</dd>" for k, lab in BASIS if r[k])
     ev_box = f'<div class="ev"><h2>Evidence — why the cells say what they say</h2><dl>{ev}</dl></div>' if ev else ""
-    lic_box = ""
+    lic_box, src_word = "", "web page" if web else "repository"
     if grants:
-        trs = "".join(f'<tr><td>{e(SCOPE_LABEL.get(g["scope"], g["scope"]))}</td><td>{e(family_label(g))}{(" " + e(version_label(g))) if g["version"] else ""}</td><td>{e(TERMS_LABEL.get(g["terms"], g["terms"]))}</td><td class="mute">{e(g["note"].replace("qualifier: ", "").replace("scope text: ", ""))}{(" <b>source: " + e(g["source"]) + "</b>") if g.get("source") and g["source"] != "repo" else ""}</td></tr>' for g in grants)
+        trs = "".join(f'<tr><td>{e("web page (scope not stated)" if web and g["scope"] == "unstated" else SCOPE_LABEL.get(g["scope"], g["scope"]))}</td><td>{e(family_label(g))}{(" " + e(version_label(g))) if g["version"] else ""}</td><td>{e(TERMS_LABEL.get(g["terms"], g["terms"]))}</td><td class="mute">{e(no_lic if web and not r["license"] else g["note"].replace("qualifier: ", "").replace("scope text: ", ""))}{(" <b>source: " + e(g["source"]) + "</b>") if g.get("source") and g["source"] != "repo" else ""}</td></tr>' for g in grants)
         draft = ' <span class="count">(draft categorisation)</span>' if any(g["status"] != "ok" for g in grants) else ""
-        lic_box = f'<div class="box"><h2>License{draft}</h2><table class="grants"><tr><th>covers</th><th>license</th><th>terms</th><th></th></tr>{trs}</table><p class="small mute" style="margin:8px 0 0">Terms describe the license family, not this repository. Check the repository before relying on any of it.</p></div>'
+        lic_box = f'<div class="box"><h2>License{draft}</h2><table class="grants"><tr><th>covers</th><th>license</th><th>terms</th><th></th></tr>{trs}</table><p class="small mute" style="margin:8px 0 0">Terms describe the license family, not this {src_word}. Check the {src_word} before relying on any of it.</p></div>'
     notes = f'<div class="box"><h2>Notes</h2>{e(r["notes"])}</div>' if r["notes"] else ""
     follow = f'<div class="fu"><h2>Open follow-up</h2>{e(r["followup"])}</div>' if r["followup"] else ""
     label = " and open follow-up".join(["Evidence", ""]) if (follow and ev_box) else ("Evidence" if ev_box else "Open follow-up")
@@ -2000,8 +2011,8 @@ def build_detail(r, by_maker, typemap, licmap):
 {kicanvas_box(r, shared)}{schem}
 {lic_box}{more_box}
 <div class="box record"><h2>Record</h2><p>row <code>{e(r["id"])}</code> · detector v{e(r["detector_version"])} · <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a></p>
-<p class="mute small">Blank cells are blank on purpose: the repo didn't state it, so we don't either.</p></div>
-<div class="notice">This is a third-party design. Check the repository (and its license) before ordering parts or selling boards.</div>
+<p class="mute small">Blank cells are blank on purpose: the {'page' if web else 'repo'} didn't state it, so we don't either.</p></div>
+<div class="notice">This is a third-party design. Check the {src_word} (and its license) before ordering parts or selling boards.</div>
 {f'<div class="related">{more}</div>' if more else ""}</div></div>"""
     desc = f"{r['module_name']} by {r['creator']}" + (f" — {r['type']}" if r["type"] else "") + (f", {r['components']}" if r["components"] else "")
     return page(title, body, "../../", desc, head=MODULE_HEAD + (STL_HEAD if stl_files(r) else ""))
