@@ -52,8 +52,14 @@ def rows(name, data):
                 data = open(x, "rb").read()
         import openpyxl
         ws = openpyxl.load_workbook(io.BytesIO(data), read_only=True, data_only=True).worksheets[0]
-        out = [["" if c is None else str(c).replace("\t", " ").replace("\n", " ").strip() for c in r] for r in ws.iter_rows(values_only=True)]
-        return [r for r in out if any(r)]
+        # empty rows are dropped while reading: an .ods can convert to a million of them, which filled Docker's memory and
+        # killed the run without a message (L71/0x01_max261, 2026-12-21)
+        out = []
+        for r in ws.iter_rows(values_only=True):
+            if any(c is not None for c in r):
+                r = ["" if c is None else str(c).replace("\t", " ").replace("\n", " ").strip() for c in r]
+                if any(r): out.append(r)
+        return out
     except (Unreadable, MissingTool): raise
     except Exception as e: raise Unreadable(f"{name}: {type(e).__name__}: {str(e)[:120]}") from None
 
