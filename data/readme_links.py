@@ -6,7 +6,7 @@
      the earlier links. Also rewrites ITS OWN cart lines in data/bom-links.tsv (see sync_carts; every other line is left alone)
   python3 data/readme_links.py --check  (say what would change, write nothing)
      A README that is GONE (HTTP 404 / 410: repo deleted or private) keeps its earlier links and carts. One that FAILS any
-     other way (timeout, 429, 5xx) is tried 5 times; if it still fails the script stops and writes nothing (2026-12-19).
+     other way (timeout, 429, 5xx) is tried 4 times; if it still fails the script stops and writes nothing (2026-12-19).
   python3 data/readme_links.py --list-readmes                     (just print the README list: repo, sha, readme, ids)
 READMEs scanned for a row: every README* / index.md (md, markdown, txt, rst, adoc, org, or no extension) in the row's
 scope (data/modulefiles.sh; not under node_modules / lib / .github / firmware / software), plus those in each folder
@@ -22,7 +22,8 @@ One output line per link: ids, repo, sha, readme, line, kind, domain, url, link_
   context  the paragraph (or list item / table row) holding the link, markdown kept, capped at 400 chars
   prev_line the nearest non-empty line above that paragraph when the paragraph is just the link (e.g. a "Buy:" heading)
 A README at a repo root or a collection folder covers every row below it, so `ids` can list many rows."""
-import concurrent.futures as cf, re, subprocess, sys, time, urllib.parse
+import concurrent.futures as cf, os, re, sys, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import repofile, scope as SC
 KNOWN = [  # (host regex, kind)
     (r"elecrow\.com", "shop"), (r"tindie\.com", "shop"), (r"etsy\.com", "shop"), (r"thonk\.co\.uk", "shop"),
     (r"synthcube\.com", "shop"), (r"modularaddict\.com", "shop"), (r"exploding-shed\.com", "shop"), (r"3u-shop\.de", "shop"),
@@ -43,16 +44,11 @@ URL = re.compile(r"""\[([^\]]*)\]\((https?://[^)\s]+)\)|<a\s[^>]*href=["'](https
 
 class Gone(Exception): pass       # the server says the file does not exist (404 / 410)
 class Unreachable(Exception): pass   # anything else: says nothing about the file
-def fetch(repo, sha, path, tries=5):
-    u = f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path); why = ""
-    for n in range(tries):
-        if n: time.sleep(2 ** n)
-        r = subprocess.run(["curl", "-sS", "-m", "60", "-w", "\n%{http_code}", u], capture_output=True)
-        body, _, code = r.stdout.rpartition(b"\n"); code = code.decode("ascii", "replace")
-        if r.returncode == 0 and code == "200": return body.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n")
-        if r.returncode == 0 and code in ("404", "410"): raise Gone(u)
-        why = f"curl {r.returncode}, HTTP {code}"
-    raise Unreachable(f"{repo} {path}: {why}")
+def fetch(repo, sha, path):
+    try: d = repofile.get(repo, sha, path)
+    except repofile.Missing as e: raise Gone(str(e))
+    except (repofile.Failed, repofile.Skipped) as e: raise Unreachable(str(e))
+    return d.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n")
 
 def classify(url, text, para):
     host = urllib.parse.urlparse(url).netloc.lower().split("@")[-1].split(":")[0]
@@ -256,12 +252,12 @@ def readme_jobs():
         if repo not in trees:
             tp = os.path.join(here, "trees", repo.replace("/", "_") + ".txt")
             trees[repo] = open(tp, encoding="utf-8").read().splitlines() if os.path.exists(tp) else []
-        fs = subprocess.run(["bash", os.path.join(here, "modulefiles.sh"), repo, x["module_dir"] or "."], capture_output=True, text=True).stdout.splitlines()
-        scope = fs[0].split("\t")[1] if fs and fs[0].startswith("SCOPE") else (x["module_dir"] or ".")
-        own = [f for f in fs[1:] if RD.search(f) and not SKIP.search(f)]
+        scope, fs = SC.modulefiles(repo, x["module_dir"])
+        if scope is None: scope = x["module_dir"] or "."
+        own = [f for f in fs if not repofile.for_agents(f) and RD.search(f) and not SKIP.search(f)]
         anc = []; d = scope if scope not in (".", "") else ""
         while True:                                   # the scope folder and every folder above it, up to the root
-            anc += [f for f in trees[repo] if RD.search(f) and (f.rsplit("/", 1)[0] if "/" in f else "") == d]
+            anc += [f for f in trees[repo] if not repofile.for_agents(f) and RD.search(f) and (f.rsplit("/", 1)[0] if "/" in f else "") == d]
             if not d: break
             d = d.rsplit("/", 1)[0] if "/" in d else ""
         for f in set(own + anc): found[(repo, x["sha"], f)].add(x["id"])

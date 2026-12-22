@@ -7,11 +7,11 @@ Boards = the files a row's comp_basis counted (files=N: ...), found in the row's
 in the repo tree (pooled sibling-folder boards). Panel boards are skipped (d 04:37). Fetched at the
 pinned inventory SHA. Row grade = the worst of its SMD boards (needs-cleanup < cpl-ready <
 parts-identified); rows whose boards hold no SMD placements read no-smd / no-placements."""
-import csv, os, re, subprocess, sys, urllib.parse, concurrent.futures as cf
+import csv, os, re, sys, concurrent.futures as cf
 from collections import Counter
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); import cpl_check as C, cpl_shipped as S, sheets
+sys.path.insert(0, HERE); import cpl_check as C, cpl_shipped as S, sheets, repofile, scope as SC
 sheets.require(".xlsx", ".xls")   # a missing tool stops the run before anything is written (d 2026-12-21)
 inv = {l.split("\t")[1]: l.rstrip("\r\n").split("\t") for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8").read().splitlines()[1:]}
 # --ids=p536,p1218: audit only these rows and merge them into the three files. Every count over the table (rows per repo,
@@ -43,7 +43,7 @@ for m in rows:
     fm = re.search(r"\(files=\d+: (.*?)\): smd=", m["comp_basis"])
     names = [x.strip() for x in fm.group(1).split(", ")] if fm else []
     md = m["module_dir"] or "."
-    scope = subprocess.run(["bash", os.path.join(HERE, "modulefiles.sh"), m["repo"], md], capture_output=True, text=True).stdout.splitlines()[1:]
+    scope = SC.modulefiles(m["repo"], md)[1]
     tree = open(os.path.join(HERE, "trees", m["repo"].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
     sha = inv[m["repo"]][5] or inv[m["repo"]][6]
     for x in dict.fromkeys(names):
@@ -63,11 +63,10 @@ def run(j):
     rid, repo, sha, path = j
     if C.PANEL_FILE.search(path): return j, "grade=skipped-panel", []
     if re.search(r"stencil", path.rsplit("/", 1)[-1], re.I): return j, "grade=skipped-stencil", []   # a copy for ordering a solder stencil (Addatone)
-    u = f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"
-    r = subprocess.run(["curl", "-sS", "--retry", "4", "--retry-connrefused", "--fail", "-m", "120", u], capture_output=True)   # in memory: no disk cache
-    if r.returncode: return j, "grade=fetch-failed", []
+    d = repofile.get_or_none(repo, sha, path)
+    if d is None: return j, "grade=fetch-failed", []
     refs = {}
-    s, iss = C.grade(r.stdout.decode("utf-8", "replace"), refs)
+    s, iss = C.grade(d.decode("utf-8", "replace"), refs)
     BREFS.setdefault(rid, set()).update(refs); BOARDREFS[(rid, path)] = refs
     return j, s, iss
 
@@ -103,14 +102,12 @@ for u in unres[:5]: print("  unresolved:", *u)
 allrows = [m for m in full if not m["sha"].startswith("sha256:")]   # web-sourced rows (p1146) have no repo tree to read
 NROWS = Counter(m["repo"] for m in allrows)
 SHARED = Counter((m["repo"], m["module_dir"] or ".") for m in allrows)
-def fetch(repo, sha, path):
-    r = subprocess.run(["curl", "-sS", "--retry", "4", "--retry-connrefused", "--fail", "-m", "90", f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(path)}"], capture_output=True)
-    return None if r.returncode else r.stdout
+fetch = repofile.get_or_none
 BAD = {}   # row id -> placement / BOM files that could not be read
 def shipped(m):
     tree = open(os.path.join(HERE, "trees", m["repo"].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
     if not any(S.is_place(p) for p in tree): return None
-    scope = subprocess.run(["bash", os.path.join(HERE, "modulefiles.sh"), m["repo"], m["module_dir"] or "."], capture_output=True, text=True).stdout.splitlines()[1:]
+    scope = SC.modulefiles(m["repo"], m["module_dir"])[1]
     if NROWS[m["repo"]] == 1: scope = tree   # one row per repo: plugin folders (jlcpcb/) can be detected as a module dir of their own (Spectralist)
     pf = [p for p in scope if S.is_place(p)]
     if not pf: return None

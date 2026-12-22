@@ -37,7 +37,7 @@ while IFS=$'\t' read -r r dir; do
   [ -z "$lic" ] && { lic=$(grep -iE '^(license|licence|copying)[^/]*$' "$f" | head -1); [ -n "$lic" ] && lnote=" (repo root - none in module)"; }
   boms=$(grep -iE '(^|/)[^/]*bom[^/]*\.(csv|md|txt|tsv|html)$' <<<"$files" | head -3)
 
-  fetch() { curl -sS -m 25 --fail "https://raw.githubusercontent.com/$r/$ref/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$1")" 2>/dev/null; }
+  fetch() { python3 -S -E "$DATA/repofile.py" "$r" "$ref" "$1"; }   # backup, store, download
 
   if [ -n "$readme" ]; then
     echo "" >> "$out"; echo "=== README: $readme$rnote ===" >> "$out"
@@ -76,7 +76,8 @@ while IFS=$'\t' read -r r dir; do
   page=$(shallowest '(^|/)index\.(rmd|md)$' <<<"$files")
   if [ -n "$page" ]; then
     echo "" >> "$out"; echo "=== FRONT MATTER: $page ===" >> "$out"
-    fetch "$page" | python3 -c '
+    pg=$(fetch "$page") || echo "(page fetch FAILED at $ref - re-run; not evidence of absence)" >> "$out"
+    python3 -c '
 import sys,re
 t=sys.stdin.read()
 if not t.startswith("---"): print("(no YAML front matter)"); sys.exit()
@@ -86,7 +87,7 @@ for k in ("title","subtitle","author","date","draft","excerpt","description"):
     if m: print(k+": "+m.group(1).strip()[:300])
 for d,ti in re.findall(r"description:\s*\"([^\"]*)\",\s*\n?\s*title:\s*\"([^\"]*)\"",fm):
     print("reference: "+ti[:80]+" / "+d[:80])
-' >> "$out"
+' <<<"$pg" >> "$out"
   fi
 
   if [ -n "$lic" ]; then

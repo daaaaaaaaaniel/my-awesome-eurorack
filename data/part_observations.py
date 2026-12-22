@@ -4,7 +4,7 @@ its parts, one line per group of identical parts per source file -> data/part-ob
 
   python3 data/part_observations.py [--ids=p1,p2] [--part=i/n] [--out=FILE]   rows -> FILE (no header; default stdout)
   python3 data/part_observations.py --merge FILE...                           -> data/part-observations.tsv (sorted)
-  CACHE=<dir> keeps fetched files between runs (nothing is cached without it).
+  Files come through repofile.py (backup, store, download).
 
 Recorded per source, never merged: a board, its schematic, its iBOM and its BOM spreadsheet are separate lines, because
 they disagree (older revisions, wrong footprints) and the disagreement is evidence. Parts are grouped only when every
@@ -23,28 +23,23 @@ ties, solder jumpers, '#' power symbols and parts with no pads are not parts and
 A part number goes in a supplier column only when its field name names that supplier (an EasyEDA 'Supplier Part' takes
 the supplier named in its 'Supplier' field); a field that names no supplier ('Part Number', 'PN', 'Order code') goes in
 other_supplier as 'Field:number'. Nothing is looked up outside the repo."""
-import collections, csv, hashlib, io, json, os, re, subprocess, sys, tempfile, urllib.parse, zipfile
+import collections, csv, io, json, os, re, subprocess, sys, tempfile, zipfile
 import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import derive_bom as DB, sheets
+import derive_bom as DB, repofile, scope as SC, sheets
 COLS = ["row_id", "repo", "sha", "source_type", "source_file", "board", "refs", "qty", "value", "footprint", "mount", "pads",
         "manufacturer", "mpn", "lcsc", "mouser", "digikey", "tayda", "other_supplier", "not_fitted", "superseded"]
 OUT = os.path.join(HERE, "part-observations.tsv")
-CACHE = os.environ.get("CACHE", "")
 NOTPART = re.compile(r"(^|:)(MountingHole|Fiducial)|mounting[_ ]?hole|logo|test_?point|net_?tie|solder_?(jumper|bridge)|"
                      r"Symbol:|Kibuzzard|Graphic|(^|:)frame|oshw", re.I)
 
 # ---------- fetching ----------
 def fetch_bytes(repo, sha, path):
-    if CACHE:
-        f = os.path.join(CACHE, hashlib.sha1(f"{repo}@{sha}/{path}".encode()).hexdigest())
-        if os.path.exists(f): return open(f, "rb").read() or None
-    r = subprocess.run(["curl", "-sS", "-m", "60", "--fail", f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path)],
-                       capture_output=True)
-    d = r.stdout if r.returncode == 0 else b""
-    if CACHE and r.returncode in (0, 22): open(f, "wb").write(d)   # 22 = HTTP error (missing file): cache the absence
-    return d or None
+    try: return repofile.get(repo, sha, path) or None
+    except repofile.Missing: return None
+    except repofile.Skipped as e: repofile.say(e); return None
+    except repofile.Failed as e: raise sheets.Unreadable(f"{e} (not fetched)")   # the row keeps its previous lines, never fewer
 def fetch_text(repo, sha, path):
     d = fetch_bytes(repo, sha, path)
     return d.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n") if d is not None else None
@@ -299,8 +294,7 @@ BOMF = re.compile(r"(^|/)[^/]*bom[^/]*\.(csv|md|txt|tsv|xlsx|ods|html?)$", re.I)
 BK = re.compile(r"(^|/)[^/]*backups?[^/]*/", re.I)
 def scope(r, flat, inv_sha):
     md = r["module_dir"] or "."
-    files = subprocess.run(["bash", os.path.join(HERE, "modulefiles.sh"), r["repo"], md], capture_output=True, text=True,
-                           env={**os.environ, "TREES": os.path.join(HERE, "trees")}).stdout.splitlines()[1:]
+    files = SC.modulefiles(r["repo"], md)[1]
     xb = [l.split("\t")[3] for l in open(os.path.join(HERE, "html-boms.tsv"), encoding="utf-8").read().splitlines()[1:]
           if l.count("\t") >= 3 and l.split("\t")[1] == r["repo"] and l.split("\t")[2] == md]
     files = sorted(set(files + xb))
@@ -427,7 +421,7 @@ if __name__ == "__main__":
         try: lines, note = run_row(r, flat, inv[r["repo"]])
         except sheets.Unreadable as e:
             lines, note = prev[r["id"]], ""
-            print(f"{r['id']} {r['repo']}: UNREADABLE spreadsheet {e} - the row keeps its previous {len(lines)} lines", file=sys.stderr)
+            print(f"{r['id']} {r['repo']}: UNREADABLE {e} - the row keeps its previous {len(lines)} lines", file=sys.stderr)
         except Exception as e: print(f"{r['id']}: {type(e).__name__}: {e}", file=sys.stderr); continue
         out.writelines("\t".join(clean(x) for x in l) + "\n" for l in lines); out.flush()
         if note: print(f"{r['id']}: {note} - shares its folder with other rows and its comp_basis names no files", file=sys.stderr)

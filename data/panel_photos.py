@@ -31,10 +31,10 @@ Module scope comes from data/modulefiles.sh. When the module folder is a generic
 (pcb, hardware, kicad, eagle, electronics, board, ...) its parent folder is searched too,
 because panels and photos usually sit beside it.
 """
-import concurrent.futures as cf, csv, io, math, os, re, subprocess, sys, urllib.parse, zipfile
+import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+sys.path.insert(0, HERE); import repofile, scope as SCOPE
 try:
     import photo_check as PC; CHECK = "--no-content-check" not in sys.argv
 except ImportError:          # no Pillow: name rules only, and photos_basis says so
@@ -111,11 +111,7 @@ def kind(p):
 ORDER = ["kicad", "eagle", "easyeda", "gerbers", "svg", "dxf", "ai", "pdf", "fpd", "3D"]
 
 def fetch(repo, path, limit=None):
-    sha = INV[repo]["head_sha"].strip()
-    url = f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path)
-    cmd = ["curl", "-sS", "-m", "60", "--fail", url]
-    r = subprocess.run(cmd, capture_output=True)
-    return r.stdout if r.returncode == 0 else None
+    return repofile.get_or_none(repo, INV[repo]["head_sha"].strip(), path)
 
 # ---------- outline measurement: every function returns a list of (w, h) in mm ----------
 def bbox(pts):
@@ -254,16 +250,14 @@ def to_hp(w, h, lo=-0.3):
     return None
 
 def scope_files(repo, md):
-    out = subprocess.run(["bash", os.path.join(HERE, "modulefiles.sh"), repo, md], capture_output=True, text=True).stdout.splitlines()
-    if not out: return ".", []
-    scope = out[0].split("\t", 1)[1] if out[0].startswith("SCOPE") else md
-    files = out[1:]
+    scope, files = SCOPE.modulefiles(repo, md)
+    if scope is None: return ".", []
     tree = open(os.path.join(HERE, "trees", repo.replace("/", "_") + ".txt")).read().splitlines()
     # generic subfolder: add its parent's files that are not in another module's own folder
     if scope not in (".", "") and GENERIC.match(scope.rstrip("/").rsplit("/", 1)[-1]):
         parent = scope.rstrip("/").rsplit("/", 1)[0] if "/" in scope.rstrip("/") else "."
         if parent == ".":
-            if len(subprocess.run(["bash", os.path.join(HERE, "moduledirs.sh"), repo], capture_output=True, text=True).stdout.split("\n")) <= 2:
+            if len(SCOPE.moduledirs(repo)) <= 1:
                 files = sorted(set(files) | {f for f in tree})
         else:
             files = sorted(set(files) | {f for f in tree if f.startswith(parent + "/")})

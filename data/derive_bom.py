@@ -14,7 +14,8 @@ describe its BOMs), matched on footprint + value.
 Columns: board, qty, references, value, footprint, then extra fields in first-seen order.
 --board (d, 2026-09-28 ~19:20): the same BOM read from each schematic's .kicad_pcb instead -> <id>-board.tsv. Made for rows
 whose schematic and board disagree, so both versions can be shown side by side with a warning."""
-import collections, os, re, subprocess, sys, urllib.parse
+import collections, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import repofile
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "derived-boms")
 SKIP_FIELDS = {"reference", "value", "footprint", "datasheet", "ki_keywords", "ki_description", "ki_fp_filters", "sim.enable",
@@ -22,8 +23,8 @@ SKIP_FIELDS = {"reference", "value", "footprint", "datasheet", "ki_keywords", "k
                "spice_netlist_enabled", "spice_lib_file", "sheetname", "sheetfile", "sheet name", "sheet file", "intersheetrefs"}
 
 def fetch(repo, sha, path):
-    r = subprocess.run(["curl", "-sS", "-m", "60", "--fail", f"https://raw.githubusercontent.com/{repo}/{sha}/" + urllib.parse.quote(path)], capture_output=True)
-    return r.stdout.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n") if r.returncode == 0 else None
+    d = repofile.get_or_none(repo, sha, path)
+    return d.decode("utf-8", "replace").replace("\r\n", "\n").replace("\r", "\n") if d is not None else None
 
 def sexp_blocks(t, head):
     """yield (start, end) of every balanced '(head ...' block at any depth, not nested inside another match"""

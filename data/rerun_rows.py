@@ -3,6 +3,7 @@
 DETECTOR_VERSION, pinned to the files each row recorded (files=N: a, b -> filter), keeping any
 hand-written suffix after the tally. Writes a report; applies changes only with --apply."""
 import csv, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import scope as SC
 APPLY = "--apply" in sys.argv
 def qsplit(x):
     """split a record on tabs outside double-quoted fields (licence quotes can hold tabs)"""
@@ -64,7 +65,7 @@ for n, l in enumerate(L[1:], 1):
     # keeps the row as it is (reported), so a re-run never silently drops a board (2026-09-28).
     extra = ""
     if "--pin-all" in sys.argv and fm and f[ix["id"]] not in PINS:
-        scope = subprocess.run(["bash", "data/modulefiles.sh", f[ix["repo"]], md], capture_output=True, text=True).stdout.splitlines()[1:]
+        scope = SC.modulefiles(f[ix["repo"]], md)[1]
         tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
         at = lambda p, x: p == x or p.endswith("/" + x)
         xb = [l.split("\t")[3] for l in open("data/html-boms.tsv", encoding="utf-8").read().splitlines()[1:]
@@ -79,7 +80,7 @@ for n, l in enumerate(L[1:], 1):
     if f[ix["id"]] in PINS:
         # a pin naming a board outside the row's folder (p1175 MiniDiv: hardware/circuit/ is a module folder of its own,
         # and an old version has the same file name): pass the tree's matches, only when the folder itself has none
-        scope = subprocess.run(["bash", "data/modulefiles.sh", f[ix["repo"]], md], capture_output=True, text=True).stdout.splitlines()[1:]
+        scope = SC.modulefiles(f[ix["repo"]], md)[1]
         if not any(re.search(filt, x, re.I) for x in scope):
             tree = open(os.path.join("data", "trees", f[ix["repo"]].replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
             extra = "|".join(x for x in tree if re.search(filt, x, re.I))
@@ -95,7 +96,7 @@ inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n
 run = subprocess.run(["bash", "data/components.sh"], input=inp, capture_output=True, text=True); out = run.stdout.splitlines()
 if run.returncode == 3: sys.exit(run.stderr.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
 for l in run.stderr.splitlines():
-    if l.startswith("unreadable: "): print(l)
+    if l.startswith(("unreadable: ", "not fetched: ", "skipped: ")): print(l)
 assert len(out) == len(jobs), (len(out), len(jobs))
 changed = 0; rep = []; ran = set()
 for (n, r, md, flt, oldb, _ex), o in zip(jobs, out):
