@@ -543,8 +543,11 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   2. *Change to how one kind of source file is read*: the same, and every module that uses that kind (`rerun_rows.py --basis=REGEX`).
   3. *New detector rules, or a rebuilt detector*: every module.
   Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
-  quick while building, thorough when it matters. The fixed set is still being made (2026-12-22): until it exists, choose modules from
-  `data/test-set-candidates.tsv` and add some ordinary ones. Say in the report which modules were run.
+  quick while building, thorough when it matters. **The fixed set is `data/test-rows.tsv`** (2026-12-22): 100 modules of every kind of
+  source file, each with the reason it is in the set. Run it with `docker/run.sh python3 data/rerun_rows.py --test-set`; it must report 0
+  changed verdicts (`HELD` on p243, p359, p918 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
+  `--part=1/2`; two at most on this Mac). It holds no expected answers: a run is compared with `data/modules.tsv`. When a module that isn't
+  in the set shows a new fault, add it with its reason. Say in the report which modules were run.
 
 **No straight double quotes inside fields of the small TSVs** (`needs-ruling.tsv`, `skips.tsv`,
 `triage.tsv`; d, 2026-09-26): GitHub's TSV viewer stops with "Illegal quoting" on a `"` inside an
@@ -624,6 +627,9 @@ A rule change must come from a repo, never from the machine. When a script misbe
 - `.venv` has no Pillow (2026-12-22): `panel_photos.py` stops and says so; run it, and `commit_chunk.py`, through `docker/run.sh`.
 - GNU-only commands fail silently on macOS: `xargs -d` (replaced by `bn` in components.sh), `mktemp --suffix`,
   `split -n` (prefetch.sh - not ported: run components.sh / extract.sh directly), `timeout`. grep is ugrep.
+- macOS `awk` stops with 'illegal byte sequence' on a parts list in another text encoding (p1199, Chinese), so `components.sh` runs `awk`,
+  and only `awk`, with `LC_ALL=C` (2026-12-22). Not the whole script: `grep -i` would then miss accented names (FJÖL / fjöl). When
+  `components.sh` stops, `rerun_rows.py` names the module it stopped at.
 - `--pin-all` is gone: `rerun_rows.py` uses each row's recorded files by itself (see "Re-running rows").
 
 ## Transport — verified facts about this environment
@@ -667,7 +673,10 @@ They therefore cannot drift apart.
 to use that'): `data/web_fetch.py PAGE` records the page (sha256, fetch date) in `data/web-sources.tsv` and its links in
 `data/web-links.tsv`; `--from PAGE FILE` fetches a file the page links. The row copies repo = host, module_dir = path,
 sha = `sha256:<12 hex>`, date = fetch date; generate.py checks them and that every schematic / photo / build URL is a
-fetched link of the page. Page bytes stay in git-ignored `data/web-cache/` (other people's copyright). Detector scripts
+fetched link of the page. The saved pages and images are in `data/web-cache/` of the **main project folder**, whichever worktree
+fetched them (GitHub issue #10), named by the sha256 that `data/web-sources.tsv` lists beside each address. **Look there before
+downloading a page again.** They are evidence, not a cache to clear: a page can change or disappear. Git-ignored (other people's
+copyright), so a fresh clone has none; `generate.py` prints a note when a listed one is missing. Detector scripts
 skip these rows (no tree); components need a `Stated` basis quoting the page's BOM / layout.
 Likewise `triage.md` is generated from `data/triage.tsv` by `data/triage_md.py`, which
 refuses a triage file that misses, duplicates or invents an inventory repo.
