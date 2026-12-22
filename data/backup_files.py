@@ -92,10 +92,19 @@ def listing(repo, ref):
     if d["truncated"]: raise SystemExit(f"GitHub cut the file list of {repo} short: not judged")   # never pass part of a list off as all of it
     t = {e["path"]: [e.get("size", 0), e["sha"], e["mode"]] for e in d["tree"] if e["type"] == "blob"}
     RF._add(f, json.dumps(t).encode()); return t
+class Damaged(SystemExit): pass   # ends --check, --add and --verify with its message; brief() only prints it
+def manifest(raw=None):
+    """the backup's list of its files. Stops when it can't be read or isn't such a list: an empty one would make every file look missing"""
+    f = os.path.join(RF.BACK, "ASSET-MANIFEST.json"); text = lambda x, *k: all(isinstance(x.get(i), str) for i in k)
+    try: M = json.loads(open(f, "rb").read() if raw is None else raw)
+    except (OSError, ValueError) as e: raise Damaged(f"the private backup's file list can't be read: {f} ({e})")
+    if not isinstance(M, list) or not M or not all(isinstance(x, dict) and text(x, "destination") and (text(x, "source_repo", "source_path") or "source_repo" not in x and text(x, "source_url")) for x in M):
+        raise Damaged(f"the private backup's file list is damaged, not a list of files as expected: {f}")
+    return M
 def backup():
     """repo -> {path: entry}, the set of all contents in the backup, and web addresses kept"""
     have = collections.defaultdict(dict); web = set()
-    for x in json.load(open(os.path.join(RF.BACK, "ASSET-MANIFEST.json"), encoding="utf-8")):
+    for x in manifest():
         if "source_repo" in x: have[x["source_repo"]][x["source_path"]] = x
         else: web.update((x.get("source_url"), x.get("final_url")))
     return have, web
@@ -352,7 +361,7 @@ def _add_files(s, groups, approved):
     todo = {k: v for k, v in s["miss"].items() if "all" in groups or v[0] in groups}; mb = sum(v[1] for v in todo.values())
     if len(todo) != approved: sys.exit(f"the list has {len(todo)} files now, {approved} were approved: nothing done")
     if shutil.disk_usage(B).free < mb + 5e9: sys.exit("not enough free disk space: nothing done")
-    raw = open(MF, "rb").read(); old = json.loads(raw); enc = lambda v: (json.dumps(v, ensure_ascii=False, indent=2) + "\n").encode()
+    raw = open(MF, "rb").read(); old = manifest(raw); enc = lambda v: (json.dumps(v, ensure_ascii=False, indent=2) + "\n").encode()
     if enc(old) != raw: sys.exit("the manifest is not in the expected format: nothing done")
     # two names that differ only in capitals are one file on this disk, and a file cannot sit where a folder is
     files = {norm(x["destination"]) for x in old}; folders = {"/".join(d.split("/")[:i]) for d in files for i in range(1, d.count("/") + 1)}; clash = []; jobs = []; full = {}
@@ -399,7 +408,7 @@ def _add_files(s, groups, approved):
     return not failed
 def verify():
     """every manifest entry against its file, and every file against the manifest"""
-    B = RF.BACK; M = json.load(open(os.path.join(B, "ASSET-MANIFEST.json"), encoding="utf-8")); norm = lambda d: unicodedata.normalize("NFC", d).casefold()
+    B = RF.BACK; M = manifest(); norm = lambda d: unicodedata.normalize("NFC", d).casefold()
     def one(x):
         b = RF._read(os.path.join(B, x["destination"]))
         return b is not None and len(b) == x["bytes"] and hashlib.sha256(b).hexdigest() == x["sha256"] and x.get("source_git_blob") in (None, RF.blob_hash(b))
@@ -409,13 +418,22 @@ def verify():
     print(f"backup: {len(M)} entries, {len(bad)} that do not match their file, {len(stray)} files without an entry", *bad[:5], *stray[:5], sep="\n  "); return not bad and not stray
 
 def brief():
-    """for generate.py: a reminder, it never stops anything (d 2026-12-22: there can be good reasons not to wait for the backup, such as a
-    full disk). No network, a few seconds: how many of the files the answers rest on are missing, by the saved lists in data/trees/"""
-    if not RF.BACK: return None
-    rows = modules(); more, companions = companion_repos(rows); have, _ = backup()
+    """for generate.py: a reminder of one line, or None. It never stops anything (d 2026-12-22: there can be good reasons not to wait for the
+    backup, such as a full disk), but a backup that can't be checked is said out loud, not passed over"""
+    try: return _brief()
+    except (Exception, SystemExit) as e:
+        return "WARNING: " + " ".join((str(e) if isinstance(e, Damaged) else f"the private backup could not be checked: {type(e).__name__}: {e}").split())
+def _brief():
+    """how many of the files the answers rest on are missing, by the saved lists in data/trees/. No network, a few seconds"""
+    if not RF.BACK:
+        if os.path.isdir(RF.BACKUP) and not os.environ.get("EURORACK_BACKUP"): raise Damaged(f"the private backup's file list is gone: {os.path.join(RF.BACKUP, 'ASSET-MANIFEST.json')}")
+        return None
+    have, _ = backup(); rows = modules(); more, companions = companion_repos(rows)
     trees = {r: dict.fromkeys(map(scope._s, scope._tree(r) or ())) or None for r in {x["repo"] for x in rows} | set(more)}
-    n = sum(p not in have[r] and not RF.for_agents(p) for r, p in evidence(rows, trees, companions)[0])
-    return f"note: {n} files the table's answers rest on are not in the private backup: python3 data/backup_files.py" if n else None
+    n = sum(p not in have[r] and not RF.for_agents(p) for r, p in evidence(rows, trees, companions)[0]); no = sorted(r for r in trees if trees[r] is None); out = []
+    if n: out.append(f"note: {n} files the table's answers rest on are not in the private backup: python3 data/backup_files.py")
+    if no: out.append(f"WARNING: {len(no)} repos could not be checked against the private backup, no file list in data/trees/: {', '.join(no[:3])}{' ...' if len(no) > 3 else ''}")
+    return "; ".join(out) or None
 
 def main(a):
     if a[:1] == ["--verify"]: return 0 if verify() else 1

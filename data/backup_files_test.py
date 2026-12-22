@@ -53,5 +53,18 @@ ok.append(("--verify reports a file without an entry", quiet(B.verify) is False)
 open(R.BACK + "/sources/o/r/bad.brd", "wb").write(b"right"); got.clear(); ok.append(("a run that was cut short is taken up: right file in place, only the entry is added", quiet(B.add, s("bad.brd"), ["all"], 1) is True and not got and len(M()) == n + 1))
 open(R.BACK + "/sources/o/r/a.kicad_pcb", "wb").write(b"b0ard"); ok.append(("--verify reports a damaged file", quiet(B.verify) is False))
 ok.append(("no temporary files left", not [f for d, _, fs in os.walk(R.BACK) for f in fs if ".adding" in f or f.endswith(".tmp")]))
+# ---------- the reminder in generate.py: never stops it, never silent about a damaged list ----------
+good = open(MF, "rb").read(); n = B.brief(); ok.append(("the reminder counts what is missing", n.startswith("note: ") and "WARNING" not in n))
+def warns(what): b = B.brief(); return isinstance(b, str) and b.startswith("WARNING: ") and "\n" not in b and what in b
+for name, d in {"cut off": b"{", "empty file": b"", "not text": b"\xff\xfe\x00", "an object": b"{}", "no entries": b"[]", "numbers": b"[1, 2]", "entries without names": b"[{}]", "a name that is no text": b'[{"destination": "x", "source_repo": 5, "source_path": "x"}]'}.items():
+    put(MF, d); ok.append((f"a damaged list ({name}): the reminder says so and where", warns(MF)))
+    ok.append((f"... and --check, --add, --verify stop", [quiet(B.backup), quiet(B.add, s("a.kicad_pcb"), ["all"], 1), quiet(B.verify)] == ["stopped"] * 3 and open(MF, "rb").read() == d))
+os.unlink(MF); os.mkdir(MF); ok.append(("a list that can't be opened: the reminder says so", warns(MF))); os.rmdir(MF); put(MF, good)
+keep, R.BACK, R.BACKUP, env = R.BACK, None, R.BACK, os.environ.pop("EURORACK_BACKUP", None)
+ok.append(("the backup's folder is there but its list is gone: the reminder says so", warns(MF)))
+R.BACKUP = T + "/none"; ok.append(("no backup on this machine: silent", B.brief() is None)); R.BACK = keep
+if env is not None: os.environ["EURORACK_BACKUP"] = env
+gone = B.modules()[0]["repo"]; B.scope._tree(gone); tree, B.scope._T[gone] = B.scope._T[gone], None; ok.append(("a missing file list in data/trees/ is named", gone in B.brief() and "WARNING" in B.brief())); B.scope._T[gone] = tree
+real, B.evidence = B.evidence, lambda *a: 1 / 0; ok.append(("any other fault: the reminder says so", warns("ZeroDivisionError"))); B.evidence = real
 for name, r in ok: print("ok  " if r else "FAIL", name)
 bad = sum(not r for _, r in ok); print(f"{len(ok) - bad} of {len(ok)} ok"); sys.exit(1 if bad else 0)
