@@ -539,8 +539,11 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   2. *Change to how one kind of source file is read*: the same, and every module that uses that kind (`rerun_rows.py --basis=REGEX`).
   3. *New detector rules, or a rebuilt detector*: every module.
   Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
-  quick while building, thorough when it matters. The fixed set is still being made (2026-12-22): until it exists, choose modules from
-  `data/test-set-candidates.tsv` and add some ordinary ones. Say in the report which modules were run.
+  quick while building, thorough when it matters. **The fixed set is `data/test-rows.tsv`** (2026-12-22): 100 modules of every kind of
+  source file, each with the reason it is in the set. Run it with `docker/run.sh python3 data/rerun_rows.py --test-set`; it must report 0
+  changed verdicts (`HELD` on p243, p359, p918 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
+  `--part=1/2`; two at most on this Mac). It holds no expected answers: a run is compared with `data/modules.tsv`. When a module that isn't
+  in the set shows a new fault, add it with its reason. Say in the report which modules were run.
 
 **No straight double quotes inside fields of the small TSVs** (`needs-ruling.tsv`, `skips.tsv`,
 `triage.tsv`; d, 2026-09-26): GitHub's TSV viewer stops with "Illegal quoting" on a `"` inside an

@@ -8,6 +8,7 @@ row did not record are listed under "New files", as something to look at: they n
   --search      take what the search finds, for updates that add a new kind of file and for new files that were looked at
                 (use it with --ids). Rows that share a folder, are one build of a split folder (name ends in (SMD) / (THT)) or
                 are pinned in data/comp_pins.tsv stay on their own files even then: a search would pool other boards into them.
+  --test-set    only the fixed test modules in data/test-rows.tsv (after a small fix: must report 0 changed verdicts)
   --ids=p1,p2   only these rows          --basis=REGEX  only rows whose comp_basis starts so
   --blank       only rows with no verdict          --part=i/n  every n-th row by id"""
 import os, re, subprocess, sys
@@ -15,7 +16,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import scope as SC
 for a in sys.argv[1:]:   # a mistyped option must not pass unnoticed
     if a == "--pin-all": print("note: --pin-all is no longer needed; recorded files are always used")
-    elif not re.match(r"--(apply|search|blank)$|--(ids|basis|part)=", a): sys.exit(f"rerun_rows.py: unknown option {a}")
+    elif not re.match(r"--(apply|search|blank|test-set)$|--(ids|basis|part)=", a): sys.exit(f"rerun_rows.py: unknown option {a}")
 APPLY = "--apply" in sys.argv; SEARCH = "--search" in sys.argv
 def qsplit(x):
     """split a record on tabs outside double-quoted fields (licence quotes can hold tabs)"""
@@ -43,6 +44,9 @@ TALLY = re.compile(r"smd_ic=\d+(?: panel=\d+)?")   # panel=N (PANEL_COUNT) is pa
 # path cannot move rows decided by another; only rows actually re-run get the new detector_version)
 BA = [a[8:] for a in sys.argv if a.startswith("--basis=")]
 IDS = set(",".join(a[6:] for a in sys.argv if a.startswith("--ids=")).split(",")) - {""}
+# --test-set: data/test-rows.tsv holds no expected answers; the table's own rows are what a run is compared with
+TEST = [l.split("\t")[0] for l in open("data/test-rows.tsv", encoding="utf-8").read().splitlines()[1:]] if "--test-set" in sys.argv else []
+if TEST: IDS = IDS & set(TEST) if IDS else set(TEST)
 PA = [a for a in sys.argv if a.startswith("--part=")]
 # data/comp_pins.tsv (id, file_filter, basis): rows pinned to named board files by a ruling
 PINS = {}
@@ -72,6 +76,7 @@ for n, l in enumerate(L[1:], 1):
     w.md = f[ix["module_dir"]] or "."   # never an empty field: bash read collapses empty TSV fields
     w.key = (w.repo, w.md); FOLDER.setdefault(w.key, []).append(w)
     if not DET.match(w.basis): continue
+    if w.id in TEST: TEST.remove(w.id)
     w.rec = counted(w.basis)
     if BA and not re.match(BA[0], w.basis): continue
     if IDS and w.id not in IDS: continue   # --ids=p1,p2: re-run only these rows (v23)
@@ -82,6 +87,7 @@ for n, l in enumerate(L[1:], 1):
         i, n_ = map(int, PA[0][7:].split("/"))
         if int(re.sub(r"\D", "", w.id) or 0) % n_ != i: continue
     rows.append(w)
+if TEST: sys.exit(f"rerun_rows.py: data/test-rows.tsv names rows the detector does not decide (gone, or judged by hand): {', '.join(TEST)}")
 for w in rows:   # rows whose files were picked by hand from a folder holding more: never judged on a search
     w.fixed = w.id in PINS or len(FOLDER[w.key]) > 1 or bool(re.search(r"\((SMD|THT)\)$", w.f[ix["module_name"]]))
 
