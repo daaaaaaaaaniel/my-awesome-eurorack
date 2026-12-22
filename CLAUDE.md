@@ -569,6 +569,13 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
+- **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
+  checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, repeats a short check and asks d for the
+  merge, the push and the issue to close. After d's yes: merge, test again, push, close the issue with a comment (what changed, commit, how checked, what is
+  left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
+  GitHub would close the issue by itself when the commit reaches `main`.
+- **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
+  and lets not run the full check until substantial work has been done to warrant that'). `main` can be brought up to date at any time: it publishes nothing.
 - **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
   GitHub whether the repos marked `RECHECK ALLOWED` in `triage.tsv` / `skips.tsv` changed since they were last looked at, and
   lists only those. Look at each one listed, then record it: `python3 data/recheck.py --looked REPO [FOLDER] 'RESULT'`
