@@ -12,6 +12,7 @@ A card with no decision line is left for the next chunk. Rows get the next free 
 """
 import csv, json, os, re, subprocess, sys
 from datetime import date
+import repofile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 csv.field_size_limit(10**8)
@@ -31,6 +32,7 @@ nid = max(int(m["id"][1:]) for m in mods if re.fullmatch(r"p\d+", m["id"])) + 1
 def comp_for(repo, d, filt):
     line = f"{repo}\t{d}\t{filt}\n"
     run = subprocess.run(["bash", os.path.join(HERE, "components.sh")], input=line, capture_output=True, text=True, timeout=150); out = run.stdout
+    repofile.show_notes(run.stderr)
     if run.returncode == 3: sys.exit(run.stderr.strip())   # a spreadsheet tool is missing (sheets.py): nothing written
     f = (out.strip().splitlines() or [""])[-1].split("\t")
     return {"components": f[2], "comp_basis": f[3], "comp_conf": f[4], "detector_version": f[5]} if len(f) >= 6 else None
@@ -84,7 +86,7 @@ if new and "panel" in cols:
     inp = "".join(f"{r['id']}\t{r['repo']}\t{r.get('module_dir') or '.'}\n" for r in new)
     pp = subprocess.run(["python3", os.path.join(HERE, "panel_photos.py")], input=inp, capture_output=True, text=True, timeout=900)
     if pp.returncode: sys.exit(f"commit_chunk.py: nothing written - {pp.stderr.strip()[-300:]}")
-    pp = pp.stdout
+    repofile.show_notes(pp.stderr); pp = pp.stdout
     got = {l.split("\t")[0]: l.rstrip("\n").split("\t") for l in pp.splitlines() if l.strip()}
     for r in new:
         o = got.get(r["id"])

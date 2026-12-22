@@ -32,7 +32,7 @@ class Failed(Exception): code = 1     # says nothing about the file
 
 NAMES = {"claude.md", "claude.local.md", "agents.md", "agent.md", "gemini.md", "skill.md", "llms.txt", "llms-full.txt", ".mcp.json",
          ".cursorrules", ".windsurfrules", ".clinerules", "copilot-instructions.md", "skills-lock.json"}
-SUFFIX = (".instructions.md", ".prompt.md", ".mdc", ".agent.md", ".chatmode.md")
+SUFFIX = ("agents.md", ".instructions.md", ".prompt.md", ".mdc", ".agent.md", ".chatmode.md")
 DIRS = {".claude", ".cursor", ".codex", ".agents", ".windsurf", ".clinerules", ".roo", ".gemini", ".continue", "skills"}
 def for_agents(path):
     p = path.lower().split("/")
@@ -216,6 +216,11 @@ def get_or_none(repo, ref, path):
     try: return get(repo, ref, path)
     except Missing: return None
     except (Skipped, Failed) as e: say(e); return None
+NOTES = ("unreadable: ", "not fetched: ", "skipped: ", "note: ", "repofile.py: ")
+def show_notes(err):
+    """pass on a helper script's messages: a script that captures its helpers' output must not hide a skipped or unfetched file"""
+    for l in dict.fromkeys(err.splitlines()):
+        if l.startswith(NOTES): print(l, file=sys.stderr, flush=True)
 def say(e): print(("skipped: " if isinstance(e, Skipped) else "not fetched: ") + str(e), file=sys.stderr, flush=True)
 def size(repo, ref, path):
     if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")

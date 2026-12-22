@@ -41,7 +41,11 @@ R._lost[0] = "/x"; ok.append(("main checkout out of reach: stops and makes none"
 R._main_checkout = lambda: T; os.makedirs(T + "/.git"); os.environ.pop("EURORACK_BACKUP"); had = T + "/.git/file-store-used-with-backup"
 open(had, "w").close(); ok.append(("store and backup both gone since: stops and makes none", stops() and not os.path.exists(R.STORE))); os.unlink(had)
 ok.append(("new copy of the repo: starts a store by itself", not stops() and os.path.isdir(R.STORE + "/trees"))); R.STORE, R.BACK = S, B; sys.stderr = sys.__stderr__
-AI = ["CLAUDE.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
+import contextlib, io
+e = io.StringIO()
+with contextlib.redirect_stderr(e): R.show_notes("skipped: a/b CLAUDE.md: x\nnoise\nnot fetched: a/b c.csv: y\nskipped: a/b CLAUDE.md: x\n")
+ok.append(("a helper's skipped / not fetched messages are passed on", e.getvalue() == "skipped: a/b CLAUDE.md: x\nnot fetched: a/b c.csv: y\n"))
+AI = ["CLAUDE.md", "AMY_AGENTS.md", "a/agents.MD", ".claude/settings.json", "x/.agents/skills/y.json", ".github/prompts/a.md", "llms.txt", "a/b.mdc", ".mcp.json"]
 NOT = ["README.md", ".github/README.md", "bummbummgarage.github.io/index.md", "agent-orange/board.brd", "claude/board.kicad_pcb", ".github/workflows/a.yml"]
 ok.append(("paths for AI agents", all(map(R.for_agents, AI)) and not any(map(R.for_agents, NOT))))
 for n, r in ok: print("ok  " if r else "FAIL", n)
