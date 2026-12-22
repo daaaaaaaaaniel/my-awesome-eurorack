@@ -1,0 +1,101 @@
+id	source	why
+p03	KiCad	solder-stencil copy of the board, not counted
+p31	KiCad	once misread; SMD build of a split folder
+p69	KiCad	once misread; panel parts only
+p84	KiCad	SMD / THT build in a shared folder
+p179	KiCad	autosave copy, not counted
+p180	KiCad	shared folder, three modules
+p181	KiCad	shared folder; its board name is the end of another board's name
+p236	KiCad	faceplate board, not counted
+p243	KiCad	hand note after the tally (HELD)
+p278	KiCad	once misread; both
+p282	KiCad	the only SMD parts are panel parts
+p298	KiCad	ordinary
+p321	KiCad	shared folder, KiCad beside Eagle
+p340	KiCad	ordinary
+p359	KiCad	hand note after the tally (HELD); panel parts only
+p392	KiCad	ordinary
+p431	KiCad	two boards; falsely changed 2026-12-22
+p486	KiCad	empty KiCad board (under 100 bytes) in the folder
+p511	KiCad	board outside the module's folder
+p525	KiCad	shared folder; falsely changed 2026-12-22
+p536	KiCad	both; HTML parts list beside KiCad
+p540	KiCad	seven boards pooled
+p851	KiCad	accent in a file name; backup copy skipped
+p918	KiCad	hand note after the tally (HELD); three boards
+p948	KiCad	accent in the folder name; backup copies counted
+p1111	KiCad	once misread: 7-segment display
+p1147	KiCad	pinned to one of two boards
+p1165	KiCad	falsely changed 2026-12-22
+p1166	KiCad	ordinary
+p1175	KiCad	stopped the script on the Mac 2026-12-22; pinned file outside the module's folder, old version under the same name
+p1186	KiCad	ordinary; TEXT is normal here: a run also names the faceplate board, the table does not yet (same verdict)
+p1193	KiCad	pinned to two stacked boards
+p1199	KiCad	stopped the script on the Mac 2026-12-22
+p1223	KiCad	stopped the script on the Mac 2026-12-22; panel parts only
+p1237	KiCad	pinned to carrier + MCU board
+p1252	KiCad	pinned to v2; v1 has the same file name
+p1260	KiCad	ordinary
+p01	EasyEDA	zipped source
+p10	EasyEDA	KiCad faceplate beside EasyEDA board
+p116	EasyEDA	schematic only, no board file
+p117	EasyEDA	three boards
+p118	EasyEDA	part with an unknown package
+p186	EasyEDA	repo gone from GitHub
+p217	EasyEDA	three boards, a name in common
+p310	EasyEDA	ordinary
+p623	EasyEDA	ordinary
+p630	EasyEDA	zipped source, two boards; both
+p1134	EasyEDA	zip inside a zip
+p1184	EasyEDA	ordinary; spaces in the file names
+p26	Eagle	solder-stencil copy of the board, not counted
+p197	Eagle	once misread
+p224	Eagle	ordinary; faceplate board, not counted
+p237	Eagle	panel parts only
+p254	Eagle	two boards; iBOM beside Eagle
+p306	Eagle	ordinary
+p384	Eagle	older version set aside
+p517	Eagle	ordinary; 0HP
+p596	Eagle	pinned to two of five boards
+p781	Eagle	shared folder of 24 modules; both
+p788	Eagle	shared folder of 24 modules; panel parts only
+p795	Eagle	shared folder of 24 modules; two boards
+p857	Eagle	two boards; older version set aside
+p891	Eagle	shared folder of 4 modules
+p930	Eagle	pinned to one board; the only SMD parts are panel parts
+p944	Eagle	shared folder of 27 modules
+p1053	Eagle	SMD build in a shared folder
+p1085	Eagle	hand note after the tally (HELD); shared folder
+p1141	Eagle	pinned: a faulty version is left out
+p1155	Eagle	ordinary
+p204	iBOM	ordinary
+p316	iBOM	ordinary
+p410	iBOM	pinned: version placed inside the file name
+p574	iBOM	parts list from html-boms.tsv
+p580	iBOM	the only SMD parts are panel parts; both
+p675	iBOM	panel parts only; iBOM beside KiCad
+p774	iBOM	both
+p882	iBOM	pinned: version placed inside the file name
+p1124	iBOM	iBOM beside KiCad; faceplate board, not counted
+p1145	iBOM	ordinary
+p175	BOM	csv; older version set aside; parts without a package
+p285	BOM	markdown table
+p377	BOM	ordinary; csv
+p604	BOM	xlsx; older version set aside; blank
+p695	BOM	named after the module, from html-boms.tsv
+p705	BOM	older version set aside
+p721	BOM	HTML table
+p732	BOM	ods (LibreOffice); THT
+p804	BOM	one text file shared by many modules; blank
+p883	BOM	ods (LibreOffice); blank
+p1129	BOM	gerbers show SMD pads
+p1153	BOM	pinned csv; blank
+p1161	BOM	pinned xlsx, a second copy left out
+p1185	BOM	ordinary; xlsx; both
+p542	gerbers	the only one decided by gerbers
+p185	none	empty KiCad board (under 100 bytes)
+p201	none	ordinary: nothing to read
+p207	none	gerbers without a paste layer
+p229	none	Eagle board in a format that cannot be read; TEXT is normal on the Mac only: extra spaces before the file size
+p257	none	gerbers show SMD pads
+p416	none	ordinary: nothing to read

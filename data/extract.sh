@@ -1,6 +1,8 @@
 #!/bin/bash
 # For each line on stdin ("owner/repo" or "owner/repo<TAB>module_dir"): locate that
 # module's README / LICENSE / BOM from the saved tree, fetch them raw, save signal lines.
+# Known gap (2026-12-22): grep skips, without a message, a README line that holds letters in another encoding than UTF-8; the other lines
+# are found. None of the 1,358 README / licence files on disk had one; 546 more were not on disk and not checked. Left as it is.
 DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = repo/data
 INV="${INV:-$DATA/inventory.tsv}"
 TREES="${TREES:-$DATA/trees}"
