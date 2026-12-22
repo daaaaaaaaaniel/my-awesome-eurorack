@@ -68,7 +68,7 @@ if os.path.exists(os.path.join(HERE, "skip-panels.tsv")):
     for _r in csv.DictReader(open(os.path.join(HERE, "skip-panels.tsv"), newline="", encoding="utf-8"), delimiter="\t"):
         for _i in _r["id"].split(","):
             if _i.strip(): SKIPP.setdefault(_i.strip(), []).append((_r["repo"], _r["skip_dir"].strip("/")))
-# d's hand additions of photos (data/photo-includes.tsv: id, path, basis), keyed by row id because the file may lie
+# photos added by hand by Claude sessions, often at d's request (data/photo-includes.tsv: id, path, basis), keyed by row id because the file may lie
 # outside the row's scope (Digital S&H: module_dir .../PDFS, photo in the sibling IMAGES/ folder; d 2026-09-28 01:42)
 PINC = {}
 if os.path.exists(os.path.join(HERE, "photo-includes.tsv")):
