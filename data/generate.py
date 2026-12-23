@@ -301,7 +301,7 @@ for i,m in enumerate(mods, start=n_frozen+1):
     # no schematic or EDA source either. "blocks a parts order" was simply untrue.
     has_source = bool(m["schematic"]) or bool(m["layout"])
     if m["bom"] != "y" and not has_source:
-        fu = ("**no BOM and no schematic/EDA source** — nothing to derive a parts list from. " + fu).strip()
+        fu = ("**no BOM and no schematic/EDA source** — nothing to derive a BOM from. " + fu).strip()
     lines.append("| {} | {} · {} | `{}` @ `{}` ({}) | {} | `{}` / sch={} | {} | **{}** · {} · **{}** | {} | {} | {} |".format(
         i, cell(m["creator"]), cell(m["module_name"]), m["repo"], m["sha"], m["date"],
         cell(m["type_basis"]), cell(m["layout"] or "—"), m["schematic"] or "—",
@@ -317,6 +317,12 @@ if os.path.exists(_cpl):
     _seen = {l.split("\t")[0] for l in open(_cpl, encoding="utf-8")}
     _un = [m["id"] for m in mods if m["comp_basis"].startswith("kicad footprints") and m["id"] not in _seen]
     if _un: print(f"note: {len(_un)} KiCad rows not in the SMT-assembly audit yet ({', '.join(_un[:5])} ...): run python3 data/cpl_audit.py")
+# A generated BOM's link line says whether the designer has one too; it goes out of date when that is found later (d 2026-12-23).
+_bl = [l.split("\t") for l in open(os.path.join(REPO, "data", "bom-links.tsv"), encoding="utf-8")]
+_own = {f[0] for f in _bl if len(f) > 3 and not f[2].startswith("generated from")}
+_old = sorted({f[0] for f in _bl if len(f) > 3 and f[0] in _own and "the repo ships no BOM file" in f[3]})
+if _old: print(f"note: data/bom-links.tsv says 'the repo ships no BOM file' where the designer's own is linked: {', '.join(_old)}. Make it "
+               "'the designer's own BOM is linked too'")
 # How many files the answers rest on are not in the private backup (d 2026-12-22). A reminder: it never stops anything, and says
 # nothing on a machine without the backup.
 sys.path.insert(0, os.path.join(REPO, "data")); import backup_files

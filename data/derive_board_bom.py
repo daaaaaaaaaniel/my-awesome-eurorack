@@ -250,7 +250,7 @@ def missing_text(design):
 
 def first_text(design, r, sha, size, has_designers_list):
     """what the link line says about <id>.tsv"""
-    other = "the designer's own parts list is linked too" if has_designers_list else "the repo ships no BOM file"
+    other = "the designer's own BOM is linked too" if has_designers_list else "the repo ships no BOM file"
     text = f"data/derive_board_bom.py from {names(design.lists, r)} at {sha[:7]} ({design.kind}; {other}); {size}"
     if len(design.lists) > 1: text += "; boards listed apart: " + ", ".join(f"{base(f)} {len(ps)}" for f, ps in design.lists)
     return text + schematic_text(design, r) + missing_text(design) + "".join("; " + n for n in design.notes)

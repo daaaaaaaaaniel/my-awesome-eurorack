@@ -750,6 +750,23 @@ p13	monome/ansible-hardware	1492cb9	eagle	ansible.brd	ansible.brd	S2,S3	2		switc
 p13	monome/ansible-hardware	1492cb9	eagle	ansible.brd	ansible.brd	U1,U2,U3,U4,U5,U6,U7,U8,U9,U10	10	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	tht	3									
 p13	monome/ansible-hardware	1492cb9	eagle	ansible.brd	ansible.brd	USB	1	SHAPES_PONY_MOLEX-USB-VERT	monome_modular:SHAPES_PONY_MOLEX-USB	tht	7									
 p13	monome/ansible-hardware	1492cb9	eagle	ansible.brd	ansible.brd	X1	1	SSW-110-02-S-S	con-samtec:SSW-110-02-S-S	tht	10		SSW-110-02-S-S					OC_NEWARK:11P9482		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		C1,C2,C4,C5,C7,C8,C9,C10	8	100n	C0402									PN:CL05B104KO5NNNC		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		C3,C6,C13	3	1n	C0402									PN:GRM155R71H102KA01D		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		D1,D3,D4	3	BAS70-04	SOT23									PN:BAS70-04TPMSCT-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		IC1	1	TL074	SO14									PN:296-1283-6-nd		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		IC2	1	OPA4171A	SO14									PN:296-29037-1-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		IC4	1	TL072	SO8									PN:296-1282-6-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		JP1	1		2X10									PN:609-3221-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		LED1,LED2,LED3,LED4,LED5	5	ORANGE	CHIP-LED0603									PN:APT1608SYCK		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		LED6,LED7,LED8,LED10,LED11	5	WHITE	CHIP-LED0603									PN:LTW-C191TS5		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		R1,R2,R3,R8,R11,R13,R14,R22,R44,R67,R75	11	1k	R0402									PN:311-1.00KLRTR-ND‎		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		R4,R5,R16,R17,R73	5	30k	R0402									PN:311-30.0KLRTR-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		R6,R7,R18,R19,R20,R21,R23,R39,R40,R41,R42,R43,R45,R48,R49,R70,R71,R72,R74	19	10k	R0402									PN:RC0402FR-0710KL		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		R9,R10,R12,R15,R37,R38,R46,R47	8	20k	R0402									PN:311-20.0KLRTR-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		S1,S2,S3	3		B3F-10XX									PN:450-1655-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		U1,U2,U3,U4,U5,U6,U7,U8,U9,U10	10	JACK	JACK									PN:WQP-PJ398S-BM		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		USB	1	USB-VERT	MOLEX-USB									PN:WM8672-ND		
+p13	monome/ansible-hardware	1492cb9	bom	ansible.ods		X1	1	1x10	1x10-header									PN:S1012EC-10-ND		
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	C1,C3,C7,C18,C21,C26,C30,C31,C41,C42,C46,C47,C50,C56	14	100n	rc-master-smd:C0402	smd	2									
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	C4,C6,C22,C24,C28,C44	6	10u	rc-master-smd:C1206/T	smd	2									
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	C5	1	4.7u	rc-master-smd:C1206/T	smd	2									
@@ -778,6 +795,32 @@ p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	U6	1	BAS70-04	diod
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	U40	1	ADP3339	monome-inc:SOT223	smd	4									
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	X1	1	2510-	con-3m:PAK100/2500-10	tht	10	3M	2510-6002UB					OC_FARNELL:9838244 | OC_NEWARK:46F4725		
 p13	monome/ansible-hardware	1492cb9	eagle	runes.brd	runes.brd	Y1	1	12mhz	crystal:HC49UP	smd	2									
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C1,C3,C7,C18,C21,C26,C30,C31,C41,C42,C46,C47,C50,C56	14	100n	C0402									Part Number:CL05B104KO5NNNC		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C4,C6,C22,C24,C28,C44	6	10u	C1206/T									Part Number:1276-1075-2-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C5	1	4.7u	C1206/T									Part Number:F931C475KAA		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C8,C13,C14,C15	4	2.7n	C0402									Part Number:GRM155R71H272KA01D		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C9,C48,C55	3	2.2u	C0603									Part Number:490-10731-2-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C10,C12,C16,C17,C45,C52,C53,C54	8	33n	C0402									Part Number:CL05B333KA5NNNC		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C11	1	470p	C0402									Part Number:UMK105B7471KV-F		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C19,C20	2	22p	C0402									Part Number:C0402C220J4GACTU		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		C49,C51	2	4.7u	C0603									Part Number:CL10A475KO8NNNC		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		IC2	1	OKI-78SR	TO220V									Part Number:811-2692-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		JP1	1		2X10									Part Number:S7078-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		JP2	1		2X03									Part Number:609-3218-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		JP3	1		1X10									Part Number:S7008-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		PF1,PF2	2	PTC-F0805-15V	F0805									Part Number:507-1805-2-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		R1,R2	2	47k	R0402									Part Number:RC0402FR-0747KL		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		R3,R4,R6,R8,R10,R40	6	10k	R0402									Part Number:RC0402FR-0710KL		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		R5,R7,R9,R11	4	20k	R0402									Part Number:311-20.0KLRTR-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		R41,R42,R45	3	0	R0402									Part Number:RC0402JR-070RL		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		R43,R44	2	39	R0402									Part Number:311-39.0LRTR-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		U1	1	TPS2021	SO08									Part Number:TPS2021DR		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		U2	1	AT32UC3B064/0128/0256	TQFP64-10X10									Part Number:AT32UC3B0512-A2UT		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		U3,U4	2	AD5687R	TSSOP16									Part Number:AD5687RBRUZ-RL7		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		U6	1	BAS70-04	SOT23									Part Number:BAS70-04TPMSCT-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		U40	1	ADP3339	SOT223									Part Number:ADP3339AKCZ-3.3-R7		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		X1	1	2510-	PAK100/2500-10									Part Number:ED1543-ND		
+p13	monome/ansible-hardware	1492cb9	bom	runes.ods		Y1	1	12mhz	HC49UP									Part Number:ECS-120-18-5PX-TR		
 p26	bpcmusic/TXb	9f9e9b7	bom	TXb BOM.csv	board/TELEXb.v1.2.brd		6									67996-406HLF				
 p26	bpcmusic/TXb	9f9e9b7	bom	TXb BOM.csv	board/TELEXb.v1.2.brd		1									AZ1117CH-3.3TRG1				
 p26	bpcmusic/TXb	9f9e9b7	bom	TXb BOM.csv	board/TELEXb.v1.2.brd		2									CRCW12062K20FKEA				
@@ -4487,6 +4530,14 @@ p94	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Patch_Bay/Patch_
 p94	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_pcb	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_pcb	J9	1	Conn_02x06_Odd_Even	Pin_Headers:Pin_Header_Straight_2x06_Pitch2.54mm	tht	12									
 p94	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_sch	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_pcb	J1,J2,J3,J4,J5,J6,J7,J8	8	AudioJack1_Switch	Custom_Library:Mono_Jack_3.5mm_Switch_Switchcraft_35RAPC2AH3											
 p94	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_sch	Surface Mount Designes/Patch_Bay/Patch_Bay.kicad_pcb	J9	1	Conn_02x06_Odd_Even	Pin_Headers:Pin_Header_Straight_2x06_Pitch2.54mm											
+p95	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	C1,C2,C3,C4,C5,C6,C7,C8,C9,C10	10	2200uF	Custom_Library:CP_Elec_18 x 21.5	smd	2									
+p95	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J1,J2,J3,J4,J5,J6,J7,J8,J9,J10	10	Conn_02x08_Odd_Even	Socket_Strips:Socket_Strip_Straight_2x08_Pitch2.54mm	tht	16									
+p95	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J11,J12,J13,J14,J15,J16,J17,J18,J19,J20	10	Conn_02x05_Odd_Even	Socket_Strips:Socket_Strip_Straight_2x05_Pitch2.54mm	tht	10									
+p95	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J21	1	Screw_Terminal_01x04	Connectors_Terminal_Blocks:TerminalBlock_bornier-4_P5.08mm	tht	4									
+p95	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	C1,C2,C3,C4,C5,C6,C7,C8,C9,C10	10	2200uF	Custom_Library:CP_Elec_18 x 21.5											
+p95	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J1,J2,J3,J4,J5,J6,J7,J8,J9,J10	10	Conn_02x08_Odd_Even	Socket_Strips:Socket_Strip_Straight_2x08_Pitch2.54mm											
+p95	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J11,J12,J13,J14,J15,J16,J17,J18,J19,J20	10	Conn_02x05_Odd_Even	Socket_Strips:Socket_Strip_Straight_2x05_Pitch2.54mm											
+p95	BruteClaw/Analog-Synth	6f3befd	kicad-sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_sch	Surface Mount Designes/Power_Distribution/Power_Distribution.kicad_pcb	J21	1	Screw_Terminal_01x04	Connectors_Terminal_Blocks:TerminalBlock_bornier-4_P5.08mm											
 p96	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	C1,C4,C5	3	2200uF	Custom_Library:CP_Elec_18 x 21.5	smd	2									
 p96	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	C2,C6,C7,C14,C15,C16	6	10uF	Capacitors_SMD:CP_Elec_5x5.3	smd	2									
 p96	BruteClaw/Analog-Synth	6f3befd	kicad	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	Surface Mount Designes/Power_Supply/Power_Supply.kicad_pcb	C3,C9,C17,C18,C19	5	0.1uF	Capacitors_SMD:C_1206_HandSoldering	smd	2									
@@ -6978,6 +7029,19 @@ p206	StudioKAT/VintageDualVCA	593fbcd	kicad-sch	v1.0/KiCAD/Vintage Dual VCA_v1.0
 p206	StudioKAT/VintageDualVCA	593fbcd	kicad-sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_pcb	U1	1	LM13700MX/NOPB	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm					C174050						
 p206	StudioKAT/VintageDualVCA	593fbcd	kicad-sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_pcb	U2	1	CJ431	Package_TO_SOT_SMD:SOT-23					C3113						
 p206	StudioKAT/VintageDualVCA	593fbcd	kicad-sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_sch	v1.0/KiCAD/Vintage Dual VCA_v1.0/Vintage Dual VCA_v1.0.kicad_pcb	U3,U4,U5,U6,U7	5	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm					C6961						
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		C1,C2	2	18pF												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		C3	1	22uF 25V												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		C4,C5	2	.1uF												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		D1,D2,D3,D4,D5,D6,D7,P1,P2,P4,U1,U2,VR1	13													
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		R1,R7,R9,R12	4	2K												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		R2,R6,R8,R13,R14	5	1K												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		R3,R4,R10	3	100K												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		R5	1	20K												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		R11	1	1R0												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		U3	1	DAC												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Main Board v1.1.csv		X1	1	20MHZ												
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Panel Board v1.1.csv		J1,J2,J3,J4,SW1,SW2	6													
+p207	Synthrotek/ADSR	3d6cc01	bom	Hardware/BOMs/ADSR Panel Board v1.1.csv		R1,R2,R3,R4	4	10k												
 p208	TOILmodular/EurorackVCPanner	cd9b7c2	bom	BOM/BOM.md			12	0.1uF												
 p208	TOILmodular/EurorackVCPanner	cd9b7c2	bom	BOM/BOM.md			14	100K												
 p208	TOILmodular/EurorackVCPanner	cd9b7c2	bom	BOM/BOM.md			8	100R												
@@ -12213,6 +12277,31 @@ p310	terrabite3/BB8	0d2ce5d	easyeda-sch	BB8_schematic.json	BB8_PCB.json	U1	1	CD4
 p310	terrabite3/BB8	0d2ce5d	easyeda-sch	BB8_schematic.json	BB8_PCB.json	U2	1	TL072	DIP8			TI	TL072IP	C110329						
 p310	terrabite3/BB8	0d2ce5d	easyeda-sch	BB8_schematic.json	BB8_PCB.json	U3	1	CD4022BCN	DIP16											
 p310	terrabite3/BB8	0d2ce5d	easyeda-sch	BB8_schematic.json	BB8_PCB.json	VR1,VR2,VR3,VR4,VR5,VR6,VR7,VR8	8	ALPHA 9MM VERTICAL	ALPHA9MM				Alpha 9mm							
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	C3	1	100n	Capacitor_SMD:C_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	C4	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	D1,D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	D3,D4,D5,D6,D7,D8	6	1N4148	Diode_SMD:D_SOD-323_HandSoldering											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	D9	1	Zener 5.1V	Diode_SMD:D_MiniMELF											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	D10	1	LED_GREEN	LED_THT:LED_D3.0mm											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	J2,J3,J4	3	AudioJack2_SwitchT	Eurorack:AudioJack2_Tayda_A-2566											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	J5,J7,J9	3	Conn_01x03_Socket	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	J6,J8,J10	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	Q1,Q2,Q3	3	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R1,R2,R20	3	10	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R3,R9	2	1M	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R4	1	1.2M	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R5,R6,R12,R14	4	22K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R7	1	220	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R8	1	100K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R10	1	10K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R11,R16	2	220K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R13,R18,R19	3	1K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R15	1	4.7K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	R17	1	120K	Resistor_SMD:R_0805_2012Metric											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112											
+p311	thismatters/EurorackClockDiv2	f8e5ebe	bom	clkdiv2.csv	clkdiv2.kicad_pcb	U1	1	4017	Package_SO:TSSOP-16_4.4x5mm_P0.65mm											
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad	clkdiv2.kicad_pcb	clkdiv2.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	tht	2									
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad	clkdiv2.kicad_pcb	clkdiv2.kicad_pcb	C3	1	100n	Capacitor_SMD:C_0805_2012Metric	smd	2									
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad	clkdiv2.kicad_pcb	clkdiv2.kicad_pcb	C4	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	tht	2									
@@ -12268,6 +12357,52 @@ p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad-sch	clkdiv2.kicad_sch	clkdiv2.k
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad-sch	clkdiv2.kicad_sch	clkdiv2.kicad_pcb	R17	1	120K	Resistor_SMD:R_0805_2012Metric											
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad-sch	clkdiv2.kicad_sch	clkdiv2.kicad_pcb	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112											
 p311	thismatters/EurorackClockDiv2	f8e5ebe	kicad-sch	clkdiv2.kicad_sch	clkdiv2.kicad_pcb	U1	1	4017	Package_SO:TSSOP-16_4.4x5mm_P0.65mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	C3,C4,C11,C13,C19,C20,C21,C22,C23,C24,C25	11	100n	Capacitor_SMD:C_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	C5	1	10n	Capacitor_SMD:C_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	C6,C9,C12	3	1n	Capacitor_SMD:C_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	C7,C8,C10	3	470n box	Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	D1,D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	D3,D14	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	D4,D5,D6,D7,D8,D9,D10,D11,D12,D13	10	LED_GREEN	LED_THT:LED_D3.0mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	FB1,FB2	2	70 Ohm	Inductor_SMD:L_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J2	1	cv	Eurorack:AudioJack2_Tayda_A-2566											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J3	1	clock	Eurorack:AudioJack2_Tayda_A-2566											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J4	1	out	Eurorack:AudioJack2_Tayda_A-2566											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J5	1	noise	Eurorack:AudioJack2_Tayda_A-2566											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J6,J7	2	Conn_02x08_Odd_Even	Eurorack:PinHeader_2x08_P2.54mm_Vertical											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	J8	1	pulse	Eurorack:AudioJack2_Tayda_A-2566											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	Q1	1	BC547	Package_TO_SOT_THT:TO-92_Inline_Wide											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	Q2	1	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R3,R4,R10,R18,R25,R26,R27,R34	8	10K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R5,R7,R11,R17,R21,R29	6	100K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R6	1	51K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R8	1	8.2K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R9	1	470	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R12	1	3.9K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R13	1	5.1K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R14	1	3.3K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R15,R16	2	1.6K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R19,R32	2	470K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R20,R22,R24	3	1K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R23,R33	2	2.2K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R28	1	47K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R30	1	68K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	R31	1	15K	Resistor_SMD:R_0805_2012Metric											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	RN1	1	2.2K	Resistor_THT:R_Array_SIP9											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	RV1,RV2	2	B50K	Eurorack:Potentiometer_RV16AF-41-15R1											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	RV3	1	5K	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	SW2	1	SW_SPDT_MSM	Eurorack:Switch_SPDT_1M_Solder_Lug											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U1,U5,U14	3	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U2	1	DAC0800_SOIC	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U3	1	TL431DBZ	Package_TO_SOT_SMD:SOT-23											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U4	1	4016	Package_SO:TSSOP-14_4.4x5mm_P0.65mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U6,U7	2	4015	Package_SO:TSSOP-16_4.4x5mm_P0.65mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U8,U11	2	L78L09_SOT89	Package_TO_SOT_SMD:SOT-89-3											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U9,U10	2	4050	Package_SO:TSSOP-16_4.4x5mm_P0.65mm											
+p312	thismatters/EurorackTuringMachine	a110418	bom	turing-machine.csv	turing-machine.kicad_pcb	U12,U13	2	4081	Package_SO:TSSOP-14_4.4x5mm_P0.65mm											
 p312	thismatters/EurorackTuringMachine	a110418	kicad	turing-machine.kicad_pcb	turing-machine.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	tht	2									
 p312	thismatters/EurorackTuringMachine	a110418	kicad	turing-machine.kicad_pcb	turing-machine.kicad_pcb	C3,C4,C11,C13,C19,C20,C21,C22,C23,C24,C25	11	100n	Capacitor_SMD:C_0805_2012Metric	smd	2									
 p312	thismatters/EurorackTuringMachine	a110418	kicad	turing-machine.kicad_pcb	turing-machine.kicad_pcb	C5	1	10n	Capacitor_SMD:C_0805_2012Metric	smd	2									
@@ -16389,6 +16524,24 @@ p379	maasijam/MONOFA	b645fdf	bom	MONOFA/BOM_monofa_v1.0_revE.csv		R16,R17,R18,R1
 p379	maasijam/MONOFA	b645fdf	bom	MONOFA/BOM_monofa_v1.0_revE.csv		R20	1		0603						71-CRCW06030000Z0EAH					
 p379	maasijam/MONOFA	b645fdf	bom	MONOFA/BOM_monofa_v1.0_revE.csv		S1,S2,S3	3		C&K SWITCH						611-D6L90F2LFS					
 p379	maasijam/MONOFA	b645fdf	bom	MONOFA/BOM_monofa_v1.0_revE.csv		S4	1		Tested											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C15,C16,C17,C18,C19,C28,C29,C30,C31,C32,C33	24		C_0805											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		C14,C20,C21,C22,C23,C24,C25,C26,C27,C34,C35,C36,C38	13		SMD-1206_Pol1.4mmnew											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		D2	1		LED_0805											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		D3,D4	2		D_SOD-123											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		D5	1		SOT-23											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		IN!,JACK3,JACK4,JACK5,JACK6,JACK7,OUT	7		ERTHENVAR-JACK											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		L1	1		L_0603											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		P1	1		PIN_ARRAY_5x2											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		P45	1		SIL-4											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		R1,R2,R3,R4,R5,R6,R7,R9,R10,R11,R13,R14,R15,R17,R18,R24,R26,R27,R28,R29,R30,R31,R32,R33,R34	25		R_0805											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		R8,R12,R16	3		SM0805											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		RV1,RV2,RV3,RV4,RV5	5		RV1											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		SIL-1	1		SIL-1											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		U5,U6,U9,U10	4		SOIC-8_3.9x4.9mm_Pitch1.27mm											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		U7,U8	2		TO-252-2_Rectifier											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		U14	1		LQFP-64_10x10mm_Pitch0.5mm											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		X1	1		Q_49U3HMS											
+p381	microresearch/WORM	1e899db	bom	revival/new_worm3.csv		audioint1	1		SSOP-28_5.3x10.2mm_Pitch0.65mm											
 p381	microresearch/WORM	1e899db	kicad	revival/new_worm3.kicad_pcb	revival/new_worm3.kicad_pcb	C1,C2,C3,C4,C5,C9,C10,C11,C32,C33	10	100N	Capacitors_SMD:C_0805	smd	2									
 p381	microresearch/WORM	1e899db	kicad	revival/new_worm3.kicad_pcb	revival/new_worm3.kicad_pcb	C6,C7,C8,C12,C19	5	1N	Capacitors_SMD:C_0805	smd	2									
 p381	microresearch/WORM	1e899db	kicad	revival/new_worm3.kicad_pcb	revival/new_worm3.kicad_pcb	C13,C15,C16,C17,C18	5	100nF	Capacitors_SMD:C_0805	smd	2									
@@ -24965,6 +25118,23 @@ p613	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1181 Dual VCA/1181 
 p613	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1181 Dual VCA/1181 BOM.xlsx		Q1,Q2	2		TO-92_Inline_Wide											
 p613	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1181 Dual VCA/1181 BOM.xlsx		RV1,RV2	2		B100k Potentiometer											
 p613	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1181 Dual VCA/1181 BOM.xlsx		U1,U2,U3	3		DIP-14_W7.62mm_LongPads											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		D5,D6,D7,D8,D9,D10,D11,D12	8		LED_D5.0mm											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		J18,J19,J20,J21	4		PinHeader_1x08_P2.54mm_Vertical											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		R61,R62,R63,R64	4		Resistor (preferable metal film 0.25W)											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		RV1,RV2,RV3,RV4,RV5	5		Potentiometer_Alps_RK09K											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		SW1,SW2,SW3,SW4	4		SPDT SWITCH ON-ON											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA DAUGHTER BOARD.csv		SW5,SW6,SW7,SW8	4		DPDT SWITCH ON-ON											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		C1,C2	2		Electrolytic Capacitor											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14	12		Ceramic Capacitor											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		D1,D2,D3,D4	4		ZENER DIODE BZX55C2V0 Make sure its the 2v version											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		FB1,FB2,R1,R2,R3,R4,R5,R6,R7,R8,R33,R34,R35,R36,R37,R38,R39,R40,R41,R42,R43,R44,R45,R46,R47,R48,R56,R57,R58,R59,R60,R65,R66,R67,R68,R69,R70,R71,R72	39		Resistor (preferable metal film 0.25W)											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		J1	1		Multicomp_MC9A12-1034_2x05_P2.54mm_Vertical											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		J2,J3,J4,J5	4		PinHeader_1x08_P2.54mm_Vertical											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		J6,J7,J8,J9,J10,J11,J12,J13,J14,J15,J16,J17,J22	13		JACK SOCKETS											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		Q1,Q2,Q3,Q4	4		TO-92_Inline_Wide											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R49,R50,R51,R52,R53,R54,R55	31													
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		U1,U2,U3,U4,U5,U6	6		DIP-14_W7.62mm_LongPads											
+p614	VincentPeters/Diy-Synth-Eurorack	e5934d1	bom	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/VCA MIXER 1184/Sheet 1-VCA MIXER.csv		U7	1		DIP-8_W7.62mm_Socket_LongPads											
 p615	VincentPeters/Diy-Synth-Eurorack	e5934d1	kicad	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	C1	1	10n	Capacitors_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	tht	2									
 p615	VincentPeters/Diy-Synth-Eurorack	e5934d1	kicad	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	C2	1	10u	Capacitors_THT:CP_Radial_D6.3mm_P2.50mm	tht	2									
 p615	VincentPeters/Diy-Synth-Eurorack	e5934d1	kicad	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO.kicad_pcb	J1	1	OUT	Kassutronics2017:Thonkiconn	tht	3									
@@ -33320,6 +33490,62 @@ p851	hallmar/Eurorack-Modules	c17b451	kicad-sch	Fjöl-v0.6/Hardware/top-board/fj
 p851	hallmar/Eurorack-Modules	c17b451	kicad-sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm											
 p851	hallmar/Eurorack-Modules	c17b451	kicad-sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	X1	1	KUSBVX	VesturSynthesis:KUSBVX											
 p851	hallmar/Eurorack-Modules	c17b451	kicad-sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	sw-midi1,sw-sel1,sw-sel2	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		ATTACK1,CTL2,PM1,PM2,RATIO1,RATIO2,RELEASE1,cutoff1	8	50k-lin	VesturSynthesis:9MM_SNAP-IN_POT											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C1,C3,C4,C11,C13,C15,C16,C17,C18,C19,C20,C25,C26,C27,C28,C29,C36,C37,C39,C43,C45,C46,C51,C52	24	100n	Capacitor_SMD:C_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C2,C5,C14,C44	4	100u	Capacitor_SMD:C_Elec_5x5.8											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C6,C7,C10	3	22u	Capacitor_SMD:C_Elec_5x5.8											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C8,C9,C32,C33,C34,C35,C38,C40,C41,C42	10	1n	Capacitor_SMD:C_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C21,C23	2	10u	Capacitor_SMD:C_Elec_5x5.8											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C22,C24	2	2.2u	Capacitor_SMD:C_Elec_5x5.8											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		C30,C31	2	100p	Capacitor_SMD:C_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		CV-CTL2,CV-CTL3,CV-CTL4,CV-PM1,CV-PM2,CV-RAT1,CV-RAT2,CV-REL1,GATE-OUT1,LEFT-OUT1,RIGHT-OUT1,cv-cutoff1	12	THONKICONNNEW	VesturSynthesis:WQP-PJ301M-12_JACK											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		D1,D2	2	STPS1L30U	Diode_SMD:D_SMB											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		D3	1	1N4148	Diode_SMD:D_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		D4	1	LED	LED_THT:LED_D3.0mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		D5,D6,D7,D8,D9,D10,D11,D12	8	LED_Dual_KAK	LED_THT:LED_D3.0mm-3											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		IC1	1	741G17DBV	Package_TO_SOT_SMD:SOT-23-5_HandSoldering											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J1	1	Conn_02x08_Odd_Even	con-3m:con-3m-PAK100_2500-16											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J2	1	Conn_02x05_Odd_Even	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J4	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J5	1	Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J6	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J7	1	Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J8	1	Conn_01x16_Female	Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J9	1	Conn_01x18_Female	Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		J10	1	Conn_01x10_Female	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical_SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		L1	1	33u	Inductor_SMD:L_1206_3216Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		L2,L6,L12	3	33u	Inductor_SMD:L_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		L3,L4,L5,L7	4	BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		L8,L9,L10,L11	4	BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		LEFT1,RIGHT1	2	50k	Potentiometer_SMD:Potentiometer_ACP_CA6-VSMD_Vertical_Hole											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		MIDI-IN1,MIDI-THRU1	2	THONKI-STEREO	VesturSynthesis:WQP-PJ366ST_JACK											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		Q1	1	BC847	Package_TO_SOT_SMD:SOT-23											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R1	1	220	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R2,R3,R5,R38,R41,R54,R55	7	1k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R4	1	470	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R7,R8	2	2.2k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R9,R10,R40,R82,R83,R84,R85,R86,R87,R88,R89	11	10k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R11,R13,R15,R17,R23,R25,R26,R28,R66,R68	10	200k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R12,R14,R16,R18,R24,R27,R29,R67,R69	9	100k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R19,R20,R21,R22,R31,R32,R33,R34,R70,R71	10	66.5k	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R30,R35,R36,R37,R52,R53,R64,R65,R72,R73,R74,R75,R76,R77,R78,R79	16	100	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R50	1	33	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		R51	1	10	Resistor_SMD:R_0805_2012Metric											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		SW1,SW2	2	SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		SW3	1	ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		SW4	1	ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U1,U5	2	L7805	Package_TO_SOT_SMD:TO-252-2											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U2,U11	2	NCP1117-3.3_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U3	1	6N138	VesturSynthesis:DIL8-SMD											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U4	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U6	1	TL072	Package_SO:SO-8_3.9x4.9mm_P1.27mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U7	1	Teensy4.1	teensy:Teensy41-minimal											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U8	1	PCM5100	Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U9,U10	2	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U12	1	PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		X1	1	KUSBVX	VesturSynthesis:KUSBVX											
+p851	hallmar/Eurorack-Modules	c17b451	bom	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv		sw-midi1,sw-sel1,sw-sel2	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx											
 p852	hallmar/Eurorack-Modules	c17b451	eagle	Jump/hardware/back.brd	Jump/hardware/back.brd	SV2	1		con-lstb:MA06-2	tht	12									
 p852	hallmar/Eurorack-Modules	c17b451	eagle	Jump/hardware/back.brd	Jump/hardware/back.brd	U1,U3,U4,U5,U6,U7,U8,U9,U10,U11	10	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK	tht	3									
 p852	hallmar/Eurorack-Modules	c17b451	eagle	Jump/hardware/back.brd	Jump/hardware/back.brd	U2	1	THONKICONN16PJ138	MusicThingModular:WQP-PJ301M-12_JACK	tht	3									
@@ -34984,6 +35210,22 @@ p888	Emute-Lab-Instruments/uSEQ	b628d0e	kicad-sch	hardware/uSeqIns1.0/uSeqIns1.0
 p888	Emute-Lab-Instruments/uSEQ	b628d0e	kicad-sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_pcb	U7	1	RP2040	emutelab:RP2040-QFN-56											
 p888	Emute-Lab-Instruments/uSEQ	b628d0e	kicad-sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_pcb	U11	1	W25Q128JVS	Package_SO:SOIC-8_5.23x5.23mm_P1.27mm											
 p888	Emute-Lab-Instruments/uSEQ	b628d0e	kicad-sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_sch	hardware/uSeqIns1.0/uSeqIns1.0.kicad_pcb	Y1	1	YXC X322512MSB4SI	Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm											
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	C1	1	10uF						C72482						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	C2,C5,C7,C8	4	100nF						C14663						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	C3	1	10nF						C100042						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	C4,C6	2	100uF						C48587228						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	D1	1	SMBJ5.0A						C83333						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	D2	1	L 12V						C6717903						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	D3	1	L 5V						C6717903						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	D4	1	L -12V						C6717903						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	F1	1	Fuse 2A						C135364						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	J1	1	UJC-HP2-3-SMT-TR						C20611612						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	J2,J3	2	Eurorack_Power_16pin_Shrouded											dnp	
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	J6	1	VN02A1500000G						C5188442					dnp	
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	PS1	1	DKM10E-12											dnp	
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	R1,R2	2	5.1kΩ						C26033						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	R3,R4	2	2.2kΩ						C17948						
+p889	nanassound/eurorack-nanassound	da9c139	bom	Mini/V3.0/Mini-V3.csv	Mini/V3.0/V3.0.kicad_pcb	R5	1	680Ω						C17975						
 p889	nanassound/eurorack-nanassound	da9c139	kicad	Mini/V3.0/V3.0.kicad_pcb	Mini/V3.0/V3.0.kicad_pcb	C1	1	10uF	Capacitor_SMD:CP_Elec_6.3x7.7	smd	2			C72482						
 p889	nanassound/eurorack-nanassound	da9c139	kicad	Mini/V3.0/V3.0.kicad_pcb	Mini/V3.0/V3.0.kicad_pcb	C2,C5,C7,C8	4	100nF	Capacitor_SMD:C_0603_1608Metric	smd	2			C14663						
 p889	nanassound/eurorack-nanassound	da9c139	kicad	Mini/V3.0/V3.0.kicad_pcb	Mini/V3.0/V3.0.kicad_pcb	C3	1	10nF	Capacitor_SMD:C_0603_1608Metric	smd	2			C100042						
@@ -35181,6 +35423,27 @@ p897	nickajeglin/Eurorack-pcbs	213f9f9	kicad	Mixer/simplemixsmall.kicad_pcb	Mixe
 p897	nickajeglin/Eurorack-pcbs	213f9f9	kicad	Mixer/simplemixsmall.kicad_pcb	Mixer/simplemixsmall.kicad_pcb	RV1,RV2,RV3,RV4,RV5,RV6,RV7,RV8	8	100K	Custom Parts:Potentiometer_Thonk_Alpha_9mm_Vertical	tht	5									
 p897	nickajeglin/Eurorack-pcbs	213f9f9	kicad	Mixer/simplemixsmall.kicad_pcb	Mixer/simplemixsmall.kicad_pcb	SW1	1	CONFIG	Custom Parts:toggle_switch_mini_DPDT	tht	6								virtual	
 p897	nickajeglin/Eurorack-pcbs	213f9f9	kicad	Mixer/simplemixsmall.kicad_pcb	Mixer/simplemixsmall.kicad_pcb	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
+p898	minisystem/860	4c00021	bom	860.csv		C1,C2,C3,C4,C5,C8,C9,C11,C12,C13,C14,C15,C16,C17,C19,C20,C21,C22,C26,C27,C28,C29	22		SM0603-C-MURATA											
+p898	minisystem/860	4c00021	bom	860.csv		C6,C7,C18,C25	4		SM0805-HAND-C											
+p898	minisystem/860	4c00021	bom	860.csv		C10,C23,C24	3		jrl_c_elec_5x5.3											
+p898	minisystem/860	4c00021	bom	860.csv		D1,D2,D3,D4	4		3MM-LED-C1A2											
+p898	minisystem/860	4c00021	bom	860.csv		D5,D6,D7,D10	4		SOD323-C1A2											
+p898	minisystem/860	4c00021	bom	860.csv		D8,D9	2		SMB-1C2A											
+p898	minisystem/860	4c00021	bom	860.csv		F1,F2,R19	3		SM0805-HAND											
+p898	minisystem/860	4c00021	bom	860.csv		J1,J2,J3,J4,J5,J6	6		PJ-301B-JACK-SLOTS											
+p898	minisystem/860	4c00021	bom	860.csv		P1	1		Pin_Header_Straight_2x05_Pitch2.54mm											
+p898	minisystem/860	4c00021	bom	860.csv		Q1,Q2	2		sot323-6											
+p898	minisystem/860	4c00021	bom	860.csv		Q3,Q4,Q5,Q6	4		SOT23-JRL											
+p898	minisystem/860	4c00021	bom	860.csv		R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R33,R34,R35,R36,R37,R38,R39,R40,R41,R42,R43,R44,R45,R46,R47,R48,R49,R50,R51,R52,R53,R54,R55,R56,R57,R58,R59,R60,R61,R62,R63,R64,R65,R68,R69,R70,R71,R72,R73,R74,R75,R76,R77,R78	75		SM0603-R-YAGEO											
+p898	minisystem/860	4c00021	bom	860.csv		SNAP-HOLE-0.125-INCH	1		SNAP_HOLE_0.125_INCH											
+p898	minisystem/860	4c00021	bom	860.csv		SW1	1		B3F-1050-OMRON											
+p898	minisystem/860	4c00021	bom	860.csv		U1,U2,U3,U4	4		TSSOP8-JRL											
+p898	minisystem/860	4c00021	bom	860.csv		U5,U6,U7,U8	4		SO16-JRL											
+p898	minisystem/860	4c00021	bom	860.csv		U9,U10	2		TSSOP-16_4.4x5mm_Pitch0.65mm											
+p898	minisystem/860	4c00021	bom	860.csv		U11	1		TSSOP-14_4.4x5mm_Pitch0.65mm											
+p898	minisystem/860	4c00021	bom	860.csv		U12,U13	2		SOT-23-5											
+p898	minisystem/860	4c00021	bom	860.csv		VR1,VR2,VR3,VR6	4		RD901F-40-ALPHA-POT-T18											
+p898	minisystem/860	4c00021	bom	860.csv		VR5,VR7	2		TC33X-2											
 p898	minisystem/860	4c00021	kicad	860.kicad_pcb	860.kicad_pcb	C1,C11,C28,C29	4	22pF	MyModules:SM0603-C-MURATA	smd	2									
 p898	minisystem/860	4c00021	kicad	860.kicad_pcb	860.kicad_pcb	C2,C5	2	47pF	MyModules:SM0603-C-MURATA	smd	2									
 p898	minisystem/860	4c00021	kicad	860.kicad_pcb	860.kicad_pcb	C3,C8	2	4.7pF	MyModules:SM0603-C-MURATA	smd	2									
@@ -35901,6 +36164,41 @@ p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad-sch	Development/Euror
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad-sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_pcb	U$2	1	RP2040	TINRS - Wobbler (pico)sch:QFN-56											
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad-sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_pcb	U$5	1	BL9342	SOT23-6											
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad-sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_sch	Development/Eurorack Set 2021/Wobbler2_kicad/TINRS - Wobbler (pico)sch.kicad_pcb	U$25	1	W25Q256JVEIQTR	TINRS - Wobbler (pico)sch:SOIC-8											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		C1,C2,C3,C9,C15,C16	6		C0603											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		C4,C6,C7,C10,C12,C14,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35,C36,C37,C38,C40,C41,C42,C43,C44,C45,C46,C99,C100	36		C0402											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		C5,C23,C48	3		CASE-A_3216											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		C8,C11	2		C0805											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		C39	1		C3216											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		D1,D2	2		DO-214AC											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D16,D17,D20,D21,D22,D24,D25,D26,D27,D28,D29,D30,D31,D32,D33,D34,D35,D40	30		LED_0603_1608Metric											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		D18	1		SOD123											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		IC2	1		SO08											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		IC3	1		SOIC8-N_MC											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		IC4	1		SO14											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		IC5,IC6,IC7,IC8,IC9	5		QFN50P250X350X100-17N											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		IC10	1		SO16											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		J1	1		C132563											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		J14	1		POWER_16_SHROUDED											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		JACK1,JACK2,JACK3,JACK4,JACK5,JACK6,JACK7,JACK8,JACK9,JACK10	10		3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		L1,L2,L4	3		L0805											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		L3	1		L0420											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		LP1,LP2,LP3,LP4,LP5,LP6,LP7,LP8,LP9,LP10,LP11,LP12	12		LightpipeHole											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		OUTLINE1	1		EURORACK12HPPCB											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		Q1,Q2,Q3,Q5	4		SOT23-BEC											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		Q4	1		NX3225											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		R1,R2,R3,R5,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R36,R37,R39,R40,R41,R52,R72,R73,R74	38		R0603											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		R4,R6,R33,R34,R35,R38,R103	7		R0402											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		R17,R42,R44,R45,R68,R69	6		ALPS_POT_SQUAREHOLES											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		RN1,RN2,RN3,RN5,RN6,RN7,RN9	7		4X0402ARV341											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		SW1	1		SW_Push_1P1T_NO_6x6mm_H9.5mm											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		SWD2	1		M50-3600542											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		TP1	1		B1,27											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U1	1		SOT95P237X112-3N											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U2	1		SOT-23-5											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U$1,U$28	2		PB6149L											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U$2	1		QFN-56											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U$5	1		SOT23-6											
+p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	bom	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv		U$25	1		SOIC-8											
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	C1,C2,C3,C9,C15,C16	6	unknown	TINRS - Wobbler (pico)sch:C0603	smd	2									
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	C4,C7,C10,C14,C17,C18,C19,C20,C21,C22,C24,C38,C40,C41,C42,C43,C44,C45,C46	19	1759017	TINRS - Wobbler (pico)sch:C0402	smd	2									
 p918	ThisIsNotRocketScience/Eurorack-Modules	c25d133	kicad	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	C5,C23,C48	3	197427	TINRS - Wobbler (pico)sch:CASE-A_3216	smd	2									
@@ -37505,554 +37803,6 @@ p1064	L71/XOR	914c183d89	eagle	XOR.brd	XOR.brd	R14,R23	2	16.9k	rcl:R0603	smd	2
 p1064	L71/XOR	914c183d89	eagle	XOR.brd	XOR.brd	R16,R21	2	178k	rcl:R0603	smd	2									
 p1064	L71/XOR	914c183d89	eagle	XOR.brd	XOR.brd	R17,R20	2	5.62k	rcl:R0603	smd	2									
 p1064	L71/XOR	914c183d89	eagle	XOR.brd	XOR.brd	R27,R28	2	10k	rcl:R0603	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C213	1	Opt_220u	Capacitor_THT:CP_Radial_D10.0mm_P5.00mm	tht	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	Diode_SMD:D_SOD-123	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	Diode_SMD:D_MiniMELF	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D211,D405	2	LED	LED_SMD:LED_0805_2012Metric	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	Diode_SMD:D_SOD-123	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	Diode_SMD:D_MiniMELF	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	Connectors_IDC:IDC-Header_2x05_Pitch2.54mm_Straight	tht	10									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q201,Q208,Q209,Q210,Q401	5	UMX1N	AJ:UMX1N_UMT6_DualNPN	smd	6									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R240	4	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R302,R307,R316,R435	5	Open	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R216,R222,R228,R318	4	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV201	1	50k_emphasis	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV202,RV401	2	1k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV203	1	50k_CV1	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV204	1	10k_Freq	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV205	1	500R	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV206	1	50k_CV2	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV207	1	10k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	Button_Switch_THT:SW_PUSH_6mm	tht	4									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	Diode_SMD:D_SOD-123											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	Diode_SMD:D_MiniMELF											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	Diode_SMD:D_SOD-123											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D405	1	LED	LED_SMD:LED_0805_2012Metric											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	Diode_SMD:D_MiniMELF											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	AJ-Dropbox-Kicad:PJ301SM											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	Connectors_IDC:IDC-Header_2x05_Pitch2.54mm_Straight											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q401	1	UMX1N	AJ:UMX1N_UMT6_DualNPN											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R240	4	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R435	2	Open	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R216,R222,R228,R318	4	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R302,R307,R316	3	Open / 300K if lin pot	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV401	1	1k	AJ-Dropbox-Kicad:Bourns3296WV											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	AJ-Dropbox-Kicad:Bourns3296WV											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	Button_Switch_THT:SW_PUSH_6mm											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm											
-p1066	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074												
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C213	1	Opt_220u	CP_Radial_D10.0mm_P5.00mm	tht	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	D_SOD-123	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	D_MiniMELF	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D211,D405	2	LED	LED_0805_2012Metric	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	D_SOD-123	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	D_MiniMELF	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	H201,H202,H203,H204,H401,H402	6			tht	9									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	PJ301SM	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	IDC-Header_2x05_Pitch2.54mm_Straight	tht	10									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q201,Q208,Q209,Q210,Q401	5	UMX1N	UMX1N_UMT6_DualNPN	smd	6									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	SOT-23_Handsoldering	smd	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R216,R222,R228,R240,R318	8	1K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R302,R307,R316,R435	5	Open	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV201	1	50k_emphasis	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV202,RV401	2	1k	Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV203	1	50k_CV1	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV204	1	10k_Freq	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV205	1	500R	Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV206	1	50k_CV2	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV207	1	10k	Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	Bourns3296WV	tht	3									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	SW_PUSH_6mm	tht	4									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	TP201,TP202,TP401	3			smd	1									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1066	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C213	1	Opt_220u	Capacitor_THT:CP_Radial_D10.0mm_P5.00mm	tht	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	Diode_SMD:D_SOD-123	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	Diode_SMD:D_MiniMELF	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D211,D405	2	LED	LED_SMD:LED_0805_2012Metric	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	Diode_SMD:D_SOD-123	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	Diode_SMD:D_MiniMELF	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	AJ-Dropbox-Kicad:PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	Connectors_IDC:IDC-Header_2x05_Pitch2.54mm_Straight	tht	10									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q201,Q208,Q209,Q210,Q401	5	UMX1N	AJ:UMX1N_UMT6_DualNPN	smd	6									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R240	4	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R302,R307,R316,R435	5	Open	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R216,R222,R228,R318	4	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV201	1	50k_emphasis	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV202,RV401	2	1k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV203	1	50k_CV1	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV204	1	10k_Freq	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV205	1	500R	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV206	1	50k_CV2	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV207	1	10k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	AJ-Dropbox-Kicad:Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	Button_Switch_THT:SW_PUSH_6mm	tht	4									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	Diode_SMD:D_SOD-123											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	Diode_SMD:D_MiniMELF											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	Diode_SMD:D_SOD-123											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D405	1	LED	LED_SMD:LED_0805_2012Metric											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	Diode_SMD:D_MiniMELF											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	AJ-Dropbox-Kicad:PJ301SM											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	Connectors_IDC:IDC-Header_2x05_Pitch2.54mm_Straight											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q401	1	UMX1N	AJ:UMX1N_UMT6_DualNPN											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R240	4	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R435	2	Open	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R216,R222,R228,R318	4	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R302,R307,R316	3	Open / 300K if lin pot	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	AJ-Dropbox-Kicad:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV401	1	1k	AJ-Dropbox-Kicad:Bourns3296WV											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	AJ-Dropbox-Kicad:Bourns3296WV											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_THT:Potentiometer_China_RK09_Single_Vertical_AJ											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	Button_Switch_THT:SW_PUSH_6mm											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ-Dropbox-Kicad:AJ_SO-8_5.3x6.2mm_P1.27mm											
-p1067	promesoft/KicadJE_MoogVCF	4220db0	kicad-sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074												
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C201,C204	2	10u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C202,C203,C205,C206,C302,C304,C402,C404	8	100n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C207,C208,C209,C210	4	47n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C211,C212	2	10u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C213	1	Opt_220u	CP_Radial_D10.0mm_P5.00mm	tht	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C214	1	22u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C215	1	100p	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C301,C303,C401,C403	4	1u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C305,C308	2	10n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C306	1	10u_N/A	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C307	1	1u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C405	1	1u/0R	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C406,C407	2	10n opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	C408	1	22u Opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D201,D202,D301,D302,D306,D307,D401,D402,D403,D404,D406,D407	12	1N1007	D_SOD-123	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D203,D204,D205,D206,D207,D208,D209,D210	8	Zener	D_MiniMELF	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D211,D405	2	LED	LED_0805_2012Metric	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D303,D304,D305	3	1N4148	D_SOD-123	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	D408,D409,D410,D411,D412,D413,D414,D415,D416,D417,D418,D419,D420,D421,D422,D423,D424,D425,D426,D427	20	LL4148	D_MiniMELF	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	H201,H202,H203,H204,H401,H402	6			tht	9									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J201	1	CV2	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J202	1	Input2	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J203	1	CV1	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J204	1	Out VCF	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J205	1	Input1	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J301	1	ADSRGate	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J302	1	ADSR	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J401	1	CV	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J402	1	Output	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J403	1	VCA Out	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	J404	1	Input	PJ301SM	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	P201,P301,P401	3	Doepfer_Power_10pin	IDC-Header_2x05_Pitch2.54mm_Straight	tht	10									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q201,Q208,Q209,Q210,Q401	5	UMX1N	UMX1N_UMT6_DualNPN	smd	6									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q202,Q203,Q204,Q205,Q206,Q207,Q211,Q402	8	SS9014	SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q212	1	SS9015	SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q301	1	SI2302	SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	Q302,Q303,Q304	3	MMBT3904	SOT-23_Handsoldering	smd	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R201,R229	2	330R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R202,R203,R207,R216,R222,R228,R240,R318	8	1K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R204,R205,R209,R241	4	OPEN	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R206,R210,R213,R224	4	150R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R208,R211,R301,R306,R315,R432	6	0R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R212,R302,R307,R316,R435	5	Open	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R214	1	180R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R215	1	22R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R217,R218,R221	3	120k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R219,R220,R426,R430	4	56k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R223,R309,R401,R405	4	10k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R225,R239,R402,R404	4	470R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R226,R227,R313,R322	4	47k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R230,R232	2	270k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R231	1	1k2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R233	1	220R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R234,R238,R243,R412,R418,R422,R439,R440	8	100k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R235,R303,R414	3	680R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R236	1	150k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R237	1	1k8	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R242,R403	2	12K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R304	1	120R_N/A	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R305	1	4k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R308,R319	2	100R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R310,R311,R312,R321,R421,R423	6	22k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R314	1	1M	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R317	1	1M2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R320	1	10R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R406,R411,R433	3	5k6	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R407,R408	2	15k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R409,R415	2	100k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R410,R413	2	10k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R416,R419,R424,R425,R427,R429,R431,R434,R438	9	15k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R417	1	68k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R420,R437	2	33k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R428	1	27k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	R436	1	2k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	smd	2									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV201	1	50k_emphasis	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV202,RV401	2	1k	Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV203	1	50k_CV1	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV204	1	10k_Freq	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV205	1	500R	Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV206	1	50k_CV2	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV207	1	10k	Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV301	1	1M Attack	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV302	1	1M Decay	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV303	1	10k Sust	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV304	1	1M Release	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV402	1	100k CV	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV403	1	100k Range	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV404	1	50k	Bourns3296WV	tht	3									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	RV405	1	100k Shape	Potentiometer_China_RK09_Single_Vertical_AJ	tht	5									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	SW302	1	Gate	SW_PUSH_6mm	tht	4									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	TP201,TP202,TP401	3			smd	1									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
-p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
 p1068	L71/small_projects	9f17095	eagle	Eurorack_passive_dist.brd	Eurorack_passive_dist.brd	U$1,U$2,U$3,U$4,U$5,U$6,U$7,U$8,U$9,U$10,U$11,U$12,U$13,U$14,U$15,U$16	16	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	tht	3									
 p1076	microresearch/allcolours	82aa445	kicad	all_colours_kicad/allcolours.kicad_pcb	all_colours_kicad/allcolours.kicad_pcb	C1,C4	2	10U	SMD_Packages:SMD-1206_Pol	smd	2									
 p1076	microresearch/allcolours	82aa445	kicad	all_colours_kicad/allcolours.kicad_pcb	all_colours_kicad/allcolours.kicad_pcb	C2,C3,C8,C9,C10,C11,C15,C16,C17,C21,C22,C26,C28,C29,C30,C31,C32,C33,C34,C36,C37,C38,C42,C43,C44,C45,C46,C47,C57,C66	30	100N	Capacitors_SMD:C_0805	smd	2									
@@ -38565,6 +38315,16 @@ p1080	microresearch/allcolours	82aa445	kicad-sch	comparator_v2/comparator.kicad_
 p1080	microresearch/allcolours	82aa445	kicad-sch	comparator_v2/comparator.kicad_sch	comparator_v2/comparator.kicad_pcb	U2,U3	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm					C12594						
 p1080	microresearch/allcolours	82aa445	kicad-sch	comparator_v2/comparator.kicad_sch	comparator_v2/comparator.kicad_pcb	U4,U5	2	ADG413BNZ	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm			Analog Devices								
 p1080	microresearch/allcolours	82aa445	kicad-sch	comparator_v2/comparator.kicad_sch	comparator_v2/comparator.kicad_pcb	U6	1	LM1117-5.0	Package_TO_SOT_SMD:TO-252-2											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	C1,C2	2		CP_EIA-3216-18_Kemet-A											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14	12		C_0805_2012Metric											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	D1,D2,D3,D4,D5,D6	6		D_SOD-123											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	M1,M2,M3,M4,M6,M7,M8,M9,M10,M11,M12,M13,M14,M16,M19,M20	16		Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHolesKEEPOUT											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	P1	1		PinHeader_2x05_P2.54mm_Vertical											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	Q1,Q2,Q3,Q4	4		SOT-23											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12,R13,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R33,R34,R35,R36,R37,R38,R39,R40,R41,R42,R43,R44,R45,R46,R47,R48,R49,R50,R51,R52,R53,R54,R55,R56,R57,R58,R59,R60,R61,R62,R64,R67,R68	64		R_0805_2012Metric											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	RV1,RV2,RV3,RV4,RV5,RV6,RV7,RV8	8		Potentiometer_Alps-RK09											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	U4,U8	2		SOIC-14_3.9x8.7mm_P1.27mm											
+p1081	microresearch/allcolours	82aa445	bom	Offset_torework/offset_kicad.csv	Offset_torework/offset_kicad.kicad_pcb	U5,U6	2		SOIC-16_3.9x9.9mm_P1.27mm											
 p1081	microresearch/allcolours	82aa445	kicad	Offset_torework/offset_kicad.kicad_pcb	Offset_torework/offset_kicad.kicad_pcb	C1,C2	2	10u	Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A	smd	2									
 p1081	microresearch/allcolours	82aa445	kicad	Offset_torework/offset_kicad.kicad_pcb	Offset_torework/offset_kicad.kicad_pcb	C3,C12,C13,C14	4	100P	Capacitor_SMD:C_0805_2012Metric	smd	2									
 p1081	microresearch/allcolours	82aa445	kicad	Offset_torework/offset_kicad.kicad_pcb	Offset_torework/offset_kicad.kicad_pcb	C4,C5,C6,C7,C8,C9,C10,C11	8	100N	Capacitor_SMD:C_0805_2012Metric	smd	2									
@@ -41564,6 +41324,25 @@ p1141	m0xpd/encore	6f8dad9	eagle	PCBs/encore Main Board v2.brd	PCBs/encore Main 
 p1141	m0xpd/encore	6f8dad9	eagle	PCBs/encore Main Board v2.brd	PCBs/encore Main Board v2.brd	R62	1	1k2	rcl:0204/7	tht	2									
 p1141	m0xpd/encore	6f8dad9	eagle	PCBs/encore Main Board v2.brd	PCBs/encore Main Board v2.brd	R63	1	330	rcl:0204/7	tht	2									
 p1141	m0xpd/encore	6f8dad9	eagle	PCBs/encore Main Board v2.brd	PCBs/encore Main Board v2.brd	X2	1	2510-	con-3m:PAK100/2500-10	tht	10	3M	2510-6002UB					OC_FARNELL:9838244 | OC_NEWARK:46F4725		
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	C3	1	1u box	Capacitor_THT:C_Rect_L7.2mm_W5.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	C4	1	100n	Capacitor_SMD:C_0805_2012Metric											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	D1,D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	D3,D4	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	D5	1	LED_GREEN	LED_THT:LED_D3.0mm											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	J2	1	gate_in	Eurorack:AudioJack2_Tayda_A-2566											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	J3	1	gate_out	Eurorack:AudioJack2_Tayda_A-2566											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	J4	1	slew_out	Eurorack:AudioJack2_Tayda_A-2566											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	Q1	1	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	Q2	1	BSS84	Package_TO_SOT_SMD:SOT-23											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	Q3	1	MMBF170	Package_TO_SOT_SMD:SOT-23											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	R1,R2	2	10	Resistor_SMD:R_0805_2012Metric											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	R3,R6,R7,R10,R12,R13,R14	7	1K	Resistor_SMD:R_0805_2012Metric											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	R4,R5,R8,R9	4	22K	Resistor_SMD:R_0805_2012Metric											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	R11	1	10K	Resistor_SMD:R_0805_2012Metric											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	RV1	1	A1M	Eurorack:Potentiometer_RV16AF-41-15R1											
+p1142	thismatters/EurorackGateDelay	21be914	bom	gate-delay.csv	gate-delay.kicad_pcb	U1	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm											
 p1142	thismatters/EurorackGateDelay	21be914	kicad	gate-delay.kicad_pcb	gate-delay.kicad_pcb	C1,C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	tht	2									
 p1142	thismatters/EurorackGateDelay	21be914	kicad	gate-delay.kicad_pcb	gate-delay.kicad_pcb	C3	1	1u box	Capacitor_THT:C_Rect_L7.2mm_W5.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	tht	2									
 p1142	thismatters/EurorackGateDelay	21be914	kicad	gate-delay.kicad_pcb	gate-delay.kicad_pcb	C4	1	100n	Capacitor_SMD:C_0805_2012Metric	smd	2									
@@ -41631,6 +41410,50 @@ p1143	m0xpd/sample-and-hold	4b49a95	eagle	PCB/Sample and Hold Main.brd	PCB/Sampl
 p1143	m0xpd/sample-and-hold	4b49a95	eagle	PCB/Sample and Hold Main.brd	PCB/Sample and Hold Main.brd	SK1	1	EURO_POWER_HEADERFAT_PADS	MusicThingModular:EURO_PWR_HEADER_FAT	tht	10									
 p1143	m0xpd/sample-and-hold	4b49a95	eagle	PCB/Sample and Hold Main.brd	PCB/Sample and Hold Main.brd	SK2,SK3,SK4,SK5	4	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK	tht	3									
 p1143	m0xpd/sample-and-hold	4b49a95	eagle	PCB/Sample and Hold Main.brd	PCB/Sample and Hold Main.brd	VR1	1	A1M	MusicThingModular:9MM_SNAP-IN_POT	tht	5									
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C1,C2,C3,C4	4	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C5,C6	2	47u 50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C7,C18	2	100n	Capacitor_SMD:C_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C8,C13,C21	3	10u 35V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C9,C14	2	10p	Capacitor_SMD:C_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C10	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C11	1	1n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C12	1	3.3n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C15,C16	2	1u box	Capacitor_THT:C_Rect_L7.2mm_W5.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C17	1	150n box	Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C19	1	1n	Capacitor_SMD:C_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	C20	1	100n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	D1,D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	D3,D4,D5	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	J2,J3,J4,J5,J6	5	AudioJack2_SwitchT	Eurorack:AudioJack2_Tayda_A-2566											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	J7,J9,J11	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	J8,J10,J12	3	Conn_01x03_Socket	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	Q1	1	BC547C	Package_TO_SOT_THT:TO-92_Inline_Wide											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	Q2	1	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	Q3	1	MMBFJ111	Package_TO_SOT_SMD:SOT-23											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R1,R2,R3,R4	4	10	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R5	1	47K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R6	1	150K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R7,R22,R28	3	10K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R8	1	22	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R9,R20,R21,R43	4	33K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R10,R18	2	470K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R11,R19,R24,R25,R32,R36	6	1K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R12	1	82K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R13,R26,R27,R29,R30,R34,R37,R38,R39,R40	10	100K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R14	1	18K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R15	1	390K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R16	1	1M	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R17	1	8.2K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R23	1	220K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R31	1	2.2M	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R33	1	2.2K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R35	1	120K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R41	1	3.9K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	R42	1	24K	Resistor_SMD:R_0805_2012Metric											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	RV1	1	C500K	Eurorack:Potentiometer_RV16AF-41-15R1											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	SW1	1	ON-ON-ON	Eurorack:Switch_DPDT_Tayda_A-5752											
+p1144	thismatters/EurorackSampleHold	1873475	bom	sample-hold.csv	sample-hold.kicad_pcb	U1,U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm											
 p1144	thismatters/EurorackSampleHold	1873475	kicad	sample-hold.kicad_pcb	sample-hold.kicad_pcb	C1,C2,C3,C4	4	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	tht	2									
 p1144	thismatters/EurorackSampleHold	1873475	kicad	sample-hold.kicad_pcb	sample-hold.kicad_pcb	C5,C6	2	47u 50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	tht	2									
 p1144	thismatters/EurorackSampleHold	1873475	kicad	sample-hold.kicad_pcb	sample-hold.kicad_pcb	C7,C18	2	100n	Capacitor_SMD:C_0805_2012Metric	smd	2									

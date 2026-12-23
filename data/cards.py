@@ -125,13 +125,21 @@ SCH = re.compile(r"(sch|schem|circuit)[^/]*\.(pdf|png|jpe?g|svg)$", re.I)
 EDA = re.compile(r"\.(kicad_pcb|kicad_sch|kicad_pro|pro|sch|brd|dch|dip|fzz|json|epro)$", re.I)
 GERB = re.compile(r"gerber|\.(gbr|gtl|gbl|gko|gm1|drl)$|(gerb|fab|pcb|jlc|seeed|pcbway|oshpark|board|panel)[^/]*\.zip$", re.I)
 
-def latest(paths):
-    if len(paths) < 2: return paths[0] if paths else ""
+# a schematic in such a folder belongs to a test circuit (p621, p900); a board so named is the smaller one of a module with several (p217)
+SIDE = re.compile(r"(^|/)(firmware|software|code|tests?|examples?|[^/]*[ _-]test|[^/]*standalone[^/]*)/", re.I)
+SUBBOARD = re.compile(r"control|ctrl|expander|breakout|(^|[_ -])io([_ .-]|$)", re.I)
+def schematic_of(paths, d):
+    """the schematic to link, "" when none: the newest version, the main board's, the one nearest to the module's folder d, a PDF
+    before a picture (d 2026-12-23). A guess from names: two boards named after what they do need a look (p603)"""
+    rel = lambda p: p if d == "." else p[len(d) + 1:]
+    paths = [p for p in paths if not SIDE.search(rel(p))]
     out = subprocess.run(["python3", os.path.join(HERE, "latest_files.py")], input="\n".join(paths),
                          capture_output=True, text=True).stdout.splitlines()
     keep = [l for l in out if l and not l.startswith("#SUP")]
-    pdf = [p for p in keep if p.lower().endswith(".pdf")]
-    return (pdf or keep or paths)[0]
+    if not keep: return ""
+    pdf_of = {os.path.splitext(p)[0]: p for p in paths if p.lower().endswith(".pdf")}   # latest_files.py keeps one of a PNG and its PDF
+    keep = [pdf_of.get(os.path.splitext(p)[0], p) for p in keep]
+    return min(keep, key=lambda p: (bool(SUBBOARD.search(os.path.basename(p))), rel(p).count("/"), not p.lower().endswith(".pdf")))
 
 drafts = []
 for i, r in enumerate(pick):
@@ -152,7 +160,8 @@ for i, r in enumerate(pick):
     schs = [p for p in schs if not re.search(r"bom|parts|layout|placement|panel|silk", os.path.basename(p), re.I)]
     src = (c.get("comp_basis", "").split(" ") or [""])[0]
     has_eda = any(EDA.search(p) for p in files if not p.lower().endswith(".json")) or src in ("easyeda", "kicad", "eagle")
-    sch = f"https://github.com/{repo}/blob/{br}/{quote(latest(schs), safe='/')}" if schs else ("x" if has_eda else "")
+    own = schematic_of(schs, d)
+    sch = f"https://github.com/{repo}/blob/{br}/{quote(own, safe='/')}" if own else ("x" if has_eda else "")
     lay = []
     if src == "kicad" or ext["kicad_pcb"] or ext["kicad_sch"] or ext["kicad_pro"]: lay.append("kicad")
     elif src == "eagle" or (ext["brd"] and not ext["pro"]): lay.append("eagle")

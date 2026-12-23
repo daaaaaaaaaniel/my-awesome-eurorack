@@ -102,7 +102,7 @@ def detect(jobs, ids):
     if not jobs: return []
     inp = "".join(f"{r}\t{md}\t{flt or '.'}\t{ex}\n" if ex else f"{r}\t{md}\t{flt}\n" for r, md, flt, ex in jobs)
     run = subprocess.run(["bash", "data/components.sh"], input=inp.encode("utf-8"), capture_output=True)
-    err = run.stderr.decode("utf-8", "replace"); raw = run.stdout.split(b"\n")   # messages can quote a parts list in any encoding
+    err = run.stderr.decode("utf-8", "replace"); raw = run.stdout.split(b"\n")   # messages can quote a BOM in any encoding
     if raw[-1] == b"": raw.pop()
     if run.returncode == 3: sys.exit(err.strip() or "components.sh: a tool is missing")   # sheets.py: nothing applied
     for l in err.splitlines():

@@ -1202,11 +1202,16 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *16 inside a build guide, README or drawing*: p199 p200 p282 p331-p335 p406 p460 p471 p923 p926 p929 p950 p1127.
   - *5 outside the pinned files*: p375 (release), p1122 (wiki), p1095 (branch gh-pages), p405 p1155 (makers' pages). `bom` stays `-` on these 21: the value
     `linked` waits until the website can show it.
-  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510 p511. Only p280's list was seen; Octopart asks for a security check.
+  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510. d opened those of p284 and p510 on 2026-12-23; p280's was seen, not compared. p511 (SMT)
+    doesn't get p510's list, which is for the through-hole version (`readme-links-drop.tsv`).
   - Build guides outside the module's folder: p119 p120 p366 p512-p517.
-  - *Not done*: the link lines of generated lists that still say 'the repo ships no BOM file' where one is known now (p13 p233 p234 p282 p311 p312 p330 p406 p533
-    p776 p851 p889 p898 p923 p926 p929 p1078-p1081, and from before p297 p325 p360 p429-p431 p459 p462 p463), and the parts table, which gets the 19 new lines of
-    `html-boms.tsv` at its next run.
+  - p375 also has the maker's interactive BOM, linked from the build page of its website: all 68 parts. iBOMs are handled like any other BOM; opening one needs
+    no yes of its own (d 2026-12-23).
+  - The link lines of 32 generated lists said 'the repo ships no BOM file' while one was linked: corrected (d: 'why not fix this now?'). `generate.py` prints a
+    note when that happens again.
+  - The parts table was rebuilt for all modules: 13 modules gained the lines of their new BOMs, p95 its missing board. p1066 and p1067 lost 274 lines each: they share
+    a folder with p1065 and their files can't be told apart (same rule as the clean-up of 2026-12-22); `part-mounts.tsv` didn't change.
+  - *Not read by the parts table*: the BOMs of p1079 p1080 (no header row) and p776 (its reference column is called 'Name').
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 

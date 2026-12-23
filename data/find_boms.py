@@ -4,7 +4,7 @@
   docker/run.sh python3 data/find_boms.py [--ids=p1,p2]   (pdftotext reads the PDFs; it is only in the container)
      default: every module without a BOM (bom not 'y' and no designer's BOM in bom-links.tsv)
 
-One line per place: id, module, 'file:line text' or 'file'. A place is only where to LOOK: open it, see that it is a parts list
+One line per place: id, module, 'file:line text' or 'file'. A place is only where to LOOK: open it, see that it is a BOM
 and for this module, and only then add it to data/bom-links.tsv. Nothing is linked by this script.
 Searched are the files in the module's folder, in every folder above it, and anywhere else in the repo when the path names
 the module or the repo holds only this one:

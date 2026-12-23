@@ -1,5 +1,7 @@
 url	final_url	status	content_type	bytes	sha256	fetched	found_on
 http://thewessens.net/CLFM/CLFMbuild.html	http://thewessens.net/CLFM/CLFMbuild.html	200	text/html	17996	961c5e114199999de66bcaecf59f853d77e381cdd147ac6bd0ed9a8972660e63	2026-12-23	
+http://www.d-o-t-s.net/build	https://www.d-o-t-s.net/build	200	text/html; charset=utf-8	33118	84ef5b85fe0d83e81358c853930efc9cd361dc0804f132c83ad2cee9c7f6e172	2026-12-23	
+https://www.d-o-t-s.net/ibom.html	https://www.d-o-t-s.net/ibom.html	200	text/html; charset=utf-8	401615	c1da9544e32c1852cf74db57e5c6f6b146007a1768171bfee2099dc19c7f26e9	2026-12-23	http://www.d-o-t-s.net/build
 https://github.com/johannesstrueber/dots/releases/download/v0.1.1/BOM-main-v0.1.0.csv	https://release-assets.githubusercontent.com/github-production-release-asset/849428766/36d2bec0-f49b-4a59-ac9a-a0f3c06f735c	200	application/octet-stream	917	4f7216c604d19d8623d45d90e5a414118d7e5814735448e26d2868a9c6073758	2026-12-23	
 https://raw.githubusercontent.com/wiki/wgd-modular/utf-8-samplified/Bill-of-Materials.md	https://raw.githubusercontent.com/wiki/wgd-modular/utf-8-samplified/Bill-of-Materials.md	200	text/plain; charset=utf-8	1853	f563a9d092ffc33b739a0ac82f2245db4ec687f0a2f828e4a3cde636cced340e	2026-12-23	
 https://vonkonow.com/wordpress/leet-modular/	https://vonkonow.com/leet-modular/	200	text/html; charset=UTF-8	197356	f91255b87ea73b6506487116c10d7ad8b3182a58579ca23124db20e6f9d61016	2026-12-23	
