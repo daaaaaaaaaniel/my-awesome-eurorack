@@ -14,3 +14,4 @@ p1237	hardware/s4/32bit(-mcu)?\.kicad_pcb$	S4 = carrier + MCU board, the version
 p1252	hardware/v2/midi\.kicad_pcb$	current version; v1 has the same file name (README, 2026-12-19)
 p1161	BOM_BeatsAndBars\.xlsx$	JLCPCBBOMSMD.xlsx is a second copy of the same BOM; counting both doubled the tally (2026-12-21)
 p1068	Eurorack_passive_dist\.brd$	the row's own board; the folder holds the boards of several modules. Its basis was typed by hand until 2026-12-22
+p782	^Attenuverting Mixer Slim (main|Front Panel) v1\.brd$	main board + front board: the 'Front Panel' board carries 7 jacks, 3 pots and 10 SMD resistors that the main board lacks; only the wire pads between them have the same names. It had been left out by hand (d 2026-12-23: 'these should get fixed')
