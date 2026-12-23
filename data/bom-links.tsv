@@ -379,3 +379,15 @@ p885	http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=2263e5f92d
 p27	https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e554cc1725	Mouser cart	from README (readme_links.py): README.md:104
 p27	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=76e89a9e69	Mouser cart	from README (readme_links.py): README.md:105
 p313	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=5e38aa6b9c	Mouser cart	from README (readme_links.py): README.md:11
+p13	https://github.com/monome/ansible-hardware/blob/main/ansible.ods	ods	parts list of ansible.brd with order numbers; IC1 is a TL074 here and an AD8644 on the board (opened 2026-12-23)
+p13	https://github.com/monome/ansible-hardware/blob/main/runes.ods	ods	parts list of the second board, runes.brd, with order numbers; C19 and C20 are 22p here and 18p on the board (opened 2026-12-23)
+p207	https://github.com/Synthrotek/ADSR/blob/master/Hardware/BOMs/ADSR%20Main%20Board%20v1.1.csv	csv	BOM of the main board, with Mouser numbers (opened 2026-12-23)
+p207	https://github.com/Synthrotek/ADSR/blob/master/Hardware/BOMs/ADSR%20Panel%20Board%20v1.1.csv	csv	BOM of the panel board (opened 2026-12-23)
+p259	https://github.com/jortigoso/output_1/blob/main/output.csv	csv	README.md:11 'Full list of components needed is included in the output.csv file'; headings in Spanish (opened 2026-12-23)
+p311	https://github.com/thismatters/EurorackClockDiv2/blob/main/clkdiv2.csv	csv	README.md:46 calls it the BOM; all references of the schematic (opened 2026-12-23)
+p312	https://github.com/thismatters/EurorackTuringMachine/blob/main/turing-machine.csv	csv	README.md:49 calls it the BOM; all references of the schematic (opened 2026-12-23)
+p330	https://github.com/M4ngu/FranKinksTides/blob/master/second_version_v1.2/FranKinksTides%20v1.2%20B.O.M.%20-%20FranKinksTides%201.2.csv	csv	BOM of the previous version, v1.2, in the folder beside this one: all its resistor and capacitor values are those of the v1.4 board, which has two more resistors (R131, R132) (opened 2026-12-23)
+p381	https://github.com/microresearch/WORM/blob/master/worm_bom.pdf	PDF	'BOM - WORM updated 2021', in the top folder of the repo: all references of the board; R1 is 470R here and 200R on the board (opened 2026-12-23)
+p381	https://github.com/microresearch/WORM/blob/master/revival/new_worm3.csv	csv	parts table named after the board: all references, quantities and packages (opened 2026-12-23)
+p533	https://github.com/rheslip/2HPico-Eurorack-Module-Hardware/blob/main/4HPico%20KiCad%20design%20files/BOM/4hPico.xlsx	xlsx	BOM with all references of the board; R2 is 470R here and 2.2k on the board (opened 2026-12-23)
+p614	https://github.com/VincentPeters/Diy-Synth-Eurorack/blob/master/VCA/LMNC%20-%201183%20-%201184%20Quad%20VCA%20Mixer/VCA%20MIXER%201184.pdf	PDF	parts lists of the mixer board and the daughter board, with shop links; the folder has the same as .xlsx, .csv and .numbers (opened 2026-12-23)
