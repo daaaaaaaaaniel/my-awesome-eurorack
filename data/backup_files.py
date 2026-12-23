@@ -242,7 +242,7 @@ class Repo:
 
 ORDER = ["evidence", "credits", "design", "gerbers", "archive", "library", "partslist", "json", "document", "picture", "referenced", "neighbours", "othermodules"]
 WHY = {"evidence": "read for or linked from the table", "credits": "licences and READMEs", "design": "boards, schematics, projects, stripboard drawings", "gerbers": "gerber, drill and placement files",
-       "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "parts lists and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides",
+       "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "BOMs and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides",
        "picture": "pictures of schematics, layouts, wiring", "referenced": "pictures in READMEs, sheets of schematics", "neighbours": "designs beside a table module: second boards, other versions",
        "othermodules": "designs of modules that are not in the table"}
 
