@@ -6,11 +6,12 @@
 components.sh adds up the boards of a module, so parts drawn in two files counted twice: a second copy of the board (p284,
 p754), or the whole design beside the two halves it was cut into (p300, p356). A board is left out when
  1. at least 90% of its parts are on a larger board under the same reference and footprint, half of them or more with the
-    same value too (the halves of p300 have newer resistor values); or
+    same value too (one half of p300 has other resistor values); or
  2. its parts are, by value and footprint, exactly those of the larger board that are left once the boards already left out
     for it are taken away (board-B of p356 has other references).
-Measured on the 198 modules with 2+ boards: copies and halves share 93-100%; boards that only number their parts alike stay
-below 90% (p413 Input and Output: 87%, and 28% with the value). Of two equal boards the one with the shorter path stays.
+Measured on the 198 modules with 2+ boards, by reference and footprint: copies and halves share 92-100%, different boards at most
+87% (p413 Input and Output; 28% with the value). Not caught: p918, versions of one board that write their values differently
+(99%, 26% with the value). Of two equal boards the one with the shorter path stays.
 
 stdout: the numbers of the boards left out, then one line for the basis: 'left.brd (on larger.brd), ...'"""
 import os, sys
