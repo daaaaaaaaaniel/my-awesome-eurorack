@@ -68,3 +68,6 @@ p918	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbl
 p1081	microresearch/allcolours	Offset_torework	Offset_torework/offset_kicad.csv	csv BOM	named after the board, not BOM (2026-12-23, issue 22)
 p1142	thismatters/EurorackGateDelay	.	gate-delay.csv	csv BOM	named after the board, not BOM (2026-12-23, issue 22)
 p1144	thismatters/EurorackSampleHold	.	sample-hold.csv	csv BOM	named after the board, not BOM (2026-12-23, issue 22)
+p851	hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	csv BOM	named after the board, not BOM (2026-12-23, issue 22)
+p1079	microresearch/allcolours	touch_toggle_final/touch_toggle_latest_ADG	populus/touch_toggle_KICAD/touch_toggle_latest_ADG2.csv	csv BOM	named after the board, in another module's folder (2026-12-23, issue 22)
+p1080	microresearch/allcolours	comparator_v2	comparator_v2/comparator.csv	csv BOM	named after the board, not BOM (2026-12-23, issue 22)
