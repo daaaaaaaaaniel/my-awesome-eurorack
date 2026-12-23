@@ -21,7 +21,6 @@ TheRightHandPathSVG	2	IC2, IC3	SN74HCX38	ElectricNoodleBox:DIL16
 TheRightHandPathSVG	1	IC5		ElectricNoodleBox:DIL14
 TheRightHandPathSVG	2	IC6, IC7		ElectricNoodleBox:DIL18
 TheRightHandPathSVG	1	ICSP1	ICSP_2.54	ElectricNoodleBox:2X3
-TheRightHandPathSVG	4	LEDS1, LEDS2, POTS1, POTS2		ElectricNoodleBox:1X08
 TheRightHandPathSVG	1	LNPOT	B100K	ElectricNoodleBox:1X03
 TheRightHandPathSVG	4	R1, R6, R13, R48	14K	rcl:0207/10
 TheRightHandPathSVG	8	R2, R4, R14, R18, R35, R36, R40, R49	10K	rcl:0207/10

@@ -127,8 +127,10 @@ def eagle_design(files, scope, read):
         if not sch: design.unchecked.append(board); continue
         placed = read_eagle_schematic(read(sch))
         design.schematics.append((sch, [p for p in placed if is_part(p)]))
-        wirepads = {p["ref"] for p in placed if is_wirepad(p)}   # the board may leave their value blank (p857 POTS1)
-        diff = compare([p for p in parts if is_part(p) and p["ref"] not in wirepads], design.schematics[-1][1])
+        # a board doesn't name its devices: where it gives no value either, only the schematic says what is a wire pad (p857)
+        device_of = {p["ref"]: p["device"] for p in placed}
+        for p in parts: p["device"] = device_of.get(p["ref"], "")
+        diff = compare([p for p in parts if is_part(p)], design.schematics[-1][1])
         if diff: design.differences.append(f"{base(board)}: {diff}" if len(files) > 1 else diff)
     return design
 
