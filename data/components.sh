@@ -41,10 +41,15 @@ bn(){ while IFS= read -r l; do [ -n "$l" ] && printf '%s\n' "${l##*/}"; done; }
 # the default, bump to v24, re-run every row, check no components verdict moved.
 PANEL_COUNT=${PANEL_COUNT:-1}   # v24 (d 2026-09-28 06:38): on by default
 
+# awk reads every file as plain bytes. macOS awk stops with "illegal byte sequence" on a parts list in a Chinese text encoding
+# (p1199, 2026-12-22) when the language setting is UTF-8, which Python sets for the programs it starts; mawk in the Linux
+# container always reads bytes. Only awk: grep -i, sort and the Python helpers keep the language setting they had.
+awk(){ LC_ALL=C command awk "$@"; }
 DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = repo/data
 python3 "$DATA/sheets.py" --require .xlsx || exit 3   # before the first line of output (d 2026-12-21)
 INV="${INV:-$DATA/inventory.tsv}"
 TREES="${TREES:-$DATA/trees}"
+python3 -S -E "$DATA/repofile.py" --check || exit 3   # store or backup missing: stop before anything is downloaded or written
 
 # panel hardware / mechanical — never counted as THT passives (KiCad footprint names)
 PANEL='Potentiometer|LED_THT|LED_D|Connector|PinHeader|Pin_Header|Jack|Switch|Button|MountingHole|TestPoint|Fiducial|Screw|Socket|Terminal|Encoder|Display|Buttons|NetTie|Logo|Symbol|WEEE|ROHS|SLOT'
@@ -142,8 +147,10 @@ while IFS=$'\t' read -r r dir filt extra; do
   sha=$(awk -F'\t' -v R="$r" '$2==R{print $6}' "$INV" | tr -d '\r')
   br=$(awk -F'\t' -v R="$r" '$2==R{print $7}' "$INV" | tr -d '\r')
   ref=${sha:-${br:-main}}
-  # --fail: a missing file is an empty body, never a "404: Not Found" line fed to the parser
-  fetch(){ curl -sS -m 40 --fail "https://raw.githubusercontent.com/$r/$ref/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$1")" 2>/dev/null; }
+  # repofile.py: backup, store, download. A file that is missing or could not be fetched returns non-zero and an empty body, and
+  # counts as a failure (nf); one addressed to AI agents (code 4) is skipped, which is not a failure.
+  fetch(){ python3 -S -E "$DATA/repofile.py" "$r" "$ref" "$1"; }
+  nf(){ [ "$1" = 4 ] || nfail=$((nfail+1)); }
 
   smd=0; tht=0; ic=0; src=""; thtic=0; tq=0; used=""; nused=0; nfail=0; nempty=0; empties=""
   unkn=0; unk=""; faces=""; autonote=""; kheld=""   # v27
@@ -155,7 +162,8 @@ while IFS=$'\t' read -r r dir filt extra; do
   # latest_files.py keeps the newest per board group; the rest are named in the basis and
   # generate.py queues them for review (a "v2" can be a different circuit).
   SUPF=$(mktemp)
-  latest(){ local out; out=$(python3 "$DATA/latest_files.py"); grep '^#SUP' <<<"$out" | cut -f2 >> "$SUPF"; grep -v '^#SUP' <<<"$out"; }
+  latest(){ local in out; in=$(cat); [[ "$in" == *$'\n'* ]] || { [ -z "$in" ] || printf '%s\n' "$in"; return; }   # one file is its own latest
+    out=$(python3 "$DATA/latest_files.py" <<<"$in"); grep '^#SUP' <<<"$out" | cut -f2 >> "$SUPF"; grep -v '^#SUP' <<<"$out"; }
 
   # --- 1. KiCad footprints ---
   # v27: kicad_parts.py reads each footprint's mounting from its pads; part_class.py classifies every part (the same
@@ -171,7 +179,7 @@ while IFS=$'\t' read -r r dir filt extra; do
   fi
   while IFS= read -r p; do
     [ -n "$p" ] || continue
-    raw=$(fetch "$p") || { nfail=$((nfail+1)); continue; }
+    raw=$(fetch "$p") || { nf $?; continue; }
     parts=$(python3 "$DATA/kicad_parts.py" <<<"$raw")   # footprint, reference, mount, pads, value
     [ -n "$parts" ] || { nempty=$((nempty+1)); empties="$empties${empties:+, }$(basename "$p") ($(wc -c <<<"$raw") bytes)"; continue; }
     kr=$(python3 "$DATA/part_class.py" <<<"$parts"); read s1 t1 i1 q1 sic p1 ps1 u1 <<<"$(cut -f1 <<<"$kr")"
@@ -193,13 +201,14 @@ while IFS=$'\t' read -r r dir filt extra; do
   # PCB JSON preferred (docType 3); schematic JSON only when no PCB JSON exists, so parts are
   # never counted twice. easyeda_parts.py collapses multi-unit parts by designator.
   # A package that is none of panel / SMD / THT leaves the call unmade (Weak -> blank).
-  unk=""
+  unk=""; ejd=""
   if [ -z "$src" ]; then
     ej=$(grep -iE '\.json$' <<<"$files" | grep -viE 'package\.json|\.vscode|tsconfig|manifest' | head -8)
-    epcb=""; esch=""
+    epcb=""; esch=""; ejd=$(mktemp -d); ei=0; declare -A ejf=()   # each file is read once
     while IFS= read -r j; do
       [ -n "$j" ] || continue
-      head=$(fetch "$j" | head -c 400) || { nfail=$((nfail+1)); continue; }
+      ei=$((ei+1)); fetch "$j" > "$ejd/$ei" || { nf $?; continue; }
+      ejf[$j]="$ejd/$ei"; head=$(head -c 400 "$ejd/$ei")
       grep -q 'editorVersion' <<<"$head" || continue
       if grep -qE '"docType": ?"?3' <<<"$head"; then epcb+="$j"$'\n'; else esch+="$j"$'\n'; fi
     done <<<"$ej"
@@ -211,7 +220,7 @@ while IFS=$'\t' read -r r dir filt extra; do
       ezd=$(mktemp -d); zi=0
       while IFS= read -r z; do
         [ -n "$z" ] || continue; zi=$((zi+1))
-        fetch "$z" > "$ezd/$zi.zip" || { nfail=$((nfail+1)); continue; }
+        fetch "$z" > "$ezd/$zi.zip" || { nf $?; continue; }
         # Python zipfile, not the unzip binary (the cloud container may lack it; every other script uses zipfile).
         # One level of nesting: Mak Mak's EasyEDA/main_pcb.zip holds 'VCA MAIN_<id>.zip'.
         python3 "$DATA/zip_json.py" "$ezd/$zi.zip" "$ezd/$zi" 2>/dev/null
@@ -230,7 +239,7 @@ while IFS=$'\t' read -r r dir filt extra; do
         if [[ "$j" == *.zip!* ]]; then
           zn=$(grep -nxF "${j%%!*}" < <(grep -iE '\.zip$' <<<"$files" | head -6) | head -1 | cut -d: -f1)
           python3 "$DATA/easyeda_parts.py" < "$ezd/$zn/${j#*!}"
-        else fetch "$j" | python3 "$DATA/easyeda_parts.py"; fi
+        else python3 "$DATA/easyeda_parts.py" < "${ejf[$j]}"; fi
       done <<<"$use")
       [ -n "$ezd" ] && rm -rf "$ezd"
       src="easyeda $( [ -n "$epcb" ] && echo pcb || echo schematic ) json$( [ -n "$ezd" ] && echo ' (zipped)' )"
@@ -242,6 +251,8 @@ while IFS=$'\t' read -r r dir filt extra; do
     fi
   fi
 
+  [ -n "$ejd" ] && rm -rf "$ejd"
+
   # --- 1c. Eagle .brd (no KiCad, no EasyEDA) ---
   # eagle_parts.py prints library:package<TAB>ref<TAB>smd|tht|none<TAB>pads per placed part; the
   # mounting type comes from the package's own <smd>/<pad> elements, not from its name.
@@ -251,7 +262,7 @@ while IFS=$'\t' read -r r dir filt extra; do
   if [ -z "$src" ]; then
     while IFS= read -r b; do
       [ -n "$b" ] || continue
-      raw=$(fetch "$b") || { nfail=$((nfail+1)); continue; }
+      raw=$(fetch "$b") || { nf $?; continue; }
       eparts=$(python3 "$DATA/eagle_parts.py" <<<"$raw")
       [ -n "$eparts" ] || { nempty=$((nempty+1)); empties="$empties${empties:+, }$(basename "$b") (not XML or no elements, $(wc -c <<<"$raw") bytes)"; continue; }
       kr=$(python3 "$DATA/part_class.py" <<<"$eparts"); read s1 t1 i1 q1 sic p1 ps1 u1 <<<"$(cut -f1 <<<"$kr")"   # v27
@@ -268,7 +279,7 @@ while IFS=$'\t' read -r r dir filt extra; do
   if [ -z "$src" ]; then
     while IFS= read -r b; do
       [ -n "$b" ] || continue
-      raw=$(fetch "$b") || { nfail=$((nfail+1)); continue; }
+      raw=$(fetch "$b") || { nf $?; continue; }
       iparts=$(python3 "$DATA/ibom_parts.py" <<<"$raw" 2>/dev/null)
       [ -n "$iparts" ] || continue          # not an iBOM: a plain HTML table or a web page
       src="ibom pads"; nused=$((nused+1)); used="$used${used:+, }$(basename "$b")"
@@ -289,15 +300,16 @@ while IFS=$'\t' read -r r dir filt extra; do
       [ -n "$b" ] || continue
       if [[ "${b,,}" =~ \.(xlsx|ods)$ ]]; then                    # v19: spreadsheet BOMs, first sheet
         td=$(mktemp -d); tf="$td/bom.${b##*.}"   # not mktemp --suffix: GNU-only, fails on macOS
-        fetch "$b" > "$tf" || { nfail=$((nfail+1)); rm -rf "$td"; continue; }
+        fetch "$b" > "$tf" || { nf $?; rm -rf "$td"; continue; }
         # a conversion that crashes (openpyxl missing on macOS Homebrew python, 2026-10-23) is a failure, not an absence
         # a missing tool stops the run instead (d 2026-12-21): exit 3, message on stderr
         body=$(python3 "$DATA/xl2tsv.py" "$tf" 2>"$td/err"); rc=$?
         [ $rc = 3 ] && { cat "$td/err" >&2; rm -rf "$td"; exit 3; }
         [ $rc = 0 ] || { echo "unreadable: $r $b - $(tail -1 "$td/err")" >&2; nfail=$((nfail+1)); rm -rf "$td"; continue; }; rm -rf "$td"
       elif [[ "${b,,}" =~ \.html?$ ]]; then                    # v21: HTML table BOMs (KiCad exports)
-        body=$(fetch "$b" | python3 "$DATA/html2tsv.py" 2>/dev/null)
-      else body=$(fetch "$b") || { nfail=$((nfail+1)); continue; }; fi
+        raw=$(fetch "$b") || { nf $?; continue; }
+        body=$(python3 "$DATA/html2tsv.py" <<<"$raw" 2>/dev/null)
+      else body=$(fetch "$b") || { nf $?; continue; }; fi
       [ -n "$body" ] || continue
       src="BOM"; nused=$((nused+1)); used="$used${used:+, }$b"
       # count PARTS, not BOM lines: qty column, else designator count (bom_parts.py)
@@ -332,7 +344,7 @@ while IFS=$'\t' read -r r dir filt extra; do
             grep -iE '\.zip$' <<<"$files" | grep -viE -- '-backups/|firmware|software|source|code|lib|librar|3d|step|stl' | head -6; } | grep . | sort -u)
     if [ -n "$gf" ]; then
       gd=$(mktemp -d); gi=0
-      while IFS= read -r g; do gi=$((gi+1)); fetch "$g" > "$gd/$gi-$(basename "$g" | tr -d '\n' | tr -c 'A-Za-z0-9._-' _)" || nfail=$((nfail+1)); done <<<"$gf"
+      while IFS= read -r g; do gi=$((gi+1)); fetch "$g" > "$gd/$gi-$(basename "$g" | tr -d '\n' | tr -c 'A-Za-z0-9._-' _)" || nf $?; done <<<"$gf"
       gres=$(python3 "$DATA/gerber_nosmd.py" "$gd"/* 2>/dev/null); rm -rf "$gd"
       read gp gpads gon gsmd gcomp gdr <<<"$(sed -E 's/[a-z_]+=//g' <<<"$gres")"
       if [ "${gp:-0}" -ge 1 ] && [ "${gcomp:-0}" -ge 1 ] && [ "${gsmd:-1}" -eq 0 ]; then

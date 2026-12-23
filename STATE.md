@@ -17,6 +17,7 @@ _Last updated: 2026-09-26 12:55 Helsinki — 993 rows (p1–p1096; p951–p1046 
 | prefetch (evidence for 3) | **done** 2026-09-26 — all 1,305 todo dirs of `data/runlist.tsv` (v18 at pinned SHAs); 1 unreachable repo (triglav-modular/Voltage_Processor, 404) | `data/components-out.tsv` (SMD 382 / THT 214 / both 146 / blank 563), `data/readme-extracts/` |
 | 3b — THT/SMD Pass B | not started | |
 | 4 — dedupe + merge | not started | |
+| private backup of makers' files | **complete** as of 2026-12-22. For every module in the table it holds the files the table's answers were read from, and its boards, schematics, gerbers, parts lists, build guides and licences (two repos were already gone from GitHub: only what was saved before). Left out on purpose: firmware, datasheets, old versions, and for now the panel files the table doesn't name (issue #17). Known weak spot: issue #24 | `data/backup_files.py` decides which files belong in it, lists what is missing and adds it (tests: `backup_files_test.py`); `generate.py` prints a reminder when files are missing; `CLAUDE.md` tells sessions to use it |
 
 ## Who runs what
 
@@ -265,7 +266,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (uncommitted). Waiting on it: needs-ruling rows 18 and 19 (the modified VCF-1s; row 7 YuSynth noise was ruled OUT 2026-10-23); the Skull &
   Circuits VCF-1 exclusion is not recorded in the exclusion files until this is settled (needs-ruling line for
   handwritten row 17 since it left the CSV, 2026-10-24).
-- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a clear photo). Rule: CLAUDE.md, `layout`.
+- 2026-10-23 **Layout vocabulary**: answered 2026-12-22 (perfboard = `protoboard`; a breadboard plan counts, drawn or a photo). Rule: CLAUDE.md, `layout`.
   The work it leaves (EuroPi's stripboard row, 22 layout cells) is in GitHub issue #2.
 - 2026-10-24 **KiCad footprints that match no package pattern** - answered by detector v27 (CLAUDE.md, applied 2026-12-19); kept as the evidence. The KiCad path drops
   them silently. Measured over all 348 kicad rows (preview, nothing applied): a plain pad-type fallback (the v26 EasyEDA

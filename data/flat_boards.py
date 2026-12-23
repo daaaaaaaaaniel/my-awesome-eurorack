@@ -13,7 +13,8 @@ output TSV: repo, module_dir, n_boards, board basenames
 Many hits are one module on several boards (main + ctrl) - fine to pool. The ones to
 split are distinct modules (vca, vcf, lfo) and build variants (_SMD / _THT, rev1 / rev2).
 """
-import csv, os, re, subprocess, sys
+import csv, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import scope
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOARD = re.compile(r"\.(kicad_pcb|brd|pcbdoc|dip|fzz|pcb)$", re.I)
@@ -36,9 +37,7 @@ def main(repos):
             tree = open(os.path.join(HERE, "trees", f"{key}.txt")).read().splitlines()
         except FileNotFoundError:
             continue
-        out = subprocess.run(["bash", os.path.join(HERE, "moduledirs.sh"), r],
-                             capture_output=True, text=True).stdout
-        dirs = [l.split(maxsplit=1)[1] for l in out.splitlines() if l.strip()]
+        dirs = [d for _, d in scope.moduledirs(r) or []]
         for d in dirs:
             pre = "" if d == "." else d + "/"
             # anywhere under the module dir: part folders (kicad/, hardware/) belong to it

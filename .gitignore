@@ -5,3 +5,4 @@ docs/
 data/web-cache/
 __pycache__/
 .measure/
+.file-store/

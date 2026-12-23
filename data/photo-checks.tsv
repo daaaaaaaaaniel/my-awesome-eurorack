@@ -61,6 +61,27 @@ p1104	Sluisbrinkie Kepler/Photo's/20240104_133254.jpg	keep	n95=103 white=0.01 so
 p1104	Sluisbrinkie Kepler/Photo's/20240104_133423.jpg	keep	n95=94 white=0.00 soft=0.302 strong=0.070
 p1104	Sluisbrinkie Kepler/Photo's/20240104_133646.jpg	keep	n95=194 white=0.05 soft=0.174 strong=0.057
 p1104	Sluisbrinkie Kepler/Photo's/20240104_133847.jpg	keep	n95=175 white=0.00 soft=0.274 strong=0.058
+p1126	LINFront.png	drop	flat graphic n95=50 white=0.01 soft=0.126 strong=0.119
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_01.JPG	keep	n95=43 white=0.00 soft=0.244 strong=0.113
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_02.JPG	keep	n95=44 white=0.00 soft=0.211 strong=0.137
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_03.JPG	keep	n95=47 white=0.00 soft=0.181 strong=0.176
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_04.JPG	keep	n95=88 white=0.01 soft=0.111 strong=0.101
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_05.JPG	keep	n95=46 white=0.02 soft=0.022 strong=0.018
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_06.JPG	keep	n95=51 white=0.00 soft=0.180 strong=0.209
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_07.JPG	keep	n95=48 white=0.01 soft=0.223 strong=0.192
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_08.JPG	keep	n95=101 white=0.01 soft=0.171 strong=0.089
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_10.JPG	keep	n95=58 white=0.00 soft=0.206 strong=0.121
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_11.JPG	keep	n95=92 white=0.04 soft=0.194 strong=0.153
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_12.JPG	keep	n95=101 white=0.04 soft=0.183 strong=0.115
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_13.JPG	keep	n95=26 white=0.00 soft=0.166 strong=0.263
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_14.JPG	keep	n95=49 white=0.00 soft=0.164 strong=0.117
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_15.JPG	keep	n95=45 white=0.01 soft=0.150 strong=0.322
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_15b.jpg	keep	n95=119 white=0.00 soft=0.138 strong=0.213
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_16.JPG	keep	n95=168 white=0.00 soft=0.087 strong=0.041
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_17.JPG	keep	n95=85 white=0.01 soft=0.188 strong=0.153
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_18.JPG	keep	n95=53 white=0.00 soft=0.181 strong=0.261
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_build_outline.png	drop	flat graphic n95=24 white=0.78 soft=0.058 strong=0.071
+p1130	hardware/hardware-MK2/pictures/i2c2midi_MK2_shot.jpg	keep	n95=15 white=0.89 soft=0.010 strong=0.040
 p1149	v1.0/Images/SRSH_v1.0_Back.jpg	keep	n95=24 white=0.00 soft=0.034 strong=0.042
 p1149	v1.0/Images/SRSH_v1.0_Ex.jpg	keep	n95=53 white=0.02 soft=0.024 strong=0.063
 p1149	v1.0/Images/SRSH_v1.0_Front.jpg	keep	n95=40 white=0.00 soft=0.017 strong=0.050

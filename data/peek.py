@@ -7,8 +7,9 @@ Prints the module's own README/.md lines, function keywords found in its schemat
 (pdftotext), and the IC part numbers in its Eagle/KiCad schematics or boards.
 Fetches at the pinned SHA; read-only.
 """
-import os, re, subprocess, sys, tempfile, urllib.parse
+import os, re, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE); import repofile
 inv = {}
 for l in open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8"):
     f = l.rstrip("\r\n").split("\t")
@@ -25,8 +26,10 @@ IC = re.compile(r"\b(LM13700|LM3900|LM358|LM324|TL07[1-4]|TL08[1-4]|NE5532|OPA\d
                 r"CA3080|CA3280|LM394|THAT\d+|BBD|MN3\d+|BL3\d+|VTL5C\d|NSL-?32)\b", re.I)
 
 def fetch(repo, path, out):
-    url = f"https://raw.githubusercontent.com/{repo}/{inv.get(repo,'HEAD')}/{urllib.parse.quote(path)}"
-    return subprocess.run(["curl", "-s", "-m", "40", "--fail", "-o", out, url]).returncode == 0
+    d = repofile.get_or_none(repo, inv.get(repo) or "HEAD", path)
+    if d is not None:
+        with open(out, "wb") as f: f.write(d)
+    return d is not None
 
 def peek(repo, d):
     tree = open(os.path.join(HERE, "trees", repo.replace("/", "_") + ".txt"), encoding="utf-8").read().splitlines()
