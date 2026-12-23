@@ -43,6 +43,17 @@ for z, cur in [
 # --- d's rule of 2026-09-28 for loose copies
 ok("same name", side("core-BACKUP/core/vco-core.kicad_pcb", "core/vco-core.kicad_pcb"), "skip")
 ok("only copy", side("fjol-backups/fjol-2022-05-10_095220/fjol.kicad_pcb", "top.kicad_pcb"), "kept")
+# --- a dated folder is a dated zip, unzipped
+D = "Hardware/fjol-backups/fjol-2022-05-10_095220/"
+for z, cur, want in [
+    (D + "fjol 2.kicad_pcb", "Hardware/fjol.kicad_pcb", "skip"),                                                     # p851
+    (D + "fjöl.pretty/x.kicad_mod", "Hardware/fjol.kicad_pcb", "skip"),
+    (D + "frontpanel/frontpanel-backups/frontpanel-2022-03-19_161415/frontpanel.kicad_pcb", "Hardware/fjol.kicad_pcb", "skip"),   # a backup in a backup
+    (D + "fjol 2.kicad_pcb", "Hardware/fjol-top.kicad_pcb", "kept"),                                                 # that board is not there, made up
+    ("fjol-backups/2022/fjol 2.kicad_pcb", "fjol.kicad_pcb", "kept"),                                                # no such folder name, made up
+    ("releases/fjol-2022-05-10_095220/fjol 2.kicad_pcb", "fjol.kicad_pcb", None),                                    # not under a backup folder, made up
+    ("fjol-2022-05-10_095220/backup/other.kicad_pcb", "fjol.kicad_pcb", "kept"),                                     # the dated folder is outside it, made up
+]: ok(z, side(z, cur), want)
 ok("board outside the file filter", B.split(["b/x-backups/x-2022-04-10_141012.zip"], ["b/x.kicad_pcb"]), (["b/x-backups/x-2022-04-10_141012.zip"], []))
 # --- the remark
 Z = [f"A/LFO-backups/LFO-{d}.zip" for d in ("2025-02-23_154414", "2022-04-10_141012", "2025-02-23_152517")]

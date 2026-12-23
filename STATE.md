@@ -1187,7 +1187,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Same detector version (v28)*: only the remarks about backups and the choice of zips to open changed, no verdict and no part count.
   - *Old and new detector compared* on the 70 folders where anything could differ: 0 verdicts or counts changed; 10 fewer zips opened, all backups.
   - *Re-run in the container*: the test set (100 rows) and the 444 detector rows with a zip or backup folder: 0 verdict changes.
-  - *Not saved*: the new remarks are not in `modules.tsv` yet; whether to save them is d's call.
+  - *Dated folders too* (d: 'sounds good to me'): a folder named like such a zip, inside a backup folder, is one unzipped. Compared on all 1,011 module
+    folders, only p851 changes: a whole-folder search counted 5 boards (758 SMD parts), now 2 (244, as recorded). Verdict SMD both ways; still v28.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
