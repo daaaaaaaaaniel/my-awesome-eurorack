@@ -82,7 +82,8 @@ CHANGED_PATHS = {
                                           # were run too, 2026-12-23: same text, so this line leaves them out
     "30": r"(kicad footprints|easyeda|eagle)",
                                           # a board whose parts are on another counted board of the module is left out
-                                          # (board_copies.py)
+                                          # (board_copies.py); a heatsink is also known by its reference (part_class.py:
+                                          # iBOM too, but no iBOM part has such a reference)
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""
