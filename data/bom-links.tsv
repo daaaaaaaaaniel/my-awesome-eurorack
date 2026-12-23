@@ -220,3 +220,38 @@ p885	http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=2263e5f92d
 p27	https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e554cc1725	Mouser cart	from README (readme_links.py): README.md:104
 p27	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=76e89a9e69	Mouser cart	from README (readme_links.py): README.md:105
 p313	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=5e38aa6b9c	Mouser cart	from README (readme_links.py): README.md:11
+p117	https://github.com/Mental-Noise/Synapse/blob/master/README.md	md	parts list in README.md, section Parts, for a kit with its SMD parts already soldered: those are not in it
+p256	https://github.com/jacobbarssbailey/active-multiples/blob/master/README.md	md	BOM table in README.md, section BOM
+p308	https://octopart.com/bom-tool/6HVkKHyi	Octopart BOM	README.md:26 'BOM: Here is the OCTOPART BOM' (link not opened)
+p310	https://github.com/terrabite3/BB8/blob/main/README.md	md	BOM table in README.md, section BOM: 22 lines; same references as the board, but the quantity is wrong for the 1k and 10k resistors
+p315	https://octopart.com/bom-tool/D3BJBFqb	Octopart BOM	README.md:7 'BOM: Octopart' (link not opened)
+p349	https://github.com/Shayshez/EuroScope/blob/master/EuroScope_mk2_v2.2-Build_Guide.pdf	PDF	'Bill Of Materials' on page 2 of the build guide (v2.2)
+p350	https://github.com/Shayshez/EuroScope/blob/master/Expander/README.md	md	BOM table in Expander/README.md, section Expander BOM
+p354	https://docs.google.com/spreadsheets/d/1FUUejrNd6qe-PUmlLi0BAgiGKWX9DxQH3Jt5qFOxPAQ/edit#gid=0	Google Sheet	Collateral/BOM/README.ml:1 'Latest Turing 2 BOM is in Google Docs'
+p356	https://github.com/attowatt/i2c2midi/blob/main/README.md	md	BOM table in README.md, section BOM
+p1130	https://github.com/finnglink/i2c2midi_w_backpack/blob/main/README.md	md	BOM table in README.md, section BOM
+p512	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_0ttenuator/Mystic%20Circuits%200HP%200ttenuator%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p513	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_AND_GATE/Mystic%20Circuits%200HP%20AND%20Gate%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p514	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_EYEtenuator/Mystic%20Circuits%200HP%20EYEtentuator%20Gate%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p515	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_Filter/Mystic%20Circuits%200HP%20Filter%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p516	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_OR_GATE/Mystic%20Circuits%200HP%20OR%20Gate%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p517	https://github.com/mysticcircuits/0HP_Modular/blob/master/Build_Instructions/0HP_Vactrol_LPG_VCA/Mystic%20Circuits%200HP%20Vactrol%20Build%20Guide%20small.pdf	PDF	kit parts list on pages 2-3 of the build guide (d 2026-12-22: 'the Build_Instructions folder contains a folder for the 0ttenuator')
+p325	https://github.com/Andreas-Dorfner/Powerline-USB-C/blob/main/README.md	md	Parts List table in README.md, with references (opened 2026-12-22)
+p297	https://github.com/polykit/eurorack-psu/blob/master/README.md	md	BOM table in README.md, with references (opened 2026-12-22)
+p360	https://github.com/bmoren/two-tone/blob/master/readme.md	md	BOM table in readme.md, quantities and parts without references (opened 2026-12-22)
+p459	https://github.com/coriolisinstruments/EurorackModules/blob/master/1Utilities/1U_LPG/README.md	md	BOM table in 1Utilities/1U_LPG/README.md (opened 2026-12-22)
+p461	https://github.com/coriolisinstruments/EurorackModules/blob/master/1Utilities/1U_Mute/README.md	md	BOM table in 1Utilities/1U_Mute/README.md (opened 2026-12-22)
+p462	https://github.com/coriolisinstruments/EurorackModules/blob/master/PSUCompanion/README.md	md	BOM table in PSUCompanion/README.md, with references (opened 2026-12-22)
+p463	https://github.com/coriolisinstruments/EurorackModules/blob/master/SnackBus_PSU/README.md	md	BOM table in SnackBus_PSU/README.md, with references (opened 2026-12-22)
+p878	https://github.com/coriolisinstruments/EurorackModules/blob/master/Multibus/README.md	md	BOM table in Multibus/README.md, with references and footprints (opened 2026-12-22)
+p402	https://github.com/vaeinoe/moraydular/blob/master/my_little_euro/README.md	md	list in my_little_euro/README.md, section Bill of Materials, without references (opened 2026-12-22)
+p403	https://github.com/vaeinoe/moraydular/blob/master/powerbus/README.md	md	list in powerbus/README.md, section Bill of Materials, without references; the +5V regulator parts are listed apart (opened 2026-12-22)
+p404	https://github.com/vaeinoe/moraydular/blob/master/virta/README.md	md	list in virta/README.md, section Bill of Materials, with references (opened 2026-12-22)
+p610	https://github.com/VincentPeters/Diy-Synth-Eurorack/blob/master/UTILITY/Elkayem%20-%20Midi%202%20Cv/README.md	md	list in UTILITY/Elkayem - Midi 2 Cv/README.md, section Parts, without references (opened 2026-12-22)
+p1103	https://github.com/niektb/sluisbrinkie-eurorack-published/blob/main/Sluisbrinkie%20Edison/README.md	md	list in Sluisbrinkie Edison/README.md, section BOM for DIY Build, for a kit with its SMD parts already soldered: those are not in it (opened 2026-12-22)
+p76	https://docs.google.com/spreadsheets/d/1yWP0SEDUn4MFoWlR4tSw32LnQw3czUZVgWfFrcoWUo0/edit#gid=636922113	Google Sheet	DIY3.0_SMD/README.md:4 'Google sheets BOM:'; tab orgone_diy3, the sheet opens on another module (opened 2026-12-22)
+p429	https://github.com/PaulStoffregen/O_C_T41/blob/main/hardware/14HP_panel_and_expanders/BOM.csv	csv	hardware/14HP_panel_and_expanders/BOM.csv, part '2HP_EXT (USB-A)', one folder above the module (opened 2026-12-22)
+p430	https://github.com/PaulStoffregen/O_C_T41/blob/main/hardware/14HP_panel_and_expanders/BOM.csv	csv	hardware/14HP_panel_and_expanders/BOM.csv, part '2HP_EXT (USB-C)', one folder above the module (opened 2026-12-22)
+p431	https://github.com/PaulStoffregen/O_C_T41/blob/main/bom.txt	txt	bom.txt in the top folder of the repo: analog board and control board, with references (opened 2026-12-22)
+p431	https://docs.google.com/spreadsheets/d/1lMKtp5o-q9ivLl7gmPvncQ6gjRCvjwu5SlCP15zF1qo/edit	Google Sheet	bom.txt:5 'Additional BOM pages with more info'; the sheet is headed O_C T4.1 rev3 BOMv1 (opened 2026-12-22)
+p431	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=61d2510573	Mouser cart	bom.txt:4 'Additional BOM pages with more info' (link not opened)
