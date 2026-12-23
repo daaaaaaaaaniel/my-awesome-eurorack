@@ -431,8 +431,8 @@ ctrl) -> pooled into one row. `data/multiboard.tsv` holds a filename guess per f
 
 **Raise `detector_version` when a change to the detector gives any row another verdict or other counts** (d, 2026-12-22). Find that
 out by running it, not by reasoning: the test set, and every row the change can touch. If nothing differs, keep the version and say
-in the commit what was run. If in doubt, raise it. Mixing results from two script versions once shipped a wrong value at
-`Strong` confidence — worse than a blank, and invisible. `generate.py` refuses stale rows.
+in the commit what was run. If you can't tell which rows it can touch, run them all. Mixing results from two script versions once
+shipped a wrong value at `Strong` confidence — worse than a blank, and invisible. `generate.py` refuses stale rows.
 **Per-row stamps** (d, 2026-10-23: 1,000+ stamp-only changes per upgrade hid the real ones): `detector_version` is
 the version a row was **last actually run at**. `rerun_rows.py` stamps only the rows it ran (never a row whose run
 ended in "fetch failed" - that row is kept as it was). Each new version adds one line to `CHANGED_PATHS` in
