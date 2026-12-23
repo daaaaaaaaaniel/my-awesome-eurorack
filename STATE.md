@@ -248,7 +248,8 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
   multi-board rows) are kept in the observations but give no mounting.
 
 - 2026-12-22 **BOMs generated from Eagle and EasyEDA files** (`data/derive_board_bom.py`, GitHub issue #14): 118 rows, 113 Eagle and 5 EasyEDA. p509
-  (the schematic is an older version) and p922 have two lists. 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
+  and p922 have two lists; p509's warning has a remark written by hand (`SETTLED` in the script: its schematic is an older version, by upload date and
+  firmware pins, which the script can't see). 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
   rows whose designer's own list was linked that day still say `bom` = `-`: the value `linked` waits until the website can show it.
 
 ## Open questions from the rulings

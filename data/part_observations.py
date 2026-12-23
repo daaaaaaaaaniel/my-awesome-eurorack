@@ -91,18 +91,14 @@ def read_kicad(t):
     for head in ("footprint", "module"):
         for a, b in DB.sexp_blocks(t, head):
             blk = t[a:b]
-            m = re.match(r'\((?:footprint|module)\s+"?([^"\s)]+)"?', blk)
-            if not m: continue
-            ref = re.search(r'\(property\s+"Reference"\s+"([^"]*)"|\(fp_text\s+reference\s+"?([^"\s)]+)"?', blk)
-            val = re.search(r'\(property\s+"Value"\s+"((?:[^"\\]|\\.)*)"|\(fp_text\s+value\s+"?((?:[^"\\]|\\.)*?)"?[\s)]', blk)
-            r = (ref.group(1) or ref.group(2)) if ref else ""
-            v = ((val.group(1) if val.group(1) is not None else val.group(2)) or "") if val else ""
+            fp, r, v = DB.footprint_texts(blk)
+            if not fp: continue
             kinds = re.findall(r'\(pad\s+(?:"[^"]*"|\S+)\s+(smd|thru_hole|np_thru_hole|connect)\b', blk)
             mount = "smd" if "smd" in kinds else ("tht" if "thru_hole" in kinds else "")
             attr = " ".join(re.findall(r'\(attr\s+([^)]*)\)', blk))
             nf = [x for x, k in (("board only", "board_only"), ("not in BOM", "exclude_from_bom"), ("dnp", "dnp"), ("virtual", "virtual")) if k in attr]
             props = {k: x for k, x in DB.props(blk).items() if k.lower() not in STD_PROPS and not k.lower().startswith("ki_")}
-            parts.append(dict(ref=r, value=v, footprint=m.group(1), mount=mount,
+            parts.append(dict(ref=r, value=v, footprint=fp, mount=mount,
                               pads=str(len([k for k in kinds if k in ("smd", "thru_hole")])), fields=props, not_fitted=",".join(nf)))
     return parts
 def read_kicad_sch(repo, sha, root):

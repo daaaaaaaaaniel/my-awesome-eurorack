@@ -141,6 +141,15 @@ def collect(repo, sha, root, notes):
     return parts
 
 NOTPART = re.compile(r"(^|:)(MountingHole|Fiducial)|mounting[_ ]?hole", re.I)   # holes and fiducials are not parts (the designer's BOM.md leaves them out)
+WORD = r'(?:"((?:[^"\\]|\\.)*)"|([^\s()"]+))'   # a KiCad text: in quotes when it holds a space, else bare
+def footprint_texts(blk):
+    """(footprint, reference, value) of a .kicad_pcb 'footprint' or 'module' block, in full; '' where one is not given"""
+    def text(pattern):
+        m = re.search(pattern + r"\s+" + WORD, blk)
+        return "" if not m else m.group(2) if m.group(1) is None else m.group(1).replace('\\"', '"')
+    return (text(r"^\((?:footprint|module)"), *(text(r'\(property\s+"%s"' % k) or text(r"\(fp_text\s+" + k.lower())
+                                                for k in ("Reference", "Value")))
+
 def board_parts(repo, sha, pcb, notes):
     """-> {ref: (value, footprint, {})} from a .kicad_pcb (KiCad 5 'module' or 6+ 'footprint' blocks). Footprints marked
     board_only / exclude_from_bom / dnp, references starting '#' or REF**, and holes / fiducials / logos / test points /
@@ -150,14 +159,8 @@ def board_parts(repo, sha, pcb, notes):
     for head in ("footprint", "module"):
         for a, b in sexp_blocks(t, head):
             blk = t[a:b]
-            m = re.match(r'\((?:footprint|module)\s+"?([^"\s)]+)"?', blk)
-            if not m: continue
-            fp = m.group(1)
-            ref = re.search(r'\(property\s+"Reference"\s+"([^"]*)"|\(fp_text\s+reference\s+"?([^"\s)]+)"?', blk)
-            val = re.search(r'\(property\s+"Value"\s+"((?:[^"\\]|\\.)*)"|\(fp_text\s+value\s+"?((?:[^"\\]|\\.)*?)"?[\s)]', blk)
-            r = (ref.group(1) or ref.group(2)) if ref else ""
-            v = ((val.group(1) if val.group(1) is not None else val.group(2)) or "") if val else ""
-            if not r or r.startswith("#") or "**" in r or NOTBOARD.search(fp) or r in parts: continue
+            fp, r, v = footprint_texts(blk)
+            if not fp or not r or r.startswith("#") or "**" in r or NOTBOARD.search(fp) or r in parts: continue
             if re.search(r'\(attr[^)]*(board_only|exclude_from_bom|dnp)', blk): continue
             parts[r] = (v, fp, {})
     return parts
