@@ -5,6 +5,7 @@ changes are applied only with --apply. Hand-written notes after the tally are ke
 A row's verdict comes from the files it recorded in comp_basis (issue #6, 2026-12-22). Each folder is searched first; when the
 search finds other files than the row recorded, the row is run again on the recorded ones and that result counts. Files the
 row did not record are listed under "New files", as something to look at: they never change a verdict by themselves.
+Rows judged by hand are searched too and compared (HAND lines), but never changed or stamped (d 2026-12-23). Rows from web pages have no files to search.
   --search      take what the search finds, for updates that add a new kind of file and for new files that were looked at
                 (use it with --ids). Rows that share a folder, are one build of a split folder (name ends in (SMD) / (THT)) or
                 are pinned in data/comp_pins.tsv stay on their own files even then: a search would pool other boards into them.
@@ -74,13 +75,14 @@ def superseded(basis):
     m = SUP.search(basis); return m.group(1).split(", ") if m else []
 
 class Row: pass
-FOLDER = {}; rows = []   # FOLDER: (repo, module_dir) -> every row of the table in it, re-run or not
+FOLDER = {}; rows = []; hand = []   # FOLDER: (repo, module_dir) -> every row of the table in it, re-run or not
 for n, l in enumerate(L[1:], 1):
     if not l: continue
     f = qsplit(l); w = Row(); w.n, w.f, w.id, w.repo, w.basis = n, f, f[ix["id"]], f[ix["repo"]], f[ix["comp_basis"]]
     w.md = f[ix["module_dir"]] or "."   # never an empty field: bash read collapses empty TSV fields
     w.key = (w.repo, w.md); FOLDER.setdefault(w.key, []).append(w)
-    if not DET.match(w.basis) and w.id not in PINS: continue   # typed by hand; a pinned row is judged all the same (p1068)
+    byhand = not DET.match(w.basis) and w.id not in PINS   # a pinned row is judged all the same (p1068)
+    if byhand and (w.id in TEST or f[ix["sha"]].startswith("sha256:")): continue
     if w.id in TEST: TEST.remove(w.id)
     w.rec = counted(w.basis)
     if BA and not re.match(BA[0], w.basis): continue
@@ -91,7 +93,7 @@ for n, l in enumerate(L[1:], 1):
     if PA:
         i, n_ = map(int, PA[0][7:].split("/"))
         if int(re.sub(r"\D", "", w.id) or 0) % n_ != i: continue
-    rows.append(w)
+    (hand if byhand else rows).append(w)
 if TEST: sys.exit(f"rerun_rows.py: data/test-rows.tsv names rows the detector does not decide (gone, or judged by hand): {', '.join(TEST)}")
 for w in rows:   # rows whose files were picked by hand from a folder holding more: never judged on a search
     w.fixed = w.id in PINS or len(FOLDER[w.key]) > 1 or bool(re.search(r"\((SMD|THT)\)$", w.f[ix["module_name"]]))
@@ -147,8 +149,8 @@ def pin(w):
     return flt, "|".join(v[0] for v in hits.values()), None
 
 # 1. search each folder once, whatever the rows recorded
-keys = list(dict.fromkeys(w.key for w in rows))
-SEL = {k: ",".join(w.id for w in rows if w.key == k) for k in keys}
+keys = list(dict.fromkeys(w.key for w in rows + hand))
+SEL = {k: ",".join(w.id for w in rows + hand if w.key == k) for k in keys}
 FOUND = dict(zip(keys, detect([(r, md, "", "") for r, md in keys], [SEL[k] for k in keys])))
 # 2. a row is judged on that search only when it found exactly the recorded files; otherwise on the recorded files
 rep = []; again = []; new = {}; nrec = 0
@@ -203,6 +205,19 @@ for w in rows:
 print(f"{PA[0] if PA else 'all'}: rows re-run: {len(ran)} of {len(rows)}; verdict/confidence changed: {changed}; "
       f"judged on their recorded files because the search found others: {nrec}")
 if rep: print("\n".join(rep))
+tally = Counter(); said = {}
+for w in hand:   # compared only: a person's answer is never changed or stamped here
+    s = FOUND[w.key]; mine = w.f[ix["components"]]; files = counted(s[3])
+    if s[3].startswith("fetch failed"): how = "not compared, " + s[3][:80]
+    elif files and len(FOLDER[w.key]) > 1: how = "not compared, the search pools the folder's other modules"
+    elif s[2] == mine: how = "same"
+    elif not s[2]: how = "the detector has no answer"
+    else: how = "DIFFERENT"
+    tally[how.split(",")[0]] += 1
+    if how != "same": said.setdefault((w.key, how, mine), []).append(w.id)
+for (k, how, mine), ids in said.items():
+    s = FOUND[k]; print(f"HAND    {', '.join(ids)} {k[0]} [{k[1]}]: {how}: by hand {mine or '-'}, detector {s[2] or '-'}/{s[4]} | {s[3][:160]}")
+if hand: print(f"judged by hand: {len(hand)}; " + "; ".join(f"{k}: {v}" for k, v in tally.items()) + " (nothing changed in them)")
 if new: print(f"New files (counted by a search, recorded by no row of the folder; {len(new)} folders): look at them, no verdict was changed by them"
               if not SEARCH else f"New files ({len(new)} folders):")
 IN = {}   # (repo, file name) -> ids of the rows that counted it: a new file here can be another row's board
