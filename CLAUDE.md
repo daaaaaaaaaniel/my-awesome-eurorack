@@ -589,10 +589,13 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
-- **One session is the coordinator; d says which one** (d, 2026-12-23). It keeps track of the work and starts the sessions for new jobs. Their instructions
-  contain what d asked for; the coordinator's own ideas go to d as questions. The other sessions stay with their own job. When another subject comes up, they
-  don't look into it. They mention it in one or two lines at the end of their answer to d. The coordinator automatically receives the answers of the sessions
-  it started; from any other session, d passes it on. The coordinator answers it, records it or starts a session for it, but doesn't do long research itself.
+- **One session is the coordinator; d says which one** (d, 2026-12-23).
+  - The coordinator keeps track of the work and starts a session for each new job. The instructions it writes for that session contain what d asked for; the
+    coordinator's own ideas go to d as questions.
+  - Every other session stays with its own job. When d or the work brings up a different subject, the session may take a quick look, but doesn't research it in
+    depth. It ends its answer to d with one or two lines that begin with 'For the coordinator:' and name the subject. The coordinator automatically receives the
+    answers of the sessions it started; for any other session, d passes those lines on.
+  - The coordinator answers the question, records it or starts a session for it. It doesn't do long research itself.
 - **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
   checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, merges it in a throwaway copy, runs a
   short check there and asks d for the merge, the push and the issue to close. After d's yes: merge, make sure the result is identical to the tested copy (only
