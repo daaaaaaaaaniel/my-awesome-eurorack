@@ -15,7 +15,8 @@ outlines. The test is narrower than part_class.py's 'notpart', which also drops 
 part the list has and the detector doesn't count is printed. Panel parts stay in: a builder orders them too.
 Values are the file's own. A value it does not give stays blank, and the row's link line says how many are missing.
 Check: an Eagle board against its .sch, an EasyEDA board against the schematic JSON in the row's folder: references, values,
-packages; not the name of a connector, which is often its function in the schematic (d 2026-12-22: 'a nonissue for our BOM').
+packages. A connector with the same package but another name is no conflict, as the name is often its function ('OH Trigger IN');
+both names go in the link line, because now and then a name could mean another part (d 2026-12-22).
 Where they differ, a second list <id>-schematic.tsv is made and both link lines start with the same WARNING."""
 import collections, io, itertools, os, pathlib, re, sys, zipfile
 import xml.etree.ElementTree as ET
@@ -115,17 +116,23 @@ class Design:
         self.kind, self.lists, self.schematics, self.wirepads = kind, lists, [], {}
         self.unchecked, self.differences, self.notes = [], [], []
 
+def package(p): return p["footprint"].split(":", 1)[-1]
+
+def only_renamed(p, q):
+    """a connector of the same package that the board and the schematic call by another name"""
+    a, b = p["value"] or "", q["value"] or ""
+    return bool(a and b and a.strip() != b.strip() and package(p) == package(q) and (CONNECTOR.search(a) or CONNECTOR.search(b)))
+
 def compare(board, schematic):
     """what differs between two lists of parts, in words; '' when nothing does"""
     b, s = {p["ref"]: p for p in board if p["ref"]}, {p["ref"]: p for p in schematic if p["ref"]}
     # EasyEDA numbers a reference without a number on the board: MIDI becomes MIDI1 (p117)
     s = {r + "1" if r.isalpha() and r not in b and r + "1" in b else r: p for r, p in s.items()}
     both = [r for r in b if r in s]
-    package = lambda p: p["footprint"].split(":", 1)[-1]
-    def same_value(x, y): return x is None or x.strip() == y.strip() or bool(CONNECTOR.search(x) or CONNECTOR.search(y))
+    def same_value(x, y): return x is None or x.strip() == y.strip()
     found = {"on the board but not in the schematic": [r for r in b if r not in s],
              "in the schematic but not on the board": [r for r in s if r not in b],
-             "different value": [r for r in both if not same_value(s[r]["value"], b[r]["value"])],
+             "different value": [r for r in both if not same_value(s[r]["value"], b[r]["value"]) and not only_renamed(b[r], s[r])],
              "different package": [r for r in both if package(s[r]) != package(b[r])]}
     return "; ".join(f"{what}: {', '.join(sorted(refs, key=DB.natkey))}" for what, refs in found.items() if refs)
 
@@ -166,6 +173,11 @@ def easyeda_design(files, scope, read):
     if not design.schematics: design.unchecked = files; return design
     placed = [p for _, parts in design.schematics for p in parts]
     diff = compare([p for _, parts in design.lists for p in parts if is_part(p)], placed)
+    by_ref = {p["ref"]: p for p in placed}
+    for p in (p for _, parts in design.lists for p in parts):
+        q = by_ref.get(p["ref"]) or by_ref.get(p["ref"].removesuffix("1"))
+        if q and only_renamed(p, q):
+            design.notes.append(f"{p['ref']} is called '{p['value'].strip()}' on the board and '{q['value'].strip()}' in the schematic")
     if not diff:   # then one list is enough, with the part numbers that only the schematic may have (p117)
         fields_of = {p["ref"]: p["fields"] for p in placed}
         for p in (p for _, parts in design.lists for p in parts): p["fields"] = {**fields_of.get(p["ref"], {}), **p["fields"]}
