@@ -425,6 +425,8 @@ no options and no detector change must report 0 changed verdicts.
   `data/comp_pins.tsv`: a search would pool other boards into them. Change such a row's files with a line in `comp_pins.tsv`.
 - `KEPT` / `FAILED` rows were not judged and keep their old stamp: a recorded file is missing or its name is there twice, or a row
   that recorded no files now has some. After a detector change `generate.py` refuses them until each is settled, as above.
+- **Modules judged by hand are checked too** (d, 2026-12-23: 'ok sure, check them with the new scripts'): `HAND` lines compare the detector's answer with the
+  person's and never change it. Look at every `DIFFERENT` one. Known ones: p1202 and p1215 (board holds only a template), p1262 (printed size guide).
 - Superseded files are never passed on as recorded files (without the newer one beside them they would count, p705); their
   `[superseded, not counted: ...]` note is carried over.
 
