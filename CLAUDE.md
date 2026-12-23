@@ -590,12 +590,11 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
 - **One session is the coordinator; d says which one** (d, 2026-12-23).
-  - The coordinator keeps track of the work and starts a session for each new job. The instructions it writes for that session contain what d asked for; the
+  - The coordinator keeps track of the work and starts a session for each new job. Its instructions to that session contain what d asked for; the
     coordinator's own ideas go to d as questions.
-  - Every other session stays with its own job. When d or the work brings up a different subject, the session may take a quick look, but doesn't research it in
-    depth.
-  - Whenever a session that the coordinator started finishes an answer to d, the coordinator automatically receives the last message of that answer. d can also
-    ask a session to message the coordinator. What happens in sessions that the coordinator didn't start, it only knows when d or that session tells it.
+  - Every other session stays with its own job. If a different subject comes up there, the session may take a quick look, but doesn't research it in depth.
+  - The coordinator automatically receives the last message of each answer from the sessions it started. It learns of anything else only when d or a session
+    tells it.
   - When a different subject reaches the coordinator, it answers the question, records it or starts a session for it. It doesn't do long research itself.
 - **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
   checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, merges it in a throwaway copy, runs a
