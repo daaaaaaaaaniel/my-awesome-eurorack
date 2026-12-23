@@ -22,6 +22,7 @@ BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stücklis
 GUIDE = re.compile(r"(build|instruction|assembl|how[-_ ]?to)[^/]*\.(pdf|docx?|odt|html?)$", re.I)
 TEXT = re.compile(r"(^|/)(readme|index|build|assembl|instruc|bom|parts)[^/]*\.(md|markdown|txt|rst|adoc|org|rmd|ml)$|(^|/)readme$", re.I)   # .ml: a mistyped .md (p354)
 READ = re.compile(r"\.(pdf|csv|tsv|xlsx?|ods)$", re.I)
+NONAME = re.compile(r"pdfs?$|hardware_design$|(v|rev|version)?[ ._-]*\d*[\d._-]*[a-z]?$", re.I)   # folders that say nothing: a file type, a version (p573 p499 p621)
 SKIP = re.compile(r"(^|/)(libs?|librar(y|ies)|node_modules|firmware|software|\.github)/|cmake|data ?sheet", re.I)
 NAME = r"(b\.?o\.?m\.?s?|bill of materials?|parts?[ -]?list|components? list|list of (parts|components))"
 HEADING = re.compile(rf"^\W*([\w!]+ ){{0,4}}{NAME}\b.{{0,25}}$|^\W*(parts|components)\W*$", re.I)
@@ -44,14 +45,19 @@ def lines_of(repo, sha, path):
 
 def plain(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 
-def places(repo, module_dir, module_name):
-    """the files to search, as paths"""
+def names_of(module_dir, module_name):
+    """the module's name and that of its folder: a new module's name is often only its README's title (p512 '0HP_Modular')"""
+    folders = [f for f in module_dir.split("/") if not NONAME.match(f) and scope._norm(f.encode()) not in scope.PART | scope.CONT]
+    return {n for n in map(plain, [re.sub(r"\(.*?\)", "", module_name)] + folders[-1:]) if len(n) > 3}
+
+def places(repo, module_dir, module_name, elsewhere=False):
+    """the files to search, as paths; elsewhere: only those whose path names the module, near or not"""
     own = "" if module_dir in ("", ".") or len(scope.moduledirs(repo) or []) < 2 else module_dir + "/"   # a repo of one module: all of it
-    name = plain(re.sub(r"\(.*?\)", "", module_name))
+    names = names_of(module_dir, module_name)
     for f in tree(repo):
         folder = f[:f.rfind("/") + 1]
         near = own.startswith(folder) or folder.startswith(own)
-        if (near or len(name) > 3 and name in plain(f)) and not SKIP.search(f) and not repofile.for_agents(f): yield f
+        if (near and not elsewhere or any(n in plain(f) for n in names)) and not SKIP.search(f) and not repofile.for_agents(f): yield f
 
 def tree(repo):
     with open(os.path.join(HERE, "trees", repo.replace("/", "_") + ".txt"), encoding="utf-8") as fh: return fh.read().splitlines()
