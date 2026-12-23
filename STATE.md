@@ -1204,9 +1204,11 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     `linked` waits until the website can show it.
   - Octopart links, which `readme_links.py` used to drop: p280 p284 p510 p511. Only p280's list was seen; Octopart asks for a security check.
   - Build guides outside the module's folder: p119 p120 p366 p512-p517.
-  - *Not done*: the link lines of generated lists that still say 'the repo ships no BOM file' where one is known now (p13 p233 p234 p282 p311 p312 p330 p406 p533
-    p776 p851 p889 p898 p923 p926 p929 p1078-p1081, and from before p297 p325 p360 p429-p431 p459 p462 p463), and the parts table, which gets the 19 new lines of
-    `html-boms.tsv` at its next run.
+  - p375 also has the maker's interactive BOM, linked from the build page of its website: all 68 parts. iBOMs are handled like any other BOM; opening one needs
+    no yes of its own (d 2026-12-23).
+  - The link lines of 32 generated lists said 'the repo ships no BOM file' while one was linked: corrected (d: 'why not fix this now?'). `generate.py` prints a
+    note when that happens again.
+  - *Not done*: the parts table gets the 19 new lines of `html-boms.tsv` at its next run.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
