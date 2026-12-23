@@ -1,0 +1,33 @@
+board	qty	references	value	footprint	FARNELL	MPN	OC_FARNELL	OC_NEWARK	MF	PACKAGE	SUPPLIER
+Chronos	1	C1	2u2	Rebel:C0603							
+Chronos	12	C2, C4, C5, C7, C9, C10, C11, C13, C14, C16, C18, C19	100n	Rebel:C0603							
+Chronos	1	C3	4.7u	Rebel:C0603							
+Chronos	2	C6, C8	20pF	Rebel:C0603							
+Chronos	2	C12, C17	47u	Rebel:CPOL-5	882-3014						
+Chronos	1	C15	1u	Rebel:C0603							
+Chronos	6	DAC1, DAC2, TEMPO1, TEMPO2, TR1, TR2	THONKICONN	Rebel:THONKICONN							
+Chronos	1	IC1	TLV1117-33CDCY	burr-brown:SOT223	149-4942	REG1117	1097566	14P6981			
+Chronos	1	IC2	TL072D	linear:SO08							
+Chronos	1	IC3	LM4040B10	texas:DBZ_R-PDSO-G3		LM4041C12QDBZT	1771733	43K3376	TEXAS INSTRUMENT CONNECTORS		
+Chronos	1	L1	INDUCTOR	Rebel:0603							
+Chronos	2	P1, P2	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140							
+Chronos	2	PUSH1, PUSH2	5GTH9	SWITCH-5GTH9:5GTH9							
+Chronos	1	Q4	SI2309CDS	transistor-small-signal:SOT23			1779264				
+Chronos	1	Q5	BSS123	transistor-small-signal:SOT23			1843725				
+Chronos	8	R1, R2, R5, R8, R10, R13, R16, R17	1K	Rebel:0603							
+Chronos	2	R3, R11	100K	Rebel:0603							
+Chronos	4	R4, R12, R26, R27	100R	Rebel:0603							
+Chronos	2	R6, R14	1M	Rebel:0603							
+Chronos	3	R7, R9, R15	10K	Rebel:0603							
+Chronos	2	R18, R19	150R	Rebel:0603							
+Chronos	2	R20, R23	1k	Rebel:0603							
+Chronos	1	R21	510R	Rebel:0603							
+Chronos	1	R22	6k8	Rebel:0603							
+Chronos	1	R24	3k3	Rebel:0603							
+Chronos	1	R25	2k	Rebel:0603							
+Chronos	1	SV1		con-lstb:MA05-2							
+Chronos	2	SW1, SW2	SUB-MIN-SPDT	Rebel:SUB-MIN-SPDT							
+Chronos	4	T1, T2, T3, T4	BC846	transistor:SOT23							
+Chronos	1	U1	STM32F100CBT6B	Rebel:QFP50P900X900X160-48N		STM32F100CBT6B	1838512	86R1308		LQFP-48	STMircroelectronics
+Chronos	1	X1	53048-05	con-molex:53048-05		53048-0510	9732926	57H4722	MOLEX		
+Chronos	1	Y1	8MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P					

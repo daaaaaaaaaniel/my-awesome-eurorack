@@ -431,3 +431,4 @@ p885	http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=2263e5f92d
 p27	https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e554cc1725	Mouser cart	from README (readme_links.py): README.md:104
 p27	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=76e89a9e69	Mouser cart	from README (readme_links.py): README.md:105
 p313	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=5e38aa6b9c	Mouser cart	from README (readme_links.py): README.md:11
+p1266	https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/claude/work-handoff-chat-i8tz65/data/derived-boms/p1266.tsv	generated from Eagle board	data/derive_board_bom.py from schematics/Chronos.brd at f01210b (Eagle board; the repo ships no BOM file); 72 parts in 32 lines; same references, values and packages as schematics/Chronos.sch; 1 of 72 parts have no value in the file (0 of the 58 circuit parts) (d 2026-12-22: 'this should be fixed')

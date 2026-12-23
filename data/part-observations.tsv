@@ -52754,3 +52754,35 @@ p1264	lennartquerter/euro-rack-synth	b318f42	bom	helpers/proto-boards/stm32G474/
 p1264	lennartquerter/euro-rack-synth	b318f42	bom	helpers/proto-boards/stm32G474/kiCad/production/bom.csv	helpers/proto-boards/stm32G474/kiCad/STM32G474_dev.kicad_pcb	R3	1	10K	0805											
 p1264	lennartquerter/euro-rack-synth	b318f42	bom	helpers/proto-boards/stm32G474/kiCad/production/bom.csv	helpers/proto-boards/stm32G474/kiCad/STM32G474_dev.kicad_pcb	U1	1	STM32G474RBTx	LQFP-64_10x10mm_P0.5mm											
 p1264	lennartquerter/euro-rack-synth	b318f42	bom	helpers/proto-boards/stm32G474/kiCad/production/bom.csv	helpers/proto-boards/stm32G474/kiCad/STM32G474_dev.kicad_pcb	Y1	1	20MHZ	Crystal_SMD_HC49-SD_HandSoldering											
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C1	1	2u2	Rebel:C0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C2,C4,C5,C7,C9,C10,C11,C13,C14,C16,C18,C19	12	100n	Rebel:C0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C3	1	4.7u	Rebel:C0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C6,C8	2	20pF	Rebel:C0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C12,C17	2	47u	Rebel:CPOL-5	smd	2							FARNELL:882-3014		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	C15	1	1u	Rebel:C0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	DAC1,DAC2,TEMPO1,TEMPO2,TR1,TR2	6	THONKICONN	Rebel:THONKICONN	tht	3									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	IC1	1	TLV1117-33CDCY	burr-brown:SOT223	smd	4		REG1117					FARNELL:149-4942 | OC_FARNELL:1097566 | OC_NEWARK:14P6981		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	IC2	1	TL072D	linear:SO08	smd	8									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	IC3	1	LM4040B10	texas:DBZ_R-PDSO-G3	smd	3	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT					OC_FARNELL:1771733 | OC_NEWARK:43K3376		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	L1	1	INDUCTOR	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	P1,P2	2	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140	tht	5									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	PUSH1,PUSH2	2	5GTH9	SWITCH-5GTH9:5GTH9	tht	4									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	Q4	1	SI2309CDS	transistor-small-signal:SOT23	smd	3							OC_FARNELL:1779264		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	Q5	1	BSS123	transistor-small-signal:SOT23	smd	3							OC_FARNELL:1843725		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R1,R2,R5,R8,R10,R13,R16,R17	8	1K	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R3,R11	2	100K	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R4,R12,R26,R27	4	100R	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R6,R14	2	1M	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R7,R9,R15	3	10K	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R18,R19	2	150R	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R20,R23	2	1k	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R21	1	510R	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R22	1	6k8	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R24	1	3k3	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	R25	1	2k	Rebel:0603	smd	2									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	SV1	1		con-lstb:MA05-2	tht	10									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	SW1,SW2	2	SUB-MIN-SPDT	Rebel:SUB-MIN-SPDT	tht	3									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	T1,T2,T3,T4	4	BC846	transistor:SOT23	smd	3									
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	U1	1	STM32F100CBT6B	Rebel:QFP50P900X900X160-48N	smd	48		STM32F100CBT6B					OC_FARNELL:1838512 | OC_NEWARK:86R1308		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	X1	1	53048-05	con-molex:53048-05	tht	5	MOLEX	53048-0510					OC_FARNELL:9732926 | OC_NEWARK:57H4722		
+p1266	RebelTechnology/RebelTechnology	f01210b	eagle	Chronos/schematics/Chronos.brd	Chronos/schematics/Chronos.brd	Y1	1	8MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM	smd	2		5032/2P							

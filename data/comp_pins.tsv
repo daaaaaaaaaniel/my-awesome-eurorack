@@ -14,3 +14,4 @@ p1237	hardware/s4/32bit(-mcu)?\.kicad_pcb$	S4 = carrier + MCU board, the version
 p1252	hardware/v2/midi\.kicad_pcb$	current version; v1 has the same file name (README, 2026-12-19)
 p1161	BOM_BeatsAndBars\.xlsx$	JLCPCBBOMSMD.xlsx is a second copy of the same BOM; counting both doubled the tally (2026-12-21)
 p1068	Eurorack_passive_dist\.brd$	the row's own board; the folder holds the boards of several modules. Its basis was typed by hand until 2026-12-22
+p1266	Chronos\.brd$	the folder holds two versions: Chronos.brd (Rev07) is the mkII, TapTempoMini.brd (Rev04, 2015) the mkI, which is p201 (compared with the mkII schematic and the mkI BOM in RebelTechnology/Chronos, 2026-12-23)
