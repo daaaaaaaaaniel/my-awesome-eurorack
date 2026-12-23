@@ -554,7 +554,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   reviewed later.
 
 - **How much to check after a change to the scripts** (d, 2026-12-22: 'this is important and ought to be recorded'). In force until d changes it.
-  1. *Small fix*: the quick tests (`data/part_class_test.py`, `data/repofile_test.py`) and the fixed set of test modules.
+  1. *Small fix*: the quick tests (`data/*_test.py`) and the fixed set of test modules.
   2. *Change to how one kind of source file is read*: the same, and every module that uses that kind (`rerun_rows.py --basis=REGEX`).
   3. *New detector rules, or a rebuilt detector*: every module.
   Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
@@ -595,13 +595,16 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
-- **Full checks are a normal part of the work** (d, 2026-12-23). Run one when finished work is ready for `main`.
-  A full check counts the parts of every module again and compares the `THT` / `SMD` / `both` answers with the table. It changes nothing by itself, and it doesn't
-  bring everything up to date: panels, photos, generated BOMs and the parts table have their own scripts. When a change affects those, run their scripts too.
+- **Full checks are a normal part of the work** (d, 2026-12-23). Run one when finished work is ready for `main`. A full check is these three steps:
+  1. `docker/run.sh python3 data/rerun_rows.py` on every module, without `--apply` (see "Re-running rows"). Explain every difference.
+  2. The quick tests, `data/*_test.py`. All must pass.
+  3. `python3 data/generate.py`. It must build the table without an error.
+
+  It doesn't update panels, photos, generated BOMs or the parts table. Those have their own scripts; run them when a change affects them.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
   version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
-  So a push normally goes to the work branch only. After a full check (every module re-run, 0 unexplained changes; tests pass; the table builds) `main` moves to
+  So a push normally goes to the work branch only. After a full check `main` moves to
   exactly the commit that was checked, and the website is then updated from `main`. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
 - **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
