@@ -1183,6 +1183,11 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
   - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536
     parts-identified -> cpl-ready (its main board is now found: 95 SMD parts, 94 with a number; October had seen 1).
+- 2026-12-22 **Dated backup zips are recognised as backups** (d: 'this is a bug'). How it works: top of `data/board_backups.py`; tests: `data/board_backups_test.py`.
+  - *Same detector version (v28)*: only the remarks about backups and the choice of zips to open changed, no verdict and no part count.
+  - *Old and new detector compared* on the 70 folders where anything could differ: 0 verdicts or counts changed; 10 fewer zips opened, all backups.
+  - *Re-run in the container*: the test set (100 rows) and the 444 detector rows with a zip or backup folder: 0 verdict changes.
+  - *Not saved*: the new remarks are not in `modules.tsv` yet; whether to save them is d's call.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
