@@ -22,4 +22,12 @@ bad = 0
 for what, svg, want in CASES:
     got = [P.to_hp(w, h)[1] for w, h in P.svg_drawn(svg)]
     if got != want: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
+BOARDS = [   # what, file, content, HP expected
+    ("lines of no length far away (Hagiwo 009/030)", "a.kicad_pcb", "(gr_line (start 0 0) (end 29.95 0) (layer Edge.Cuts)) (gr_line (start 29.95 0) (end 29.95 128.45) (layer Edge.Cuts)) (gr_line (start 1518 1518) (end 1518 1518) (layer Edge.Cuts))", 6),
+    ("an old KiCad .brd (ERD/SIR)", "a.brd", "PCBNEW-BOARD Version 1\n$DRAWSEGMENT\nPo 0 0 0 16000 0 150\nDe 28 0 900 0 0\n$EndDRAWSEGMENT\n$DRAWSEGMENT\nPo 0 16000 0 16000 50600 150\nDe 28 0 900 0 0\n$EndDRAWSEGMENT\n", 8),
+]
+for what, name, text, want in BOARDS:
+    got = [P.to_hp(w, h) for w, h in P.measure(name, text.encode())]
+    if got != [("3U", want)]: bad += 1; print(f"FAIL {what}: {got}, expected {want}")
+CASES += BOARDS
 print(f"{len(CASES) - bad}/{len(CASES)} passed"); sys.exit(1 if bad else 0)

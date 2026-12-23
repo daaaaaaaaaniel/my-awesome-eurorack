@@ -113,6 +113,11 @@ def kind(p):
 ORDER = ["kicad", "eagle", "easyeda", "gerbers", "svg", "dxf", "ai", "pdf", "fpd", "3D"]
 
 def fetch(repo, path, limit=None):
+    if "--no-download" in sys.argv:            # for comparisons and tests: only files already in the backup or the store
+        t = repofile.tree(repo, INV[repo]["head_sha"].strip()); h = repofile._hash_of(t, path) if t else None
+        d = repofile._on_disk(repo, path, h)[0] if h else None
+        if d is None: print(f"not on disk: {repo} {path}", file=sys.stderr)
+        return d
     return repofile.get_or_none(repo, INV[repo]["head_sha"].strip(), path)
 
 # ---------- outline measurement: every function returns a list of (w, h) in mm ----------
@@ -130,8 +135,17 @@ def kicad_outline(t):
         body = chunk[:4000]
         lay = re.search(r"\(layer\s+\"?([^\s\")]+)", body)
         if not lay or lay.group(1) != "Edge.Cuts": continue
-        for x, y in re.findall(r"\((?:start|end|mid|center|xy)\s+(-?[\d.]+)\s+(-?[\d.]+)\)", body):
-            pts.append((float(x), float(y)))
+        p = [(float(x), float(y)) for x, y in re.findall(r"\((?:start|end|mid|center|xy)\s+(-?[\d.]+)\s+(-?[\d.]+)\)", body)]
+        if m.group(1) == "line" and len(set(p)) == 1: continue            # a line of no length: 555 of them lie far off the panel of p215
+        pts += p
+    return bbox(pts)
+
+OLD_KICAD = b"PCBNEW-BOARD"       # KiCad before 2012 also wrote .brd files (ERD/SIR p899): text, not Eagle's XML
+def old_kicad_outline(t):
+    k = 1 if re.search(r"^Units mm", t, re.M) else 25.4 / 10000; pts = []
+    for b in re.findall(r"\$DRAWSEGMENT(.*?)\$EndDRAWSEGMENT", t, re.S):
+        m = re.search(r"^Po \d+ (-?[\d.]+) (-?[\d.]+) (-?[\d.]+) (-?[\d.]+)", b, re.M)
+        if m and re.search(r"^De 28 ", b, re.M): v = [float(x) * k for x in m.groups()]; pts += [(v[0], v[1]), (v[2], v[3])]     # layer 28 = edges
     return bbox(pts)
 
 def gerber_outline(t):
@@ -225,6 +239,7 @@ def measure(name, data):
     b = name.lower(); t = None
     try:
         if b.endswith(".kicad_pcb"): return kicad_outline(data.decode("utf-8", "replace"))
+        if b.endswith(".brd") and data.startswith(OLD_KICAD): return old_kicad_outline(data.decode("latin-1"))
         if b.endswith(".brd"): return eagle_outline(data.decode("utf-8", "replace"))
         if b.endswith(".dxf"): return dxf_outline(data.decode("latin-1"))
         if b.endswith(".svg"): return svg_outline(data.decode("utf-8", "replace"))
@@ -453,7 +468,7 @@ def row(rid, repo, md, hint=""):
         data = fetch(repo, f)
         if data and any(to_hp(w, h) for w, h in measure(f, data)):
             pf.append(f); svg_outline_hits.append(f)
-    kinds = sorted({kind(f) for f in pf}, key=ORDER.index)
+    kinds = sorted({"kicad" if f.lower().endswith(".brd") and (fetch(repo, f) or b"").startswith(OLD_KICAD) else kind(f) for f in pf}, key=ORDER.index)
     panel = basis = ""
     if pf:
         meas = []

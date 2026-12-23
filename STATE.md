@@ -265,6 +265,11 @@ clones), RebelTechnology VactrolMixer SMD board, and the five handwritten rows s
 
 **Policy questions** are listed here, one dated entry each: the question, where the evidence is, and which
 needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the ruling where it applies.
+- 2026-12-23 **Should panel files be saved on this Mac at all?** Not decided (d: 'i might want them purged. but i haven't decided yet'). It covers the private backup (temporary
+  rule in issue #17) and the local file store. Until d decides: add no panel files to the backup and delete none. Measure from files already on disk; download a panel only
+  when its size can't be found otherwise (d the same day: 'if the download is necessary, then download them'). `panel_photos.py` downloads what it doesn't find: use
+  `--no-download` for comparisons and tests. On 2026-12-23 a comparison run without it fetched about 75 drawings nobody had asked for (about 38 MB, panels and others) into
+  the file store.
 - 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
   retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
   original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
@@ -1224,7 +1229,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   the module name; the longest match wins, a tie goes to both. `commit_chunk.py` passes the same for new modules. Sizes read by hand are in `data/panel-sizes.tsv` and
   survive a new run (p1178). Re-run on every module with a panel: the 552 with their own folder unchanged. New: p85 2HP, p794 10HP, p795 8HP, p1058 6HP, p1059 4HP,
   p1068 6HP; p1052 now by the script. Tests: `data/panel_shared_test.py`, `data/panel_svg_test.py`.
-  *Not done*: p213 p214 p215 p216 p946 wait for three drawings that aren't downloaded. p899's panel `.brd` is an old KiCad file, which the script would call Eagle. Photos in
+  Then also, from files on disk except one 35 KB drawing (p946): p213 p214 p215 p216 6HP, p899 8HP, p946 10HP, and p279 12HP, p380 16HP, p381 (only its type), because
+  lines of no length are now ignored and `.brd` files from before 2012 are read as KiCad. *Not done*: Photos in
   these folders weren't touched: a new run finds some for p180 p213-p216 p321 p322 p900, and takes the THT version's photos off p60 and p84.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
