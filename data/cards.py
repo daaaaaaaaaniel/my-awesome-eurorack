@@ -196,6 +196,7 @@ for i, r in enumerate(pick):
     # goes in data/bom-links.tsv once the row has its id
     if not bomf:
         for p in find(repo, iv.get("sha", ""), d, name)[:6]: print(f"   OPEN THIS (BOM?): {p[:150]}")
+        print("   LOOK ON GITHUB (BOM?): the repo's releases, wiki and other branches - the file list doesn't show them (p375 p1122 p1095)")
     # 2026-09-26 (d: COEUR_MAIN.pdf was a schematic the name filter missed): when no schematic was
     # recognised by name, list the other PDFs so the review OPENS them (pdfinfo Creator Eeschema/EAGLE,
     # or render page 1) before leaving the cell blank / x.

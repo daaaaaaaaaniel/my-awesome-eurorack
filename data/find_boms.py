@@ -10,27 +10,30 @@ Searched are the files in the module's folder, in every folder above it, and any
 the module or the repo holds only this one:
   READMEs, other text files with a telling name, PDFs       lines that are a BOM heading, a parts table's header or a link to a BOM
   tables and spreadsheets                                   the same: makers name a BOM after its board (clkdiv2.csv, p311)
-  BOM files and build guides                                by name: the BOM may be a picture, or a file type not read here"""
+  BOM files and build guides                                by name: the BOM may be a picture, or a file type not read here
+Not seen, so look yourself: the repo's releases, wiki and other branches, the maker's website, pictures"""
 import csv, functools, os, re, shutil, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); import readme_links, repofile, scope, sheets
 
 # v20: HTML inside a bom/ or ibom/ folder is a BOM whatever its name (iBOM writes bom/<board>.html); so are tables (p30)
-BOMDIR = re.compile(r"(^|/)i?bom/[^/]+\.(html?|csv|tsv|xlsx?|ods|numbers)$", re.I)
+BOMDIR = re.compile(r"(^|/)i?bom/[^/]+\.(html?|csv|tsv|xlsx?|ods|numbers|txt|md|pdf)$", re.I)
 # d 2026-09-26 16:32: also "bill of materials" spelled out (EuroPi: bill_of_materials.md) and singular "part list"
-BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|numbers|pdf|html?)$|ibom[^/]*\.html?$", re.I)
+BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|numbers|pdf|html?)$|ibom[^/]*\.html?$|[^/]\.bom$", re.I)
 GUIDE = re.compile(r"(build|instruction|assembl|how[-_ ]?to)[^/]*\.(pdf|docx?|odt|html?)$", re.I)
-TEXT = re.compile(r"(^|/)(readme|index|build|assembl|instruc|bom|parts)[^/]*\.(md|markdown|txt|rst|adoc|org|rmd|ml)$|(^|/)readme$", re.I)   # .ml: a mistyped .md (p354)
+TEXT = re.compile(r"((^|/)(readme|index|parts)|build|assembl|instruc|bom)[^/]*\.(md|markdown|txt|rst|adoc|org|rmd|tex|ml)$|(^|/)readme$", re.I)   # .ml: a mistyped .md (p354)
 READ = re.compile(r"\.(pdf|csv|tsv|xlsx?|ods)$", re.I)
 NONAME = re.compile(r"pdfs?$|hardware_design$|(v|rev|version)?[ ._-]*\d*[\d._-]*[a-z]?$", re.I)   # folders that say nothing: a file type, a version (p573 p499 p621)
 SKIP = re.compile(r"(^|/)(libs?|librar(y|ies)|node_modules|firmware|software|\.github)/|cmake|data ?sheet", re.I)
 NAME = r"(b\.?o\.?m\.?s?|bill of materials?|parts?[ -]?list|components? list|list of (parts|components))"
-HEADING = re.compile(rf"^\W*([\w!]+ ){{0,4}}{NAME}\b.{{0,25}}$|^\W*(parts|components)\W*$", re.I)
+HEADING = re.compile(rf"^\W*([\w!]+ ){{0,4}}{NAME}\b.{{0,25}}$|^\W*(parts|components)\W*$|^.{{0,9}}you( wi|['’])ll need\b.{{0,30}}$", re.I)
 LINK = re.compile(rf"\[[^\]]*\b{NAME}\b[^\]]*\]\(|docs\.google\.com/spreadsheets|" + readme_links.CART.pattern, re.I)
 QTY, PART = re.compile(r"\b(qty|quantity|amount|q)\b", re.I), re.compile(r"\b(parts?|values?|components?|ref\w*|designators?)\b", re.I)
+JLC = re.compile(r"\bcomment\W+designators?\W+footprint", re.I)   # JLCPCB's table has no quantity (p851)
 
 def is_bom_line(line):
-    return HEADING.search(line) or LINK.search(line) or len(line.split()) < 15 and QTY.search(line) and PART.search(line)   # last: a table's header
+    if HEADING.search(line) or LINK.search(line): return True
+    return len(line.split()) < 15 and (QTY.search(line) and PART.search(line) or JLC.search(line))   # a table's header
 
 @functools.cache   # a collection's top folder is searched for each of its modules
 def lines_of(repo, sha, path):
