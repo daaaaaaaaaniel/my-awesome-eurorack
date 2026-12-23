@@ -1,0 +1,71 @@
+entry	meaning
+dip	THT chip
+pdip	THT chip
+cdip	THT chip
+dil	THT chip
+sip	THT chip
+to 92	transistor size
+to 220	transistor size
+to 3	transistor size
+to 126	transistor size
+to 247	transistor size
+to 18	transistor size
+to 39	transistor size
+tht	THT
+through hole	THT
+axial	THT
+radial	THT
+do 41	THT
+do 35	THT
+do 201	THT
+do 27	THT
+disc	THT
+0204	THT
+0207	THT
+0309	THT
+0411	THT
+smd	SMD
+smt	SMD
+0201	SMD
+0402	SMD
+0603	SMD
+0805	SMD
+1206	SMD
+1210	SMD
+1812	SMD
+2010	SMD
+2512	SMD
+so	SMD
+soic	SMD
+sop	SMD
+ssop	SMD
+tssop	SMD
+msop	SMD
+vssop	SMD
+tsop	SMD
+vsop	SMD
+qfn	SMD
+vqfn	SMD
+wqfn	SMD
+dfn	SMD
+wson	SMD
+qfp	SMD
+lqfp	SMD
+tqfp	SMD
+plcc	SMD
+bga	SMD
+sot	SMD
+sod	SMD
+sma	SMD
+smb	SMD
+smc	SMD
+melf	SMD
+minimelf	SMD
+dpak	SMD
+d 2 pak	SMD
+to 252	SMD
+to 263	SMD
+smdip	SMD
+sc 70	SMD
+sc 88	SMD
+do 214	SMD

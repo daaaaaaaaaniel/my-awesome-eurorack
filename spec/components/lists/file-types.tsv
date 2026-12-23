@@ -1,0 +1,150 @@
+ending	opened_as
+kicad_pcb	board
+brd	board
+kicad_sch	schematic
+sch	schematic
+json	json
+html	html
+htm	html
+csv	table
+tsv	table
+xlsx	table
+xls	table
+ods	table
+pos	table
+txt	text
+md	text
+markdown	text
+rst	text
+zip	archive
+tar	archive
+tgz	archive
+gz	archive
+gbr	gerbers
+ger	gerbers
+gtl	gerbers
+gbl	gerbers
+gts	gerbers
+gbs	gerbers
+gtp	gerbers
+gbp	gerbers
+gto	gerbers
+gbo	gerbers
+gko	gerbers
+gm1	gerbers
+pho	gerbers
+drl	gerbers
+xln	gerbers
+exc	gerbers
+pdf	needs a transcript
+doc	needs a transcript
+docx	needs a transcript
+odt	needs a transcript
+rtf	needs a transcript
+pages	needs a transcript
+numbers	needs a transcript
+pcbdoc	can't open yet
+schdoc	can't open yet
+prjpcb	can't open yet
+dsn	can't open yet
+dch	can't open yet
+dip	can't open yet
+fzz	can't open yet
+fz	can't open yet
+diy	can't open yet
+lay6	can't open yet
+lay	can't open yet
+epro	can't open yet
+eprj	can't open yet
+net	can't open yet
+xml	can't open yet
+rar	can't open yet
+7z	can't open yet
+tm7	can't open yet
+sch-bak	schematic
+kicad_pcb-bak	board
+png	picture
+jpg	picture
+jpeg	picture
+gif	picture
+webp	picture
+bmp	picture
+tif	picture
+tiff	picture
+heic	picture
+svg	picture
+ai	picture
+eps	picture
+psd	picture
+xcf	picture
+kicad_pro	no document
+kicad_prl	no document
+pro	no document
+kicad_mod	no document
+kicad_sym	no document
+kicad_wks	no document
+kicad_dru	no document
+lib	no document
+dcm	no document
+lbr	no document
+bck	no document
+stl	no document
+step	no document
+stp	no document
+scad	no document
+f3d	no document
+f3z	no document
+3mf	no document
+fcstd	no document
+obj	no document
+dxf	no document
+fpd	no document
+c	no document
+cpp	no document
+cc	no document
+h	no document
+hpp	no document
+ino	no document
+py	no document
+js	no document
+ts	no document
+css	no document
+rs	no document
+go	no document
+java	no document
+asm	no document
+s	no document
+ld	no document
+mk	no document
+cmake	no document
+sh	no document
+bat	no document
+hex	no document
+bin	no document
+elf	no document
+uf2	no document
+dfu	no document
+map	no document
+o	no document
+a	no document
+wav	no document
+aif	no document
+aiff	no document
+mp3	no document
+ogg	no document
+flac	no document
+mp4	no document
+mov	no document
+ttf	no document
+otf	no document
+woff	no document
+woff2	no document
+yml	no document
+yaml	no document
+toml	no document
+ini	no document
+cfg	no document
+lock	no document
+gitignore	no document
+gitattributes	no document
+gitmodules	no document
