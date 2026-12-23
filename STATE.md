@@ -1216,7 +1216,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   `data/board_copies_test.py`. All 1,017 detector rows re-run in the container: 1 answer changes, 22 rows get other counts, nothing else.
   - *Answer*: p754 Multimult both -> SMD.
   - *Copies of a whole board*: p284 p358 p399 p745 p752 p753 p754 p757 p759 p761 p763 p1138. *A whole board beside parts of it*: p300 p356 p395 p748 p851 p921 p1130.
-    *Versions of one board*: p72 (two sizes), p540, p1088 (Analog / Photon).
+    *Versions of one board*: p72 (two sizes), p540 (pinned to the two boards its README names), p1088 (Analog / Photon).
   - *Stamps*: only the 691 KiCad / EasyEDA / Eagle rows; the others gave the same text.
   - *Not caught, on purpose*: p308 (1U board in two formats; half the parts are numbered differently), p594 (CLK, ClockGenerator), p918 Wobbler (three versions of
     one board: same references, but the values are written differently in each file; which one counts needs a look). None would change an answer.
@@ -1229,7 +1229,7 @@ The script fault behind each, the rule that would remove it, d's rulings waiting
 GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4; d 2026-12-22). Update that issue, not this list.
 
 - Verdict overruled by hand: p1202, p1215, p1262, p243, p359, p1085, p1065-p1067, p1068, p695.
-- File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153, p782.
+- File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153, p782, p540.
 - Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
   p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
 - The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109. (p918's went at v29, 2026-12-23.)
