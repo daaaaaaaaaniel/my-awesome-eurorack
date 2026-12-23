@@ -1221,6 +1221,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Not caught, on purpose*: p308 (1U board in two formats; half the parts are numbered differently), p594 (CLK, ClockGenerator), p918 Wobbler (three versions of
     one board: same references, but the values are written differently in each file; which one counts needs a look). None would change an answer.
   - *With it*: p264's two heatsinks no longer count as TO-220 parts (known by their reference); p782 counts both of its boards (pinned).
+  - *Run twice when counted files change*: the first `rerun_rows.py --apply` looks only at the files the row had recorded, so remarks on skipped faceplates and
+    autosave copies drop out; a second one puts them back. Done for these rows; a third run reports nothing.
   - *Pins no longer needed for the count*: p1151 p1152 p1193. They stay: they name the board that gets built.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
