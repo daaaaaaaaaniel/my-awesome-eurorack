@@ -5463,19 +5463,19 @@ p116	Mental-Noise/Axon	4c56918	easyeda-sch	schematics/schematics.json		U5	1	6N13
 p116	Mental-Noise/Axon	4c56918	easyeda-sch	schematics/schematics.json		U6	1	L7805	TO-220-3_L10.0-W4.5-P2.54-L			Youtai Semiconductor Co., Ltd.	L7805CV	C347289						
 p116	Mental-Noise/Axon	4c56918	easyeda-sch	schematics/schematics.json		U7	1	ARDUINO NANO V3	ARDUINO_NANO			Arduino	Arduino Nano							
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			3	A	NONE											
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			1	Female Connector	POT-REMOTE											
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54			CONNFLY	DS1023-2*2SF11	C92273						
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54			CONNFLY	DS1023-2*3SF11	C92272						
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54			BOOMELE	Double Rows2.54mm2*2pHeaders  Pins	C66690						
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json			1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54			BOOMELE	Header-Male-2.54_2x3	C65114						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		C1	1	100nF	CERAMIC CAPACITOR_100NF				Ceramic capacitor0.1UF50V							
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		C2	1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD			ValuePro	10uF 50V 5*11	C43345						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		CC1,CC2,CC3,CC4,CC5,CC6,TRG1,TRG2,TRG3,TRG4,TRG5,TRG6,TRG7,TRG8,TRG9,TRG10	16	PJ301M	PJ301M			thonk	PJ301M					BOM_Supplier Part:PJ301M		
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		D1,D3,D5,D8,D10,D11	6	MB10S_C2488	DIO-BG-SMD_4P-L4.9-W4.0-P2.54-LS7.0-TL			MDD	MB10S	C2488						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		D2,D4,D6,D7,D9,D12	6	BZT52C4V7T-7	SOD-523_L1.2-W0.8-LS1.6-RD			DIODES	BZT52C4V7T-7	C151452						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		D13,D14,D15,D16,D17,D18,D19,D20,D21,D22	10	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD			CJ	1N4148WS T4	C2128						
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		MIDI	1	Female Connector	POT-REMOTE											
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P1	1	Extension Port	IDC-TH_6P-P2.54_C11214			BOOMELE	2X3 2.54mm IDC Box	C11214						
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P2F,P3F,P5F	3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54			CONNFLY	DS1023-2*2SF11	C92273						
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P2M,P3M,P5M	3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54			BOOMELE	Double Rows2.54mm2*2pHeaders  Pins	C66690						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P4	1	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54			SAMTEC	TST-105-02-G-D	C131327						
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P4F	1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54			CONNFLY	DS1023-2*3SF11	C92272						
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		P4M	1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54			BOOMELE	Header-Male-2.54_2x3	C65114						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10	10	S8050_C2146	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR			CJ	S8050	C2146						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		R1	1	100	1/4W RESISTOR			Chian Chia Elec		C119304						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		R2,R3	2	220	1/4W RESISTOR			UniOhm	MFR0W4F2200A50	C57439						
@@ -5483,22 +5483,22 @@ p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.jso
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R33,R34,R35	26	10K	R0402			UniOhm	0402WGF1002TCE	C25744						
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		U1	1	ARDUINO NANO V3	ARDUINO NANO V3				arduino_nano1							
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-sch	schematics/1-Schematic_Synapse.json		U2	1	L7805	TO-220-3_L10.0-W4.5-P2.54-L			Youtai Semiconductor Co., Ltd.	L7805CV	C347289						
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json		3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	tht	4									
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json		1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	tht	6									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	CC1,CC2,CC3,CC4,CC5,CC6,TRG1,TRG2,TRG3,TRG4,TRG5,TRG6,TRG7,TRG8,TRG9,TRG10	16	PJ301M	PJ301M	tht	3									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	D1,D3,D5,D8,D10,D11	6	MB10S_C2488	DIO-BG-SMD_4P-L4.9-W4.0-P2.54-LS7.0-TL	smd	4									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	D2,D4,D6,D7,D9,D12	6	BZT52C4V7T-7	SOD-523_L1.2-W0.8-LS1.6-RD	smd	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	D13,D14,D15,D16,D17,D18,D19,D20,D21,D22	10	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD	smd	2									
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	P2F,P3F,P5F	3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	tht	4									
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	P4F	1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	tht	6									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10	10	S8050_C2146	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR	smd	3									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	R4,R5,R6,R7,R8,R9	6	4.7K	R0402	smd	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/2-PCB_Components.json	schematics/2-PCB_Components.json	R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R31,R32,R33,R34,R35	26	10K	R0402	smd	2									
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json		3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	tht	4									
-p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json		1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	tht	6									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	C1	1	100nF	CERAMIC CAPACITOR_100NF	tht	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	C2	1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD	tht	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	MIDI1	1	MIDI Connector	POT-REMOTE	tht	3									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	P1	1	Extension Port	IDC-TH_6P-P2.54_C11214	tht	6									
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	P2M,P3M,P5M	3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	tht	4									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	P4	1	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54	tht	10									
+p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	P4M	1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	tht	6									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	R1	1	100	1/4W RESISTOR	tht	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	R2,R3	2	220	1/4W RESISTOR	tht	2									
 p117	Mental-Noise/Synapse	0e76d4f	easyeda-pcb	schematics/3-PCB_Arduino.json	schematics/3-PCB_Arduino.json	U1	1	ARDUINO NANO V3	ARDUINO NANO V3	tht	30									
@@ -6098,10 +6098,7 @@ p183	AudioMorphology/waft	f3a1b23	kicad-sch	hardware/waft.sch	hardware/waft.kica
 p183	AudioMorphology/waft	f3a1b23	kicad-sch	hardware/waft.sch	hardware/waft.kicad_pcb	U1	1	MCP4728	Housings_SSOP:MSOP-10_3x3mm_Pitch0.5mm											
 p183	AudioMorphology/waft	f3a1b23	kicad-sch	hardware/waft.sch	hardware/waft.kicad_pcb	U2	1	TL071	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm											
 p183	AudioMorphology/waft	f3a1b23	kicad-sch	hardware/waft.sch	hardware/waft.kicad_pcb	U3	1	TL074	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm											
-p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json		1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	tht	3									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json		3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD	tht	2									
-p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json		1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17	smd	20									
-p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json		1	WPAD-1-POGO	WPAD-1-PTH-POGO	tht	1									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	C1,C2,C3	3	1uF	C0603	smd	2									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	C4,C13,C18	3	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD	smd	2									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	C5,C6,C8,C9,C11,C12,C14,C16,C17	9	100nF	C0603	smd	2									
@@ -6110,6 +6107,7 @@ p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_pa
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR	smd	3									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	D2,D3,D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD	smd	2									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	L1,L2,L3	3	100uH	IND-SMD_L12.5-W12.5	smd	2									
+p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	PRG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	tht	3									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL	smd	9									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	R1	1	1K	R0603	smd	2									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	R2	1	18K	R0603	smd	2									
@@ -6122,9 +6120,9 @@ p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_pa
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	R12	1	1.5K	R0603	smd	2									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6	smd	25									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	U2,U3,U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP	smd	9									
-p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json		1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V			BOOMELE	Header2.54mm 1*3P	C49257						
+p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	USB	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17	smd	20									
+p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-pcb	EasyEDA_Project/1-PCB_padfix.json	EasyEDA_Project/1-PCB_padfix.json	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO	tht	1									
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json		3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD			KENTO	LEDOrange orange 3AO4UD	C62095						
-p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json		1	WPAD-1-POGO	WPAD-1-PTH-POGO											
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	C1,C2,C3	3	1uF	C0603			SAMSUNG	CL10A105KB8NNNC	C15849						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	C4,C13,C18	3	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD			Lelon	VE-471M1E1010-TR0	C249931						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	C5,C6,C8,C9,C11,C12,C14,C16,C17	9	100nF	C0603			YAGEO	CC0603KRX7R9BB104	C14663						
@@ -6133,6 +6131,7 @@ p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schema
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR			STMicroelectronics	ESDA25L	C95343						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	D2,D3,D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD			MDD	SS34	C8678						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	L1,L2,L3	3	100uH	IND-SMD_L12.5-W12.5			Sunlord	SWRB1207S-101MT	C169378						
+p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	PROG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V			BOOMELE	Header2.54mm 1*3P	C49257						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL			Alpha & Omega Semicon	AONR21357	C431196						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	R1	1	1K	R0603			UniOhm	0603WAF1001T5E	C21190						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	R2	1	18K	R0603			UniOhm	0603WAF1802T5E	C25810						
@@ -6146,6 +6145,7 @@ p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schema
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6			STMicroelectronics	STUSB4500LQTR	C506650						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	U2,U3,U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP			TI	TPS5430DDAR	C9864						
 p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	USBC1	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17			LCSC		C167321						
+p186	DatanoiseTV/USB-C-Eurorack-PSU	ec739e5	easyeda-sch	EasyEDA_Project/1-Schematic_USB-C-PD Eurorack PSU.json	EasyEDA_Project/1-PCB_padfix.json	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO											
 p187	DenBelmans/Eurorack-Dual-VCA	64512fe	kicad	VCAbottom.kicad_pcb	VCAbottom.kicad_pcb	C1,C2	2	1n	Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P7.50mm	tht	2									
 p187	DenBelmans/Eurorack-Dual-VCA	64512fe	kicad	VCAbottom.kicad_pcb	VCAbottom.kicad_pcb	C3,C4	2	10u	Capacitor_THT:CP_Radial_Tantal_D5.0mm_P2.50mm	tht	2									
 p187	DenBelmans/Eurorack-Dual-VCA	64512fe	kicad	VCAbottom.kicad_pcb	VCAbottom.kicad_pcb	C5,C6,C7,C8,C9,C10,C11,C12	8	100n	Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm	tht	2									
@@ -7094,7 +7094,6 @@ p211	TOILmodular/TidesV2	30a45ef	bom	BOM/BOM.md			2	MCP6004
 p211	TOILmodular/TidesV2	30a45ef	bom	BOM/BOM.md			1	STM32F373CCT6												
 p211	TOILmodular/TidesV2	30a45ef	bom	BOM/BOM.md			2	TLV4172												
 p211	TOILmodular/TidesV2	30a45ef	bom	BOM/BOM.md			3	Tactile												
-p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json		2	100k	R09-5KΩ	tht	5									
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json		1	HDR-F-2.54_1x3	HDR-F-2.54_1X3	tht	3			C146690						
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	C1	1	10u	CAP-D4.0×F1.5	tht	2									
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	C2,C3	2	220p	RAD-0.1	tht	2									
@@ -7104,6 +7103,7 @@ p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design fil
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	J11	1	V_OUT	THONKICONN_1	tht	3		Thonk							
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	LED1	1	GATE_LED	LED 5MM	tht	2		LED 5MM							
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	LED2	1	OUT_LED	LED 5MM	tht	2		LED 5MM							
+p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	MAIN,SUB	2	100k	R09-5KΩ	tht	5									
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	P18	1	PWR	HDR-IDC-2.54-2X8P	tht	16	BOOMELE	IDC Box 2.54mm 2X5P	C5665						
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	R1,R3,R11	3	470	R_AXIAL-0.3	tht	2									
 p212	Testbild-synth/HAGIWO-005-Eurorack-sequencer	922a65f	easyeda-pcb	design files/pcb/main_pcb_easyedav1_1.json	design files/pcb/main_pcb_easyedav1_1.json	R2,R4	2	1k	R_AXIAL-0.3	tht	2									
@@ -7315,7 +7315,7 @@ p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	J3	1	CTRLTOP2	HDR-M-2.54_1X10	tht	10			C57369						
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	J4	1	TOP1	HDR-M-2.54_1X10	tht	10			C57369						
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	LED1	1	LED_OR	LED_LED3MM	tht	2									
-p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	LED4,LED5	2	LED_LED3MM	LED_LED3MM	tht	2									
+p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	LED4,LED5,LED_INV,LED_SUM	4	LED_LED3MM	LED_LED3MM	tht	2									
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	NOTEOC1	1	NOTEOC1	THONKICONN_1	tht	3	Tayda Electronics	PJ-301BM				A-2566			
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	OUT1	1	ACOUT1	THONKICONN_1	tht	3	Tayda Electronics	PJ-301BM				A-2566			
 p217	Testbild-synth/sigma-squared	fb80613	easyeda-pcb	design files/sigma_squared_control_easyeda.json	design files/sigma_squared_control_easyeda.json	OUT2	1	ACOUT2	THONKICONN_1	tht	3	Tayda Electronics	PJ-301BM				A-2566			
@@ -11387,8 +11387,8 @@ p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/control_
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/control_pcb.kicad_pcb	design files/pcb/control_pcb.kicad_pcb	R15	1	1k	easyeda:R_AXIAL-0.3	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/control_pcb.kicad_pcb	design files/pcb/control_pcb.kicad_pcb	R16	1	68k	easyeda:R_AXIAL-0.3	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/control_pcb.kicad_pcb	design files/pcb/control_pcb.kicad_pcb	U4	1	TOGGLE	easyeda:MINI	tht	3									
-p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json		3	10-100k	R09-5KΩ	tht	5									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json	C12	1	100n	RAD-0.1	tht	2									
+p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json	FRQ,P1_POT,P2_POT	3	10-100k	R09-5KΩ	tht	5									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json	H2	1	Header-Male-2.54_1x8	HDR-TH_8P-P2.54-V-M	tht	8	Ckmtw	210S-1*8P L=11.6MMGold-plated black	C124381						
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json	J1	1	HDR-M-2.54_1x9	HDR-M-2.54_1X9	tht	9			C225484						
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/control_pcb_easyeda.json	design files/pcb/control_pcb_easyeda.json	J2	1	P1_CV	THONKICONN_1	tht	3		Thonk							
@@ -11420,13 +11420,13 @@ p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/main_pcb
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/main_pcb.kicad_pcb	design files/pcb/main_pcb.kicad_pcb	R11	1	47k	easyeda:R_AXIAL-0.3	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/main_pcb.kicad_pcb	design files/pcb/main_pcb.kicad_pcb	U2	1	TL072CP	easyeda:DIP-8_L9.4-W6.4-P2.54-LS9.1-BL	tht	8									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	kicad	design files/pcb/main_pcb.kicad_pcb	design files/pcb/main_pcb.kicad_pcb	U3	1	7805	easyeda:TO-220-3_L10.0-W4.5-P2.54-L	tht	3									
-p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json		1	100k	TRIMPOT	tht	3									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	C1,C2,C3,C4	4	4.7n	RAD-0.1	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	C5	1	10n	RAD-0.1	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	C6	1	4.7u	RAD-0.1	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	C7,C8	2	10u	CAP-D4.0×F1.5	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	C9,C10,C11	3	100n	RAD-0.1	tht	2									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	D1,D2	2	BAT43	DO-34_BD1.6-L3.0-P7.00-D0.6-RD	tht	2	Nexperia	BAT85,133	C134301						
+p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	GAIN	1	100k	TRIMPOT	tht	3									
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	H1	1	Header-Male-2.54_1x8	HDR-TH_8P-P2.54-V-M	tht	8	Ckmtw	210S-1*8P L=11.6MMGold-plated black	C124381						
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	J1	1	HDR-M-2.54_1x9	HDR-M-2.54_1X9	tht	9			C225484						
 p294	poetaster/HAGIWO_arduino_oscillator	1184278	easyeda-pcb	design files/pcb/main_pcb_easyeda.json	design files/pcb/main_pcb_easyeda.json	R1,R2,R7	3	22k	R_AXIAL-0.3	tht	2									
@@ -36360,27 +36360,6 @@ p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/Mod M
 p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	R39	1	1k	resistor:0411/15	tht	2									
 p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	T1,T2,T3,T4	4	2N3904	transistor:TO92	tht	3									
 p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	U$1,U$2	2	VTL5C3	Pingdynasty:VTL5C3	tht	4									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	C1,C2	2	10u	resistor:153CLV-0605	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	C101,C102,C201,C202,C301,C302	6	100n	resistor:C0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	CV_MA,CV_MB,IN_1,IN_2,IN_3,IN_4,OUT_A,OUT_B	8	THONKICONN	Rebel:THONKICONN	tht	3									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	D1,D2	2		SparkFun:SMA-DIODE	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	F1,F2	2	PTCSMD	SparkFun:PTC-1206	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	IC1,IC2,IC3	3	QUAD_OPAMPD	adafruit:SO14	smd	14									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	LED1,LED2	2		Rebel:LED3MM	tht	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	POT1A,POT1B,POT2A,POT2B,POT3A,POT3B,POT4A,POT4B,POTMA,POTMB	10	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140	tht	5									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R101,R102,R103,R104,R105,R111,R201,R202,R203,R204,R205,R211,R301,R302,R401,R402,R505,R506,R507,R508	20	100k	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R106,R206	2	330R/0R	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R107,R207	2	2k	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R108,R208,R306,R307,R406,R407	6	100R	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R109,R209,R300,R304,R400,R404	6	200k	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R110,R210	2	dnp/100k	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R303,R403	2	5k1	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	R305,R309,R405,R409,R501,R502,R503,R504	8	1k	resistor:R0603	smd	2									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	T301,T302,T401,T402	4	BC846	transistor:SOT23	smd	3									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	U$3	1	M08X2	SparkFun:2X8	tht	16									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	VAC1,VAC2	2	VTL5C3	Pingdynasty:VTL5C3	tht	4									
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	X1,X2	2	53048-05	con-molex:53048-05	tht	5	MOLEX	53048-0510					OC_NEWARK:57H4722 | OC_FARNELL:9732926		
-p930	RebelTechnology/RebelTechnology	f01210b	eagle	VactrolMixer/schematics/VactrolMixer.brd	VactrolMixer/schematics/VactrolMixer.brd	X3,X4,X5	3	53048-03	con-molex:53048-03	tht	3	WALDOM/MOLEX	53048-0310					OC_NEWARK:38C9908 | OC_FARNELL:9732918		
 p931	RebelTechnology/RebelTechnology	f01210b	eagle	Wizard/schematics/EuroWizard.brd	Wizard/schematics/EuroWizard.brd	ADC,EXTSPI	2		SparkFun:1X04	tht	4									
 p931	RebelTechnology/RebelTechnology	f01210b	eagle	Wizard/schematics/EuroWizard.brd	Wizard/schematics/EuroWizard.brd	ANG1,ANG2,JP14	3		SparkFun:1X06	tht	6									
 p931	RebelTechnology/RebelTechnology	f01210b	eagle	Wizard/schematics/EuroWizard.brd	Wizard/schematics/EuroWizard.brd	BOOT,PWR	2		SparkFun:1X03	tht	3									
@@ -36579,326 +36558,6 @@ p936	vauxflores/Electronics	9cdff40	eagle	Eurorack/Ordovician Restraint/PCB/Eagl
 p936	vauxflores/Electronics	9cdff40	eagle	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	U4	1	TL072	MusicThingModular:DIL08-SML	tht	8									
 p936	vauxflores/Electronics	9cdff40	eagle	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	U$3	1	T-80-T-SPDT-ON-OFF-ON	MusicThingModular:M9040P	tht	3									
 p936	vauxflores/Electronics	9cdff40	eagle	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	VR1	1	25k	MusicThingModular:9MM_SNAP-IN_POT	tht	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	J1,J2,J3,J4,J5,J6,J7	7	JACK	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP1	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP2	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	LD1,LD2,LD3,LD4,LD5,LD6,LD7	7	LED	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	Q1,Q2,Q3,Q4,Q5,Q6,Q7	7	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R1,R3,R4,R6,R7,R9,R10,R12,R13,R15,R16,R18,R19,R21	14	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R2,R5,R8,R11,R14,R17,R20	7	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	ATT,DRY_WET	2	100k	BASTL_POTS:POT_ALPHA	tht	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C1,C2,C4,C6	4	560pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C3,C5	2	100pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C7,C17,C22,C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35	16	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C8,C9,C16	3	470nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C10	1	22pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C11,C19,C20	3	10u	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	D1,D3	2	SL1M	BASTL_DIODES:SOD123	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	DRY_WET_CV,DRY_WET_OUT,SIGN_OUT	3	JACK_MONO	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	F4,F5	2	PTC_0805	BASTL_FUSES:PTC0805	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GAIN	1	1M	BASTL_POTS:POT_ALPHA	tht	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GUITAR,LINE,MODULAR	3	LED_THT	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC1,IC3,IC5,IC6,IC8	5	TL072_SO8	BASTL_ICS:SO8	smd	8									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC4	1	OPA2134	BASTL_ICS:SO8	smd	8									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	J1,J2	2	NEUTRIK_VERT_JACK_6.3MM	BASTL_CONNECTORS:RJ5VM	tht	3									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP1,JP2	2		BASTL_CONNECTORS:SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP3,JP4	2	M15	SparkFun-Connectors:1X15	tht	15									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP5	1		SparkFun-Connectors:1X05	tht	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP6	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP7,JP9,JP10,JP11,JP12	5	M02LOCK	BASTL_PINHEADERS:1X02_LOCK	tht	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP8	1		SparkFun-Connectors:1X05_LONGPADS	tht	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R1,R3,R26,R27,R28	5	330k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R2,R9,R15,R20	4	470	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R4	1	47k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R5,R7,R22,R38	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R6,R19,R43,R44	4	33k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R8,R21,R42	3	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R10,R11	2	130k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R12,R13,R14,R17,R34,R35,R37,R41,R45,R46,R47	11	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R16	1	10m	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R18	1	220k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R23,R24,R25,R32	4	2k2	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R29	1	470k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R31	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	SIGN_IN	1	100k	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	V2164	1	V2164	BASTL_ICS:SO16	smd	16									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B1	1	PUSH_MOMENTARYSMD-4	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B2,B3,B4,B5,B6,B7,B8,B9,B10,B11,B12,B13,B14,B15,B16,B17,B18,B19,B20,B21,B22,B23,B24,B25,B26,B27,B28,B29,B30,B32,B_31	31	_	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C6,C7,C10	3	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C8,C11,C16,C17	4		BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C9	1	CPOL_4MM	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C12	1	10uF	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C14	1	100nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	D3	1	SL1M	BASTL_DIODES:SOD123	smd	2		SL1M							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	F3	1	100mA	BASTL_FUSES:PTC0805	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC2,IC3	2	74595D	BASTL_ICS:SO16	smd	16		SN74HC595DR							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC4	1	4050	BASTL_ICS:SO16	smd	16		CD4050BDR							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC_1	1	ATMEGA328P-AU	BASTL_ICS:TQFP32	smd	32		ATMEGA328P-AU							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP2	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP4	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP5	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP12	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	L_1,L_2,L_3,L_4,L_5,L_6,L_7,L_8,L_9,L_10,L_11,L_12,L_13,L_14,L_15,L_16,L_17,L_18,L_19,L_20,L_21,L_22,L_23,L_24,L_25,L_26,L_27,L_28,L_29,L_30,_L_31,_L_32	32	LED_SMT	BASTL_LEDS:LED_0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	Q2	1	2N3906	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3906LT1G							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R1,R2,R3,R4,R5,R6,R7,R8,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R_9,R_10,R_11,R_12,R_13,R_14,R_31,_R_32	32	x	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R9	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R10	1	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R31	1	RESISTOR0603	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R32	1	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U1	1	7805_1A	BASTL_VOLTAGE REGULATORS:DPAK	smd	3									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U3	1	78L33	BASTL_VOLTAGE REGULATORS:SOT23-5	smd	5									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$8	1	SD_CARD_SLOT	BASTL_R&D:MICRO_SD_CARD_SLOT	smd	13									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$14	1	CSTCR6M00G53Z	BASTL_CRYSTALS, RESNATORS:CSTCR6M	smd	3		CSTCR6M00G53-R0							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$15	1	2X3POGO"	BASTL_CONNECTORS:2X3_POGO	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	_D1,_D2,_D3,_D4,_D5,_D6,_D7,_D8,_D9,_D10,_D11,_D12,_D13,_D14,_D15,_D16,_D17,_D18,_D19,_D20,_D21,_D22,_D23,_D24,_D25,_D26,_D27,_D28,_D29,_D30,_D31,_D32	32	4148	BASTL_DIODES:DIODE_0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	C1	1	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	IC1	1	MCP6004	BASTL_ICS:SO14	smd	14		MCP6004T-I/SL							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	J1,J2,J3,J4,J5,J6	6		BASTL_CONNECTORS:JACK_MONO	tht	4									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	JP1	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	LD1	1	+	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	Q1	1	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R1,R3,R6,R7,R8	5	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p937	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R2,R4,R5,R9	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	J1,J2,J3,J4,J5,J6,J7	7	JACK	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP1	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP2	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	LD1,LD2,LD3,LD4,LD5,LD6,LD7	7	LED	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	Q1,Q2,Q3,Q4,Q5,Q6,Q7	7	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R1,R3,R4,R6,R7,R9,R10,R12,R13,R15,R16,R18,R19,R21	14	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R2,R5,R8,R11,R14,R17,R20	7	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	ATT,DRY_WET	2	100k	BASTL_POTS:POT_ALPHA	tht	5									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C1,C2,C4,C6	4	560pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C3,C5	2	100pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C7,C17,C22,C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35	16	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C8,C9,C16	3	470nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C10	1	22pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C11,C19,C20	3	10u	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	D1,D3	2	SL1M	BASTL_DIODES:SOD123	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	DRY_WET_CV,DRY_WET_OUT,SIGN_OUT	3	JACK_MONO	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	F4,F5	2	PTC_0805	BASTL_FUSES:PTC0805	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GAIN	1	1M	BASTL_POTS:POT_ALPHA	tht	5									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GUITAR,LINE,MODULAR	3	LED_THT	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC1,IC3,IC5,IC6,IC8	5	TL072_SO8	BASTL_ICS:SO8	smd	8									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC4	1	OPA2134	BASTL_ICS:SO8	smd	8									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	J1,J2	2	NEUTRIK_VERT_JACK_6.3MM	BASTL_CONNECTORS:RJ5VM	tht	3									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP1,JP2	2		BASTL_CONNECTORS:SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP3,JP4	2	M15	SparkFun-Connectors:1X15	tht	15									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP5	1		SparkFun-Connectors:1X05	tht	5									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP6	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP7,JP9,JP10,JP11,JP12	5	M02LOCK	BASTL_PINHEADERS:1X02_LOCK	tht	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP8	1		SparkFun-Connectors:1X05_LONGPADS	tht	5									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R1,R3,R26,R27,R28	5	330k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R2,R9,R15,R20	4	470	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R4	1	47k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R5,R7,R22,R38	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R6,R19,R43,R44	4	33k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R8,R21,R42	3	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R10,R11	2	130k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R12,R13,R14,R17,R34,R35,R37,R41,R45,R46,R47	11	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R16	1	10m	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R18	1	220k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R23,R24,R25,R32	4	2k2	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R29	1	470k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R31	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	SIGN_IN	1	100k	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	V2164	1	V2164	BASTL_ICS:SO16	smd	16									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B1	1	PUSH_MOMENTARYSMD-4	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B2,B3,B4,B5,B6,B7,B8,B9,B10,B11,B12,B13,B14,B15,B16,B17,B18,B19,B20,B21,B22,B23,B24,B25,B26,B27,B28,B29,B30,B32,B_31	31	_	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C6,C7,C10	3	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C8,C11,C16,C17	4		BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C9	1	CPOL_4MM	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C12	1	10uF	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C14	1	100nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	D3	1	SL1M	BASTL_DIODES:SOD123	smd	2		SL1M							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	F3	1	100mA	BASTL_FUSES:PTC0805	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC2,IC3	2	74595D	BASTL_ICS:SO16	smd	16		SN74HC595DR							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC4	1	4050	BASTL_ICS:SO16	smd	16		CD4050BDR							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC_1	1	ATMEGA328P-AU	BASTL_ICS:TQFP32	smd	32		ATMEGA328P-AU							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP2	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP4	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP5	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP12	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	L_1,L_2,L_3,L_4,L_5,L_6,L_7,L_8,L_9,L_10,L_11,L_12,L_13,L_14,L_15,L_16,L_17,L_18,L_19,L_20,L_21,L_22,L_23,L_24,L_25,L_26,L_27,L_28,L_29,L_30,_L_31,_L_32	32	LED_SMT	BASTL_LEDS:LED_0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	Q2	1	2N3906	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3906LT1G							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R1,R2,R3,R4,R5,R6,R7,R8,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R_9,R_10,R_11,R_12,R_13,R_14,R_31,_R_32	32	x	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R9	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R10	1	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R31	1	RESISTOR0603	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R32	1	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U1	1	7805_1A	BASTL_VOLTAGE REGULATORS:DPAK	smd	3									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U3	1	78L33	BASTL_VOLTAGE REGULATORS:SOT23-5	smd	5									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$8	1	SD_CARD_SLOT	BASTL_R&D:MICRO_SD_CARD_SLOT	smd	13									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$14	1	CSTCR6M00G53Z	BASTL_CRYSTALS, RESNATORS:CSTCR6M	smd	3		CSTCR6M00G53-R0							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$15	1	2X3POGO"	BASTL_CONNECTORS:2X3_POGO	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	_D1,_D2,_D3,_D4,_D5,_D6,_D7,_D8,_D9,_D10,_D11,_D12,_D13,_D14,_D15,_D16,_D17,_D18,_D19,_D20,_D21,_D22,_D23,_D24,_D25,_D26,_D27,_D28,_D29,_D30,_D31,_D32	32	4148	BASTL_DIODES:DIODE_0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	C1	1	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	IC1	1	MCP6004	BASTL_ICS:SO14	smd	14		MCP6004T-I/SL							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	J1,J2,J3,J4,J5,J6	6		BASTL_CONNECTORS:JACK_MONO	tht	4									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	JP1	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	LD1	1	+	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	Q1	1	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R1,R3,R6,R7,R8	5	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p941	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R2,R4,R5,R9	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	J1,J2,J3,J4,J5,J6,J7	7	JACK	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP1	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP2	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	LD1,LD2,LD3,LD4,LD5,LD6,LD7	7	LED	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	Q1,Q2,Q3,Q4,Q5,Q6,Q7	7	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R1,R3,R4,R6,R7,R9,R10,R12,R13,R15,R16,R18,R19,R21	14	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R2,R5,R8,R11,R14,R17,R20	7	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	ATT,DRY_WET	2	100k	BASTL_POTS:POT_ALPHA	tht	5									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C1,C2,C4,C6	4	560pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C3,C5	2	100pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C7,C17,C22,C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35	16	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C8,C9,C16	3	470nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C10	1	22pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C11,C19,C20	3	10u	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	D1,D3	2	SL1M	BASTL_DIODES:SOD123	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	DRY_WET_CV,DRY_WET_OUT,SIGN_OUT	3	JACK_MONO	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	F4,F5	2	PTC_0805	BASTL_FUSES:PTC0805	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GAIN	1	1M	BASTL_POTS:POT_ALPHA	tht	5									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GUITAR,LINE,MODULAR	3	LED_THT	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC1,IC3,IC5,IC6,IC8	5	TL072_SO8	BASTL_ICS:SO8	smd	8									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC4	1	OPA2134	BASTL_ICS:SO8	smd	8									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	J1,J2	2	NEUTRIK_VERT_JACK_6.3MM	BASTL_CONNECTORS:RJ5VM	tht	3									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP1,JP2	2		BASTL_CONNECTORS:SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP3,JP4	2	M15	SparkFun-Connectors:1X15	tht	15									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP5	1		SparkFun-Connectors:1X05	tht	5									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP6	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP7,JP9,JP10,JP11,JP12	5	M02LOCK	BASTL_PINHEADERS:1X02_LOCK	tht	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP8	1		SparkFun-Connectors:1X05_LONGPADS	tht	5									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R1,R3,R26,R27,R28	5	330k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R2,R9,R15,R20	4	470	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R4	1	47k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R5,R7,R22,R38	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R6,R19,R43,R44	4	33k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R8,R21,R42	3	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R10,R11	2	130k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R12,R13,R14,R17,R34,R35,R37,R41,R45,R46,R47	11	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R16	1	10m	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R18	1	220k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R23,R24,R25,R32	4	2k2	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R29	1	470k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R31	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	SIGN_IN	1	100k	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	V2164	1	V2164	BASTL_ICS:SO16	smd	16									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B1	1	PUSH_MOMENTARYSMD-4	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B2,B3,B4,B5,B6,B7,B8,B9,B10,B11,B12,B13,B14,B15,B16,B17,B18,B19,B20,B21,B22,B23,B24,B25,B26,B27,B28,B29,B30,B32,B_31	31	_	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C6,C7,C10	3	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C8,C11,C16,C17	4		BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C9	1	CPOL_4MM	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C12	1	10uF	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C14	1	100nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	D3	1	SL1M	BASTL_DIODES:SOD123	smd	2		SL1M							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	F3	1	100mA	BASTL_FUSES:PTC0805	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC2,IC3	2	74595D	BASTL_ICS:SO16	smd	16		SN74HC595DR							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC4	1	4050	BASTL_ICS:SO16	smd	16		CD4050BDR							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC_1	1	ATMEGA328P-AU	BASTL_ICS:TQFP32	smd	32		ATMEGA328P-AU							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP2	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP4	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP5	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP12	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	L_1,L_2,L_3,L_4,L_5,L_6,L_7,L_8,L_9,L_10,L_11,L_12,L_13,L_14,L_15,L_16,L_17,L_18,L_19,L_20,L_21,L_22,L_23,L_24,L_25,L_26,L_27,L_28,L_29,L_30,_L_31,_L_32	32	LED_SMT	BASTL_LEDS:LED_0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	Q2	1	2N3906	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3906LT1G							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R1,R2,R3,R4,R5,R6,R7,R8,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R_9,R_10,R_11,R_12,R_13,R_14,R_31,_R_32	32	x	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R9	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R10	1	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R31	1	RESISTOR0603	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R32	1	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U1	1	7805_1A	BASTL_VOLTAGE REGULATORS:DPAK	smd	3									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U3	1	78L33	BASTL_VOLTAGE REGULATORS:SOT23-5	smd	5									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$8	1	SD_CARD_SLOT	BASTL_R&D:MICRO_SD_CARD_SLOT	smd	13									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$14	1	CSTCR6M00G53Z	BASTL_CRYSTALS, RESNATORS:CSTCR6M	smd	3		CSTCR6M00G53-R0							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$15	1	2X3POGO"	BASTL_CONNECTORS:2X3_POGO	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	_D1,_D2,_D3,_D4,_D5,_D6,_D7,_D8,_D9,_D10,_D11,_D12,_D13,_D14,_D15,_D16,_D17,_D18,_D19,_D20,_D21,_D22,_D23,_D24,_D25,_D26,_D27,_D28,_D29,_D30,_D31,_D32	32	4148	BASTL_DIODES:DIODE_0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	C1	1	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	IC1	1	MCP6004	BASTL_ICS:SO14	smd	14		MCP6004T-I/SL							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	J1,J2,J3,J4,J5,J6	6		BASTL_CONNECTORS:JACK_MONO	tht	4									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	JP1	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	LD1	1	+	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	Q1	1	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R1,R3,R6,R7,R8	5	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p942	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R2,R4,R5,R9	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	J1,J2,J3,J4,J5,J6,J7	7	JACK	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP1	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	JP2	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	LD1,LD2,LD3,LD4,LD5,LD6,LD7	7	LED	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	Q1,Q2,Q3,Q4,Q5,Q6,Q7	7	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R1,R3,R4,R6,R7,R9,R10,R12,R13,R15,R16,R18,R19,R21	14	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/connector2.brd	_eagle files/connector2.brd	R2,R5,R8,R11,R14,R17,R20	7	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	ATT,DRY_WET	2	100k	BASTL_POTS:POT_ALPHA	tht	5									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C1,C2,C4,C6	4	560pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C3,C5	2	100pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C7,C17,C22,C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35	16	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C8,C9,C16	3	470nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C10	1	22pF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	C11,C19,C20	3	10u	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	D1,D3	2	SL1M	BASTL_DIODES:SOD123	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	DRY_WET_CV,DRY_WET_OUT,SIGN_OUT	3	JACK_MONO	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	F4,F5	2	PTC_0805	BASTL_FUSES:PTC0805	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GAIN	1	1M	BASTL_POTS:POT_ALPHA	tht	5									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	GUITAR,LINE,MODULAR	3	LED_THT	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC1,IC3,IC5,IC6,IC8	5	TL072_SO8	BASTL_ICS:SO8	smd	8									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	IC4	1	OPA2134	BASTL_ICS:SO8	smd	8									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	J1,J2	2	NEUTRIK_VERT_JACK_6.3MM	BASTL_CONNECTORS:RJ5VM	tht	3									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP1,JP2	2		BASTL_CONNECTORS:SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP3,JP4	2	M15	SparkFun-Connectors:1X15	tht	15									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP5	1		SparkFun-Connectors:1X05	tht	5									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP6	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP7,JP9,JP10,JP11,JP12	5	M02LOCK	BASTL_PINHEADERS:1X02_LOCK	tht	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	JP8	1		SparkFun-Connectors:1X05_LONGPADS	tht	5									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R1,R3,R26,R27,R28	5	330k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R2,R9,R15,R20	4	470	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R4	1	47k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R5,R7,R22,R38	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R6,R19,R43,R44	4	33k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R8,R21,R42	3	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R10,R11	2	130k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R12,R13,R14,R17,R34,R35,R37,R41,R45,R46,R47	11	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R16	1	10m	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R18	1	220k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R23,R24,R25,R32	4	2k2	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R29	1	470k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	R31	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	SIGN_IN	1	100k	BASTL_CONNECTORS:JACK_MONO	tht	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/hendrikson_1_1.brd	_eagle files/hendrikson_1_1.brd	V2164	1	V2164	BASTL_ICS:SO16	smd	16									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B1	1	PUSH_MOMENTARYSMD-4	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	B2,B3,B4,B5,B6,B7,B8,B9,B10,B11,B12,B13,B14,B15,B16,B17,B18,B19,B20,B21,B22,B23,B24,B25,B26,B27,B28,B29,B30,B32,B_31	31	_	BASTL_SWITCHES:TACTILE_SWITCH_TALL	smd	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C6,C7,C10	3	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C8,C11,C16,C17	4		BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C9	1	CPOL_4MM	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C12	1	10uF	BASTL_CAPACITORS:CPOL_4MM	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	C14	1	100nF	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	D3	1	SL1M	BASTL_DIODES:SOD123	smd	2		SL1M							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	F3	1	100mA	BASTL_FUSES:PTC0805	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC2,IC3	2	74595D	BASTL_ICS:SO16	smd	16		SN74HC595DR							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC4	1	4050	BASTL_ICS:SO16	smd	16		CD4050BDR							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	IC_1	1	ATMEGA328P-AU	BASTL_ICS:TQFP32	smd	32		ATMEGA328P-AU							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP2	1	PWR_CON_WITHOUT_LABLES	BASTL_CONNECTORS:PWR_CON_WITHOUT_LABLES	tht	10									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP4	1		BASTL_PINHEADERS:2X3-NS	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP5	1		BASTL_PINHEADERS:1X03_LOCK	tht	3									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	JP12	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	L_1,L_2,L_3,L_4,L_5,L_6,L_7,L_8,L_9,L_10,L_11,L_12,L_13,L_14,L_15,L_16,L_17,L_18,L_19,L_20,L_21,L_22,L_23,L_24,L_25,L_26,L_27,L_28,L_29,L_30,_L_31,_L_32	32	LED_SMT	BASTL_LEDS:LED_0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	Q2	1	2N3906	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3906LT1G							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R1,R2,R3,R4,R5,R6,R7,R8,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28,R29,R30,R_9,R_10,R_11,R_12,R_13,R_14,R_31,_R_32	32	x	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R9	1	1M	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R10	1	10k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R31	1	RESISTOR0603	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	R32	1	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U1	1	7805_1A	BASTL_VOLTAGE REGULATORS:DPAK	smd	3									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U3	1	78L33	BASTL_VOLTAGE REGULATORS:SOT23-5	smd	5									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$8	1	SD_CARD_SLOT	BASTL_R&D:MICRO_SD_CARD_SLOT	smd	13									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$14	1	CSTCR6M00G53Z	BASTL_CRYSTALS, RESNATORS:CSTCR6M	smd	3		CSTCR6M00G53-R0							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	U$15	1	2X3POGO"	BASTL_CONNECTORS:2X3_POGO	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_T_1_4_redukce led.brd	_eagle files/knitRider_T_1_4_redukce led.brd	_D1,_D2,_D3,_D4,_D5,_D6,_D7,_D8,_D9,_D10,_D11,_D12,_D13,_D14,_D15,_D16,_D17,_D18,_D19,_D20,_D21,_D22,_D23,_D24,_D25,_D26,_D27,_D28,_D29,_D30,_D31,_D32	32	4148	BASTL_DIODES:DIODE_0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	C1	1	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	IC1	1	MCP6004	BASTL_ICS:SO14	smd	14		MCP6004T-I/SL							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	J1,J2,J3,J4,J5,J6	6		BASTL_CONNECTORS:JACK_MONO	tht	4									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	JP1	1		BASTL_PINHEADERS:1X06_LOCK	tht	6									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	LD1	1	+	BASTL_LEDS:LEDSMALLHOLES	tht	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	Q1	1	2N3904	BASTL_TRANZISTORS:SOT23	smd	3		MMBT3904LT1G							
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R1,R3,R6,R7,R8	5	100k	BASTL_RESISTORS:RESISTOR0603	smd	2									
-p943	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	R2,R4,R5,R9	4	1k	BASTL_RESISTORS:RESISTOR0603	smd	2									
 p944	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	C1	1	100n	BASTL_CAPACITORS:CAPACITOR0603	smd	2									
 p944	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	IC1	1	MCP6004	BASTL_ICS:SO14	smd	14		MCP6004T-I/SL							
 p944	bastl-instruments/bastlSchematics	3274433	eagle	_eagle files/knitRider_exp_1_1.brd	_eagle files/knitRider_exp_1_1.brd	J1,J2,J3,J4,J5,J6	6		BASTL_CONNECTORS:JACK_MONO	tht	4									
@@ -38218,68 +37877,7 @@ p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom
 p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U201,U301,U401	3	TL072	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
 p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U302	1	TLC555	AJ_SO-8_5.3x6.2mm_P1.27mm	smd	8									
 p1067	promesoft/KicadJE_MoogVCF	4220db0	ibom	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	U402	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	smd	14									
-p1068	L71/small_projects	9f17095	eagle	4xjacks_breakout.brd	4xjacks_breakout.brd	JP1,JP2,JP3,JP4	4		pinhead:1X02	tht	2									
-p1068	L71/small_projects	9f17095	eagle	4xjacks_breakout.brd	4xjacks_breakout.brd	JP5,JP6	2		pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	4xjacks_breakout.brd	4xjacks_breakout.brd	U$5,U$6,U$7,U$8	4	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	tht	3									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	C1,C2	2	2n2	rcl:C0603K	smd	2									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	C3,C4,C7,C8	4	2u2	rcl:C0603K	smd	2									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	C5,C6	2	100n	rcl:C0603K	smd	2									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	IC1	1	CS4354	L71_devices:SO14	smd	14									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	JP1,JP2,JP3,JP4,JP5,JP6,JP7,JP8,JP9	9		pinhead:1X01	tht	1									
-p1068	L71/small_projects	9f17095	eagle	CS4354_breakout.brd	CS4354_breakout.brd	R1,R2	2	470	rcl:R0603	smd	2									
-p1068	L71/small_projects	9f17095	eagle	Euro5VDCDC.brd	Euro5VDCDC.brd	C1,C2	2	1u	rcl:C1206K	smd	2									
-p1068	L71/small_projects	9f17095	eagle	Euro5VDCDC.brd	Euro5VDCDC.brd	DCDC1	1	MEANWELL SPA02A-05	L71_devices:MEANWELL_SPA02	tht	7									
-p1068	L71/small_projects	9f17095	eagle	Euro5VDCDC.brd	Euro5VDCDC.brd	JP1	1		pinhead:2X08	tht	16									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	C1,C2	2	100n	rcl:C025-025X050	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	C3,C4	2	47u	rcl:E2,5-5	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	DO1,DO2	2	1N4004	lb_devs:DO41-7	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	JP1	1	EURORACK PSU	pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	JP2,JP3	2		pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	LED1,LED2	2		led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	R1,R2	2	10k	rcl:0207/2V	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_breadboard_PSU_ad.brd	Eurorack_breadboard_PSU_ad.brd	SW1	1	TL2285	lb_devs:TL2285_PCB	tht	6									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_current_measure_PCB.brd	Eurorack_current_measure_PCB.brd	JP1,JP2	2		pinhead:2X08	tht	16									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_current_measure_PCB.brd	Eurorack_current_measure_PCB.brd	R1,R2,R3	3	10R	rcl:0207/10	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	C1,C3	2	100uF	rcl:E2,5-6	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	C2,C4	2	100nF	rcl:C025-025X050	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	DO1,DO2	2	1N4004_7.5MM	lb_devs:DO41-7	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	IC1	1	7805TV	linear:TO220V	tht	3									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	JP1,JP2,JP3	3		pinhead:2X08	tht	16									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	LED1	1	PSU LED	led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	LED2	1	-12V OK	led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	LED3	1	+12V OK	led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	LED4	1	+5V OK	led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	PAD1	1	V+ in	wirepad:2,15/1,0	tht	1									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	PAD2,PAD5	2	GND in	wirepad:2,15/1,0	tht	1									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	PAD3	1	Sw 2	wirepad:2,15/1,0	tht	1									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	PAD4	1	Sw 1	wirepad:2,15/1,0	tht	1									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	PWS1	1	TEL 5-1222	traco-electronic:TEN3XXXX	tht	8									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	R1,R2,R3	3	27k	rcl:0207/7	tht	2									
-p1068	L71/small_projects	9f17095	eagle	Eurorack_mini_psu.brd	Eurorack_mini_psu.brd	R4	1	10k	rcl:0207/7	tht	2									
 p1068	L71/small_projects	9f17095	eagle	Eurorack_passive_dist.brd	Eurorack_passive_dist.brd	U$1,U$2,U$3,U$4,U$5,U$6,U$7,U$8,U$9,U$10,U$11,U$12,U$13,U$14,U$15,U$16	16	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	tht	3									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	C1,C2	2	10n	rcl:C050-025X075	tht	2									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	CV,CV1,IN,IN1,OUT,OUT1	6	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	tht	3									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	LED1,LED2	2		led:LED5MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	R1,R4	2	PHOTOCELLPTH	SparkFun-Sensors:PHOTOCELL	tht	2									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	R2,R5	2	3k3	rcl:0207/7	tht	2									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	R3,R6	2	10k	rcl:0207/7	tht	2									
-p1068	L71/small_projects	9f17095	eagle	PassiveLPG.brd	PassiveLPG.brd	R7,R8	2	B100k	pot-alps:ALPS_POT_VERTICAL	tht	5									
-p1068	L71/small_projects	9f17095	eagle	TL2285_labpcb.brd	TL2285_labpcb.brd	JP1,JP2	2		pinhead:1X03	tht	3									
-p1068	L71/small_projects	9f17095	eagle	TL2285_labpcb.brd	TL2285_labpcb.brd	SW1	1	TL2285	lb_devs:TL2285_PCB	tht	6									
-p1068	L71/small_projects	9f17095	eagle	tact_sw_breakout.brd	tact_sw_breakout.brd	JP1	1		pinhead:1X08	tht	8									
-p1068	L71/small_projects	9f17095	eagle	tact_sw_breakout.brd	tact_sw_breakout.brd	S1,S2,S3,S4	4	SWITCH-MOMENTARY-2PTH	SparkFun-Electromechanical:TACTILE-PTH	tht	4									
-p1068	L71/small_projects	9f17095	eagle	touchpad_brk.brd	touchpad_brk.brd	J1	1		SparkFun-Connectors:1X04	tht	4									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	C1,C2	2	10u	rcl:E2,5-5	tht	2									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	C3,C4	2	100n	rcl:C025-025X050	tht	2									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	JP1	1	breadboard +12V conn	pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	JP2	1	breadboard -12V conn	pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	JP3	1	eurorack power out	pinhead:2X05	tht	10									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	JP4	1		pinhead:1X02	tht	2									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	K1	1	651005136521	Wuerth_Elektronik_eiCan_Communication_Connectors_STENCIL:651005136521	tht	9									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	LED1,LED2	2		led:LED3MM	tht	2									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	R1,R2	2	3k3	rcl:0207/2V	tht	2									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	SW1	1	TL2285	L71_devices:TL2285_PCB	tht	6									
-p1068	L71/small_projects	9f17095	eagle	usb_dcdc_12v_power.brd	usb_dcdc_12v_power.brd	U$1	1	XP_POWER_ITV	L71_devices:DC_CONV_SIP_STD	tht	5									
 p1076	microresearch/allcolours	82aa445	kicad	all_colours_kicad/allcolours.kicad_pcb	all_colours_kicad/allcolours.kicad_pcb	C1,C4	2	10U	SMD_Packages:SMD-1206_Pol	smd	2									
 p1076	microresearch/allcolours	82aa445	kicad	all_colours_kicad/allcolours.kicad_pcb	all_colours_kicad/allcolours.kicad_pcb	C2,C3,C8,C9,C10,C11,C15,C16,C17,C21,C22,C26,C28,C29,C30,C31,C32,C33,C34,C36,C37,C38,C42,C43,C44,C45,C46,C47,C57,C66	30	100N	Capacitors_SMD:C_0805	smd	2									
 p1076	microresearch/allcolours	82aa445	kicad	all_colours_kicad/allcolours.kicad_pcb	all_colours_kicad/allcolours.kicad_pcb	C5,C14,C20,C25,C39,C54,C55,C56,C63	9	10u	SMD_Packages:SMD-1206_Pol	smd	2									
@@ -44599,12 +44197,11 @@ p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/BreakoutPC
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/BreakoutPCB_ENC - PCB 1_2021-03-15.json	Export_EasyEDA_PCBs/BreakoutPCB_ENC - PCB 1_2021-03-15.json	SW8	1	10KB	SW-TH_EC11XXXXXXXX	tht	7									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	H1,H2,H3,H4	4	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	tht	3									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	J1,J2	2	THONKICONN_JACK_GREEN HOLE	THONKICONN_JACK_GREEN_HOLE	tht	3									
-p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json		2	264-7SURD/S530-A3	LED-TH_BD3.8-P2.54-FD	tht	2	Everlight Elec	264-7SURD/S530-A3	C179080						
-p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json		1	Pushbutton	1.5MM_THROUGH_HOLE	tht	1									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	C1,C2,C3	3	10nF	CAP-HV-9.0*3.0	tht	2	ReliaPro	103M/2KV	C3709						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	D1	1	1N4148	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	tht	2	LGE	1N4148	C402212						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	D2	1	SA5.0A-C78396	DO-15_BD3.1-L6.7-P10.70-D0.9-RD	tht	2	Brightking	SA5.0A	C78396						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	F1	1	RXEF010	FUSE-TH_L7.4-W3.1-P5.08-D1.2	tht	2	Littelfuse	RXEF010	C5392						
+p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	GREEN,YELLOW	2	264-7SURD/S530-A3	LED-TH_BD3.8-P2.54-FD	tht	2	Everlight Elec	264-7SURD/S530-A3	C179080						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	H1,H2	2	Header-Female-2.54_1x15	HDR-TH_15P-P2.54-V	tht	15	Ckmtw	220S-1*15P H=8.5MM Ytype Gold-plated	C124408						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	H3	1	Header-Male-2.54_1x2	HDR-TH_2P-P2.54-V	tht	2	TE Connectivity	826629-2	C86471						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	H4	1	Enc 1 of 2	HDR-TH_3P-P2.54-V	tht	3	BOOMELE	Header2.54mm 1*3P	C49257						
@@ -44617,6 +44214,7 @@ p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	L1	1	BL01RN1A1D2B	BEAD-TH_BD3.6-L5.0-P9.00-D0.7	tht	2	Murata Electronics	BL01RN1A1D2B	C237418						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	P1	1	HDR-IDC-2.54-2X8P	IDC-TH_16P-P2.54_C3406	tht	16	BOOMELE	IDC Box 2.54mm 16P　Straight	C3406						
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	P2	1	Header-Female-2.54_1x8	HDR-TH_8P-P2.54-V	tht	8	BOOMELE	Female headerHDR1X8-2.54	C27438						
+p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	PUSHBUTTON	1	Pushbutton	1.5MM_THROUGH_HOLE	tht	1									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	R1,R2,R3	3	220E	RES-TH_BD2.2-L6.5-P10.50-D0.6	tht	2									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	R4,R19	2	470E	RES-TH_BD2.2-L6.5-P10.50-D0.6	tht	2									
 p1184	ErikOostveen/Dimensions	576758e	easyeda-pcb	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	R5,R6,R10,R11,R12,R13,R14,R15,R16,R17,R18	11	2K7	RES-TH_BD2.2-L6.5-P10.50-D0.6	tht	2									

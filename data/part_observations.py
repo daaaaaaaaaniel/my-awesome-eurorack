@@ -141,16 +141,16 @@ def read_easyeda(raw):
     head = raw[:400]
     if "editorVersion" not in head: return None, []
     dt = "pcb" if re.search(r'"docType": ?"?3', head) else "sch"
-    seen = {}; anon = []
+    seen = {}; anon = []   # anon: (part, its label) for parts without a usual reference
     SKIPK = ("package", "pre", "spicePre", "spiceSymbolName", "Contributor", "link", "3DModel", "timeStamp", "sourceId", "subpart_no",
              "nameAlias", "Value", "value", "description", "image", "license", "Designator")
-    def add(d, ref, mount="", pads=""):
+    def add(d, ref, mount="", pads="", label=""):
         ref = re.sub(r"\.\d+$", "", (ref or "").strip())
         p = dict(ref=ref, value=d.get("Value") or d.get("value") or d.get("nameAlias") or "", footprint=(d.get("package") or "").strip(),
                  mount=mount, pads=pads, fields={k: str(v) for k, v in d.items() if k and k not in SKIPK and isinstance(v, (str, int, float))}, not_fitted="")
         if not p["footprint"]: return
         if ref and "?" not in ref: seen.setdefault(ref, p)
-        else: anon.append(p)
+        else: anon.append((p, label))
     def strings(o):   # as easyeda_parts.py: walk the parsed JSON; newer exports keep attributes as an object
         if isinstance(o, str): yield o
         elif isinstance(o, dict):
@@ -167,15 +167,20 @@ def read_easyeda(raw):
         lab = {s.split("~")[1]: s.split("~")[12] for s in rec.split("#@$") if s.startswith(("T~P~", "T~N~")) and len(s.split("~")) > 12}
         # PCB labels: TEXT~P~x~y~width~rotation~mirror~layer~net~size~TEXT~...
         lab.update({s.split("~")[1]: s.split("~")[10] for s in rec.split("#@$") if s.startswith(("TEXT~P~", "TEXT~N~")) and len(s.split("~")) > 10})
-        if (not ref or "?" in ref) and re.fullmatch(r"[A-Za-z_]{1,8}\d+(\.\d+)?", lab.get("P", "")): ref = lab["P"]
+        label = lab.get("P", "")
+        if (not ref or "?" in ref) and re.fullmatch(r"[A-Za-z_]{1,8}\d+[A-Za-z]?(\.\d+)?", label): ref = label
         if not (d.get("Value") or d.get("value")) and lab.get("N"): d["value"] = lab["N"]
         if not ref or "?" in ref:   # PCB records: the designator is a TEXT~P~ label inside the same record
             t = re.search(r"T~P~(?:[^~]*~){9}([A-Za-z]{1,4}\d+(?:\.\d+)?)~", rec) or \
                 re.search(r"~([A-Za-z]{1,4}\d+\.\d+)~", rec) or re.search(r"T~P~[^#]*?~([A-Za-z]{1,4}\d+)~", rec)
             ref = t.group(1) if t else ""
         if ref.lower().startswith("gge"): ref = ""   # an EasyEDA shape id, not a designator
-        add(d, ref, *(easyeda_mount(rec) if dt == "pcb" else ("", "")))
-    return dt, list(seen.values()) + anon
+        mount, pads = easyeda_mount(rec) if dt == "pcb" else ("", "")
+        add(d, ref, mount, pads, label if re.fullmatch(r"[A-Za-z_]\w{1,11}", label) else "")
+    uses = collections.Counter(label for _, label in anon)
+    for p, label in anon:   # a label of another form (MIDI, GAIN, P1_POT) is the reference when only one part has it
+        if label and uses[label] == 1 and label not in seen: p["ref"] = label
+    return dt, list(seen.values()) + [p for p, _ in anon]
 _ns = {}
 exec(open(os.path.join(HERE, "ibom_parts.py")).read().split("raw = sys.stdin.read()")[0], _ns)   # lz_b64 only
 def read_ibom(raw):
