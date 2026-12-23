@@ -10,7 +10,7 @@ panel   "12HP · kicad + gerbers" | "1U 12HP · kicad" | "HP ? · svg" | "" (no 
         front plate / front panel, by type: kicad, eagle, easyeda, gerbers, svg, dxf, ai, pdf,
         fpd (Front Panel Designer), 3D (stl/step/scad/f3d/FreeCAD). Images are not panel sources.
         HP is MEASURED from a panel outline (KiCad Edge.Cuts, gerber outline layer, Eagle
-        dimension layer, DXF, SVG size, PDF MediaBox) and accepted only when the outline is
+        dimension layer, DXF, SVG page or the outline drawn on it, PDF MediaBox) and accepted only when the outline is
         3U (127.5-129.5 mm high) or 1U (38.5-44 mm high) and the width is HP x 5.08 mm minus
         0-1 mm (Doepfer: 12HP = 60.6 mm). Otherwise HP is STATED: "12HP" in a panel file or
         folder name, or exactly one HP value in the module's own README. Measured wins over
@@ -240,6 +240,98 @@ def measure(name, data):
         return []
     return []
 
+def svg_scale(t, tag):
+    """mm per user unit, and the page's own viewBox origin does not matter here (only sizes are used)"""
+    U = {"mm": 1, "cm": 10, "in": 25.4, "pt": 25.4 / 72, "pc": 25.4 / 6}
+    # a size without a unit is in px: 96 to the inch, but 72 in Illustrator's files and 90 in Inkscape's before 0.92
+    old = re.search(r'inkscape:version="0\.(\d+)', tag)
+    U["px"] = 25.4 / (72 if re.search(r"Adobe Illustrator", t[:3000]) else 90 if old and int(old.group(1)) < 92 else 96)
+    w = re.search(r'\swidth="\s*([\d.]+)\s*(mm|cm|in|px|pt|pc)?\s*"', tag)
+    vb = re.search(r'viewBox="\s*[-\d.]+[ ,]+[-\d.]+[ ,]+([\d.]+)[ ,]+([\d.]+)', tag)
+    if w and vb and float(vb.group(1)): return float(w.group(1)) * U[w.group(2) or "px"] / float(vb.group(1))
+    return U["px"]
+
+def svg_drawn(t):
+    """Outlines DRAWN in an SVG (a panel on an A4 page, Chronos p1266, 2026-12-23): [(w, h)] in mm of the rectangles,
+    paths and polygons that are 3U high, turned or not. A panel drawn as separate lines counts by its two long sides.
+    Not 1U: too many other things are about 4 cm high. More than one HP width in the file -> [] (which one is it?)."""
+    import xml.etree.ElementTree as ET
+    m = re.search(r"<svg\b[^>]*>", t, re.S)
+    if not m: return []
+    k = svg_scale(t, m.group(0)); boxes = []
+    num = lambda s: [float(x) for x in re.findall(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", s or "")]
+    def mul(a, b): return (a[0]*b[0]+a[2]*b[1], a[1]*b[0]+a[3]*b[1], a[0]*b[2]+a[2]*b[3], a[1]*b[2]+a[3]*b[3], a[0]*b[4]+a[2]*b[5]+a[4], a[1]*b[4]+a[3]*b[5]+a[5])
+    def matrix(s):
+        M = (1, 0, 0, 1, 0, 0)
+        for f, a in re.findall(r"(\w+)\s*\(([^)]*)\)", s or ""):
+            v = num(a)
+            if f == "matrix" and len(v) == 6: M = mul(M, v)
+            elif f == "translate" and v: M = mul(M, (1, 0, 0, 1, v[0], v[1] if len(v) > 1 else 0))
+            elif f == "scale" and v: M = mul(M, (v[0], 0, 0, v[-1], 0, 0))
+            elif f == "rotate" and v:
+                c, n = math.cos(math.radians(v[0])), math.sin(math.radians(v[0])); x, y = (v[1], v[2]) if len(v) > 2 else (0, 0)
+                M = mul(M, (c, n, -n, c, x - c*x + n*y, y - n*x - c*y))
+        return M
+    def subpaths(d):
+        """points of each subpath: ends of lines and arcs, eight points along each curve"""
+        tok = re.findall(r"[MmLlHhVvCcSsQqTtAaZz]|[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", d); i = 0; c = ""; x = y = sx = sy = 0.0; cur = []; out = []
+        N = {"M": 2, "L": 2, "H": 1, "V": 1, "C": 6, "S": 4, "Q": 4, "T": 2, "A": 7}
+        while i < len(tok):
+            if tok[i].isalpha(): c = tok[i]; i += 1
+            if c in "Zz":
+                x, y = sx, sy
+                if i < len(tok) and not tok[i].isalpha(): return out + [cur]          # not a valid path: stop here
+                continue
+            n = N[c.upper()]; v = [float(q) for q in tok[i:i + n]]; i += n
+            if len(v) < n: break
+            r = c.islower(); C = c.upper()
+            if C == "H": x = v[0] + (x if r else 0); cur.append((x, y)); continue
+            if C == "V": y = v[0] + (y if r else 0); cur.append((x, y)); continue
+            if C == "A": v = v[5:]
+            P = [(v[j] + (x if r else 0), v[j + 1] + (y if r else 0)) for j in range(0, len(v), 2)]
+            if C == "M":
+                if cur: out.append(cur)
+                cur = []; sx, sy = P[0]; c = "l" if r else "L"
+            elif len(P) > 1:
+                Q = [(x, y)] + P; g = len(Q) - 1
+                for s8 in range(1, 8):
+                    u = s8 / 8; cur.append(tuple(sum(math.comb(g, a) * u**a * (1 - u)**(g - a) * Q[a][z] for a in range(g + 1)) for z in (0, 1)))
+            x, y = P[-1]; cur.append((x, y))
+        return out + [cur]
+    def walk(e, M):
+        tag = e.tag.rsplit("}", 1)[-1] if isinstance(e.tag, str) else ""
+        if tag in ("", "defs", "clipPath", "mask", "symbol", "pattern", "marker", "metadata", "text"): return
+        if re.search(r"display\s*:\s*none", e.get("style") or "") or e.get("display") == "none": return
+        M = mul(M, matrix(e.get("transform"))); g = lambda a: (num(e.get(a)) or [0.0])[0]; S = []
+        if tag == "rect": x, y, w, h = g("x"), g("y"), g("width"), g("height"); S = [[(x, y), (x + w, y), (x + w, y + h), (x, y + h)]]
+        elif tag == "path": S = subpaths(e.get("d") or "")
+        elif tag in ("polygon", "polyline"): v = num(e.get("points")); S = [list(zip(v[::2], v[1::2]))]
+        elif tag == "line": S = [[(g("x1"), g("y1")), (g("x2"), g("y2"))]]
+        for q in S:
+            q = [((M[0]*a + M[2]*b + M[4]) * k, (M[1]*a + M[3]*b + M[5]) * k) for a, b in q]
+            if len(q) > 1: xs, ys = [a for a, _ in q], [b for _, b in q]; boxes.append((min(xs), min(ys), max(xs), max(ys)))
+        for ch in e: walk(ch, M)
+    root = ET.fromstring(t.encode("utf-8") if not t.lstrip().startswith("<?xml") else re.sub(r"^\s*<\?xml[^>]*\?>", "", t).encode("utf-8"))
+    for ch in root: walk(ch, (1, 0, 0, 1, 0, 0))
+    out = [(x1 - x0, y1 - y0) for x0, y0, x1, y1 in boxes]
+    for turn in (0, 1):                                    # long sides drawn as separate lines: same ends, two places
+        side = {}
+        for b in boxes:
+            x0, y0, x1, y1 = b if not turn else (b[1], b[0], b[3], b[2])
+            if x1 - x0 < 0.05 and 127.5 <= y1 - y0 <= 129.5: side.setdefault(round(y0), []).append((x0, y1 - y0))
+        for v in side.values():
+            if max(v)[0] - min(v)[0] > 4: out.append((max(v)[0] - min(v)[0], v[0][1]))
+    hit = {}
+    for w, h in out:
+        r = to_hp(w, h)
+        if r and r[0] == "3U": hit.setdefault(r[1], (min(w, h) if r[1] < 26 else w, max(w, h) if r[1] < 26 else h))
+    return list(hit.values()) if len(hit) == 1 else []
+
+def measure_drawn(name, data):
+    try: return svg_drawn(data.decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"panel_photos.py: outline not read in {name}: {e}", file=sys.stderr); return []
+
 def to_hp(w, h, lo=-0.3):
     """(label, hp) if (w, h) is a eurorack panel outline, else None; accepts a rotated panel. `lo`: how much wider
     than N x 5.08 mm the measure may be (-0.7 for .ai drawn extents, which include half the outline stroke)."""
@@ -315,11 +407,15 @@ def row(rid, repo, md, hint=""):
     if pf:
         meas = []
         cand = [f for f in pf if re.search(r"\.(kicad_pcb|brd|dxf|svg|pdf|zip|ai)$", f, re.I) or OUTLINE_GERB.search(f.rsplit("/", 1)[-1])]
-        cand = sorted(cand, key=lambda f: (not f.lower().endswith((".kicad_pcb", ".brd")), f))[:6]
+        cand = sorted(cand, key=lambda f: ("backup" in f.lower(), not f.lower().endswith((".kicad_pcb", ".brd")), f))[:6]   # backup copies last (p851: they took all six places)
         for f in cand:
             data = fetch(repo, f)
             if not data: continue
-            for w, h in measure(f, data):
+            size = measure(f, data)
+            if f.lower().endswith(".svg"):                  # the outline drawn on the page beats the page (p225: 6HP on a 12HP page)
+                page = {to_hp(w, h) for w, h in size} - {None}; drawn = measure_drawn(f, data)
+                if drawn and not page & {to_hp(w, h) for w, h in drawn}: size = drawn
+            for w, h in size:
                 r = to_hp(w, h, -0.7 if f.lower().endswith(".ai") else -0.3)
                 if r: meas.append((r, f, w, h)); break
         stated = sorted({int(m.group(1)) for f in pf + ([scope] if scope != "." else []) for m in HP_NAME.finditer(f)})
