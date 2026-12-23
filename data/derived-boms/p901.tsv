@@ -1,0 +1,13 @@
+board	qty	references	value	footprint
+Eurorack_mini_psu	2	C1, C3	100uF	rcl:E2,5-6
+Eurorack_mini_psu	2	C2, C4	100nF	rcl:C025-025X050
+Eurorack_mini_psu	2	DO1, DO2	1N4004_7.5MM	lb_devs:DO41-7
+Eurorack_mini_psu	1	IC1	7805TV	linear:TO220V
+Eurorack_mini_psu	3	JP1, JP2, JP3		pinhead:2X08
+Eurorack_mini_psu	1	LED1	PSU LED	led:LED3MM
+Eurorack_mini_psu	1	LED2	-12V OK	led:LED3MM
+Eurorack_mini_psu	1	LED3	+12V OK	led:LED3MM
+Eurorack_mini_psu	1	LED4	+5V OK	led:LED3MM
+Eurorack_mini_psu	1	PWS1	TEL 5-1222	traco-electronic:TEN3XXXX
+Eurorack_mini_psu	3	R1, R2, R3	27k	rcl:0207/7
+Eurorack_mini_psu	1	R4	10k	rcl:0207/7

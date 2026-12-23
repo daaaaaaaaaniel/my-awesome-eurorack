@@ -1,0 +1,35 @@
+board	qty	references	value	footprint	PROD_ID	SF_SKU	MPN	OC_FARNELL	OC_NEWARK	SF_ID
+EuroDrum	2	ADJ, SET	9077-2	switch-misc:9077-2						
+EuroDrum	2	C2, C3	22uF	SparkFun-Capacitors:CPOL-RADIAL-2.5MM-5MM	CAP-08440					
+EuroDrum	2	C4, C8	10uF	SparkFun-Capacitors:CPOL-RADIAL-2.5MM-5MM	CAP-08440					
+EuroDrum	7	C5, C6, C7, C9, C12, C13, C14	0.1uF	rcl:C0603K						
+EuroDrum	2	C15, C16	220pF	rcl:C0603K						
+EuroDrum	6	CLKOUT, DECAY_MOD, DRIVE_MOD, GATE, OUT, TONE_MOD	JACK	thonkiconn:WQP-PJ301M-12_JACK						
+EuroDrum	2	D1, D3	1N5817	SparkFun-DiscreteSemi:SOD-323	DIO-14072					
+EuroDrum	1	D7		SparkFun-LED:LED_3MM	DIO-08794					
+EuroDrum	1	D15	1N4148	adafruit:SOD-123						
+EuroDrum	4	DECAY, DRIVE, RATE, TONE	10k	SparkFun-Resistors:POT-PTH-ALPS	RES-09177	COM-09288				
+EuroDrum	2	HLED, VLED	ENCODER_NOSW	SparkFun-Switches:ENCODER_NOSW						
+EuroDrum	1	IC1	78L05Z	linear:TO92						
+EuroDrum	1	IC2	LM4040	texas:DBZ_R-PDSO-G3			LM4041A12IDBZR	1407949	58K5875	
+EuroDrum	1	IC3	MCP6004	linear:SO14						
+EuroDrum	1	IC4	TL072D	linear:SO08						
+EuroDrum	1	J1		SparkFun-Connectors:2X5-SHROUDED	CONN-08671					PRT-08506
+EuroDrum	1	LEDS		SparkFun-Connectors:1X04_LONGPADS	CONN-09696					
+EuroDrum	1	MODE	TOGGLE	customswitch:TL3XYO						
+EuroDrum	1	Q1	BC549C	transistor-npn:TO92-EBC						
+EuroDrum	4	R1, R8, R15, R18	100K	rcl:R0603						
+EuroDrum	1	R3	1K	rcl:R0603						
+EuroDrum	1	R4	10K	rcl:R0603						
+EuroDrum	1	R6	500	resistor:R0603						
+EuroDrum	2	R7, R9	22	rcl:R0603						
+EuroDrum	3	R10, R13, R17	220K	rcl:R0603						
+EuroDrum	4	R11, R12, R16, R24	30K	rcl:R0603						
+EuroDrum	1	R14	5.1K	rcl:R0603						
+EuroDrum	1	R19	100	rcl:R0603						
+EuroDrum	2	R20, R25	120K	rcl:R0603						
+EuroDrum	1	R21	470	rcl:R0603						
+EuroDrum	2	R22, R23	33K	rcl:R0603						
+EuroDrum	1	RESET	TACT	SparkFun-Switches:TACTILE_SWITCH_PTH_6.0MM	SWCH-08441	COM-00097				
+EuroDrum	1	TM1	100K	pot:CA6H						
+EuroDrum	1	U$1	TEENSY_3.2	Teensy_3_and_LC_Series_Boards_v1.4:TEENSY_3.0-3.2&LC_ALL_PINS						

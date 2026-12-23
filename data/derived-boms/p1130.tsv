@@ -1,0 +1,13 @@
+board	qty	references	value	footprint
+board	2	C1, C2	10 uF	adafruit_jh1:C050-025X075
+board	2	D1, D2		adafruit_jh1:LED3MM
+board	1	I2C		MusicThingModular:MA03-2
+board	1	IC1	LD117AS50TR	v-reg_jh:SOT223
+board	1	POW	EURO_POWER_HEADERLOCK_PADS	attowatt:EURO_PWR_HEADER_LOCK
+board	2	R1, R2	47	MusicThingModular_jh:10MM_RESISTOR
+board	2	R3, R4	2.2k	MusicThingModular_jh:10MM_RESISTOR
+board	2	R5, R6	220	MusicThingModular_jh:10MM_RESISTOR
+board	1	TRS	THONKI-STEREO	MusicThingModular_jh:WQP-PJ366ST_JACK
+board	2	U$1, U$2	PINHD-1X10	adafruit_jh1:1X10-BIG
+board	1	U$3	TEENSY_3.6_ALL_PINS	Teensy_3_and_LC_Series_Boards_v1.4_jh:TEENSY_3.6_ALL_PINS
+board	1	USB	KUSBVX	con-kycon_jh:KUSBVX

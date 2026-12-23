@@ -1,0 +1,102 @@
+board	qty	references	value	footprint	MF	MPN	OC_FARNELL	OC_NEWARK	MANEX
+BelaCore	15	C1, C2, C3, C4, C5, C6, C7, C11, C23, C24, C26, C27, C28, C500, C501	100n	resistor:C0603					
+BelaCore	2	C8, C15	100p C0G	resistor:C0603					
+BelaCore	3	C9, C12, C25	100n	Rebel:C0603					
+BelaCore	4	C10, C14, C21, C22	1n C0G	resistor:C0603					
+BelaCore	4	C16, C18, C19, C20	2n7 C0G	Rebel:C0603					
+BelaCore	2	C17, C105	22u	Rebel:CPOL-5					
+BelaCore	16	CV_A, CV_B, CV_C, CV_D, DAC1, DAC2, DAC3, DAC4, IN_L, IN_R, OUT_L, OUT_R, TR_IN_1, TR_IN_2, TR_OUT_1, TR_OUT_2	THONKICONN	Rebel:THONKICONN					
+BelaCore	4	D500, D600, D700, D800	BAT54S	diode:SOT23					
+BelaCore	2	IC1, IC5	NE5532D	linear:SO08					
+BelaCore	2	IC2, IC6	TL074D	linear:SO14					
+BelaCore	1	IC4	LM4040B10	texas:DBZ_R-PDSO-G3	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT	1771733	43K3376	
+BelaCore	1	JP1		SparkFun-Retired:1X02					
+BelaCore	1	JP2		pinhead:2X10					
+BelaCore	1	JP4		bela_capelet - Rebel Modified:2X02SMD					
+BelaCore	4	POT5, POT6, POT7, POT8	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140					
+BelaCore	1	PWR	M05X2PTH	SparkFun:AVR_ICSP					
+BelaCore	1	Q1	SI2309CDS	transistor-small-signal:SOT23			1779264		
+BelaCore	1	Q2	BSS123	transistor-small-signal:SOT23			1843725		
+BelaCore	4	Q3, Q901, T1, T2	BC846	transistor:SOT23					
+BelaCore	3	R1, R26, R906	10k	Rebel:0603					
+BelaCore	2	R3, R4	390R	Rebel:0603					
+BelaCore	4	R5, R21, R22, R55	15k	Rebel:0603					
+BelaCore	2	R6, R8	510R	Rebel:0603					
+BelaCore	10	R7, R23, R27, R31, R35, R39, R504, R604, R704, R804	1k	Rebel:0603					
+BelaCore	4	R9, R16, R51, R52	5k6	Rebel:0603					
+BelaCore	6	R10, R11, R29, R33, R37, R41	2k7	Rebel:0603					
+BelaCore	4	R13, R25, R300, R905	1M	Rebel:0603					
+BelaCore	7	R15, R44, R48, R505, R605, R705, R805	100R	Rebel:0603					
+BelaCore	4	R17, R18, R53, R54	4k7	Rebel:0603					
+BelaCore	10	R24, R500, R501, R600, R601, R700, R701, R800, R801, R904	100k	Rebel:0603					
+BelaCore	4	R28, R32, R36, R40	5k36	Rebel:0603					
+BelaCore	4	R30, R34, R38, R42	910R	Rebel:0603					
+BelaCore	6	R43, R45, R46, R47, R49, R50	1K	Rebel:0603					
+BelaCore	4	R503, R603, R703, R803	41k2	Rebel:0603					
+BelaCore	2	SW1, SW2	PB6146L	Rebel:PB6146L					
+BelaCore	1	U1	BELA_CAPELET_MODULAR	bela_capelet - Rebel Modified:BELA_CAPELET_MODULAR					
+BelaCore	1	U2	MCP1416	Rebel:SOT23-5					
+BelaCore	1	U3	REG_S9V11F5	Rebel:REG_S9V11F5					
+BelaCore	1	USBD		pinhead:1X04					
+BelaCore	1	X1	USBPTH-VERTICAL	SparkFun:USB-B-PTH-VERTICAL					
+BelaExpander	9	C1, C2, C3, C4, C5, C6, C7, C500, C501	100n	resistor:C0603					
+BelaExpander	4	C16, C18, C19, C20	2n7 C0G	Rebel:C0603					
+BelaExpander	12	CV_E, CV_F, CV_G, CV_H, DAC5, DAC6, DAC7, DAC8, TR_IN_3, TR_IN_4, TR_OUT_3, TR_OUT_4	THONKICONN	Rebel:THONKICONN					
+BelaExpander	4	D500, D600, D700, D800	BAT54S	diode:SOT23					
+BelaExpander	2	IC1, IC2	TL074D	linear:SO14					
+BelaExpander	1	IC4	LM4040B10	texas:DBZ_R-PDSO-G3	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT	1771733	43K3376	
+BelaExpander	1	JP1		pinhead:2X10					
+BelaExpander	4	POT_E, POT_F, POT_G, POT_H	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140					
+BelaExpander	4	Q3, Q901, T1, T2	BC846	transistor:SOT23					
+BelaExpander	2	R1, R2	20k	Rebel:0603					
+BelaExpander	2	R3, R4	390R	Rebel:0603					
+BelaExpander	7	R15, R44, R48, R505, R605, R705, R805	100R	Rebel:0603					
+BelaExpander	10	R24, R500, R501, R600, R601, R700, R701, R800, R801, R904	100k	Rebel:0603					
+BelaExpander	2	R25, R905	1M	Rebel:0603					
+BelaExpander	2	R26, R906	10k	Rebel:0603					
+BelaExpander	8	R27, R31, R35, R39, R504, R604, R704, R804	1k	Rebel:0603					
+BelaExpander	4	R28, R32, R36, R40	5k36	Rebel:0603					
+BelaExpander	4	R29, R33, R37, R41	2k7	Rebel:0603					
+BelaExpander	4	R30, R34, R38, R42	910R	Rebel:0603					
+BelaExpander	6	R43, R45, R46, R47, R49, R50	1K	Rebel:0603					
+BelaExpander	4	R503, R603, R703, R803	41k2	Rebel:0603					
+BelaExpander	2	SW1, SW2	PB6146L	Rebel:PB6146L					
+BelaExpander	1	USBH		pinhead:1X04					
+BelaExpander	1	X3	KUSBVX	con-kycon:KUSBVX					
+bela_cape	13	C1, C4, C5, C6, C7, C8, C9, C10, C11, C15, C35, C36, C40	0.1uF	rcl:C0603					
+bela_cape	2	C2, C3	10uF	SparkFun-Passives:0603-CAP					
+bela_cape	2	C12, C38	1uF	rcl:C0603					
+bela_cape	2	C14, C39	47uF	SparkFun-Capacitors:EIA3216					
+bela_cape	2	C16, C17	47uf	SparkFun-Capacitors:EIA3216					123-0001196
+bela_cape	4	C18, C19, C30, C31	47pF	rcl:C0603					123-0001115
+bela_cape	4	C20, C21, C22, C23	0.1uf	rcl:C0603					123-0001056
+bela_cape	4	C24, C25, C26, C27	10uf,10V	SparkFun-Passives:0603-CAP					123-0001127
+bela_cape	2	C28, C29	0.1uf	rcl:C0603					123-0001032
+bela_cape	1	C32	1uf	rcl:C0603					123-0001087
+bela_cape	1	C33	.01uf	rcl:C0603					123-0001032
+bela_cape	1	C34	2.2uf	rcl:C0603					123-0001094
+bela_cape	4	D1, D2, D3, D4	PGB0010603MR	CircuitCo:0603					130-0001371
+bela_cape	2	FB1, FB2	FB	SparkFun-Passives:0603					126-0001418
+bela_cape	2	FB3, FB4	FB	SparkFun-Passives:0603					
+bela_cape	2	IC1, IC2	ADD8704RU	analog-devices:TSSOP14	ALTERA CORPORATION	ADD8704ARUZ-REEL		59K0964	
+bela_cape	1	IC3	AD5668	custom:TSSOP16-PW					
+bela_cape	1	IC4	AD7699	custom:LFCSP20-LEADS					
+bela_cape	1	IC5		SparkFun-DigitalIC:TSSOP14					
+bela_cape	1	IC6	TLV320AIC3104	CircuitCo:QFN-32					140-0004277
+bela_cape	1	IC7	V_REG_LDOSMD	SparkFun-PowerIC:SOT23-5					140-0001616
+bela_cape	2	IC8, IC9	LM4876	custom:SO8					
+bela_cape	3	J1, J5, J6	22-23-2021	con-molex:22-23-2021	MOLEX	22-23-2021	1462926	25C3832	
+bela_cape	1	J2	22-23-2041	con-molex:22-23-2041	MOLEX	22-23-2041	1462920	38C0355	
+bela_cape	2	J3, J4	22-23-2031	con-molex:22-23-2031	MOLEX	22-23-2031	1462950	30C0862	
+bela_cape	2	J7, J8		pinhead:1X10					
+bela_cape	2	J9, J10		SparkFun-Connectors:1X04					258-0002845
+bela_cape	4	R1, R2, R4, R6	0	rcl:R0603					
+bela_cape	2	R3, R5	DNI	rcl:R0603					
+bela_cape	5	R7, R8, R10, R13, R14	22k	rcl:R0603					
+bela_cape	1	R9	100	rcl:R0603					
+bela_cape	2	R11, R12	33	rcl:R0603					110-0002014
+bela_cape	2	R21, R22	2.2k	rcl:R0603					
+bela_cape	2	RN1, RN2	22	resistor-dil:0603-ARC					
+bela_cape	4	RN3, RN4, RN5, RN6	220	resistor-dil:0603-ARC					
+bela_cape	1	S1	SWITCH-MOMENTARY-2SMD-5	custom:TACTILE_SWITCH_SMD-4					
+bela_cape	1	U$1	BEAGLEBONE_OUTLINE	adafruit:BEAGLEBONE_SHIELD					

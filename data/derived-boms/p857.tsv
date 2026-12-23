@@ -1,0 +1,34 @@
+board	qty	references	value	footprint
+TRHPSVG_Controls_v2	1	BRD1	TRHPSVG_LINK	ElectricNoodleBox:TRHPSVG
+TRHPSVG_Controls_v2	2	C1, C2		rcl:C050-025X075
+TRHPSVG_Controls_v2	7	CLOCK_IN, GATE_OUT, LENGTH_CV, OUTA, OUTB, RESET, RUN	COMBI-JACK	ElectricNoodleBox:COMBOJACK_PANEL
+TRHPSVG_Controls_v2	1	D1		ElectricNoodleBox:DO35-7
+TRHPSVG_Controls_v2	1	IC1		ElectricNoodleBox:DIL08
+TRHPSVG_Controls_v2	16	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16		led:LED3MM
+TRHPSVG_Controls_v2	18	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R18, R19		ElectricNoodleBox:ALPHA_RV09_9MMPOT
+TRHPSVG_Controls_v2	1	R17	100K	ElectricNoodleBox:ALPHA_RV09_9MMPOT
+TRHPSVG_Controls_v2	18	R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37	100K	rcl:0207/10
+TRHPSVG_Controls_v2	1	R38	470Ω	rcl:0207/10
+TRHPSVG_Controls_v2	2	R39, R40	100Ω	rcl:0207/10
+TRHPSVG_Controls_v2	4	R41, R42, R43, R44		ElectricNoodleBox:4_ISO_RES_NET_2.54
+TRHPSVG_Controls_v2	2	S1, S2	MCDTS-2_PUSHBUTTON	ElectricNoodleBox:MCDTS-2_PUSHBUTTON
+TRHPSVG_Controls_v2	17	SW1, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17	SPDT_SWITCHDW1	ElectricNoodleBox:MICRODPDT-DW1
+TheRightHandPathSVG	8	C1, C2, C3, C5, C6, C7, C9, C10	100nF	rcl:C050-025X075
+TheRightHandPathSVG	1	C4	330nF	rcl:C050-025X075
+TheRightHandPathSVG	8	D1, D2, D3, D4, D5, D6, D7, D8	BAT85	ElectricNoodleBox:DO35-7
+TheRightHandPathSVG	1	IC1	ATTINY861	ElectricNoodleBox:DIL20
+TheRightHandPathSVG	2	IC2, IC3	SN74HCX38	ElectricNoodleBox:DIL16
+TheRightHandPathSVG	1	IC5		ElectricNoodleBox:DIL14
+TheRightHandPathSVG	2	IC6, IC7		ElectricNoodleBox:DIL18
+TheRightHandPathSVG	1	ICSP1	ICSP_2.54	ElectricNoodleBox:2X3
+TheRightHandPathSVG	4	LEDS1, LEDS2, POTS1, POTS2		ElectricNoodleBox:1X08
+TheRightHandPathSVG	1	LNPOT	B100K	ElectricNoodleBox:1X03
+TheRightHandPathSVG	4	R1, R6, R13, R48	14K	rcl:0207/10
+TheRightHandPathSVG	8	R2, R4, R14, R18, R35, R36, R40, R49	10K	rcl:0207/10
+TheRightHandPathSVG	1	R3	330Ω	rcl:0207/10
+TheRightHandPathSVG	4	R11, R12, R15, R17	470Ω	rcl:0207/10
+TheRightHandPathSVG	4	R16, R20, R21, R43	100K	rcl:0207/10
+TheRightHandPathSVG	2	R37, R41	20K	rcl:0207/10
+TheRightHandPathSVG	2	R38, R42	100Ω	rcl:0207/10
+TheRightHandPathSVG	1	VR1		ElectricNoodleBox:TO92
+TheRightHandPathSVG	1	WP1	COMBO_SUPPLY_HEADER	ElectricNoodleBox:COMBINED_POWER

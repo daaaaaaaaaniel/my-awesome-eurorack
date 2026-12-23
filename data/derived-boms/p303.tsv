@@ -1,0 +1,32 @@
+board	qty	references	value	footprint
+audio	2	C1, C2	2n2	resistor:C050-025X075
+audio	2	C3, C4	22p	resistor:C1206
+audio	7	C5, C8, C9, C10, C11, C12, C13	100nf	resistor:C1206
+audio	1	C6	4.7nf	resistor:C1206
+audio	1	C7	100p	resistor:C1206
+audio	2	F1, F2		adafruit:R1206
+audio	1	IC1	OPA1664	linear:SO14
+audio	1	IC2	OPA1662	linear:SO08
+audio	2	J1, J3		SparkFun-Connectors:AVR_ICSP
+audio	1	J2		SparkFun-Connectors:2X8
+audio	2	LDR1, LDR2	1M	resistor:0411V
+audio	4	R1, R2, R13, R16	5.1k	resistor:R1206
+audio	6	R3, R7, R9, R24, R25, R26	100k	resistor:R1206
+audio	5	R4, R5, R8, R10, R22	33k	resistor:R1206
+audio	3	R6, R15, R23	21k	resistor:R1206
+audio	6	R11, R12, R14, R19, R20, R21	10k	resistor:R1206
+audio	1	R17	1M	resistor:R1206
+audio	1	R18	2k	resistor:R1206
+audio	1	RESTYPE	100k	bourns:3386C
+cv	7	BPIN, CVIN, HPIN, LPIN, MIX, OUT, SLOPEIN	WQP-PJ301M-12_JACKBIGHOLES	thonkiconn:WQP-PJ301M-12_JACK
+cv	1	J1		SparkFun-Connectors:AVR_ICSP
+cv	1	J2		SparkFun-Connectors:2X8
+cv	2	LED1, LED2		led:CHIP-LED0805
+cv	2	LED3, LED4		led:LED5MM
+cv	4	Q1, Q2, T1, T2		transistor:SOT23-BEC
+cv	2	R1, R4	2k	resistor:R1206
+cv	2	R2, R5	33k	resistor:R1206
+cv	2	R3, R6	510	resistor:R1206
+cv	2	R7, R8	47k	resistor:R1206
+cv	6	R9, R10, R11, R12, R13, R14	82k	resistor:R1206
+cv	2	RES, SCV	10k	bourns:91

@@ -1,0 +1,19 @@
+board	qty	references	value	footprint
+Stoicheia	3	C1, C3, C4	100n	rcl:C050-024X044
+Stoicheia	2	C2, C5	10u	rcl:E5-6
+Stoicheia	5	CLKA, CLKB, CLKIN, CLKTH, RSTIN	THONKICONN	Rebel:THONKICONN
+Stoicheia	1	D1	1N4001	Rebel:DIODE-1N4001
+Stoicheia	6	FILLA, FILLB, ROTA, ROTB, STEPA, STEPB	10K	Rebel:POT-ALPS-RK09L1140
+Stoicheia	1	IC1	MEGA168	atmel:DIL28-3
+Stoicheia	1	IC2	7805L	linear:TO92
+Stoicheia	2	JP1, JP2		SparkFun:1X06
+Stoicheia	3	LEDA, LEDB, LEDC		SparkFun:LED3MM
+Stoicheia	1	PWR		Rebel:MA05-2
+Stoicheia	4	Q1, Q2, Q3, Q4		transistor-neu-to92:TO92-EBC
+Stoicheia	3	R1, R5, R7	10K	rcl:0204/7
+Stoicheia	9	R2, R3, R4, R6, R8, R12, R14, R17, R18	1K	rcl:0204/7
+Stoicheia	2	R9, R15	1M	rcl:0204/7
+Stoicheia	2	R10, R16	100K	rcl:0204/7
+Stoicheia	2	R11, R13	100	rcl:0204/7
+Stoicheia	3	S1, S2, S3		Rebel:SWITCH-SPDT-SALECOM-T8014
+Stoicheia	1	Y1	16Mhz	SparkFun:RESONATOR-PTH

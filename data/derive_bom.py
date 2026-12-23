@@ -14,7 +14,7 @@ describe its BOMs), matched on footprint + value.
 Columns: board, qty, references, value, footprint, then extra fields in first-seen order.
 --board (d, 2026-09-28 ~19:20): the same BOM read from each schematic's .kicad_pcb instead -> <id>-board.tsv. Made for rows
 whose schematic and board disagree, so both versions can be shown side by side with a warning."""
-import collections, os, re, sys
+import csv, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import repofile
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "derived-boms")
@@ -175,41 +175,52 @@ def partlist(repo, sha, path):
         if m and cur is not None: cur[m.group(1)] = m.group(2)
     return PL
 
+def group_parts(parts, by_fields=False):
+    """[(ref, value, footprint, fields)] -> [(refs, value, footprint, fields)], in the order of the references. A group has one
+    value and footprint; where its other fields differ, the first one counts, or (by_fields) the parts get a line each."""
+    groups = {}
+    for ref, value, footprint, fields in sorted(parts, key=lambda p: natkey(p[0])):
+        key = (value, footprint, tuple(sorted(fields.items())) if by_fields else ())
+        refs, merged = groups.setdefault(key, ([], {}))
+        refs.append(ref)
+        for k, v in fields.items(): merged.setdefault(k, v)
+    return [(refs, value, footprint, fields) for (value, footprint, _), (refs, fields) in groups.items()]
+
+def add_partlist(fields, PL, value, footprint):
+    """what the repo's own partlist says about these parts, matched on footprint + value, else on the footprint alone"""
+    hit = [x for x in PL if x.get("footprint") == footprint and x.get("value") == value] or \
+          [x for x in PL if x.get("footprint") == footprint and "value" not in x]
+    if not hit: return
+    fields.setdefault("description (lib/partlist.yaml)", hit[0]["description"])
+    if hit[0].get("mouser"): fields.setdefault("mouser (lib/partlist.yaml)", hit[0]["mouser"])
+
+def write_list(name, boards, PL=(), by_fields=False):
+    """data/derived-boms/<name>.tsv from [(board, [(ref, value, footprint, fields)])]; returns (parts, lines). Also used by
+    derive_board_bom.py, so that all generated lists have one format."""
+    rows = []
+    for board, parts in boards:
+        for refs, value, footprint, fields in group_parts(parts, by_fields):
+            add_partlist(fields, PL, value, footprint)
+            rows.append((board, len(refs), ", ".join(filter(None, refs)), value, footprint, fields))
+    if rows:
+        extra_cols = list(dict.fromkeys(k for r in rows for k in r[5]))   # in first-seen order
+        clean = lambda s: str(s).replace("\t", " ").replace("\n", " ")
+        with open(os.path.join(OUT, f"{name}.tsv"), "w", encoding="utf-8", newline="") as fh:
+            # fields holding '"' are quoted, inner quotes doubled (GitHub's TSV view needs it)
+            w = csv.writer(fh, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL)
+            w.writerow(["board", "qty", "references", "value", "footprint"] + extra_cols)
+            for r in rows: w.writerow([clean(x) for x in [*r[:5], *(r[5].get(k, "") for k in extra_cols)]])
+    return sum(r[1] for r in rows), len(rows)
+
 def run(rid, repo, sha, roots, pl_path="", suffix=""):
-    notes = []; rows = []; extra_cols = []
+    notes = []; boards = []
     PL = partlist(repo, sha, pl_path) if pl_path else []
-    total = 0; nb = 0
     for root in roots:
         parts = board_parts(repo, sha, root, notes) if root.endswith(".kicad_pcb") else collect(repo, sha, root, notes)
         parts = {r: v for r, v in parts.items() if not NOTPART.search(v[1]) and not (NOTPART.search(v[0]) and not v[1])}
-        if not parts: continue
-        nb += 1; total += len(parts)
-        g = collections.OrderedDict()
-        for r in sorted(parts, key=natkey):
-            v, f, ex = parts[r]
-            g.setdefault((v, f), []).append((r, ex))
-        for (v, f), lst in sorted(g.items(), key=lambda kv: natkey(kv[1][0][0])):
-            ex = {}
-            for _, e in lst:
-                for k, val in e.items():
-                    ex.setdefault(k, val)
-                    if ex[k] != val: ex[k] = ex[k]                 # first value wins; grouping is by value+footprint only
-            if PL:
-                hit = [x for x in PL if x.get("footprint") == f and x.get("value") == v] or [x for x in PL if x.get("footprint") == f and "value" not in x]
-                if hit:
-                    ex.setdefault("description (lib/partlist.yaml)", hit[0]["description"])
-                    if hit[0].get("mouser"): ex.setdefault("mouser (lib/partlist.yaml)", hit[0]["mouser"])
-            for k in ex:
-                if k not in extra_cols: extra_cols.append(k)
-            rows.append([os.path.basename(root).rsplit(".", 1)[0], str(len(lst)), ", ".join(r for r, _ in lst), v, f, ex])
-    if rows:
-        clean = lambda s: str(s).replace("\t", " ").replace("\n", " ")
-        with open(os.path.join(OUT, f"{rid}{suffix}.tsv"), "w", encoding="utf-8", newline="") as fh:
-            import csv             # fields holding '"' are quoted, inner quotes doubled (GitHub's TSV view needs it)
-            w = csv.writer(fh, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL)
-            w.writerow(["board", "qty", "references", "value", "footprint"] + extra_cols)
-            for r in rows: w.writerow([clean(x) for x in r[:5] + [r[5].get(k, "") for k in extra_cols]])
-    return [rid, str(nb), str(total), str(len(rows)), "; ".join(dict.fromkeys(notes))]
+        if parts: boards.append((os.path.basename(root).rsplit(".", 1)[0], [(r, *v) for r, v in parts.items()]))
+    total, lines = write_list(rid + suffix, boards, PL)
+    return [rid, str(len(boards)), str(total), str(lines), "; ".join(dict.fromkeys(notes))]
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

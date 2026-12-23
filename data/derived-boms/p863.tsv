@@ -1,0 +1,16 @@
+board	qty	references	value	footprint
+VF_FabricaDeUnicorniosMuertos_PCB	3	C1, C13, C16	.1uf	rcl:C050-025X075
+VF_FabricaDeUnicorniosMuertos_PCB	1	C2	1uf	rcl:C050-025X075
+VF_FabricaDeUnicorniosMuertos_PCB	2	C4, C11	100uf	rcl:E2,5-7
+VF_FabricaDeUnicorniosMuertos_PCB	2	C14, C15	0.01uf	rcl:C050-025X075
+VF_FabricaDeUnicorniosMuertos_PCB	1	D1	1N4001	diode:DO41-10
+VF_FabricaDeUnicorniosMuertos_PCB	1	IC1	40106N	40xx:DIL14
+VF_FabricaDeUnicorniosMuertos_PCB	1	IC3	78l09	v-reg:78LXX
+VF_FabricaDeUnicorniosMuertos_PCB	1	IC7	4066N	40xx:DIL14
+VF_FabricaDeUnicorniosMuertos_PCB	1	IC8	TL072	MusicThingModular:DIL08
+VF_FabricaDeUnicorniosMuertos_PCB	2	INPUT, INPUT1		thonkiconn:WQP-PJ301M-12_JACK
+VF_FabricaDeUnicorniosMuertos_PCB	2	LED1, LED2		led:LED3MM
+VF_FabricaDeUnicorniosMuertos_PCB	1	POWER		TomW:MA05-2
+VF_FabricaDeUnicorniosMuertos_PCB	3	R1, R3, R4	100k	MusicThingModular:7MM_RESISTOR
+VF_FabricaDeUnicorniosMuertos_PCB	1	R2		pot:EVUFXL
+VF_FabricaDeUnicorniosMuertos_PCB	1	R5	10k	MusicThingModular:7MM_RESISTOR

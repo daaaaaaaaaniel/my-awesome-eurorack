@@ -1,0 +1,21 @@
+board	qty	references	value	footprint	BOM_Manufacturer Part	BOM_Supplier	BOM_Manufacturer	BOM_Supplier Part	BOM_LCSC Assembly	SMT Type
+1-Schematic_Synapse	1	C1	100nF	CERAMIC CAPACITOR_100NF	Ceramic capacitor0.1UF50V					
+1-Schematic_Synapse	1	C2	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD	10uF 50V 5*11	LCSC	ValuePro	C43345		
+1-Schematic_Synapse	16	CC1, CC2, CC3, CC4, CC5, CC6, TRG1, TRG2, TRG3, TRG4, TRG5, TRG6, TRG7, TRG8, TRG9, TRG10	PJ301M	PJ301M	PJ301M		thonk	PJ301M		
+1-Schematic_Synapse	6	D1, D3, D5, D8, D10, D11	MB10S_C2488	DIO-BG-SMD_4P-L4.9-W4.0-P2.54-LS7.0-TL	MB10S	LCSC	MDD	C2488	Yes	Basic
+1-Schematic_Synapse	6	D2, D4, D6, D7, D9, D12	BZT52C4V7T-7	SOD-523_L1.2-W0.8-LS1.6-RD	BZT52C4V7T-7	LCSC	DIODES	C151452	Yes	Extend
+1-Schematic_Synapse	10	D13, D14, D15, D16, D17, D18, D19, D20, D21, D22	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD	1N4148WS T4	LCSC	CJ	C2128	Yes	Basic
+1-Schematic_Synapse	1	MIDI	Female Connector	POT-REMOTE						
+1-Schematic_Synapse	1	P1	Extension Port	IDC-TH_6P-P2.54_C11214	2X3 2.54mm IDC Box	LCSC	BOOMELE	C11214		
+1-Schematic_Synapse	3	P2F, P3F, P5F	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	DS1023-2*2SF11	LCSC	CONNFLY	C92273		
+1-Schematic_Synapse	3	P2M, P3M, P5M	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	Double Rows2.54mm2*2pHeaders  Pins	LCSC	BOOMELE	C66690		
+1-Schematic_Synapse	1	P4	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54	TST-105-02-G-D	LCSC	SAMTEC	C131327		
+1-Schematic_Synapse	1	P4F	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	DS1023-2*3SF11	LCSC	CONNFLY	C92272		
+1-Schematic_Synapse	1	P4M	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	Header-Male-2.54_2x3	LCSC	BOOMELE	C65114		
+1-Schematic_Synapse	10	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10	S8050_C2146	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR	S8050	LCSC	CJ	C2146	Yes	Basic
+1-Schematic_Synapse	1	R1	100	1/4W RESISTOR		LCSC	Chian Chia Elec	C119304		
+1-Schematic_Synapse	2	R2, R3	220	1/4W RESISTOR	MFR0W4F2200A50	LCSC	UniOhm	C57439		
+1-Schematic_Synapse	6	R4, R5, R6, R7, R8, R9	4.7K	R0402	0402WGF4701TCE	LCSC	UniOhm	C25900	Yes	Basic
+1-Schematic_Synapse	26	R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35	10K	R0402	0402WGF1002TCE	LCSC	UniOhm	C25744	Yes	Basic
+1-Schematic_Synapse	1	U1	ARDUINO NANO V3	ARDUINO NANO V3	arduino_nano1					
+1-Schematic_Synapse	1	U2	L7805	TO-220-3_L10.0-W4.5-P2.54-L	L7805CV	LCSC	Youtai Semiconductor Co., Ltd.	C347289		

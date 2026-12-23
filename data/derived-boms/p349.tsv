@@ -1,0 +1,16 @@
+board	qty	references	value	footprint
+DSO150_Conversion_Board_2_1	1	C1	0.33uF	rcl:C0805
+DSO150_Conversion_Board_2_1	3	C2, C3, C4	0.1uF	rcl:C0805
+DSO150_Conversion_Board_2_1	2	C5, C6	10uF	rcl:PANASONIC_B
+DSO150_Conversion_Board_2_1	2	D1, D2	1N5819HW	elements_v02:DIODE_SOD123
+DSO150_Conversion_Board_2_1	1	IC1	L7809	linear:TO252
+DSO150_Conversion_Board_2_1	1	IC2	TL072	linear:SO08
+DSO150_Conversion_Board_2_1	1	J1		Wurth_Elektronik_Electromechanic_Board_to_Board_Connectors_rev17a:61300311121
+DSO150_Conversion_Board_2_1	2	J2, W2		Wurth_Elektronik_Electromechanic_Board_to_Board_Connectors_rev17a:61300211121
+DSO150_Conversion_Board_2_1	2	J3, J4	OG-PJ301_PJ301_THONKICONN7	elements_v02:OG-PJ301_WQP_PJ_301M7
+DSO150_Conversion_Board_2_1	2	R1, R3	4.7R	rcl:R1206
+DSO150_Conversion_Board_2_1	1	R2	10M	rcl:R0805
+DSO150_Conversion_Board_2_1	1	R4	51R	rcl:R0805
+DSO150_Conversion_Board_2_1	2	SW2, SW3	SUBDPDT	Sub-Miniature-switch:SUBMINIDPDT
+DSO150_Conversion_Board_2_1	1	U$2	EURO_POWER2	INSTRUO:EURO_POWER2
+DSO150_Conversion_Board_2_1	1	W1		Wurth_Elektronik_Electromechanic_Board_to_Board_Connectors_rev17a:61300621121

@@ -1,0 +1,39 @@
+board	qty	references	value	footprint	AVAILABILITY	DESCRIPTION	MF	MP	PURCHASE-URL	PROD_ID	SF_SKU	OC_FARNELL	SF_ID
+FM-1.2.1	1	ALGORITHM	MRK112-A	MRK112-A:SW_MRK112-A	In Stock	Rotary Switch 2 ~ 12 Position SP12T 0.4VA (AC/DC) 28 VAC Panel Mount, Through Hole	NKK Switches	MRK112-A	https://pricing.snapeda.com/search/part/MRK112-A/?ref=eda				
+FM-1.2.1	20	ATT1, ATT2, ATT3, ENV1, ENV2, ENV3, ENV4, FC1, FC2, FC3, FC4, FEEDBACK, FF1, FF2, FF3, FF4, L1ATT, L2ATT, L3ATT, L4ATT	10k	SparkFun-Resistors:POT-PTH-ALPS						RES-09177	COM-09288		
+FM-1.2.1	7	C1, C10, C12, C13, C15, C17, C18	1nF	rcl:C0603K									
+FM-1.2.1	2	C2, C3	22uF	SparkFun-Capacitors:CPOL-RADIAL-2.5MM-5MM						CAP-08440			
+FM-1.2.1	2	C4, C7	10uF	SparkFun-Capacitors:CPOL-RADIAL-2.5MM-5MM						CAP-08440			
+FM-1.2.1	8	C5, C6, C8, C14, C16, C19, C20, C28	0.1uF	rcl:C0603K									
+FM-1.2.1	1	C9	2.2nF	rcl:C0603K									
+FM-1.2.1	1	C11	22pF	rcl:C0603K									
+FM-1.2.1	2	D1, D3	1N5817	SparkFun-DiscreteSemi:SOD-323						DIO-14072			
+FM-1.2.1	2	D2, D15	1N4148	adafruit:SOD-123									
+FM-1.2.1	1	ENV_MODE	SP4T	switches-2:SP4T									
+FM-1.2.1	10	F2MOD, F3MOD, F4MOD, GATE_IN, L1MOD, L2MOD, L3MOD, L4MOD, OUT, V/OCT_IN	JACK	thonkiconn:WQP-PJ301M-12_JACK									
+FM-1.2.1	2	FB2/4, QUANTISE	ON-OFF	customswitch:255SB									
+FM-1.2.1	1	IC1	7805TV	linear:TO220V									
+FM-1.2.1	2	IC2, IC4	MCP6004	linear:SO14									
+FM-1.2.1	1	IC3	TL072D	linear:SO08									
+FM-1.2.1	1	IC9	LM4040	texas:LP_O-PBCY-W3								9486119	
+FM-1.2.1	1	J1		SparkFun-Connectors:2X5-SHROUDED						CONN-08671			PRT-08506
+FM-1.2.1	4	LEVEL1, LEVEL2, LEVEL3, LEVEL4	10K	SparkFun-Resistors:SLIDER-MEDIUM-LED									
+FM-1.2.1	5	R1, R2, R3, R4, R5	470	rcl:R0603									
+FM-1.2.1	1	R6	1K69	rcl:R0603									
+FM-1.2.1	1	R7	10	rcl:R0603									
+FM-1.2.1	1	R8	3K32	rcl:R0603									
+FM-1.2.1	1	R9	10 (1/2W)	rcl:0207/10									
+FM-1.2.1	10	R10, R11, R19, R22, R25, R30, R34, R38, R42, R53	100K	rcl:R0603									
+FM-1.2.1	7	R12, R15, R21, R29, R33, R37, R41	91K	rcl:R0603									
+FM-1.2.1	14	R13, R14, R17, R18, R20, R26, R27, R31, R32, R35, R36, R39, R40, R43	30K	rcl:R0603									
+FM-1.2.1	1	R16	10K	pot:B25P									
+FM-1.2.1	1	R23	169K	rcl:R0603									
+FM-1.2.1	1	R24	56K	rcl:R0603									
+FM-1.2.1	1	R28	100K	resistor:R0603									
+FM-1.2.1	1	R55	261K	rcl:R0603									
+FM-1.2.1	1	R62	1K	rcl:R0603									
+FM-1.2.1	1	RESET	TACT	SparkFun-Switches:TACTILE_SWITCH_PTH_6.0MM						SWCH-08441	COM-00097		
+FM-1.2.1	1	T1	BC550	transistor:TO92									
+FM-1.2.1	1	T4.1	TEENSY4.1	teensy4.1.dist:TEENSY4.1									
+FM-1.2.1	1	U$2	PCM5102A BREAKOUT	PCM5102A:I2S_PCM_5100_SOUNDCARD									
+FM-1.2.1	1	USBHOST	USB1130-15-A_REVA	USB1130-15-A_REVA:GCT_USB1130-15-A_REVA	In Stock	USB 2.0 Connector Full size Horizontal Plug, type A, 4 Pins, Through hole, Top mount, 6.99mm profile, High mating cycle, charging receptacle	Global Connector Technology	USB1130-15-A	https://pricing.snapeda.com/search/part/USB1130-15-A/?ref=eda				

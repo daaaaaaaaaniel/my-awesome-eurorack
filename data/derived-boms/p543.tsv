@@ -1,0 +1,8 @@
+board	qty	references	value	footprint	DESCRIPTION	HEIGHT	MANUFACTURER_NAME	MANUFACTURER_PART_NUMBER	MOUSER_PART_NUMBER	MOUSER_PRICE-STOCK
+VF_Micropower	1	C2	47 uf	rcl:E2,5-6E						
+VF_Micropower	1	D1	1n4001	diode:DO41-10						
+VF_Micropower	2	LED1, LED2		led:LED3MM						
+VF_Micropower	1	PS1	DKM10A-12	DKM10A-12:SKM10B05	Isolated DC/DC Converters 9-18Vin +/-12Vout +/-416mA DIP Iso Reg	10mm	Mean Well	DKM10A-12	709-DKM10A-12	https://www.mouser.co.uk/ProductDetail/MEAN-WELL/DKM10A-12?qs=5aG0NVq1C4w4nILNzTqi1g%3D%3D
+VF_Micropower	2	R1, R2	4k7	rcl:0207/10						
+VF_Micropower	4	SV1, SV2, SV3, SV4		con-lsta:FE08-2						
+VF_Micropower	1	X2		con-shiua-chyuan:SCD-014-A						

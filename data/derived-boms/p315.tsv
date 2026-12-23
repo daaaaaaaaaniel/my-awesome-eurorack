@@ -1,0 +1,6 @@
+board	qty	references	value	footprint
+rip_base_2018	1	J5	NSJ12HF	monome-inc:NSJ12HF
+rip_base_2018	1	SV2		con-lstb:MA03-2
+rip_head_2018	2	LEFT, RIGHT	SHAPES_PONY_ERTHENVAR-JACK	monome_modular:SHAPES_PONY_3.5MMJACK
+rip_head_2018	1	LIFT	9450-2	switch-misc:9450-2
+rip_head_2018	2	T-LEFT, T-RIGHT	CINE-TRAFO	monome_modular:CIRC-TRAFO

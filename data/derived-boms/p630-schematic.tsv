@@ -1,0 +1,32 @@
+board	qty	references	value	footprint	BOM_Supplier	BOM_Manufacturer	BOM_Manufacturer Part	BOM_Supplier Part	BOM_LCSC Assembly	SMT Type	Model	K(%)
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	26	C1, C2, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C21, C22, C23, C24, C25, C26, C27, C30, C31	220nF	CAPACITOR SMD 0805 B	LCSC	ReliaPro	0.22uF 5% 100VCalibration capacitor					
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	C3	1uF	CAPACITOR ELECTROLYTIC LIEGEND								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	C4	220nF	CAPACITOR	LCSC	ReliaPro	0.22uF 5% 100VCalibration capacitor					
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	C20	100uF	CAPACITOR ELECTROLYTIC LIEGEND								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	C28, C29	100uF	CAPACITOR ELECTROLYTIC								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	4	D1, D2, D3, D4	1N4148	DIODE	LCSC	SEMTECH	1N4148	C14516				
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	IC1, IC8	UA741	INTEGRATED CIRCUIT 8 PIN			New SchematicLib					
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	4	IC2, IC3, IC4, IC7	TL072	INTEGRATED CIRCUIT	LCSC	TI	TL072IP	C110329				
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	IC5	40106	INTEGRATED CIRCUIT 14 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	IC6	4070	INTEGRATED CIRCUIT 14 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J1	OH Trigger IN	JACK SOCKET THONKICONN	Reichelt							
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	6	J2, J3, J4, J5, J6, J7	Jack Socket Thonkiconn Mono 3 Pin	JACK SOCKET THONKICONN	Reichelt							
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J8	MAIN B.	HEADER 1X10 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J9	MAIN B.	HEADER 1X12 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	J10, J13	NOISE B.	HEADER 1X6 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J11	CONTROL B.	HEADER 1X10 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J12	CONTROL B.	HEADER 1X12 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	J14, J15	MAIN B.	HEADER 1X6 PIN								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	J16	Box Header, 10 Pin	BOX HEADER								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	1	LED1	LED-0603_G	LED 3MM TOP	LCSC	EVERLIGHT(台湾亿光)	19-217/GHC-YR1S2/3T	C72043				
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	7	Q1, Q2, Q3, Q6, Q7, Q8, Q9	BC547	TRANSISTOR	LCSC	CJ	BC548B	C36611	Yes	Extend		
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	Q4, Q5	2N3906	TRANSISTOR EBC	LCSC	KEC	2N3906S-RTK/PS	C147294				
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	16	R1, R8, R9, R30, R31, R32, R42, R45, R49, R50, R51, R52, R54, R55, R59, R62	100k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	8	R2, R3, R4, R5, R6, R13, R58, R63	1k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	5	R7, R14, R16, R22, R23	47k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	23	R10, R11, R12, R15, R17, R19, R21, R24, R25, R26, R27, R28, R29, R33, R34, R35, R36, R37, R38, R39, R40, R60, R61	10k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	3	R18, R20, R53	4.7k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	4	R41, R46, R56, R57	470k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	4	R43, R44, R47, R48	220k	RESISTOR								
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	6	RV1, RV2, RV3, RV4, RV5, RV6	100k	ALPS POTI STEHEND							Potentiometer	50
+Bumm-Bumm-Garage-Hihat-Rev2-Schematics-EasyEDA	2	RV7, RV8	100k	TRIMMER LIEGEND							Potentiometer	50

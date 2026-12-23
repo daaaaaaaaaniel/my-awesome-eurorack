@@ -1,0 +1,25 @@
+board	qty	references	value	footprint
+VF_OrdRes_PCB	2	C1, C2	0.1 uf	rcl:C050-030X075
+VF_OrdRes_PCB	1	C3	1 nf	rcl:C050-025X075
+VF_OrdRes_PCB	2	C5, C6	1 nf	rcl:C050-030X075
+VF_OrdRes_PCB	2	C17, C18	10 uf	rcl:C050-030X075
+VF_OrdRes_PCB	2	CVGAIN, RESONANCE	100k	MusicThingModular:9MM_SNAP-IN_POT
+VF_OrdRes_PCB	1	D1	1N4001	diode:DO41-10
+VF_OrdRes_PCB	1	D3	1N4148	diode:DO35-7
+VF_OrdRes_PCB	3	FREQCV, INPUT, OUTPUT	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+VF_OrdRes_PCB	1	IC1	TL084P	linear:DIL14
+VF_OrdRes_PCB	1	OTA1	LM13700N	OTAs:DIP16
+VF_OrdRes_PCB	1	POWER		TomW:MA05-2
+VF_OrdRes_PCB	1	Q1	2N3906	transistor-pnp:TO92
+VF_OrdRes_PCB	5	R1, R7, R8, R9, R12	47k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	2	R2, R14	100k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	1	R5	120k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	2	R6, R17	330k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	4	R10, R48, R51, R52	470	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	2	R11, R13	10k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	1	R15	33k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	1	R16	1k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	1	R18	6.8k	MusicThingModular:7MM_RESISTOR
+VF_OrdRes_PCB	1	U4	TL072	MusicThingModular:DIL08-SML
+VF_OrdRes_PCB	1	U$3	T-80-T-SPDT-ON-OFF-ON	MusicThingModular:M9040P
+VF_OrdRes_PCB	1	VR1	25k	MusicThingModular:9MM_SNAP-IN_POT

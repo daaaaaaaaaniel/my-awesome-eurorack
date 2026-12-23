@@ -1,0 +1,51 @@
+board	qty	references	value	footprint	DESCRIPTION	HEIGHT	MANUFACTURER_NAME	MANUFACTURER_PART_NUMBER	MOUSER_PART_NUMBER	MOUSER_PRICE-STOCK	MPN	OC_FARNELL	OC_NEWARK
+AJH_module_tester-v02_11	17	C1, C2, C3, C4, C5, C11, C15, C16, C17, C18, C20, C21, C23, C25, C27, C28, C29	100n	rcl:C0603									
+AJH_module_tester-v02_11	2	C6, C24	4.7u	rcl:PANASONIC_A									
+AJH_module_tester-v02_11	3	C7, C13, C14	18p	rcl:C0603									
+AJH_module_tester-v02_11	2	C8, C22	1n	rcl:C0603									
+AJH_module_tester-v02_11	1	C9	100u	rcl:PANASONIC_A									
+AJH_module_tester-v02_11	2	C10, C12	10u	rcl:PANASONIC_A									
+AJH_module_tester-v02_11	2	C19, C26	22u	rcl:PANASONIC_C									
+AJH_module_tester-v02_11	1	D1	1N4148	diode:SOD123									
+AJH_module_tester-v02_11	2	D2, D3	1N5819HW	diode:SOD123									
+AJH_module_tester-v02_11	1	DS1	NHD-C0216AZ-FSW-GBW	NHD-C0216AZ-FSW-GBW:NHDC0216AZFSWGBW	LCD Character Display Modules & Accessories STN-GRAY Transfl 54.7 x 25.3 x 5.5	5mm	Newhaven Display	NHD-C0216AZ-FSW-GBW	763-C0216AZ-FSW-GBW	https://www.mouser.com/Search/Refine.aspx?Keyword=763-C0216AZ-FSW-GBW			
+AJH_module_tester-v02_11	1	IC1	LM4040 4.1V	texas:DBZ_R-PDSO-G3									
+AJH_module_tester-v02_11	2	IC2, IC10	TL074D	linear:SO14									
+AJH_module_tester-v02_11	1	IC3	MCP4822SO08	og-dac:SO08									
+AJH_module_tester-v02_11	1	IC4	LM4040DIM3-5.0V	texas:DBZ_R-PDSO-G3									
+AJH_module_tester-v02_11	1	IC5	74HC595D	74xx-eu:SO16									
+AJH_module_tester-v02_11	1	IC6	74HC165N	74xx-us:SO16									
+AJH_module_tester-v02_11	1	IC7	MCP6002	og-linear:SO08									
+AJH_module_tester-v02_11	1	IC8	LM1117-5.0	og-vreg:SOT223									
+AJH_module_tester-v02_11	1	IC9	ATMEGA644A	atmel:TQFP44							ATMEGA644PV-10AU	1455123	58M3748
+AJH_module_tester-v02_11	10	J1, J2, J3, J4, J5, J6, J8, J9, J10, J11	PJ301_THONKICONN6	og-pj301:WQP_PJ_301M6									
+AJH_module_tester-v02_11	1	J7	M05X2PTH	og-header:AVR_ICSP									
+AJH_module_tester-v02_11	6	LED1, LED2, LED3, LED4, LED5, LED6		led:LED3MM									
+AJH_module_tester-v02_11	1	OK1	6N137SMT	og-optocouplers:DIL8-SMD									
+AJH_module_tester-v02_11	1	Q1	MMBT3904	transistor:SOT23-BEC									
+AJH_module_tester-v02_11	1	Q2	20MHz	crystal:HC49UP									
+AJH_module_tester-v02_11	1	R1	10k	resistor:R0603									
+AJH_module_tester-v02_11	1	R2	470	resistor:R0603									
+AJH_module_tester-v02_11	9	R3, R19, R20, R21, R22, R23, R24, R25, R27	220	rcl:R0603									
+AJH_module_tester-v02_11	4	R4, R14, R44, R45	100k 0.1%	rcl:R0603									
+AJH_module_tester-v02_11	10	R5, R6, R17, R26, R36, R37, R38, R39, R40, R41	10k	rcl:R0603									
+AJH_module_tester-v02_11	4	R7, R8, R54, R55	100k	rcl:RTRIM3296W									
+AJH_module_tester-v02_11	1	R9	20k	rcl:RTRIM3296W									
+AJH_module_tester-v02_11	1	R10	82k	rcl:R0603									
+AJH_module_tester-v02_11	1	R11	62k	rcl:R0603									
+AJH_module_tester-v02_11	2	R12, R32	47k	rcl:R0603									
+AJH_module_tester-v02_11	1	R13	5k	rcl:RTRIM3296W									
+AJH_module_tester-v02_11	2	R15, R16	150k	rcl:R0603									
+AJH_module_tester-v02_11	12	R18, R29, R31, R33, R46, R47, R52, R53, R56, R57, R58, R59	100k	rcl:R0603									
+AJH_module_tester-v02_11	1	R28	33k	rcl:R0603									
+AJH_module_tester-v02_11	1	R30	1M	rcl:R0603									
+AJH_module_tester-v02_11	2	R34, R35	470	rcl:R0603									
+AJH_module_tester-v02_11	1	R42	220R	rcl:R0603									
+AJH_module_tester-v02_11	1	R43	5k	rcl:RTRIM3339P									
+AJH_module_tester-v02_11	4	R48, R49, R50, R51	51	rcl:R0603									
+AJH_module_tester-v02_11	1	R60	1k	rcl:R0603									
+AJH_module_tester-v02_11	1	R61	1.5k	rcl:R0603									
+AJH_module_tester-v02_11	6	S1, S2, S3, S4, S5, S6		SparkFun:TACTILE-PTH									
+AJH_module_tester-v02_11	1	SW1	Encoder	switch-alps:ALPS_EC12E_SW									
+AJH_module_tester-v02_11	1	U1	ISP	SparkFun:2X3									
+AJH_module_tester-v02_11	1	U$1		AJHParts:WQP_PJ_301M8									

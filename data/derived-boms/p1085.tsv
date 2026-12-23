@@ -1,0 +1,19 @@
+board	qty	references	value	footprint	DESC	DOWN	UP	MID
+TiNRS-Switch-holeshift	1	J1	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	1 A			
+TiNRS-Switch-holeshift	1	J2	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	1 B			
+TiNRS-Switch-holeshift	1	J3	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	1 C			
+TiNRS-Switch-holeshift	1	J4	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	1			
+TiNRS-Switch-holeshift	1	J5	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	3 A			
+TiNRS-Switch-holeshift	1	J6	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	3 B			
+TiNRS-Switch-holeshift	1	J7	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	3			
+TiNRS-Switch-holeshift	1	J8	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	2			
+TiNRS-Switch-holeshift	1	J9	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	2 A			
+TiNRS-Switch-holeshift	1	J10	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	2 B			
+TiNRS-Switch-holeshift	1	J11	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	2 C			
+TiNRS-Switch-holeshift	1	J12	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	4			
+TiNRS-Switch-holeshift	1	J13	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	4 A			
+TiNRS-Switch-holeshift	1	J14	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	4 B			
+TiNRS-Switch-holeshift	1	J15	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	3 C			
+TiNRS-Switch-holeshift	1	J16	JACK	EurorackModularParts:3.5MM-JACK-SWITCH-13MM-NOHOLES	4 C			
+TiNRS-Switch-holeshift	1	J17	POWER_SHROUDED_NOTEXT	EurorackModularParts:POWER_16_SHROUDED_NOTEXT				
+TiNRS-Switch-holeshift	2	U$2, U$5	TS-23E01	FenixBase:TS-23E01	Toggle	3	1	2

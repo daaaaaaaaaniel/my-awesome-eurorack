@@ -247,6 +247,10 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
   C25803 0603 resistor on one through-hole footprint). Numbers on lines with no pad source to join (mostly BOMs of
   multi-board rows) are kept in the observations but give no mounting.
 
+- 2026-12-22 **BOMs generated from Eagle and EasyEDA files** (`data/derive_board_bom.py`, GitHub issue #14): 118 rows, 113 Eagle and 5 EasyEDA; p117 p509
+  p630 p922 have two lists because board and schematic disagree. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
+  rows whose designer's own list was linked that day still say `bom` = `-`: the value `linked` waits until the website can show it.
+
 ## Open questions from the rulings
 
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on

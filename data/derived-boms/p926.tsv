@@ -1,0 +1,21 @@
+board	qty	references	value	footprint
+Phoreo	2	C1, C3	100n	rcl:C050-024X044
+Phoreo	1	C2	10u	rcl:E5-6
+Phoreo	2	D1, D2	1N4001	Rebel:DIODE-1N4001
+Phoreo	9	DURCV, DURIN, DUROUT, MULCV, MULIN, MULOUT, REPCV, REPIN, REPOUT	THONKICONN	Rebel:THONKICONN
+Phoreo	6	DURMAN, DURMOD, MULMAN, MULMOD, REPMAN, REPMOD	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140
+Phoreo	1	IC1	MEGA168	atmel:DIL28-3
+Phoreo	1	IC2	TL074P	linear:DIL14
+Phoreo	1	IC3	7805L	linear:TO92
+Phoreo	1	JP1		SparkFun:1X06
+Phoreo	2	LED1, LED2		Rebel:LED3MM
+Phoreo	1	PWR		Rebel:MA05-2
+Phoreo	6	Q1, Q2, Q3, Q4, Q5, Q6		transistor-neu-to92:TO92-EBC
+Phoreo	9	R1, R2, R4, R10, R11, R12, R18, R19, R20	51K	Rebel:0204/7
+Phoreo	4	R3, R9, R15, R23	10K	Rebel:0204/7
+Phoreo	6	R5, R6, R16, R17, R24, R25	120K	Rebel:0204/7
+Phoreo	3	R7, R13, R21	100K	Rebel:0204/7
+Phoreo	3	R8, R14, R22	1M	Rebel:0204/7
+Phoreo	11	R26, R27, R29, R30, R31, R32, R33, R35, R36, R37, R39	1K	Rebel:0204/7
+Phoreo	3	R28, R34, R38	100R	Rebel:0204/7
+Phoreo	1	Y1	16Mhz	SparkFun:RESONATOR-PTH

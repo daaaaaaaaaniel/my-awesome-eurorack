@@ -1,0 +1,42 @@
+board	qty	references	value	footprint	MF	MPN	OC_FARNELL	OC_NEWARK
+Attenuverting_LinExp_VCA_Bottom	4	C1, C9, C10, C20	4u7	resistor:C0603K				
+Attenuverting_LinExp_VCA_Bottom	8	C2, C3, C5, C7, C11, C15, C17, C19	560p	resistor:C0603K				
+Attenuverting_LinExp_VCA_Bottom	8	C4, C6, C8, C12, C13, C14, C16, C18	100p	resistor:C0603K				
+Attenuverting_LinExp_VCA_Bottom	20	C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C32, C33, C34, C35, C40, C41, C42, C43, C46, C47	100n	rcl:C0603K				
+Attenuverting_LinExp_VCA_Bottom	4	C36, C37, C44, C45	100n	rcl@1:C0603K				
+Attenuverting_LinExp_VCA_Bottom	4	CLAMP_REF, LED_REF, OFFSET_LINA, OFFSET_REF		resistor:RTRIM64W				
+Attenuverting_LinExp_VCA_Bottom	3	D1, D2, D7	BAT54A	diode:SOT23				
+Attenuverting_LinExp_VCA_Bottom	4	D3, D4, D5, D6	BAT54S	diode:SOT23				
+Attenuverting_LinExp_VCA_Bottom	6	IC1, IC5, IC7, IC8, IC9, IC10	TL074D	linear:SO14				
+Attenuverting_LinExp_VCA_Bottom	2	IC2, IC6	SSM2164S	ssm2164:SOIC16N				
+Attenuverting_LinExp_VCA_Bottom	1	IC3	TL074D	linear@1:SO14				
+Attenuverting_LinExp_VCA_Bottom	1	IC4	TL072D	linear:SO08				
+Attenuverting_LinExp_VCA_Bottom	2	IC12, IC14	QUAD_OPAMPD	adafruit:SO14				
+Attenuverting_LinExp_VCA_Bottom	1	IC13	LM4041C12DBZ	texas:DBZ_R-PDSO-G3	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT	1771733	43K3376
+Attenuverting_LinExp_VCA_Bottom	1	JP2	M09	SparkFun:1X09				
+Attenuverting_LinExp_VCA_Bottom	2	JP4, JP7		SparkFun:1X07				
+Attenuverting_LinExp_VCA_Bottom	2	JP6, JP11		SparkFun:1X05				
+Attenuverting_LinExp_VCA_Bottom	1	JP8	M05X2PTH	SparkFun:AVR_ICSP				
+Attenuverting_LinExp_VCA_Bottom	1	JP14		SparkFun:1X03				
+Attenuverting_LinExp_VCA_Bottom	1	Q9	BSS84	transistor-small-signal:SOT23			1779264	
+Attenuverting_LinExp_VCA_Bottom	1	Q10	BSS123	transistor-small-signal:SOT23			1843725	
+Attenuverting_LinExp_VCA_Bottom	6	R1, R50, R52, R65, R72, R74	1M	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	41	R2, R3, R4, R9, R12, R13, R17, R20, R21, R22, R25, R28, R29, R30, R31, R48, R53, R62, R63, R66, R67, R68, R71, R73, R75, R76, R77, R78, R79, R80, R104, R109, R112, R113, R114, R117, R118, R119, R120, R121, R122	10k	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	8	R5, R7, R10, R36, R45, R49, R54, R64	30k	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	8	R6, R11, R35, R47, R56, R60, R85, R90	500	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	4	R8, R14, R81, R82	4k7	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	42	R15, R16, R18, R19, R23, R26, R27, R32, R33, R37, R38, R39, R40, R41, R42, R43, R46, R55, R58, R61, R83, R86, R87, R88, R91, R92, R95, R96, R97, R98, R99, R100, R101, R102, R103, R106, R107, R108, R123, R124, R125, R127	100k	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	4	R24, R57, R105, R111	2k7	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	4	R34, R59, R84, R89	140k	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	4	R44, R51, R69, R70	560	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	1	R93	510	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	2	R94, R110	6k	Rebel:0603				
+Attenuverting_LinExp_VCA_Bottom	2	R115, R126	1k	Rebel:0603	MULTICOMP	MC0063W06031160K	9330682	
+Attenuverting_LinExp_VCA_Top	8	CV_EXP_A, CV_EXP_B, CV_LIN_A, CV_LIN_B, IN_A, IN_B, OUT_A, OUT_B	THONKICONN	Rebel:THONKICONN				
+Attenuverting_LinExp_VCA_Top	2	J2, JP5		SparkFun:1X07				
+Attenuverting_LinExp_VCA_Top	2	JP1, JP12		SparkFun:1X05				
+Attenuverting_LinExp_VCA_Top	1	JP3	M09	SparkFun:1X09				
+Attenuverting_LinExp_VCA_Top	1	JP13		SparkFun:1X03				
+Attenuverting_LinExp_VCA_Top	2	LD1, LD2		led:DUOLED-C-5MM				
+Attenuverting_LinExp_VCA_Top	6	POT_EXPA, POT_EXPB, POT_LINA, POT_LINB, POT_LINBIASA, POT_LINBIASB	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140				
+Attenuverting_LinExp_VCA_Top	2	S1, S2		Rebel:SWITCH-SPDT-SALECOM-T8014				

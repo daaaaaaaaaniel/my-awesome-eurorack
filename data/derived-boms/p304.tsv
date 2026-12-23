@@ -1,0 +1,23 @@
+board	qty	references	value	footprint
+shiitakevmctl	7	2XSAWOUT, 4XSAWOUT, 8XSAWOUT, CLOCKIN, INPUT, INTERPCVIN, OUTPUT	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+shiitakevmctl	2	ATTEN, INTERPOLATION	10k	bourns:308
+shiitakevmctl	4	C1, C2, C3, C4	100n	resistor:C1206
+shiitakevmctl	1	C5	1u	resistor:C1206
+shiitakevmctl	1	C10	220p	resistor:C1206
+shiitakevmctl	1	IC3	TL072D	linear:SO08
+shiitakevmctl	2	IC4, IC5	4051D	40xx:SO16
+shiitakevmctl	2	JPWR, JSW		Board-to-Board (rev17e):61300511121
+shiitakevmctl	1	JSIGNAL		Board-to-Board (rev17e):61301211121
+shiitakevmctl	1	LED1		led:CHIPLED_0805
+shiitakevmctl	8	LEDS0, LEDS1, LEDS2, LEDS3, LEDS4, LEDS5, LEDS6, LEDS7		led:LED3MM
+shiitakevmctl	1	OFFSET		bourns:308
+shiitakevmctl	2	OUTGAIN, OUTOFFSET	100K	bourns:3386C
+shiitakevmctl	4	R2, R4, R7, R13	100k	resistor:R1206
+shiitakevmctl	3	R3, R6, R14	220	resistor:R1206
+shiitakevmctl	1	R12	3.3k	resistor:R1206
+shiitakevmctl	1	R15	33k	resistor:R1206
+shiitakevmctl	1	R24	150k	resistor:R1206
+shiitakevmctl	8	S0, S1, S2, S3, S4, S5, S6, S7	100k	bourns:308
+shiitakevmctl	1	SW1	PUSHSWITCH	stuaiff:PUSHSWITCH
+shiitakevmctl	1	SW2	ON-OFF-ON	switch:320-916
+shiitakevmctl	2	T1, T4		transistor:SOT23-BEC

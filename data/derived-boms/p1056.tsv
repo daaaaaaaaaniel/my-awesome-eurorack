@@ -1,0 +1,23 @@
+board	qty	references	value	footprint	PROD_ID
+Bleep_Drum_Eurorack	1	AVR_ISP	AVRISP	SparkFun:2X3	
+Bleep_Drum_Eurorack	4	C1, C2, C3, C7	100n	rcl:C025-025X050	
+Bleep_Drum_Eurorack	3	C4, C5, C6	10u	rcl:E2,5-5	
+Bleep_Drum_Eurorack	7	CV_L, CV_R, IN_B, IN_G, IN_R, IN_Y, OUT_AUDIO	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	
+Bleep_Drum_Eurorack	1	D3	1N4004	diode:D-2.5	
+Bleep_Drum_Eurorack	1	IC1	MCP6002	linear:DIL08	
+Bleep_Drum_Eurorack	1	IC2	78L05Z	linear:TO92	
+Bleep_Drum_Eurorack	1	IC3	ATMEGA328	SparkFun-DigitalIC:DIL28-3	
+Bleep_Drum_Eurorack	1	IC4	MCP4921	adafruit_mcp:DIL08	
+Bleep_Drum_Eurorack	1	LED2	pwr led	led:LED3MM	
+Bleep_Drum_Eurorack	4	LED_B, LED_G, LED_R, LED_Y		led:LED3MM	
+Bleep_Drum_Eurorack	1	LED_RGB	RGBLED_CA-5MM	adafruit:LED5MMRGB	
+Bleep_Drum_Eurorack	2	POT_L, POT_R	10k	pot-alps:ALPS_POT_VERTICAL	
+Bleep_Drum_Eurorack	1	POWER	EURORACK PSU	pinhead:2X05	
+Bleep_Drum_Eurorack	4	Q1, Q2, Q3, Q4	2N3904	transistor-npn:TO92	
+Bleep_Drum_Eurorack	1	QF1	Resonator 16MHz	crystal:UM1	
+Bleep_Drum_Eurorack	9	R1, R2, R3, R8, R9, R10, R13, R18, R19	10k	rcl:0204V	
+Bleep_Drum_Eurorack	9	R4, R5, R6, R7, R12, R14, R15, R16, R17	100k	rcl:0204V	
+Bleep_Drum_Eurorack	1	R11	1k	rcl:0204V	
+Bleep_Drum_Eurorack	1	S5	TL36PO	switch:TL3XPO	
+Bleep_Drum_Eurorack	4	SW_B, SW_G, SW_R, SW_Y	D6R	og-switch-CK_D6R:D6R	
+Bleep_Drum_Eurorack	4	SW_PL, SW_RE, SW_SH, SW_TA	SWITCH-MOMENTARY-2PTH	SparkFun-Electromechanical:TACTILE-PTH	SWCH-08441

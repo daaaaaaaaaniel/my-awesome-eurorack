@@ -715,6 +715,11 @@ board were all run on 2026-09-28 (85 + elektrophon 15 = 100; 88 match their boar
 First use: spielhuus/elektrophon (15 rows), whose own index.rmd builds each module's BOM from main/mount
 schematics + lib/partlist.yaml; checked against its 3 shipped BOM.md files (resonanz: all 133 parts identical).
 
+**BOMs generated from Eagle and EasyEDA files** (d, 2026-12-22) - the same for rows without a BOM whose `comp_basis` names such files: `python3
+data/derive_board_bom.py --ids=p1,p2` writes the list and its `data/bom-links.tsv` lines (how: top of the script). The parts count it prints must agree
+with the detector's; find out why before using a list that doesn't. Run it again when the row's pinned commit or counted files change. A designer's
+own list is linked beside the generated one, never instead of it (d, 2026-12-22): open it first and say in its line what it leaves out.
+
 **The parts table** (user, 2026-10-24; design in STATE.md "Parts table"). `data/part_observations.py` records what every
 source in a row's scope states about its parts - KiCad board and root schematic, Eagle .brd, EasyEDA PCB / schematic JSON,
 iBOM, BOM files - in `data/part-observations.tsv`: one line per group of identical parts per source file (grouped only when
