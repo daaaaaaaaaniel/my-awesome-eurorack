@@ -1214,7 +1214,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Not read by the parts table*: the BOMs of p1079 p1080 (no header row) and p776 (its reference column is called 'Name').
 - 2026-12-23 **Chronos is two entries** (d: 'just indicate on the table that the entry refers to mkI, not mkII. Potentially mkII could be a second entry', then 'download it
   and file it properly'): p201 mkI, p1266 mkII. The maker's repo RebelTechnology/RebelTechnology, folder Chronos, holds both boards: TapTempoMini (Rev04) is the mkI, Chronos
-  (Rev07) the mkII. TapTempo-BOM.pdf on the branch mkII is the mkI's. *Not done*: five SVG drawings in that folder weren't downloaded, so p1266 has no panel yet.
+  (Rev07) the mkII. TapTempo-BOM.pdf on the branch mkII is the mkI's. Panel of p1266, 6HP, by hand: `panel_photos.py`
+  measures an SVG's page, not the outline drawn on it. module.svg there looks like the mkI's panel but lacks one of its two switches, so p201 has no panel.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 

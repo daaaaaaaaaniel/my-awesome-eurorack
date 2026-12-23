@@ -1162,4 +1162,4 @@ Lenimal,Euro Mate,"breadboard dev tool (power, pots, buffered jacks)",CC BY-NC-S
 Lenimal,STM32F411 Proto Board,dev board (STM32F411),CC BY-NC-SA 4.0,x,kicad + gerbers,SMD,https://github.com/lennartquerter/euro-rack-synth/tree/main/helpers/proto-boards/stm32F411,,,,,
 Lenimal,STM32G474 Proto Board,dev board (STM32G474),CC BY-NC-SA 4.0,x,kicad + gerbers,SMD,https://github.com/lennartquerter/euro-rack-synth/tree/main/helpers/proto-boards/stm32G474,,,,,
 Rene Schmitz,YASH,S&H,,https://www.schmitzbits.de/yash.png,,,https://www.schmitzbits.de/sah.html,See alt. versions from Divergent Waves or Eddy Bergman,,,,
-Rebel Technology,Chronos (mkII),tap tempo / clock,GPL v2,x,eagle,SMD,https://github.com/RebelTechnology/RebelTechnology/tree/main/Chronos,See alt. version: Chronos (mkI); schematic PDF and firmware (branch mkII): https://github.com/RebelTechnology/Chronos,,,,
+Rebel Technology,Chronos (mkII),tap tempo / clock,GPL v2,x,eagle,SMD,https://github.com/RebelTechnology/RebelTechnology/tree/main/Chronos,See alt. version: Chronos (mkI); schematic PDF and firmware (branch mkII): https://github.com/RebelTechnology/Chronos,,6HP · svg,,

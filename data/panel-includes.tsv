@@ -15,3 +15,6 @@ wntrblm/Helium	hardware/faceplate/faceplate.kicad_pcb	d 2026-09-28 09:41: Helium
 wntrblm/Helium	hardware/faceplate/gerbers.zip	d 2026-09-28 09:41: Helium faceplate gerbers	p406
 wntrblm/Helium	hardware/faceplate/design/design.svg	d 2026-09-28 09:41: Helium faceplate artwork (hardware/faceplate/design)	p406
 finnglink/euro-solar	230619_FG_Euro-Solar.stl	d 2026-10-22: approved Panel 16HP · 3D; README links this .stl as the 3D printed [panel] (16HP, Intellijel 1U format)	p1127
+RebelTechnology/RebelTechnology	Chronos/drawings/ChronosMk2.svg	2026-12-23: mkII panel artwork and holes; 30.00 x 128.50 mm = 6HP on an A4 page, so panel_photos.py reads 'HP ?'	p1266
+RebelTechnology/RebelTechnology	Chronos/drawings/Chronos.svg	2026-12-23: the same holes, other artwork; 30.00 x 128.50 mm = 6HP on an A4 page, so panel_photos.py reads 'HP ?'	p1266
+RebelTechnology/RebelTechnology	Chronos/drawings/TapTempo.svg	2026-12-23: the same holes, no artwork; 30.00 x 128.50 mm = 6HP on an A4 page, so panel_photos.py reads 'HP ?'	p1266
