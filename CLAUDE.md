@@ -589,6 +589,9 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
+- **One session is the coordinator; d says which one** (d, 2026-12-23). It keeps track of the work and starts the sessions for new jobs. Their instructions
+  contain what d asked for; the coordinator's own ideas go to d as questions. The other sessions stay with their own job and pass other subjects on to the
+  coordinator instead of looking into them.
 - **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
   checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, merges it in a throwaway copy, runs a
   short check there and asks d for the merge, the push and the issue to close. After d's yes: merge, make sure the result is identical to the tested copy (only
