@@ -362,23 +362,8 @@ p1130	https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/claude/work-han
 p1148	https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/claude/work-handoff-chat-i8tz65/data/derived-boms/p1148.tsv	generated from Eagle board	data/derive_board_bom.py from pcb/beads_v51.brd at 1919b28 (Eagle board; the repo ships no BOM file); 227 parts in 58 lines; same references, values and packages as pcb/beads_v51.sch; 4 of 227 parts have no value in the file (0 of the 191 circuit parts) (d 2026-12-22: 'this should be fixed')
 p1154	https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/claude/work-handoff-chat-i8tz65/data/derived-boms/p1154.tsv	generated from Eagle board	data/derive_board_bom.py from Hardware/EuroDrum.brd at cdd02ae (Eagle board; the repo ships no BOM file); 65 parts in 34 lines; same references, values and packages as Hardware/EuroDrum.sch; 3 of 65 parts have no value in the file (0 of the 44 circuit parts) (d 2026-12-22: 'this should be fixed')
 p1155	https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/claude/work-handoff-chat-i8tz65/data/derived-boms/p1155.tsv	generated from Eagle board	data/derive_board_bom.py from hardware/FM-1.2.1.brd at 30515e4 (Eagle board; the designer's own BOM is linked too); 120 parts in 38 lines, and 4 wire pads in 1 lines; same references, values and packages as hardware/FM-1.2.1.sch; 1 of 120 parts have no value in the file (0 of the 76 circuit parts) (d 2026-12-22: 'this should be fixed')
-p770	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/19841852897	Tayda cart	from README (readme_links.py): modules/Boost/README.md:25
-p432	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/82040858402	Tayda cart	from README (readme_links.py): modules/Clock/README.md:28
-p433	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/36140668403	Tayda cart	from README (readme_links.py): modules/Envelope/README.md:26
-p435	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/39240677892	Tayda cart	from README (readme_links.py): modules/Mixer/README.md:25
-p436	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/87940674120	Tayda cart	from README (readme_links.py): modules/OffsetAtten/README.md:26
-p438	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/02840666568	Tayda cart	from README (readme_links.py): modules/RNG/README.md:30
-p232	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e1ea3fb0a7	Mouser cart	from README (readme_links.py): readme.md:25
-p244	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b96a90f5ef	Mouser cart	from README (readme_links.py): README.md:16
-p248	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=9c1a090daf	Mouser cart	from README (readme_links.py): hardware/readme.md:14
-p510	https://octopart.com/bom-tool/Wq51xQ3R	Octopart BOM	from README (readme_links.py): README.md:16
-p511	https://octopart.com/bom-tool/Wq51xQ3R	Octopart BOM	from README (readme_links.py): README.md:16
-p280	https://octopart.com/bom-tool/0BVEzM8i	Octopart BOM	from README (readme_links.py): README.md:28
-p284	https://octopart.com/bom-tool/cjqXTx5c	Octopart BOM	from README (readme_links.py): README.md:16
-p885	http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=2263e5f92d	Mouser cart	from README (readme_links.py): README.md:19
-p27	https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e554cc1725	Mouser cart	from README (readme_links.py): README.md:104
-p27	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=76e89a9e69	Mouser cart	from README (readme_links.py): README.md:105
-p313	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=5e38aa6b9c	Mouser cart	from README (readme_links.py): README.md:11
+p510	https://octopart.com/bom-tool/Wq51xQ3R	Octopart BOM	README.md:16 'BILL OF MATERIALS (octopart list)' (opened by d 2026-12-23): titled 'Super Sixteen 1.0 (through-hole)', 55 lines. It is for this version, not for the SMT one (p511)
+p284	https://octopart.com/bom-tool/cjqXTx5c	Octopart BOM	README.md:16 'octopart' (opened by d 2026-12-23): 42 lines with order numbers. All circuit parts and quantities agree with the board; the 10k pot and the screen are not in it
 p13	https://github.com/monome/ansible-hardware/blob/main/ansible.ods	ods	BOM of ansible.brd with order numbers; IC1 is a TL074 here and an AD8644 on the board (opened 2026-12-23)
 p13	https://github.com/monome/ansible-hardware/blob/main/runes.ods	ods	BOM of the second board, runes.brd, with order numbers; C19 and C20 are 22p here and 18p on the board (opened 2026-12-23)
 p207	https://github.com/Synthrotek/ADSR/blob/master/Hardware/BOMs/ADSR%20Main%20Board%20v1.1.csv	csv	BOM of the main board, with Mouser numbers (opened 2026-12-23)
@@ -432,3 +417,17 @@ p1122	https://github.com/wgd-modular/utf-8-samplified/wiki/Bill-of-Materials	md	
 p405	https://vonkonow.com/leet-modular/	web page	'BOM (for one unit)' on the maker's page about the module; copy in data/web-sources.tsv. No references; for the PCB and the 3D-printed version alike. It has two 0.1uF capacitors, the schematic one (opened 2026-12-23)
 p1155	http://thewessens.net/CLFM/CLFMbuild.html	web page	'Bill of materials' in the maker's build guide; copy in data/web-sources.tsv. All 68 SMD references and values of the board; the other parts without references, as Digi-Key and Thonk lists (opened 2026-12-23)
 p375	https://www.d-o-t-s.net/ibom.html	ibom	on the maker's site, linked from the build page http://www.d-o-t-s.net/build; copy in data/web-sources.tsv. Made 2024-09-15: all 68 parts of the board, with the schematic's values (opened 2026-12-23)
+p770	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/19841852897	Tayda cart	from README (readme_links.py): modules/Boost/README.md:25
+p432	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/82040858402	Tayda cart	from README (readme_links.py): modules/Clock/README.md:28
+p433	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/36140668403	Tayda cart	from README (readme_links.py): modules/Envelope/README.md:26
+p435	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/39240677892	Tayda cart	from README (readme_links.py): modules/Mixer/README.md:25
+p436	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/87940674120	Tayda cart	from README (readme_links.py): modules/OffsetAtten/README.md:26
+p438	https://www.taydaelectronics.com/savecartpro/index/savenewquote/qid/02840666568	Tayda cart	from README (readme_links.py): modules/RNG/README.md:30
+p232	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e1ea3fb0a7	Mouser cart	from README (readme_links.py): readme.md:25
+p244	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b96a90f5ef	Mouser cart	from README (readme_links.py): README.md:16
+p248	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=9c1a090daf	Mouser cart	from README (readme_links.py): hardware/readme.md:14
+p280	https://octopart.com/bom-tool/0BVEzM8i	Octopart BOM	from README (readme_links.py): README.md:28
+p885	http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=2263e5f92d	Mouser cart	from README (readme_links.py): README.md:19
+p27	https://eu.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=e554cc1725	Mouser cart	from README (readme_links.py): README.md:104
+p27	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=76e89a9e69	Mouser cart	from README (readme_links.py): README.md:105
+p313	https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=5e38aa6b9c	Mouser cart	from README (readme_links.py): README.md:11

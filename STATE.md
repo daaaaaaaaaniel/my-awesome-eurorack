@@ -1202,7 +1202,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *16 inside a build guide, README or drawing*: p199 p200 p282 p331-p335 p406 p460 p471 p923 p926 p929 p950 p1127.
   - *5 outside the pinned files*: p375 (release), p1122 (wiki), p1095 (branch gh-pages), p405 p1155 (makers' pages). `bom` stays `-` on these 21: the value
     `linked` waits until the website can show it.
-  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510 p511. Only p280's list was seen; Octopart asks for a security check.
+  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510. d opened those of p284 and p510 on 2026-12-23; p280's was seen, not compared. p511 (SMT)
+    doesn't get p510's list, which is for the through-hole version (`readme-links-drop.tsv`).
   - Build guides outside the module's folder: p119 p120 p366 p512-p517.
   - p375 also has the maker's interactive BOM, linked from the build page of its website: all 68 parts. iBOMs are handled like any other BOM; opening one needs
     no yes of its own (d 2026-12-23).
