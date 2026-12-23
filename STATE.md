@@ -265,6 +265,11 @@ clones), RebelTechnology VactrolMixer SMD board, and the five handwritten rows s
 
 **Policy questions** are listed here, one dated entry each: the question, where the evidence is, and which
 needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the ruling where it applies.
+- 2026-12-23 **Should panel files be saved on this Mac at all?** Not decided (d: 'i might want them purged. but i haven't decided yet'). It covers the private backup (temporary
+  rule in issue #17) and the local file store. Until d decides: add no panel files to the backup and delete none. Measure from files already on disk; download a panel only
+  when its size can't be found otherwise (d the same day: 'if the download is necessary, then download them'). `panel_photos.py` downloads what it doesn't find: use
+  `--no-download` for comparisons and tests. On 2026-12-23 a comparison run without it fetched about 75 drawings nobody had asked for (about 38 MB, panels and others) into
+  the file store.
 - 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
   retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
   original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
@@ -913,7 +918,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   in Testbild-synth HAGIWO x2, microresearch/ERD, L71 small_projects / Logic / 2xVCA) and the targeted run passed
   no per-row hint, so each row pooled its siblings' panel files (e.g. L71 Logic's three panels -> "HP ?" on all).
   NOT applied. Shared-folder rows therefore have not had the SVG-outline rule applied; doing so needs the per-row
-  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either).
+  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either). DONE 2026-12-23, see there.
 
 - 2026-09-28 01:24 (d): maker `tkilla64` is **MeeBilt** (Tindie store tindie.com/stores/tkilla64); 22 rows p721-p742,
   lineage credits keep their original (`Roland + MeeBilt`, ...); creator_basis cites d.
@@ -1224,6 +1229,21 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Run twice when counted files change*: the first `rerun_rows.py --apply` looks only at the files the row had recorded, so remarks on skipped faceplates and
     autosave copies drop out; a second one puts them back. Done for these rows; a third run reports nothing.
   - *Pins no longer needed for the count*: p1151 p1152 p1193. They stay: they name the board that gets built.
+- 2026-12-23 **Chronos is two entries** (d: 'just indicate on the table that the entry refers to mkI, not mkII. Potentially mkII could be a second entry', then 'download it
+  and file it properly'): p201 mkI, p1266 mkII. The maker's repo RebelTechnology/RebelTechnology, folder Chronos, holds both boards: TapTempoMini (Rev04) is the mkI, Chronos
+  (Rev07) the mkII. TapTempo-BOM.pdf on the branch mkII is the mkI's. module.svg there looks like the mkI's panel but
+  lacks one of its two switches, so p201 has no panel.
+- 2026-12-23 **`panel_photos.py` measures the outline drawn in an SVG**, not only the page it is on (3U only; two widths in one file give no size), and measures backup
+  copies last. Compared on all 105 modules with an SVG panel: no known size changed. 14 modules went from `HP ?` to a size: p225 p227 p363 p522 p523 p851 p912 p925 p1109
+  p1162 p1176 p1179 by the script, p1178 by hand (its drawing also holds another module's panel). Test: `python3 data/panel_svg_test.py`.
+  *Not done*: an SVG whose name doesn't say panel is still only found when its page has panel size.
+- 2026-12-23 **Folders with several modules: `panel_photos.py` gives each file to the module it is named after** (d: 'Yes, fix it'), by the board files in `comp_basis` and
+  the module name; the longest match wins, a tie goes to both. `commit_chunk.py` passes the same for new modules. Sizes read by hand are in `data/panel-sizes.tsv` and
+  survive a new run (p1178). Re-run on every module with a panel: the 552 with their own folder unchanged. New: p85 2HP, p794 10HP, p795 8HP, p1058 6HP, p1059 4HP,
+  p1068 6HP; p1052 now by the script. Tests: `data/panel_shared_test.py`, `data/panel_svg_test.py`.
+  Then also, from files on disk except one 35 KB drawing (p946): p213 p214 p215 p216 6HP, p899 8HP, p946 10HP, and p279 12HP, p380 16HP, p381 (only its type), because
+  lines of no length are now ignored and `.brd` files from before 2012 are read as KiCad. *Not done*: Photos in
+  these folders weren't touched: a new run finds some for p180 p213-p216 p321 p322 p900, and takes the THT version's photos off p60 and p84.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
@@ -1233,7 +1253,7 @@ GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4
 - Verdict overruled by hand: p1202, p1215, p1262, p243, p359, p1085, p1065-p1067, p1068, p695.
 - File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153, p782, p540.
 - Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
-  p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
+  p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind), p201 (its BOM is a PDF).
 - The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109. (p918's went at v29, 2026-12-23.)
 
 Other hand tables: `photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
