@@ -1208,7 +1208,9 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     no yes of its own (d 2026-12-23).
   - The link lines of 32 generated lists said 'the repo ships no BOM file' while one was linked: corrected (d: 'why not fix this now?'). `generate.py` prints a
     note when that happens again.
-  - *Not done*: the parts table gets the 19 new lines of `html-boms.tsv` at its next run.
+  - The parts table was rebuilt for all modules: 13 modules gained the lines of their new BOMs, p95 its missing board. p1066 and p1067 lost 274 lines each: they share
+    a folder with p1065 and their files can't be told apart (same rule as the clean-up of 2026-12-22); `part-mounts.tsv` didn't change.
+  - *Not read by the parts table*: the BOMs of p1079 p1080 (no header row) and p776 (its reference column is called 'Name').
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
