@@ -8,3 +8,4 @@ DCModuleSplitSupply	2	PREF1, PREF2	LM4040 10V	ElectricNoodleBox:TO-92
 DCModuleSplitSupply	2	R1, R2	4K7	rcl:0207/10
 DCModuleSplitSupply	2	R3, R4	1K	rcl:0207/10
 DCModuleSplitSupply	3	VIN, VREF1, VREF2	2XMOLEX	ElectricNoodleBox:MOLEX-1X2
+DCModuleSplitSupply	3	LEDV+, LEDV-, LINK	2XWIREPAD	ElectricNoodleBox:1X02

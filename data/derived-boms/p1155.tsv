@@ -37,3 +37,4 @@ FM-1.2.1	1	T1	BC550	transistor:TO92
 FM-1.2.1	1	T4.1	TEENSY4.1	teensy4.1.dist:TEENSY4.1									
 FM-1.2.1	1	U$2	PCM5102A BREAKOUT	PCM5102A:I2S_PCM_5100_SOUNDCARD									
 FM-1.2.1	1	USBHOST	USB1130-15-A_REVA	USB1130-15-A_REVA:GCT_USB1130-15-A_REVA	In Stock	USB 2.0 Connector Full size Horizontal Plug, type A, 4 Pins, Through hole, Top mount, 6.99mm profile, High mating cycle, charging receptacle	Global Connector Technology	USB1130-15-A	https://pricing.snapeda.com/search/part/USB1130-15-A/?ref=eda				
+FM-1.2.1	4	PAD1, PAD2, PAD3, PAD4	1,6/0,9	wirepad:1,6/0,9									

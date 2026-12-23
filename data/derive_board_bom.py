@@ -7,13 +7,17 @@ the same for KiCad and writes the lists of both, so they have one format.
   and prints per row: parts and lines, the check against the detector's count, the check against the schematic.
 
 Files: exactly those the row's comp_basis names as counted. Every board is listed apart.
-Not parts: footprints with no pad or one pad (wire and test pads, logos, holes), wire pads by value, fiducials, solder jumpers,
-frames, board outlines. The test is narrower than part_class.py's 'notpart', which also drops some real parts (issue #4); each
+Wire pads: a jack, pot, switch or LED that is wired in has only pads on the board. They are listed after the board's parts, as the
+file names them, and counted apart: the file doesn't say which part belongs there, and some only lead to another board, whose
+parts are in the list already (p855, p857) (d 2026-12-22: 'connected by wires instead of PCB mounting').
+Not parts: other footprints with no pad or one pad (test pads, logos, holes), fiducials, solder jumpers, frames, board
+outlines. The test is narrower than part_class.py's 'notpart', which also drops some real parts (issue #4); each
 part the list has and the detector doesn't count is printed. Panel parts stay in: a builder orders them too.
 Values are the file's own. A value it does not give stays blank, and the row's link line says how many are missing.
 Check: an Eagle board against its .sch, an EasyEDA board against the schematic JSON in the row's folder: references, values,
-packages. Where they differ, a second list <id>-schematic.tsv is made and both link lines start with the same WARNING."""
-import collections, io, itertools, os, re, sys, zipfile
+packages; not the name of a connector, which is often its function in the schematic (d 2026-12-22: 'a nonissue for our BOM').
+Where they differ, a second list <id>-schematic.tsv is made and both link lines start with the same WARNING."""
+import collections, io, itertools, os, pathlib, re, sys, zipfile
 import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import derive_bom as DB, part_class as PC, part_observations as PO, scope as SC
@@ -26,13 +30,22 @@ RULING = "(d 2026-12-22: 'this should be fixed')"
 # the footprint EasyEDA calls NONE (p116 p117 p118)
 NOTPART = re.compile(PO.NOTPART.pattern + r"|[:_]SJ[-_]?\d|PAD-JUMPER|:PCB-\d+M3|^NONE$", re.I)
 WIREPAD = re.compile(r"wire_?pad", re.I)
+TESTPOINT = re.compile(r"^TP\d|_TP$")
+CONNECTOR = re.compile(r"jack|socket|connector", re.I)
+# conflicts between board and schematic that were looked into: what a builder should know, shown in the warning
+SETTLED = {"p509": "the board is the current version (uploaded 2018-05-04, and that day's firmware uses the board's pins); the schematic "
+                   "is older (2018-04-07)"}
 NOFIELD = re.compile(r"^(spice.*|popularity|tp_signal_name)$", re.I)   # say nothing about the part to buy (p350 p855 p932)
 
 def base(path): return re.split(r"[/!]", path)[-1]
 def folder(path): return path.rpartition("/")[0]
 
 # ---------- parts ----------
-def is_wirepad(p): return bool(WIREPAD.search(p["value"] or p.get("device", "")))
+def is_wirepad(p):
+    """one drilled pad (p303), Eagle's own library 'wirepad' (p315), or so named by its value, else its device (p857)"""
+    if TESTPOINT.search(p["ref"]) or NOTPART.search(p["footprint"]): return False
+    return ((p["mount"], p["pads"]) == ("tht", "1") or p["footprint"].startswith("wirepad:")
+            or bool(WIREPAD.search(p["value"] or p.get("device", ""))))
 
 def is_part(p, has_pads=True):
     """has_pads=False: an EasyEDA schematic holds no pads, so they cannot decide there"""
@@ -44,7 +57,8 @@ def has_value(p): return bool((p["value"] or "").strip())
 def for_list(p):
     """a part as derive_bom.write_list takes it"""
     fields = {k: v.strip() for k, v in p["fields"].items() if not NOFIELD.match(k) and v.strip().lower() not in PO.BLANK}
-    return p["ref"], (p["value"] or "").strip(), p["footprint"], fields
+    value = p["value"] or (p.get("device", "") if is_wirepad(p) else "")
+    return p["ref"], value.strip(), p["footprint"], fields
 
 # ---------- files ----------
 def read_file(repo, sha, path):
@@ -95,9 +109,11 @@ def read_eagle_schematic(raw):
 # ---------- a module's design ----------
 class Design:
     """kind: 'Eagle board', ...; lists: [(file, parts)] of the counted files; schematics: the same of the schematics they were
-    compared with; unchecked: boards with no schematic; differences: what differs, per board; notes: remarks for the link line"""
+    compared with; wirepads: {file: pads}; unchecked: boards with no schematic; differences: what differs, per board; notes: remarks
+    for the link line"""
     def __init__(self, kind, lists):
-        self.kind, self.lists, self.schematics, self.unchecked, self.differences, self.notes = kind, lists, [], [], [], []
+        self.kind, self.lists, self.schematics, self.wirepads = kind, lists, [], {}
+        self.unchecked, self.differences, self.notes = [], [], []
 
 def compare(board, schematic):
     """what differs between two lists of parts, in words; '' when nothing does"""
@@ -106,10 +122,10 @@ def compare(board, schematic):
     s = {r + "1" if r.isalpha() and r not in b and r + "1" in b else r: p for r, p in s.items()}
     both = [r for r in b if r in s]
     package = lambda p: p["footprint"].split(":", 1)[-1]
+    def same_value(x, y): return x is None or x.strip() == y.strip() or bool(CONNECTOR.search(x) or CONNECTOR.search(y))
     found = {"on the board but not in the schematic": [r for r in b if r not in s],
              "in the schematic but not on the board": [r for r in s if r not in b],
-             "different value": [r for r in both if s[r]["value"] is not None
-                                 and s[r]["value"].strip() != b[r]["value"].strip()],
+             "different value": [r for r in both if not same_value(s[r]["value"], b[r]["value"])],
              "different package": [r for r in both if package(s[r]) != package(b[r])]}
     return "; ".join(f"{what}: {', '.join(sorted(refs, key=DB.natkey))}" for what, refs in found.items() if refs)
 
@@ -127,6 +143,7 @@ def eagle_design(files, scope, read):
         if not sch: design.unchecked.append(board); continue
         placed = read_eagle_schematic(read(sch))
         design.schematics.append((sch, [p for p in placed if is_part(p)]))
+        design.wirepads[sch] = [p for p in placed if is_wirepad(p)]
         # a board doesn't name its devices: where it gives no value either, only the schematic says what is a wire pad (p857)
         device_of = {p["ref"]: p["device"] for p in placed}
         for p in parts: p["device"] = device_of.get(p["ref"], "")
@@ -147,8 +164,11 @@ def easyeda_design(files, scope, read):
         kind, parts = read_json(f)
         if kind == "sch": design.schematics.append((f, [p for p in parts if is_part(p, has_pads=False)]))
     if not design.schematics: design.unchecked = files; return design
-    diff = compare([p for _, parts in design.lists for p in parts if is_part(p)],
-                   [p for _, parts in design.schematics for p in parts])
+    placed = [p for _, parts in design.schematics for p in parts]
+    diff = compare([p for _, parts in design.lists for p in parts if is_part(p)], placed)
+    if not diff:   # then one list is enough, with the part numbers that only the schematic may have (p117)
+        fields_of = {p["ref"]: p["fields"] for p in placed}
+        for p in (p for _, parts in design.lists for p in parts): p["fields"] = {**fields_of.get(p["ref"], {}), **p["fields"]}
     if diff: design.differences.append(diff)
     return design
 
@@ -191,7 +211,7 @@ def detector_check(design, r):
             if in_count and not in_list: fewer.append(p["ref"] or p["footprint"])
     return (f"detector {recorded}: " + ("agrees" if counted == recorded else f"DIFFERS, its test counts {counted} now")
             + (f", plus {len(more)} it leaves out: {', '.join(more)}" if more else "")
-            + (f", minus {len(fewer)} that are no parts: {', '.join(fewer)}" if fewer else ""))
+            + (f", minus {len(fewer)} listed as wire pads or no parts: {', '.join(fewer)}" if fewer else ""))
 
 # ---------- the lines in bom-links.tsv ----------
 def names(lists, r):
@@ -229,21 +249,28 @@ def second_text(design, r, sha, size):
     return (f"data/derive_board_bom.py from {names(design.schematics, r)} at {sha[:7]}; {size}"
             + (f"; {missing} of {len(parts)} parts have no value in the file" if missing else ""))
 
-def write_list(name, lists):
-    total, lines = DB.write_list(name, [(base(f).rsplit(".", 1)[0], map(for_list, parts)) for f, parts in lists], by_fields=True)
-    return f"{total} parts in {lines} lines"
+def write_list(name, lists, wirepads):
+    """each board's parts, then its wire pads; returns the size in words"""
+    parts = [(base(f).rsplit(".", 1)[0], [for_list(p) for p in ps]) for f, ps in lists]
+    pads = [[for_list(p) for p in wirepads.get(f, [])] for f, _ in lists]
+    DB.write_list(name, [x for (board, ps), wired in zip(parts, pads) for x in ((board, ps), (board, wired))], by_fields=True)
+    def lines(groups): return sum(len(DB.group_parts(g, by_fields=True)) for g in groups)
+    size = f"{sum(len(ps) for _, ps in parts)} parts in {lines(ps for _, ps in parts)} lines"
+    return size + (f", and {sum(map(len, pads))} wire pads in {lines(pads)} lines" if any(pads) else "")
 
 def write_row(r, sha, design, has_designers_list):
     """writes the row's list, or two where board and schematic disagree; returns the first one's size and the link lines"""
-    size = write_list(r["id"], design.lists)
+    size = write_list(r["id"], design.lists, design.wirepads)
     made = [(r["id"], design.kind, first_text(design, r, sha, size, has_designers_list))]
     warning = ""
     if design.differences:
         warning = (f"WARNING: schematic and board disagree - {'; '.join(design.differences)}. "
                    "Two BOMs are linked, one generated from each. ")
         name = r["id"] + "-schematic"
-        text = second_text(design, r, sha, write_list(name, design.schematics))
+        text = second_text(design, r, sha, write_list(name, design.schematics, design.wirepads))
         made.append((name, design.kind.replace("board", "schematic"), text))
+    else:   # an earlier run may have made a second list
+        pathlib.Path(DB.OUT, r["id"] + "-schematic.tsv").unlink(missing_ok=True)
     return size, ["\t".join([r["id"], f"{URL}{name}.tsv", f"generated from {kind}", PO.clean(f"{warning}{text} {RULING}")])
                   for name, kind, text in made]
 
@@ -253,6 +280,8 @@ def make(r, sha, has_designers_list):
     files = counted_files(r, scope)
     design = (eagle_design if files[0].lower().endswith(".brd") else easyeda_design)(files, scope, lambda f: read_file(r["repo"], sha, f))
     detector = detector_check(design, r)
+    design.wirepads.update({f: [p for p in parts if is_wirepad(p)] for f, parts in design.lists})
+    if r["id"] in SETTLED and design.differences: design.differences.insert(0, SETTLED[r["id"]])
     has_pads = design.kind != "EasyEDA schematic"
     lists = [(f, [p for p in parts if is_part(p, has_pads)]) for f, parts in design.lists]
     design.lists = [(f, parts) for f, parts in lists if parts]

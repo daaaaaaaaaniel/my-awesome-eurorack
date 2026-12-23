@@ -31,3 +31,7 @@ TheRightHandPathSVG	2	R37, R41	20K	rcl:0207/10
 TheRightHandPathSVG	2	R38, R42	100Ω	rcl:0207/10
 TheRightHandPathSVG	1	VR1		ElectricNoodleBox:TO92
 TheRightHandPathSVG	1	WP1	COMBO_SUPPLY_HEADER	ElectricNoodleBox:COMBINED_POWER
+TheRightHandPathSVG	2	5VT, GNDT2	3XWIREPAD	ElectricNoodleBox:1X03
+TheRightHandPathSVG	1	ANODES	2XWIREPAD	ElectricNoodleBox:1X02
+TheRightHandPathSVG	11	CLK_IN, DIR, GATE, GSW, INTCLK, LN_CV, POT_R, RNDM, RUN, SEQ, SRST	1XWIREPAD	ElectricNoodleBox:1X01
+TheRightHandPathSVG	4	LEDS1, LEDS2, POTS1, POTS2	8XWIREPAD	ElectricNoodleBox:1X08

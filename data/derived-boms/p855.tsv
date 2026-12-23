@@ -30,3 +30,6 @@ Llethrau	1	R37	75Ω	rcl:0207/7
 Llethrau	2	R38, R39	15K	rcl:0207/7		
 Llethrau	1	R40	470Ω	rcl:0207/7		
 Llethrau	1	WP1	COMBO_SUPPLY_HEADER	ElectricNoodleBox:COMBINED_POWER		
+Llethrau	1	BIAS	3XWIREPAD	ElectricNoodleBox:1X03		
+Llethrau	7	COMP, CVIN, SH_I, SH_O, SLW_I, SLW_O, TRIG	1XWIREPAD	ElectricNoodleBox:1X01		
+Llethrau	3	GND, LED1, LED2	2XWIREPAD	ElectricNoodleBox:1X02		

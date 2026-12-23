@@ -20,3 +20,4 @@ IFM_DuberFilter_ThroughHole_PCB_REV1a	2	R26, R35	1m	rcl:0204/7
 IFM_DuberFilter_ThroughHole_PCB_REV1a	2	T1, T5	BC547	transistor:TO92
 IFM_DuberFilter_ThroughHole_PCB_REV1a	6	T2, T3, T4, T6, T7, T8	BC557	transistor:TO92-EBC
 IFM_DuberFilter_ThroughHole_PCB_REV1a	10	U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+IFM_DuberFilter_ThroughHole_PCB_REV1a	4	PAD1, PAD2, PAD3, PAD4	SMD2	wirepad:SMD1,27-2,54

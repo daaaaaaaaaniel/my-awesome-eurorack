@@ -11,3 +11,7 @@ Eurorack_mini_psu	1	LED4	+5V OK	led:LED3MM
 Eurorack_mini_psu	1	PWS1	TEL 5-1222	traco-electronic:TEN3XXXX
 Eurorack_mini_psu	3	R1, R2, R3	27k	rcl:0207/7
 Eurorack_mini_psu	1	R4	10k	rcl:0207/7
+Eurorack_mini_psu	1	PAD1	V+ in	wirepad:2,15/1,0
+Eurorack_mini_psu	2	PAD2, PAD5	GND in	wirepad:2,15/1,0
+Eurorack_mini_psu	1	PAD3	Sw 2	wirepad:2,15/1,0
+Eurorack_mini_psu	1	PAD4	Sw 1	wirepad:2,15/1,0

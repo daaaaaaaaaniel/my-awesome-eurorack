@@ -34,3 +34,4 @@ vco	2	R25, R27	2k	rcl:0207/7
 vco	4	R30, R31, R39, R42	1k	rcl:0207/7				
 vco	1	SCALE	100	pot:S64YW				
 vco	3	T1, T2, T3	2N3904	transistor:TO92				
+vco	2	SAW_0-10V, SYNC_MOD	PINHD-1X1	pinhead:1X01				

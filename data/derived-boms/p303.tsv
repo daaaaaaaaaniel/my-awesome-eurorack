@@ -30,3 +30,4 @@ cv	2	R3, R6	510	resistor:R1206
 cv	2	R7, R8	47k	resistor:R1206
 cv	6	R9, R10, R11, R12, R13, R14	82k	resistor:R1206
 cv	2	RES, SCV	10k	bourns:91
+cv	5	CVMAN, CVPOT, CVPOTA, CVPOTC, SMAN	2,0/0,9-S	synthdiy:2,0/0,9-S
