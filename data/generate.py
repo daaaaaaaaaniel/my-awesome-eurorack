@@ -77,7 +77,9 @@ CHANGED_PATHS = {
                                           # SMDIP-4 / SMDIP-6 optocouplers are SMD where only the name is known; a
                                           # project library called usb / midi / power no longer makes its parts panel
                                           # hardware; plug-in sound cards are dev boards
-    "29": r"kicad footprints",            # KiCad footprint names and references that hold a space are read in full
+    "29": r"kicad footprints",            # KiCad footprint names and references that hold a space are read in full.
+                                          # The 11 rows of other paths with a KiCad board in scope (set aside or a faceplate)
+                                          # were run too, 2026-12-23: same text, so this line leaves them out
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""

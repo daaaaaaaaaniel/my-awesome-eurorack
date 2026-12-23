@@ -337,6 +337,7 @@ annotations, its drawn extent the true 8HP. Several .ai panels of different widt
 **Detector v29** (d, 2026-12-23): KiCad footprint names and references that hold a space are read in full. The reader stopped at the
 first space, so 'control board:DIL16' was only 'control' and STRACHEY (p275) had 2 DIP chips instead of 12. `kicad_parts.py`, the parts
 table and the generated parts lists now share one function, `footprint_texts()` in `derive_bom.py`. Every KiCad row was re-run.
+Test after a change to either: `python3 data/kicad_parts_test.py`.
 
 **Detector v28** (2026-12-20; found while combining v27 with star top-up 3; every classifier path re-run, 0 verdict changes among the old
 rows, SMD -> both on p1207, p1208, p1209, p1229, p1233): (1) `SMDIP-4` / `SMDIP-6` (gull-wing optocouplers) are SMD parts where only the
