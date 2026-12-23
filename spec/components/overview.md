@@ -1,11 +1,11 @@
 # Components: overview of the specification
 
-**Status, 2026-12-23:** draft for d to read. Nothing has been built. The scripts in `data/` that do this work today stay in use until d agrees to switch.
+**Status, 2026-12-23:** second draft, for d to read. Nothing has been built. The scripts in `data/` that do this work today stay in use until d agrees to switch.
 
 This specification describes a program that saves which components each module's files name, and the results that are worked out from that.
-It comes from GitHub issue 31. This page is the overview. Each part of the program gets its own page, listed at the end.
+It comes from GitHub issue 31. This file is the overview. What the first version does, and what comes later, is in [phases.md](phases.md).
 
-**The goal of the specification:** a new agent can rebuild the program from these pages alone and get the same results.
+**The goal of the specification:** a new agent can rebuild the program from it alone and get the same results.
 
 ## Why
 
@@ -17,36 +17,65 @@ components it names, and works out everything else from what is saved.
 
 | Word | Meaning |
 |---|---|
-| **document** | a file made by the module's maker that names components, or shows how they are soldered: a board, schematic, BOM, placement file or gerbers |
-| **component** | one thing a document lists, with its reference (R11), value (470R) and footprint (the shape it is soldered to) |
-| **extraction** | the step in which our program opens a document and saves its components. It is a script; no person or agent reads or interprets anything |
+| **component** | one thing a document lists, with its reference (R11), value (470R) and footprint, the shape it is soldered to (0603) |
+| **document** | a file made by the module's maker that names components or shows how they are soldered. The kinds are in the next table |
+| **extraction** | the step in which our program opens a document and saves its components. It is a script; no person or agent interprets anything |
 | **saved components** | what the extraction saved, kept apart for each document |
-| **result** | one of the four things below that are worked out from the saved components |
+| **result** | something worked out from the saved components: the THT/SMD answer, the parts table, a generated BOM or the assembly grade |
+| **exception** | a line in a small table in which a person or an agent has recorded, with the reason, that a rule chooses wrong for one module |
+| **page** | one file of this specification, such as this one. The list is at the end |
 
-The four results. They are separate, and each can be updated without the others:
+**Kinds of document,** with real files. Paths start at the top of the maker's repo:
 
-1. the **THT/SMD answer** of a module (THT, SMD, both or blank)
-2. the **parts table**: what every document of a module says about its components
-3. the **generated BOMs**, for modules whose maker publishes none
-4. the **assembly grade**: whether a factory could solder the module's SMD components from the files
+| Kind | Example |
+|---|---|
+| board | `v1.0/KiCAD/Passive LPG 1U/Passive LPG 1U.kicad_pcb` (KiCad, p205), `LMNC VCO - v1.2.brd` (Eagle, p222) |
+| schematic | `v1.0/KiCAD/Passive LPG 1U/Passive LPG 1U.kicad_sch` and `v1.0/Schematics/Passive LPG 1U_schematics_v1.0.pdf` (p205) |
+| BOM | `Performance VCO BOM.xlsx` (p222), `v1.0/Gerber_for_JLCPCB/Main/bom.csv` (p205) |
+| interactive BOM | `KiCad_Project/bom/mHz_oscillator.html` (p226) |
+| placement file: where a machine puts each component | `v1.0/Gerber_for_JLCPCB/Main/positions.csv` (p205) |
+| gerbers: the drawings a factory makes the bare board from | `v1.0/Gerber_for_JLCPCB/Main/Passive_LPG_1U_main.zip` (p205) |
+
+A KiCad project file (`.kicad_pro`) holds only settings and names no components, so it isn't a document here.
+
+**The results.** They are separate, and each can be updated without the others:
+
+- **THT/SMD answer:** THT, SMD, both or blank, one for each module.
+- **Parts table:** the saved components of every module in one table, from all its documents: boards, schematics and the BOMs the maker published.
+- **Generated BOM:** a BOM that we make from a module's board or schematic, because its maker published none. A BOM the maker published is never called that.
+- **Assembly grade:** whether a factory could solder the module's SMD components from the files.
 
 ## How it works
 
-1. **Find the documents.** The program lists the files in a module's folder that can name components. An automatic backup is left out when the current file is there.
-2. **Extract.** It opens each document once and saves every component in it, including the things a later step may ignore, such as holes and logos.
-   It doesn't judge anything here.
-3. **Decide which documents count.** A module can have older versions, copies, or a neighbour's board in its folder. Rules decide which documents count,
-   and choices made by hand come before the rules. The reason is saved for each document.
-4. **Work out the results.** Each result has its own page with its rules. No result opens a maker's file.
+1. **Find the documents.** The program lists the files that belong to a module and can name components. An automatic backup is left out when the current file is there.
+2. **Extract.** It opens each document once and saves every component in it, including things a later step may ignore, such as holes and logos.
+   It records only what it finds, in one standard form, and calculates nothing from it.
+3. **Decide which documents count.** A folder can hold older versions, copies, or another module's board. Rules decide which documents count for the module, and the reason
+   is saved. Where a rule chooses wrong, an exception takes its place.
+4. **Work out the results,** each by its own rules. No result opens a maker's file.
 
-Steps 1 and 2 depend only on the files, and steps 3 and 4 only on our rules. So a changed rule never makes the program open the files again.
+**Example of an exception:** the folder of Utils & Output (p540) holds seven boards. The rules would choose an experimental version, because it is the largest. The maker's README
+names the two that belong to the module, so those two are recorded as an exception, with the README as the reason.
+
+Steps 1 and 2 depend only on the files, steps 3 and 4 only on our rules. So a changed rule never makes the program open the files again.
+
+### The program a file was made with doesn't matter after step 2
+
+KiCad, Eagle and EasyEDA files are written differently, so each needs its own extraction. After that, a board is a board and a schematic is a schematic: the same rules apply
+to all three (d, 2026-12-23). Something that only one of them can record is saved when it is there, and blank for the others. A rule that treats them differently needs
+a reason, written beside the rule. There is none at the moment.
 
 ## What is saved
 
-**For each document:** the repo, path and commit it comes from, a fingerprint of its contents, what kind of document it is, the fingerprint of the script that
-extracted it, how many components it holds, and whether something went wrong.
+**For each document:**
 
-**For each component, as the document writes it:**
+- the repo, path and commit it comes from
+- what kind of document it is
+- a fingerprint of its contents, and one of the script that extracted it (a short code that changes when the contents change)
+- whether something went wrong
+- **its components,** and how many there are
+
+**For each of those components, as the document writes it:**
 
 - its reference, value and footprint
 - its solder pads, counted by kind: flat, drilled with copper, drilled without copper
@@ -56,7 +85,8 @@ extracted it, how many components it holds, and whether something went wrong.
 - every other field the designer filled in, such as a part number or supplier
 - the quantity, when a BOM gives a number instead of references
 
-This list is provisional (d, 2026-12-23: 'a good place to begin for a prototype'). Before an old script is replaced, everything it measures is compared with this list.
+**This list may not be complete.** Today's scripts may record things about a component that aren't in it. Before a script is replaced, everything it records is looked up here,
+and what is missing is added, or left out with a reason.
 
 - **Nothing is merged or corrected.** Two documents that disagree are both saved as they are.
 - **A blank means that the document doesn't say.** It never means zero, and never that something went wrong; that is saved with the document.
@@ -64,7 +94,7 @@ This list is provisional (d, 2026-12-23: 'a good place to begin for a prototype'
 
 ### Example: Performance VCO (p222)
 
-The board file and the BOM disagree about R11, and the two chips U1 and U2 are swapped. Both stay as they are:
+The board and the BOM disagree about R11, and the two chips U1 and U2 are swapped. Both stay as they are:
 
 | Document | Reference | Value | Footprint | Pads |
 |---|---|---|---|---|
@@ -75,54 +105,57 @@ The board file and the BOM disagree about R11, and the two chips U1 and U2 are s
 | `Performance VCO BOM.xlsx` | U1 | TL074 | | |
 | `Performance VCO BOM.xlsx` | U2 | TL072 | | |
 
-### Differences between documents come later
-
-The first version doesn't calculate them. The saved components already hold what is needed (reference, value and source), so it can be added
-without opening a file again. Extraction comes first because every comparison depends on it being right.
+Comparing documents, for example a BOM with a board, is a calculation on the saved components. It is postponed until the extraction works, and needs no
+file to be opened again.
 
 ## Which documents each result uses
 
+Only documents that count for the module (step 3) are used, except in the parts table, which shows them all.
+
 | Result | Documents |
 |---|---|
-| THT/SMD answer | the first of these that settles it: KiCad board, EasyEDA, Eagle board, interactive BOM, BOM, gerbers |
+| THT/SMD answer | one kind of document, the first in this order that settles it: board, interactive BOM, BOM, a schematic that gives the footprint of every component, gerbers |
 | Parts table | all documents that name components; older versions and copies are marked |
-| Generated BOMs | KiCad: the schematic, checked against the board. Eagle and EasyEDA: the board, checked against the schematic |
-| Assembly grade | the KiCad boards that count, and the maker's own placement files with their BOMs |
+| Generated BOM | the board, because it shows what is soldered. Where board and schematic agree, the fields that only the schematic has are added, such as part numbers. Where they disagree, two BOMs are made, one from each, with a warning. Without a board: the schematic |
+| Assembly grade | the boards, and the files meant for a factory: gerbers, placement files and the BOMs that go with them |
 
-The order for the THT/SMD answer and the exceptions are the ones in `CLAUDE.md` today. They move to the page about that result.
+- **THT/SMD answer:** the first document that settles it isn't necessarily the best one (d, 2026-12-23). The first version keeps this simple order. A better way is in
+  [phases.md](phases.md).
+- **Assembly grade:** files for a factory are often together in a folder named after their purpose, such as `production/`, `jlcpcb/` or `Gerber_for_JLCPCB/`. The name of a folder helps to find
+  them and to see which belong together. What a file is, is decided by its contents.
 
 ## What is updated, and when
 
-**Only what depends on the change is updated.** Each result remembers which documents and which rules it was worked out from. When one of those has changed, that
-result is worked out again; the others are left alone.
+**The rule: when a document changes, the results that use it are worked out again. Nothing else is.** The same goes for a change in our own scripts and rules: only what depends
+on them is done again.
+
+These examples explain the rule and add nothing to it:
 
 | What changed | Extracted again | Worked out again |
 |---|---|---|
 | The maker corrects a BOM | that BOM | the parts table; the THT/SMD answer or the assembly grade only if it uses that BOM |
-| The maker corrects a KiCad schematic | that schematic | the parts table and the generated BOM |
-| The maker changes a board | that board | every result that uses the board |
+| The maker corrects a schematic | that schematic | the parts table, and the generated BOM if there is one |
 | We change the rules for THT/SMD | nothing | the THT/SMD answers |
 | We change the script that extracts Eagle boards | all Eagle boards | the results of modules whose saved components came out different |
-| A new module | its documents | its results |
 
-**Example:** the maker of Performance VCO corrects R11 in the BOM. That module's THT/SMD answer comes from the board, so it isn't touched, and neither the board nor any
-schematic is opened. Only the BOM is extracted again, and its lines in the parts table are replaced.
-
-- **How a change is noticed:** by the fingerprints of the documents and of our own scripts. Nobody has to raise a version number. A maker's new commit
-  usually changes a few files; the others keep their fingerprint and aren't opened.
+- **How a change is noticed:** by the fingerprints. Nobody has to raise a version number. A maker's new commit usually changes a few files; the others keep their
+  fingerprint and aren't opened.
 - **What starts it:** building the table (`data/generate.py`) first checks for changes. An agent doesn't have to remember it. The program doesn't watch GitHub: it uses
   the commit recorded in `data/inventory.tsv`.
 
 ## When a THT/SMD answer would change
 
-The new answer is saved as **provisional**, beside the current one. The table and the website keep the current answer until the difference has been explained:
+The new answer is **provisional** until the difference has been explained. Until then the program keeps both answers, and the table and the website show the current one:
 
 1. The program lists the module, both answers and what caused the difference.
 2. An agent opens the maker's document and finds out which answer is right under the rules. If the rules don't settle it, the question goes to d.
 3. The outcome is recorded with its reason. **An improvement:** the new answer replaces the old one. **A mistake:** the old answer stays, the script is corrected, and
    the case becomes a test.
 
-When the two answers are the same, there is nothing to investigate. Answers given by hand are compared in the same way and are never replaced by the program.
+When the two answers are the same, there is nothing to investigate.
+
+For some modules, a person or an agent has given the answer after looking at something the program can't extract. For Vortex Generator (p28) it is a BOM in a PDF. The
+program's answer is compared with theirs in the same way, but never replaces it.
 
 ## When something is missing or wrong
 
@@ -150,48 +183,23 @@ skipped ones had no footprint name. The new program saves those too.
 ## Keeping the specification and the code together
 
 - The page of a part is finished before the code of that part is written. When the behavior has to change, the page changes first.
+- The pages describe the version that is being built. Plans for later are only in [phases.md](phases.md), so that nobody takes a plan for a rule.
 - If the code does something that these pages don't say, that is a mistake.
 - Each page has tables with real examples. A test reads the examples from the page itself and tries them on the code.
 
-## Order of the work
-
-1. **First version:** find the documents, extract and save. Start with the board files (KiCad, Eagle, EasyEDA) of the 100 modules in `data/test-rows.tsv`, then the other kinds
-   of document, then all modules. The rules stay as they are; the known faults in GitHub issue 4 are not part of it.
-2. **Compare with the old scripts.** For every old script that is to be replaced: is everything it measures saved, and is each useful way of measuring it kept or
-   left out on purpose? Differences are looked up in the maker's file.
-3. **The results,** one at a time, each compared with today's.
-4. **Updating** only what changed.
-5. **Switching over,** when d agrees: the old scripts go, and `CLAUDE.md` describes how it really works. d sees that change before anything is pushed.
-
-The old scripts to compare with in step 2, all in `data/`:
-
-- *THT/SMD answer:* `components.sh`, `kicad_parts.py`, `eagle_parts.py`, `easyeda_parts.py`, `ibom_parts.py`, `bom_parts.py`, `gerber_nosmd.py`, `xl2tsv.py`, `html2tsv.py`, `zip_json.py`,
-  `part_class.py`, `latest_files.py`, `board_backups.py`, `board_copies.py`, `rerun_rows.py`
-- *Parts table:* `part_observations.py`
-- *Generated BOMs:* `derive_bom.py`, `derive_board_bom.py`
-- *Assembly grade:* `cpl_audit.py`, `cpl_check.py`, `cpl_shipped.py`
-
-`panel_photos.py` and `design_licence_scan.py` also open board files, but for the panel's size and the licence text. They stay.
-
-## To be decided later
-
-- **Logos.** The first version saves them like everything else. Today's scripts leave them out by looking for 'logo' in the footprint's name. The exception is a BOM
-  generated from a KiCad schematic, where the script doesn't look for it. After the first version, this is checked again and d decides how to count them.
-- **Differences between documents:** who builds it, and how the website shows it.
-- **Issue 4:** which of its faults to correct, once the new program gives the same or better answers.
-
 ## The pages of this specification
+
+All in `spec/components/`.
 
 | Page | Covers | Status |
 |---|---|---|
-| Overview | this page | draft |
-| 1. Finding the documents | which files are documents; backups, zips, files outside the module's folder | not written |
-| 2. Extraction | one section for each kind of document | not written |
-| 3. Saved components | every field, what it means, what a blank means; where it is saved | not written |
-| 4. Which documents count | versions, copies, shared folders, choices by hand; which components are parts, panel hardware or neither | not written |
-| 5. The results | one section for each of the four | not written |
-| 6. Updating | fingerprints, what starts an update, provisional answers | not written |
-| 7. Tests and comparison | the examples, the second count, the list of what the old scripts measure | not written |
-| 8. Which file does what | the scripts and tables of the new program | not written |
-
-Pages 1 and 3, and the section on boards of page 2, come first, because the first version needs them.
+| `overview.md` | this file | second draft |
+| [`phases.md`](phases.md) | what the first version does, what comes later, and the order of the work | draft |
+| `documents.md` | how the documents of a module are found; backups, zips, files outside the module's folder | not written |
+| `extraction.md` | one section for each kind of document | not written |
+| `saved-components.md` | every field, what it means, what a blank means; where it is saved | not written |
+| `counting.md` | which documents count: versions, copies, shared folders, exceptions; which components are soldered parts, panel hardware or neither | not written |
+| `results.md` | one section for each result | not written |
+| `updating.md` | fingerprints, what starts an update, provisional answers and where they are kept | not written |
+| `tests.md` | the examples, the second count, and the list of what the old scripts record | not written |
+| `files.md` | which script and which table does what | not written |
