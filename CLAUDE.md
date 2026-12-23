@@ -596,6 +596,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
 - **Full checks are a normal part of the work** (d, 2026-12-23). Run one when finished work is ready for `main`.
+  A full check counts the parts of every module again and compares the `THT` / `SMD` / `both` answers with the table. It changes nothing by itself, and it doesn't
+  bring everything up to date: panels, photos, generated BOMs and the parts table have their own scripts. When a change affects those, run their scripts too.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
   version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
