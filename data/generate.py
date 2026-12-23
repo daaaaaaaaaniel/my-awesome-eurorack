@@ -58,7 +58,7 @@ WEB_LINKS = {}
 for _r in _tsv("web-links.tsv"): WEB_LINKS.setdefault(_r["page"], set()).add(_r["link"])
 def is_web(m): return m["sha"].startswith("sha256:")
 
-DETECTOR_VERSION = "28"
+DETECTOR_VERSION = "29"
 # Per-row stamps (d 2026-10-23): detector_version is the version a row was last actually run at, so an
 # upgrade rewrites only the rows it re-ran. Each version names the detector paths it changed, as a regex on
 # the start of comp_basis; a row is stale only when a version newer than its stamp changed its row's path.
@@ -77,6 +77,9 @@ CHANGED_PATHS = {
                                           # SMDIP-4 / SMDIP-6 optocouplers are SMD where only the name is known; a
                                           # project library called usb / midi / power no longer makes its parts panel
                                           # hardware; plug-in sound cards are dev boards
+    "29": r"kicad footprints",            # KiCad footprint names and references that hold a space are read in full.
+                                          # The 11 rows of other paths with a KiCad board in scope (set aside or a faceplate)
+                                          # were run too, 2026-12-23: same text, so this line leaves them out
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""

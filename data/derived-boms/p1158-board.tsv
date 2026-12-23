@@ -33,7 +33,7 @@ myriad_0.5	1	RV1	B100k	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_
 myriad_0.5	5	RV4_VCA_Shape1, RV-CV1, RV-CV2, RV-CV3, RV-CV4	100k	Eurocad:Alpha9mmPot
 myriad_0.5	3	S1, S2, S3	PEC11R-4215F-S0024	digikey-footprints:Rotary_Encoder_Switched_PEC11R
 myriad_0.5	1	SW1	TS-1187A-B-A-B	emutelab:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2
-myriad_0.5	1	U1	~	emutelab:Round
+myriad_0.5	1	U1	~	emutelab:Round TFT 240x240
 myriad_0.5	2	U2, U3	CJ431 SOT-23	Package_TO_SOT_SMD:SOT-23
 myriad_0.5	6	U4, U8, U10, U11, U12, U13	TL074	Package_SO:TSSOP-14_4.4x5mm_P0.65mm
 myriad_0.5	1	U5	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm

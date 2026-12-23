@@ -134,7 +134,7 @@ lcsc	C1588	smd	11	0	12BIT:C_0603_1608Metric | 16BIT:C_0603_1608Metric | 32BIT:C_
 lcsc	C1591	smd	2	0	winterbloom:C_0603_HandSolder	p406:board.kicad_pcb:C3	yes
 lcsc	C1595	smd	1	0	Capacitor_SMD:C_0603_1608Metric	p868:YuSynth Improved Steiner VCF Main.kicad_pcb:C4	yes
 lcsc	C1604	smd	2	0	C_0603_1608Metric | Capacitor_SMD:C_0603_1608Metric	p1111:dk2_07.kicad_pcb:C33	yes
-lcsc	C160403	smd	1	0	ta_library:JST_SM03B-SRSS-TB(LF	p171:16nx.kicad_pcb:J4	yes
+lcsc	C160403	smd	1	0	ta_library:JST_SM03B-SRSS-TB(LF)(SN)	p171:16nx.kicad_pcb:J4	yes
 lcsc	C16106	smd	7	0	8BIT:SOT-89-3 | ENV:SOT-89-3 | LADDER:SOT-89-3	p1239:8bit.kicad_pcb:U2	yes
 lcsc	C1613	smd	1	0	Capacitor_SMD:C_0603_1608Metric	p866:Arduino VCO Main.kicad_pcb:C6	yes
 lcsc	C16133	smd	1	0	Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B	p657:HAGIWO 4Ch Sampler.kicad_pcb:C1	yes
@@ -170,7 +170,7 @@ lcsc	C17407	smd	1	0	Resistor_SMD:R_0805_2012Metric	p678:4CH Mixer.kicad_pcb:R4	y
 lcsc	C17408	smd	1	0	Resistor_SMD:R_0805_2012Metric	p681:Classic ADSR Main.kicad_pcb:R7	yes
 lcsc	C17414	smd	10	0	R_0805_2012Metric | Resistor_SMD:R_0805_2012Metric | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	p375:main.kicad_pcb:R22	yes
 lcsc	C17415	smd	1	0	Clacktronics:R_0805_2012Metric	p1163:main_board.kicad_pcb:R4	yes
-lcsc	C17430771	smd	1	0	16BIT:SOIC-8	p1236:16bit.kicad_pcb:U3	yes
+lcsc	C17430771	smd	1	0	16BIT:SOIC-8 Generic	p1236:16bit.kicad_pcb:U3	yes
 lcsc	C17436	smd	1	0	Resistor_SMD:R_0805_2012Metric	p681:Classic ADSR Main.kicad_pcb:R11	yes
 lcsc	C17437	smd	1	0	Resistor_SMD:R_0805_2012Metric	p681:Classic ADSR Main.kicad_pcb:R9	yes
 lcsc	C17470	smd	1	0	Resistor_SMD:R_0805_2012Metric	p868:YuSynth Improved Steiner VCF Main.kicad_pcb:R7	yes
@@ -848,7 +848,7 @@ mouser	667-EEE-FT1V220AR	smd	1	0	rcl:PANASONIC_B	p448:lpg_v21_4hp.brd:C1	yes
 mouser	667-EEE-HA1H1R0AR	smd	1	0	Capacitor_SMD:C_Elec_4x5.4	p1186:pipistrelle.kicad_pcb:C6	yes
 mouser	688-RS6011SP6003	tht	0	1	ta_library:Alps_60mm_Fader	p171:16nx.kicad_pcb:RV1	yes
 mouser	688-SSSS811101	tht	0	1	MINI SPDT	p310:BB8_PCB.json:S1	yes
-mouser	693-4832.233	tht	0	1	ta_library:Schurter	p171:16nx.kicad_pcb:J1	yes
+mouser	693-4832.233	tht	0	1	ta_library:Schurter 4832.2330	p171:16nx.kicad_pcb:J1	yes
 mouser	709-DKM10A-12	tht	0	1	DKM10A-12:SKM10B05	p543:VF_Micropower.brd:PS1	yes
 mouser	709-DKM10E-12	tht	0	1	DKM10E-12:DKM10E12	p889:V3.0.kicad_pcb:PS1	yes
 mouser	709-NSD10-12D5	tht	0	2	Shmoergh_Custom_Footprints:Converter_DCDC_MeanWell_NSD10_DKMW_THT	p535:psu.kicad_pcb:IC1	yes
@@ -1146,7 +1146,7 @@ mpn	0805N103J500CT	smd	5	0	C_0805_2012Metric	p1166:kick_drum.kicad_pcb:C5	no (MP
 mpn	0805W8F1001T5E	smd	1	0	MIDI:R_0805_2012Metric	p1252:midi.kicad_pcb:R3	no (MPN)
 mpn	0ZCF0200AF2C	smd	1	0	Fuse:Fuse_2920_7451Metric	p879:board.kicad_pcb:F1	no (MPN)
 mpn	10118193-0001LF	smd	1	0	winterbloom:USB_B_Micro_Receptacle	p11:mainboard.kicad_pcb:J2	no (MPN)
-mpn	102010428	smd	1	0	Import	p392:Uncertainty.kicad_pcb:U5	no (MPN)
+mpn	102010428	smd	1	0	Import Library:XIAO-RP2040	p392:Uncertainty.kicad_pcb:U5	no (MPN)
 mpn	103M/2KV	tht	0	1	CAP-HV-9.0*3.0	p1184:Dimensions - PCB 1_2021-05-30.json:C1	no (MPN)
 mpn	108-2MS1T1B1M2QE-EVX	tht	0	1	Akiyuki:1082MS1T1B1M2QEEVX	p1108:voltage_processor.kicad_pcb:S1	no (MPN)
 mpn	1206N104J500CT	smd	2	0	C_1206_3216Metric	p1168:hi_hat.kicad_pcb:C1	no (MPN)
@@ -1164,7 +1164,7 @@ mpn	1N4148WS	smd	8	0	D_SOD-323 | Diode_SMD:D_SOD-323	p1149:SRSH_v1.0.kicad_pcb:D
 mpn	1N5232B_AY_10001	tht	0	3	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	p217:sigma_control_easyeda.json:D2	no (MPN)
 mpn	1N5817-T	tht	0	1	diode:DO35-7	p336:main_board.brd:D3	no (MPN)
 mpn	1N5819G	tht	0	7	DO-41_BD2.4-L4.7-P8.70-D0.9-RD	p217:sigma_main_easyeda.json:D4	no (MPN)
-mpn	1N5819HW-7-F	smd	2	0	Import | uo_C_SE_Library:SOD-123	p274:uo_C_SE_Main_Board.brd:D1	no (MPN)
+mpn	1N5819HW-7-F	smd	2	0	Import Library:Diode-1N5819HW-7-F | uo_C_SE_Library:SOD-123	p274:uo_C_SE_Main_Board.brd:D1	no (MPN)
 mpn	1N5819WS	smd	1	0	Diode_SMD:D_SOD-323	p1149:SRSH_v1.0.kicad_pcb:D1	no (MPN)
 mpn	1N5822	tht	0	1	DO-201AD_BD5.3-L8.4-P12.50-D1.4-RD	p01:project.zip!Eurorack Power Supply_312de886f0c6459194151b40e7db6187.zip!1-PCB_PCB.json:D1	no (MPN)
 mpn	2.54 mm 1x10 male pin header (2.5 mm plastic)	tht	0	3	32BIT:PinHeader_1x10_P2.54mm_Vertical | USBAUDIO:PinHeader_1x10_P2.54mm_Vertical | USBAUDIOMAX:PinHeader_1x10_P2.54mm_Vertical	p1237:32bit.kicad_pcb:J6	no (MPN)
@@ -1197,10 +1197,10 @@ mpn	302-S101	tht	0	4	uo_C_SE_Library:PTH-0.1-2X5-SHROUDED | winterbloom:Eurorack
 mpn	30310-6002HB	tht	0	2	Triglav:SHDR10W64P254_2X5_2030X878X930P | Triglav_Modular:Eurorack_Power	p313:208_Timbre_Workshop.kicad_pcb:J4	no (MPN)
 mpn	3220-10-0300-00	smd	1	0	winterbloom:Connector_Cortex_Debug_IDC_2x05_P1.27mm_Vertical_Shrouded_SMD	p11:mainboard.kicad_pcb:J9	no (MPN)
 mpn	3296W-1-202	tht	0	1	RES-ADJ-TH_3296W	p310:BB8_PCB.json:R16	no (MPN)
-mpn	35RASMT2AHNTRX	smd	1	0	Import	p392:Uncertainty.kicad_pcb:J1	no (MPN)
+mpn	35RASMT2AHNTRX	smd	1	0	Import Library:SWITCHCRAFT_35RASMT2AHNTRX	p392:Uncertainty.kicad_pcb:J1	no (MPN)
 mpn	35ZLG10MEFC5X7	tht	0	2	rcl:E2,5-6E	p336:main_board.brd:C2	no (MPN)
 mpn	3ARG4HWC	tht	0	2	LED_D3.0mm	p1170:output_mixer_2.kicad_pcb:D_SIG	no (MPN)
-mpn	4677	smd	1	0	16BIT:SOIC-8	p1236:16bit.kicad_pcb:U3	no (MPN)
+mpn	4677	smd	1	0	16BIT:SOIC-8 Generic	p1236:16bit.kicad_pcb:U3	no (MPN)
 mpn	47uF 16V 5*5	tht	0	8	CAP-TH_BD5.0-P2.00-D0.8-FD	p217:sigma_main_easyeda.json:C5	no (MPN)
 mpn	47uF 16V Aluminum electrolytic capacitors	tht	0	3	CAP-TH_BD5.0-P2.00-D0.8-FD	p217:sigma_control_easyeda.json:C2	no (MPN)
 mpn	4UCONN 20253, On-shore 302-S101	tht	0	1	winterbloom:Eurorack_Power_2x5_Shrouded	p11:mainboard.kicad_pcb:J1	no (MPN)
@@ -1208,7 +1208,7 @@ mpn	5032/2P	smd	5	0	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM	p921:Expan
 mpn	53047-0210	tht	0	2	con-molex:53047-02	p921:Expander.brd:X3	no (MPN)
 mpn	53048-0510	tht	0	5	con-molex:53048-05	p921:Expander.brd:X2	no (MPN)
 mpn	60R010XU	tht	0	1	varistor:R-5	p338:eurodev.brd:PPTC1	no (MPN)
-mpn	61201021621	tht	0	2	SF | USBPOWER45:IDC-Header_2x05_P2.54mm_Vertical_Wurth_61201021621	p550:mainboard.kicad_pcb:J1	no (MPN)
+mpn	61201021621	tht	0	2	SF Connectors:2X5-SHROUDED | USBPOWER45:IDC-Header_2x05_P2.54mm_Vertical_Wurth_61201021621	p550:mainboard.kicad_pcb:J1	no (MPN)
 mpn	61201621621	tht	0	1	winterbloom:Eurorack_Power_2x8_Shrouded_Lock	p879:board.kicad_pcb:J7	no (MPN)
 mpn	632723300011	smd	1	0	raffilibkicad:USB_TYPE_C_WUERTH_632723300011	p305:IPS2.kicad_pcb:J1	no (MPN)
 mpn	649-68020-110HLF	tht	0	2	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	p305:IPS2.kicad_pcb:P1	no (MPN)
@@ -1217,7 +1217,7 @@ mpn	6N137	tht	0	2	optocoupler:DIL08	p921:MidiExpansion.brd:IC2	no (MPN)
 mpn	6N138	tht	0	2	DIP-8_L9.8-W6.6-P2.54-LS7.6-BL | optocoupler:DIL08	p853:boards.brd:OK1	no (MPN)
 mpn	6x6x7 mm THT tact switch, 4 pins (generic)	tht	0	9	12BIT:SW_PUSH_6mm_H7.3mm | 16BIT:SW_PUSH_6mm_H7.3mm | 32BIT:SW_PUSH_6mm_H7.3mm	p1235:12bit.kicad_pcb:SW1	no (MPN)
 mpn	742792651	smd	1	0	winterbloom:L_0603_HandSolder	p11:mainboard.kicad_pcb:FB1	no (MPN)
-mpn	7466303	smd	1	0	Import	p392:Uncertainty.kicad_pcb:H1	no (MPN)
+mpn	7466303	smd	1	0	Import Library:Hardware-Right angle SMT mounting block-Wurth 7466303	p392:Uncertainty.kicad_pcb:H1	no (MPN)
 mpn	74HC4067PW,118	smd	1	0	MULTIMIX:TSSOP-24_4.4x7.8mm_P0.65mm	p1254:multi-mix.kicad_pcb:U10	no (MPN)
 mpn	74HC595BQ	smd	2	0	FarnellThings:QFN50P250X350X100-17N	p915:TINRS - Wobbler (third batch).brd:IC5	no (MPN)
 mpn	74HC595D,118	smd	2	0	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm | Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	p511:kicad-control-board-smt.kicad_pcb:U101	no (MPN)
@@ -1253,7 +1253,7 @@ mpn	Alpha 9mm	tht	0	2	ALPHA9MM	p310:BB8_PCB.json:R1	no (MPN)
 mpn	AMS1117-3.3	smd	4	0	16BIT:SOT-223-3_TabPin2 | 32BIT:SOT-223-3_TabPin2 | USBAUDIO:SOT-223-3_TabPin2	p1236:16bit.kicad_pcb:U9	no (MPN)
 mpn	AMS1117-5.0	smd	4	0	16BIT:SOT-223-3_TabPin2 | 32BIT:SOT-223-3_TabPin2 | USBAUDIO:SOT-223-3_TabPin2	p1236:16bit.kicad_pcb:U8	no (MPN)
 mpn	AONR21357	smd	1	0	DFN-8_L3.0-W3.0-P0.65-BL	p186:1-PCB_padfix.json:Q1	no (MPN)
-mpn	APPA3010SURCK	smd	1	0	Import	p392:Uncertainty.kicad_pcb:D4	no (MPN)
+mpn	APPA3010SURCK	smd	1	0	Import Library:LED-SMD Red SideEmit Angle30 3x1mm -APPA3010SURCK	p392:Uncertainty.kicad_pcb:D4	no (MPN)
 mpn	APT2012EC	smd	1	0	winterbloom:LED_0805_Kingbright_APT2012	p879:board.kicad_pcb:D2	no (MPN)
 mpn	APT2012SGC	smd	1	0	raffilibkicad:C_0805	p305:IPS2.kicad_pcb:D3	no (MPN)
 mpn	APT2012SURCK	smd	2	0	winterbloom:LED_0805_Kingbright_APT2012	p406:board.kicad_pcb:D4	no (MPN)
@@ -1388,7 +1388,7 @@ mpn	CRCW0603100RFKEAC	smd	1	0	raffilibkicad:R_0603	p305:IPS2.kicad_pcb:R1	no (MP
 mpn	CRCW080510K0FKEAC	smd	1	0	raffilibkicad:R_0805	p395:pink0.kicad_pcb:R5	no (MPN)
 mpn	CRCW08051K00FKEAC	smd	1	0	raffilibkicad:R_0805	p395:pink0.kicad_pcb:R9	no (MPN)
 mpn	CRCW080575K0FKEA	smd	1	0	raffilibkicad:R_0805	p395:pink0.kicad_pcb:R1	no (MPN)
-mpn	CRG0603F300R	smd	1	0	Import	p392:Uncertainty.kicad_pcb:R12	no (MPN)
+mpn	CRG0603F300R	smd	1	0	Import Library:RESC1608X50N	p392:Uncertainty.kicad_pcb:R12	no (MPN)
 mpn	CRGCQ0402F270R	smd	1	0	winterbloom:R_0402_HandSolder	p11:mainboard.kicad_pcb:R19	no (MPN)
 mpn	CS4272-CZZR	smd	2	0	32BIT:TSSOP-28_4.4x9.7mm_P0.65mm | USBAUDIO:TSSOP-28_4.4x9.7mm_P0.65mm	p1237:32bit.kicad_pcb:U3	no (MPN)
 mpn	CSTCR6M00G53-R0	smd	1	0	BASTL_CRYSTALS, RESNATORS:CSTCR6M	p945:knitRider_T_1_4_redukce led.brd:U$14	no (MPN)
@@ -1410,7 +1410,7 @@ mpn	EC12E2424407	tht	0	1	parts_aman:ALPS_EC12E_SW	p248:Strampler_redesign_v2_2.b
 mpn	ED1212S-24P-24C-25KC	smd	1	0	uo_C_SE_Library:ENCODER-EC12E	p274:uo_C_SE_Main_Board.brd:S2	no (MPN)
 mpn	EEE-FK1C220R	smd	1	0	raffilibkicad:CP_Elec_5x5.3	p395:pink0.kicad_pcb:C1	no (MPN)
 mpn	EEE-FN1A470UR	conflict	1	1	Akiyuki:CAPAE430X610N | Triglav_Modular:CP_Radial_D5.0mm_P2.00mm	p1108:voltage_processor.kicad_pcb:C1	no (MPN)
-mpn	EEE-FT1E220AR	smd	1	0	Import	p392:Uncertainty.kicad_pcb:C1	no (MPN)
+mpn	EEE-FT1E220AR	smd	1	0	Import Library:CAP_EEE-FT1E220AR	p392:Uncertainty.kicad_pcb:C1	no (MPN)
 mpn	EEE-FT1V220AR	smd	1	0	rcl:PANASONIC_B	p448:lpg_v21_4hp.brd:C1	no (MPN)
 mpn	EEF-CX1D220R	smd	1	0	raffilibkicad:CP_Elec_7.3x4.3	p305:IPS2.kicad_pcb:C1	no (MPN)
 mpn	EEF-HX1D220R	smd	1	0	raffilibkicad:CP_Elec_7.3x4.3	p395:pink0.kicad_pcb:C6	no (MPN)
@@ -1420,7 +1420,7 @@ mpn	ERA-8AEB112V	smd	1	0	Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolde
 mpn	ERA-8AEB2151V	smd	1	0	Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder	p550:mainboard.kicad_pcb:R5	no (MPN)
 mpn	ERA8AEB102V	smd	1	0	Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder	p550:mainboard.kicad_pcb:R3	no (MPN)
 mpn	ERA8AEB912V	smd	1	0	Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder	p550:mainboard.kicad_pcb:R8	no (MPN)
-mpn	ERJ-2RKF1003X	smd	1	0	Import	p392:Uncertainty.kicad_pcb:R1	no (MPN)
+mpn	ERJ-2RKF1003X	smd	1	0	Import Library:In Resist-ERJ-2RKF1003X	p392:Uncertainty.kicad_pcb:R1	no (MPN)
 mpn	ERJ-2RKF2201X	smd	1	0	winterbloom:R_0402_HandSolder	p11:mainboard.kicad_pcb:R1	no (MPN)
 mpn	ERJ-3EKF1000V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R29	no (MPN)
 mpn	ERJ-3EKF1002V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R1	no (MPN)
@@ -1430,7 +1430,7 @@ mpn	ERJ-3EKF3302V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R1
 mpn	ERJ-3EKF4702V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R2	no (MPN)
 mpn	ERJ-3EKF5100V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R4	no (MPN)
 mpn	ERJ-3EKF7502V	smd	1	0	uo_C_SE_Library:0603-NP	p274:uo_C_SE_Main_Board.brd:R10	no (MPN)
-mpn	ERJ-PA3D1001V	smd	1	0	Import	p392:Uncertainty.kicad_pcb:R4	no (MPN)
+mpn	ERJ-PA3D1001V	smd	1	0	Import Library:Out Resist-RES_ERJPA3D1001V	p392:Uncertainty.kicad_pcb:R4	no (MPN)
 mpn	ES8388	smd	1	0	32BIT:ES8388_QFN28_4x4_P0.45_EP2.6_ThermalVias	p1237:32bit.kicad_pcb:U4	no (MPN)
 mpn	ESDA25L	smd	1	0	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR	p186:1-PCB_padfix.json:D1	no (MPN)
 mpn	ESP32-S3R8	smd	2	0	32BIT:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm_ThermalVias	p1237:32bit.kicad_pcb:U1	no (MPN)
@@ -1473,7 +1473,7 @@ mpn	JRB1V101M02500630120000B	tht	0	1	CP_Radial_D6.3mm_P2.50mm	p1172:combined_uni
 mpn	JS202011CQN	tht	0	1	switch-ck:JS202011CQN	p339:board.brd:SW3	no (MPN)
 mpn	K2-1808SN-A4SW-01	smd	6	0	16BIT:K2-1808SN-A4SW-01 | 32BIT:K2-1808SN-A4SW-01 | MULTIMIX:K2-1808SN-A4SW-01	p1236:16bit.kicad_pcb:SW2	no (MPN)
 mpn	KS-3Y10B050NW-D11	tht	0	1	SW_Cherry_MX_1.00u_PCB | SW_Cherry_MX_1.00u_PCB_LED	p1171:drum_sequencer_riser.kicad_pcb:SW9	no (MPN)
-mpn	L7805CDT-TR	smd	1	0	Import	p392:Uncertainty.kicad_pcb:U2	no (MPN)
+mpn	L7805CDT-TR	smd	1	0	Import Library:VREG_L7805CDT-TR	p392:Uncertainty.kicad_pcb:U2	no (MPN)
 mpn	L7805CV-DG	tht	0	1	TO-220-3_L10.0-W4.5-P2.54-L	p294:main_pcb_easyeda.json:U3	no (MPN)
 mpn	L7912CV-DG	tht	0	1	TO-220-3_L10.0-W4.5-P2.54-L	p01:project.zip!Eurorack Power Supply_312de886f0c6459194151b40e7db6187.zip!1-PCB_PCB.json:U2	no (MPN)
 mpn	Laird	smd	1	0	w_resistor:R_0603	p314:sequencer.kicad_pcb:L1	no (MPN)
@@ -1485,7 +1485,7 @@ mpn	LDK320ADU50R	smd	1	0	Package_TO_SOT_SMD:SOT-89-3	p413:Betula_Main.kicad_pcb:
 mpn	LED 5MM	tht	0	1	LED 5MM	p212:main_pcb_easyedav1_1.json:LED1	no (MPN)
 mpn	LED-DIP-3MM_Red	tht	0	5	LED-TH_BD4.1-P2.00-D0.5-RD_RED	p217:sigma_control_easyeda.json:LD1	no (MPN)
 mpn	Lite-On	tht	0	1	w_led:LTL1BEKVJNN	p314:sequencer.kicad_pcb:LED1	no (MPN)
-mpn	LM1117IMPX-3.3_NOPB	smd	1	0	Import	p392:Uncertainty.kicad_pcb:U1	no (MPN)
+mpn	LM1117IMPX-3.3_NOPB	smd	1	0	Import Library:VREG_LM1117IMPX-3.3_NOPB	p392:Uncertainty.kicad_pcb:U1	no (MPN)
 mpn	LM1117IMPX-5.0/NOPB	smd	1	0	Package_TO_SOT_SMD:SOT-223-3_TabPin2	p550:mainboard.kicad_pcb:U1	no (MPN)
 mpn	LM1117MPX-5.0/NOPB	smd	1	0	uo_C_SE_Library:SOT-223	p274:uo_C_SE_Main_Board.brd:U2	no (MPN)
 mpn	LM13700MX/NOPB	smd	2	0	DRIVE:SOIC-16_3.9x9.9mm_P1.27mm | LADDER:SOIC-16_3.9x9.9mm_P1.27mm	p1243:drive.kicad_pcb:U5	no (MPN)
@@ -1538,7 +1538,7 @@ mpn	MF-CAP-0603-0.1uF	smd	1	0	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_Han
 mpn	MF-CAP-0603-1uF	smd	1	0	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	p550:mainboard.kicad_pcb:C2	no (MPN)
 mpn	MF-CAP-0603-22pF	smd	1	0	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	p550:mainboard.kicad_pcb:C3	no (MPN)
 mpn	MF-CAP-1206-10uF	smd	1	0	Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	p550:mainboard.kicad_pcb:C10	no (MPN)
-mpn	MF-CON-2.54mm-01x10	tht	0	1	SF	p550:mainboard.kicad_pcb:J2	no (MPN)
+mpn	MF-CON-2.54mm-01x10	tht	0	1	SF Connectors:1X10	p550:mainboard.kicad_pcb:J2	no (MPN)
 mpn	MF-DIO-SOD123-1N4148	smd	1	0	Diode_SMD:D_SOD-123	p550:mainboard.kicad_pcb:D1	no (MPN)
 mpn	MF-RES-0805-10K	smd	1	0	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	p550:mainboard.kicad_pcb:R1	no (MPN)
 mpn	MF-RES-0805-1K	smd	1	0	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	p550:mainboard.kicad_pcb:R10	no (MPN)
@@ -1686,7 +1686,7 @@ mpn	SN74HC08DR	smd	1	0	USBPOWER45:SOIC-14_3.9x8.7mm_P1.27mm	p1258:usb-power-45w.
 mpn	SN74HC20DR	smd	1	0	USBPOWER45:SOIC-14_3.9x8.7mm_P1.27mm	p1258:usb-power-45w.kicad_pcb:U14	no (MPN)
 mpn	SN74HC595DR	smd	1	0	BASTL_ICS:SO16	p945:knitRider_T_1_4_redukce led.brd:IC2	no (MPN)
 mpn	SN74HC74DR	smd	1	0	USBPOWER45:SOIC-14_3.9x8.7mm_P1.27mm	p1258:usb-power-45w.kicad_pcb:U12	no (MPN)
-mpn	SN74HCS125QDRQ1	smd	1	0	Import	p392:Uncertainty.kicad_pcb:U3	no (MPN)
+mpn	SN74HCS125QDRQ1	smd	1	0	Import Library:Quad Bus-SMD SN74HCS125QDRQ1	p392:Uncertainty.kicad_pcb:U3	no (MPN)
 mpn	SN74LVC2G125DCTR	smd	2	0	MULTIMIX:SSOP-8_2.95x2.8mm_P0.65mm | USBAUDIOMAX:SSOP-8_2.95x2.8mm_P0.65mm	p1254:multi-mix.kicad_pcb:U13	no (MPN)
 mpn	SN74LVC2G34DCKR	smd	2	0	MULTIMIX:SOT-363_SC-70-6 | USBAUDIOMAX:SOT-363_SC-70-6	p1254:multi-mix.kicad_pcb:U4	no (MPN)
 mpn	SN74LVC3G17DCTR	smd	1	0	Rebel:SOP65P400X130-8N	p1088:OpenSoundAnalog.brd:U1	no (MPN)
@@ -1750,8 +1750,8 @@ mpn	TS-1088-AR02016	smd	1	0	JLCPCB:SW_Push_TS-1088-AR02016	p1149:SRSH_v1.0.kicad
 mpn	TS-1112F	tht	0	5	SW_PUSH-12mm	p1166:kick_drum.kicad_pcb:SW2	no (MPN)
 mpn	TS5A23157DGSR	smd	3	0	ACID:TSSOP-10_3x3mm_P0.5mm | HATS:TSSOP-10_3x3mm_P0.5mm | LOW:TSSOP-10_3x3mm_P0.5mm	p1240:acid.kicad_pcb:U4	no (MPN)
 mpn	TS63Y104KR10	tht	0	2	TRIMPOT-ELETROCURSOS-FOOTPRINT	p217:sigma_main_easyeda.json:TM1	no (MPN)
-mpn	TSM-103-01-L-SH	smd	1	0	Import	p392:Uncertainty.kicad_pcb:J10	no (MPN)
-mpn	TSM-105-01-L-DH	smd	1	0	Import	p392:Uncertainty.kicad_pcb:PS1	no (MPN)
+mpn	TSM-103-01-L-SH	smd	1	0	Import Library:SAMTEC_TSM-103-01-L-SH	p392:Uncertainty.kicad_pcb:J10	no (MPN)
+mpn	TSM-105-01-L-DH	smd	1	0	Import Library:SAMTEC_TSM-105-01-L-DH	p392:Uncertainty.kicad_pcb:PS1	no (MPN)
 mpn	TSM-113-04-L-SV	smd	1	0	uo_C_SE_Library:SMD-0.1-1X13	p274:uo_C_SE_Main_Board.brd:H1	no (MPN)
 mpn	TSM-114-04-L-SV	smd	1	0	uo_C_SE_Library:SMD-0.1-1X14	p274:uo_C_SE_Main_Board.brd:H2	no (MPN)
 mpn	TSS54U RGG	smd	1	0	Diodes_SMD:D_SMA_Handsoldering	p511:kicad-control-board-smt.kicad_pcb:D1	no (MPN)

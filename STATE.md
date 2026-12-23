@@ -248,7 +248,8 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
   multi-board rows) are kept in the observations but give no mounting.
 
 - 2026-12-22 **BOMs generated from Eagle and EasyEDA files** (`data/derive_board_bom.py`, GitHub issue #14): 118 rows, 113 Eagle and 5 EasyEDA. p509
-  (the schematic is an older version) and p922 have two lists. 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
+  and p922 have two lists; p509's warning has a remark written by hand (`SETTLED` in the script: its schematic is an older version, by upload date and
+  firmware pins, which the script can't see). 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
   rows whose designer's own list was linked that day still say `bom` = `-`: the value `linked` waits until the website can show it.
 
 ## Open questions from the rulings
@@ -543,8 +544,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (63 rows: Beers 26, Erica EDU 15, Synthrotek 9, Neutral Labs 4, Hack 2, 4ms 2, BMC024, Lunch Bus, Moffenzeef,
   Filther, DM77). d 14:39: Mechlab Industries Eurorack Schematics -> c705-c755 (51 rows, lineage in notes; d 14:42
   one subagent per page, evidence in data/mechlab/ on that branch). The 8 modules missed by module detection are
-  p1097-p1104 here. The compare file marks all of these HAVE. Open for d: schematic links on the NLC rows; log the
-  ~110 no-schematic vendor modules as excluded; the ~46 NEW REPO rows (outside the star list) need d's go-ahead.
+  p1097-p1104 here. Left over: the repos outside the star list are in GitHub issue #18, the commercial modules in #27. (Corrected
+  2026-12-22: this said the compare file marks all added modules HAVE, but many still say MISSING; see #27.)
 - 2026-09-26 15:03-15:25 (d): Dual VCA read `both` on smd=798 -> detector v20. Two faults: (1) SparkFun pin
   headers (`1X03`...) were counted as THT passives in Eagle; E2_PANEL now matches `:[0-9]+x[0-9]+`; (2) the
   DualVCA folder's 5 boards were pooled - `data/comp_pins.tsv` pins p596 to the Top+Bottom pair (git history:
@@ -1195,17 +1196,28 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     folders, only p851 changes: a whole-folder search counted 5 boards (758 SMD parts), now 2 (244, as recorded). Verdict SMD both ways; still v28.
   - *New remarks saved* in 71 rows (d: 'its ok to merge in the improved version'), from a container run: only `comp_basis` changed, and p1110's stamp (27 -> 28).
     A second run reports no difference.
+- 2026-12-23 **BOMs that aren't a BOM file in the module's folder** (GitHub issue #22; d: 'its worth finding all the BOMs that we've missed'). How to look:
+  CLAUDE.md, 'BOMs that aren't a BOM file'. Of 410 modules without a BOM, 47 have one now, each opened before linking:
+  - *26 as files of the repo* (`bom` = y).
+  - *16 inside a build guide, README or drawing*: p199 p200 p282 p331-p335 p406 p460 p471 p923 p926 p929 p950 p1127.
+  - *5 outside the pinned files*: p375 (release), p1122 (wiki), p1095 (branch gh-pages), p405 p1155 (makers' pages). `bom` stays `-` on these 21: the value
+    `linked` waits until the website can show it.
+  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510 p511. Only p280's list was seen; Octopart asks for a security check.
+  - Build guides outside the module's folder: p119 p120 p366 p512-p517.
+  - *Not done*: the link lines of generated lists that still say 'the repo ships no BOM file' where one is known now (p13 p233 p234 p282 p311 p312 p330 p406 p533
+    p776 p851 p889 p898 p923 p926 p929 p1078-p1081, and from before p297 p325 p360 p429-p431 p459 p462 p463), and the parts table, which gets the 19 new lines of
+    `html-boms.tsv` at its next run.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
-The script fault behind each, the rule that would remove it, d's rulings waiting for detector v29 and the ten new blank rows are in
+The script fault behind each, the rule that would remove it, d's rulings waiting for the next detector version and the ten new blank rows are in
 GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4; d 2026-12-22). Update that issue, not this list.
 
-- Verdict overruled by hand: p1202, p1215, p1262, p918, p243, p359, p1085, p1065-p1067, p1068, p695.
+- Verdict overruled by hand: p1202, p1215, p1262, p243, p359, p1085, p1065-p1067, p1068, p695.
 - File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153.
 - Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
   p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
-- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109.
+- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109. (p918's went at v29, 2026-12-23.)
 
 Other hand tables: `photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
 
