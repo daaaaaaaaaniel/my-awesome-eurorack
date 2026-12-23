@@ -1,0 +1,42 @@
+board	qty	references	value	footprint
+v8_engine	2	C1, C3	470p	rcl:C050-025X075
+v8_engine	2	C2, C4	1n	rcl:C050-025X075
+v8_engine	2	C5, C6	4,7n	rcl:C050-025X075
+v8_engine	1	C7	10n	rcl:C050-025X075
+v8_engine	3	C8, C9, C10	100n	rcl:C050-025X075
+v8_engine	2	C13, C14	10u	rcl:E2,5-6
+v8_engine	6	D1, D2, D3, D4, D5, D6	1N4148DO35-10	diode:DO35-10
+v8_engine	1	IC1	40106D	40xx:SO14
+v8_engine	1	IC2	4024D	40xx:SO14
+v8_engine	3	IC4, IC5, IC6	LM358N	linear:DIL08
+v8_engine	1	IC7	4046D	40xx:SO16
+v8_engine	1	POWER	POWER_SIMPLE10	eurorack:POWER_10
+v8_engine	4	R1, R2, R3, R4	1k	resistor:0207/10
+v8_engine	2	R5, R6	2.2k	resistor:0207/10
+v8_engine	3	R7, R8, R9	10k	resistor:0207/10
+v8_engine	2	R10, R11	15k	resistor:0207/10
+v8_engine	4	R12, R13, R14, R15	22k	resistor:0207/10
+v8_engine	1	R16	33k	resistor:0207/10
+v8_engine	3	R17, R18, R19	47k	resistor:0207/10
+v8_engine	4	R20, R31, R37, R38	1.5M	resistor:0207/10
+v8_engine	4	R21, R22, R23, R25	100k	resistor:0207/10
+v8_engine	2	R24, R33	10	resistor:0207/10
+v8_engine	2	R26, R27	220k	resistor:0207/10
+v8_engine	2	R28, R29	470k	resistor:0207/10
+v8_engine	1	R30	1M	resistor:0207/10
+v8_engine	2	R32, R35	2.2M	resistor:0207/10
+v8_engine	1	R34	20k	rcl:RTRIM3339P
+v8_engine	2	R36, R39	100k	rcl:RTRIM3339P
+v8_engine	1	12V	12V	wirepad:1,6/0,9
+v8_engine	1	AUTO/MAN	AUTO/MAN	wirepad:1,6/0,9
+v8_engine	1	AUTO/MANB	AUTO/MANB	wirepad:1,6/0,9
+v8_engine	1	CLKI	CLKI	wirepad:1,6/0,9
+v8_engine	1	CLKO	CLKO	wirepad:1,6/0,9
+v8_engine	1	CV	CV	wirepad:1,6/0,9
+v8_engine	3	GND, GND_, GND__	GND	wirepad:1,6/0,9
+v8_engine	1	OUTL	OUTL	wirepad:1,6/0,9
+v8_engine	1	OUTR	OUTR	wirepad:1,6/0,9
+v8_engine	1	POT1	POT1	wirepad:1,6/0,9
+v8_engine	1	POT1B	POT1B	wirepad:1,6/0,9
+v8_engine	1	POT2	POT2	wirepad:1,6/0,9
+v8_engine	1	POT2B	POT2B	wirepad:1,6/0,9

@@ -1,0 +1,15 @@
+board	qty	references	value	footprint
+Mod Matrix Mixer 2x4x2	8	CV_A, CV_B, IN_1, IN_2, IN_3, IN_4, OUT_A, OUT__B	CON-LUMBERG_1502_03	Rebel:CON-LUMBERG_1502_03
+Mod Matrix Mixer 2x4x2	6	IC1, IC2, IC3, IC4, IC5, IC6	NE5532N	linear:DIL08
+Mod Matrix Mixer 2x4x2	2	LED1, LED2		led:LED5MM
+Mod Matrix Mixer 2x4x2	10	POT1A, POT1B, POT2A, POT2B, POT3A, POT3B, POT4A, POT4B, POTA, POTB	POT-ALPS_ALPS290024	Rebel:POT-ALPS_POT
+Mod Matrix Mixer 2x4x2	19	R1, R3, R5, R6, R8, R9, R11, R12, R13, R15, R17, R18, R19, R21, R25, R26, R27, R28, R29		resistor:0411/15
+Mod Matrix Mixer 2x4x2	2	R23, R43	1K	resistor:0411/15
+Mod Matrix Mixer 2x4x2	2	R24, R44	220R	resistor:0411/15
+Mod Matrix Mixer 2x4x2	5	R31, R32, R36, R40, R42	10k	resistor:0411/15
+Mod Matrix Mixer 2x4x2	1	R33	33k	resistor:0411/15
+Mod Matrix Mixer 2x4x2	2	R34, R35		pot:3223W
+Mod Matrix Mixer 2x4x2	3	R38, R41, R45	100k	resistor:0411/15
+Mod Matrix Mixer 2x4x2	1	R39	1k	resistor:0411/15
+Mod Matrix Mixer 2x4x2	4	T1, T2, T3, T4	2N3904	transistor:TO92
+Mod Matrix Mixer 2x4x2	2	U$1, U$2	VTL5C3	Pingdynasty:VTL5C3

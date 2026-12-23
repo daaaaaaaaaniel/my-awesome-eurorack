@@ -1,0 +1,37 @@
+board	qty	references	value	footprint	MF	MPN	OC_FARNELL	OC_NEWARK
+vco	3	C1, C4, C6	10µ	rcl:E2,5-5				
+vco	6	C2, C3, C5, C7, C8, C13	100n	rcl:C050-030X075				
+vco	1	C9	1n**	rcl:C050-030X075				
+vco	1	C10	100p	rcl:C050-030X075				
+vco	1	C11	10n	rcl:C050-030X075				
+vco	1	C12	1n	rcl:C050-024X044				
+vco	3	C14, C15, C17	22µ	rcl:E2,5-5				
+vco	1	C16	47p	rcl:C050-030X075				
+vco	5	CV_IN1, CV_IN2, PULSE_OUT, PWM_IN, SAW_OUT	22-23-2021	con-molex:22-23-2021	MOLEX	22-23-2021	1462926	25C3832
+vco	3	D1, D2, D3	1N4148DO35-7	diode:DO35-7				
+vco	1	IC1	TL074P	linear:DIL14				
+vco	1	IC2	TL072P	linear:DIL08				
+vco	1	IC3	4013N	40xx:DIL14				
+vco	1	OFFSET	100k	pot:S64YW				
+vco	1	PWR		con-harting-ml:ML16				
+vco	3	PW_POT, SUB_OUT, TUNE_POT	22-23-2031	con-molex:22-23-2031	MOLEX	22-23-2031	1462950	30C0862
+vco	1	Q1	BC847BS	transistor-small-signal:SOT363_PHILIPS				
+vco	1	Q2	BS170	transistor-small-signal:SOT54E				
+vco	11	R1, R2, R3, R5, R6, R16, R20, R24, R33, R38, R44	100k	rcl:0207/7				
+vco	1	R4	470k	rcl:0207/7				
+vco	3	R7, R8, R9	10	rcl:0207/7				
+vco	4	R10, R21, R29, R32	4k7	rcl:0207/7				
+vco	1	R11	NTC 4k7	ptc-ntc:P640				
+vco	1	R12	2k2	rcl:0207/7				
+vco	1	R13	100*	rcl:0207/7				
+vco	2	R14, R17	47k	rcl:0207/7				
+vco	1	R15	1M	rcl:0207/7				
+vco	1	R18	270	rcl:0207/7				
+vco	1	R19	180k	rcl:0207/7				
+vco	7	R22, R26, R28, R34, R35, R36, R37	10k	rcl:0207/7				
+vco	1	R23	1k8	rcl:0207/7				
+vco	2	R25, R27	2k	rcl:0207/7				
+vco	4	R30, R31, R39, R42	1k	rcl:0207/7				
+vco	1	SCALE	100	pot:S64YW				
+vco	3	T1, T2, T3	2N3904	transistor:TO92				
+vco	2	SAW_0-10V, SYNC_MOD	PINHD-1X1	pinhead:1X01				

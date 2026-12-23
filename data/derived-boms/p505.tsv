@@ -1,0 +1,7 @@
+board	qty	references	value	footprint	OC_FARNELL	MPN	PACKAGE	OC_NEWARK	SUPPLIER	PROD_ID
+usb_midi_12_gate_16_cv_interface	28	CV1, CV2, CV3, CV4, CV5, CV6, CV7, CV8, CV9, CV10, CV11, CV12, CV13, CV14, CV15, CV16, G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK						
+usb_midi_12_gate_16_cv_interface	8	DAC1, DAC2, DAC3, DAC4, DAC5, DAC6, DAC7, DAC8	MCP	Microchip_By_element14_Batch_1:DIP254P762X432-8	1439413	MCP4822-E/P	DIP-8	11M1705	Microchip	
+usb_midi_12_gate_16_cv_interface	12	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12		led:LED3MM						
+usb_midi_12_gate_16_cv_interface	1	MCU	TEENSY_LC_DIL	Teensy_3_and_LC_Series_Boards_v1.4:TEENSY_3.0-3.2&LC_DIL						
+usb_midi_12_gate_16_cv_interface	40	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40	1k	MusicThingModular:10MM_RESISTOR						
+usb_midi_12_gate_16_cv_interface	1	SHIFT_REGISTER	SN74HC595N	SparkFun-IC-Logic:DIP16						IC-13123

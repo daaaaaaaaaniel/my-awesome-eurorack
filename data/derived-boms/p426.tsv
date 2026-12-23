@@ -1,0 +1,10 @@
+board	qty	references	value	footprint	PROD_ID	SF_ID
+DDB Power Supply	3	+5V, +12V, -12V		adafruit:LED3MM		
+DDB Power Supply	2	C1, C2	100uF	adafruit:E3,5-8		
+DDB Power Supply	1	C3	0.33uF	adafruit:C0805		
+DDB Power Supply	1	C4	0.1uF	adafruit:C0805		
+DDB Power Supply	1	IC1	7805	adafruit:TO252		
+DDB Power Supply	2	J1, J2		SparkFun-Connectors:SCREWTERMINAL-3.5MM-3	CONN-08288	PRT-08235
+DDB Power Supply	3	R1, R2, R3	1k	resistor:R0805		
+DDB Power Supply	2	U$1, U$2	2.1MMJACKTHM	adafruit:PJ-102A		
+DDB Power Supply	13	U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11, U$12, U$13, U$14, U$15	POWER	eurorack power:POWER_16		

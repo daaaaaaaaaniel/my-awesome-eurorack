@@ -80,7 +80,7 @@ for n, l in enumerate(L[1:], 1):
     f = qsplit(l); w = Row(); w.n, w.f, w.id, w.repo, w.basis = n, f, f[ix["id"]], f[ix["repo"]], f[ix["comp_basis"]]
     w.md = f[ix["module_dir"]] or "."   # never an empty field: bash read collapses empty TSV fields
     w.key = (w.repo, w.md); FOLDER.setdefault(w.key, []).append(w)
-    if not DET.match(w.basis): continue
+    if not DET.match(w.basis) and w.id not in PINS: continue   # typed by hand; a pinned row is judged all the same (p1068)
     if w.id in TEST: TEST.remove(w.id)
     w.rec = counted(w.basis)
     if BA and not re.match(BA[0], w.basis): continue

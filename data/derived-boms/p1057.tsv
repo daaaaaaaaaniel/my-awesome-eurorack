@@ -1,0 +1,25 @@
+board	qty	references	value	footprint
+lofisampler	6	BW, IN, OUT, PLAY_E, PLAY_L, REC	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+lofisampler	3	C1, C3, C6	100n	rcl:C050-025X075
+lofisampler	5	C2, C9, C10, C13, C14	100n	rcl:C025-025X050
+lofisampler	1	C5	4u7	rcl:E2,5-5
+lofisampler	3	C7, C8, C11	10u	rcl:E2,5-5
+lofisampler	1	C12	4p7	rcl:C025-025X050
+lofisampler	2	D1, D2	1N4004	diode:DO41-10
+lofisampler	3	D3, D4, D5	1N4148	diode:DO35-7
+lofisampler	1	IC1	ISD1820	L71_devices:DIL14
+lofisampler	1	IC2	78L05Z	linear:TO92
+lofisampler	1	IC3	LM358N	linear:DIL08
+lofisampler	1	JP1		pinhead:2X05
+lofisampler	1	LED1		led:LED5MM
+lofisampler	5	P_BW_CV, P_BW_SR, P_FEEDBACK, P_LEV_IN, P_LEV_OUT	A100k	pot-alps:ALPS_POT_VERTICAL
+lofisampler	2	R1, R5	47k	rcl:0207/2V
+lofisampler	1	R3	4k7	rcl:0207/2V
+lofisampler	7	R6, R15, R16, R18, R19, R21, R23	100k	rcl:0207/2V
+lofisampler	7	R7, R8, R9, R10, R11, R12, R22	10k	rcl:0207/2V
+lofisampler	1	R20	33k	rcl:0207/2V
+lofisampler	1	R24	2M2	rcl:0207/2V
+lofisampler	1	R25	1k	rcl:0207/2V
+lofisampler	1	R26	100k trim	pot:B25P
+lofisampler	2	S1_GAIN, S2_PL_MODE	TL39PO	switch:TL3XPO
+lofisampler	3	SW_P_E, SW_P_L, SW_REC	D6R	og-switch-CK_D6R:D6R

@@ -1,0 +1,6 @@
+board	qty	references	value	footprint
+TrinketTrigger	1	IC1	7805L	adafruit:TO92
+TrinketTrigger	2	J1, J2	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK
+TrinketTrigger	2	R1, R2		rcl:0204/5
+TrinketTrigger	1	SV1	EURO_POWER_HEADERFAT_PADS	MusicThingModular:EURO_PWR_HEADER_FAT
+TrinketTrigger	1	U$2	TRINKETM0NH	todstuff:TRINKETMO_NOHOLES

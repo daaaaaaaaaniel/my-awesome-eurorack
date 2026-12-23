@@ -1,0 +1,35 @@
+board	qty	references	value	footprint	CATALOGUE	RETAILER
+LlethrauControls	1	BOARD1	LLETHRAU_LINK	ElectricNoodleBox:LLETHRAU		
+LlethrauControls	7	COMP, SH_IN, SH_OUT, SLW_CV, SLW_IN, SLW_OUT, TRIG	COMBI-JACKCINCHNANA	ElectricNoodleBox:NEWCOMBOJACK_PANEL		
+LlethrauControls	2	LED1, LED2		led:LED5MM		
+LlethrauControls	2	R1, R2	100K	ElectricNoodleBox:ALPHA_RV09_9MMPOT		
+Llethrau	1	C1	4.7µF	rcl:E2,5-5		
+Llethrau	3	C2, C4, C8	10nF	rcl:C050-025X075		
+Llethrau	1	C3	2.2nF	rcl:C050-025X075		
+Llethrau	9	C5, C10, C11, C12, C13, C14, C16, C17, C19	100nF	rcl:C050-025X075		
+Llethrau	1	C6	10nF PET	rcl:C050-025X075		
+Llethrau	1	C7	22pF	rcl:C050-025X075		
+Llethrau	2	C9, C18	10µF	rcl:E2,5-5		
+Llethrau	1	C15	10pF	rcl:C050-025X075		
+Llethrau	3	D1, D2, D3	BAT85	ElectricNoodleBox:DO35-7		
+Llethrau	1	IC1		ElectricNoodleBox:DIL16	3118206	Farnell
+Llethrau	1	IC2	556_DUALTIMERDIL14	ElectricNoodleBox:DIL14		
+Llethrau	2	IC3, IC4		ElectricNoodleBox:DIL14	3005140	Farnell
+Llethrau	2	Q1, Q2	2N3906	transistor-pnp:TO92		
+Llethrau	2	Q3, Q4	2N3904	transistor-npn:TO92		
+Llethrau	11	R1, R2, R7, R8, R13, R15, R16, R17, R18, R25, R30	100K	rcl:0207/7		
+Llethrau	6	R3, R6, R9, R12, R22, R24	10K	rcl:0207/7		
+Llethrau	1	R4	20K	rcl:0207/7		
+Llethrau	6	R5, R14, R26, R31, R35, R41	1K	rcl:0207/7		
+Llethrau	3	R10, R23, R36	10K	rcl:RTRIM3296W		
+Llethrau	1	R11	4K7	rcl:0207/7		
+Llethrau	3	R19, R27, R32	2K	rcl:0207/7		
+Llethrau	1	R20	47K	rcl:0207/7		
+Llethrau	1	R21	1M	rcl:0207/7		
+Llethrau	1	R37	75Ω	rcl:0207/7		
+Llethrau	2	R38, R39	15K	rcl:0207/7		
+Llethrau	1	R40	470Ω	rcl:0207/7		
+Llethrau	1	WP1	COMBO_SUPPLY_HEADER	ElectricNoodleBox:COMBINED_POWER		
+Llethrau	1	BIAS	3XWIREPAD	ElectricNoodleBox:1X03		
+Llethrau	7	COMP, CVIN, SH_I, SH_O, SLW_I, SLW_O, TRIG	1XWIREPAD	ElectricNoodleBox:1X01		
+Llethrau	3	GND, LED1, LED2	2XWIREPAD	ElectricNoodleBox:1X02		

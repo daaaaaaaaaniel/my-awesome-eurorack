@@ -1,0 +1,5 @@
+board	qty	references	value	footprint
+active-multiples	8	A, A1, A2, A3, B, B1, B2, B3	AUDIO-JACKINLINE	erthenvar:ERTHENVAR-JACK-INLINE
+active-multiples	6	DC1, DC2, DC3, DC4, DC5, DC6	100n	SparkFun-Passives:0603-CAP
+active-multiples	3	IC1, IC2, IC3	TL072TSSOP	linear:TSSOP8
+active-multiples	1	POWER	POWER_SIMPLE10	eurorack:POWER_10

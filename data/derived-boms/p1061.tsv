@@ -1,0 +1,25 @@
+board	qty	references	value	footprint
+MS20vcf	1	C1	100p	rcl:C025-025X050
+MS20vcf	2	C2, C3	1n	rcl:C050-025X075
+MS20vcf	2	C4, C5	470n	rcl:C050-025X075
+MS20vcf	2	C6, C7	10u	rcl:E2,5-5
+MS20vcf	2	C8, C9	100n	rcl:C025-025X050
+MS20vcf	2	D1, D2	1N4004	diode:D-7.5
+MS20vcf	1	IC1	LM13700N	ota:DIL16
+MS20vcf	1	IC2	TL074P	linear:DIL14
+MS20vcf	1	JP1	Eurorack PSU	pinhead:2X05
+MS20vcf	2	LED1, LED2	LED blue	led:LED3MM
+MS20vcf	2	Q1, Q2	BC558B	transistor-pnp:TO92-EBC
+MS20vcf	1	R1	4k7	rcl:0207/2V
+MS20vcf	1	R2	470k	rcl:0207/2V
+MS20vcf	4	R3, R4, R11, R12	220	rcl:0207/2V
+MS20vcf	7	R5, R6, R7, R8, R9, R10, R17	10k	rcl:0207/2V
+MS20vcf	3	R13, R14, R15	B10k	pot-alps:ALPS_POT_VERTICAL
+MS20vcf	1	R16	A100k	pot-alps:ALPS_POT_VERTICAL
+MS20vcf	2	R18, R19	2k2	rcl:0207/2V
+MS20vcf	3	R20, R21, R23	100k	rcl:0207/2V
+MS20vcf	1	R24	1k	rcl:0207/2V
+MS20vcf	1	U$1	CV1_in	thonkiconn:WQP-PJ301M-12_JACK
+MS20vcf	1	U$2	CV2_in	thonkiconn:WQP-PJ301M-12_JACK
+MS20vcf	1	U$4	Audio IN	thonkiconn:WQP-PJ301M-12_JACK
+MS20vcf	1	U$5	Audio OUT	thonkiconn:WQP-PJ301M-12_JACK

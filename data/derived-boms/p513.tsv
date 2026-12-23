@@ -1,0 +1,7 @@
+board	qty	references	value	footprint
+0HP AND Gate REV 1	1	C1	10 nF	rcl:C025-024X044
+0HP AND Gate REV 1	4	CV1, CV2, IN, OUT	3.5MMJACK	elipech_modified:3.5MMPHONEJACK
+0HP AND Gate REV 1	1	D1		led:LED3MM
+0HP AND Gate REV 1	1	OK1	H11F1	optocoupler:DIL05
+0HP AND Gate REV 1	4	R1, R2, R3, R5	1k	resistor:0207/2V
+0HP AND Gate REV 1	2	R4, R6	1M	resistor:0207/2V

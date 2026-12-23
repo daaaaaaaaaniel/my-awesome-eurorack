@@ -247,6 +247,11 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
   C25803 0603 resistor on one through-hole footprint). Numbers on lines with no pad source to join (mostly BOMs of
   multi-board rows) are kept in the observations but give no mounting.
 
+- 2026-12-22 **BOMs generated from Eagle and EasyEDA files** (`data/derive_board_bom.py`, GitHub issue #14): 118 rows, 113 Eagle and 5 EasyEDA. p509
+  and p922 have two lists; p509's warning has a remark written by hand (`SETTLED` in the script: its schematic is an older version, by upload date and
+  firmware pins, which the script can't see). 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
+  rows whose designer's own list was linked that day still say `bom` = `-`: the value `linked` waits until the website can show it.
+
 ## Open questions from the rulings
 
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
@@ -1194,14 +1199,14 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
-The script fault behind each, the rule that would remove it, d's rulings waiting for detector v29 and the ten new blank rows are in
+The script fault behind each, the rule that would remove it, d's rulings waiting for the next detector version and the ten new blank rows are in
 GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4; d 2026-12-22). Update that issue, not this list.
 
-- Verdict overruled by hand: p1202, p1215, p1262, p918, p243, p359, p1085, p1065-p1067, p1068, p695.
+- Verdict overruled by hand: p1202, p1215, p1262, p243, p359, p1085, p1065-p1067, p1068, p695.
 - File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153.
 - Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
   p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
-- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109.
+- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109. (p918's went at v29, 2026-12-23.)
 
 Other hand tables: `photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
 

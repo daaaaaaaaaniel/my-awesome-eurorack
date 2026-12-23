@@ -1,0 +1,16 @@
+board	qty	references	value	footprint
+tone	2	C1, C9	10p	rcl:C0603K
+tone	4	C2, C3, C10, C11	22n	rcl:C050-025X075
+tone	2	C4, C12	220n	rcl:C050-025X075
+tone	2	C5, C6	100n	rcl:C025-025X050
+tone	2	C7, C8	10u	rcl:E2,5-6
+tone	2	D1, D2	1N4004	diode:DO41-10
+tone	2	GAIN_A, GAIN_B	A100k	pot-alps:ALPS_POT_VERTICAL
+tone	1	IC1	TL074D	linear:SO14
+tone	6	IN_A, IN_B, OUT_A, OUT_B, TONE_A, TONE_B	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+tone	1	JP1		pinhead:2X05
+tone	2	R2, R11	100k	rcl:R0603
+tone	2	R3, R12	1M	rcl:R0603
+tone	8	R4, R6, R9, R13, R15, R18, R19, R20	1k	rcl:R0603
+tone	4	R7, R8, R16, R17	10k	rcl:R0603
+tone	2	TONE_C_A, TONE_C_B	B100k	pot-alps:ALPS_POT_VERTICAL

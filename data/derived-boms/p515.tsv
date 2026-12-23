@@ -1,0 +1,10 @@
+board	qty	references	value	footprint
+passive LPF	1	C1	B	adafruit:C050-025X075
+passive LPF	1	C2	10 nF	rcl:C025-024X044
+passive LPF	4	CV1, CV2, IN, OUT	3.5MMJACK	elipech_modified:3.5MMPHONEJACK
+passive LPF	1	D1		led:LED3MM
+passive LPF	2	D2, D3	1N4148DO35-7	diode:DO35-7
+passive LPF	1	OK1	H11F1	optocoupler:DIL05
+passive LPF	3	R1, R2, R3	1k	resistor:0207/2V
+passive LPF	1	R4	10k	resistor:0207/2V
+passive LPF	1	R5	A	adafruit:C050-025X075

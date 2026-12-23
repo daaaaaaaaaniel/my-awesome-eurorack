@@ -1,0 +1,32 @@
+board	qty	references	value	footprint	FARNELL	MPN	OC_FARNELL	OC_NEWARK	MF	PACKAGE	SUPPLIER
+Gonies	6	ATTACK1, ATTACK2, RELEASE1, RELEASE2, SHAPE1, SHAPE2	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140							
+Gonies	1	C1	2u2	Rebel:C0603							
+Gonies	16	C2, C5, C7, C8, C9, C11, C12, C13, C14, C16, C17, C18, C20, C21, C22, C23	100n	Rebel:C0603							
+Gonies	1	C3	4u7	Rebel:C0603							
+Gonies	2	C4, C6	20p	Rebel:C0603							
+Gonies	2	C10, C19	47u	Rebel:CPOL-5	882-3014						
+Gonies	1	C15	1u	Rebel:C0603							
+Gonies	9	CVA1, CVA2, CVR1, CVR2, DAC1, DAC2, TEMPO, TR1, TR2	THONKICONN	Rebel:THONKICONN							
+Gonies	4	D3, D4, D5, D6	BAT54S	diode:SOT23							
+Gonies	1	IC1	TLV1117-33CDCY	burr-brown:SOT223	149-4942	REG1117	1097566	14P6981			
+Gonies	1	IC2	TL072D	linear:SO08							
+Gonies	1	IC3	LM4040B10	texas:DBZ_R-PDSO-G3		LM4041C12QDBZT	1771733	43K3376	TEXAS INSTRUMENT CONNECTORS		
+Gonies	1	IC4	QUAD_OPAMPD	adafruit:SO14							
+Gonies	1	L1	INDUCTOR	Rebel:0603							
+Gonies	2	LED1, LED2		Rebel:LED3MM							
+Gonies	3	Q1, Q2, Q3	BC846	transistor:SOT23							
+Gonies	1	Q4	SI2309CDS	transistor-small-signal:SOT23			1779264				
+Gonies	1	Q5	BSS123	transistor-small-signal:SOT23			1843725				
+Gonies	9	R1, R12, R13, R14, R16, R27, R28, R37, R38	1k	Rebel:0603							
+Gonies	11	R2, R3, R9, R21, R22, R23, R24, R31, R32, R33, R34	100k	Rebel:0603							
+Gonies	3	R4, R5, R10	1M	Rebel:0603							
+Gonies	4	R6, R7, R8, R11	10k	Rebel:0603							
+Gonies	1	R15	150R	Rebel:0603							
+Gonies	2	R17, R18	2k	Rebel:0603							
+Gonies	6	R19, R20, R29, R30, R39, R40	100R	Rebel:0603							
+Gonies	4	R25, R26, R35, R36	33k	Rebel:0603							
+Gonies	2	S1, S2		Rebel:SWITCH-SPDT-SALECOM-T8014							
+Gonies	1	SV1		con-lstb:MA05-2							
+Gonies	1	U1	STM32F100CBT6B	Rebel:QFP50P900X900X160-48N		STM32F100CBT6B	1838512	86R1308		LQFP-48	STMircroelectronics
+Gonies	1	X1	53048-05	con-molex:53048-05		53048-0510	9732926	57H4722	MOLEX		
+Gonies	1	Y1	8MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P					

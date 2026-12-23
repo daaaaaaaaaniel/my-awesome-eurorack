@@ -1,0 +1,16 @@
+board	qty	references	value	footprint	PROD_ID
+234_sync_clock_divider	1	C2	100n	rcl:C025-025X050	
+234_sync_clock_divider	2	C4, C5	10u	rcl:C1206K	
+234_sync_clock_divider	3	CLOCK_IN, CLOCK_OUT, RESET_IN	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	
+234_sync_clock_divider	2	D1, D2	1N4148	diode:D-2.5	
+234_sync_clock_divider	1	D3	1N4004	diode:D-2.5	
+234_sync_clock_divider	1	IC1	4022N	40xx:DIL16	
+234_sync_clock_divider	1	IC2	78L05Z	linear:TO92	
+234_sync_clock_divider	1	JP1	EURORACK PSU	pinhead:2X05	
+234_sync_clock_divider	3	LED_IN, LED_OUT, LED_RST		led:LED3MM	
+234_sync_clock_divider	1	Q1	BC547B	transistor-npn:TO92	
+234_sync_clock_divider	3	R1, R5, R6	10k	rcl:0204V	
+234_sync_clock_divider	3	R2, R3, R7	100k	rcl:0204V	
+234_sync_clock_divider	1	R4	1k	rcl:0204V	
+234_sync_clock_divider	1	S1	TL39PO	switch:TL3XPO	
+234_sync_clock_divider	1	S2	SWITCH-MOMENTARY-2PTH	SparkFun-Electromechanical:TACTILE-PTH	SWCH-08441

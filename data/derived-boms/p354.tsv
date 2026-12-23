@@ -1,0 +1,51 @@
+board	qty	references	value	footprint
+TuringBack	1	+FUSE	+FUSE	TomW:C050H075X075
+TuringBack	1	-FUSE	-FUSE	TomW:C050H075X075
+TuringBack	2	AND_1, AND_2	4081	40xx:DIL14
+TuringBack	2	BUFFER1, BUFFER2	4050	40xx:DIL16
+TuringBack	4	C1, C2, C3, C4	1n	TomW:C050-024X044
+TuringBack	2	C5, C6	10uf	SparkFun-Passives:CPOL-RADIAL-10UF-25V
+TuringBack	7	C19, C20, C21, C22, C23, C24, C25	100n	TomW:C050-024X044
+TuringBack	2	D5, D6	1N4001	diode:DO41-10
+TuringBack	2	GATES, PULSES		con-lstb:MA08-2
+TuringBack	1	IC7	TL072P	TomW:DIL08
+TuringBack	2	IC11, IC12	78L09	linear:TO92
+TuringBack	2	L1, L2	BL01RN1A	inductors:BL01RN1A
+TuringBack	2	LINK1, LINK2		con-lstb:MA03-2
+TuringBack	1	LINK3		con-lstb:MA05-2
+TuringBack	6	R1, R8, R14, R15, R16, R24	10k	TomW:0207/7
+TuringBack	1	R4	100k	TomW:0207/7
+TuringBack	1	R6	47k	TomW:0207/7
+TuringBack	2	SHIFTREG_EXT, SHIFTREG_MAIN	4015	40xx:DIL16
+TuringBack	1	SV1		TomW:MA05-2
+TuringBack	1	SWITCH_IC	4016	40xx:DIL14
+TuringFront	10	1, 2, 3, 4, 5, 6, 7, 8, CLK, PULS1		TomW:LED3MM
+TuringFront	5	C7, C8, C13, C14, C16	100n	TomW:C050-024X044
+TuringFront	1	C9	10n	TomW:C050-024X044
+TuringFront	3	C10, C11, C18	0.47uf	rcl:C050-035X075
+TuringFront	2	C12, C17	1n	TomW:C050-024X044
+TuringFront	1	C15	330pf	TomW:C050-024X044
+TuringFront	2	CHANGE, SCALE	50k	MusicThingModular:9MM_SNAP-IN_POT
+TuringFront	5	CLOCK, CV_IN, CV_OUT, NOISE-OUT, PULSE_OUT	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK
+TuringFront	1	D2	1N4148	MusicThingModular:DO35-7
+TuringFront	1	LENGTH	ALPS-SRBV	TomW:ALPS-SRBV
+TuringFront	2	LINK1, LINK2		MusicThingModular:MA03-2BACKSIDE
+TuringFront	1	LINK3		MusicThingModular:10PIN_BACKSIDE
+TuringFront	10	R1, R4, R6, R8, R13, R14, R15, R16, R17, R21	2.2k	TomW:0207/7
+TuringFront	2	R2, R9	15k	TomW:0207/7
+TuringFront	1	R3	68k	TomW:0207/7
+TuringFront	1	R5	51k	TomW:0207/7
+TuringFront	2	R7, R31	470k	TomW:0207/7
+TuringFront	3	R10, R22, R29	100k	TomW:0207/7
+TuringFront	1	R11	100k	MusicThingModular:7MM_RESISTOR
+TuringFront	4	R12, R23, R30, R35	10k	TomW:0207/7
+TuringFront	3	R18, R19, R32	1k	TomW:0207/7
+TuringFront	1	R20	3.3k	TomW:0207/7
+TuringFront	1	R26	5.1k	TomW:0207/7
+TuringFront	2	R27, R28	1.6k	TomW:0207/7
+TuringFront	1	T1	2N3904	transistor:TO92
+TuringFront	1	TL431		TomW:TO92-CLP
+TuringFront	1	U1	TL074_	MusicThingModular:DIL14
+TuringFront	1	U$2	DAC0800	TomW:DIL16
+TuringFront	1	VR1	1m	MusicThingModular:BOURNS_3362P_TRIMMER
+TuringFront	1	WRITE	T-80-T-SPDT-ON-OFF-ON	MusicThingModular:M9040P
