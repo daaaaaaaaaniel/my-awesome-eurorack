@@ -429,14 +429,15 @@ follow-up; revisions set aside already get their own flag. The three cases: REVI
 counts, the rest named as superseded; VARIANTS (SMD/THT) -> one row per variant; SUB-BOARDS (main +
 ctrl) -> pooled into one row. `data/multiboard.tsv` holds a filename guess per folder.
 
-**After ANY change to the detector, re-run it over every affected row and bump
-`detector_version`.** Mixing results from two script versions once shipped a wrong value at
-`Strong` confidence — worse than a blank, and invisible. `generate.py` now refuses stale rows.
+**Raise `detector_version` when a change to the detector gives any row another verdict or other counts** (d, 2026-12-22). Find that
+out by running it, not by reasoning: the test set, and every row the change can touch. If nothing differs, keep the version and say
+in the commit what was run. If in doubt, raise it. Mixing results from two script versions once shipped a wrong value at
+`Strong` confidence — worse than a blank, and invisible. `generate.py` refuses stale rows.
 **Per-row stamps** (d, 2026-10-23: 1,000+ stamp-only changes per upgrade hid the real ones): `detector_version` is
 the version a row was **last actually run at**. `rerun_rows.py` stamps only the rows it ran (never a row whose run
 ended in "fetch failed" - that row is kept as it was). Each new version adds one line to `CHANGED_PATHS` in
 `generate.py` naming the detector paths it changed (a regex on the start of `comp_basis`); `generate.py` refuses a
-row only when a version newer than its stamp changed that row's path. So: bump the version, write its
+row only when a version newer than its stamp changed that row's path. When you raise the version, write its
 `CHANGED_PATHS` line honestly (if unsure, it changed every path), then re-run every row the check refuses.
 
 ## CPL / SMT-assembly readiness (audit, read-only)

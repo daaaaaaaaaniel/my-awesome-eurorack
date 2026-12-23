@@ -539,8 +539,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (63 rows: Beers 26, Erica EDU 15, Synthrotek 9, Neutral Labs 4, Hack 2, 4ms 2, BMC024, Lunch Bus, Moffenzeef,
   Filther, DM77). d 14:39: Mechlab Industries Eurorack Schematics -> c705-c755 (51 rows, lineage in notes; d 14:42
   one subagent per page, evidence in data/mechlab/ on that branch). The 8 modules missed by module detection are
-  p1097-p1104 here. The compare file marks all of these HAVE. Open for d: schematic links on the NLC rows; log the
-  ~110 no-schematic vendor modules as excluded; the ~46 NEW REPO rows (outside the star list) need d's go-ahead.
+  p1097-p1104 here. Left over: the repos outside the star list are in GitHub issue #18, the commercial modules in #27. (Corrected
+  2026-12-22: this said the compare file marks all added modules HAVE, but many still say MISSING; see #27.)
 - 2026-09-26 15:03-15:25 (d): Dual VCA read `both` on smd=798 -> detector v20. Two faults: (1) SparkFun pin
   headers (`1X03`...) were counted as THT passives in Eagle; E2_PANEL now matches `:[0-9]+x[0-9]+`; (2) the
   DualVCA folder's 5 boards were pooled - `data/comp_pins.tsv` pins p596 to the Top+Bottom pair (git history:
