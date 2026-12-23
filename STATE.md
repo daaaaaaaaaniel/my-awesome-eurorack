@@ -269,7 +269,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   rule in issue #17) and the local file store. Until d decides: add no panel files to the backup and delete none. Measure from files already on disk; download a panel only
   when its size can't be found otherwise (d the same day: 'if the download is necessary, then download them'). `panel_photos.py` downloads what it doesn't find: use
   `--no-download` for comparisons and tests. On 2026-12-23 a comparison run without it fetched about 75 drawings nobody had asked for (about 38 MB, panels and others) into
-  the file store.
+  the file store; deleted the same day (d: 'lets delete them').
 - 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
   retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
   original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
