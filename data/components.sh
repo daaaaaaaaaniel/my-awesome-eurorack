@@ -29,7 +29,7 @@
 # tally always describes the commit the row records (v14). A fetch that fails is reported
 # as "fetch failed", never as an absence of files.
 # Output TSV: repo, module_scope, verdict, basis, confidence, detector_version
-DETECTOR_VERSION=29
+DETECTOR_VERSION=30
 # basename per line; xargs -d is GNU-only and fails silently on macOS (2026-10-23)
 bn(){ while IFS= read -r l; do [ -n "$l" ] && printf '%s\n' "${l##*/}"; done; }
 # PANEL_COUNT=1 (prepared 2026-09-28 for d's go, website note 0045): append " panel=N" to the
@@ -49,6 +49,7 @@ DATA="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this script's dir = rep
 python3 "$DATA/sheets.py" --require .xlsx || exit 3   # before the first line of output (d 2026-12-21)
 INV="${INV:-$DATA/inventory.tsv}"
 TREES="${TREES:-$DATA/trees}"
+BD=$(mktemp -d); trap 'rm -rf "$BD"' EXIT   # v30: the parts of the boards of one module, for board_copies.py
 python3 -S -E "$DATA/repofile.py" --check || exit 3   # store or backup missing: stop before anything is downloaded or written
 
 # panel hardware / mechanical — never counted as THT passives (KiCad footprint names)
@@ -159,6 +160,21 @@ while IFS=$'\t' read -r r dir filt extra; do
   latest(){ local in out; in=$(cat); [[ "$in" == *$'\n'* ]] || { [ -z "$in" ] || printf '%s\n' "$in"; return; }   # one file is its own latest
     out=$(python3 "$DATA/latest_files.py" <<<"$in"); grep '^#SUP' <<<"$out" | cut -f2 >> "$SUPF"; grep -v '^#SUP' <<<"$out"; }
 
+  # v30: a board whose parts are on another board of the module is not added up (board_copies.py: copies of a board, a whole
+  # board beside its halves). So all boards are read first (add_board), then tallied (count_boards).
+  bpath=(); bres=(); dups=""
+  copies(){ local out; skip=""; dups=""; [ $# -gt 1 ] || return 0   # paths -> skip: their numbers, dups: names for the basis
+    out=$(python3 "$DATA/board_copies.py" "$BD" "$@") || exit 3; { read -r skip; read -r dups; } <<<"$out"; }
+  add_board(){ bpath+=("$1"); printf '%s\n' "$2" > "$BD/${#bpath[@]}"; bres+=("$3"); }   # path, parts, part_class.py's result
+  count_boards(){ local i p kr s1 t1 i1 q1 sic p1 ps1 u1; copies "${bpath[@]}"
+    for i in "${!bpath[@]}"; do
+      [[ " $skip " == *" $((i + 1)) "* ]] && continue
+      p=${bpath[i]}; kr=${bres[i]}; read s1 t1 i1 q1 sic p1 ps1 u1 <<<"$(cut -f1 <<<"$kr")"
+      src=$1; nused=$((nused+1)); used="$used${used:+, }$(basename "$p")"; counted+="$p"$'\n'
+      smd=$((smd + s1)); tht=$((tht + t1)); thtic=$((thtic + i1)); tq=$((tq + q1)); ic=$((ic + sic))
+      pan=$((pan + p1)); pansmd=$((pansmd + ps1)); pcnt=$((pcnt + p1)); unkn=$((unkn + u1)); unk="$unk$(cut -s -f2 <<<"$kr") "
+    done; bpath=(); bres=(); }
+
   # --- 1. KiCad footprints ---
   # v27: kicad_parts.py reads each footprint's mounting from its pads; part_class.py classifies every part (the same
   # classifier for KiCad, EasyEDA, Eagle and iBOM). A faceplate PCB - named panel / faceplate / frontplate / plate, or
@@ -178,19 +194,18 @@ while IFS=$'\t' read -r r dir filt extra; do
     [ -n "$parts" ] || { nempty=$((nempty+1)); empties="$empties${empties:+, }$(basename "$p") ($(wc -c <<<"$raw") bytes)"; continue; }
     kr=$(python3 "$DATA/part_class.py" <<<"$parts"); read s1 t1 i1 q1 sic p1 ps1 u1 <<<"$(cut -f1 <<<"$kr")"
     if [ $((s1 + t1 + i1 + q1)) -eq 0 ] && grep -qiE "$FACEPLATE" <<<"$p"; then faces="$faces${faces:+, }$(basename "$p")"; continue; fi
-    src="kicad footprints"; nused=$((nused+1)); used="$used${used:+, }$(basename "$p")"; counted+="$p"$'\n'
-    smd=$((smd + s1)); tht=$((tht + t1)); thtic=$((thtic + i1)); tq=$((tq + q1)); ic=$((ic + sic))
-    pan=$((pan + p1)); pansmd=$((pansmd + ps1)); pcnt=$((pcnt + p1)); unkn=$((unkn + u1)); unk="$unk$(cut -s -f2 <<<"$kr") "
+    add_board "$p" "$parts" "$kr"
   done < <(latest <<<"$kpcbs")
+  count_boards "kicad footprints"
 
   # A KiCad board with no circuit parts (panel parts only) does not hide a circuit drawn in another footprint source
   # (fc6e6e5, Testbild-synth/headphone: a KiCad panel beside an EasyEDA circuit): set it aside and try the others.
   # v27: if none of them decides, the KiCad board does - verified no SMD parts -> THT (v22). Before v27 it was dropped
   # for good: the basis said "no .kicad_pcb" and the v22 rule never fired for a KiCad board (p95, p251, p69).
-  kheld=""
+  kheld=""; kdups=""
   if [ "$src" = "kicad footprints" ] && [ $((smd + tht + thtic + tq)) -eq 0 ]; then
     kheld="$used|$nused|$pan|$pansmd|$pcnt"; src=""; used=""; nused=0; pan=0; pansmd=0; pcnt=0
-    kcounted=$counted; counted=""
+    kcounted=$counted; counted=""; kdups=$dups; dups=""
   fi
   # --- 1b. EasyEDA JSON (no KiCad) ---
   # PCB JSON preferred (docType 3); schematic JSON only when no PCB JSON exists, so parts are
@@ -229,13 +244,15 @@ while IFS=$'\t' read -r r dir filt extra; do
     use=${epcb:-$esch}
     [ -z "$use" ] && [ -n "$ezd" ] && rm -rf "$ezd"
     if [ -n "$use" ]; then
-      eparts=$(while IFS= read -r j; do
-        [ -n "$j" ] || continue
+      mapfile -t ue <<<"${use%$'\n'}"
+      for i in "${!ue[@]}"; do j=${ue[i]}
         if [[ "$j" == *.zip!* ]]; then
-          zn=$(grep -nxF "${j%%!*}" < <(head -6 <<<"$zips") | head -1 | cut -d: -f1)
-          python3 "$DATA/easyeda_parts.py" < "$ezd/$zn/${j#*!}"
-        else python3 "$DATA/easyeda_parts.py" < "${ejf[$j]}"; fi
-      done <<<"$use")
+          zn=$(grep -nxF "${j%%!*}" < <(head -6 <<<"$zips") | head -1 | cut -d: -f1); ef="$ezd/$zn/${j#*!}"
+        else ef=${ejf[$j]}; fi
+        python3 "$DATA/easyeda_parts.py" < "$ef" > "$BD/$((i + 1))"
+      done
+      copies "${ue[@]}"; use=""; eparts=""   # v30
+      for i in "${!ue[@]}"; do [[ " $skip " == *" $((i + 1)) "* ]] || { use+="${ue[i]}"$'\n'; eparts+="$(cat "$BD/$((i + 1))")"$'\n'; }; done
       [ -n "$ezd" ] && rm -rf "$ezd"
       src="easyeda $( [ -n "$epcb" ] && echo pcb || echo schematic ) json$( [ -n "$ezd" ] && echo ' (zipped)' )"
       counted=$(sed 's/\(\.zip\)!.*/\1/' <<<"$use")
@@ -263,10 +280,9 @@ while IFS=$'\t' read -r r dir filt extra; do
       [ -n "$eparts" ] || { nempty=$((nempty+1)); empties="$empties${empties:+, }$(basename "$b") (not XML or no elements, $(wc -c <<<"$raw") bytes)"; continue; }
       kr=$(python3 "$DATA/part_class.py" <<<"$eparts"); read s1 t1 i1 q1 sic p1 ps1 u1 <<<"$(cut -f1 <<<"$kr")"   # v27
       if [ $((s1 + t1 + i1 + q1)) -eq 0 ] && grep -qiE "$FACEPLATE" <<<"$b"; then faces="$faces${faces:+, }$(basename "$b")"; continue; fi
-      src="eagle packages"; counted+="$b"$'\n'; nused=$((nused+1)); used="$used${used:+, }$(basename "$b")"
-      smd=$((smd + s1)); tht=$((tht + t1)); tq=$((tq + q1)); thtic=$((thtic + i1)); ic=$((ic + sic)); pan=$((pan + p1)); pansmd=$((pansmd + ps1)); pcnt=$((pcnt + p1))
-      unkn=$((unkn + u1)); unk="$unk$(cut -s -f2 <<<"$kr") "
+      add_board "$b" "$eparts" "$kr"
     done < <(grep -iE '\.brd$' <<<"$files" | latest)
+    count_boards "eagle packages"
   fi
 
   # --- 1d. Interactive HTML BOM (iBOM), v21 (d 2026-09-26) ---
@@ -287,7 +303,7 @@ while IFS=$'\t' read -r r dir filt extra; do
 
   # v27: no EasyEDA / Eagle / iBOM source decided - the KiCad board set aside above decides (panel parts only)
   if [ -z "$src" ] && [ -n "$kheld" ]; then
-    IFS='|' read -r used nused pan pansmd pcnt <<<"$kheld"; src="kicad footprints"; smd=0; tht=0; thtic=0; tq=0; ic=0; counted=$kcounted
+    IFS='|' read -r used nused pan pansmd pcnt <<<"$kheld"; src="kicad footprints"; smd=0; tht=0; thtic=0; tq=0; ic=0; counted=$kcounted; dups=$kdups
   fi
 
   # --- 2. BOM fallback ---
@@ -364,6 +380,7 @@ while IFS=$'\t' read -r r dir filt extra; do
   fi
 
   [ "$smd" -eq 0 ] && [ "$pansmd" -gt 0 ] && [ $((tht + thtic + tq)) -gt 0 ] && src="$src [SMD only in panel parts: $pansmd]"   # v27
+  [ -n "$dups" ] && src="$src [parts already on a counted board, not counted: $dups]"   # v30
   [ -s "$SUPF" ] && src="$src [superseded, not counted: $(bn < "$SUPF" | sort -u | paste -sd, - | sed 's/,/, /g')]"
   rm -f "$SUPF"
   # --- verdict (user, 2026-09-26, revised the same day) ---

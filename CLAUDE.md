@@ -335,6 +335,12 @@ drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai wi
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
 
+**Detector v30** (d, 2026-12-23: 'this is a bug'): **parts drawn in two board files count once.** A board (KiCad, Eagle, EasyEDA) whose parts are on
+another counted board of the module is left out: a copy of the board, or the halves beside the whole design. `data/board_copies.py` compares the
+parts, never the file names; its rule and the measurements behind it are at its top. The basis names what was left out and where its parts are:
+`[parts already on a counted board, not counted: board-A.brd (on board.brd)]`, and the audit queues the row for review. The larger board stays, so
+an experimental version with extra parts wins over the real one: pin such a row in `data/comp_pins.tsv` (p540). Test: `python3 data/board_copies_test.py`.
+
 **Detector v29** (d, 2026-12-23): KiCad footprint names and references that hold a space are read in full. The reader stopped at the
 first space, so 'control board:DIL16' was only 'control' and STRACHEY (p275) had 2 DIP chips instead of 12. `kicad_parts.py`, the parts
 table and the generated parts lists now share one function, `footprint_texts()` in `derive_bom.py`. Every KiCad row was re-run.

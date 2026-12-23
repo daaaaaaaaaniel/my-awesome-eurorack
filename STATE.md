@@ -1212,6 +1212,15 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - The parts table was rebuilt for all modules: 13 modules gained the lines of their new BOMs, p95 its missing board. p1066 and p1067 lost 274 lines each: they share
     a folder with p1065 and their files can't be told apart (same rule as the clean-up of 2026-12-22); `part-mounts.tsv` didn't change.
   - *Not read by the parts table*: the BOMs of p1079 p1080 (no header row) and p776 (its reference column is called 'Name').
+- 2026-12-23 **Detector v30: parts drawn in two board files count once** (d: 'this is a bug'). How it works: top of `data/board_copies.py`; tests:
+  `data/board_copies_test.py`. All 1,017 detector rows re-run in the container: 1 answer changes, 22 rows get other counts, nothing else.
+  - *Answer*: p754 Multimult both -> SMD.
+  - *Copies of a whole board*: p284 p358 p399 p745 p752 p753 p754 p757 p759 p761 p763 p1138. *A whole board beside parts of it*: p300 p356 p395 p748 p851 p921 p1130.
+    *Versions of one board*: p72 (two sizes), p540, p1088 (Analog / Photon).
+  - *Stamps*: only the 691 KiCad / EasyEDA / Eagle rows; the others gave the same text.
+  - *Not caught, on purpose*: p308 (1U board in two formats; half the parts are numbered differently), p594 (CLK, ClockGenerator), p918 Wobbler (three versions of
+    one board: same references, but the values are written differently in each file; which one counts needs a look). None would change an answer.
+  - *Pins no longer needed for the count*: p1151 p1152 p1193. They stay: they name the board that gets built.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 

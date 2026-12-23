@@ -58,7 +58,7 @@ WEB_LINKS = {}
 for _r in _tsv("web-links.tsv"): WEB_LINKS.setdefault(_r["page"], set()).add(_r["link"])
 def is_web(m): return m["sha"].startswith("sha256:")
 
-DETECTOR_VERSION = "29"
+DETECTOR_VERSION = "30"
 # Per-row stamps (d 2026-10-23): detector_version is the version a row was last actually run at, so an
 # upgrade rewrites only the rows it re-ran. Each version names the detector paths it changed, as a regex on
 # the start of comp_basis; a row is stale only when a version newer than its stamp changed its row's path.
@@ -80,6 +80,9 @@ CHANGED_PATHS = {
     "29": r"kicad footprints",            # KiCad footprint names and references that hold a space are read in full.
                                           # The 11 rows of other paths with a KiCad board in scope (set aside or a faceplate)
                                           # were run too, 2026-12-23: same text, so this line leaves them out
+    "30": r"(kicad footprints|easyeda|eagle)",
+                                          # a board whose parts are on another counted board of the module is left out
+                                          # (board_copies.py)
 }
 def stale_by(stamp, basis):
     """versions newer than stamp that changed the detector path this basis came from"""
@@ -256,6 +259,10 @@ for i,m in enumerate(mods, start=n_frozen+1):
     if ms:
         fu = (f"**review components**: set aside as older revisions of the same board - confirm they are "
               f"not different modules: {ms.group(1)}. " + fu).strip()
+    mc = re.search(r"\[parts already on a counted board, not counted: ([^\]]*)\]", m["comp_basis"])
+    if mc:
+        fu = (f"**review components**: left out because their parts are on another counted board - confirm they are copies, "
+              f"halves or versions of it: {mc.group(1)}. " + fu).strip()
     # Multi-board rule (d via Fable 0130, applied 2026-09-26 pending d's yes; board + panel PCB is
     # exempt): 2+ non-panel board files pooled into one row are always queued for review - the
     # names cannot tell sub-boards from variants or different modules.
