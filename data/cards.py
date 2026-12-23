@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bulk-run helper 1/2: next N todo module dirs -> compact review cards + prefilled drafts.
 
-  python3 data/cards.py N            # prints cards, writes data/drafts/current.json
+  docker/run.sh python3 data/cards.py N   # prints cards, writes data/drafts/current.json (find_boms.py needs its pdftotext)
 
 Mechanical columns are drafted from the prefetch (components-out.tsv, readme-extracts/,
 trees/, inventory.tsv): sha, date, link, components/*, layout, schematic, license (+basis),
@@ -13,6 +13,7 @@ import csv, json, os, re, subprocess, sys
 from collections import Counter
 from datetime import datetime
 from urllib.parse import quote
+from find_boms import BOMDIR, BOMF, find
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 15
@@ -123,10 +124,6 @@ def license_of(sec):
 SCH = re.compile(r"(sch|schem|circuit)[^/]*\.(pdf|png|jpe?g|svg)$", re.I)
 EDA = re.compile(r"\.(kicad_pcb|kicad_sch|kicad_pro|pro|sch|brd|dch|dip|fzz|json|epro)$", re.I)
 GERB = re.compile(r"gerber|\.(gbr|gtl|gbl|gko|gm1|drl)$|(gerb|fab|pcb|jlc|seeed|pcbway|oshpark|board|panel)[^/]*\.zip$", re.I)
-# v20: HTML inside a bom/ or ibom/ folder is a BOM whatever its name (iBOM writes bom/<board>.html)
-BOMDIR = re.compile(r"(^|/)i?bom/[^/]+\.html?$", re.I)
-# d 2026-09-26 16:32: also "bill of materials" spelled out (EuroPi: bill_of_materials.md) and singular "part list"
-BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|pdf|html?)$|ibom[^/]*\.html?$", re.I)
 
 def latest(paths):
     if len(paths) < 2: return paths[0] if paths else ""
@@ -195,6 +192,11 @@ for i, r in enumerate(pick):
     for l in ([] if same else br_sig): print(f"   brand: {re.sub(r'^[0-9]+:', '', l).strip()[:140]}")
     print(f"   sch: {sch.split('/blob/'+br+'/')[-1][:80] if sch.startswith('http') else sch or '-'}"
           + (f" (of {len(schs)})" if len(schs) > 1 else "") + f" | layout: {' + '.join(lay) or '-'} | bom: {len(bomf)}")
+    # d 2026-12-22 (issue 22): no BOM file in the folder - the places where the designer may give one. Open them; a real one
+    # goes in data/bom-links.tsv once the row has its id
+    if not bomf:
+        for p in find(repo, iv.get("sha", ""), d, name)[:6]: print(f"   OPEN THIS (BOM?): {p[:150]}")
+        print("   LOOK ON GITHUB (BOM?): the repo's releases, wiki and other branches - the file list doesn't show them (p375 p1122 p1095)")
     # 2026-09-26 (d: COEUR_MAIN.pdf was a schematic the name filter missed): when no schematic was
     # recognised by name, list the other PDFs so the review OPENS them (pdfinfo Creator Eeschema/EAGLE,
     # or render page 1) before leaving the cell blank / x.

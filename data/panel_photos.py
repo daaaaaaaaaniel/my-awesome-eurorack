@@ -20,7 +20,7 @@ photos  space-separated /blob/ links to raster images in the module's scope that
         or layout images, build/placement maps, factory test references, images in firmware /
         software / releases folders, and not panel drawings (png/gif/svg named panel/faceplate).
         Measured and stated HP that disagree give "HP ?" with both in panel_basis.
-build   build-guide links (d, 2026-09-26 17:11): documents (pdf, md, html, txt, docx, odt) whose file
+build   build-guide links (d, 2026-09-26 17:11; also those elsewhere in the repo whose path names the module, d 2026-12-22): documents (pdf, md, html, txt, docx, odt) whose file
         name says build / assembly / construction / instructions / how-to / soldering / kit guide, or
         that sit in a folder named so; plus, for a series of build-step photos (images in a build /
         assembly / kit / steps folder, or 4+ numbered images beside a build document), ONE /tree/ link
@@ -34,7 +34,7 @@ because panels and photos usually sit beside it.
 import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); import repofile, scope as SCOPE
+sys.path.insert(0, HERE); import find_boms, repofile, scope as SCOPE
 CHECK = "--no-content-check" not in sys.argv
 if CHECK:
     try: import photo_check as PC
@@ -264,6 +264,17 @@ def scope_files(repo, md):
             files = sorted(set(files) | {f for f in tree if f.startswith(parent + "/")})
     return scope, files
 
+def is_guide(path):
+    """path: within the module's folder"""
+    name = path.rsplit("/", 1)[-1]
+    return bool(DOC.search(path) and (BUILD_NAME.search(name) or BUILD_DIR.search("/" + path)) and not NOT_BUILD.search("/" + path) and not NOT_BUILD_NAME.search(name))
+
+def guides_elsewhere(repo, md, module_name, files):
+    """build guides outside the module's own files whose path names the module (p512: Build_Instructions/0HP_0ttenuator/...;
+    d 2026-12-22, issue 22), except those in another module's folder"""
+    others = tuple(d + "/" for _, d in SCOPE.moduledirs(repo) or [] if d not in (".", md))
+    return [f for f in find_boms.places(repo, md, module_name, elsewhere=True) if is_guide(f) and f not in files and not f.startswith(others)]
+
 def norm(name):
     b = name.rsplit("/", 1)[-1].rsplit(".", 1)[0].lower()
     b = re.sub(r"\d{4}-\d{2}-\d{2}(_\d+)?|\bv\d+(\.\d+)*\b|\brev\s?\w+\b|panel|front|face ?plate|pcb|main|board|gerbers?|final|_bom|\bbom\b", " ", b)
@@ -355,8 +366,8 @@ def row(rid, repo, md, hint=""):
         panel = "0HP" + (f" · {' + '.join(kinds)}" if pf else "")
         basis = f'stated in module folder "{md}" (0HP module, d 2026-09-28 08:24)' + (f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) if pf else "")
     # ---- build guides ----
-    bdocs = [f for f in files if DOC.search(f) and (BUILD_NAME.search(rel(f).rsplit("/", 1)[-1]) or BUILD_DIR.search("/" + rel(f)))
-             and not NOT_BUILD.search("/" + rel(f)) and not NOT_BUILD_NAME.search(rel(f).rsplit("/", 1)[-1])]
+    bdocs = [f for f in files if is_guide(rel(f))]
+    named = guides_elsewhere(repo, md, NAMES.get(rid, ""), files)
     im = [f for f in files if IMG.search(f)]
     bimg = [f for f in im if BUILD_DIR.search("/" + rel(f)) or re.search(r"assembly|assembling|build[-_ ]?step|(^|[^a-z])step[-_ ]?\d", rel(f).rsplit("/", 1)[-1], re.I)]
     # numbered photo series ("1-tools.jpg", "10-teensy.jpg") beside a build document are its steps
@@ -364,9 +375,9 @@ def row(rid, repo, md, hint=""):
         numbered = [f for f in im if re.match(r"\d{1,3}[-_ .]", f.rsplit("/", 1)[-1]) and f not in bimg]
         if len(numbered) >= 4: bimg += numbered
     bdirs = sorted({f.rsplit("/", 1)[0] if "/" in f else "." for f in bimg})
-    blinks = [f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}" for f in bdocs] + \
+    blinks = [f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}" for f in bdocs + named] + \
              [f"https://github.com/{repo}/tree/{br}/{urllib.parse.quote(d, safe='/')}" for d in bdirs if d != "."]
-    bbasis = (f"{len(bdocs)} document(s)" + (f", {len(bimg)} build-step photo(s) in {len(bdirs)} folder(s)" if bimg else "")) if blinks else ""
+    bbasis = (f"{len(bdocs + named)} document(s)" + (f", {len(named)} of them outside the module's folder, by the module's name" if named else "") + (f", {len(bimg)} build-step photo(s) in {len(bdirs)} folder(s)" if bimg else "")) if blinks else ""
     # ---- photos ----
     # a build-step image whose NAME says the module is finished also goes in photo, and stays in the build folder
     # (d, 2026-09-28 09:49: "finished", "complete", "done", "final", "assembled"; 18:47: any name containing the

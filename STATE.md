@@ -1196,6 +1196,17 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     folders, only p851 changes: a whole-folder search counted 5 boards (758 SMD parts), now 2 (244, as recorded). Verdict SMD both ways; still v28.
   - *New remarks saved* in 71 rows (d: 'its ok to merge in the improved version'), from a container run: only `comp_basis` changed, and p1110's stamp (27 -> 28).
     A second run reports no difference.
+- 2026-12-23 **BOMs that aren't a BOM file in the module's folder** (GitHub issue #22; d: 'its worth finding all the BOMs that we've missed'). How to look:
+  CLAUDE.md, 'BOMs that aren't a BOM file'. Of 410 modules without a BOM, 47 have one now, each opened before linking:
+  - *26 as files of the repo* (`bom` = y).
+  - *16 inside a build guide, README or drawing*: p199 p200 p282 p331-p335 p406 p460 p471 p923 p926 p929 p950 p1127.
+  - *5 outside the pinned files*: p375 (release), p1122 (wiki), p1095 (branch gh-pages), p405 p1155 (makers' pages). `bom` stays `-` on these 21: the value
+    `linked` waits until the website can show it.
+  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510 p511. Only p280's list was seen; Octopart asks for a security check.
+  - Build guides outside the module's folder: p119 p120 p366 p512-p517.
+  - *Not done*: the link lines of generated lists that still say 'the repo ships no BOM file' where one is known now (p13 p233 p234 p282 p311 p312 p330 p406 p533
+    p776 p851 p889 p898 p923 p926 p929 p1078-p1081, and from before p297 p325 p360 p429-p431 p459 p462 p463), and the parts table, which gets the 19 new lines of
+    `html-boms.tsv` at its next run.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 

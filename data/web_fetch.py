@@ -78,6 +78,7 @@ def fetch(url, found_on="", again=False):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (eurorack-open-source table; evidence fetch)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         body, status, final, ctype = r.read(), r.status, r.geturl(), r.headers.get("Content-Type", "")
+    if urllib.parse.urlsplit(final).hostname == "release-assets.githubusercontent.com": final = final.split("?")[0]   # a file of a GitHub release (p375): the rest is a signature that expires within the hour
     sha = hashlib.sha256(body).hexdigest()
     repofile._add(os.path.join(cache, sha), body)   # whole or not at all; a copy already there is left as it is
     rec = {"url": url, "final_url": final, "status": str(status), "content_type": ctype, "bytes": str(len(body)),

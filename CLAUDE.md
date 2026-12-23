@@ -46,7 +46,8 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   `data/photo-excludes.tsv`. Known misses: colourful 2D layout plots and some panel renders (~5%).
   **`build guide`** (d, 2026-09-26 17:11; 13th column) = links to build-guide documents (pdf/md/html/txt/docx
   named or filed as build / assembly / construction / instructions / how-to / soldering; not READMEs, BOMs,
-  schematics, user manuals or anything under firmware/software folders) plus ONE `/tree/` link per folder
+  schematics, user manuals or anything under firmware/software folders; a guide elsewhere in the repo counts when its path
+  names the module, d 2026-12-22) plus ONE `/tree/` link per folder
   of build-step photos (a build / assembly / kit / steps folder, or 4+ numbered images beside a build
   document). Those step photos are not repeated in `photo`; "assembled" folders are finished-module
   photos and stay in `photo`. **Except a step image whose name contains finished / finish / complete(d) /
@@ -704,6 +705,11 @@ BOM presence is unremarkable and gets no CSV column.
 (`/savecartpro/`), a Digi-Key list or an LCSC / Octopart BOM linked from a README goes in `data/bom-links.tsv` (kinds
 `Mouser cart`, `Tayda cart`, ...) and the row gets `bom` = y. `data/readme_links.py` writes them there itself: it owns only
 the lines whose basis starts "from README (readme_links.py): " and never touches other lines (hand-added carts stay).
+
+**BOMs that aren't a BOM file in the module's folder** (d, 2026-12-22, issue 22): in a README, a build guide, a drawing, a Google Sheet, a table named after
+its board. `docker/run.sh python3 data/find_boms.py [--ids=p1]` lists where to look for modules without a BOM; `cards.py` shows the same for new modules
+('OPEN THIS (BOM?)'). **Open each one before linking it**: is it a parts list, for this module and this version of the board? Then add it to
+`data/bom-links.tsv`, saying what differs from the board. A BOM that is a file of the repo also sets `bom` = y.
 
 **BOMs generated from the schematic** (d, 2026-09-28 19:01) - for rows whose repo ships NO BOM file. `data/derive_bom.py`
 reads the board's root KiCad schematic(s) (.kicad_sch, or KiCad 4/5 .sch; sub-sheets followed, multi-instance sheets
