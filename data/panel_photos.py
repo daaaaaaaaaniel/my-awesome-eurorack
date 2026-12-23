@@ -88,9 +88,10 @@ NOT_BUILD = re.compile(r"ibom|/(firmware|software|src|code|lib|libraries|\.githu
 PANEL_DRAW = re.compile(r"panel|face[_ -]?plate|front[_ -]?plate", re.I)
 # row id -> module name, for HP stated in the name (read once; empty when modules.tsv is not beside this script)
 try:
-    NAMES = {r["id"]: r["module_name"] for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modules.tsv"), newline=""), delimiter="\t")}
+    MODS = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modules.tsv"), newline="", encoding="utf-8"), delimiter="\t"))
+    NAMES = {r["id"]: r["module_name"] for r in MODS}
 except OSError:
-    NAMES = {}
+    MODS = []; NAMES = {}
 ZERO_HP = re.compile(r"(?<![0-9a-z.])0\s?[-_]?hp(?![a-z])", re.I)   # "0HP", not "10HP" / "20HP"
 HP_NAME = re.compile(r"(?<![0-9a-z])(\d{1,2})\s?[-_]?hp(?![a-z])", re.I)
 HP_TEXT = re.compile(r"(?<![0-9.])(\d{1,2})\s?(?:-\s?)?hp\b", re.I)
@@ -372,6 +373,53 @@ def norm(name):
     b = re.sub(r"\d{4}-\d{2}-\d{2}(_\d+)?|\bv\d+(\.\d+)*\b|\brev\s?\w+\b|panel|front|face ?plate|pcb|main|board|gerbers?|final|_bom|\bbom\b", " ", b)
     return re.sub(r"[^a-z0-9]", "", b)
 
+# ---------- folders that hold several modules (2026-12-23) ----------
+# Each file goes to the module it is named after: by the module's own board files (comp_basis) and its name. The longest
+# match wins, so 2xVCA_SMD_6HP_panel.svg goes to 2xVCA (SMD) and not to 2xVCA. A tie goes to all of them (an SMD and a
+# THT version with one panel). A file named after none of them is left out. Test: data/panel_shared_test.py
+SHARED = {}
+def add_module(rid, repo, md, name, comp_basis):
+    m = re.search(r"\(files=\d+: (.*?)\): smd=", comp_basis or "")
+    v = SHARED.setdefault((repo, (md or ".").strip("/") or "."), [])
+    v[:] = [x for x in v if x[0] != rid] + [(rid, name or "", tuple(sorted(m.group(1).split(", "))) if m else ())]
+
+def words(name):
+    b = re.sub(r"(?<![0-9a-z])\d{1,2}\s?hp(?![a-z])|(?<=[-_ ])\d+\.\d+(?=[-_ ]|$)", " ", name.lower())      # sizes and versions: 4520-1.0-6HP-panel
+    b = re.sub(r"\d{4}-\d{2}-\d{2}(_\d+)?|\bv\d+(\.\d+)*\b|\brev\s?\w+\b|panel|front|face ?plate|pcb|main|board|gerbers?|final|_bom|\bbom\b", " ", b)
+    return re.findall(r"[a-z0-9]+", b)
+
+def match(f, stem, is_name):
+    """how many characters of the file name `f` (words) and of a module's board or name (words) agree; 0 = not its file"""
+    a, b = "".join(f), "".join(stem)
+    if not a or not b: return 0
+    if a.startswith(b) and (len(b) >= 4 or not is_name): return len(b)
+    if b.startswith(a) and (len(a) >= 4 or stem[:len(f)] == f): return len(a)                 # 234-1.0-4HP-panel, 234_sync_clock_divider
+    return 0
+
+def own_files(rid, repo, md, files, alone=None):
+    """`alone`, a set, receives the files that go to this module only"""
+    mods = SHARED.get((repo, (md or ".").strip("/") or "."), [])
+    if len(mods) < 2 or rid not in [m[0] for m in mods]: return files
+    if mods[0][2] and len({m[2] for m in mods}) == 1: return files                              # one board that holds all of them
+    stems = {i: [(words(b.rsplit("/", 1)[-1].rsplit(".", 1)[0]), False) for b in boards] + [(words(name.replace("/", " ")), True)] for i, name, boards in mods}
+    out = []
+    for f in files:
+        w = words(f.rsplit("/", 1)[-1].rsplit(".", 1)[0])
+        score = {i: max(match(w, st, nm) for st, nm in v) for i, v in stems.items()}
+        if score[rid] and score[rid] == max(score.values()):
+            out.append(f)
+            if alone is not None and list(score.values()).count(score[rid]) == 1: alone.add(f)
+    return out
+
+for _r in MODS: add_module(_r["id"], _r["repo"], _r["module_dir"], _r["module_name"], _r["comp_basis"])
+
+# Panel sizes read by hand (data/panel-sizes.tsv: id, hp, basis), for a drawing the script cannot settle, e.g. one file
+# with the panels of two modules (p1178). They beat a measured size, so a new run keeps them.
+SIZES = {}
+if os.path.exists(os.path.join(HERE, "panel-sizes.tsv")):
+    for _l in open(os.path.join(HERE, "panel-sizes.tsv"), encoding="utf-8").read().splitlines()[1:]:
+        if _l.strip() and not _l.startswith("#"): _f = _l.split("\t"); SIZES[_f[0]] = (_f[1], _f[2])
+
 def row(rid, repo, md, hint=""):
     if repo not in INV: return [rid, "", "repo not in inventory", "", "", "", ""]
     br = INV[repo].get("default_branch", "main").strip() or "main"
@@ -383,8 +431,11 @@ def row(rid, repo, md, hint=""):
     stems = [norm(h) for h in hint.split("|") if norm(h)] if hint else []
     if stems:
         files = [f for f in files if any(norm(f).startswith(st) or st.startswith(norm(f)) and len(norm(f)) >= 4 for st in stems)]
+    alone = set()
+    if not stems: files = own_files(rid, repo, md, files, alone)
     # ---- panel ----
     pf = [f for f in files if PANELW.search(rel(f)) and kind(f)]
+    pf = [f for f in pf if f in alone] or pf                                       # its own panel, else one it shares (Quad VCA / Quad VCA (no pots))
     pf += [f for f in files if (repo, f) in INCL and f not in pf and kind(f)]      # d's hand additions
     pf += [f for f in INCLID.get(rid, []) if f not in pf and kind(f)]             # ... row-targeted, any folder
     if SKIPP.get(rid):                                                               # skipped panel folders of this row
@@ -443,6 +494,9 @@ def row(rid, repo, md, hint=""):
             label = f"{stated[0]}HP"; basis = f"stated in {src}" + (" (" + ", ".join(f for f in pf if HP_NAME.search(f))[:200] + ")" if src == "file/folder name" else "")
         else:
             label = "HP ?"; basis = "no measurable outline" + (f"; {src}" if src else "") + (f"; names state {stated}" if len(stated) > 1 else "")
+        if rid in SIZES:
+            if not label.startswith("HP ?") and label != SIZES[rid][0]: print(f"panel_photos.py: {rid} measures {label}, but data/panel-sizes.tsv says {SIZES[rid][0]}: look again", file=sys.stderr)
+            label, basis = SIZES[rid]
         panel = f"{label} · {' + '.join(kinds)}"
         basis += f" | panel files ({len(pf)}): " + ", ".join(pf[:8]) + (" ..." if len(pf) > 8 else "")
         if svg_outline_hits:
@@ -505,7 +559,10 @@ def row(rid, repo, md, hint=""):
     return [rid, panel, basis, links, pbasis if (im or extra) else "", " ".join(blinks), bbasis]
 
 if __name__ == "__main__":
+    # stdin: id, repo, module_dir, then if wanted: hint, and for a module not yet in modules.tsv its name and comp_basis
     rows = [l.rstrip("\n").split("\t") for l in sys.stdin if l.strip()]
+    for r in rows:
+        if len(r) > 5: add_module(r[0], r[1], r[2], r[4], r[5]); NAMES[r[0]] = r[4]
     ck = [a[len("--checks="):] for a in sys.argv if a.startswith("--checks=")]
     with cf.ThreadPoolExecutor(8) as ex:
         for out in ex.map(lambda r: row(*r[:4]), rows):

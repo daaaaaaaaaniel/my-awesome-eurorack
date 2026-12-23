@@ -913,7 +913,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   in Testbild-synth HAGIWO x2, microresearch/ERD, L71 small_projects / Logic / 2xVCA) and the targeted run passed
   no per-row hint, so each row pooled its siblings' panel files (e.g. L71 Logic's three panels -> "HP ?" on all).
   NOT applied. Shared-folder rows therefore have not had the SVG-outline rule applied; doing so needs the per-row
-  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either).
+  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either). DONE 2026-12-23, see there.
 
 - 2026-09-28 01:24 (d): maker `tkilla64` is **MeeBilt** (Tindie store tindie.com/stores/tkilla64); 22 rows p721-p742,
   lineage credits keep their original (`Roland + MeeBilt`, ...); creator_basis cites d.
@@ -1218,8 +1218,14 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   lacks one of its two switches, so p201 has no panel.
 - 2026-12-23 **`panel_photos.py` measures the outline drawn in an SVG**, not only the page it is on (3U only; two widths in one file give no size), and measures backup
   copies last. Compared on all 105 modules with an SVG panel: no known size changed. 14 modules went from `HP ?` to a size: p225 p227 p363 p522 p523 p851 p912 p925 p1109
-  p1162 p1176 p1179 by the script, p1052 and p1178 by hand (their folder or file also holds another module's panel). Test: `python3 data/panel_svg_test.py`.
+  p1162 p1176 p1179 by the script, p1178 by hand (its drawing also holds another module's panel). Test: `python3 data/panel_svg_test.py`.
   *Not done*: an SVG whose name doesn't say panel is still only found when its page has panel size.
+- 2026-12-23 **Folders with several modules: `panel_photos.py` gives each file to the module it is named after** (d: 'Yes, fix it'), by the board files in `comp_basis` and
+  the module name; the longest match wins, a tie goes to both. `commit_chunk.py` passes the same for new modules. Sizes read by hand are in `data/panel-sizes.tsv` and
+  survive a new run (p1178). Re-run on every module with a panel: the 552 with their own folder unchanged. New: p85 2HP, p794 10HP, p795 8HP, p1058 6HP, p1059 4HP,
+  p1068 6HP; p1052 now by the script. Tests: `data/panel_shared_test.py`, `data/panel_svg_test.py`.
+  *Not done*: p213 p214 p215 p216 p946 wait for three drawings that aren't downloaded. p899's panel `.brd` is an old KiCad file, which the script would call Eagle. Photos in
+  these folders weren't touched: a new run finds some for p180 p213-p216 p321 p322 p900, and takes the THT version's photos off p60 and p84.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
