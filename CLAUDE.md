@@ -557,7 +557,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   1. *Small fix*: the quick tests (`data/part_class_test.py`, `data/repofile_test.py`) and the fixed set of test modules.
   2. *Change to how one kind of source file is read*: the same, and every module that uses that kind (`rerun_rows.py --basis=REGEX`).
   3. *New detector rules, or a rebuilt detector*: every module.
-  Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
+  Finished small fixes can share one full run, but don't wait for more of them; it comes before their results change the table. There is no time limit on checks: keep them
   quick while building, thorough when it matters. **The fixed set is `data/test-rows.tsv`** (2026-12-22): 100 modules of every kind of
   source file, each with the reason it is in the set. Run it with `docker/run.sh python3 data/rerun_rows.py --test-set`; it must report 0
   changed verdicts (`HELD` on p243, p359 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
@@ -595,8 +595,10 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
-- **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
-  and lets not run the full check until substantial work has been done to warrant that').
+- **Full checks are a normal part of the work** (d, 2026-12-23: 'We don't need to run them after every change, but they are not something to avoid'). Run one
+  when finished work is ready for `main`. Never put work off because a full check is coming or hasn't been done yet, and don't save up work for one. It takes
+  about 15 to 35 minutes; other work goes on meanwhile.
+- **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
   version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
   So a push normally goes to the work branch only. After a full check (every module re-run, 0 unexplained changes; tests pass; the table builds) `main` moves to
