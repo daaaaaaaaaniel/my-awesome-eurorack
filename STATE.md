@@ -1189,6 +1189,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *Re-run in the container*: the test set (100 rows) and the 444 detector rows with a zip or backup folder: 0 verdict changes.
   - *Dated folders too* (d: 'sounds good to me'): a folder named like such a zip, inside a backup folder, is one unzipped. Compared on all 1,011 module
     folders, only p851 changes: a whole-folder search counted 5 boards (758 SMD parts), now 2 (244, as recorded). Verdict SMD both ways; still v28.
+  - *New remarks saved* in 71 rows (d: 'its ok to merge in the improved version'), from a container run: only `comp_basis` changed, and p1110's stamp (27 -> 28).
+    A second run reports no difference.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
