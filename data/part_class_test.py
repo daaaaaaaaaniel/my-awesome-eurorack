@@ -65,6 +65,11 @@ CASES = [   # name, ref, mount, pads, value, expected, row
     ("og-header:AVR_ICSP", "POWER1", "tht", "6", "", "panel", "p330"),
     ("fm:I2S_PCM_5100_SOUNDCARD", "U$2", "tht", "15", "", "panel", "p1155 (a plug-in codec board, like a dev board)"),
 ]
+from derive_bom import footprint_texts   # the reader behind the KiCad names: spaces kept (p275, p918, v29)
+READS = [('(module "control board:DIL16" (layer F.Cu) (fp_text reference "IC 5" (at 0 0)) (fp_text value "100k 1%" (at 0 0)))', ("control board:DIL16", "IC 5", "100k 1%")),
+         ('(module lib:R_0805 (layer F.Cu) (fp_text reference R1 (at 0 0)) (fp_text value 100k (at 0 0)))', ("lib:R_0805", "R1", "100k")),
+         ('(footprint "a:b" (property "Reference" "R2" (at 0 0)) (property "Value" "" (at 0 0)))', ("a:b", "R2", ""))]
+for blk, want in READS: assert footprint_texts(blk) == want, (blk, footprint_texts(blk))
 bad = [(c, g) for c in CASES if (g := classify(*c[:5])) != c[5]]
 for c, g in bad: print(f"FAIL {c[6]}: {c[0]} {c[1]} [{c[4]}] -> {g}, expected {c[5]}")
 print(f"{len(CASES) - len(bad)} of {len(CASES)} cases pass"); sys.exit(bool(bad))

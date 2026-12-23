@@ -334,6 +334,10 @@ drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai wi
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
 
+**Detector v29** (d, 2026-12-23): KiCad footprint names and references that hold a space are read in full. The reader stopped at the
+first space, so 'control board:DIL16' was only 'control' and STRACHEY (p275) had 2 DIP chips instead of 12. `kicad_parts.py`, the parts
+table and the generated parts lists now share one function, `footprint_texts()` in `derive_bom.py`. Every KiCad row was re-run.
+
 **Detector v28** (2026-12-20; found while combining v27 with star top-up 3; every classifier path re-run, 0 verdict changes among the old
 rows, SMD -> both on p1207, p1208, p1209, p1229, p1233): (1) `SMDIP-4` / `SMDIP-6` (gull-wing optocouplers) are SMD parts where only the
 name is known; the `DIP` test had matched inside the word. (2) A footprint's **library name is tested apart from its own name**, and only
@@ -356,7 +360,7 @@ already refused THT for a panel-only board with SMD panel parts). Dev boards (Pi
 parts whatever their pads - they go on with pin headers.
 **So are other plug-in boards** (d, 2026-12-22: 'like panel hardware, not be counted towards the THT/SMD verdict'): a small ready-made
 board that goes on with pin headers - a noise board, a 'brain' board, a sensor carrier - in the same test. DC-DC bricks stay parts.
-Decided for detector v29; v28 still counts them (GitHub issue #4).
+Decided, not built yet: v29 still counts them (GitHub issue #4).
 
 **A through-hole part whose package does not say DIP/SIP is one THT part, never a THT IC** (user, on p1111's 7-segment
 display: such a part never decides SMD vs both) - DC-DC bricks, tubes and unnamed U parts count toward the 5.
@@ -545,7 +549,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
   quick while building, thorough when it matters. **The fixed set is `data/test-rows.tsv`** (2026-12-22): 100 modules of every kind of
   source file, each with the reason it is in the set. Run it with `docker/run.sh python3 data/rerun_rows.py --test-set`; it must report 0
-  changed verdicts (`HELD` on p243, p359, p918 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
+  changed verdicts (`HELD` on p243, p359 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
   `--part=1/2`; two at most on this Mac). It holds no expected answers: a run is compared with `data/modules.tsv`. When a module that isn't
   in the set shows a new fault, add it with its reason. Say in the report which modules were run.
 
