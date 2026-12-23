@@ -1,10 +1,10 @@
 # Components: overview of the specification
 
-**Status, 2026-12-23:** first complete design, for d to read. No program code has been written. Facts that still have to be looked up are marked 'to check', and examples that aren't from a real document are marked 'invented'.
+Where the work stands is in [phases.md](phases.md). On all pages, facts that still have to be looked up are marked 'to check', and examples that aren't from a real document are marked 'invented'.
 
 This specification describes a program that saves which components each module's files name, and the results that are worked out from that.
 It comes from GitHub issue 31. This file is the overview; the other pages describe one part each and are listed at the end.
-What the first version does, and what comes later, is in [phases.md](phases.md).
+The pages describe the full version of the program. In which order it is built, what is good enough in earlier versions, and which improvements could follow is in [phases.md](phases.md).
 
 **The goal of the specification:** a new agent can rebuild the program from it alone and get the same results.
 
@@ -163,7 +163,8 @@ The design has two safeguards that work independently of each other.
    another stands out. It can be a mistake in our extraction, or a real difference between the maker's documents. Either way it can be shown, or the information can be
    put together from both.
 
-The first safeguard works from the first version on, for every document. The second needs the comparison between documents, which comes later ([phases.md](phases.md)), and it only helps where a
+The first safeguard is for every document. The second needs a comparison between a module's documents. The full version only compares board and schematic, for the generated BOMs; comparing all of them is
+planned as an improvement ([phases.md](phases.md)). It only helps where a
 module has more than one document.
 
 ## Keeping the specification and the code together
@@ -172,7 +173,7 @@ module has more than one document.
 - If the code does something that these pages don't say, that is a mistake.
 - The pages have tables with examples. A test reads them from the page itself and tries them on the code ([tests.md](tests.md)).
 - The word lists in `lists/` are part of the specification, and the program uses those same files. So a list can't differ between the two.
-- The pages describe the version that is being built. Plans for later are only in [phases.md](phases.md), so that nobody takes a plan for a rule.
+- Plans are only in [phases.md](phases.md), so that nobody takes a plan for a rule.
 - Every page begins with what must be true and what could go wrong. Its rules follow from that, and each has its reason. 'd' with a date means that d, the project's owner, decided it.
 
 ## The pages of this specification
@@ -182,7 +183,7 @@ All in `spec/components/`.
 | Page | Covers |
 |---|---|
 | `overview.md` | this file |
-| [`phases.md`](phases.md) | what the first version does, what comes later, and the order of the work |
+| [`phases.md`](phases.md) | the plan for the work: the phases of development, and what each version can do |
 | [`documents.md`](documents.md) | step 1: which files are documents, and which are left out before they are opened |
 | [`extraction.md`](extraction.md) | step 2: one section for each kind of document |
 | [`saved-components.md`](saved-components.md) | step 2: every saved field, what it means, and what a blank means |
