@@ -1223,6 +1223,14 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   - *With it*: p264's two heatsinks no longer count as TO-220 parts (known by their reference); p782 counts both of its boards (pinned).
   - *Run twice when counted files change*: the first `rerun_rows.py --apply` looks only at the files the row had recorded, so remarks on skipped faceplates and
     autosave copies drop out; a second one puts them back. Done for these rows; a third run reports nothing.
+  - *Still to do* (written down 2026-12-23, none started):
+    1. The generated BOMs of p851, p921 and p1088 still list the board that is no longer counted (`fjol-top`, `ExpanderBottom`, `OpenSoundPhoton`): make them again.
+    2. The parts table (`data/part-observations.tsv`) was made before v30: rebuild it. p782's second board is missing there too.
+    3. p918: which of its three files counts is a question in `data/needs-ruling.tsv`.
+    4. p308 and p594: look whether their boards are versions of one board, and if so name the right ones in `data/comp_pins.tsv`.
+    5. `rerun_rows.py` should keep the remarks itself, so that nobody has to run it twice (next point).
+    6. GroundGrown/eurorack-modules: `AOC v1.brd`, `Melting Point.brd`, `Oscillator Core Sch.brd` and `Utility Module.brd` are in no row, `skips.tsv` or
+       `needs-ruling.tsv`. Not looked at: modules that were missed, or not modules? (belongs with GitHub issue #18)
   - *Pins no longer needed for the count*: p1151 p1152 p1193. They stay: they name the board that gets built.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
