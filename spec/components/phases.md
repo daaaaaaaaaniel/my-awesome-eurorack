@@ -108,7 +108,7 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 ## What the component program needs from our other scripts
 
-The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. A program of its own is meant to take over the downloading, the crawler. It isn't designed yet, and [its page](../crawler/spec.md) collects what we already know. The component program relies on four things:
+The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. A program of its own, the crawler, may be written for the downloading later. That isn't decided, and [its page](../crawler/spec.md) only collects what we already know. The component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
 - **A repo index for each maker's repo.** This is our saved list of the files in the maker's repo, also of those that we have no copy of. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.

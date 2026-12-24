@@ -71,7 +71,7 @@ There are four different reasons why the program can lack information for a resu
 | Word | Meaning |
 |---|---|
 | component program, the program | the program that this page specifies |
-| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. A program of its own is planned for the downloading, [the crawler](../crawler/spec.md) |
+| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. A program of its own may be written for the downloading later, [the crawler](../crawler/spec.md) |
 | local repo | our copy of the files from one maker's repo |
 | repo index | our saved list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |

@@ -1,17 +1,17 @@
 # Crawler: first notes
 
-**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler is the program that will crawl and download the makers' repos (d, 2026-12-24).
+**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler is a program that may be written later, to crawl and download the makers' repos. Whether it will be written is open. d, 2026-12-24: 'We may rewrite that one via a spec too, eventually, or we may not.'
 
 ## What the crawler is for
 
-The crawler keeps two things up to date for each maker's repo: the local repo, which is our copy of the files, and the repo index, which is our saved list of the files. Other programs only read them.
+The crawler would keep two things up to date for each maker's repo: the local repo, which is our copy of the files, and the repo index, which is our saved list of the files. Other programs would only read them.
 
-The first of these programs is the component program. [Its plan](../components/phases.md#what-the-component-program-needs-from-our-other-scripts) lists what it needs.
+The first of these other programs is the component program. [Its plan](../components/phases.md#what-the-component-program-needs-from-our-other-scripts) lists what it needs.
 
 ## What has to happen when a maker changes something
 
 1. **Something notices that the maker's repo has changed.** Nothing does this yet for the repos of our modules.
-2. **The new and changed files that can be documents are downloaded.** The component program never asks for a file, so the crawler has to find out by itself what to download.
+2. **The new and changed files that can be documents are downloaded.** The component program never asks for a file, so the crawler would have to find out by itself what to download.
 3. **The newer list replaces our saved list of that repo, together with the files.** If the newer list came first, a new board would count as missing, and the component program would leave results blank that were fine before.
 
 ## What d has decided
@@ -29,6 +29,25 @@ A saved list doesn't show everything that a maker has published. The [known shor
 - How often to look for changes.
 - What happens if d says no to a download, or if a file can't be downloaded. The list and the files could then no longer change together.
 - Whether the crawler should close any of the gaps under 'What isn't solved'.
+
+## Ideas, not decided
+
+**Keep each maker's repo as a Git clone, and fetch what is new in every run.** This is an idea of d's (2026-12-24) for finding new modules in repos that we already have. d also asked whether a clone could contain only the files that we need. Git can do that. We have only tried it with a small invented repo, not with the makers' repos.
+
+1. A partial clone (`git clone --filter=blob:none --no-checkout`) has all file names and fingerprints, but no contents.
+2. A sparse checkout downloads only the files with the endings that we need. It can leave out files addressed to AI agents by their path.
+3. `git fetch` brings the newer list in every run, still without contents. If we compare it with the version that we use, we see which files are new, changed or deleted.
+
+`git fetch` suits us better than `git pull`. It leaves the files in our folder as they are, so d can see the changes before saying yes to a download. `git pull` changes the files at once, and those that the maker has deleted disappear from the folder.
+
+What to watch out for:
+
+- **Git downloads contents without asking** when a command needs them. A plain `git diff` does this, because it looks for renamed files that are similar. So the comparison may only use names and fingerprints (`--no-renames` or `-M100%`), and Git can be told not to download anything by itself (`GIT_NO_LAZY_FETCH=1`). A renamed file is then only recognised if its contents are the same.
+- **The list has no file sizes,** and asking Git for them downloads the files. For d's yes, the sizes have to come from GitHub in another way.
+- **A file can't be downloaded later if the repo is gone.** So every file that we need has to be downloaded right away, and the backup is still needed.
+- **A maker can rewrite the history of a repo.** The version that we use has to be marked, so that Git doesn't clean it up.
+
+What the idea doesn't solve: Git shows that a board is new, but not whether it is a new module, a new version or a second board. So the report on undecided boards is still needed. Documents outside the repo stay invisible.
 
 ## Where to look today
 
