@@ -26,20 +26,17 @@ When something changes, only what is made from it is made again. One local repo 
 
 ## The four steps
 
-| Step | What happens | Script |
-|---|---|---|
-| 1. Find | find the documents in a local repo | `find.py` |
-| 2. Extract | read each document once and save its components | `extract.py` |
-| 3. Build the parts table | join the components to their modules, and say what each one is | `parts_table.py` |
-| 4. Work out | make the other three results from the parts table | `results.py` |
+| Step | For each | What happens | Script |
+|---|---|---|---|
+| 1. Find | local repo | find its documents | `find.py` |
+| 2. Extract | document | read it and save its components | `extract.py` |
+| 3. Build the parts table | module | bring together the components of its documents, and say what each one is | `parts_table.py` |
+| 4. Work out | module | make the other three results from the parts table | `results.py` |
 
-The steps work on three levels:
+- **Several local repos are worked on at a time.** An error in one doesn't affect the others, and that one keeps its earlier results. After an interruption, the finished ones stay finished.
+- **A document is read once for all modules that use it,** and only again when it changes.
 
-- **Local repo:** the program goes local repo by local repo, several at a time. An error in one doesn't affect the others, and that one keeps its earlier results. After an interruption, the finished ones stay finished.
-- **Document:** each document is read once, even when several modules use it.
-- **Module:** the parts table and the other results are made module by module.
-
-The results that step 4 makes:
+The three results of step 4:
 
 - **THT/SMD answer:** `THT`, `SMD`, `both` or blank, for each module.
 - **Generated BOM:** a BOM made by us, when the maker published none that the program can use.
@@ -66,7 +63,7 @@ Documents always come from makers. What the program makes is never called a docu
 | Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | parts table, THT/SMD answer, generated BOM |
 | Placement file | `.csv`, `.pos`, `.txt`, `.xlsx`, `.xls` | parts table, assembly grade |
 | Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer |
-| Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used |
+| Board or schematic from another program | Altium, DipTrace, Fritzing and others | not yet used |
 
 Pictures and all other PDFs aren't used, even when they show a schematic or a BOM.
 
@@ -75,7 +72,7 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 | Word | Meaning |
 |---|---|
 | local repo | our copies of the files from one maker's repo |
-| document | source material from the maker that names components or shows how they are soldered. Mostly one file. The sheets of one schematic are one document, and so are the gerbers of one board |
+| document | source material from the maker that names components or shows how they are soldered. Mostly one file. The sheets of one schematic are one document, and so are the gerbers in one folder or one `.zip` |
 | module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document lists or draws for a module, such as a resistor or a jack. Things that are only drawn like one, such as a hole, are sorted out in step 3 |
 | reference, value | the component's name in the document (`R11`), and what it is (`470R`) |
@@ -83,10 +80,8 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 | footprint | the shape on the board that the component is soldered to. It is usually named after the package |
 | flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
 | `chip`, `transistor`, `panel hardware`, `accessory`, `other` | kinds of components. The table in step 3 says what each one is |
-| drawing | a board or a schematic, made with a program such as KiCad |
 | placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL, as in the grade `cpl-ready` |
 | paste layer, mask layer | the gerbers that show where solder paste goes, and where the protective lacquer is left open |
-| place | the folder or the files in a local repo that belong to a module |
 | fingerprint | a short code made from the contents of one or more files. It changes when they change |
 | word list | a file in `lists/` that says what endings, headings or names mean |
 
@@ -95,9 +90,9 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 - **In each local repo, the program finds the files that can be documents** of at least one module, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules whose documents don't come from a maker's repo (d, 2026-12-23).
 - **The ending shows whether a file can be a document.** `lists/file-types.tsv` says for each ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
 - **Files addressed to AI agents** are never opened, also not inside a `.zip` file (d, 2026-12-22).
-- **Getting files and backing them up** isn't part of this program (d, 2026-12-23). [phases.md](phases.md) says what it needs from the side that gets them.
+- **Getting files and backing them up** isn't part of this program (d, 2026-12-23). [phases.md](phases.md) says what it needs from the scripts that get them.
 
-**The files that can be documents are listed in `files.tsv`,** and this list is used again. It has one line for each of them, also for those that are missing or can't be opened. Files that turn out not to be documents stay in the list, so that they aren't opened again in every run. The list of a local repo is only made again when something it was made from changes: the files, the places of the modules, `data/skips.tsv`, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because every file has a fingerprint. A `.zip` file is opened once to see which files are in it.
+**The files that can be documents are listed in `files.tsv`,** and this list is used again. It has one line for each of them, also for those that are missing or can't be opened. Files that turn out not to be documents stay in the list, so that they aren't opened again in every run. The list of a local repo is only made again when something it was made from changes: the files, `places.tsv`, `data/skips.tsv`, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because every file has a fingerprint. A `.zip` file is opened once to see which files are in it.
 
 **When a file is gone** (d, 2026-12-23):
 
@@ -106,7 +101,7 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 | The maker removed a file | Junk: nothing, and it isn't noted anywhere. A document: its components no longer count |
 | The maker still has the document, but we have no copy | It is noted as missing, because it could change a result |
 
-The side that gets the files names those without a copy. The program can't open a missing file, so it goes by the ending: a `.kicad_pcb` or a `.csv` can be a document, a `.jpg` can't. A missing document is treated like one that can't be opened, and it is looked for again in every run.
+The scripts that get the files name those without a copy. The program can't open a missing file, so it goes by the ending: a `.kicad_pcb` or a `.csv` can be a document, a `.jpg` can't. A missing document is treated like one that can't be opened, and it is looked for again in every run.
 
 # Step 2: Extract
 
@@ -116,7 +111,7 @@ The saved components of a local repo are in `saved/<owner>_<repo>.tsv`. Their li
 
 | Field | Example | Note |
 |---|---|---|
-| `document` | `main.kicad_pcb` | the path of the document. For a schematic with several sheets, the path of the sheet that names the others |
+| `document` | `main.kicad_pcb` | the path of the document. For a schematic with several sheets, the path of the first one, which names the others |
 | `reference` | `R11` | |
 | `value` | `470R` | |
 | `footprint` | `Resistor_SMD:R_0805` | |
@@ -131,13 +126,13 @@ The saved components of a local repo are in `saved/<owner>_<repo>.tsv`. Their li
 | `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number of each shop |
 | `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 
-**Only these fields are saved** (d, 2026-12-23), because the maker's document stays available for everything else. That also holds for the extra fields that makers add to components in drawings. Position, rotation, description, tolerance, voltage and power aren't used for the four results. They are saved for the full version.
+**Only these fields are saved** (d, 2026-12-23), because the maker's document stays available for everything else. That also holds for the extra fields that makers add to components in boards and schematics. Position, rotation, description, tolerance, voltage and power aren't used for the four results. They are saved for the full version.
 
-**What isn't recognised is noted, not copied.** The note stands in `files.tsv`, once for each document, for example: 'not recognised: `Shelf`, `Checked by`; 3 lines not read'. When such notes show a useful column in many BOMs, it is added to `lists/field-names.tsv`, and the documents are opened again.
+**What isn't recognised is noted, not copied.** The note stands in `files.tsv`, once for each document, for example: 'not recognised: `Shelf`, `Checked by`; 3 lines not read'. When such notes show a useful column in many BOMs, it is added to `lists/field-names.tsv`, and the documents are read again.
 
 ## How the documents are read
 
-- **The contents show what kind of document a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM. An opened file that is none of these isn't a document. Gerbers and drawings from other programs are recognised by their endings.
+- **The contents show what kind of document a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM. An opened file that is none of these isn't a document. Gerbers, and boards and schematics from other programs, are recognised by their endings.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
 - **A BOM line without references** counts as many components as its quantity says.
 - **A row without a reference and without a quantity** isn't a component, for example the heading 'Resistors'. It counts as not read. So a BOM without a recognised column for either gives no components.
@@ -157,11 +152,11 @@ The saved components of a local repo are in `saved/<owner>_<repo>.tsv`. Their li
 - **When the look and a known heading contradict each other,** the column is noted as not recognised.
 - **The heading row** is the row with the most known headings. When no row has any, there is no heading row, and every row is read.
 
-**Every document that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this kind of document. In a table, it is the number of filled rows below the heading row, or of all filled rows when there is none: each of them was either read or counted as not read. When the two counts differ, something was missed, and the document is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' documents whenever step 2 changes.
+**Every document that names components is counted twice.** In a board, a schematic or an iBOM, the second count is a plain search for the word that begins a component in this kind of document. In a table, it is the number of filled rows below the heading row, or of all filled rows when there is none: each of them was either read or counted as not read. When the two counts differ, something was missed, and the document is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' documents whenever step 2 changes.
 
 **When a document can't be opened,** the saved components from earlier stay. When they come from an older version of the document, every result that rests on them says so.
 
-For each file, `files.tsv` has the path, the fingerprint, which kind of document it is or that it isn't one, both counts, what wasn't recognised, and what went wrong. For a board, it also has the zero point that the board names for placement files.
+For each file, `files.tsv` has the path, the fingerprint, which kind of document it is or that it isn't one, both counts, what wasn't recognised, and what went wrong. For a board, it also has the zero point that the board names for placement files. For a document of several files, all this stands in the line of the first one, and the other lines name that file.
 
 **Easy to get wrong:**
 
@@ -183,9 +178,9 @@ For each file, `files.tsv` has the path, the fingerprint, which kind of document
 
 ## Which files belong to a module?
 
-**`places.tsv` names the place of every module:** a folder, files, or both. Files are named when several modules share a folder, or when a file of the module lies outside its folder.
+**`places.tsv` names each module's folder or files,** or both. Files are named when several modules share a folder, or when a file of the module lies outside its folder.
 
-- **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
+- **A folder** stands for everything in it. The folders and files inside it that `places.tsv` names for other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
 - **A document can belong to several modules,** for example a board with three circuits. Nothing shows which component belongs to which module, so the parts table has all of them under each module.
 
 **What counts is everything that has to be soldered to build the module once.** So:
@@ -276,7 +271,7 @@ A board and an iBOM come first because they show how each component is soldered.
 | two documents of one kind have the same reference with the same value | it is one component that is drawn twice, or two. Spaces and capitals don't make values different |
 | a document belongs to several modules | each of its components belongs to this module, or doesn't. At least one that isn't panel hardware, an accessory or a THT transistor does |
 
-**A document that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
+**A document that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also those from other programs.
 
 **What is saved:** `answers.tsv` has the answer of each module, the documents it comes from, and the reason for a blank. From the beta on, the main table (`eurorack-open-source.csv`) is built from it. The numbers that people see as evidence, such as the number of SMD components in each document, are counted from the parts table.
 
@@ -302,7 +297,7 @@ A board and an iBOM come first because they show how each component is soldered.
 
 - Each board that is used gets its own BOM. Without a board, each schematic does.
 - When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
-- A BOM lists what is in the drawing. Knobs, cables and often the panel are missing. Components marked `not fitted` stand at the end.
+- A BOM lists what is in the board or the schematic. Knobs, cables and often the panel are missing. Components marked `not fitted` stand at the end.
 - Each BOM names the document it was made from, and its link says that we made it.
 
 ## Assembly grade
@@ -326,7 +321,7 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 - `python3 data/components/update.py` does all four steps from start to end. From the beta on, building the main table starts it.
 - Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
-- A document is only read again when it changes itself, or a script or word list that step 2 uses for it. When a module gets another place, only files that were never opened before are opened.
+- A document is only read again when it changes itself, or a script or word list that step 2 uses for it. When a module gets another folder or other files, only files that were never opened before are opened.
 - For example, when a maker changes a BOM, only this BOM is read again and only its lines in the parts table change. An answer that came from the board stays.
 - From the beta on, new answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
 - The same documents with the same scripts and word lists give the same results on every computer. Better scripts give better results, and that is intended (d, 2026-12-23).

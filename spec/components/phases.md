@@ -35,7 +35,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - Documents that a maker keeps in a second repo and only links from the first aren't found.
-- When a maker renames a module's folder, the module looks deleted. Its old results stay until its place is corrected.
+- When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
 - When a module has two similar boards, a placement file can be given to the wrong one.
 
 *Modules that share a board*
@@ -89,7 +89,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
-## What this program needs from the side that gets the files
+## What this program needs from the scripts that get the files
 
 Getting files and backing them up isn't part of this program (d, 2026-12-23). It needs:
 
