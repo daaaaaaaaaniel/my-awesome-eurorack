@@ -12,7 +12,7 @@
 
 **The prototype** opens boards, iBOMs and BOMs. It makes the THT/SMD answer and the parts table. Everything is started by hand, and nothing goes to the website.
 
-**The full version** adds schematics, placement files, gerbers, generated BOMs, the assembly grade and the automatic updates. It also reads BOMs in PDFs. For folders with several modules, a script writes the file names into the module list once, from the files that today's answers were made from.
+**The full version** adds schematics, placement files, gerbers, generated BOMs, the assembly grade and the automatic updates. It also reads BOMs in PDFs. Where several modules share a folder, a script writes their files into the module list once, from what is recorded today.
 
 **Ideas for improvements**
 

@@ -2,13 +2,13 @@
 
 # Overview
 
-The program opens each file of a module once, saves the components that the file names, and works out four results from the saved components.
+The program goes through the makers' repos. It opens each file once, saves the components that the file names, and works out four results for each module from the saved components.
 
 | Step | What happens | Script |
 |---|---|---|
-| 1. Find | list the module's files | `find.py` |
-| 2. Extract | open each file and save its components | `extract.py` |
-| 3. Choose | decide which components belong to the module | `choose.py` |
+| 1. Find | list the files of a repo | `find.py` |
+| 2. Extract | open each file once and save its components | `extract.py` |
+| 3. Choose | decide which files and components belong to each module | `choose.py` |
 | 4. Work out | make the four results | `results.py` |
 
 Files that this page names without a folder are in `data/components/`.
@@ -43,16 +43,15 @@ Files that this page names without a folder are in `data/components/`.
 
 # Step 1: Find
 
-- **A module's files** are all files in the module's folder, including subfolders and `.zip` files. Folders of other modules and folders in `data/skips.tsv` are left out.
-- **When a folder holds several modules,** or two builds of one module, the module list (`data/modules.tsv`) also names each module's files. Whoever adds the module writes them there, like its name and folder. Without them, the module's results stay blank.
+- **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others.
+- **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module.
 - **`lists/file-types.tsv`** says which file endings are opened. The program reports endings that aren't in the file.
-- **Backups** are only opened when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
 - **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
 - **Nothing is downloaded** without d's yes. The program names the files that are missing, with their size.
 
 # Step 2: Extract
 
-Each component becomes one line in `saved/<owner>_<repo>.tsv`:
+Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't say which module it belongs to.
 
 | Field | Example | Note |
 |---|---|---|
@@ -67,14 +66,14 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`:
 | `quantity` | `4` | from a BOM line without references |
 | `other` | `Tolerance=1%` | everything else that the file says about the component, under the maker's own name |
 
+- **The contents show what a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM.
 - **A blank** means that the file doesn't say.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
-- **The reference column of a BOM** is recognised by its cells, whatever its heading says: most of them look like `R1` or `R1, R2`. The other columns are recognised by their headings, with `lists/field-names.tsv`.
-- **A column that isn't recognised** goes to `other`. A BOM without a recognised column for references or quantities settles no result.
-- **A placement file** is a table with columns for the reference and for the position.
+- **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
+- **A column that isn't recognised** goes to `other`. A BOM without a recognised column for references or quantities settles no result, and neither does a line without both.
 - **Gerbers** name no components. The program only saves whether the board can have flat pads: `no` when every opening in the paste layer, or in the mask layer, lies on a drilled hole.
 
-**Every file is counted twice.** The second count is a plain search for the word that begins a component in this type of file. When the two counts differ, something was missed, and the file is treated like one that can't be opened.
+**Boards, schematics and iBOMs are counted twice.** The second count is a plain search for the word that begins a component in this type of file. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
 **When a file can't be opened,** the components saved from it earlier stay. The other files go on.
 
@@ -85,7 +84,8 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`:
 - KiCad: makers can rename the copper layers, so the names come from the board's own layer table.
 - KiCad: the sheets of one schematic are separate files. One sheet can be used several times, each time with other references.
 - Schematics: a chip drawn in several units (`U1A`, `U1B`, `U1.1`) is one component. Signs for supply voltages and ground aren't components.
-- File endings: `.sch` and `.brd` belong to several programs. The contents show which one.
+- `.sch` and `.brd` files can come from several programs.
+- Every sheet of a spreadsheet is a table of its own.
 
 ### Examples: `references(cell)`
 
@@ -98,14 +98,21 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`:
 
 # Step 3: Choose
 
-A module is everything that has to be soldered to build it once. So:
+**Every module has a place in its repo:** a folder, or files when several modules share a folder. The module list (`data/modules.tsv`) names the place.
+
+- **A folder** stands for everything in it, except the places of other modules and the folders in `data/skips.tsv`.
+- **A file can be the place of several modules,** for example when they are built on the same board. Then everything in the file belongs to each of them.
+- **When two modules have the same folder as their place,** nothing shows which file belongs to which module, so their results stay blank.
+
+**A module is everything that has to be soldered to build it once.** So:
 
 - **All documents of one kind are put together,** because a module can be built from several boards.
-- **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their names differ only in the version, such as `Mixer v1` and `Mixer v2`.
-- **A component that is in two documents is counted once.** It is the same component when its reference and its value are the same. So a copy of a board adds nothing, and neither does a drawing of the whole module beside drawings of its halves. Two boards can each have their own R1 with 10k; then one is missing from the count, but not from the parts table or the generated BOMs.
+- **Backups** are only used when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
+- **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their names differ only in the version, such as `Mixer v1` and `Mixer v2`. A version is a number after `v` or `rev`. A name without one is the oldest.
+- **A component that is in two documents is counted once.** It is the same component when its reference and its value are the same; without a reference it is never the same. So a copy of a board adds nothing. Two boards can each have their own R1 with 10k; then one is missing from the count, but not from the parts table or the generated BOMs.
 - **When one of the two documents shows this component as SMD and the other as THT,** its mounting is unknown.
 
-For example, a module has the boards `main.kicad_pcb` and `control.kicad_pcb`: the components of both are used. When the maker adds `main v2.kicad_pcb`, that one replaces `main.kicad_pcb`.
+For example, a module uses the components of `main.kicad_pcb` and `control.kicad_pcb`. When the maker adds `main v2.kicad_pcb`, that one replaces `main.kicad_pcb`.
 
 # Step 4: Work out
 
@@ -140,7 +147,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 
 ## THT/SMD answer
 
-The answer comes from one kind of document. The program tries them in this order: board, iBOM, BOM, schematic, gerbers. The first kind that names more than panel hardware settles the answer. When no kind does, panel hardware alone settles it.
+The answer comes from one kind of document. The program tries them in this order: board, iBOM, BOM, schematic, gerbers. The first kind that names more than panel hardware settles the answer. When no kind does, the panel hardware settles it, with the same table: only drilled jacks and pots give `THT` (d, 2026-09-26).
 
 | When | Answer |
 |---|---|
@@ -150,12 +157,12 @@ The answer comes from one kind of document. The program tries them in this order
 
 - **Transistors and panel hardware** never count as THT parts (d, 2026-09-26). But an SMD LED does make a module `SMD`.
 - **Accessories and things that aren't components** are left out.
-- **Unknown components or mountings:** the answer only stands when it would be the same in every case. Otherwise it is blank, and the reason names the components.
-- **Gerbers** can only give the answer `THT`.
+- **What isn't certain:** unknown components, unknown mountings, and components marked `not fitted`, `not in BOM` or `board only`, because the builder may have to solder them. The answer only stands when it would be the same in every case. Otherwise it is blank, and the reason names the components.
+- **Panel hardware with an unknown mounting** is left out. Most BOMs name a jack without saying more.
+- **Gerbers** can only give the answer `THT`, when the board can't have flat pads.
+- **When a board and a BOM disagree,** the board settles the answer. The parts table shows what each of them says.
 
-**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. The sentence that people read as evidence is made from these fields, and no program reads it.
-
-**An answer that a person has already given** in `data/modules.tsv` stays.
+**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. The main table is built from it. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. The sentence that people read as evidence is made from these fields, and no program reads it.
 
 ### Examples: `answer(components)`
 
@@ -172,16 +179,16 @@ The answer comes from one kind of document. The program tries them in this order
 
 ## Parts table
 
-`data/part-observations.tsv`. One line for each group of equal components of one document. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`.
+`data/part-observations.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`.
 
 ## Generated BOM
 
 `data/derived-boms/`, for every module without a BOM that the program can use.
 
-- Each board of the module gets its own BOM. Without a board, each schematic does.
-- When a board and its schematic differ, two BOMs are made, one from each. Both carry a warning, in a field of its own, that names the differences (d, 2026-09-28).
+- Each board that step 3 uses gets its own BOM, so an older version gets none. Without a board, each schematic does.
+- When a board has a reference that its schematic doesn't have, or the other way round, two BOMs are made, one from each. Both carry a warning, in a field of its own, that names these references (d, 2026-09-28).
 - A BOM lists everything that has to be bought, also panel hardware and accessories. Components marked `not fitted` stand at the end.
-- The link to the BOM says that we made it, and from which file.
+- Each BOM names the file it was made from, and its link says that we made it.
 
 ## Assembly grade
 
@@ -202,15 +209,16 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 # Keeping everything up to date
 
-- `python3 data/components/update.py` does all four steps from start to end. Building the main table starts it, so nobody has to remember it.
-- Everything that the program makes has a fingerprint of what it was made from: files, scripts, word lists and the module list. When the fingerprint changes, that one thing is made again.
-- For example, when a BOM changes, only this BOM is opened again, and only its lines in the parts table are replaced. An answer that came from the board stays.
-- All results are files in the repo, so every change can be seen. Before a changed answer goes into `main`, an agent finds out whether it is an improvement or a mistake (d, 2026-12-23).
-- A mistake is corrected in a rule or a word list, never for a single module.
+- `python3 data/components/update.py` does all four steps from start to end. Building the main table starts it.
+- Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
+- A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. A module's new place only changes results.
+- For example, when a maker changes a BOM, only this BOM is opened again. Its lines in the parts table are replaced, and an answer that came from the board stays.
+- New answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
+- A mistake is corrected in a rule or a word list.
 
 # How this page is used
 
 - This page is changed first, then the code.
 - Examples aren't rules. `python3 spec/components/spec_test.py` tries them on the program.
 - The files in `lists/` belong to this page.
-- After a change, an agent reads the whole page and looks for contradictions.
+- After a change, an agent reads the whole page to find contradictions.
