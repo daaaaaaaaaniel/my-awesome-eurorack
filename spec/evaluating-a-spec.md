@@ -8,11 +8,30 @@ This page helps to decide whether a specification in this folder is good enough 
 2. **Is it as simple as it can be?** If a spec is too complex, 'it needs to be communicated more concisely and using better rules'. A new arrangement doesn't help. Look for rules that follow from another rule, and for rules that need exceptions. Often a simpler question makes a rule unnecessary. Purpose and context are worth their length, repetition isn't.
 3. **Does every rule have a reason of its own?** The reason has to hold even if the old scripts had never existed. That something works this way today is an explanation, not a justification.
 4. **Does every text correspond to code?** 'A change to any text will correspond to a clear part of the code that needs to be changed.' If the same rule stands in two places, somebody can change one and forget the other. A word list or a table counts as a place too. If two builders would write different programs from the same text, the text is unclear.
-5. **Is the language unambiguous?** Each sentence says who does what, when and why. Each word has one meaning, and each thing has one name. The rules describe what counts and are mostly 'symbol-agnostic'. Specific symbols to match usually belong on a page of patterns, such as [crutch.md](components/crutch.md). But that is a guide and not a rule, so look at each case by itself.
+5. **Is the language unambiguous?** Each sentence says who does what, when and why. Each word has one meaning, and each thing has one name. The rules describe what counts and are mostly 'symbol-agnostic' (see [the guide below](#what-belongs-in-the-spec-and-what-in-the-crutch)).
 6. **Are the assumptions stated?** Look for 'a hidden, covert assumption that ought to be stated directly'. It is often something that the author finds obvious. Look at what the program needs before it can start: do these files exist, where are they, and who makes them?
 7. **Are the gaps recorded?** 'Its important to record gaps when they are uncovered and leave them recorded until they get resolved.' A gap can be recorded without a solution.
 8. **Is it right for its version?** A prototype needs the whole shape, and errors in its rules are acceptable. A missing or unclear shape isn't. A version that replaces something needs more.
 9. **Does it say how we recognise whether the program has worked?** Somebody has to look at certain results and know what they should show. Otherwise the program is finished, and nobody knows whether it is good.
+
+## What belongs in the spec, and what in the crutch?
+
+A spec says what counts, and why. A page of patterns, such as [crutch.md](components/crutch.md), says how the program recognises it, wherever the spec can't say that reliably. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
+
+- **A good first question:** does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch, and the spec describes the rule without them.
+- **A second look:** imagine that somebody finds a better pattern. If a sentence in the spec would then be wrong, a part of the pattern is probably still in the spec.
+
+| What it is | Where it usually belongs | Example |
+|---|---|---|
+| What counts, and why | spec | Only the newest version of a board counts |
+| A symbol that a file format defines | spec, because it can't mislead | `dnp` in KiCad |
+| A symbol, word or limit for recognising something | crutch | `v2` and `rev3` are versions |
+| A long list of words with their meanings | word list | `0805` means SMD |
+| What a pattern gets wrong | crutch, with the pattern | A front panel with another name isn't recognised |
+| Another known fault, or an open question | `phases.md` | Assembly templates count as boards |
+| An example that only illustrates a rule | wherever the rule is | `R11` |
+
+One exception that we already have: the colon after the name of a library in a footprint. KiCad defines it, but the program uses it for footprints from all programs, and there it can mislead. So it is in the crutch.
 
 ## How to judge
 
