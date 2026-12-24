@@ -1,6 +1,6 @@
 # Crutches: patterns that fill gaps in the specification
 
-[spec.md](spec.md) says what the program has to do, and why. In a few places, the program also needs an exact pattern, for example to recognise a version. This page has these patterns. They are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+[spec.md](spec.md) says what counts, and why. Where it can't say reliably how to recognise that, this page gives the alpha a simple pattern (d, 2026-12-24). For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
 - **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
@@ -26,6 +26,20 @@ Capitals never matter in these patterns.
 - If a long cell goes over several lines, each line becomes a row of its own. Some components are then there without their value or package, or are counted twice.
 - If a PDF contains several different tables, their columns get mixed up.
 
+## Limits for the columns of a table
+
+**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and in a column of references, hardly any reference occurs twice. Nobody knows yet which limits are right.
+
+**Pattern:**
+
+- **'Most cells'** means more than half of them.
+- **'Hardly any'** means at most one in ten references of the column.
+
+**What it gets wrong:**
+
+- A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
+- If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
+
 ## Gerbers: layers and holes
 
 **Gap:** the program checks whether [every opening lies on a drilled hole](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, and how close is close enough.
@@ -46,7 +60,7 @@ Capitals never matter in these patterns.
 
 # Step 3: Build the parts table
 
-All patterns of this step help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
+The first three patterns help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
 
 ## Solder stencils and front panels
 
@@ -119,3 +133,14 @@ The program never leaves out the board file of a front panel because of its name
 | `main_rev3a, main_rev3b` | main_rev3b | |
 | `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
 | `mav1, mav2` | mav1, mav2 | no version numbers |
+
+## Boards and their placement files
+
+**Gap:** a placement file belongs to [the board whose components it names](spec.md#which-board-does-a-placement-file-belong-to). But a file and its board are rarely exactly the same, for example because the maker has changed the board since then. Nobody knows yet how much has to be the same.
+
+**Pattern:** a placement file belongs to the board that has the most of its components, if that is more than half of them. Otherwise, the placement file of a board that we don't have would end up with another board.
+
+**What it gets wrong:**
+
+- When a module has two similar boards, a placement file can be given to the wrong one.
+- When a board has changed a lot since its placement file was made, the file belongs to none.

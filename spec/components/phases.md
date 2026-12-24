@@ -34,7 +34,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
-- When a module has two similar boards, a placement file can be given to the wrong one. If it fits both equally well, it is given to neither, and the grade can be too low.
+- When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
@@ -69,7 +69,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
-- A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
 - A BOM without references isn't recognised if its file doesn't have 'BOM' in its name.
 - When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
 - When a maker forgot a reference in a row, a component is missing, even if the quantity is right.

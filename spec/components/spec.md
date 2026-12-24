@@ -234,12 +234,12 @@ BOMs and placement files are tables, and every maker arranges them differently. 
 | quantity | a whole number that matches the number of references in the same row |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
-- **Which cells count:** only the filled ones, without the headings. 'Most cells' means more than half of them.
-- **How often a reference can occur twice:** 'hardly any' means at most one in ten references of the column.
+- **Which cells count:** only the filled ones, without the headings.
+- **What 'most cells' and 'hardly any' mean:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
 - **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
 
-The extraction report names every column that wasn't used for one of these reasons. The two limits are rough, and the alpha will show whether they are right.
+The extraction report names every column that wasn't used for one of these reasons.
 
 To find the headings, the program looks for the row that contains the most known headings. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
 
@@ -316,7 +316,7 @@ This doesn't hold for two documents of the same kind. If two boards both name `R
 
 ## Which board does a placement file belong to?
 
-A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the placement file of a board that we don't have would end up with another board. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
+A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board whose components it names. [crutch.md](crutch.md#boards-and-their-placement-files) says how many have to be the same. If no board has enough of them, the file belongs to none. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
