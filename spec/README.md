@@ -2,6 +2,8 @@
 
 This page gives an overview of the functions that the project needs, with one line for each (d, 2026-12-24). It lists functions, not programs. It isn't decided whether each function gets a program of its own, or whether one program does several of them. For example, one program could find, download and back up the makers' files (d, 2026-12-24).
 
+[How to evaluate a spec](evaluating-a-spec.md) helps to decide whether a page in this folder is good enough to build from.
+
 ## One rule for all functions
 
 **Each fact is worked out by one function only, and all the others read it** (d, 2026-12-24).
