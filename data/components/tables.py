@@ -13,7 +13,7 @@ from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocke
 from patterns import most, quantity, reference_column, references
 
 
-# spec.md: How does the program read BOMs and placement files?
+# spec-beta.md: How does the program read BOMs and placement files?
 def string(x):
     if x is None:
         return ''
@@ -208,7 +208,7 @@ def extract_tables(plan, kind, out):
         out.warnings.add("no rows with usable references or quantities")
 
 
-# spec.md: How does the program read BOMs and placement files?
+# spec-beta.md: How does the program read BOMs and placement files?
 def resolve(names, keys, row, words, conflicts=None):
     by_key = {}
     fields = []

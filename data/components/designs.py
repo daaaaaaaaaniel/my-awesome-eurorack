@@ -4,7 +4,7 @@ import re
 
 from common import Problem, pads, xml
 
-# spec.md: How does the program read boards, schematics and iBOMs?
+# spec-beta.md: How does the program read boards, schematics and iBOMs?
 def eagle(data,kind,out):
     if data.lstrip().startswith(b'PCBNEW-BOARD'):
         raise Problem('legacy PCBNEW-BOARD KiCad format is unsupported')

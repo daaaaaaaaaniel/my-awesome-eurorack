@@ -80,7 +80,7 @@ def atomic(path, data):
 
 
 def tsv(path, fields, rows):
-    # ANSWERS.md 44. Backslashes and control characters are reversible. No CSV quoting.
+    # README.md, end of 'Check the source readings'. Backslashes and control characters are reversible. No CSV quoting.
     def esc(v):
         return str(v).replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
     # Write a stream, not the whole collection of modules in memory.
@@ -138,7 +138,7 @@ class Words:
         return '' if not s.strip() or self.cell(s) == 'empty' else s
 
 
-# spec.md: Which files does the program look at?
+# spec-beta.md: Which files does the program look at?
 @cache
 def archive_separator():
     extensions = [re.escape(r['extension']) for r in read_table(LISTS/'file-types.tsv')
@@ -222,7 +222,7 @@ def bounded(stream, limit=MAX_FILE):
     return data
 
 
-# PROMPT.md: Rules that matter most. Reject internal entities before any XML library
+# README.md: Limits. Reject internal entities before any XML library
 # sees the bytes. An external Eagle DOCTYPE is inert. Nothing resolves external data.
 def check_xml(data):
     if len(data) > 64*MIB:
@@ -251,7 +251,7 @@ def xml(data):
 
 
 class Reading:
-    """spec.md: What does the program save? One reading per document."""
+    """spec-beta.md: What does the program save? One reading per document."""
     def __init__(self, words):
         self.words = words
         self.rows = []
@@ -270,7 +270,7 @@ class Reading:
         return reading
 
     def add(self, row, fields=(), marks=()):
-        # spec.md: How does the program read BOMs and placement files?
+        # spec-beta.md: How does the program read BOMs and placement files?
         # Reuse the same logic for authors' custom properties.
         w = self.words
         marks = set(marks)
@@ -340,7 +340,7 @@ class Reading:
         return [(k,self.words.fields.get(norm(k)),v) for k,v in items]
 
 
-# spec.md: How does the program read boards, schematics and iBOMs?
+# spec-beta.md: How does the program read boards, schematics and iBOMs?
 def pads(flat, drilled):
     surface = set(flat)
     return dict(flat_pads=len(surface), drilled_pads=len(set(drilled) - surface))
@@ -382,22 +382,28 @@ def worker_limits():
             resource.setrlimit(limit,(cap,hard))
 
 
+WORKERS = 2
+
+
 def parallel(fn, jobs):
-    from concurrent.futures import ProcessPoolExecutor
+    """Run fn for each repo, and yield the outcomes in the order of the jobs. A long repo doesn't hold up the others:
+    as soon as a worker is free, it gets the next job. Outcomes that are ready early wait here for their turn."""
+    from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
     from collections import deque
-    with ProcessPoolExecutor(max_workers=2,initializer=worker_limits) as pool:
-        jobs=iter(jobs)
-        pending_jobs=deque()
+    with ProcessPoolExecutor(max_workers=WORKERS,initializer=worker_limits) as pool:
+        jobs = iter(jobs)
+        queue,running = deque(),set()
         while True:
-            while len(pending_jobs)<2:
-                job=next(jobs,None)
-                if job is None:
-                    break
-                pending_jobs.append((job[0],pool.submit(fn,*job)))
-            if not pending_jobs:
+            while len(running)<WORKERS and (job:=next(jobs,None)) is not None:
+                future = pool.submit(fn,*job)
+                queue.append((job[0],future))
+                running.add(future)
+            while queue and queue[0][1].done():
+                repo,future = queue.popleft()
+                try:
+                    yield repo, future.result(), ''
+                except Exception as err:
+                    yield repo, None, message(err)
+            if not queue:
                 return
-            repo,future=pending_jobs.popleft()
-            try:
-                yield repo, future.result(), ''
-            except Exception as err:
-                yield repo, None, message(err)
+            running = wait(running,return_when=FIRST_COMPLETED).not_done

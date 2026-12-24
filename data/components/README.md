@@ -2,7 +2,9 @@
 
 This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-alpha.md](../../spec/components/spec-alpha.md) says what it does and why, [crutch-alpha.md](../../spec/components/crutch-alpha.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the alpha stands and lists its known shortcomings.
 
-An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun: `fill_input.py` is new, and `pdf_text` puts its temporary file into the computer's own temporary folder. The rules have only moved from one page to the other or been explained better, and the word lists are the same. The comments in the code still use the old names `spec.md` and `crutch.md` for `spec-alpha.md` and `crutch-alpha.md`. Some comments also name `PROMPT.md` and `ANSWERS.md`. The agent got these two files with its task, and they aren't in this repo.
+An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun. `fill_input.py` and `compare_table.py` are new, `pdf_text` puts its temporary file into the computer's own temporary folder, and a complete run is faster: two workers take the next repo as soon as they are free (`parallel()` in `common.py`), and KiCad files are read faster. The rules have only moved from one page to the other or been explained better, and the word lists are the same.
+
+`compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
 
 ## Run the program
 

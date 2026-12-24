@@ -6,7 +6,7 @@ from patterns import decode_text
 from common import archive_tail
 from common import Problem
 
-# spec.md: How does the program read boards, schematics and iBOMs?
+# spec-beta.md: How does the program read boards, schematics and iBOMs?
 def decompress(source):
     """Decode LZ-String Base64. Codes are little-endian inside a big-endian bit stream."""
     alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'

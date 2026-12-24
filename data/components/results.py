@@ -54,7 +54,7 @@ def individuals(rows):
             yield ref,row
 
 
-# spec.md: When do two documents name the same component?
+# spec-beta.md: When do two documents name the same component?
 class Matches:
     def __init__(self,rows):
         self.index=defaultdict(list)
@@ -68,7 +68,7 @@ class Matches:
                 or valkey(r['value'])==value]
 
 
-# spec.md: Generated BOM
+# spec-beta.md: Generated BOM
 def allowed(row):
     return row['component_kind']!='not a component' and 'not in BOM' not in row['marks']
 
@@ -137,7 +137,7 @@ def generate(module,docs,parts,excluded):
     return dict(index=index,files=made)
 
 
-# spec.md: Assembly grade
+# spec-beta.md: Assembly grade
 def eligible_smd(row):
     return (row['soldered']=='SMD' and row['component_kind'] not in IGNORE and
             not set(row['marks'].split(' | ')) & {'not fitted','not in BOM','not in placement file'})
@@ -197,7 +197,7 @@ def grade(module,board,docs,parts,excluded):
     return result
 
 
-# spec.md: When the program runs again
+# spec-beta.md: When the program runs again
 def calculate(module,all_docs,all_parts,old,stamps):
     docs=[d for d in all_docs if d['used']=='yes']
     excluded=join(d['document'] for d in all_docs if d['why'].startswith(('solder stencil','front panel')))

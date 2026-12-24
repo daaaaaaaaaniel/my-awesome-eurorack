@@ -4,6 +4,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import time
 import tempfile
 import unittest
 
@@ -13,6 +14,11 @@ import common
 BOARD = '''(kicad_pcb (footprint "R_0603" (layer "F.Cu") (attr smd)
  (property "Reference" "R1") (property "Value" "4k7") (at 1 2)
  (pad "1" smd rect) (pad "2" smd rect)))'''
+
+
+def work(name,seconds):
+    time.sleep(seconds)
+    return seconds
 
 
 class Update(unittest.TestCase):
@@ -63,6 +69,14 @@ class Update(unittest.TestCase):
             return {f.relative_to(folder):f.read_bytes() for f in folder.rglob('*') if f.is_file()}
         self.assertEqual(snapshot(self.out),snapshot(self.root/'new'))
         shutil.rmtree(self.root/'new')
+
+    def test_a_long_repo_does_not_hold_up_the_others(self):
+        start = time.monotonic()
+        done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))
+        self.assertLess(time.monotonic()-start,1.3)      # with the waiting, it would take 1.4 or more
+        self.assertEqual([d[0] for d in done],['long']+[f'short {i}' for i in range(5)]+['bad'])
+        self.assertEqual([d[1] for d in done[:-1]],[1]+[.2]*5)
+        self.assertTrue(done[-1][2])
 
     def test_three_edits(self):
         self.update()

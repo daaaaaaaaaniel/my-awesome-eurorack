@@ -1,4 +1,4 @@
-"""Patterns specified in crutch.md."""
+"""Patterns specified in crutch-beta.md."""
 import csv
 import io
 import re
@@ -11,7 +11,7 @@ from pathlib import PurePosixPath
 from common import Problem, bounded, archive_parts, archive_tail, norm
 
 
-# crutch.md: References in a row of a BOM
+# crutch-beta.md: References in a row of a BOM
 REF = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)(?:_[a-z0-9]+|[a-z]+)?', re.I)
 RANGE = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)-\1(\d+)', re.I)
 
@@ -57,7 +57,7 @@ def references(cell, qty=None, *, recognizing=False):
             and (not recognizing or len(m[2]) <= 3)]
 
 
-# crutch.md: Limits for the columns of a table
+# crutch-beta.md: Limits for the columns of a table
 def most(hits, total):
     return hits * 2 > total
 
@@ -72,7 +72,7 @@ def reference_column(cells, named=False):
     return most(hits, len(cells)) and (named or (seen.total() - len(seen))*10 <= seen.total())
 
 
-# crutch.md: Columns in a PDF or a text file
+# crutch-beta.md: Columns in a PDF or a text file
 def layout(text, notices=None):
     lines = []
     for line in text.splitlines():
@@ -98,7 +98,7 @@ def layout(text, notices=None):
     return rows
 
 
-# crutch.md: Gerbers: layers and holes
+# crutch-beta.md: Gerbers: layers and holes
 def layer(path, data=b''):
     name = archive_parts(path)[-1].rsplit('/',1)[-1].casefold()
     ext = name.split('.')[-1]
@@ -154,18 +154,18 @@ def component_hole(d):
     return 0.6 <= d <= 1.6
 
 
-# crutch.md: Files that only look like documents
+# crutch-beta.md: Files that only look like documents
 def leftover(path):
     parts = re.split(r'[/\\]', '/'.join(archive_parts(path)).casefold())
     return '__macosx' in parts[:-1] or parts[-1].startswith(('._','~$'))
 
 
-# crutch.md: File names that say BOM
+# crutch-beta.md: File names that say BOM
 def bom_name(path):
     return 'bom' in archive_tail(path)[2].rsplit('/',1)[-1].casefold()
 
 
-# crutch.md: Encoding of a text file
+# crutch-beta.md: Encoding of a text file
 def decode_text(data):
     if data.startswith((b'\xff\xfe', b'\xfe\xff')):
         return data.decode('utf-16'), ''
@@ -178,7 +178,7 @@ def decode_text(data):
         return data.decode('cp1252',errors='replace'), 'read as Windows-1252'
 
 
-# crutch.md: Where a table begins and ends
+# crutch-beta.md: Where a table begins and ends
 def boundaries(rows, words):
     if not rows:
         return
@@ -197,7 +197,7 @@ def boundaries(rows, words):
     yield best,rows[start:]
 
 
-# crutch.md: Forms of values and quantities
+# crutch-beta.md: Forms of values and quantities
 NUMBER = r'(?:[0-9]+(?:[.,][0-9]+)?|[.,][0-9]+)'
 UNIT = r'(?:ω|r|ohm|f|h|hz)'
 VALUE = re.compile(NUMBER + r'(?:[pnuµμmkg]\d*'+UNIT+'?|'+UNIT+r'\d*)',re.I)
@@ -213,17 +213,17 @@ def multiple(cell):
     return 'x' in cell.lower() and quantity(cell) is not None
 
 
-# crutch.md: Names of libraries in footprints
+# crutch-beta.md: Names of libraries in footprints
 def footprint_name(text):
     return text.split(':',1)[-1]
 
 
-# spec.md: How does the program find a word in a name?
+# spec-beta.md: How does the program find a word in a name?
 def word_tokens(name):
     return re.findall(r'[^\W\d_]+|\d+',name.casefold())
 
 
-# crutch.md: Where a table begins and ends
+# crutch-beta.md: Where a table begins and ends
 class HtmlTables(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -311,7 +311,7 @@ def text_tables(text, ext, notices=None):
 
 
 def pdf_text(data):
-    # crutch.md: Columns in a PDF or a text file. Give Poppler no path or URL.
+    # crutch-beta.md: Columns in a PDF or a text file. Give Poppler no path or URL.
     # phases.md, 'Runs that differ': the file must be in the computer's own temporary folder. In an output folder
     # that the Mac shares with the container, a file that is already deleted can't always be read back.
     with tempfile.TemporaryFile() as stream:
@@ -327,7 +327,7 @@ def pdf_text(data):
 
 
 # Step 3 patterns
-# crutch.md: Solder stencils and front panels
+# crutch-beta.md: Solder stencils and front panels
 def name_reason(path,kind,files=()):
     def words(name):
         token = norm(name)
@@ -351,7 +351,7 @@ def name_reason(path,kind,files=()):
     return reason
 
 
-# crutch.md: Versions
+# crutch-beta.md: Versions
 VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+)*)([a-z]?)',re.I)
 BACKUP = re.compile(r'backup|autosave|-bak',re.I)
 
@@ -385,7 +385,7 @@ def version(path):
     return '/'.join(cleaned),tuple(numbers)
 
 
-# crutch.md: Backups
+# crutch-beta.md: Backups
 def backup_key(path):
     base = archive_tail(path)[2].rstrip('/').split('/')[-1].casefold()
     # Preserve the extension when the last word of the stem is removed.
@@ -395,7 +395,7 @@ def backup_key(path):
     return strip_tokens(strip_tokens(stem,VERSION),BACKUP)+dot+BACKUP.sub('',ext)
 
 
-# crutch.md: The same board in two files
+# crutch-beta.md: The same board in two files
 def board_signature(rows):
     footprints,values = Counter(),Counter()
     for ref,footprint,value in rows:
@@ -412,7 +412,7 @@ def contained(small,large):
             and (values & large[2]).total()*2>=n)
 
 
-# crutch.md: Boards and their placement files
+# crutch-beta.md: Boards and their placement files
 def placement_choice(scores,n):
     top = max(scores.values(),default=0)
     if top*2<=n:
@@ -424,7 +424,7 @@ def placement_choice(scores,n):
 
 
 # Step 4 patterns
-# crutch.md: Placeholders for references
+# crutch-beta.md: Placeholders for references
 def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref
 

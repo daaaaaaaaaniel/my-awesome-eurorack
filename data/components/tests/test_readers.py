@@ -45,6 +45,14 @@ class Readers(unittest.TestCase):
         with self.assertRaises(common.Problem):
             patterns.references("A1-A999999999")
 
+    def test_kicad_expressions(self):
+        tree = lambda text: kicad.tree(text,'kicad_pcb')
+        self.assertEqual(tree('(kicad_pcb (at 1 2) (a "b (c) \\" d" e) (zone (pts (xy 1 2)\n (xy 3 4)) (x 1)))'),
+                         ['kicad_pcb',['at','1','2'],['a','b (c) " d','e'],['zone',['pts'],['x','1']]])
+        for bad in ('(kicad_pcb "a)','(kicad_pcb ())','(kicad_pcb (a)','(kicad_pcb) x','(other)'):
+            with self.assertRaises(common.Problem):
+                tree(bad)
+
     def test_pdf_text_stays_out_of_the_output_folder(self):
         # A deleted file in a folder that the Mac shares can't always be read back.
         used = []

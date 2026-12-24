@@ -6,7 +6,7 @@ import json
 
 from parts_table import CLASS, refkey, valkey
 
-# spec.md: How does the program work out the answer?
+# spec-beta.md: How does the program work out the answer?
 # Only these facts can affect the decision. Six THT others already pass
 # the threshold. A THT chip passes it on its own.
 # (any soldering, any SMD, THT threshold count, at least one non-panel core part)
@@ -42,7 +42,7 @@ def verdict(state):
     return 'both' if tht==6 else 'SMD'
 
 
-# spec.md: What if the documents are incomplete?
+# spec-beta.md: What if the documents are incomplete?
 def possibilities(info,marks,shared,issues):
     kind,solder,package,chip_letter = info
     if kind in IGNORE:
@@ -192,8 +192,8 @@ def conclusions(rows,shared_docs=()):
     return '', 'incomplete · '+(', '.join(sorted(issues)) or 'no relevant components')
 
 
-# spec.md: Which documents does the program use for the answer?
-# spec.md: What if a document is missing or unreadable?
+# spec-beta.md: Which documents does the program use for the answer?
+# spec-beta.md: What if a document is missing or unreadable?
 def choose(docs,parts):
     panels = None
     bad = []

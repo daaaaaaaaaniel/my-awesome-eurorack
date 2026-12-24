@@ -19,7 +19,7 @@ PARTS = ('module local_repo document kind used references count quantity compone
          'known_package chip_reference variants').split()+DETAIL
 
 
-# spec.md: How does the program find a word in a name?
+# spec-beta.md: How does the program find a word in a name?
 class Classifier:
     def __init__(self):
         self.rows = list(read_table(LISTS/'component-words.tsv'))
@@ -53,7 +53,7 @@ class Classifier:
                     found.add(self.rank[word])
         return [self.rows[i] for i in sorted(found)]
 
-    # spec.md: What kind of component is it? / Is it SMD or THT?
+    # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref):
         fp = self.matches(footprint_name(row.get('footprint','')),True)
         words = fp + self.matches(row.get('value',''))
@@ -83,7 +83,7 @@ def ref_letters(ref):
     return match[0] if match else ''
 
 
-# spec.md: When do two documents name the same component?
+# spec-beta.md: When do two documents name the same component?
 def refkey(s):
     return s.strip().casefold()
 
@@ -111,7 +111,7 @@ def placement_matches(board,placement):
     return n
 
 
-# spec.md: Which documents does the program use for a module?
+# spec-beta.md: Which documents does the program use for a module?
 def select_documents(docs):
     def active():
         return [d for d in docs if not d['why']]
@@ -163,7 +163,7 @@ def select_documents(docs):
                 break
         else:
             kept.append((d,sig))
-    # spec.md: Which board does a placement file belong to?
+    # spec-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
         if d['kind']!='placement file':
@@ -175,8 +175,8 @@ def select_documents(docs):
         d['placement_board'],d['placement_reason']=placement_choice(scores,len(d['points']))
 
 
-# spec.md: How many components does a row of a BOM stand for?
-# spec.md: What is in the parts table?
+# spec-beta.md: How many components does a row of a BOM stand for?
+# spec-beta.md: What is in the parts table?
 CLASS = ['component_kind','soldered','known_package','chip_reference']
 
 
@@ -236,7 +236,7 @@ def build_module(module,repo,evidence,classifier):
     return dict(docs=[{k:d.get(k,'') for k in MD} for d in docs],parts=result)
 
 
-# spec.md: When the program runs again
+# spec-beta.md: When the program runs again
 def split_repos(path):
     result = defaultdict(list)
     for r in read_table(path,output=True):

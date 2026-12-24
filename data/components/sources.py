@@ -17,7 +17,7 @@ def extension(name):
     return base.rpartition('.')[2].casefold() if '.' in base else ''
 
 
-# spec.md: Which files does the program look at?
+# spec-beta.md: Which files does the program look at?
 def exclusion(name, rules):
     if blocked(name,rules):
         return 'agent path'
@@ -47,7 +47,7 @@ def read_copy(root, row, rules):
         return bounded(f)
 
 
-# PROMPT.md: Rules that matter most. Count every nested member against the
+# README.md: Limits. Count every nested member against the
 # same outer budget, including unsupported entries. Never extract a pathname.
 class Budget:
     def __init__(self):

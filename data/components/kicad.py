@@ -6,8 +6,11 @@ from patterns import decode_text
 from common import archive_tail
 from common import Problem, norm, pads
 
-# spec.md: How does the program read boards, schematics and iBOMs?
-TOKEN = re.compile(r'[()]|"(?:[^"\\]|\\.)*"|[^()\s"]+')
+# spec-beta.md: How does the program read boards, schematics and iBOMs?
+# A bracket without brackets or strings inside, such as (xy 1 2), is one token. Most of a board consists of these. The last
+# choice is a string without an end. The corners of an area, (pts (xy 1 2) (xy 3 4) ...), are left out: nothing uses them.
+CORNERS = re.compile(r'\(pts\s*+(?:\(xy [^()"]*+\)\s*+)++\)')
+TOKEN = re.compile(r'\([^()"]*\)|[()]|"(?:[^"\\]|\\.)*"|[^()\s"]+|"')
 QUOTED = r'"((?:[^"\\]|\\.)*)"'
 
 
@@ -18,26 +21,35 @@ def unescape(s):
 def tree(text, expected):
     root, stack = [], []
     node = root
-    end = 0
-    for i,m in enumerate(TOKEN.finditer(text)):
-        if text[end:m.start()].strip():
-            raise Problem('unclosed KiCad string')
-        end = m.end()
-        t = m[0]
-        if i>5_000_000 or len(stack)>192:
+    count = 0
+    for t in map(re.Match.group, TOKEN.finditer(CORNERS.sub('(pts)',text))):
+        count += 1
+        if count>5_000_000 or len(stack)>192:
             raise Problem("KiCad structure limit")
-        if t=='(':
-            stack.append(node)
-            node = []
-        elif t==')':
+        first = t[0]
+        if first=='(':
+            if len(t)==1:
+                stack.append(node)
+                node = []
+                continue
+            leaf = t[1:-1].split()
+            count += len(leaf)+1
+            if not leaf:
+                raise Problem('invalid KiCad expression')
+            node.append(leaf)
+        elif first==')':
             parent = stack.pop()
             if not node or not isinstance(node[0],str):
                 raise Problem('invalid KiCad expression')
             parent.append(node)
             node = parent
+        elif first=='"':
+            if len(t)==1:
+                raise Problem('unclosed KiCad string')
+            node.append(unescape(t[1:-1]) if '\\' in t else t[1:-1])
         else:
-            node.append(unescape(t[1:-1]) if t.startswith('"') else t)
-    if text[end:].strip() or stack or len(root)!=1 or root[0][0]!=expected:
+            node.append(t)
+    if stack or len(root)!=1 or root[0][0]!=expected:
         raise Problem("incomplete or invalid "+expected)
     return root[0]
 
@@ -115,7 +127,7 @@ def linked(path, file):
 
 
 def sheet_names(data, path):
-    # spec.md: How does the program notice that a document is missing or unreadable?
+    # spec-beta.md: How does the program notice that a document is missing or unreadable?
     if data.startswith(b'EESchema'):
         text,_ = decode_text(data)
         return [linked(path,unescape(m[1])) for m in re.finditer(r'^F1\s+'+QUOTED, text,re.M)]

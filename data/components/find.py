@@ -17,7 +17,7 @@ from tables import inspect_tables
 
 
 class Ownership:
-    # spec.md: Which module does a document belong to?
+    # spec-beta.md: Which module does a document belong to?
     def __init__(self, places, skips):
         self.entries = defaultdict(set)
         self.skips = {s['path']:s['reason'] for s in skips}
@@ -58,7 +58,7 @@ class Scan:
         self.facts.append(dict(path=path,fp=fp,kind=kind,status=status,reason=reason,**extra))
 
     def unavailable(self,path,fp,status,reason,old):
-        # spec.md: How does the program notice that a document is missing or unreadable?
+        # spec-beta.md: How does the program notice that a document is missing or unreadable?
         action,kinds = self.words.files.get(extension(path),('',[]))
         if not action or action=='ignore':
             return
@@ -158,14 +158,15 @@ class Scan:
                         atomic(pending(self.state,path,kind),encode(plan))
                 if 'iBOM' not in tables:
                     return
-            if assigned or can==['schematic']:
+            # Step 2 needs this file again. Only a file from an archive is kept for it, because unpacking takes time.
+            if (assigned or can==['schematic']) and len(archive_parts(path))>1:
                 atomic(pending(self.state,path),data)
         except Exception as exc:
             del self.facts[start:]
             self.unavailable(path,fp,'unreadable',message(exc),old)
 
     def files(self, entries, previous):
-        # spec.md: When the program runs again. Fingerprints are supplied by the
+        # spec-beta.md: When the program runs again. Fingerprints are supplied by the
         # index. Look for copies on every run, even when the hashes did not change.
         common = code_stamp('common','find','sources')
         table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.cells,
@@ -206,7 +207,7 @@ class Scan:
         return current
 
     def documents(self):
-        # spec.md: What is in the document list?
+        # spec-beta.md: What is in the document list?
         docs = []
         unassigned = defaultdict(list)
         def put(path,kind,group,owner_path):

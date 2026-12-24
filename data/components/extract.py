@@ -17,7 +17,7 @@ from common import (DOCS, EXTRACT, REPORT, SAVED, Problem, Reading, Words, atomi
 from sources import exclusion, extension, load_member
 
 
-# spec.md: When the program runs again
+# spec-beta.md: When the program runs again
 def dependencies(words):
     base = code_stamp('extract','common','sources')
     fields = digest([base,words.cells,words.fields])
@@ -60,7 +60,7 @@ class Reader:
                        for m in s['facts'] if 'layer' in m}
 
     def read(self,doc):
-        """spec.md: What does the program save?"""
+        """spec-beta.md: What does the program save?"""
         path,kind = doc['document'],doc['kind']
         files = json.loads(doc['files'])
         archive = {}
@@ -111,7 +111,7 @@ class Reader:
         return out.finish()
 
     def attempt(self,doc,last):
-        # spec.md: What if a document that was read before is now missing or unreadable?
+        # spec-beta.md: What if a document that was read before is now missing or unreadable?
         path,kind,fp = doc['document'],doc['kind'],doc['fingerprint']
         if kind=='unknown' and last.get('saved'):
             kind = last['saved']['kind']
