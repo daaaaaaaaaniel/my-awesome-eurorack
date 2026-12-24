@@ -95,12 +95,26 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 - **The contents show what a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
-- **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. When this is true of several columns, the one with the most different references is taken, because package names such as `R0805` repeat. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
 - **A BOM line without references** counts as many components as its quantity says.
 - **A row without a reference and without a quantity** isn't a component, for example the heading 'Resistors'. It counts as not read. So a BOM without a recognised column for either gives no components.
 - **Gerbers** name no components. The program only saves whether the board can have flat pads: `no` when every opening in the paste layer, or in the mask layer, lies on a drilled hole.
 
-**Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row: each of them was either read or counted as not read. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
+**Which column is which?** A column is what most of its cells look like. When that doesn't settle it, the heading decides, with `lists/field-names.tsv` (d, 2026-12-23).
+
+| Column | What its cells look like |
+|---|---|
+| reference | letters and at most three digits, nearly all different: `R1`, `C4` |
+| value | a number with a prefix, or with the unit Ω, F, H or Hz: `10k`, `4k7`, `100nF` |
+| footprint | one word with a known package name from `lists/component-words.tsv`: `0805`, `SOT-23`, `DIP-8` |
+| quantity | a whole number that matches the number of references in the same line |
+| tolerance, voltage, power | `1%`, `50V`, `1/4W` |
+
+- **All other columns need a heading,** such as description, manufacturer, part number and order numbers. The heading also decides when two columns look the same.
+- **When the look and a known heading contradict each other,** the column is noted as not recognised.
+- **The heading row** is the row with the most known headings. When no row has any, there is no heading row, and every row is read.
+- **Spreadsheets drop zeros at the beginning.** `805` is saved as `0805` when the rest of the column looks like packages. No other value is changed.
+
+**Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row, or of all filled rows when there is none: each of them was either read or counted as not read. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
 **When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay. When they come from an older version of the file, every result that rests on them says so.
 

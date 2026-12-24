@@ -50,7 +50,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a BOM line has a quantity of 4 but names 3 references, 3 components are saved, and nothing warns us.
 - The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the notes about it.
-- In a BOM without headings, only the references are read. The values and all other columns are left out.
+- In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
+- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
 *What nobody notices*
