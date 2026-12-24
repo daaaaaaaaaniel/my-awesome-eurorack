@@ -26,8 +26,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
-- Connectors with a single contact, such as blade terminals, count as `not a component`.
-- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
 - One module (p1155) gets too many THT components. The cause is only partly known.
 
 *Which documents count*
@@ -73,14 +71,11 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
-- When a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
-- A component with `10k DNP` in one cell counts as fitted.
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
-- The same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.

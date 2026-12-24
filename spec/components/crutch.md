@@ -67,27 +67,54 @@ Capitals never matter in these patterns.
 - When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
 - If a sheet contains several tables with different columns, they get mixed up.
 
-## Forms of values and quantities
+## Spelling of headings and cells
 
-**Gap:** the program recognises values [by their prefix or unit, and only in the rows for resistors, capacitors and inductors](spec.md#how-does-the-program-read-boms-and-placement-files). It needs to know how makers write them.
+**Gap:** the program looks up [headings and cells](spec.md#how-does-the-program-read-boms-and-placement-files) in word lists, but makers spell them in different ways.
 
 **Pattern:**
+
+- **Headings:** a heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. Only `#` counts as the word 'number', so `Mfr. #` is the same as `mfr number`.
+- **Cells that say that a component isn't fitted, or that count as empty:** they have to be the whole cell.
+
+**What it gets wrong:**
+
+- A heading with an addition, such as 'Value (metric)', isn't known.
+- A component with `10k DNP` in one cell counts as fitted.
+
+## Forms of the cells in a column
+
+**Gap:** if the heading of a column isn't known, the program looks at [the typical form of the cells](spec.md#how-does-the-program-read-boms-and-placement-files). It needs to know how makers write references, values and the rest.
+
+**Pattern:**
+
+| Information | Typical form of a cell |
+|---|---|
+| reference | one or more references and nothing else, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any reference occurs twice in the column |
+| value | a number with a prefix, or with a unit of resistance, capacitance, inductance or frequency, such as `10k`, `4k7`, `470R` or `100nF`. Spaces don't matter, so `100 nf` has this form too |
+| footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` marks the known packages |
+| quantity | a whole number that matches the number of references in the same row, or one that is written as a multiple, such as `2x`. Only rows with references count for the match |
+| tolerance, voltage, power | a percentage, or a number with a unit of voltage or power, such as `1%`, `50V` or `1/4W` |
 
 - **Prefixes:** p, n, u, µ, m, k, M and G.
 - **Units:** Ω, which can also be written as `R` or `ohm`, F, H and Hz.
 - **Units of tolerance, voltage and power:** %, V and W.
 - **Decimal point:** a point or a comma. The prefix or the unit can also stand in its place, as in `4k7`.
-- **Rows for resistors, capacitors and inductors:** those whose references have the letters `R`, `C` or `L`, and no other letters.
 - **Quantities:** an `x` beside the number means a multiple, as in `x16` or `2x`.
 
 **What it gets wrong:** a cell that contains more than the value, such as `10k 1%`, doesn't have this form. If most cells are like this, the program can only recognise the column by its heading.
 
 ## Limits for the columns of a table
 
-**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and if the heading isn't known, hardly any reference may occur twice. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
+**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
 
 **Pattern:**
 
+- **Which cells count:** only the filled ones below the row with the headings, and only in rows with at least two filled cells. A row with a single filled cell is usually a title, or a text that isn't part of the table.
+- **Which rows count for values:** only those for resistors, capacitors and inductors, because only these have such values. In the other rows, the same column often contains names such as `TL072`. These rows are the ones whose references have the letters `R`, `C` or `L`, and no other letters. So the program looks for the references first. If a table has no such rows, all rows count.
+- **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
+- **If most cells have the form of a value,** the column contains the values, whatever its heading says.
+- **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
+- **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
 - **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fourth point. It contains a reference if at least one word is.
@@ -99,6 +126,29 @@ Capitals never matter in these patterns.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
 - Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references if its heading isn't known, or if it says 'References'.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
+
+### Examples: `columns(headings, rows)`
+
+| headings | rows | result | Remark |
+|---|---|---|---|
+| `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
+| `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
+| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | -; value | the heading isn't known, and `R1` is there twice |
+| `#; Part` | `2x; red knob / 4x; screw` | quantity; - | |
+| `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
+
+They are written as on [spec.md](spec.md#examples-columnsheadings-rows).
+
+## Tables that add nothing
+
+**Gap:** the program leaves out [tables that name the same components again, or have nothing to do with components](spec.md#how-does-the-program-read-boms-and-placement-files). It has to recognise them.
+
+**Pattern:**
+
+- **Tables without references:** if any of the tables in a file have a column of references, the program uses only those.
+- **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one.
+
+**What it gets wrong:** when a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table.
 
 ## References in a row of a BOM
 
@@ -265,6 +315,43 @@ The limits come from a comparison of 198 modules with several boards. Boards tha
 | `main: R1-R20, control: R1-R10 C1-C5` | control, main | two different boards |
 
 A reference that is on two of the boards has the same footprint and the same value on both.
+
+## Spelling of values and references
+
+**Gap:** the program has to know [when two documents name the same component](spec.md#when-do-two-documents-name-the-same-component), but makers can spell the same value or reference in different ways.
+
+**Pattern:** when the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value. In references, it ignores capitals too, but `R1` and `R01` are different.
+
+**What it gets wrong:** the same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
+
+## Things that aren't components
+
+**Gap:** the program has to recognise [things that are only drawn like a component](spec.md#what-kind-of-component-is-it), such as holes and logos.
+
+**Pattern:** if the document shows fewer than two pads for something, it is `not a component`, because a real component connects at least two points.
+
+**What it gets wrong:** connectors with a single contact, such as blade terminals, count as `not a component`.
+
+## Words in names
+
+**Gap:** the program compares [each word of a name](spec.md#how-does-the-program-find-a-word-in-a-name) with the word list. It has to know where a word begins and ends, and which spellings mean the same.
+
+**Pattern:**
+
+- **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
+- **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
+- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is.
+- **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
+
+**What it gets wrong:** a known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result |
+|---|---|---|---|---|---|
+| `805` | 10nF | C2 | | | other SMD |
+| `207` | 10k | R6 | | | other THT |
+| | 402 | R5 | | | other |
 
 ## Names of libraries in footprints
 
