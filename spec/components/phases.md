@@ -11,7 +11,7 @@ begin with a small program that goes the whole way, and then make it better.
 
 | Phase | What we do | What is still acceptable | It is finished when |
 |---|---|---|---|
-| 1. Specification | describe the complete program, and check the description against the old scripts and real files | facts marked 'to check' that only the prototype can answer | d has read it and says that the building can begin |
+| 1. Specification | describe the complete program, and check the description against the old scripts and real files | questions that only the prototype can answer | d has read it and says that the building can begin |
 | 2. Prototype | build a small version for a few modules that are as different as possible | it is started by hand, and many documents end as questions. Its results are only used for looking at | its results for these modules have been compared with the makers' files. The old scripts have been gone through once more, to see whether we forgot something they measure (d) |
 | 3. Full version | extend it to all modules, all kinds of document and all results, and let it update itself | open questions, as long as they are in `questions.tsv`. The old scripts are still the ones in use | every result is as good as today's or better, and each difference from today's has been explained |
 | 4. Switch | the main table and the website use the new results. The old scripts go. `CLAUDE.md` describes how it works now | nothing that works today may be missing | d has seen the differences and the new text of `CLAUDE.md`, and has said yes |
