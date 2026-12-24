@@ -14,7 +14,7 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec-alpha.md](spec-alpha.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch-alpha.md](crutch-alpha.md) adds the patterns that `spec-alpha.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
+- **What it contains:** it aims at everything on [spec-alpha.md](spec-alpha.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch-alpha.md](crutch-alpha.md) adds the patterns that `spec-alpha.md` doesn't have.
 - **Who writes it:** an external agent, in a clean room (d, 2026-12-24). It sees only the pages and some example files, not our old scripts. So it follows the specification and doesn't take over the faults of the old scripts.
 - **Language:** Python, and not Rust for now (d, 2026-12-24). Python has good tools for the many kinds of files, and the rules will change often. Speed matters less, because the program reads each document only once. If a step is too slow, it can be rewritten alone later, because the steps only hand files to each other.
 - **Where it runs:** in the project's Linux container (Ubuntu 24.04 and Python 3.12, with `pdftotext`, LibreOffice, and the Python packages `openpyxl` and `xlrd`). On d's computer itself, `pdftotext` isn't installed.
@@ -114,16 +114,16 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
-- **What it contains:** everything on `spec-beta.md`, without gaps. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
-- **How we work on it.** 'First, I want the easiest fix. Later, I want the best fix' (d, 2026-12-24). The workflow is d's, with a few additions:
-  1. Pick an issue that can be fixed. Modules with the same fault for the same reason belong to one issue.
-  2. Find the easiest fix, and decide where it belongs: in the spec, in the crutch, in a word list, only in the code, or in several of these.
+- **What it contains:** everything on `spec-beta.md` and `crutch-beta.md`. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
+- **How we work on it.** 'First, I want the easiest fix. Later, I want the best fix.' 'Progress should drive towards the fast fixes first and the challenging ones later' (d, 2026-12-24). The workflow is d's, with a few additions:
+  1. Pick an issue that can be fixed, the ones with a fast fix first. Modules with the same fault for the same reason belong to one issue.
+  2. Find the easiest fix. If we already know a better one, try that out instead (d, 2026-12-24). Decide where the fix belongs: in the spec, in the crutch, in a word list, only in the code, or in several of these.
   3. Write the fix there.
   4. Run the program again on the modules that the fix can affect, because it can repair one module and break another. If the fix doesn't work, go back to step 2.
-  5. Take the issue off the list of known faults. If a better fix is known, write it down beside the easy one, for later.
+  5. Take the issue off the list of known faults.
   6. Move on to the next issue.
 
-  If an issue needs a decision from d, write down the question and go on with the next issue.
+  If a better fix appears later, use it. If an issue needs a decision from d, write down the question and go on with the next issue.
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **Components that the builder can solder either way.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. In the ILSE (p243), this holds for 42 resistors and 11 capacitors.
@@ -144,6 +144,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
+  - it is at least as good as the old scripts: 'the beta should be at parity or superior to the old codebase' (d, 2026-12-24). It should also rely less on the crutch, but that is an aim and not a condition. The beta also counts as finished if it still relies on the crutch nearly as much as the alpha (d, 2026-12-24)
   - every difference from today's results is explained, and d has seen the differences and says yes
   - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
   - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
