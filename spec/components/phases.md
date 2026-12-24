@@ -26,6 +26,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Displays and test sockets in the shape of a DIP chip are taken for chips.
 - Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
+- Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
 - One module (p1155) gets too many THT components. The cause is only partly known.
@@ -103,6 +104,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
   - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
+- **What it perhaps adds, or else a later version:**
+  - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24).
+    - **What makes it difficult:** one pad isn't one part. A pot has two or three pads, a pad for ground has no part of its own, and some wires only lead to another board of the module. Pads for testing look the same, but aren't parts. Often the file doesn't say which part a pad belongs to.
+    - **Not decided:** how the BOM shows these parts. Today's BOMs from Eagle boards list the pads separately, after the parts of each board. Without a solution, the new BOMs would show less than today's.
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
@@ -118,6 +123,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - one consolidated list of all parts, each matched to distributors such as Tayda, Digi-Key and LCSC
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
   - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
+  - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
 - **Its rules** aren't on [spec.md](spec.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
