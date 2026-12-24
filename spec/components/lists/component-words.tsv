@@ -1,4 +1,9 @@
 word	kind	soldered	package
+hole m 2 5	not a component		
+m 2 5 hole	not a component		
+panel slot	not a component		
+solder blob	not a component		
+solderpads	not a component		
 arduino	accessory		
 teensy	accessory		
 daisy	accessory		
@@ -71,6 +76,20 @@ seven segment	panel hardware
 bar graph	panel hardware		
 bargraph	panel hardware		
 7 seg	panel hardware		
+p 09 x	panel hardware	THT	
+evuf	panel hardware	THT	
+evufxl	panel hardware	THT	
+pta 2043	panel hardware	THT	
+piher	panel hardware	THT	
+s 64 yw	panel hardware	THT	
+ca 6 h	panel hardware	THT	
+ca 6 v	panel hardware	THT	
+rj 9 w	panel hardware	THT	
+t 93 ya	panel hardware	THT	
+rd 902	panel hardware	THT	
+rb 090	panel hardware	THT	
+plt 20	panel hardware	THT	
+ptl 20	panel hardware	THT	
 potentiometer	panel hardware	THT	
 pot	panel hardware	THT	
 trimpot	panel hardware		
@@ -90,6 +109,11 @@ thonkiconn	panel hardware	THT
 pj 301	panel hardware	THT	
 pj 398	panel hardware	THT	
 pj 366	panel hardware	THT	
+submini toggle	panel hardware	THT	
+2 ms 1	panel hardware	THT	
+m 9040 p	panel hardware	THT	
+9077 2	panel hardware	THT	
+spdt kit	panel hardware	THT	
 switch	panel hardware		
 switches	panel hardware		
 sw	panel hardware		
@@ -100,9 +124,21 @@ push button	panel hardware
 tact	panel hardware		
 key	panel hardware		
 cherry mx	panel hardware		
+ledt	panel hardware	THT	
+led t 1	panel hardware	THT	
+led d 1 8	panel hardware	THT	
+led d 2 0	panel hardware	THT	
+led d 3 0	panel hardware	THT	
+led d 5 0	panel hardware	THT	
 led	panel hardware		
 leds	panel hardware		
 neopixel	panel hardware		
+euro power	panel hardware	THT	
+hdr m 2 54	panel hardware	THT	
+hdr f 2 54	panel hardware	THT	
+pz 254 v	panel hardware	THT	
+pls	panel hardware	THT	
+pbs	panel hardware	THT	
 header	panel hardware	THT	
 headers	panel hardware	THT	
 pin header	panel hardware	THT	
@@ -181,6 +217,7 @@ array	other
 network	other		
 smd		SMD	
 smt		SMD	
+surface mount		SMD	
 0201		SMD	yes
 0402		SMD	yes
 0603		SMD	yes
@@ -210,6 +247,15 @@ tqfp	chip	SMD	yes
 plcc	chip	SMD	yes
 bga	chip	SMD	yes
 sot		SMD	yes
+do 35	other	THT	yes
+do 41	other	THT	yes
+do 27	other	THT	yes
+do 201	other	THT	yes
+panasonic a	other	SMD	yes
+panasonic b	other	SMD	yes
+panasonic c	other	SMD	yes
+panasonic d	other	SMD	yes
+capae	other	SMD	yes
 sod	other	SMD	yes
 sma	other	SMD	yes
 smb	other	SMD	yes
@@ -239,15 +285,31 @@ to 18	transistor	THT	yes
 to 39	transistor	THT	yes
 tht		THT	
 through hole		THT	
+th		THT	
 axial	other	THT	yes
 radial	other	THT	yes
-do 41	other	THT	yes
-do 35	other	THT	yes
-do 201	other	THT	yes
-do 27	other	THT	yes
 disc	other	THT	yes
 0204	other	THT	yes
 0207	other	THT	yes
 0309	other	THT	yes
 0411	other	THT	yes
 socket	panel hardware		
+spdt	panel hardware		
+dpdt	panel hardware		
+toggle	panel hardware		
+submini	panel hardware		
+tactile	panel hardware		
+sp 4 t	panel hardware		
+on off	panel hardware		
+hdr	panel hardware		
+crystal	other		
+xtal	other		
+resonator	other		
+hc 49	other		
+fa 238	other	SMD	yes
+vtl 5 c	other	THT	
+ce 63 x 25		THT	yes
+c 5 mm		THT	yes
+rkt 6 v		THT	yes
+r 0125 w		THT	yes
+cap d		THT	yes

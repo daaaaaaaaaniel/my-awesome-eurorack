@@ -339,7 +339,7 @@ A reference that is on two of the boards has the same footprint and the same val
 **What it gets wrong:**
 
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
-- Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. For example, it has `solder pad`, but not `SolderPads` (seen in p1174). If the pads are flat, they even count as SMD.
+- Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
 
 ## Words in names
 
@@ -349,13 +349,13 @@ A reference that is on two of the boards has the same footprint and the same val
 
 - **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
 - **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
-- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is.
+- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`.
 - **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
 **What it gets wrong:**
 
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
-- A name can contain an SMD word and a THT word. KiCad calls ordinary THT diodes `D_DO-35_SOD27` and `D_DO-41_SOD81`. `SOD` stands higher in the word list, so they are taken for SMD if the document doesn't show the pads. This leads to wrong answers (seen in p606, p732 and p1140).
+- A part whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a trimmer (seen in p304).
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -364,6 +364,40 @@ A reference that is on two of the boards has the same footprint and the same val
 | `805` | 10nF | C2 | | | other SMD |
 | `207` | 10k | R6 | | | other THT |
 | | 402 | R5 | | | other |
+| `D_DO-35_SOD27` | 1N4148 | D1 | | | other THT |
+| `Panasonic C` | 22u | C3 | | | other SMD |
+| `LED_D3.0mm` | | D2 | | | panel hardware THT |
+| `Thonkiconn_hole` | | J1 | | | panel hardware THT |
+| `SolderPads_1x03` | | J2 | 3 | 0 | not a component |
+
+## Words in descriptions
+
+**Gap:** the program may use [the description](spec-beta.md#what-kind-of-component-is-it) if the footprint and the value say nothing about the kind. But it only compares words, and many words in descriptions mean something else. For example, KiCad describes SMD capacitors with the words 'square end terminal', and Eagle describes a resistor as 'Resistor, US symbol'.
+
+**Pattern:** the program only takes one thing from a description, that something is panel hardware. All of these have to be true:
+
+- The document doesn't show the pads of the component.
+- Neither the footprint nor the value contains a word from `component-words.tsv`.
+- The letters of the reference don't stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch.
+- Of all words in the description that name a kind, the one nearest to the top of the word list names panel hardware.
+
+**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses what the word list says about this panel hardware. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
+
+**What it gets wrong:**
+
+- A resistor that is described as 'LED current limiting resistor' is taken for an LED (seen in p1048 and p1049).
+- If only the description says that something is a chip or a resistor, or in which package it is, the program doesn't use that.
+
+### Examples: `kind_from_description(description, footprint, value, reference)`
+
+| description | footprint | value | reference | result |
+|---|---|---|---|---|
+| `10k linear pot, 15mm shaft` | | | R1 | panel hardware THT |
+| `Vertical jack connector` | | | J1 | panel hardware THT |
+| `Switch, 6mm, SMT` | | | SW1 | panel hardware SMD |
+| `Resistor, US symbol` | | 10k | R2 | other |
+| `Capacitor SMD 0805, square end terminal` | `C_0805` | 100n | C1 | other SMD |
+| `Quad analog switch, DIP-14/SOIC-14` | | CD4066 | U1 | chip |
 
 ## Names of libraries in footprints
 

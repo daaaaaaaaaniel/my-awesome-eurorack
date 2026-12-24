@@ -204,7 +204,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 | `notes` | `the quantity is 4, but there are 3 references` | something that the program noticed about this component while reading |
 
-The alpha doesn't use `x`, `y`, `unit`, `rotation`, `description`, `tolerance`, `voltage` and `power`. The program saves them because the full version will need them.
+The beta doesn't use `x`, `y`, `unit`, `rotation`, `tolerance`, `voltage` and `power`. The program saves them because the full version will need them.
 
 Many BOMs have other columns too, such as prices or storage places, and some makers add fields of their own to the components in a board or a schematic. The program doesn't save these. It writes their names into the extraction report, except for names that the word list `field-names.tsv` marks with `ignore`, because these never say anything about a component. If a column that was left out turns out to be useful, we add its name to the word list `field-names.tsv`, and the program reads the documents again.
 
@@ -397,7 +397,8 @@ A real component connects at least two points of the circuit. Everything else is
 
 1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
-3. **In the letters of the reference.** The word list `reference-letters.tsv` says what they mean. For example, `U` stands for a chip.
+3. **In the description,** if neither the footprint nor the value says anything about the kind. In some BOMs, only the description says what something is, for example '10k linear pot'. But descriptions also mention other things, such as all packages in which a chip is sold. So the program uses them carefully. [This pattern](crutch-beta.md#words-in-descriptions) says how.
+4. **In the letters of the reference.** The word list `reference-letters.tsv` says what they mean. For example, `U` stands for a chip.
 
 If none of these names a kind, the program records the kind as unknown.
 
@@ -413,6 +414,7 @@ The program uses the first of these that is available:
 1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT.
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT.
+4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
