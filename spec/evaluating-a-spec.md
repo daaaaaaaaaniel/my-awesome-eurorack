@@ -16,9 +16,10 @@ This page helps to decide whether a specification in this folder is good enough 
 
 ## What belongs in the spec, and what in the crutch?
 
-A spec says what counts, and why. A page of patterns, such as [crutch.md](components/crutch.md), says how the program recognises it. This guideline helps to decide where a sentence belongs. d has approved its exact wording (2026-12-24):
+A spec says what counts, and why. A page of patterns, such as [crutch.md](components/crutch.md), says how the program recognises it. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
 
-> Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
+- **A good first question:** Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
+- **A shortcut:** does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch: it is quick to use and right most of the time, but sometimes wrong. For example, `dnp` is a specific symbol and still belongs in the spec.
 
 | Case | Could there be a better way to recognise it? | So it belongs in |
 |---|---|---|
@@ -26,10 +27,6 @@ A spec says what counts, and why. A page of patterns, such as [crutch.md](compon
 | `v2` and `rev3` are versions | yes | crutch |
 | `dnp` in KiCad | no, KiCad defines it | spec |
 | The colon after a library name | yes, because other programs may write it differently | crutch |
-
-It is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
-
-There is also a shortcut: does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch for the guideline. It is quick to use and right most of the time, but it looks only at a sign and is sometimes wrong. For example, `dnp` is a specific symbol and still belongs in the spec.
 
 This is where different kinds of sentences usually belong:
 
