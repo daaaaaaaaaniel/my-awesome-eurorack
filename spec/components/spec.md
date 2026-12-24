@@ -6,29 +6,25 @@
 
 The program goes through the makers' repos. It opens each file once, saves the components that the documents name, and makes four results for each module.
 
-**Words used on this page**
+## What is made from what
 
-| Word | Meaning |
-|---|---|
-| module | one thing that somebody builds, with a row of its own in the main table (`eurorack-open-source.csv`) |
-| document | source material from the maker that names components or shows how they are soldered, such as a board, a schematic or a BOM |
-| file | any file, also one that isn't a document, such as a maker's photo or a table that the program makes |
-| component | one thing that a document lists or draws for a module, such as a resistor or a jack. Things that are only drawn like one, such as a hole, are sorted out in step 3 |
-| saved components | what step 2 saved from the documents: one line for each component of each document |
-| reference, value | the component's name in the document (`R11`), and what it is (`470R`) |
-| package | the shape of the component itself, such as `0805` or `DIP-8` |
-| footprint | the shape on the board that the component is soldered to. It is usually named after the package |
-| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
-| `chip`, `transistor`, `panel hardware`, `accessory`, `other` | kinds of components. The table in step 3 says what each one is |
-| drawing | a board or a schematic, made with a program such as KiCad |
-| placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL, as in the grade `cpl-ready` |
-| paste layer, mask layer | the gerbers that show where solder paste goes, and where the protective lacquer is left open |
-| place | the folder or the files in a repo that belong to a module |
-| recorded commit | the state of a repo that we use |
-| fingerprint | a short code made from the contents of one or more files. It changes when they change |
-| word list | a file in `lists/` that says what endings, headings or names mean |
+```
+documents → saved components → parts table → THT/SMD answer
+                                           → generated BOMs
+                                           → assembly grade
+```
 
-**The four steps**
+Each step reads only what earlier steps saved, never a later result.
+
+| What is saved | Made from | Not affected by |
+|---|---|---|
+| **Saved components:** one line for each component of each document | the documents, read with the word lists for columns | which module a document belongs to |
+| **Parts table:** the components of all modules, and what each one is | the saved components, the modules' places and the word lists for components | components that were only moved on the board |
+| **THT/SMD answer, generated BOMs, assembly grade** | the parts table, plus what the gerbers show and which files couldn't be opened | each other |
+
+When something changes, only what is made from it is made again. One repo never affects another.
+
+## The four steps
 
 | Step | What happens | Script |
 |---|---|---|
@@ -37,28 +33,19 @@ The program goes through the makers' repos. It opens each file once, saves the c
 | 3. Build the parts table | join the components to their modules, and say what each one is | `parts_table.py` |
 | 4. Work out | make the other three results from the parts table | `results.py` |
 
-```
-documents     → saved components → parts table → THT/SMD answer
-                                               → generated BOMs
-                                               → assembly grade
-```
-
-**Each step reads only what earlier steps saved.** The three results on the right don't read each other.
-
-- **Parts table:** the components of all modules in one table.
 - **THT/SMD answer:** `THT`, `SMD`, `both` or blank, for each module.
 - **Generated BOM:** a BOM made by us, when the maker published none that the program can use.
 - **Assembly grade:** could a factory solder the module's SMD components from the maker's documents?
 
 Files that this page names without a folder are in `data/components/`. Everything that the program saves is kept in the repo, so that every computer has it, also components saved from an older version of a document (d, 2026-12-23).
 
-**Three rules for everything**
+## Three rules for everything
 
 1. **Save what the document says.** What is saved isn't changed, and what the document doesn't say stays blank. That doesn't mean that everything is saved: step 2 names the fields.
 2. **Don't guess.** When the documents don't settle a result, it stays blank, and the reason is saved with it. The program never waits for anybody.
 3. **Do again only what changed.**
 
-**The documents that the program uses**
+## The documents that the program uses
 
 | Document | Endings | What it is used for |
 |---|---|---|
@@ -72,6 +59,27 @@ Files that this page names without a folder are in `data/components/`. Everythin
 | Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used |
 
 Pictures and all other PDFs aren't used, even when they show a schematic or a BOM.
+
+## Words used on this page
+
+| Word | Meaning |
+|---|---|
+| module | one thing that somebody builds, with a row of its own in the main table (`eurorack-open-source.csv`) |
+| document | source material from the maker that names components or shows how they are soldered, such as a board, a schematic or a BOM |
+| file | any file, also one that isn't a document, such as a maker's photo or a table that the program makes |
+| component | one thing that a document lists or draws for a module, such as a resistor or a jack. Things that are only drawn like one, such as a hole, are sorted out in step 3 |
+| reference, value | the component's name in the document (`R11`), and what it is (`470R`) |
+| package | the shape of the component itself, such as `0805` or `DIP-8` |
+| footprint | the shape on the board that the component is soldered to. It is usually named after the package |
+| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
+| `chip`, `transistor`, `panel hardware`, `accessory`, `other` | kinds of components. The table in step 3 says what each one is |
+| drawing | a board or a schematic, made with a program such as KiCad |
+| placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL, as in the grade `cpl-ready` |
+| paste layer, mask layer | the gerbers that show where solder paste goes, and where the protective lacquer is left open |
+| place | the folder or the files in a repo that belong to a module |
+| recorded commit | the state of a repo that we use |
+| fingerprint | a short code made from the contents of one or more files. It changes when they change |
+| word list | a file in `lists/` that says what endings, headings or names mean |
 
 # Step 1: Find
 
@@ -95,6 +103,8 @@ Two things to know:
 
 # Step 2: Extract
 
+## Saved components
+
 The saved components of a repo are in `saved/<owner>_<repo>.tsv`. Their lines don't say which module they belong to. A line has these fields:
 
 | Field | Example | Note |
@@ -117,6 +127,8 @@ The saved components of a repo are in `saved/<owner>_<repo>.tsv`. Their lines do
 **Only these fields are saved** (d, 2026-12-23), because the maker's document stays available for everything else. That also holds for the extra fields that makers add to components in drawings. Position, rotation, description, tolerance, voltage and power aren't used for the four results. They are saved for the full version.
 
 **What isn't recognised is noted, not copied.** The note stands in `files.tsv`, once for each document, for example: 'not recognised: `Shelf`, `Checked by`; 3 lines not read'. When such notes show a useful column in many BOMs, it is added to `lists/field-names.tsv`, and the documents are opened again.
+
+## How the documents are read
 
 - **The contents show what kind of document a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM. An opened file that is none of these isn't a document. Gerbers and drawings from other programs are recognised by their endings.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
@@ -228,7 +240,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 
 # Step 4: Work out
 
-The other three results are made from the parts table. Two things aren't in the parts table and come from `module-files.tsv`: what the gerbers show, and which files couldn't be opened.
+Two things aren't in the parts table and come from `module-files.tsv`: what the gerbers show, and which files couldn't be opened.
 
 ## THT/SMD answer
 
