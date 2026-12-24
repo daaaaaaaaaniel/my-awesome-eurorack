@@ -40,7 +40,7 @@ Files that this page names without a folder are in `data/components/`.
 | Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used |
 | Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used |
 
-This page describes the alpha and the beta, which follow the same rules. What it says about the main table and the merge into `main` begins with the beta. [phases.md](phases.md) says what each version is for. The full version gets a specification of its own.
+This page describes the alpha and the beta, which follow the same rules. The alpha may still lack parts of it, the beta may not. What it says about the main table and the merge into `main` begins with the beta. [phases.md](phases.md) says what each version is for. The full version gets a specification of its own.
 
 # Step 1: Find
 

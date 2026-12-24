@@ -2,18 +2,18 @@
 
 **Now:** the specification is written, and there is no program code yet. d says when the alpha begins.
 
-## Alpha: complete, but rough
+## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** everything on [spec.md](spec.md): all four steps, all kinds of document, all four results, for all modules.
-- **Acceptable faults:** wrong values, components that aren't recognised, files that the program fails to open, long runs. A step, a kind of document or a result may not be missing altogether.
+- **What it contains:** it aims at everything on [spec.md](spec.md), so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
+- **Acceptable faults:** wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
-- **Finished when:** the program runs from start to end over all repos and makes all four results.
+- **Finished when:** the program runs from start to end and shows whether the shape works.
 
 ## Beta: as good as today or better, with less work for the computer
 
 - **What it is for:** it replaces today's scripts.
-- **What it contains:** the same as the alpha, with its errors corrected. First, the old scripts are searched for anything that the alpha forgot (d, 2026-12-23).
+- **What it contains:** everything on [spec.md](spec.md), with the errors of the alpha corrected and its gaps filled. First, the old scripts are searched for anything that the alpha forgot (d, 2026-12-23).
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:** every difference from today's results is explained, d has seen the differences and says yes, the old scripts are gone, and `CLAUDE.md` describes the new program.
