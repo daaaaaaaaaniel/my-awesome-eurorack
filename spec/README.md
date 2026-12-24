@@ -23,6 +23,7 @@ This page gives an overview of the functions that the project needs, with one li
 | **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides, links, notes, and whether the module is a prototype | [first notes](details/spec.md) |
 | **table** | makes the main table, `eurorack-open-source.csv`, with one row for each module. It works nothing out itself, it only brings together what the other functions have saved | [first notes](table/spec.md) |
 | **website** | shows the modules, their details and their documents | [first notes](website/spec.md) |
+| **checking** | brings together what has to be checked before results are published, and what d has to decide | [first notes](checking/spec.md) |
 
 ## Where gaps are recorded
 
@@ -34,12 +35,6 @@ A gap is recorded as soon as somebody uncovers it, and it stays recorded until i
 
 ## What has no place in this overview yet
 
-- **Checking results before they are published, and showing what a person has to decide.** No function does this yet. These things would come together there:
-  - boards and schematics that nobody has decided about
-  - missing files that have to be downloaded
-  - file endings that no list knows
-  - answers that have changed
-  - the check whether the alpha has worked
 - **When an entry made by hand ends.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' A proposal, not decided: the rules take over as soon as they give the same answer from the same evidence. The answer given by hand then becomes a test.
 - **The list of commercial DIY modules, and the list of cases.** No function makes them yet. [The notes on `modules`](modules/spec.md#what-is-settled) say what counts when we decide which modules go into the commercial list.
 
