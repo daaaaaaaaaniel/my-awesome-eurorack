@@ -30,7 +30,7 @@ Files that this page names without a folder are in `data/components/`. Everythin
 
 **Three rules for everything**
 
-1. **Save what the file says.** Don't correct it. What the file doesn't say stays blank.
+1. **Save what the file says.** What is saved isn't changed, and what the file doesn't say stays blank. That doesn't mean that everything is saved: step 2 names the fields.
 2. **Don't guess.** When the files don't settle a result, it stays blank, and the reason is saved with it. The program never waits for anybody.
 3. **Do again only what changed.**
 
@@ -85,21 +85,26 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 | `mounting` | `SMD` | only when the file says so in words |
 | `marks` | `not fitted` | also `not in BOM`, `not in placement file`, `board only` |
 | `quantity` | `4` | from a BOM line without references |
-| `other` | `Tolerance=1%` | everything else that the file says about the component, under the maker's own name |
+| `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
+| `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number of each shop |
+| `description`, `tolerance`, `voltage` | `film resistor`, `1%`, `50V` | |
 
-- **Position and rotation** aren't used for the four results. They are saved for the full version, because an assembly order needs them.
+**Only these fields are saved** (d, 2026-12-23), because the maker's file stays available for everything else. That also holds for the extra fields that makers add to components in drawings. Position, rotation, description, tolerance and voltage aren't used for the four results. They are saved for the full version.
+
+**What isn't recognised is noted, not copied.** The note stands in `documents.tsv`, once for each file, for example: 'not recognised: `Shelf`, `Checked by`; 3 lines not read'. When such notes show a useful column in many BOMs, it is added to `lists/field-names.tsv`, and the files are opened again.
+
 - **The contents show what a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
 - **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. When this is true of several columns, the one with the most different references is taken, because package names such as `R0805` repeat. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
 - **A BOM line without references** counts as many components as its quantity says.
-- **A column that isn't recognised** goes to `other`. A BOM without a recognised column for references or quantities settles no result, and neither does a line without both.
+- **A row without a reference and without a quantity** isn't a component, for example the heading 'Resistors'. It counts as not read. So a BOM without a recognised column for either gives no components.
 - **Gerbers** name no components. The program only saves whether the board can have flat pads: `no` when every opening in the paste layer, or in the mask layer, lies on a drilled hole.
 
-**Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row, and each of them must have given at least one line. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
+**Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row: each of them was either read or counted as not read. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
 **When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay. When they come from an older version of the file, every result that rests on them says so.
 
-For each file, `documents.tsv` has the path, the fingerprint, the kind of document, both counts, and what went wrong. For a board, it also has the origin that the board names for placement files.
+For each file, `documents.tsv` has the path, the fingerprint, the kind of document, both counts, what wasn't recognised, and what went wrong. For a board, it also has the origin that the board names for placement files.
 
 **Easy to get wrong:**
 
@@ -172,7 +177,6 @@ Only whole words fit. A name is cut into words at every sign and between letters
 - the module, the document, its kind, and whether it is used. Older versions and unused backup copies are in the table too
 - the fields of step 2, without position and rotation. Components are equal when all these fields except the reference are the same. The line names every reference, also one that occurs twice
 - `kind`, and `soldered`: `SMD`, `THT` or unknown
-- order numbers, in the column of their shop, with `lists/field-names.tsv`
 
 # Step 4: Work out
 

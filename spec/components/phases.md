@@ -7,7 +7,7 @@
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
 - **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
 - **Before it starts:** a script fills `places.tsv` once from what is recorded today.
-- **Before the saved components are pushed for the first time:** an agent looks at what the makers' notes in `other` contain, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
+- **Before the saved components are pushed for the first time:** an agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
 - **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
@@ -49,6 +49,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
 - When a BOM line has a quantity of 4 but names 3 references, 3 components are saved, and nothing warns us.
 - The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
+- A useful column that the program doesn't recognise is only noticed when somebody reads the notes about it.
+- In a BOM without headings, only the references are read. The values and all other columns are left out.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
 *What nobody notices*
@@ -59,8 +61,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *Text written by others*
 
 - Files addressed to AI agents are recognised only by their name or folder. One with a name we don't know gets opened.
-- Ordinary files can contain text addressed to AI agents too, for example in a cell of a BOM. It is saved word for word in `other`, and agents read the saved components later.
-- A maker's notes in a BOM can contain personal details, such as a name or an e-mail address. They are saved in `other` as well.
+- Ordinary files can contain text addressed to AI agents too, for example in a cell of a BOM. It gets in when it stands in a saved field, mostly the description, and agents read the saved components later.
+- Personal details, such as a name or an e-mail address, can get in the same way.
 
 ## Beta: as good as today or better, with less work for the computer
 
