@@ -40,7 +40,7 @@ If something changes, the program makes only those things again that are made fr
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`), assembly grades (`grades.tsv`) |
 
-Everything in the last column is made by this program, in the folder `data/components/`, and is kept in our own repo. The local repos and the repo index come from our other scripts. [phases.md](phases.md) says where the alpha gets them. We maintain `data/places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders and files that don't belong to any module.
+Everything in the last column is made by this program, in the folder `data/components/`. The local repos and the repo index come from our other scripts. [phases.md](phases.md) says where the alpha gets them. We maintain `data/places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders and files that don't belong to any module.
 
 The program works on several local repos at the same time. If it fails on one of them, it continues with the others. For the local repo that failed, the results of the last successful run stay in use. If a run is interrupted, the next run continues with the local repos that weren't finished.
 
