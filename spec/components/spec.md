@@ -391,7 +391,7 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 | `other` | everything else in the circuit, such as resistors, capacitors and diodes |
 | `not a component` | things that are only drawn like a component: holes, logos, test points, wire pads |
 
-First, the program finds out what is `not a component`. [crutch.md](crutch.md#things-that-arent-components) says how. For everything else, it looks for the kind in this order, and stops as soon as it finds one:
+A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. The program sorts this out first, and [crutch.md](crutch.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
 
 1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.

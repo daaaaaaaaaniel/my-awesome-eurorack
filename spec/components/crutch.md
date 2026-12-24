@@ -328,7 +328,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 **Gap:** the program has to recognise [things that are only drawn like a component](spec.md#what-kind-of-component-is-it), such as holes and logos.
 
-**Pattern:** if the document shows fewer than two pads for something, it is `not a component`, because a real component connects at least two points.
+**Pattern:** if the document shows fewer than two pads for something, it is `not a component`.
 
 **What it gets wrong:** connectors with a single contact, such as blade terminals, count as `not a component`.
 

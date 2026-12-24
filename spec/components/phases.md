@@ -1,6 +1,8 @@
 # Component program: the three versions
 
-**Now:** the specification is written, and there is no program code yet. An independent agent that saw only the pages in `spec/` has checked them in two rounds (2026-12-24). In the second round, it tried the rules on the real files of eleven modules. Its verdict was: 'Yes: I could now build the alpha from these pages.' All of its findings are settled. d says when the alpha begins.
+**Now** (2026-12-24): the specification of the alpha is written. An external agent has built steps 1 and 2 of the alpha, but they aren't in our repo yet. Steps 3 and 4 are missing.
+
+**How the specification was checked:** an independent agent that saw only the pages in `spec/` has checked them in two rounds (2026-12-24). In the second round, it tried the rules on the real files of eleven modules. Its verdict was: 'Yes: I could now build the alpha from these pages.' All of its findings are settled. The first try of steps 1 and 2 then showed faults in the rules for BOMs, and these are corrected.
 
 ## Alpha: the whole shape, but rough
 
