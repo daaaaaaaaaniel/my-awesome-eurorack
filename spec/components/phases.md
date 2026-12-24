@@ -115,6 +115,12 @@ The component program doesn't download files and doesn't back them up (d, 2026-1
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
 
+**How a maker's new file gets onto this computer.** The component program sees a new board only after three things have happened outside it:
+
+1. **A script asks GitHub whether the maker's repo has changed.** No script does this yet for the repos of our modules. It is the part of [issue 1](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/1) that hasn't been started. Until it exists, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later.
+2. **The new files that can be documents are downloaded.** The component program never asks for a file, so the script that finds the change has to do it. Every download needs d's yes, with the number of files and the size.
+3. **The newer list replaces our saved list of that repo.** This should happen together with the download. If the newer list came first, a new board would count as missing, and the module's answer would be blank until the download, although it was fine before.
+
 ## Not decided yet
 
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).

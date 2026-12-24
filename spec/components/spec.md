@@ -138,7 +138,7 @@ The program doesn't recognise modules by itself. We decide what a module is when
 
 ## What if nobody has decided yet where a document belongs?
 
-A maker can add a new module to a repo that we already have. Our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report on two things:
+A maker can add a new module to a repo that we already have. The program sees its files only after our other scripts have fetched them, together with the newer repo index. Even then, our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report on two things:
 
 - **Boards and schematics that belong to no module.** The program doesn't use them. The report has one line for each folder that contains some. It leaves out other documents, because a single `.csv` file rarely means a new module.
 - **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and backups.
