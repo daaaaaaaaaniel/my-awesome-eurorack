@@ -1,7 +1,7 @@
 module	name	answer	generated_boms	grades	after_the_corrections
 p205	Passive LPG 1U	SMD	none, the maker has a BOM	parts-identified, 7 of 7 SMD components have a number	holds
 p222	Performance VCO	THT	none, the maker has a BOM	no-smd	holds
-p754	Multimult	blank, because its two boards allow four to eight THT components	two, one for each board, with the same 77 components	multimult.kicad_pcb: cpl-ready, 42 SMD components; multimult-board.kicad_pcb: cpl-ready, 42 SMD components	changed: the two boards now count as one. Expected: SMD, one BOM and one grade, all from multimult-board.kicad_pcb, which counts as new
+p754	Multimult	blank, because its two boards allow four to eight THT components	two, one for each board, with the same 77 components	multimult.kicad_pcb: cpl-ready, 42 SMD components; multimult-board.kicad_pcb: cpl-ready, 42 SMD components	changed: the two boards now count as one. Expected: SMD, one BOM and one grade, all from multimult.kicad_pcb, because the other board counts as new
 p175	burst	blank, because the BOMs leave open what is THT	none, the maker has BOMs	not available, no board	can change: the program now reads the values in the BOMs, and these can settle what some components are
 p28	Vortex Generator	blank, because the BOMs do not say what is SMD or THT	none, the maker has BOMs	not available, no board	holds
 p10	Krach HP	THT	none, the maker has a BOM	no-smd	holds

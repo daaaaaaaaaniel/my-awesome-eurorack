@@ -148,7 +148,7 @@ The program never leaves out the board file of a front panel because of its name
 - At least nine in ten of its components are on the larger board, with the same reference and the same footprint.
 - At least half of its components also have the same value there.
 
-If two boards have equally many components, the one whose path comes first in the alphabet counts as the larger one. Things of the kind `not a component` don't count.
+If two boards have equally many components, one that isn't new counts as the larger one. If that doesn't settle it, the one whose path comes first in the alphabet does. Things of the kind `not a component` don't count.
 
 The limits come from a comparison of 198 modules with several boards. Boards that were drawn twice shared more than nine in ten components, and different boards fewer.
 
