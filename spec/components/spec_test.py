@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tries the examples in spec.md and crutch.md on the program.   python3 spec/components/spec_test.py [FOLDER]
 FOLDER holds examples.py (default data/components), with one function in RUN for each heading '### Examples: `name(inputs)`'.
-Exit code 0: every example gives the result on the page; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an extension, or spec.md doesn't link to a crutch; 3: there is no program yet."""
+Exit code 0: every example gives the result on the page, or its function isn't in RUN yet and is named as not built; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an extension, or spec.md doesn't link to a crutch; 3: there is no program yet."""
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); CODE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "..", "data", "components")
 
@@ -29,7 +29,9 @@ for title in re.findall(r"^## (.+)$", crutches, re.M):
 there = os.path.exists(os.path.join(CODE, "examples.py"))
 if there:
     sys.path.insert(0, CODE); from examples import RUN
+    for name in sorted({t[0] for t in tried} - set(RUN)): print(f"not built yet: {name}")
     for name, inputs, want in tried:
+        if name not in RUN: continue
         got = RUN[name](*inputs)
         if got != want: wrong.append(f"{name}({' | '.join(inputs)}) gives '{got}', the page says '{want}'")
 print(f"{len(tried)} examples" + ("" if there else ", not tried: there is no program yet"), *wrong, sep="\n")

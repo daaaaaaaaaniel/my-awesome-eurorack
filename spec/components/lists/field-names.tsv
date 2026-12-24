@@ -164,6 +164,10 @@ order code	other order number
 order number	other order number
 order no	other order number
 sku	other order number
+supplier	shop
+vendor	shop
+distributor	shop
+shop	shop
 supplier part	other order number
 supplier part number	other order number
 farnell	other order number

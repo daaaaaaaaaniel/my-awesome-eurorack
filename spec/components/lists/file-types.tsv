@@ -13,9 +13,9 @@ xls	open	BOM, placement file
 ods	open	BOM, placement file
 pos	open	placement file
 txt	open	BOM, placement file
-md	open	BOM
-markdown	open	BOM
-rst	open	BOM
+md	open	BOM, not a document
+markdown	open	BOM, not a document
+rst	open	BOM, not a document
 zip	open	archive
 tar	open	archive
 tgz	open	archive
@@ -36,13 +36,13 @@ pho	open	gerbers
 drl	open	gerbers
 xln	open	gerbers
 exc	open	gerbers
-pdf	open	BOM
+pdf	open	BOM, not a document
 doc	ignore	
 docx	ignore	
 odt	ignore	
 rtf	ignore	
 pages	ignore	
-numbers	can't open yet	BOM
+numbers	can't open yet	BOM, not a document
 pcbdoc	can't open yet	board
 schdoc	can't open yet	schematic
 prjpcb	ignore	

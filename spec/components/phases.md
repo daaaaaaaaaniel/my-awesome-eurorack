@@ -25,6 +25,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
+- Connectors with a single contact, such as blade terminals, count as `not a component`.
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
 - One module (p1155) gets too many THT components. The cause is only partly known.
 
@@ -77,6 +78,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
+- A component with `10k DNP` in one cell counts as fitted.
+- A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
 - The same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
@@ -148,7 +151,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
 
 - **`repo-index`** has one line for each file in the maker's repo.
   - `fingerprint` is Git's hash of the file. The program only compares it with the one from the last run.
-  - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. If it is empty, or if there is no file at this place, the file is missing.
+  - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
 - **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space).
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.

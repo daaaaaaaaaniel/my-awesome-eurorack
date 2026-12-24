@@ -18,7 +18,7 @@ Capitals never matter in these patterns.
 1. The program turns a PDF into text with `pdftotext -layout`, which keeps the distances between the words. It uses a text file as it is.
 2. In each line, two or more spaces separate two cells.
 3. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
-4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one.
+4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one. If two cells end up in the same column, they are joined with a space.
 
 **What it gets wrong:**
 
@@ -33,22 +33,57 @@ Capitals never matter in these patterns.
 **Pattern:**
 
 - **'Most cells'** means more than half of them.
-- **'Hardly any'** means at most one in ten references of the column.
-- **The number in a reference** has at most three digits.
+- **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
+- **The number in a reference** has at most three digits. This only matters for recognising the column.
 
 **What it gets wrong:**
 
 - A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
-- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
+- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised. So a BOM that names only chips loses its values, even if the heading is 'Value'.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
 
-## Gerbers: layers and holes
+## References in a row of a BOM
 
-**Gap:** the program checks whether [every opening lies on a drilled hole, and whether there are holes for components](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, how close is close enough, and which holes are for components.
+**Gap:** the program [counts the references in a row](spec.md#how-many-components-does-a-row-of-a-bom-stand-for). But makers also write notes into this column, or use names such as `DOWN-TRIG` that don't look like references.
 
 **Pattern:**
 
+1. The program removes stars, and everything in brackets.
+2. It splits the rest into words, at commas, semicolons and spaces.
+3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
+4. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
+5. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`.
+
+In boards, schematics, iBOMs and placement files, every reference stays as it is.
+
+**What it gets wrong:**
+
+- In a BOM without quantities, names such as `DOWN-TRIG` don't count.
+- If a note in this column names a part, such as `TL072`, it counts as a reference.
+- `R1-4` isn't a range, because names of parts look the same, such as `LED3-10`. The program then uses the quantity.
+
+### Examples: `references(cell, quantity)`
+
+| cell | quantity | result | Remark |
+|---|---|---|---|
+| `R1, R2` | 2 | R1 R2 | |
+| `R1-R4` | | R1 R2 R3 R4 | |
+| `C7_1; C7_2` | 2 | C7_1 C7_2 | |
+| `D7, D8 (see R11)` | 2 | D7 D8 | |
+| `DOWN-TRIG, OUT, U14R` | 3 | DOWN-TRIG OUT U14R | |
+| `DOWN-TRIG, OUT, U14R` | | U14R | nothing confirms the other two |
+| `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
+| `red knob` | 1 | | |
+| `Resistors` | | | a title |
+
+## Gerbers: layers and holes
+
+**Gap:** the program checks whether [every opening lies on a drilled hole, and whether there are holes for components](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, how close is close enough, and which holes are for components. And it has to know which files belong to the same board.
+
+**Pattern:**
+
+- **Which files belong together:** all gerbers in one archive, also in its subfolders. Outside of archives, all in one folder. If the same layer is there more than once in an archive, each of its folders counts by itself. If it is there more than once in one folder, the gerbers show nothing.
 - **Which layer a file is:** the program uses the first of these that says it.
   1. The file itself, if it has a line with `FileFunction`.
   2. The extension: `.gtp` is the paste layer of the front and `.gbp` that of the back, `.gts` is the mask layer of the front and `.gbs` that of the back.
@@ -118,7 +153,7 @@ The program never leaves out the board file of a front panel because of its name
 
 - **What a version number is:** a number behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. Spaces and punctuation marks can stand in between, as in `Rev 2` or `rev_2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
 - **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers with their `v` or `rev`, and the spaces and punctuation marks next to them.
-- **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
+- **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`, `v1a` is newer than `v1`, and `v1.0` is the same as `v1`. If two documents have the same newest version, both stay. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
 
 **What it gets wrong:**
 
@@ -135,6 +170,7 @@ The program never leaves out the board file of a front panel because of its name
 | `main, main_v2` | main_v2 | |
 | `main_v1.9, main_v1.10` | main_v1.10 | |
 | `main_rev3a, main_rev3b` | main_rev3b | |
+| `main_v1, main_v1a` | main_v1a | |
 | `Rev 2 BOM, Rev 2.02 BOM, Rev 2.023 BOM` | Rev 2.023 BOM | |
 | `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
 | `mav1, mav2` | mav1, mav2 | no version numbers |
@@ -146,7 +182,9 @@ The program never leaves out the board file of a front panel because of its name
 **Pattern:** the program begins with the board that has the most components, and keeps it. Then it goes on to the next smaller board, and compares it with each larger one that it has kept. It leaves the smaller board out if both of these are true for one of them:
 
 - At least nine in ten of its components are on the larger board, with the same reference and the same footprint.
-- At least half of its components also have the same value there.
+- At least half of its components also have the same value there. No value on both boards counts as the same value.
+
+The name of the library in a footprint doesn't matter, and each component on the larger board counts only once.
 
 If two boards have equally many components, one that isn't new counts as the larger one. If that doesn't settle it, the one whose path comes first in the alphabet does. Things of the kind `not a component` don't count.
 

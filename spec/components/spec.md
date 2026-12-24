@@ -58,7 +58,7 @@ If something changes, the program makes only those things again that are made fr
 | 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `skips.tsv`, `agent-paths.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `module-documents.tsv` |
-| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`), assembly grades (`grades.tsv`) |
+| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
 
 The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/`.
 
@@ -101,7 +101,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program ignores what macOS and Excel leave behind, because it only looks like documents: everything in a folder called `__MACOSX`, and files whose names begin with `._` or `~$`. The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -117,13 +117,13 @@ The program also looks at the files inside `.zip` files and other archives. If a
 
 The program doesn't use pictures, or PDFs that only contain pictures, even if they show a schematic or a BOM.
 
-Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds. For example, a `.csv` file can be a BOM, a placement file or something else. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
+Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds, or also for files that aren't documents. For example, a `.csv` file can be a BOM, a placement file or something else, and a `.pdf` file can be a BOM or a manual. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
 
 | What the program finds in the file | What the file is |
 |---|---|
 | the format of a KiCad, Eagle or EasyEDA board or schematic | that board or schematic |
 | the word `pcbdata`, in an `.html` file | an iBOM |
-| a table with a column of references and columns with positions | a placement file |
+| a table with a column of references, a column for x and a column for y | a placement file |
 | any other table with a column of references, or any other table in a file with 'BOM' in its name | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
 
@@ -131,7 +131,7 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 
 The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
 
-`places.tsv` and `skips.tsv` both name folders and files. For each document, the program uses the entry that fits it most closely: an entry for the file itself comes before one for its folder, and a folder comes before the folder that contains it.
+`places.tsv` and `skips.tsv` both name folders and files. For each document, the program uses the entry that fits it most closely: an entry for the file itself comes before one for its folder, and a folder comes before the folder that contains it. An archive counts as a folder here.
 
 | Where the closest entry is | What the program does |
 |---|---|
@@ -143,7 +143,7 @@ Only step 1 works this out and uses `places.tsv`. All later steps read it from t
 
 ## What if nobody has decided yet where a document belongs?
 
-A maker can add a new module to a repo that we already have. The program sees its files only after our other scripts have fetched them, together with the newer repo index. Even then, our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report. It lists two groups of documents:
+A maker can add a new module to a repo that we already have. The program sees its files only after our other scripts have fetched them, together with the newer repo index. Even then, our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report, `report.tsv`. It lists two groups of documents:
 
 - **Boards and schematics that belong to no module.** The program doesn't use them. The report has one line for each folder that contains some. It leaves out other documents, because a single `.csv` file rarely means a new module.
 - **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and old versions.
@@ -154,15 +154,17 @@ The same report names file extensions that aren't in the word list `file-types.t
 
 ## How does the program notice that a document is missing or unreadable?
 
-In every run, the program goes through the repo index. If it names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it is used for several kinds, the program lists the file, but doesn't know whether it is a document at all. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
+In every run, the program goes through the repo index. If it names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it isn't, the program lists the file, but doesn't know whether it is a document at all. If an archive is missing and `places.tsv` names a file inside it, that file is missing too, and its own extension counts. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
 
-If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. If a document consists of several files and one of them is missing or unreadable, the whole document is.
+If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. If a document consists of several files and one of them is missing or unreadable, the whole document is. If a schematic names a sheet that isn't in the repo index, the schematic is unreadable.
 
 If a document is no longer in the repo index, because the maker has removed it, the program takes it off the document list. Its components disappear from the results. If a file that can't be a document, such as a photo, was added or removed, the program does nothing.
 
 ## What is in the document list?
 
-The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them.
+The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them. If a file contains both a BOM and a placement file, for example on two sheets of a spreadsheet, it has two lines, one for each kind.
+
+Sometimes only step 2 finds out that a document is damaged. Step 2 never changes the document list. If the extraction report says that a document is unreadable, steps 3 and 4 follow the extraction report.
 
 # Step 2: Extract the components
 
@@ -194,7 +196,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `side` | `top` | the side of the board |
 | `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
-| `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number at each shop |
+| `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number at each shop. `other_order_number` can hold several, each with the heading of its column |
 | `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 | `notes` | `the quantity is 4, but there are 3 references` | something that the program noticed about this component while reading |
 
@@ -206,12 +208,13 @@ The extraction report has one line for each document. It says whether the progra
 
 ## How does the program read boards, schematics and iBOMs?
 
-Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Five things need care:
+Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Six things need care:
 
 - **Copper layers in KiCad:** a maker can rename them. The program takes their names from the layer table of the board.
 - **Schematics with several sheets:** each sheet is a file of its own, and the main sheet names the others. A maker can use one sheet several times. Then its components exist several times too, each time with other references.
-- **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`.
-- **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them.
+- **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The name alone doesn't show it, because a component can also be called `U14R`.
+- **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them. It recognises them by the type of the symbol and not by the name, because a connector can also be called `GND`.
+- **Pads:** all pads with the same number count as one, because they are one point of the circuit. All pads without a number count as one too. If one of them is flat, they count as a flat pad. Otherwise, a front panel with two mounting holes would look like a component. Holes without copper don't count. An iBOM doesn't show the numbers, so there every pad counts. An Eagle schematic contains the footprints of its components, so it shows the pads too.
 - **Instructions from the maker** go into the field `marks`:
 
   | In the file | Mark |
@@ -220,23 +223,36 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
   | `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
   | `exclude_from_pos_files` in KiCad | `not in placement file` |
   | `board_only` in KiCad | `board only` |
+  | on the list `skipped` in an iBOM | `not in BOM` |
+
+### Examples: `pads(flat, drilled)`
+
+| flat | drilled | result | Remark |
+|---|---|---|---|
+| `1, 2` | | 2 flat, 0 drilled | a resistor |
+| | `1, 1` | 0 flat, 1 drilled | a front panel with two mounting holes |
+| `1, 2, 3` | `3, 3` | 3 flat, 0 drilled | a transistor with holes in its large pad |
+
+The inputs are the numbers of the pads.
 
 ## How does the program read BOMs and placement files?
 
-BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. The program then has to find out what each column contains. It does this in two stages:
+BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. Text files are usually in UTF-8 or UTF-16. The program reads any other text file as Windows-1252 and says so in the extraction report, because references and most values only contain plain letters and digits.
+
+The program then has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
 2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. A heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
 
 | Information | Typical form of a cell |
 |---|---|
-| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
-| value | a number with a prefix, or with the unit Ω (also written as R), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
-| footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` names the known packages |
-| quantity | a whole number that matches the number of references in the same row. An `x` can stand beside it, as in `x16` or `2x` |
+| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column. A heading alone isn't enough for this column |
+| value | a number with a prefix (p, n, u, µ, m, k, M or G), or with the unit Ω (also written as R or ohm), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
+| footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` marks the known packages |
+| quantity | a whole number that matches the number of references in the same row. Only rows with references count for this. An `x` can stand beside it, as in `x16` or `2x` |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
-- **Which cells count:** only the filled ones, without the headings.
+- **Which cells count:** only the filled ones below the row with the headings.
 - **Which rows count for values:** only those with references such as `R1`, `C1` or `L1`, so with no other letters. Only resistors, capacitors and inductors have such values. In the other rows, the same column often contains names such as `TL072`. So the program looks for the references first. If a table has no such rows, all rows count. Once the program knows that a column contains the values, it saves all cells of the column.
 - **What 'most cells' and 'hardly any' mean, and how long the number in a reference can be:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
@@ -248,28 +264,31 @@ To find the headings, the program looks for the row that contains the most known
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
 
-If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components. A PDF always counts as one table.
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components. A PDF, a `.csv` file and a sheet of a spreadsheet always count as one table, even with empty rows in between.
+
+If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
 
 Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
 
-- **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`.
-- **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component.
+- **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`. Only the heading shows what such a column contains, because its cells can look like quantities.
+- **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component. They have to be the whole cell.
+- **Words and marks such as `?`, `-` or `n/a`** count as an empty cell in every column.
 - **An empty cell** says nothing, so the component counts as fitted. The same holds for a cell in one of these columns that isn't in the word list, but the program names it in the extraction report.
 
 The same words count in fields that a maker has added to the components in a board or a schematic, such as a field called 'DNP'.
 
 ## What does the program read from gerbers?
 
-Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the file with the holes, and the paste layers of both sides or the mask layers of both sides. It writes into the extraction report what the gerbers show:
+Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the file with the holes, and the paste layers of both sides or the mask layers of both sides. If it has all four, it checks all four, because some makers' paste layers are empty. It writes into the extraction report what the gerbers show:
 
 | What the gerbers show | What it means |
 |---|---|
 | at least one flat pad | The board can have SMD components |
 | no flat pads, but holes for components | All of its components are THT |
 | no flat pads and no holes for components | Nothing is soldered to it. It is a front panel, for example, and doesn't count for the answer |
-| nothing, because a file that the program needs isn't there | Nobody knows |
+| nothing, because a file that the program needs isn't there or can't be read | Nobody knows |
 
-How the program recognises the layers, the holes for components, and whether an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
+How the program recognises which files belong together, the layers, the holes for components, and whether an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
 
 ## What if a document that was read before is now missing or unreadable?
 
@@ -325,7 +344,7 @@ The letter behind each path stands for the contents. Two documents with the same
 
 ## When do two documents name the same component?
 
-Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value.
+Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value. In references, it ignores capitals too, but `R1` and `R01` are different.
 
 This doesn't hold for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
 
@@ -358,7 +377,7 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 
 If the document shows fewer than two pads for something, it is `not a component`, because a real component connects at least two points. For everything else, the program looks for the kind in this order, and stops as soon as it finds one:
 
-1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip. The program ignores the part of a footprint before the colon, because that is only the name of the library.
+1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
 3. **In the letters of the reference.** The word list `reference-letters.tsv` says what they mean. For example, `U` stands for a chip.
 
@@ -381,7 +400,7 @@ If none of these is available, the program records that it is unknown whether th
 
 ### How does the program find a word in a name?
 
-Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. The program splits a name into its words before it compares them with a word list. It splits at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`. Capitals don't matter. If an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
+Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. The program splits a name into its words before it compares them with a word list. It splits at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`. Capitals don't matter. The program ignores the part of a footprint before the colon, because that is only the name of the library. If an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
 
 If a name contains several words from the word list, the program uses the one that is nearest to the top of the word list and answers the question. In `LED_0805`, the word `LED` shows the kind, and `0805` shows that it is SMD.
 
@@ -414,16 +433,7 @@ Spreadsheets often remove a zero at the beginning of a number, so `0805` turns i
 
 ## How many components does a row of a BOM stand for?
 
-The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. If it has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
-
-### Examples: `references(cell)`
-
-| cell | result |
-|---|---|
-| `R1, R2` | R1 R2 |
-| `R1-R4` | R1 R2 R3 R4 |
-| `C7_1; C7_2` | C7_1 C7_2 |
-| `red knob` | |
+The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch.md](crutch.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
 
 ## What is in the parts table?
 
@@ -431,7 +441,7 @@ The rules for the THT/SMD answer depend on the number of components, but a row o
 
 - the module, the document and the kind of document
 - whether the program uses this document for the module. The parts table also contains the components of documents that aren't used, such as older versions
-- every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. The assembly grade needs to see if two components have the same reference
+- every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. Such a row keeps a line of its own, because two mistakes could cancel each other out. The assembly grade needs to see if two components have the same reference
 - the fields from step 2, except the position and the rotation
 - the kind of component, and whether it is SMD, THT or unknown
 
@@ -468,7 +478,7 @@ This is a simple rule for the prototype. A later version has to be more thorough
 
 ### What if the documents are incomplete?
 
-Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, the program leaves the answer blank and names what the documents don't say.
+Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, the program leaves the answer blank and names what the documents don't say. It chooses the kind of document only once, before it goes through the possibilities. If a possibility leaves only panel hardware, this leads to the answer. If it leaves nothing at all, there is no answer for it, and the result stays blank.
 
 | What the documents don't say | The possibilities |
 |---|---|
@@ -476,7 +486,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, it is of the kind `other` |
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
 | How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says |
-| Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them |
+| Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them. With three documents, there can be up to three, and so on. If it can be the same component, but one document shows it as SMD and the other as THT, both are possible |
 | Which components belong to this module, if it shares a document with other modules | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
 
 ### What if a document is missing or unreadable?
@@ -502,13 +512,13 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 | `10 other THT, 3 other` | | the three could be SMD |
 | `10 other THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 other SMD, 2 other THT, 3 other` | SMD | even if the three are THT, there are only five |
-| `42 other SMD, 1 chip` | | the chip could be THT |
+| `42 other SMD, 1 chip` | | the chip is called `U1`, so it could be a THT chip |
 | `42 other SMD, 1 transistor` | SMD | |
 | `42 other SMD, 5 or 6 other THT` | | a row has five references, but the quantity 6 |
 
 ## Generated BOM
 
-Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic.
+Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic. It can use a BOM if at least one row has a reference or a quantity.
 
 - In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
 - The program makes one BOM for each board that it uses.
@@ -516,8 +526,10 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 - Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
 - If the module has boards and schematics, every generated BOM contains a warning about the components that are only on a board or only in a schematic, in a field of its own (d, 2026-09-28). For this, the program compares all boards together with all schematics together. The warning says where the component is missing, but not that something is wrong. For example, a maker can publish two boards, but the schematic of only one.
 - These two comparisons only cover what a generated BOM lists. They leave out components that are marked `board only`, because a schematic can't name them.
-- If a board is missing, the program makes no BOM for the module until we have a copy of the board. The same holds for a missing schematic if the module has no board. If a board is unreadable, or a schematic is missing or unreadable, the program uses the other documents, and each BOM names the document that it couldn't use.
+- If a board is missing, the program makes no BOM for the module until we have a copy of the board. The same holds for a missing schematic if the module has no board that the program can use. If a board is unreadable, or a schematic is missing or unreadable, the program uses the other documents, and each BOM names the document that it couldn't use.
 - Each BOM names the document that it was made from, and says if this document is new. Wherever we link to it, the link says that we made it and not the maker.
+- If a board or a schematic has no component that belongs in a BOM, the program makes none from it.
+- `generated-boms.tsv` has one line for each module. It names the generated BOMs, or says why there are none, for example because the maker has published a BOM.
 - `generated-boms/` has one folder for each module, named after the module's number. So one link leads to all generated BOMs of a module, however many there are.
 
 A generated BOM can only contain what is on the board or in the schematic. Knobs, cables and often the panel aren't there.
@@ -526,22 +538,22 @@ A generated BOM can only contain what is on the board or in the schematic. Knobs
 
 A factory that solders SMD components by machine needs to know two things about each of them: where it sits on the board, and which part it is. The assembly grade says how much of this is in the maker's documents.
 
-The program gives each board that it uses a grade of its own (d, 2026-12-24), because a factory order is made for a board and not for a module. It looks only at the SMD components that the factory has to place. It leaves out everything of the kinds `accessory` and `not a component`, and everything that is marked `not fitted`, `not in BOM` or `not in placement file`. If a placement file belongs to the board, the program looks only at the components that this file names.
+The program gives each board that it uses a grade of its own (d, 2026-12-24), because a factory order is made for a board and not for a module. It looks only at the SMD components that the factory has to place. It leaves out everything of the kinds `accessory` and `not a component`, and everything that is marked `not fitted`, `not in BOM` or `not in placement file`. If a placement file belongs to the board, the program looks only at the components that this file names. If the file names no SMD component of the board, for example because it lists only the jacks, the program grades the board as if the file weren't there.
 
 | What the program finds | Grade |
 |---|---|
-| The board has no SMD components | `no-smd` |
-| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference, if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
+| The board has no SMD components that a factory has to place | `no-smd` |
+| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only a placeholder such as `REF**` or `R?`, if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
-- The number can come from any document that the program uses for the module: a board, a schematic, a BOM, an iBOM or a placement file (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). If two documents give different numbers, that doesn't change the grade, because one number is enough.
+- The number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). If two documents give different numbers, that doesn't change the grade, because one number is enough.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 - If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 - If a module has no board with components on our saved list, there is nothing to grade. The reason is then `not available`.
 
-`grades.tsv` has one line for each board, and one for each module without a board. It contains the name of the board, the grade or the reason why there is none, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
+`grades.tsv` has one line for each board, and one for each module without a board. It contains the name of the board, the grade or the reason why there is none, whether the board is new, the number of SMD components, how many of them the placement file doesn't name, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
 # When the program runs again
 
@@ -552,7 +564,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | Our other scripts have copied a new version of a BOM into the local repo | It reads this BOM again. Then it updates the parts table and the results of the modules that use it. A THT/SMD answer that comes from the board stays the same |
 | We have changed how the program reads BOMs | It reads all BOMs again, but no other documents. Then it updates the modules whose saved components have changed |
 | We have changed a rule or a word list that only step 3 or 4 uses | It doesn't read any document. It repeats step 3 or 4 |
-| We have given a module another folder in `places.tsv` | It reads the documents in that folder that it hasn't read before. Then it updates this module |
+| We have given a module another folder in `places.tsv` | It reads the documents in that folder that it hasn't read before. Then it updates this module, and every module that shares a document with it now or did before |
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
 The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
