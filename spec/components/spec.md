@@ -181,6 +181,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | `boards:TEENSY_DIL28` | | U2 | 0 | 28 | accessory THT |
 | `0603` | 10nF | C1 | | | part SMD |
 | `805` | 10nF | C2 | | | part SMD |
+| `207` | 10k | R6 | | | part THT |
 | | 402 | R5 | | | part |
 | | 10k | R4 | | | part |
 | | LED 3mm red | D1 | | | panel hardware |

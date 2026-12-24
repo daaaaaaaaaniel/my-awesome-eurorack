@@ -253,7 +253,7 @@ socket	panel hardware
 402	part	SMD
 603	part	SMD
 805	part	SMD
-204	part	SMD
-207	part	SMD
-309	part	SMD
-411	part	SMD
+204	part	THT
+207	part	THT
+309	part	THT
+411	part	THT
