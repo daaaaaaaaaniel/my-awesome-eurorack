@@ -93,6 +93,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
+*Runs that differ*
+
+- Now and then, the program can't read a PDF, although nothing is wrong with it. In the big test, this happened with 10 PDFs. The next run reads them, because the program tries unreadable documents again. So a new run is only complete after a second one, and two runs can give different results.
+  - **The cause** (found on 2026-12-24): for each PDF, the program puts a temporary file into the output folder, deletes it at once, and still reads from it. If the output folder is shared between the Mac and the container, this sometimes fails. In a trial, 5 of 1,021 attempts failed there, and none of 1,136 in the container's own folder.
+  - **The solution for the beta:** the temporary file goes into the container's own folder. The place in the code is `pdf_text` in `data/components/patterns.py`.
+
 *What nobody notices*
 
 - If the program misses a component or misreads a value in a document, it doesn't notice. The beta adds a check for that.
