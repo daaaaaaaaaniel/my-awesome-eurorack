@@ -57,9 +57,9 @@ The program works on several local repos at the same time. If it fails on one of
 | component program, the program | the program that this page specifies |
 | our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up |
 | local repo | our copy of the files from one maker's repo |
-| repo index | a list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
+| repo index | our saved list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
-| missing document | a document that is in the maker's repo, but not in our local repo. If a maker never published a BOM, the module simply has no BOM, and nothing is missing |
+| missing document | a file is missing if it is on our saved list for that repo (the repo index), but there is no copy of it on this computer. If it can be a document, the program treats it as a missing document. If a maker never published a BOM, the module simply has no BOM, and nothing is missing |
 | unreadable document | a document that the program can't read, because it is damaged or because the program doesn't support its format yet |
 | module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document names or draws for a module, such as a resistor or a jack |
@@ -119,13 +119,13 @@ The program looks into a file only if the file is new or has changed. The same h
 
 | Situation | What the program does |
 |---|---|
-| The maker's repo contains the document, but our local repo doesn't | It lists the document as missing, because the document could have changed a result |
+| The document is on our saved list for that repo, but there is no copy of it on this computer | It lists the document as missing, because the document could have changed a result |
 | The document is damaged, or the program can't open this type of file yet | It lists the document as unreadable, for the same reason |
-| The maker has removed the document | It takes the document off the document list. The components of this document disappear from the results |
-| The maker has added or removed a file that isn't a document, such as a photo | Nothing |
-| The maker never published such a document. For example, there is no BOM | Nothing. No document is missing |
+| The document is no longer on our saved list, because the maker has removed it | It takes the document off the document list. The components of this document disappear from the results |
+| A file that can't be a document, such as a photo, was added or removed | Nothing |
+| Our saved list contains no such document. For example, it contains no BOM, because the maker never published one | Nothing. No document is missing |
 
-In every run, the program compares the local repo with the repo index. If the repo index names a file that isn't in the local repo, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the program lists it as missing. A `.jpg` file can't be a document, so it isn't in the repo index, and it doesn't matter if it is missing. If the word list `file-types.tsv` doesn't contain the ending yet, the program reports the ending, so that we can add it.
+In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the program lists it as missing. A `.jpg` file can't be a document, so it isn't in the repo index, and it doesn't matter if it is missing. If the word list `file-types.tsv` doesn't contain the ending yet, the program reports the ending, so that we can add it.
 
 ## What is in the document list?
 
@@ -431,7 +431,7 @@ The program grades each board and looks only at its SMD components. If the maker
 
 | What has changed | What the program does |
 |---|---|
-| A maker has changed a BOM | It reads this BOM again. Then it updates the parts table and the results of the modules that use it. A THT/SMD answer that comes from the board stays the same |
+| Our other scripts have copied a new version of a BOM into the local repo | It reads this BOM again. Then it updates the parts table and the results of the modules that use it. A THT/SMD answer that comes from the board stays the same |
 | We have changed how the program reads BOMs | It reads all BOMs again, but no other documents. Then it updates the modules whose saved components have changed |
 | We have changed a rule or a word list that only step 3 or 4 uses | It doesn't read any document. It repeats step 3 or 4 |
 | We have given a module another folder in `places.tsv` | It reads the documents in that folder that it hasn't read before. Then it updates this module |
