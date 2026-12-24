@@ -31,12 +31,18 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - Boards of other designs in a module's folder count for the module when no module is recorded for them.
 - Assembly templates and solder stencils count as boards.
-- When one of a module's boards is missing or unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
+- When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
-- Documents that a maker keeps in a second repo and only links from the first aren't found.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
 - When a module has two similar boards, a placement file can be given to the wrong one.
+
+*What our saved list can't show*
+
+- Documents that a maker published somewhere else, for example on a website, or in another repo that the maker's repo only links to. The program calls them 'not available'.
+- What a maker has changed since our other scripts saved the list.
+- Some files of a deleted repo, if our saved list of that repo is only partial.
+- What is inside a missing `.zip` file. Our other scripts don't keep `.zip` files over 5 MB, so these are missing in every run, unless they are in the backup.
 
 *Modules that share a board*
 
@@ -98,7 +104,7 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that, and the component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
-- **A repo index for each maker's repo.** This is our saved list of the files in the maker's repo, also of those that we have no copy of. The program knows only this list. It can't notice what a maker has changed since our other scripts saved it. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.
+- **A repo index for each maker's repo.** This is our saved list of the files in the maker's repo, also of those that we have no copy of. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
 

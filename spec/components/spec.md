@@ -50,6 +50,22 @@ The program works on several local repos at the same time. If it fails on one of
 2. **Don't guess.** If the documents don't settle a result, the program leaves it blank and records the reason. It never waits for a person to decide.
 3. **Don't repeat work whose outcome can't have changed.** The program reads a document once, and all later steps use what it saved. It reads the document again only if the document has changed, or if the program itself has changed in a way that can affect what it saves from this document. The same holds for results: the program works out a result again only if something that the result depends on has changed.
 
+## When information isn't there
+
+There are four different reasons why the program can lack information for a result. Each of them needs somebody else to act. So if a result is blank or uncertain, the program says which of the four it is (d, 2026-12-23).
+
+| Word | What it means | Example | Who can fix it | What the program does |
+|---|---|---|---|---|
+| missing | The file is on our saved list for that repo (the repo index), but there is no copy of it on this computer | `board.brd` | We can, by downloading it | It leaves the result blank and names the file |
+| unreadable | There is a copy, but the program can't open it | an Altium board | We can, by improving the program, unless the file is damaged | It uses the next best document and names the file |
+| incomplete | The program can read the document, but the document doesn't say enough for this result | a BOM without packages | Usually only the maker | It gives a result only if the result is the same in every possible case |
+| not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |
+
+- **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for an old version, a backup or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one. If an earlier run saved the components of the missing file, the program uses those.
+- **Some missing files may not be documents at all,** such as a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
+- **Whether a document is incomplete depends on the result.** A BOM without packages is incomplete for the THT/SMD answer, but it can be enough to order the components. So the program never calls a document incomplete in general. It names the result that it couldn't work out and the information that it would need.
+- **'Not available' doesn't mean 'never made'.** The maker may have a board and not have published it, or may have published it somewhere else. The program can't tell the difference and doesn't claim to know.
+
 ## Words used on this page
 
 | Word | Meaning |
@@ -59,8 +75,6 @@ The program works on several local repos at the same time. If it fails on one of
 | local repo | our copy of the files from one maker's repo |
 | repo index | our saved list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
-| missing document | a file is missing if it is on our saved list for that repo (the repo index), but there is no copy of it on this computer. If it can be a document, the program treats it as a missing document. If a maker never published a BOM, the module simply has no BOM, and nothing is missing |
-| unreadable document | a document that the program can't read, because it is damaged or because the program doesn't support its format yet |
 | module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document names or draws for a module, such as a resistor or a jack |
 | reference, value | the component's name in the document, such as `R11`, and what it is, such as `470R` |
@@ -74,11 +88,11 @@ The program works on several local repos at the same time. If it fails on one of
 
 # Step 1: Find the documents
 
-A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo and picks out the documents that belong to at least one of our modules. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents exist but can't be read. Later steps need to know that, because such a document could have changed a result.
+A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo and picks out the documents that belong to at least one of our modules. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents are missing or unreadable, because such a document could have changed a result.
 
 Our other scripts download the files and keep the local repos up to date. That isn't part of this program. [phases.md](phases.md) lists what the program needs from them.
 
-This section covers which files the program looks at, how it recognises a document, and what it does with missing and unreadable documents.
+This section covers which files the program looks at, how it recognises a document, and how it notices that a document is missing or unreadable.
 
 ## Which files does the program look at?
 
@@ -115,17 +129,13 @@ Some endings are used for only one kind of document. For example, a `.kicad_pcb`
 
 The program looks into a file only if the file is new or has changed. The same holds for `.zip` files.
 
-## What does the program do with missing and unreadable documents?
-
-| Situation | What the program does |
-|---|---|
-| The document is on our saved list for that repo, but there is no copy of it on this computer | It lists the document as missing, because the document could have changed a result |
-| The document is damaged, or the program can't open this type of file yet | It lists the document as unreadable, for the same reason |
-| The document is no longer on our saved list, because the maker has removed it | It takes the document off the document list. The components of this document disappear from the results |
-| A file that can't be a document, such as a photo, was added or removed | Nothing |
-| Our saved list contains no such document. For example, it contains no BOM, because the maker never published one | Nothing. No document is missing |
+## How does the program notice that a document is missing or unreadable?
 
 In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the program lists it as missing. A `.jpg` file can't be a document, so it isn't in the repo index, and it doesn't matter if it is missing. If the word list `file-types.tsv` doesn't contain the ending yet, the program reports the ending, so that we can add it.
+
+If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable.
+
+If a document is no longer in the repo index, because the maker has removed it, the program takes it off the document list. Its components disappear from the results. If a file that can't be a document, such as a photo, was added or removed, the program does nothing.
 
 ## What is in the document list?
 
@@ -199,17 +209,15 @@ If the cells say one thing and the heading says another, the program doesn't use
 
 To find the headings, the program looks for the row that contains the most words from `field-names.tsv`. If no row contains any, the table has no headings, and the program treats every row as a row with components.
 
-If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If a spreadsheet has several sheets, the program reads each sheet as a separate table.
+If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components. If a spreadsheet has several sheets, the program reads each sheet as a separate table.
 
 ## What does the program read from gerbers?
 
 Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening in one of these layers lies on a drilled hole, the board has no flat pads. The program records this in the extraction report.
 
-## What if the program can't read a document?
+## What if a document that was read before is now missing or unreadable?
 
-If an earlier run has already read the document, the program keeps the components that it saved then. If they come from an older version of the document, every result that uses them says so.
-
-If nothing was saved earlier, the program has no information from this document. Step 4 explains what that means for the results.
+The program keeps the components that an earlier run saved from this document. If they come from an older version of the document, every result that uses them says so.
 
 # Step 3: Build the parts table
 
@@ -229,7 +237,7 @@ This section covers how the program chooses the documents of a module, how it wo
 - **Backups:** the program uses a maker's backup only if the module has no other board or schematic (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
 - **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account.
 
-`module-documents.tsv` records which documents each module has, whether the program uses them, and why not if it doesn't.
+`module-documents.tsv` records which documents each module has, also the missing and unreadable ones. It says whether the program uses each document, and why not if it doesn't.
 
 ## What is each component?
 
@@ -357,7 +365,7 @@ This is a simple rule for the prototype. A later version has to be more thorough
 - Gerbers can only lead to the answer `THT`, namely if they show that the board has no flat pads.
 - If none of the module's documents leads to an answer, it stays blank.
 
-### What if the documents don't say enough?
+### What if the documents are incomplete?
 
 Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, the program leaves the answer blank and names what the documents don't say.
 
@@ -371,9 +379,9 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 ### What if a document is missing or unreadable?
 
-If a board is missing, the program can't know what it would have shown. So it doesn't use the other boards of the module either, and continues with the next kind of document. The answer then names the missing board, because the board could have changed the answer. The same holds for the other kinds of documents, and for unreadable documents. If an earlier run saved the components of the document, the program uses those.
-
-A missing file such as a `.csv` could be a BOM, a placement file or something else. In that case, the program doesn't leave out any kind of document. The answer only names the file.
+- **A missing board:** the answer stays blank until we have a copy of the board, because a board is the best source.
+- **A missing schematic:** the answer stays blank only if no board, iBOM or BOM of the module leads to an answer.
+- **An unreadable document:** if the program reaches a kind of document and one of these documents is unreadable, it doesn't use the others of this kind either, because they show only a part of the module. It continues with the next kind, and the answer names the unreadable document. If a document could be of several kinds, such as a damaged `.csv` file, the program doesn't leave out any kind and only names the file.
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable.
 
@@ -401,6 +409,7 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 
 - The program makes one BOM for each board that it uses. If the module has no board, it makes one for each schematic.
 - If a board and its schematic don't name the same references, or give one of them different values, the program makes two BOMs, one from each. Both contain a warning that names these references, in a field of its own (d, 2026-09-28).
+- If a board of the module is missing, the program makes no BOM until we have a copy of the board. If a board is unreadable, the program uses the documents that it can read, and the BOM names the unreadable board.
 - Components that are marked `not fitted` are at the end of the BOM.
 - Each BOM names the document that it was made from. Wherever we link to it, the link says that we made it and not the maker.
 
@@ -421,7 +430,7 @@ The program grades each board and looks only at its SMD components. If the maker
 
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
-- If a module has several boards, it gets the lowest of their grades.
+- If a module has several boards, it gets the lowest of their grades. If one of them is missing, the module gets no grade until we have a copy of the board. If one is unreadable, the grade comes from the other boards and names the unreadable one.
 
 `grades.tsv` has one line for each board: the grade, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
