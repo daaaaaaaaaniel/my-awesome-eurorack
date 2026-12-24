@@ -20,21 +20,28 @@ A spec says what counts, and why. A page of patterns, such as [crutch.md](compon
 
 > Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
 
+| Case | Could there be a better way to recognise it? | So it belongs in |
+|---|---|---|
+| Only the newest version counts | The sentence stays right in any case | spec |
+| `v2` and `rev3` are versions | yes | crutch |
+| `dnp` in KiCad | no, KiCad defines it | spec |
+| The colon after a library name | yes, because other programs may write it differently | crutch |
+
 It is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
 
-There is also a shortcut: does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch for the guideline. It is quick to use and right most of the time, but it looks only at a sign and is sometimes wrong. For example, `dnp` is a specific symbol, but it belongs in the spec: KiCad defines it, so there is no better way to recognise it.
+There is also a shortcut: does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch for the guideline. It is quick to use and right most of the time, but it looks only at a sign and is sometimes wrong. For example, `dnp` is a specific symbol and still belongs in the spec.
+
+This is where different kinds of sentences usually belong:
 
 | What it is | Where it usually belongs | Example |
 |---|---|---|
-| What counts, and why | spec | Only the newest version of a board counts |
-| A symbol that a file format defines | spec, because it can't mislead | `dnp` in KiCad |
-| A symbol, word or limit for recognising something | crutch | `v2` and `rev3` are versions |
+| What counts, and why | spec | A backup is left out if its original is there |
+| A symbol that a file format defines | spec, because it can't mislead | `pcbdata` in an iBOM |
+| A symbol, word or limit for recognising something | crutch | 'Most cells' means more than half of them |
 | A long list of words with their meanings | word list | `0805` means SMD |
 | What a pattern gets wrong | crutch, with the pattern | A front panel with another name isn't recognised |
 | Another known fault, or an open question | `phases.md` | Assembly templates count as boards |
 | An example that only illustrates a rule | wherever the rule is | `R11` |
-
-One exception that we already have: the colon after the name of a library in a footprint. KiCad defines it, but the program uses it for footprints from all programs, and there it can mislead. So it is in the crutch.
 
 ## How to judge
 
