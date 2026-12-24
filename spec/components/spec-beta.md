@@ -413,14 +413,14 @@ The program uses the first of these that is available:
 
 1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT.
 2. **The field `mounting`,** if the document says SMD or THT in words.
-3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT.
+3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
 4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
 ### How does the program find a word in a name?
 
-Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. The program ignores [the name of the library](crutch-beta.md#names-of-libraries-in-footprints) in a footprint, because it says nothing about the component.
+Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. A footprint can also contain [the name of a library](crutch-beta.md#names-of-libraries-in-footprints). It says nothing about the kind of the component, so the program ignores it for this question. But if it says `SMD` or `THT` outright, as in `Capacitor_THT`, the program uses that.
 
 The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch-beta.md](crutch-beta.md#words-in-names) says how, and also where a word begins and ends.
 
