@@ -23,5 +23,6 @@ It is still needed if the crawler keeps a Git clone of each repo. [The notes on 
 
 ## What isn't decided
 
-- Whether panels belong in the backup ([issue 17](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/17)).
-- How `backup` and `download` share the work, because both keep files that a maker has deleted. The [overview](../README.md#where-functions-still-overlap) lists this.
+- **Whether the website will show files from the backup when a maker has deleted them.** d means to put the backup online one day. When two repos were gone and the question was whether to link to other copies, d said: 'no. the fix will come when i put my backup online' (2026-12-20). Before that, we have to settle which files we are allowed to publish, because the licences haven't been checked. Until then, the backup stays private.
+- **Whether panels are saved on this computer at all.** This concerns `download` too. d, 2026-12-23: 'i might want them purged. but i haven't decided yet.' Until d decides, no panels are added to the backup, and none are deleted. [Issue 17](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/17) has the temporary rule.
+- **How `backup` and `download` share the work,** because both keep files that a maker has deleted. The [overview](../README.md#where-functions-still-overlap) lists this.

@@ -18,6 +18,7 @@ The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `mo
   - **The new module is inside the folder of an old one,** for example because that folder is the whole repo. This is worse, because the old module gets a wrong result.
 
   In the alpha, the component program reports both. Its specification says how, in step 1.
+- **Whether a module goes into the main table or into the list of commercial modules isn't something that a program can work out.** d called it 'a wholistic decision' (2026-10-23). The licence counts, and also whether there are production files, and whether the module is only available noncommercially. A program can only collect these facts for d. The exact policy is still open (`STATE.md`).
 - **If several modules share a folder, whoever adds such a module names its files.** d found this complex and asked whether our current practice has a precedent (2026-12-23). It does: this is already done today.
 
 ## Proposal, not decided

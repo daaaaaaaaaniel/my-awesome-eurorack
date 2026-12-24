@@ -16,4 +16,5 @@
 ## What isn't decided
 
 - **Which results the website has to read.** This has to follow from what the website is for, not from what today's script does. d, 2026-12-24: 'You justified it with evidence about today's script. My claim was about the spec. They are not necessarily the same.' So the first question is who uses the website, and what they want to find out there.
+- **Whether it shows files from our backup when a maker has deleted them.** [The notes on the backup](../backup/spec.md#what-isnt-decided) say what has to be settled first.
 - **What the page of a module shows if the same panel is there in several file types** ([issue 17](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/17)).
