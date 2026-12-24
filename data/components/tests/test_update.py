@@ -1,0 +1,105 @@
+"""An invented project. Every edit is made in a disposable folder."""
+import hashlib
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import common
+
+BOARD = '''(kicad_pcb (footprint "R_0603" (layer "F.Cu") (attr smd)
+ (property "Reference" "R1") (property "Value" "4k7") (at 1 2)
+ (pad "1" smd rect) (pad "2" smd rect)))'''
+
+
+class Update(unittest.TestCase):
+    def setUp(self):
+        tmp=tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root=Path(tmp.name)
+        self.input=self.root/'input'
+        (self.input/'repo-index/owner').mkdir(parents=True)
+        self.out=self.root/'out'
+        self.index=self.input/'repo-index/owner/dev.tsv'
+        self.places=self.input/'places.tsv'
+        self.places.write_text('module\trepo\tfolder\tfiles\n'
+                               'p1\towner/dev\tunit\tunit/a.kicad_pcb\n'
+                               'p2\towner/dev\tother\t\n')
+        (self.input/'agent-paths.tsv').write_text('kind\ttext\nfile\tagents.md\n')
+        (self.input/'skips.tsv').write_text('repo\tpath\treason\n')
+        self.files={'unit/a.kicad_pcb':BOARD,'unit/BOM.csv':'Ref,Value,MPN\nR1,4k7,abc\n',
+                    'other/empty.kicad_pcb':'(kicad_pcb)'}
+        self.refresh()
+        self.lists=self.root/'spec/components/lists'
+        shutil.copytree(common.LISTS,self.lists)
+        target=self.root/'data/components'
+        target.mkdir(parents=True)
+        for file in common.HERE.glob('*.py'):
+            shutil.copyfile(file,target/file.name)
+
+    def refresh(self):
+        lines=['path\tfingerprint\tcopy']
+        for name,data in self.files.items():
+            fp=hashlib.sha1(data.encode()).hexdigest()
+            (self.input/fp).write_text(data)
+            lines.append(f'{name}\t{fp}\t{fp}')
+        self.index.write_text('\n'.join(lines)+'\n')
+
+    def update(self,folder='out'):
+        subprocess.run([sys.executable,'-B','data/components/update.py','--input','input',
+                        '--output',folder],cwd=self.root,stdout=subprocess.PIPE,check=True)
+        self.assertNotIn('repo failed',(self.root/folder/'report.tsv').read_text())
+
+    def rows(self,path):
+        return list(common.read_table(self.out/(path+'.tsv'),output=True))
+
+    def compare(self):
+        self.update()
+        self.update('new')
+        def snapshot(folder):
+            return {f.relative_to(folder):f.read_bytes() for f in folder.rglob('*') if f.is_file()}
+        self.assertEqual(snapshot(self.out),snapshot(self.root/'new'))
+        shutil.rmtree(self.root/'new')
+
+    def test_three_edits(self):
+        self.update()
+        answers=self.out/'answers.tsv'
+        before=answers.stat().st_mtime_ns
+        self.assertEqual(self.rows('grades')[0]['grade'],'parts-identified')
+        self.files['unit/BOM.csv']='Ref,Value,MPN\nR1,4k7,\n'
+        self.refresh()
+        self.compare()
+        self.assertEqual(before,answers.stat().st_mtime_ns)
+        self.assertEqual(self.rows('grades')[0]['grade'],'cpl-ready')
+        file=self.lists/'reference-letters.tsv'
+        checkpoint=common.state_dir(self.out,'owner/dev')/'extract.json'
+        previous=checkpoint.stat().st_mtime_ns
+        file.write_text(file.read_text().replace('R\tother\n','R\taccessory\n'))
+        self.compare()
+        self.assertEqual(self.rows('answers')[0]['answer'],'')
+        self.assertEqual(previous,checkpoint.stat().st_mtime_ns)
+        self.places.write_text(self.places.read_text().replace('other\t\n','other\tunit/a.kicad_pcb\n'))
+        self.compare()
+        self.assertEqual(previous,checkpoint.stat().st_mtime_ns)
+        self.assertTrue(list((self.out/'generated-boms/p2').glob('*.tsv')))
+        self.assertEqual(len([r for r in self.rows('module-documents') if r['modules']=='p1 | p2']),2)
+
+    def test_replacement_and_obsolete_boms(self):
+        del self.files['unit/BOM.csv']
+        self.refresh()
+        self.update()
+        self.assertEqual(len(list((self.out/'generated-boms/p1').glob('*.tsv'))),1)
+        self.assertFalse(any(r['issue']=='new drawing' for r in self.rows('report')))
+        self.files['unit/BOM.csv']='Ref,Value\nR1,4k7\n'
+        self.refresh()
+        self.compare()
+        self.assertFalse(list((self.out/'generated-boms/p1').glob('*.tsv')))
+        checkpoint=common.state_dir(self.out,'owner/dev')/'parts.json'
+        before=checkpoint.stat().st_mtime_ns
+        self.files['unit/a.kicad_pcb']=BOARD.replace('at 1 2','at 3 4')
+        self.refresh()
+        self.update()
+        self.assertEqual(before,checkpoint.stat().st_mtime_ns)

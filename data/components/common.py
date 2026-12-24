@@ -1,0 +1,403 @@
+"""Shared input rules, output format and document diagnostics."""
+import argparse
+from functools import cache
+import hashlib
+import json
+import os
+import re
+import tempfile
+from pathlib import Path
+from xml.parsers import expat
+import xml.etree.ElementTree as ET
+
+HERE = Path(__file__).resolve().parent
+LISTS = HERE.parents[1] / "spec/components/lists"
+MIB = 1024 * 1024
+MAX_FILE = 128 * MIB
+MAX_TOTAL = 512 * MIB
+MAX_ENTRIES = 10000
+MAX_CELLS = 2_000_000
+DRAWINGS = ("board", "schematic")
+SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads "
+         "mounting marks side x y unit rotation manufacturer part_number lcsc mouser digikey "
+         "tayda other_order_number description tolerance voltage power notes").split()
+DOCS = "local_repo document kind fingerprint modules new status files reason".split()
+REPORT = "local_repo issue path detail".split()
+EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
+           "gerbers origin_x origin_y origin_unit previous out_of_date saved_fingerprint tables").split()
+
+
+class Problem(ValueError):
+    """Only put public, relative information in a Problem."""
+
+
+def message(error):
+    if isinstance(error, Problem):
+        return str(error)
+    if isinstance(error,FileNotFoundError):
+        return "file or required reader was not found"
+    if isinstance(error,PermissionError):
+        return "permission denied while reading a file"
+    return {
+        "ModuleNotFoundError":"required spreadsheet reader is not installed",
+        "UnicodeDecodeError":"invalid text encoding",
+        "OSError": "could not read file",
+        "MemoryError": "memory limit",
+        "ParseError": "damaged XML",
+        "ExpatError": "invalid or unsafe XML",
+        "BadZipFile": "damaged ZIP",
+        "JSONDecodeError": "invalid JSON",
+        "TimeoutExpired": "time limit",
+    }.get(type(error).__name__, "could not decode file (" + type(error).__name__ + ")")
+
+
+def encode(obj):
+    return json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+
+
+def digest(obj):
+    return hashlib.sha256(encode(obj).encode()).hexdigest()
+
+
+def read_json(path, default):
+    return json.loads(path.read_bytes()) if path.exists() else default
+
+
+def atomic(path, data):
+    # Commit each repo checkpoint and each TSV by rename. Do not touch equal files.
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(data, str):
+        data = data.encode()
+    if path.exists() and path.stat().st_size == len(data) and path.read_bytes() == data:
+        return
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+        try:
+            tmp.write(data)
+            tmp.flush()
+            os.replace(tmp.name, path)
+        finally:
+            Path(tmp.name).unlink(missing_ok=True)
+
+
+def tsv(path, fields, rows):
+    # ANSWERS.md 44. Backslashes and control characters are reversible. No CSV quoting.
+    def esc(v):
+        return str(v).replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
+    # Write a stream, not the whole collection of modules in memory.
+    path.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent,delete=False) as tmp:
+        try:
+            tmp.write(('\t'.join(fields)+'\n').encode())
+            for row in rows:
+                tmp.write(('\t'.join(esc(row.get(k,'')) for k in fields)+'\n').encode())
+            tmp.flush()
+            if path.is_file() and path.stat().st_size==tmp.tell():
+                tmp.seek(0)
+                with path.open('rb') as before:
+                    if all(chunk==before.read(len(chunk)) for chunk in iter(lambda:tmp.read(MIB),b'')):
+                        return
+            os.replace(tmp.name,path)
+        finally:
+            Path(tmp.name).unlink(missing_ok=True)
+
+
+def read_table(path, required=(), output=False):
+    def decode(s):
+        return re.sub(r'\\([nrt\\])', lambda m: dict(n='\n', r='\r', t='\t').get(m[1], '\\'), s)
+    with path.open(encoding="utf-8-sig") as f:
+        head = next(f, '').rstrip('\n').split('\t')
+        if not set(required) <= set(head):
+            raise Problem("missing headings in " + path.name)
+        for n, line in enumerate(f, 2):
+            if line == '\n':
+                continue
+            cols = line.rstrip('\n').split('\t')
+            if len(cols) != len(head):
+                raise Problem(f"wrong column count in {path.name}, row {n}")
+            yield dict(zip(head, map(decode, cols) if output else cols))
+
+
+def norm(s):
+    return ''.join(c for c in s.replace('#','number').casefold() if c.isalnum())
+
+
+class Words:
+    def __init__(self, folder=LISTS):
+        def rows(name):
+            return list(read_table(folder / (name + '.tsv')))
+        self.files = {r['extension']: (r['what to do'], r['can be'].split(', '))
+                      for r in rows('file-types')}
+        self.fields = {norm(r['name']): r['meaning'].replace(' ', '_') for r in rows('field-names')}
+        self.cells = {r['cell'].casefold(): r['meaning'] for r in rows('cell-words')}
+        self.packages = {r['word'] for r in rows('component-words') if r['package'] == 'yes'}
+
+    def cell(self, s):
+        return self.cells.get(s.strip().casefold(), '')
+
+    def clean(self, s):
+        return '' if not s.strip() or self.cell(s) == 'empty' else s
+
+
+# spec.md: Which files does the program look at?
+@cache
+def archive_separator():
+    extensions = [re.escape(r['extension']) for r in read_table(LISTS/'file-types.tsv')
+                  if r['can be']=='archive']
+    return re.compile(r'\.(?:'+'|'.join(extensions)+')!',re.I)
+
+
+def archive_parts(path):
+    parts, start = [], 0
+    for match in archive_separator().finditer(path):
+        parts.append(path[start:match.end()-1])
+        start = match.end()
+    return parts+[path[start:]]
+
+
+def archive_tail(path):
+    parts = archive_parts(path)
+    return '!'.join(parts[:-1]), '!' if len(parts)>1 else '', parts[-1]
+
+
+# phases.md: The form of the input
+def blocked(name, rules):
+    parts = [p for p in re.split(r'[/\\]', '/'.join(archive_parts(name)).casefold()) if p not in ('', '.')]
+    if not parts:
+        return True
+    for kind, word in rules:
+        if ((kind == 'file' and parts[-1] == word)
+            or (kind == 'end of file name' and parts[-1].endswith(word))
+            or (kind == 'folder' and word in parts[:-1])
+            or (kind == 'folders' and ('/' + word + '/') in ('/' + '/'.join(parts[:-1]) + '/'))
+            or (kind == 'begin of name' and any(p.startswith(word) for p in parts))):
+            return True
+    return False
+
+
+def index(root, repo):
+    return list(read_table(root / 'repo-index' / (repo + '.tsv'), ('path','fingerprint','copy')))
+
+
+def inputs(root, repos=None):
+    for name in ('places', 'skips', 'agent-paths'):
+        if not (root / (name + '.tsv')).is_file():
+            raise Problem("missing " + name + ".tsv")
+    rules = [(r['kind'], r['text'].casefold()) for r in
+             read_table(root/'agent-paths.tsv', ('kind','text'))]
+    if not rules or any(not s or k not in {'file','end of file name','folder','folders','begin of name'}
+                        for k,s in rules):
+        raise Problem("empty or invalid agent-paths.tsv")
+    places, skips = [], []
+    if repos is None:
+        places = list(read_table(root/'places.tsv', ('module','repo','folder','files')))
+        skips = list(read_table(root/'skips.tsv', ('repo','path','reason')))
+        repos = sorted({r['repo'] for r in places if r['repo']})
+    if any(not re.fullmatch(r'[^/\\]+/[^/\\]+', r) or set(r.split('/')) & {'.','..'} for r in repos):
+        raise Problem('invalid repo name in places.tsv')
+    if len({saved_name(repo) for repo in repos}) != len(repos):
+        raise Problem('two repos would use the same saved file name')
+    for repo in repos:
+        try:
+            if any(r['copy'] and (root/r['copy']).is_file() for r in index(root, repo)):
+                return places, skips, rules, repos
+        except (ValueError, OSError):
+            continue
+    raise Problem("no copy found in the indexed repos")
+
+
+def options():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--input', type=Path, required=True)
+    p.add_argument('--output', type=Path, required=True)
+    args = p.parse_args()
+    if args.output.resolve().is_relative_to(args.input.resolve()):
+        p.error('please use an output folder outside the input')
+    return args.input, args.output
+
+
+def bounded(stream, limit=MAX_FILE):
+    data = stream.read(limit+1)
+    if len(data) > limit:
+        raise Problem("file size limit")
+    return data
+
+
+# PROMPT.md: Rules that matter most. Reject internal entities before any XML library
+# sees the bytes. An external Eagle DOCTYPE is inert. Nothing resolves external data.
+def check_xml(data):
+    if len(data) > 64*MIB:
+        raise Problem("XML size limit")
+    p = expat.ParserCreate()
+    count = depth = 0
+    def start(tag, attrs):
+        nonlocal count, depth
+        count += 1
+        depth += 1
+        if depth > 128 or count > 1_500_000:
+            raise Problem('XML structure limit')
+    def end(tag):
+        nonlocal depth
+        depth -= 1
+    def refuse(*args):
+        raise Problem('XML entity disabled')
+    p.StartElementHandler, p.EndElementHandler = start, end
+    p.EntityDeclHandler = p.ExternalEntityRefHandler = refuse
+    p.Parse(data, True)
+
+
+def xml(data):
+    check_xml(data)
+    return ET.fromstring(data)
+
+
+class Reading:
+    """spec.md: What does the program save? One reading per document."""
+    def __init__(self, words):
+        self.words = words
+        self.rows = []
+        self.omitted, self.warnings = set(), set()
+        self.skipped = 0
+        self.info = {}
+
+    def finish(self):
+        reading = dict(rows=self.rows, skipped_rows=self.skipped, omitted=' | '.join(sorted(self.omitted)),
+                       warnings=' | '.join(sorted(self.warnings)), **self.info)
+        # Bad Unicode from one JSON file must not break the repo's final write.
+        for row in [reading,*self.rows]:
+            for value in row.values():
+                if isinstance(value,str):
+                    value.encode('utf-8')
+        return reading
+
+    def add(self, row, fields=(), marks=()):
+        # spec.md: How does the program read BOMs and placement files?
+        # Reuse the same logic for authors' custom properties.
+        w = self.words
+        marks = set(marks)
+        included = False
+        extra = []
+        values = {}
+        for name, key, raw in fields:
+            val = w.clean(raw)
+            cell = w.cell(val)
+            if cell == 'not fitted':
+                marks.add('not fitted')
+            if key in ('fitted','not_fitted'):
+                if cell == ('yes' if key == 'not_fitted' else 'no'):
+                    marks.add('not fitted')
+                if cell == ('no' if key == 'not_fitted' else 'yes'):
+                    included = True
+                if val and not cell:
+                    self.warnings.add(f"unknown {name} cell {val}")
+            elif key == 'other_order_number':
+                if val:
+                    extra.append((name,val))
+            elif key == 'ignore':
+                continue
+            elif not key:
+                self.omitted.add(name)
+            elif val:
+                values.setdefault(key, set()).add(val)
+        for k, choices in values.items():
+            if k == 'reference':
+                k = 'references'
+            if row.get(k):
+                # GAP: Preserve the native design field when a custom field
+                # maps to the same destination with a different value.
+                if choices!={row[k]}:
+                    self.warnings.add('kept native '+k+' for '+row.get('references',''))
+                continue
+            if len(choices) > 1:
+                self.warnings.add('conflicting ' + k)
+                row[k] = ''
+            else:
+                row[k] = next(iter(choices))
+        shop = row.pop('shop','')
+        unknown = []
+        for heading, number in extra:
+            field = w.fields.get(norm(shop))
+            if field in ('lcsc','mouser','digikey','tayda') and row.get(field, number) == number:
+                row[field] = number
+            else:
+                unknown.append((shop or heading) + ': ' + number)
+        if unknown:
+            row['other_order_number'] = ' | '.join(unknown)
+        if 'mounting' in row:
+            mt = norm(row['mounting'])
+            if mt in ('smd','smt','surfacemount'):
+                row['mounting'] = 'SMD'
+            elif mt in ('tht','throughhole','thruhole'):
+                row['mounting'] = 'THT'
+            elif mt:
+                self.warnings.add('unknown mounting ' + row.pop('mounting'))
+        if marks:
+            row['marks'] = ' | '.join(sorted(marks))
+            if included and 'not fitted' in marks:
+                self.warnings.add('conflicting fitting instructions for '+row.get('references',''))
+        self.rows.append(row)
+
+    def custom(self, items):
+        return [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+
+
+# spec.md: How does the program read boards, schematics and iBOMs?
+def pads(flat, drilled):
+    surface = set(flat)
+    return dict(flat_pads=len(surface), drilled_pads=len(set(drilled) - surface))
+
+
+def saved_name(repo):
+    return repo.replace('/','_')+'.tsv'
+
+
+def state_dir(out, repo):
+    return out/'.state'/digest(repo)
+
+
+def pending(state,path,kind=''):
+    return state/'pending'/digest((path,kind))
+
+
+def code_stamp(*files):
+    def stamp(file):
+        name,_,section = file.partition('/')
+        source = (HERE/(name+'.py')).read_bytes()
+        if name=='patterns':
+            early,_,later = source.partition(b'# Step 3 patterns')
+            third,_,fourth = later.partition(b'# Step 4 patterns')
+            source = {'':early, '3':third, '4':fourth}[section]
+        return hashlib.sha256(source).hexdigest()
+    return digest([(file,stamp(file)) for file in files])
+
+
+def worker_limits():
+    # Resource ceiling per Linux worker and its pdftotext child. Restrict math
+    # libraries that some installations of openpyxl import indirectly.
+    import resource
+    os.environ['OPENBLAS_NUM_THREADS'] = '1'
+    os.environ['OMP_NUM_THREADS'] = '1'
+    for limit,cap in [(resource.RLIMIT_AS,1536*MIB),(resource.RLIMIT_FSIZE,MAX_TOTAL)]:
+        soft,hard = resource.getrlimit(limit)
+        if soft==-1 or soft>cap:
+            resource.setrlimit(limit,(cap,hard))
+
+
+def parallel(fn, jobs):
+    from concurrent.futures import ProcessPoolExecutor
+    from collections import deque
+    with ProcessPoolExecutor(max_workers=2,initializer=worker_limits) as pool:
+        jobs=iter(jobs)
+        pending_jobs=deque()
+        while True:
+            while len(pending_jobs)<2:
+                job=next(jobs,None)
+                if job is None:
+                    break
+                pending_jobs.append((job[0],pool.submit(fn,*job)))
+            if not pending_jobs:
+                return
+            repo,future=pending_jobs.popleft()
+            try:
+                yield repo, future.result(), ''
+            except Exception as err:
+                yield repo, None, message(err)

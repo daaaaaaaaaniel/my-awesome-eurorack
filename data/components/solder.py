@@ -1,0 +1,228 @@
+"""Step 4. Exact threshold states for the soldering question."""
+from collections import Counter, defaultdict
+from itertools import combinations, product
+from math import comb
+import json
+
+from parts_table import CLASS, refkey, valkey
+
+# spec.md: How does the program work out the answer?
+# Only these facts can affect the decision. Six THT others already pass
+# the threshold. A THT chip passes it on its own.
+# (any soldering, any SMD, THT threshold count, at least one non-panel core part)
+EMPTY = (False,False,0,False)
+ZERO = {EMPTY}
+IGNORE = ('accessory','not a component')
+OPTIONAL = {'not fitted','not in BOM','board only'}
+
+
+def combine(left,right):
+    return {(a or x,b or y,min(6,c+z),d or w)
+            for a,b,c,d in left for x,y,z,w in right}
+
+
+def repeated(states,n):
+    # All components can vary independently. Stop when adding one more
+    # cannot change the set of possible answers, even for a huge quantity.
+    result = ZERO
+    for _ in range(n):
+        after=combine(result,states)
+        if after==result:
+            break
+        result=after
+    return result
+
+
+def verdict(state):
+    present,smd,tht,_ = state
+    if not present:
+        return ''
+    if not smd:
+        return 'THT'
+    return 'both' if tht==6 else 'SMD'
+
+
+# spec.md: What if the documents are incomplete?
+def possibilities(info,marks,shared,issues):
+    kind,solder,package,chip_letter = info
+    if kind in IGNORE:
+        return ZERO
+    options = set()
+    if marks & OPTIONAL:
+        issues.add('optional components')
+        options.add(EMPTY)
+    if shared:
+        issues.add('shared document')
+        options.add(EMPTY)
+    if kind=='unknown':
+        if package!='yes':
+            issues.add('unknown component kind')
+            options.add(EMPTY)
+        kind='other'
+    if solder=='unknown':
+        issues.add('unknown mounting')
+    if solder!='THT':
+        options.add((True,True,0,kind!='panel hardware'))
+    if solder!='SMD':
+        tht = kind
+        if solder=='unknown' and kind in ('chip','transistor'):
+            tht='other'
+        score={'chip':6,'other':1}.get(tht,0)
+        options.add((True,False,score,tht not in ('panel hardware','transistor')))
+        if solder=='unknown' and chip_letter=='yes':
+            options.add((True,False,6,True))
+    return options
+
+
+def overlap(occurrences,issues):
+    # One part may have been described once per document. Preserve the
+    # largest count in any single document, up to the sum of all counts.
+    counts = Counter(doc for doc,opts in occurrences)
+    minimum = max(counts.values())
+    if len(counts)==1:
+        state=ZERO
+        for _,opts in occurrences:
+            state=combine(state,opts)
+        return state
+    issues.add('same reference and value in several documents')
+    # A retained occurrence represents the part. Any others can refer to
+    # it, with at most one occurrence from each document per physical part.
+    by_count = {0:ZERO}
+    for _,opts in occurrences:
+        nxt=by_count.copy()
+        for count,before in by_count.items():
+            n=min(minimum,count+1)
+            nxt[n]=nxt.get(n,set()) | combine(before,opts)
+        by_count=nxt
+    return by_count[minimum]
+
+
+def subset(options,n):
+    if all(o==options[0] for o in options):
+        return repeated(options[0],n)
+    table = {0:ZERO}
+    for opts in options:
+        for i in sorted(table,reverse=True):
+            if i<n:
+                table[i+1]=table.get(i+1,set()) | combine(table[i],opts)
+    return table[n]
+
+
+def conclusions(rows,shared_docs=()):
+    """One row per group of parts. No guesses about which document to use here."""
+    issues=set()
+    base = ZERO
+    named = defaultdict(list)
+    shorter = []
+    shared=False
+    for row in rows:
+        doc = row['document']
+        shared |= doc in shared_docs
+        refs=json.loads(row['references'])
+        n=int(row['count'])
+        q=int(row['quantity']) if row['quantity'] else n
+        if q!=n:
+            issues.add('quantity and references disagree')
+        variants=json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]
+        marks = set(row['marks'].split(' | '))
+        choices = [possibilities(v,marks,doc in shared_docs,issues) for v in variants]
+        if not refs:
+            counts = repeated(choices[0],n)
+            if q!=n:
+                counts = counts | repeated(choices[0],q)
+            base=combine(base,counts)
+            continue
+        if len(choices)==1:
+            choices*=len(refs)
+        records = [((refkey(ref),valkey(row['value'])),doc,opts) for ref,opts in zip(refs,choices)]
+        # GAP: The smaller quantity may describe any subset. Unnamed extra
+        # parts have the possible kinds of this row, with no invented labels.
+        if q<n:
+            shorter.append((records,q))
+            continue
+        if q>n:
+            extra=set().union(*choices)
+            base=combine(base,ZERO | repeated(extra,q-n))
+        for key,source,opts in records:
+            if key[0]:
+                named[key].append((source,opts))
+            else:
+                base=combine(base,opts)
+
+    # Only a mismatch whose names also occur in another document can
+    # change how many duplicates can be merged. Isolate those cases.
+    owners=defaultdict(set)
+    for key,items in named.items():
+        owners[key].update(d for d,_ in items)
+    for records,q in shorter:
+        for key,d,_ in records:
+            owners[key].add(d)
+    linked=[]
+    affected=set()
+    size=1
+    for records,q in shorter:
+        if not any(len(owners[k])>1 for k,_,_ in records):
+            options=[o for _,_,o in records]
+            base=combine(base,subset(options,q) | subset(options,len(records)))
+        else:
+            size*=1+comb(len(records),q)
+            if size>50000:
+                return '', 'incomplete · too many overlapping quantity conflicts'
+            linked.append([records,*combinations(records,q)])
+            affected.update(k for k,_,_ in records)
+    for key,items in named.items():
+        if key not in affected:
+            base=combine(base,overlap(items,issues))
+    states=set()
+    for selection in product(*linked):
+        groups = {key:list(named[key]) for key in affected}
+        for records in selection:
+            for key,doc,opts in records:
+                groups[key].append((doc,opts))
+        current=base
+        for group in groups.values():
+            if group:
+                current=combine(current,overlap(group,issues))
+        states.update(current)
+    answers={verdict(s) for s in states if not shared or s[3]}
+    if len(answers)==1 and '' not in answers:
+        return next(iter(answers)),''
+    if not answers:
+        return '', 'incomplete · no possible assignment of shared parts'
+    return '', 'incomplete · '+(', '.join(sorted(issues)) or 'no relevant components')
+
+
+# spec.md: Which documents does the program use for the answer?
+# spec.md: What if a document is missing or unreadable?
+def choose(docs,parts):
+    panels = None
+    bad = []
+    for kind in ('board','iBOM','BOM','schematic'):
+        group = [d for d in docs if d['kind']==kind]
+        missing = [d for d in group if d['status']=='missing']
+        if missing and kind in ('board','schematic'):
+            return '',[],[], 'missing '+kind
+        if any(d['status']=='unreadable' for d in group):
+            bad.append(kind)
+            continue
+        sources = [d for d in group if d['status']=='readable']
+        rows = [p for d in sources for p in parts[d['document'],kind]
+                if p['component_kind'] not in IGNORE and int(p['count'])>0]
+        if any(p['component_kind']!='panel hardware' for p in rows):
+            return kind,sources,rows,''
+        if rows and not panels:
+            panels=(kind,sources,rows,'')
+    problems={d['status']+' '+d['kind'] for d in docs
+              if d['status']!='readable' and d['kind'] in ('board','schematic','BOM')}
+    if problems:
+        return '',[],[], ', '.join(sorted(problems))+' · no other usable source'
+    layers = [d for d in docs if d['kind']=='gerbers']
+    findings = {d['gerbers'] for d in layers if d['status']=='readable'}
+    if ('no flat pads, but holes for components' in findings and
+            all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers)):
+        return 'gerbers',layers,[],''
+    if panels:
+        return panels
+    if layers:
+        return '',layers,[], 'incomplete · Gerbers do not establish THT'
+    return '',[],[], 'unreadable '+', '.join(bad) if bad else 'not available · no relevant components'

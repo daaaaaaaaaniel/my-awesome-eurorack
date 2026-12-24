@@ -1,0 +1,342 @@
+"""Step 3. Select documents, identify components and record the evidence."""
+import sys
+sys.dont_write_bytecode = True
+
+from collections import Counter, defaultdict
+import json
+import re
+
+from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
+                    message, options, parallel, read_json, read_table, saved_name, state_dir, tsv)
+from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name,
+                      name_reason, placement_choice, quantity, references, version, word_tokens)
+
+MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
+      'placement_board placement_reason gerbers').split()
+DETAIL = [k for k in SAVED if k not in
+          ('local_repo','document','kind','references','quantity','x','y','unit','rotation')]
+PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
+         'known_package chip_reference variants').split()+DETAIL
+
+
+# spec.md: How does the program find a word in a name?
+class Classifier:
+    def __init__(self):
+        self.rows = list(read_table(LISTS/'component-words.tsv'))
+        self.letters = {r['letters'].upper():r['kind'] for r in read_table(LISTS/'reference-letters.tsv')}
+        self.rank = {r['word']:i for i,r in enumerate(self.rows)}
+        self.lengths = sorted({len(k.split()) for k in self.rank})
+        self.restore = {s.lstrip('0'):s for s in self.rank if s.startswith('0') and s.isdigit()}
+        self.stamp = digest([self.rows,code_stamp('parts_table','patterns','patterns/3')])
+
+    def relevant_letters(self,evidence):
+        used=set()
+        for d,rows in evidence:
+            for r in rows:
+                refs=(references(r['references'],quantity(r['quantity'])) if d['kind']=='BOM'
+                      else [r['references']])
+                for ref in refs:
+                    prefix=ref_letters(ref)
+                    if prefix:
+                        used.add(prefix)
+        return {s:self.letters.get(s) for s in used}
+
+    def matches(self,name,footprint=False):
+        tokens = word_tokens(name)
+        if footprint:
+            tokens = [self.restore.get(t,t) for t in tokens]
+        found = set()
+        for size in self.lengths:
+            for i in range(len(tokens)-size+1):
+                word = ' '.join(tokens[i:i+size])
+                if word in self.rank:
+                    found.add(self.rank[word])
+        return [self.rows[i] for i in sorted(found)]
+
+    # spec.md: What kind of component is it? / Is it SMD or THT?
+    def identify(self,row,ref):
+        fp = self.matches(footprint_name(row.get('footprint','')),True)
+        words = fp + self.matches(row.get('value',''))
+        letter_kind = self.letters.get(ref_letters(ref),'')
+        kind = next((w['kind'] for w in words if w['kind']),letter_kind)
+        solder = row.get('mounting') or next((w['soldered'] for w in words if w['soldered']),'')
+        flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
+        if flat!='' and drilled!='':
+            if int(flat)+int(drilled)<2:
+                kind = 'not a component'
+            elif int(flat):
+                solder = 'SMD'
+            else:
+                solder = 'THT'
+        if kind=='not a component':
+            solder = ''
+        if solder=='THT' and kind in ('chip','transistor') and not any(
+                w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in words):
+            kind='other'
+        return (kind or 'unknown',solder or ('unknown' if kind!='not a component' else ''),
+                'yes' if any(w['package']=='yes' for w in words) else 'no',
+                'yes' if letter_kind=='chip' else 'no')
+
+
+def ref_letters(ref):
+    match=re.match(r'[A-Z]+',ref.strip().upper())
+    return match[0] if match else ''
+
+
+# spec.md: When do two documents name the same component?
+def refkey(s):
+    return s.strip().casefold()
+
+
+def valkey(s):
+    return ''.join(s.casefold().split())
+
+
+def placement_matches(board,placement):
+    # Pair equal stated values first, then use remaining unnamed values once each.
+    def counts(rows):
+        result = defaultdict(Counter)
+        for ref,_,value in rows:
+            if ref:
+                result[ref][value]+=1
+        return result
+    a,b = counts(board),counts(placement)
+    n=0
+    for ref in a.keys() & b.keys():
+        left,right = a[ref],b[ref]
+        x,y = left.pop('',0),right.pop('',0)
+        exact = (left & right).total()
+        first,second = min(left.total()-exact,y),min(right.total()-exact,x)
+        n+=exact+first+second+min(y-first,x-second)
+    return n
+
+
+# spec.md: Which documents does the program use for a module?
+def select_documents(docs):
+    def active():
+        return [d for d in docs if not d['why']]
+    for d in docs:
+        d['why']=name_reason(d['document'],d['kind'],d.get('files',[]))
+        if not d['why'] and d['status']=='readable' and d['kind']!='gerbers' and not d['has_parts']:
+            d['why']='no components'
+    originals = {(d['kind'],backup_key(d['document'])) for d in active()
+                 if not BACKUP.search(d['document'])}
+    families = defaultdict(list)
+    for d in active():
+        path = d['document']
+        if BACKUP.search(path) and (d['kind'],backup_key(path)) in originals:
+            d['why']='backup'
+            continue
+        base,num = version(path)
+        families[d['kind'],base].append((num,d))
+
+    def identity(d):
+        return d['kind'],d['fingerprint'] or d['document']
+    obsolete = set()
+    for group in families.values():
+        last = max(num for num,d in group)
+        latest = {identity(d) for num,d in group if num==last}
+        for num,d in group:
+            if num<last:
+                d['why']='old version'
+                if identity(d) not in latest:
+                    obsolete.add(identity(d))
+    copies = defaultdict(list)
+    for d in active():
+        if identity(d) in obsolete:
+            d['why']='copy of old version'
+        else:
+            copies[identity(d)].append(d)
+    def priority(d):
+        return (d['status']!='readable',d.get('out_of_date')=='yes',
+                d['new']=='yes',d['document'])
+    for same in copies.values():
+        for d in sorted(same,key=priority)[1:]:
+            d['why']='identical copy'
+    boards = [d for d in active() if d['kind']=='board' and d['status']=='readable']
+    kept = []
+    for d in sorted(boards,key=lambda d:(-len(d['points']),d['new']=='yes',d['document'])):
+        sig = board_signature(d['points'])
+        for other,bigger in kept:
+            if contained(sig,bigger):
+                d['why']='same board as '+other['document']
+                break
+        else:
+            kept.append((d,sig))
+    # spec.md: Which board does a placement file belong to?
+    for d in docs:
+        d['used']='no' if d['why'] else 'yes'
+        if d['kind']!='placement file':
+            continue
+        if d['why'] or d['status']!='readable':
+            d['placement_reason']=d['why'] or d['status']
+            continue
+        scores = {b['document']:placement_matches(b['points'],d['points']) for b,_ in kept}
+        d['placement_board'],d['placement_reason']=placement_choice(scores,len(d['points']))
+
+
+# spec.md: How many components does a row of a BOM stand for?
+# spec.md: What is in the parts table?
+CLASS = ['component_kind','soldered','known_package','chip_reference']
+
+
+def group_parts(kind,rows,classifier):
+    groups = {}
+    for i,row in enumerate(rows):
+        qty = quantity(row['quantity']) if kind=='BOM' else None
+        refs = references(row['references'],qty) if kind=='BOM' else [row['references']]
+        mismatch = bool(refs and qty is not None and qty!=len(refs))
+        details = tuple(row[k] for k in DETAIL)
+        variants = [classifier.identify(row,r) for r in refs or ['']]
+        def store(labels,info,count,extra=''):
+            key = details,info,i if mismatch else None
+            if key not in groups:
+                groups[key] = dict(zip(DETAIL,details)) | dict(zip(CLASS,info)) | dict(
+                    references=[],count=0,quantity='',variants=extra)
+            g = groups[key]
+            g['references'].extend(labels)
+            g['count']+=count
+            if mismatch:
+                g['quantity']=str(qty)
+            elif kind=='BOM' and (qty is not None or g['quantity']!=''):
+                g['quantity']=str(g['count'])
+        if mismatch:
+            # Keep both counts on one line, even when the reference letters differ.
+            common = tuple(v[0] if len(set(v))==1 else 'mixed' for v in zip(*variants))
+            store(refs,common,len(refs),encode(variants) if 'mixed' in common else '')
+        elif refs:
+            for ref,info in zip(refs,variants):
+                store([ref],info,1)
+        elif qty is not None:
+            store([],variants[0],qty)
+    for g in groups.values():
+        g['references']=encode(g['references'])
+    return list(groups.values())
+
+
+def build_module(module,repo,evidence,classifier):
+    docs,parts = [],[]
+    for doc,rows in evidence:
+        d = dict(doc,module=module,local_repo=repo)
+        groups = group_parts(d['kind'],rows,classifier)
+        d['has_parts']=any(g['component_kind']!='not a component' for g in groups)
+        d['points']=[]
+        if d['kind'] in ('board','placement file'):
+            for g in groups:
+                for ref in json.loads(g['references']):
+                    if g['component_kind']!='not a component' or d['kind']=='placement file':
+                        d['points'].append((refkey(ref),g['footprint'],valkey(g['value'])))
+        docs.append(d)
+        parts.append(groups)
+    select_documents(docs)
+    result = []
+    for d,groups in zip(docs,parts):
+        for g in groups:
+            result.append({k:d[k] for k in PARTS[:5]} | g)
+    return dict(docs=[{k:d.get(k,'') for k in MD} for d in docs],parts=result)
+
+
+# spec.md: When the program runs again
+def split_repos(path):
+    result = defaultdict(list)
+    for r in read_table(path,output=True):
+        result[r['local_repo']].append(r)
+    return result
+
+
+def make_repo(repo,out,modules,documents,extracted):
+    classifier = Classifier()
+    directory = state_dir(out,repo)
+    previous = read_json(directory/'parts.json',{})
+    by_doc = defaultdict(list)
+    for r in read_table(out/'saved'/saved_name(repo),SAVED,output=True):
+        by_doc[r['document'],r['kind']].append({k:r[k] for k in DETAIL+['references','quantity']})
+    meta = {(r['document'],r['kind']):r for r in documents if r['modules']}
+    by_module = defaultdict(list)
+    for report in extracted:
+        path,kind=report['document'],report['kind']
+        d = meta.get((path,kind)) or meta[path,'unknown']
+        info = {k:d[k] for k in ('document','fingerprint','new','modules')}
+        info['files']=json.loads(d['files'])
+        info['kind']=kind
+        for k in ('status','reason','previous','out_of_date','gerbers'):
+            info[k]=report[k]
+        if info['previous']=='yes':
+            info['reason']=info['status']+' · '+info['reason']
+            info['status']='readable'
+        for module in info['modules'].split(' | '):
+            by_module[module].append((info,by_doc[path,kind]))
+    current = {}
+    for module in modules:
+        evidence = by_module[module]
+        # Only fingerprint equality matters here. A move on the board can
+        # change the Git hash without changing parts or duplicate groups.
+        groups={}
+        material=[]
+        for info,rows in evidence:
+            fp=info['fingerprint'] or info['document']
+            first=groups.setdefault((info['kind'],fp),info['document'])
+            material.append((dict(info,fingerprint=first),rows))
+        key = digest([classifier.stamp,classifier.relevant_letters(evidence),material])
+        if previous.get(module,{}).get('key')==key:
+            current[module]=previous[module]
+        else:
+            current[module]=dict(key=key,**build_module(module,repo,evidence,classifier))
+    atomic(directory/'parts.json',encode(current))
+    return len(current)
+
+
+def stage_info(out,stage):
+    modules = read_json(out/'.state'/'modules.json',None)
+    if modules is None:
+        raise Problem('module list absent, run find first')
+    for name in modules:
+        if not re.fullmatch(r'[\w.-]+',name) or name in ('.','..'):
+            raise Problem('invalid module name')
+    assignments = defaultdict(list)
+    for module,repo in modules.items():
+        assignments[repo].append(module)
+    skip = ('parts','results') if stage=='parts' else ('results',)
+    issues = [r for r in read_table(out/'report.tsv',REPORT,output=True)
+              if not (r['issue']=='repo failed' and r['path'] in skip)]
+    failed = {r['local_repo'] for r in issues if r['issue']=='repo failed'}
+    return assignments,issues,failed
+
+
+def finish_report(out,issues):
+    tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
+
+
+def snapshots(out,repos,name):
+    for repo in sorted(repos):
+        yield from read_json(state_dir(out,repo)/(name+'.json'),{}).values()
+
+
+def run(root,out):
+    assignments,issues,failed = stage_info(out,'parts')
+    docs = split_repos(out/'documents.tsv')
+    reports = split_repos(out/'extraction-report.tsv')
+    jobs = [(r,out,assignments[r],docs[r],reports[r]) for r in sorted(assignments) if r not in failed]
+    for repo,_,error in parallel(make_repo,jobs):
+        if error:
+            issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))
+    # Write full tables from per-repo checkpoints without keeping all parts in memory.
+    tsv(out/'module-documents.tsv',MD,(r for s in snapshots(out,assignments,'parts') for r in s['docs']))
+    tsv(out/'parts-table.tsv',PARTS,(r for s in snapshots(out,assignments,'parts') for r in s['parts']))
+    issues = [i for i in issues if i['issue']!='new drawing']
+    new = defaultdict(set)
+    for s in snapshots(out,assignments,'parts'):
+        for d in s['docs']:
+            if d['new']=='yes' and d['used']=='yes':
+                new[d['local_repo'],d['document']].add(d['module'])
+    for (repo,path),owners in new.items():
+        issues.append(dict(local_repo=repo,issue='new drawing',path=path,detail=' | '.join(sorted(owners))))
+    finish_report(out,issues)
+    print(f'{len(new)} new drawings after selection')
+
+
+if __name__=='__main__':
+    try:
+        run(*options())
+    except (OSError,ValueError) as e:
+        sys.exit(message(e))

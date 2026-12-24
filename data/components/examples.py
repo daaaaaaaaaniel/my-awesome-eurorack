@@ -1,0 +1,79 @@
+"""Adapters used by spec/components/spec_test.py."""
+
+
+import re
+
+from common import Words, pads
+from parts_table import Classifier, select_documents
+from patterns import name_reason, quantity, references
+from solder import conclusions
+from tables import analyse
+
+classifier = Classifier()
+
+
+def pad_counts(flat, drilled):
+    def numbers(s):
+        return [k.strip() for k in s.split(',')] if s else []
+    result = pads(numbers(flat), numbers(drilled))
+    return "{flat_pads} flat, {drilled_pads} drilled".format(**result)
+
+
+def columns(headings,rows):
+    def split(row):
+        return [v.strip() for v in row.split(';')] if row else []
+    fields = analyse(split(headings),[split(r) for r in rows.split(' / ')],Words())['keys']
+    return '; '.join((k or '-').replace('_',' ') for k in fields)
+
+
+def kind(footprint,value,reference,flat,drilled):
+    row = dict(footprint=footprint,value=value,flat_pads=flat,drilled_pads=drilled)
+    k,s,*_ = classifier.identify(row,reference)
+    return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
+def document(name,fp,points=()):
+    return dict(document=name,kind='board',status='readable',fingerprint=fp,new='no',
+                points=points,has_parts=fp!='empty')
+
+
+def selected(docs):
+    select_documents(docs)
+    return ', '.join(sorted(d['document'] for d in docs if d['used']=='yes'))
+
+
+def documents_used(documents):
+    return selected([document(*p.split(': ')) for p in documents.split(', ')])
+
+
+def boards_used(boards):
+    docs=[]
+    for item in boards.split(', '):
+        name,refs = item.split(': ')
+        docs.append(document(name,name,[(r,'fp','value') for r in references(refs)]))
+    return selected(docs)
+
+
+def left_out(path):
+    kind = 'gerbers' if path.endswith(('/','.zip')) else 'board'
+    return 'yes' if name_reason(path,kind) else 'no'
+
+
+def newest(paths):
+    return selected([document(p,p) for p in paths.split(', ')])
+
+
+def answer(components):
+    rows=[]
+    for item in components.split(', '):
+        n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD|THT))?',item).groups()
+        rows.append(dict(document='example',references='[]',count=n,quantity=alt or '',
+                         component_kind=kind,soldered=mount or 'unknown',variants='',
+                         chip_reference='yes' if kind=='chip' else 'no',
+                         known_package='no',marks='',value=''))
+    return conclusions(rows)[0]
+
+
+RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
+           columns=columns, kind=kind, documents_used=documents_used, boards_used=boards_used,
+           left_out=left_out, newest=newest, answer=answer)

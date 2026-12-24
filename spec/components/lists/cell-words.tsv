@@ -1,0 +1,37 @@
+cell	meaning
+yes	yes
+y	yes
+x	yes
+1	yes
+true	yes
+✓	yes
+✔	yes
+no	no
+n	no
+0	no
+false	no
+✗	no
+dnp	not fitted
+dnf	not fitted
+dni	not fitted
+do not populate	not fitted
+do not fit	not fitted
+do not place	not fitted
+do not install	not fitted
+do not mount	not fitted
+not fitted	not fitted
+not populated	not fitted
+not placed	not fitted
+not mounted	not fitted
+not installed	not fitted
+?	empty
+??	empty
+-	empty
+--	empty
+–	empty
+n/a	empty
+na	empty
+none	empty
+unknown	empty
+tbd	empty
+tba	empty

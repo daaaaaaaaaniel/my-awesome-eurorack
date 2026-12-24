@@ -1,0 +1,7 @@
+# The component program gets its input from input/ and writes its results into this folder. Git ignores everything here
+# except the code. The input must never go to GitHub, and d decides first which results may (spec/components/phases.md).
+*
+!.gitignore
+!README.md
+!*.py
+!tests/

@@ -1,0 +1,47 @@
+# Modules: first notes
+
+**This page is a collection of notes about a function that isn't designed yet, so nobody should build from it.**
+
+## What it is for
+
+`modules` records which makers' repos we take. It also records what is a module in them, what isn't, and where the files of each module are. In d's words, it has to 'figure out what documents belong to a given module' (2026-12-24).
+
+The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `modules` records what we decide about them. All other functions read it. The component program, for example, gets the folder and the files of each module from `places.tsv`, which is described in [step 1 of its specification](../components/spec.md).
+
+## What is settled
+
+- **People decide what a module is.** A program can only suggest possible modules.
+- **The rules for this decision stand in `CLAUDE.md`,** under 'Triage' and at the beginning of 'Table conventions'. For example, a module that can be built in two different ways gets two rows. A specification of `modules` has to account for each of these rules.
+- **Whatever we leave out is recorded with its reason and date,** and nobody opens it again without d's yes (d, 2026-09-26). Some reasons only hold for now, for example that a module hasn't been published yet. These are looked at again when the repo has changed (d, 2026-12-20).
+- **A new module in a repo that we already have must not go unnoticed.** d, 2026-12-24: 'we need to fix this gap, or at the very least, the spec must account for it.' There are two forms:
+  - **The new module has a folder of its own.** Then its files belong to no module.
+  - **The new module is inside the folder of an old one,** for example because that folder is the whole repo. This is worse, because the old module gets a wrong result.
+
+  In the alpha, the component program reports both. Its specification says how, in step 1.
+- **Whether a module goes into the main table or into the list of commercial modules isn't something that a program can work out.** d called it 'a wholistic decision' (2026-10-23). The licence counts, and also whether there are production files, and whether the module is only available noncommercially. A program can only collect these facts for d. The exact policy is still open (`STATE.md`).
+- **If several modules share a folder, whoever adds such a module names its files.** d found this complex and asked whether our current practice has a precedent (2026-12-23). It does: this is already done today.
+
+## Proposal, not decided
+
+`modules` works out once, for all files, what each file is for a module. Each function then decides for itself whether it can use the file.
+
+| Question | Who answers it |
+|---|---|
+| Which module does the file belong to? Is it current, an older version, a backup or an identical copy? | `modules` |
+| Can I use this file for my result? | each function for itself |
+
+- **An example:** a board without components belongs to the module, but `components` can't use it.
+- **What `modules` needs for this:** only the paths, the fingerprints and our own decisions. It doesn't open any file.
+- **What else would move here:** the report on boards and schematics that nobody has decided about.
+- **What it solves:** all functions give the same answer, so three of the [overlaps in the overview](../README.md#where-functions-still-overlap) would be gone.
+- **What it doesn't solve:** it doesn't make sure that the files fit together. If a maker changes only the board, the panel of version 1 is still the right one for the board of version 2.
+- **What it costs:** `components` would then depend on `modules`, which needs a specification of its own first. The alpha doesn't depend on this proposal.
+
+## What isn't solved
+
+- **Some folders in makers' repos were never looked at,** and no list says so. [Issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) has the folders found so far. One cause is that the search for modules only knows certain file types and ignores all others without a message. Another is that two of our lists of file types have drifted apart. By [the rule for all functions](../README.md#one-rule-for-all-functions), there should be only one such list.
+- **Some modules have their boards in another repo than the one in our list of modules,** and one module has them in two other repos ([issue 16](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/16)). `places.tsv` has only one local repo for each module.
+
+## What isn't decided
+
+- Which version supports modules that don't come from a GitHub repo, and which one looks into the other branches of makers' repos. Both are recorded in [the plan of the component program](../components/phases.md#not-decided-yet), but they concern `modules` too.
