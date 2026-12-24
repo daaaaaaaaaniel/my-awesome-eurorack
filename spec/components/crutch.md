@@ -1,6 +1,6 @@
 # Crutches: patterns that fill gaps in the specification
 
-[spec.md](spec.md) says what counts, and why. Its rules are mostly 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page usually gives it a simple pattern. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+[spec-beta.md](spec-beta.md) says what counts, and why. Its rules are mostly 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page usually gives it a simple pattern. For example, `spec-beta.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
 - **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
@@ -11,7 +11,7 @@ Capitals never matter in these patterns.
 
 ## Files that only look like documents
 
-**Gap:** the program ignores [files that an operating system or another program has left behind](spec.md#which-files-does-the-program-look-at). It has to recognise them.
+**Gap:** the program ignores [files that an operating system or another program has left behind](spec-beta.md#which-files-does-the-program-look-at). It has to recognise them.
 
 **Pattern:** macOS leaves everything in a folder called `__MACOSX`, and files whose names begin with `._`. Excel leaves files whose names begin with `~$`.
 
@@ -19,7 +19,7 @@ Capitals never matter in these patterns.
 
 ## File names that say BOM
 
-**Gap:** a table without references only counts as a BOM if [the name of the file says so](spec.md#how-does-the-program-recognise-a-document).
+**Gap:** a table without references only counts as a BOM if [the name of the file says so](spec-beta.md#how-does-the-program-recognise-a-document).
 
 **Pattern:** the file name contains the letters `BOM`.
 
@@ -29,7 +29,7 @@ Capitals never matter in these patterns.
 
 ## Encoding of a text file
 
-**Gap:** a text file [doesn't always show its encoding](spec.md#how-does-the-program-read-boms-and-placement-files).
+**Gap:** a text file [doesn't always show its encoding](spec-beta.md#how-does-the-program-read-boms-and-placement-files).
 
 **Pattern:** if the file begins with the mark for UTF-16, or if it contains zero bytes, it is read as UTF-16. The places of the zero bytes show which byte of a character comes first. Otherwise, it is read as UTF-8, and if that isn't possible, as Windows-1252.
 
@@ -37,7 +37,7 @@ Capitals never matter in these patterns.
 
 ## Columns in a PDF or a text file
 
-**Gap:** the program [reads BOMs in PDFs](spec.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins. The same is true of text files that separate their columns only with spaces, such as KiCad's `.pos` files.
+**Gap:** the program [reads BOMs in PDFs](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins. The same is true of text files that separate their columns only with spaces, such as KiCad's `.pos` files.
 
 **Pattern:**
 
@@ -54,7 +54,7 @@ Capitals never matter in these patterns.
 
 ## Where a table begins and ends
 
-**Gap:** the program has to find [the row with the headings, and the end of a table](spec.md#how-does-the-program-read-boms-and-placement-files).
+**Gap:** the program has to find [the row with the headings, and the end of a table](spec-beta.md#how-does-the-program-read-boms-and-placement-files).
 
 **Pattern:**
 
@@ -69,7 +69,7 @@ Capitals never matter in these patterns.
 
 ## Spelling of headings and cells
 
-**Gap:** the program looks up [headings and cells](spec.md#how-does-the-program-read-boms-and-placement-files) in word lists, but makers spell them in different ways.
+**Gap:** the program looks up [headings and cells](spec-beta.md#how-does-the-program-read-boms-and-placement-files) in word lists, but makers spell them in different ways.
 
 **Pattern:**
 
@@ -84,7 +84,7 @@ Capitals never matter in these patterns.
 
 ## Forms of the cells in a column
 
-**Gap:** if the heading of a column isn't known, the program looks at [the typical form of the cells](spec.md#how-does-the-program-read-boms-and-placement-files). It needs to know how makers write references, values and the rest.
+**Gap:** if the heading of a column isn't known, the program looks at [the typical form of the cells](spec-beta.md#how-does-the-program-read-boms-and-placement-files). It needs to know how makers write references, values and the rest.
 
 **Pattern:**
 
@@ -106,7 +106,7 @@ Capitals never matter in these patterns.
 
 ## Limits for the columns of a table
 
-**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
+**Gap:** the program recognises a column [by the form of its cells](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
 
 **Pattern:**
 
@@ -138,11 +138,11 @@ Capitals never matter in these patterns.
 | `#; Part` | `2x; red knob / 4x; screw` | quantity; - | |
 | `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
 
-They are written as on [spec.md](spec.md#examples-columnsheadings-rows).
+They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows).
 
 ## Tables that add nothing
 
-**Gap:** the program leaves out [tables that name the same components again, or have nothing to do with components](spec.md#how-does-the-program-read-boms-and-placement-files). It has to recognise them.
+**Gap:** the program leaves out [tables that name the same components again, or have nothing to do with components](spec-beta.md#how-does-the-program-read-boms-and-placement-files). It has to recognise them.
 
 **Pattern:**
 
@@ -153,7 +153,7 @@ They are written as on [spec.md](spec.md#examples-columnsheadings-rows).
 
 ## References in a row of a BOM
 
-**Gap:** the program [counts the references in a row](spec.md#how-many-components-does-a-row-of-a-bom-stand-for). But makers also write notes into this column, or use names such as `DOWN-TRIG` that don't look like references.
+**Gap:** the program [counts the references in a row](spec-beta.md#how-many-components-does-a-row-of-a-bom-stand-for). But makers also write notes into this column, or use names such as `DOWN-TRIG` that don't look like references.
 
 **Pattern:**
 
@@ -188,7 +188,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 
 ## Gerbers: layers and holes
 
-**Gap:** the program checks whether [every opening lies on a drilled hole, and whether there are holes for components](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, how close is close enough, and which holes are for components. And it has to know which files belong to the same board.
+**Gap:** the program checks whether [every opening lies on a drilled hole, and whether there are holes for components](spec-beta.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, how close is close enough, and which holes are for components. And it has to know which files belong to the same board.
 
 **Pattern:**
 
@@ -208,7 +208,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 
 # Step 3: Build the parts table
 
-The first four patterns help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
+The first four patterns help with [choosing the documents of a module](spec-beta.md#which-documents-does-the-program-use-for-a-module).
 
 ## Solder stencils and front panels
 
@@ -321,7 +321,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Spelling of values and references
 
-**Gap:** the program has to know [when two documents name the same component](spec.md#when-do-two-documents-name-the-same-component), but makers can spell the same value or reference in different ways.
+**Gap:** the program has to know [when two documents name the same component](spec-beta.md#when-do-two-documents-name-the-same-component), but makers can spell the same value or reference in different ways.
 
 **Pattern:** when the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value. In references, it ignores capitals too, but `R1` and `R01` are different.
 
@@ -329,7 +329,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Things that aren't components
 
-**Gap:** the program has to recognise [things that are only drawn like a component](spec.md#what-kind-of-component-is-it), such as holes and logos.
+**Gap:** the program has to recognise [things that are only drawn like a component](spec-beta.md#what-kind-of-component-is-it), such as holes and logos.
 
 **Pattern:** if the document shows fewer than two pads for something, it is `not a component`.
 
@@ -340,7 +340,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Words in names
 
-**Gap:** the program compares [each word of a name](spec.md#how-does-the-program-find-a-word-in-a-name) with the word list. It has to know where a word begins and ends, and which spellings mean the same.
+**Gap:** the program compares [each word of a name](spec-beta.md#how-does-the-program-find-a-word-in-a-name) with the word list. It has to know where a word begins and ends, and which spellings mean the same.
 
 **Pattern:**
 
@@ -364,7 +364,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Names of libraries in footprints
 
-**Gap:** the program ignores [the name of the library in a footprint](spec.md#how-does-the-program-find-a-word-in-a-name). It has to know which part of the footprint that is.
+**Gap:** the program ignores [the name of the library in a footprint](spec-beta.md#how-does-the-program-find-a-word-in-a-name). It has to know which part of the footprint that is.
 
 **Pattern:** everything before the first colon, as in KiCad. In `Resistor_SMD:R_0805`, this is `Resistor_SMD`.
 
@@ -372,7 +372,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Boards and their placement files
 
-**Gap:** a placement file belongs to [the board whose components it names](spec.md#which-board-does-a-placement-file-belong-to). But a file and its board are rarely exactly the same, for example because the maker has changed the board since then. Nobody knows yet how much has to be the same.
+**Gap:** a placement file belongs to [the board whose components it names](spec-beta.md#which-board-does-a-placement-file-belong-to). But a file and its board are rarely exactly the same, for example because the maker has changed the board since then. Nobody knows yet how much has to be the same.
 
 **Pattern:** a placement file belongs to the board that has the most of its components, if that is more than half of them. Otherwise, the placement file of a board that we don't have would end up with another board.
 
@@ -385,7 +385,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Placeholders for references
 
-**Gap:** a component that only has a placeholder [counts as a component without a reference](spec.md#assembly-grade). The program has to recognise placeholders.
+**Gap:** a component that only has a placeholder [counts as a component without a reference](spec-beta.md#assembly-grade). The program has to recognise placeholders.
 
 **Pattern:** a reference is a placeholder if it contains `*` or `?`, such as `REF**` or `R?`.
 

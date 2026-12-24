@@ -1,5 +1,7 @@
 # Component program: specification of the alpha
 
+**This page is archived.** It shows the specification of the alpha as it was when the alpha was finished (2026-12-24), and it doesn't change any more. The work goes on in [spec-beta.md](spec-beta.md).
+
 This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules. If the program needs specific symbols, words or limits for a rule, for example to recognise a version, they are usually in [crutch.md](crutch.md) or in a word list, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview

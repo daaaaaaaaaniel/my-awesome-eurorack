@@ -15,7 +15,7 @@ This page gives an overview of the functions that the project needs, with one li
 
 | Function | What it does | Page |
 |---|---|---|
-| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec.md), [patterns for the alpha](components/crutch.md), [versions](components/phases.md) |
+| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification of the beta](components/spec-beta.md), [archived specification of the alpha](components/spec-alpha.md), [patterns for the alpha](components/crutch.md), [versions](components/phases.md) |
 | **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
 | **backup** | keeps private copies of files that could disappear | [first notes](backup/spec.md) |

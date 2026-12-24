@@ -14,13 +14,13 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch.md](crutch.md) adds the patterns that `spec.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
+- **What it contains:** it aims at everything on [spec-alpha.md](spec-alpha.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch.md](crutch.md) adds the patterns that `spec-alpha.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
 - **Who writes it:** an external agent, in a clean room (d, 2026-12-24). It sees only the pages and some example files, not our old scripts. So it follows the specification and doesn't take over the faults of the old scripts.
 - **Language:** Python, and not Rust for now (d, 2026-12-24). Python has good tools for the many kinds of files, and the rules will change often. Speed matters less, because the program reads each document only once. If a step is too slow, it can be rewritten alone later, because the steps only hand files to each other.
 - **Where it runs:** in the project's Linux container (Ubuntu 24.04 and Python 3.12, with `pdftotext`, LibreOffice, and the Python packages `openpyxl` and `xlrd`). On d's computer itself, `pdftotext` isn't installed.
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** they are kept in our own repo (d, 2026-12-23), so they can become public. An agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
-- **Acceptable faults:** errors in the rules on [spec.md](spec.md), what the patterns in [crutch.md](crutch.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
+- **Acceptable faults:** errors in the rules on [spec-alpha.md](spec-alpha.md), what the patterns in [crutch.md](crutch.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
 
@@ -113,16 +113,17 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
-- **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
+- **Its specification:** [spec-beta.md](spec-beta.md). It began as a copy of [spec-alpha.md](spec-alpha.md), which stays as an archive and doesn't change any more (d, 2026-12-24).
+- **What it contains:** everything on `spec-beta.md`, without gaps. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **Components that the builder can solder either way.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. In the ILSE (p243), this holds for 42 resistors and 11 capacitors.
     - **What the answer is for** (d, 2026-12-24): '"THT" [...] is a sign that the build can be completed using only THT soldering (but perhaps there are exceptions).' So the answer only names soldering that the builder can't avoid.
     - **If the builder can skip all SMD soldering,** the answer is `THT`. So the ILSE is `THT` (d, 2026-12-19, confirmed 2026-12-24).
     - **If other components are SMD anyway,** the components with a choice don't count as THT, because the builder can solder them as SMD too. The answer is `both` only 'if a mix of SMD and THT is required (factoring all the other existing criteria)' (d, 2026-12-24).
-    - **When this holds:** only if the documents show that the footprint takes both. If they don't say how a component is soldered, the answer stays open, as [spec.md](spec.md#what-if-the-documents-are-incomplete) says. A description such as 'DIP-14/SOIC-14' isn't enough, because it can simply name the packages in which a chip is sold.
+    - **When this holds:** only if the documents show that the footprint takes both. If they don't say how a component is soldered, the answer stays open, as [spec-beta.md](spec-beta.md#what-if-the-documents-are-incomplete) says. A description such as 'DIP-14/SOIC-14' isn't enough, because it can simply name the packages in which a chip is sold.
     - **Not decided:** how such components count for the assembly grade.
-    - **Where it goes:** when the specification of the beta is written, the rule goes into `spec.md`, and how the program recognises such footprints goes into `crutch.md` or a word list.
+    - **Where it goes:** the rule goes into `spec-beta.md`, and how the program recognises such footprints goes into `crutch.md` or a word list.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
@@ -147,7 +148,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
   - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
-- **Its rules** aren't on [spec.md](spec.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
+- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
@@ -181,7 +182,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
 - **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space).
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.
-- **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec.md](spec.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
+- **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
 
   | `kind` | What `text` is |

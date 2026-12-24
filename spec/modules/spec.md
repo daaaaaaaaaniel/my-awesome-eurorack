@@ -6,7 +6,7 @@
 
 `modules` records which makers' repos we take. It also records what is a module in them, what isn't, and where the files of each module are. In d's words, it has to 'figure out what documents belong to a given module' (2026-12-24).
 
-The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `modules` records what we decide about them. All other functions read it. The component program, for example, gets the folder and the files of each module from `places.tsv`, which is described in [step 1 of its specification](../components/spec.md).
+The [crawler](../crawler/spec.md) finds repos, and what has changed in them. `modules` records what we decide about them. All other functions read it. The component program, for example, gets the folder and the files of each module from `places.tsv`, which is described in [step 1 of its specification](../components/spec-beta.md).
 
 ## What is settled
 
