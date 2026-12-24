@@ -20,7 +20,7 @@ These rules stand in `CLAUDE.md`, most of them under 'Working habits', and a spe
 
 - **A full check comes before anything is published.** `main` and the website change only after a full check, and only with d's yes (d, 2026-12-22). `CLAUDE.md` says what a full check is.
 - **How much is checked depends on what has changed,** from a few test modules up to every module (d, 2026-12-22).
-- **If a result is wrong, the rule that caused it is corrected,** so that other modules profit too. A single module is corrected by hand only if it is a true exception (d, 2026-12-22).
+- **If a result is wrong, the rule that caused it is corrected,** so that other modules profit too. A single module is corrected by hand only if it is a true exception, or if changing the rule would cost more or risk more than it solves. Each correction by hand is recorded with its evidence, with what the program says, and with the reason why the rule wasn't changed (d, 2026-12-22).
 - **Answers given by hand are compared with those of the program.** The program never changes them (d, 2026-12-23).
 - **Nobody guesses what only d can decide.** The question is written down, and the work on that module waits (d, 2026-09-26).
 
