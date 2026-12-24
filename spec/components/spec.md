@@ -574,4 +574,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page or [crutch.md](crutch.md) first, and then the code. Specific symbols to match usually belong in `crutch.md` or in a word list. But that is a guide and not a rule. There are exceptions, so look at each case by itself (d, 2026-12-24). The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. [This guide](../evaluating-a-spec.md#what-belongs-in-the-spec-and-what-in-the-crutch) helps to decide which of the two pages a sentence belongs on. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.

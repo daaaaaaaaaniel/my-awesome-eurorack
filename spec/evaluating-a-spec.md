@@ -8,7 +8,7 @@ This page helps to decide whether a specification in this folder is good enough 
 2. **Is it as simple as it can be?** If a spec is too complex, 'it needs to be communicated more concisely and using better rules'. A new arrangement doesn't help. Look for rules that follow from another rule, and for rules that need exceptions. Often a simpler question makes a rule unnecessary. Purpose and context are worth their length, repetition isn't.
 3. **Does every rule have a reason of its own?** The reason has to hold even if the old scripts had never existed. That something works this way today is an explanation, not a justification.
 4. **Does every text correspond to code?** 'A change to any text will correspond to a clear part of the code that needs to be changed.' If the same rule stands in two places, somebody can change one and forget the other. A word list or a table counts as a place too. If two builders would write different programs from the same text, the text is unclear.
-5. **Is the language unambiguous?** Each sentence says who does what, when and why. Each word has one meaning, and each thing has one name. The rules describe what counts and are mostly 'symbol-agnostic' (see [the guide below](#what-belongs-in-the-spec-and-what-in-the-crutch)).
+5. **Is the language unambiguous?** Each sentence says who does what, when and why. Each word has one meaning, and each thing has one name. The rules say what counts, and patterns for recognising it are kept apart from them (see [the guide below](#what-belongs-in-the-spec-and-what-in-the-crutch)).
 6. **Are the assumptions stated?** Look for 'a hidden, covert assumption that ought to be stated directly'. It is often something that the author finds obvious. Look at what the program needs before it can start: do these files exist, where are they, and who makes them?
 7. **Are the gaps recorded?** 'Its important to record gaps when they are uncovered and leave them recorded until they get resolved.' A gap can be recorded without a solution.
 8. **Is it right for its version?** A prototype needs the whole shape, and errors in its rules are acceptable. A missing or unclear shape isn't. A version that replaces something needs more.
@@ -16,10 +16,13 @@ This page helps to decide whether a specification in this folder is good enough 
 
 ## What belongs in the spec, and what in the crutch?
 
-A spec says what counts, and why. A page of patterns, such as [crutch.md](components/crutch.md), says how the program recognises it, wherever the spec can't say that reliably. This is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
+A spec says what counts, and why. A page of patterns, such as [crutch.md](components/crutch.md), says how the program recognises it. This guideline helps to decide where a sentence belongs. d has approved its exact wording (2026-12-24):
 
-- **A good first question:** does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch, and the spec describes the rule without them.
-- **A second look:** imagine that somebody finds a better pattern. If a sentence in the spec would then be wrong, a part of the pattern is probably still in the spec.
+> Would this sentence still be right if somebody found a better way to recognise the thing? If yes, it says what counts, and belongs in the spec. If no, it's one way of recognising it, and belongs in the crutch.
+
+It is a guide and not a rule. 'There are all sorts of possible exceptions' (d, 2026-12-24), so look at each case by itself.
+
+There is also a shortcut: does the sentence prescribe specific symbols, words or limits to match? Then it usually belongs in the crutch. This question is itself a crutch for the guideline. It is quick to use and right most of the time, but it looks only at a sign and is sometimes wrong. For example, `dnp` is a specific symbol, but it belongs in the spec: KiCad defines it, so there is no better way to recognise it.
 
 | What it is | Where it usually belongs | Example |
 |---|---|---|
