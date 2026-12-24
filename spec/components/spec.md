@@ -4,7 +4,7 @@
 
 # Overview
 
-The program goes through the makers' repos. It opens each file once, saves the components that the documents name, and makes four results for each module.
+The program works with local repos: our copies of the files from the makers' repos. For each local repo, the program first reads all the documents, and then works out the results for each module. There are four results: the parts table, the THT/SMD answer, the generated BOMs and the assembly grade.
 
 ## What is made from what
 
@@ -18,26 +18,34 @@ Each step reads only what earlier steps saved, never a later result.
 
 | What is saved | Made from | Not affected by |
 |---|---|---|
-| **Saved components:** one line for each component of each document | the documents, read with the word lists for columns | which module a document belongs to |
-| **Parts table:** the components of all modules, and what each one is | the saved components, the modules' places and the word lists for components | components that were only moved on the board |
+| **Saved components:** one line for each component of each document | the documents and the word lists | which module a document belongs to |
+| **Parts table:** the components of all modules, and what each one is | the saved components, the list of each module's folder or files, and the word lists | components that were only moved on the board |
 | **THT/SMD answer, generated BOMs, assembly grade** | the parts table, plus what the gerbers show and which files couldn't be opened | each other |
 
-When something changes, only what is made from it is made again. One repo never affects another.
+When something changes, only what is made from it is made again. One local repo never affects another.
 
 ## The four steps
 
 | Step | What happens | Script |
 |---|---|---|
-| 1. Find | list the files of a repo | `find.py` |
-| 2. Extract | open each file once and save the components of the documents | `extract.py` |
+| 1. Find | find the documents in a local repo | `find.py` |
+| 2. Extract | read each document once and save its components | `extract.py` |
 | 3. Build the parts table | join the components to their modules, and say what each one is | `parts_table.py` |
 | 4. Work out | make the other three results from the parts table | `results.py` |
+
+The steps work on three levels:
+
+- **Local repo:** the program goes local repo by local repo, several at a time. An error in one doesn't affect the others, and that one keeps its earlier results. After an interruption, the finished ones stay finished.
+- **Document:** each document is read once, even when several modules use it.
+- **Module:** the parts table and the other results are made module by module.
+
+The results that step 4 makes:
 
 - **THT/SMD answer:** `THT`, `SMD`, `both` or blank, for each module.
 - **Generated BOM:** a BOM made by us, when the maker published none that the program can use.
 - **Assembly grade:** could a factory solder the module's SMD components from the maker's documents?
 
-Files that this page names without a folder are in `data/components/`. Everything that the program saves is kept in the repo, so that every computer has it, also components saved from an older version of a document (d, 2026-12-23).
+Files that this page names without a folder are in `data/components/`. Everything that the program saves is kept in our repo, so that every computer has it, also components saved from an older version of a document (d, 2026-12-23).
 
 ## Three rules for everything
 
@@ -46,6 +54,8 @@ Files that this page names without a folder are in `data/components/`. Everythin
 3. **Do again only what changed.**
 
 ## The documents that the program uses
+
+Documents always come from makers. What the program makes is never called a document, but by its name, such as the parts table.
 
 | Document | Endings | What it is used for |
 |---|---|---|
@@ -64,9 +74,9 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 
 | Word | Meaning |
 |---|---|
-| module | one thing that somebody builds, with a row of its own in the main table (`eurorack-open-source.csv`) |
-| document | source material from the maker that names components or shows how they are soldered, such as a board, a schematic or a BOM |
-| file | any file, also one that isn't a document, such as a maker's photo or a table that the program makes |
+| local repo | our copies of the files from one maker's repo |
+| document | source material from the maker that names components or shows how they are soldered. Mostly one file. The sheets of one schematic are one document, and so are the gerbers of one board |
+| module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document lists or draws for a module, such as a resistor or a jack. Things that are only drawn like one, such as a hole, are sorted out in step 3 |
 | reference, value | the component's name in the document (`R11`), and what it is (`470R`) |
 | package | the shape of the component itself, such as `0805` or `DIP-8` |
@@ -76,40 +86,37 @@ Pictures and all other PDFs aren't used, even when they show a schematic or a BO
 | drawing | a board or a schematic, made with a program such as KiCad |
 | placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL, as in the grade `cpl-ready` |
 | paste layer, mask layer | the gerbers that show where solder paste goes, and where the protective lacquer is left open |
-| place | the folder or the files in a repo that belong to a module |
-| recorded commit | the state of a repo that we use |
+| place | the folder or the files in a local repo that belong to a module |
 | fingerprint | a short code made from the contents of one or more files. It changes when they change |
 | word list | a file in `lists/` that says what endings, headings or names mean |
 
 # Step 1: Find
 
-- **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others, and that repo keeps its earlier results. After an interruption, the finished repos stay finished.
-- **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules that don't come from a GitHub repo (d, 2026-12-23).
-- **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
-- **The program only uses files that are on the computer.** It names the missing ones, with their size. Getting files and backing them up isn't part of this program (d, 2026-12-23).
+- **In each local repo, the program finds the files that can be documents** of at least one module, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules whose documents don't come from a maker's repo (d, 2026-12-23).
+- **The ending shows whether a file can be a document.** `lists/file-types.tsv` says for each ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
 - **Files addressed to AI agents** are never opened, also not inside a `.zip` file (d, 2026-12-22).
+- **Getting files and backing them up** isn't part of this program (d, 2026-12-23). [phases.md](phases.md) says what it needs from the side that gets them.
 
-**The list of files is saved and used again.** It is in `files.tsv`, with one line for each file, also for files that are missing, can't be opened or turn out not to be documents. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, `data/skips.tsv`, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file. A `.zip` file is opened once to see which files are in it.
+**The files that can be documents are listed in `files.tsv`,** and this list is used again. It has one line for each of them, also for those that are missing or can't be opened. Files that turn out not to be documents stay in the list, so that they aren't opened again in every run. The list of a local repo is only made again when something it was made from changes: the files, the places of the modules, `data/skips.tsv`, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because every file has a fingerprint. A `.zip` file is opened once to see which files are in it.
 
-Two things to know:
+**When a file is gone** (d, 2026-12-23):
 
-- **The program doesn't look for changes on GitHub.** It sees a maker's change when a newer commit has been recorded for the repo.
-- **Missing files are looked for on the computer again in every run.**
+| Case | What the program does |
+|---|---|
+| The maker removed a file | Junk: nothing, and it isn't noted anywhere. A document: its components no longer count |
+| The maker still has the document, but we have no copy | It is noted as missing, because it could change a result |
 
-**When a maker deletes something** (d, 2026-12-23):
-
-- **A single document:** its components no longer count.
-- **A whole repo, or all documents of a module:** the module's results stay. The program goes on with the last recorded commit that had them.
+The side that gets the files names those without a copy. The program can't open a missing file, so it goes by the ending: a `.kicad_pcb` or a `.csv` can be a document, a `.jpg` can't. A missing document is treated like one that can't be opened, and it is looked for again in every run.
 
 # Step 2: Extract
 
 ## Saved components
 
-The saved components of a repo are in `saved/<owner>_<repo>.tsv`. Their lines don't say which module they belong to. A line has these fields:
+The saved components of a local repo are in `saved/<owner>_<repo>.tsv`. Their lines don't say which module they belong to. A line has these fields:
 
 | Field | Example | Note |
 |---|---|---|
-| `document` | `main.kicad_pcb` | the path of the document |
+| `document` | `main.kicad_pcb` | the path of the document. For a schematic with several sheets, the path of the sheet that names the others |
 | `reference` | `R11` | |
 | `value` | `470R` | |
 | `footprint` | `Resistor_SMD:R_0805` | |
@@ -152,7 +159,7 @@ The saved components of a repo are in `saved/<owner>_<repo>.tsv`. Their lines do
 
 **Every document that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this kind of document. In a table, it is the number of filled rows below the heading row, or of all filled rows when there is none: each of them was either read or counted as not read. When the two counts differ, something was missed, and the document is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' documents whenever step 2 changes.
 
-**When a document can't be opened,** or is missing on the computer, the saved components from earlier stay. When they come from an older version of the document, every result that rests on them says so.
+**When a document can't be opened,** the saved components from earlier stay. When they come from an older version of the document, every result that rests on them says so.
 
 For each file, `files.tsv` has the path, the fingerprint, which kind of document it is or that it isn't one, both counts, what wasn't recognised, and what went wrong. For a board, it also has the zero point that the board names for placement files.
 
@@ -271,7 +278,7 @@ A board and an iBOM come first because they show how each component is soldered.
 
 **A document that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
-**What is saved:** `answers.tsv` has the answer of each module, the documents it comes from, and the reason for a blank. From the beta on, the main table is built from it. The numbers that people see as evidence, such as the number of SMD components in each document, are counted from the parts table.
+**What is saved:** `answers.tsv` has the answer of each module, the documents it comes from, and the reason for a blank. From the beta on, the main table (`eurorack-open-source.csv`) is built from it. The numbers that people see as evidence, such as the number of SMD components in each document, are counted from the parts table.
 
 ### Examples: `answer(components)`
 
@@ -319,8 +326,8 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 - `python3 data/components/update.py` does all four steps from start to end. From the beta on, building the main table starts it.
 - Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
-- A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. When a module gets another place, only files that were never opened before are opened.
-- For example, when a maker changes a BOM, only this BOM is opened again and only its lines in the parts table change. An answer that came from the board stays.
+- A document is only read again when it changes itself, or a script or word list that step 2 uses for it. When a module gets another place, only files that were never opened before are opened.
+- For example, when a maker changes a BOM, only this BOM is read again and only its lines in the parts table change. An answer that came from the board stays.
 - From the beta on, new answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
 - The same documents with the same scripts and word lists give the same results on every computer. Better scripts give better results, and that is intended (d, 2026-12-23).
 - A mistake is corrected in a rule or a word list.

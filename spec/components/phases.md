@@ -89,6 +89,15 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
+## What this program needs from the side that gets the files
+
+Getting files and backing them up isn't part of this program (d, 2026-12-23). It needs:
+
+- copies of all files that can be documents. `lists/file-types.tsv` says which endings these have
+- a fingerprint for each of these files, also for those without a copy. Otherwise nobody sees that the saved components come from an older version
+- the names of the files without a copy
+- the files of a deleted repo or module stay in the local repo, so that the module's results stay (d, 2026-12-23). A single file that the maker removes doesn't stay
+
 ## Not decided yet
 
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
