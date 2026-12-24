@@ -23,7 +23,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
-- One module (p1155) gets too many THT parts. The cause is only partly known.
+- One module (p1155) gets too many THT components. The cause is only partly known.
 
 *Which documents count*
 
@@ -47,17 +47,15 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
-- When a BOM line has a quantity of 4 but names 3 references, 3 components are saved, and nothing warns us.
 - The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
-- A useful column that the program doesn't recognise is only noticed when somebody reads the notes about it.
+- A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
 *What nobody notices*
 
-- A wrongly read value isn't noticed by the program.
-- Both counts of a document can miss the same kind of entry. Then nothing warns us.
+- If the program misses a component or misreads a value in a document, it doesn't notice. The beta adds a check for that.
 
 *Text written by others*
 
@@ -68,8 +66,14 @@ Some are errors in the rules, others are gaps. They are written down here withou
 ## Beta: as good as today or better, with less work for the computer
 
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
-- **What it doesn't replace:** the scripts that get files and back them up.
+- **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
+- **What it adds to the alpha:**
+  - **A more thorough THT/SMD answer.** The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' The answer could come from all documents of a module together, which is an idea of d's. Doing this in the beta is a proposal, and the rule for it isn't written yet.
+  - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
+  - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
+  - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program and takes the THT/SMD answers from it. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
+  - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
@@ -88,18 +92,18 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
-## What this program needs from the scripts that get the files
+## What the component program needs from our other scripts
 
-Getting files and backing them up isn't part of this program (d, 2026-12-23). It needs:
+The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that, and the component program relies on four things:
 
-- copies of all files that can be documents. `lists/file-types.tsv` says which endings these have
-- a fingerprint for each of these files, also for those without a copy. Otherwise nobody sees that the saved components come from an older version
-- the names of the files without a copy
-- the files of a deleted repo or module stay in the local repo, so that the module's results stay (d, 2026-12-23). A single file that the maker removes doesn't stay
+- **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
+- **A repo index for each maker's repo.** It names all files in the maker's repo, also those that we have no copy of. The program compares it with the local repo and so notices that a document is missing.
+- **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
+- **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
 
 ## Not decided yet
 
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
-- Whether the THT/SMD answer should come from all documents of a module together (an idea of d's), and whether logos should be counted.
+- Whether logos should be counted.
