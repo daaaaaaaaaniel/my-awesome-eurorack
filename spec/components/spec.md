@@ -101,9 +101,9 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`:
 A module is everything that has to be soldered to build it once. So:
 
 - **All documents of one kind are put together,** because a module can be built from several boards.
-- **The same reference with the same value is one component,** also when two documents have it. So a copy of a board adds nothing, and neither does a drawing of the whole module beside drawings of its halves. Two boards can each have their own R1 with 10k; then one is missing from the count, but not from the parts table or the generated BOMs.
 - **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their names differ only in the version, such as `Mixer v1` and `Mixer v2`.
-- **When one document shows this component as SMD and another as THT,** its mounting is unknown.
+- **A component that is in two documents is counted once.** It is the same component when its reference and its value are the same. So a copy of a board adds nothing, and neither does a drawing of the whole module beside drawings of its halves. Two boards can each have their own R1 with 10k; then one is missing from the count, but not from the parts table or the generated BOMs.
+- **When one of the two documents shows this component as SMD and the other as THT,** its mounting is unknown.
 
 For example, a module has the boards `main.kicad_pcb` and `control.kicad_pcb`: the components of both are used. When the maker adds `main v2.kicad_pcb`, that one replaces `main.kicad_pcb`.
 
