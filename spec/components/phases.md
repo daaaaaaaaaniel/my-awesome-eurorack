@@ -1,6 +1,6 @@
 # Component program: the three versions
 
-**Now:** the specification is written, and there is no program code yet. An independent agent that saw only the pages in `spec/` has checked them once (2026-12-24), and its four findings are settled. In a second round, it tries the rules on real files. d says when the alpha begins.
+**Now:** the specification is written, and there is no program code yet. An independent agent that saw only the pages in `spec/` has checked them in two rounds (2026-12-24). In the second round, it tried the rules on the real files of eleven modules. Its verdict was: 'Yes: I could now build the alpha from these pages.' All of its findings are settled. d says when the alpha begins.
 
 ## Alpha: the whole shape, but rough
 
@@ -142,5 +142,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
-- How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out.
+- How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out. A proposal, not decided: the alpha first runs on the eleven modules that the independent agent worked out by hand, and somebody looks at every difference. [review-results-dad673804.tsv](review-results-dad673804.tsv) has these results. They are a comparison, not the truth. They were worked out for the version dad673804 of the pages, and the last column says which of them the later corrections change.
 - Whether logos should be counted.
