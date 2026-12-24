@@ -229,12 +229,13 @@ BOMs and placement files are tables, and every maker arranges them differently. 
 | Information | Typical form of a cell |
 |---|---|
 | reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
-| value | a number with a prefix, or with the unit Ω (also written as R), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF` |
+| value | a number with a prefix, or with the unit Ω (also written as R), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` names the known packages |
-| quantity | a whole number that matches the number of references in the same row |
+| quantity | a whole number that matches the number of references in the same row. An `x` can stand beside it, as in `x16` or `2x` |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
 - **Which cells count:** only the filled ones, without the headings.
+- **Which rows count for values:** only those with references such as `R1`, `C1` or `L1`, so with no other letters. Only resistors, capacitors and inductors have such values. In the other rows, the same column often contains names such as `TL072`. So the program looks for the references first. If a table has no such rows, all rows count. Once the program knows that a column contains the values, it saves all cells of the column.
 - **What 'most cells' and 'hardly any' mean, and how long the number in a reference can be:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
 - **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
@@ -245,7 +246,7 @@ To find the headings, the program looks for the row that contains the most known
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
 
-If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. The program ignores the others. This doesn't hold for a PDF, which always counts as one table.
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components. A PDF always counts as one table.
 
 Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
 
@@ -294,6 +295,7 @@ The document list from step 1 says which documents belong to the module. Often t
 3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch.md#backups) recognises them. If a backup has no original, the program uses it like any other document.
 4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
+6. **The same board in two files:** some makers publish a board a second time with small changes, or publish the whole board and also its two halves. Components that are drawn in two files should count only once (d, 2026-12-23). Otherwise, somebody could order them twice. So if the components of a board are already on a larger board of the module, the program leaves out the smaller one. [This pattern](crutch.md#the-same-board-in-two-files) recognises it.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
 
@@ -317,7 +319,7 @@ The program uses all documents that are left:
 | `main: empty, backup/main: A` | backup/main | |
 | `main: A, copy/main: A` | copy/main | either of them would do |
 
-The letter behind each path stands for the contents. Two documents with the same letter are identical. The patterns for versions, backups and stencils are in [crutch.md](crutch.md).
+The letter behind each path stands for the contents. Two documents with the same letter are identical. The patterns for versions, backups and stencils are in [crutch.md](crutch.md), and also the examples for the same board in two files.
 
 ## When do two documents name the same component?
 
@@ -410,7 +412,7 @@ Spreadsheets often remove a zero at the beginning of a number, so `0805` turns i
 
 ## How many components does a row of a BOM stand for?
 
-The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. If it has none, the program uses the quantity. If the references and the quantity don't match, the program uses the references. Step 2 has already written the difference into `notes`.
+The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. If it has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
 
 ### Examples: `references(cell)`
 
@@ -427,7 +429,7 @@ The rules for the THT/SMD answer depend on the number of components, but a row o
 
 - the module, the document and the kind of document
 - whether the program uses this document for the module. The parts table also contains the components of documents that aren't used, such as older versions
-- every reference by itself, also one that occurs twice, and the number of components. The assembly grade needs to see if two components have the same reference
+- every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. The assembly grade needs to see if two components have the same reference
 - the fields from step 2, except the position and the rotation
 - the kind of component, and whether it is SMD, THT or unknown
 
@@ -471,6 +473,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 | Whether a component is SMD or THT | It is SMD, or it is THT. If a chip or a transistor is THT, it is then of the kind `other`, because the document names no typical THT package (see step 3). If its reference begins with `U` or `IC`, it can also be a THT `chip` |
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, it is of the kind `other` |
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
+| How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says |
 | Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them |
 | Which components belong to this module, if it shares a document with other modules | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
 
@@ -499,6 +502,7 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 | `42 other SMD, 2 other THT, 3 other` | SMD | even if the three are THT, there are only five |
 | `42 other SMD, 1 chip` | | the chip could be THT |
 | `42 other SMD, 1 transistor` | SMD | |
+| `42 other SMD, 5 or 6 other THT` | | a row has five references, but the quantity 6 |
 
 ## Generated BOM
 

@@ -13,6 +13,7 @@ quantity	quantity
 quantities	quantity
 qty	quantity
 amount	quantity
+amt	quantity
 count	quantity
 pcs	quantity
 pieces	quantity
@@ -166,6 +167,9 @@ sku	other order number
 supplier part	other order number
 supplier part number	other order number
 farnell	other order number
+farnell code	other order number
+oc farnell	other order number
+oc newark	other order number
 newark	other order number
 reichelt	other order number
 conrad	other order number

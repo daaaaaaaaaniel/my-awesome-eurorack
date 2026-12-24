@@ -64,7 +64,7 @@ Capitals never matter in these patterns.
 
 # Step 3: Build the parts table
 
-The first three patterns help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
+The first four patterns help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
 
 ## Solder stencils and front panels
 
@@ -116,8 +116,8 @@ The program never leaves out the board file of a front panel because of its name
 
 **Pattern:**
 
-- **What a version number is:** a number directly behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
-- **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers and the punctuation marks next to them.
+- **What a version number is:** a number behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. Spaces and punctuation marks can stand in between, as in `Rev 2` or `rev_2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
+- **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers with their `v` or `rev`, and the spaces and punctuation marks next to them.
 - **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
 
 **What it gets wrong:**
@@ -135,8 +135,38 @@ The program never leaves out the board file of a front panel because of its name
 | `main, main_v2` | main_v2 | |
 | `main_v1.9, main_v1.10` | main_v1.10 | |
 | `main_rev3a, main_rev3b` | main_rev3b | |
+| `Rev 2 BOM, Rev 2.02 BOM, Rev 2.023 BOM` | Rev 2.023 BOM | |
 | `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
 | `mav1, mav2` | mav1, mav2 | no version numbers |
+
+## The same board in two files
+
+**Gap:** the program leaves out a board if its components are already on a larger board of the module. But the two files are rarely exactly the same, for example because the maker has changed a few values in one of them.
+
+**Pattern:** the program begins with the board that has the most components, and keeps it. Then it goes on to the next smaller board, and compares it with each larger one that it has kept. It leaves the smaller board out if both of these are true for one of them:
+
+- At least nine in ten of its components are on the larger board, with the same reference and the same footprint.
+- At least half of its components also have the same value there.
+
+If two boards have equally many components, the one whose path comes first in the alphabet counts as the larger one. Things of the kind `not a component` don't count.
+
+The limits come from a comparison of 198 modules with several boards. Boards that were drawn twice shared more than nine in ten components, and different boards fewer.
+
+**What it gets wrong:**
+
+- If the two files name the references, values or footprints differently, both boards count. That is usually the case if they come from two programs, such as KiCad and Eagle.
+- The larger board stays, also if it is an experiment or an old version, and the smaller one is the real board. If the smaller one is new, nothing reports it.
+- A board with very few components can have the same ones as a larger board by chance. Then it is left out, although the builder needs it.
+
+### Examples: `boards_used(boards)`
+
+| boards | result | Remark |
+|---|---|---|
+| `whole: R1-R20, left: R1-R10, right: R11-R20` | whole | |
+| `main: R1-R20, main-new: R1-R19 C1` | main | equally many components |
+| `main: R1-R20, control: R1-R10 C1-C5` | control, main | two different boards |
+
+A reference that is on two of the boards has the same footprint and the same value on both.
 
 ## Boards and their placement files
 
