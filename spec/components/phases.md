@@ -108,18 +108,14 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 ## What the component program needs from our other scripts
 
-The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that, and the component program relies on four things:
+The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. A program of its own is meant to take over the downloading, the crawler. It isn't designed yet, and [its page](../crawler/spec.md) collects what we already know. The component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
 - **A repo index for each maker's repo.** This is our saved list of the files in the maker's repo, also of those that we have no copy of. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
-- **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
+- **Deleted modules stay.** If a maker deletes a module, we keep its files, so that the module keeps its results. [The notes on the crawler](../crawler/spec.md#what-d-has-decided) have the exact rule.
 
-**How a maker's new file gets onto this computer.** The component program sees a new board only after three things have happened outside it:
-
-1. **A script asks GitHub whether the maker's repo has changed.** No script does this yet for the repos of our modules. It is the part of [issue 1](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/1) that hasn't been started. Until it exists, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later.
-2. **The new files that can be documents are downloaded.** The component program never asks for a file, so the script that finds the change has to do it. Every download needs d's yes, with the number of files and the size.
-3. **The newer list replaces our saved list of that repo.** This should happen together with the download. If the newer list came first, a new board would count as missing, and the module's answer would be blank until the download, although it was fine before.
+Nothing looks for changes in the repos of our modules yet. Until something does, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later. The notes on the crawler also say [what has to happen](../crawler/spec.md#what-has-to-happen-when-a-maker-changes-something) before the component program can see a new file.
 
 ## Not decided yet
 
