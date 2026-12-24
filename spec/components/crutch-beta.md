@@ -4,8 +4,8 @@
 
 [spec-beta.md](spec-beta.md) says what counts, and why. Its rules are mostly 'symbol-agnostic' (d, 2026-12-24). Where the program needs specific symbols, words or limits to recognise something, this page usually gives it a simple pattern. For example, `spec-beta.md` says that only the newest version counts, and this page says how the program recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
-- **How long this page is needed:** as long as the program needs its patterns. It should become less necessary, but that is an aim and not a condition for [finishing the beta](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer). 'Ideally, the crutch will become less necessary as we make improvements towards finishing the beta spec. A better spec means less reliance on the crutch' (d, 2026-12-24).
-- **When a pattern is wrong,** the easiest fix comes first, also if that is another pattern. If we already know a better one, we try it out, for example a rule in the spec that makes the pattern unnecessary (d, 2026-12-24).
+- **How long this page is needed:** until the [full version](phases.md#full-version-what-doesnt-exist-today) is complete. That version uses no crutch any more (d, 2026-12-24). During the beta, this page should already become less necessary, but that is an aim and not a condition for [finishing the beta](../from-alpha-to-beta.md#when-is-the-beta-finished). 'Ideally, the crutch will become less necessary as we make improvements towards finishing the beta spec. A better spec means less reliance on the crutch' (d, 2026-12-24).
+- **When a pattern is wrong,** the easiest fix comes first, also if that is another pattern. [From alpha to beta](../from-alpha-to-beta.md#the-workflow-for-one-fault) describes the workflow.
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
 
 Capitals never matter in these patterns.
@@ -228,7 +228,7 @@ The program never leaves out the board file of a front panel because of its name
 **What it gets wrong:**
 
 - A front panel with another name isn't recognised. That only matters if the panel has holes of the size for components. If the module has no other document that the program can use, its answer is then wrongly `THT`.
-- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter`. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
+- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter` or `Panel-Board` (seen in p207). If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
 - A schematic with `stencil` in its name still counts, although the board with the same name is left out. The module then gets a second, similar BOM (seen in p03).
 
 ### Examples: `left_out(document)`
@@ -385,6 +385,19 @@ A reference that is on two of the boards has the same footprint and the same val
 - When a board has changed a lot since its placement file was made, the file belongs to none.
 
 # Step 4: Work out the results
+
+## Gerbers for every board
+
+**Gap:** gerbers only show that everything is THT if they [cover all boards of the module](spec-beta.md#when-do-gerbers-show-that-everything-is-tht). But nothing says how many boards a module has.
+
+**Pattern:** the program compares two numbers. The first is the number of the module's gerbers that show holes for components. The second is the number of documents of the kind that the program uses for the answer. If the first number is at least as high as the second, the gerbers cover all boards. For example, if the program uses two BOMs, there have to be two such gerbers.
+
+**What it gets wrong:**
+
+- One BOM can describe two boards. If only one of them has gerbers, the answer can be wrongly `THT`.
+- If a maker publishes the same gerbers twice, for example in a folder and in an archive (seen in p460), they count as two boards.
+- If a module has more BOMs than boards, for example another one for the whole module, the answer stays blank, although the gerbers cover all boards (seen in p15 and p19).
+- The gerbers can belong to another version of the board. In p31, the folder of an SMD board contains the gerbers of a THT version. The answer is right there, because the board file decides. With only a BOM, it could be wrongly `THT`.
 
 ## Placeholders for references
 

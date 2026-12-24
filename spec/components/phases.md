@@ -115,17 +115,13 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
 - **What it contains:** everything on `spec-beta.md` and `crutch-beta.md`. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
-- **How we work on it.** 'First, I want the easiest fix. Later, I want the best fix.' 'Progress should drive towards the fast fixes first and the challenging ones later' (d, 2026-12-24). The workflow is d's, with a few additions:
-  1. Pick an issue that can be fixed, the ones with a fast fix first. Modules with the same fault for the same reason belong to one issue.
-  2. Find the easiest fix. If we already know a better one, try that out instead (d, 2026-12-24). Decide where the fix belongs: in the spec, in the crutch, in a word list, only in the code, or in several of these.
-  3. Write the fix there.
-  4. Run the program again on the modules that the fix can affect, because it can repair one module and break another. If the fix doesn't work, go back to step 2.
-  5. Take the issue off the list of known faults.
-  6. Move on to the next issue.
-
-  If a better fix appears later, use it. If an issue needs a decision from d, write down the question and go on with the next issue.
+- **How we work on it:** as described in [From alpha to beta](../from-alpha-to-beta.md), which holds for all programs. When a test needs a sample of modules, `data/test-rows.tsv` has 100 modules with files of every kind.
 - **What it adds to the alpha:**
-  - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
+  - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
+    - **First, the gerbers:** if another document leaves the answer open, they can settle it. The rule is in [spec-beta.md](spec-beta.md#when-do-gerbers-show-that-everything-is-tht).
+    - **Later, the single holes:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks up the same component in the module's other documents. The rule for [when two documents name the same component](spec-beta.md#when-do-two-documents-name-the-same-component) exists already.
+    - **What has to be settled for the single holes:** how the program recognises that both documents belong to the same version of the board, and what holds if two documents contradict each other. Until then, the order of the documents decides, so a board counts more than a BOM.
+    - **What has already been tried** for this answer, and what didn't work, is in [trials.md](trials.md).
   - **Components that the builder can solder either way.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. In the ILSE (p243), this holds for 42 resistors and 11 capacitors.
     - **What the answer is for** (d, 2026-12-24): '"THT" [...] is a sign that the build can be completed using only THT soldering (but perhaps there are exceptions).' So the answer only names soldering that the builder can't avoid.
     - **If the builder can skip all SMD soldering,** the answer is `THT`. So the ILSE is `THT` (d, 2026-12-19, confirmed 2026-12-24).
@@ -144,8 +140,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
-  - it is at least as good as the old scripts: 'the beta should be at parity or superior to the old codebase' (d, 2026-12-24). It should also rely less on the crutch, but that is an aim and not a condition. The beta also counts as finished if it still relies on the crutch nearly as much as the alpha (d, 2026-12-24)
-  - every difference from today's results is explained, and d has seen the differences and says yes
+  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished)
   - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
   - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
   - the replaced scripts are gone, and `CLAUDE.md` describes the new program
@@ -158,7 +153,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
   - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
-- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
+- **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
+- **When the work on it begins:** when the beta is finished, also if the beta still uses the crutch. The beta stays in use while the full version is being developed (d, 2026-12-24).
+- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and what else has to be done before it is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
