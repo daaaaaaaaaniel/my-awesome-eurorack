@@ -61,7 +61,8 @@ There are four different reasons why the program can lack information for a resu
 | incomplete | The program can read the document, but the document doesn't say enough for this result | a BOM without packages | Usually only the maker | It gives a result only if the result is the same in every possible case |
 | not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |
 
-- **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for an old version, a backup or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one. If an earlier run has saved the components of the missing file, the program doesn't have to wait either (see step 2).
+- **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for an old version, a backup or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one.
+- **A document that an earlier run has read counts as readable for all results,** also if its file is missing now, or if the maker has changed the file and the program can't read it any more. [Step 2](#what-if-a-document-that-was-read-before-is-now-missing-or-unreadable) has the exact rule.
 - **For some missing files, nobody knows whether they are documents,** for example a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
 - **Whether a document is incomplete depends on the result.** A BOM without packages is incomplete for the THT/SMD answer, but it can be enough to order the components. So the program never calls a document incomplete in general. It names the result that it couldn't work out and the information that it would need.
 - **'Not available' doesn't mean 'never made'.** It is possible that the maker has a board but hasn't published it, or has published it somewhere else. The program can't tell the difference and doesn't claim to know.
@@ -215,7 +216,7 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 BOMs and placement files are tables, and every maker arranges them differently. So the program first has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
-2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in two cases: if two columns have the same form, and if a column contains information without a typical form. Descriptions, manufacturers, part numbers and order numbers have no typical form.
+2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Descriptions, manufacturers, part numbers and order numbers have no typical form.
 
 | Information | Typical form of a cell |
 |---|---|
@@ -225,9 +226,14 @@ BOMs and placement files are tables, and every maker arranges them differently. 
 | quantity | a whole number that matches the number of references in the same row |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
-If the cells say one thing and the heading says another, the program doesn't use the column and writes its heading into the extraction report.
+- **Which cells count:** only the filled ones, without the headings. 'Most cells' means more than half of them.
+- **How often a reference can occur twice:** 'hardly any' means at most one in ten references of the column.
+- **If the cells say one thing and the heading says another,** the program doesn't use the column.
+- **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
 
-To find the headings, the program looks for the row that contains the most words from `field-names.tsv`. If no row contains any, the table has no headings, and the program treats every row as a row with components.
+The extraction report names every column that wasn't used for one of these reasons. The two limits are rough, and the alpha will show whether they are right.
+
+To find the headings, the program looks for the row that contains the most words from `field-names.tsv`. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components. If a spreadsheet has several sheets, the program reads each sheet as a separate table.
 
@@ -237,7 +243,12 @@ Gerbers don't name components. They only show the shapes on the board. But they 
 
 ## What if a document that was read before is now missing or unreadable?
 
-The program keeps the components that an earlier run saved from this document. If they come from an older version of the document, every result that uses them says so.
+What an earlier run has saved from a document stays in use if the file is missing now, or if the maker has changed the file and the program can't read the changed one. Otherwise, results that were fine before would disappear. **Steps 3 and 4 then treat the document as readable,** so none of their rules for missing or unreadable documents apply to it. This holds for all results, and also for what the gerbers showed.
+
+- **If the maker has changed the file since then, or we have changed how the program reads it,** the saved information is out of date. Every result that uses it says so.
+- **If the file is here and still the same, but the program can't read it any more,** the document counts as unreadable. Then the cause is a change that we have made to the program, and the old result would hide that.
+
+The document list still says that the file is missing or unreadable, so that we can download it or improve the program.
 
 # Step 3: Build the parts table
 
@@ -249,14 +260,33 @@ This section covers how the program chooses the documents of a module, how it co
 
 ## Which documents does the program use for a module?
 
-The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program chooses:
+The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
-- **Several boards:** the program uses all of them, because a module can consist of several boards. The same holds for several schematics or BOMs.
-- **Identical copies:** if two documents have exactly the same contents, the program uses only one of them.
-- **Versions:** if two paths differ only in a version number, such as `v1/main` and `v2/main`, the program uses only the newest version (d, 2026-09-26), because that is the one that somebody would build today. It recognises a version number by a `v` or `rev` in front of it. A path without a version number is the oldest version, because makers usually start to number with the second one.
-- **Backups:** the program uses a maker's backup only if the module has no other board or schematic (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
+1. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
+2. **Backups:** it leaves out a maker's backup if the module has a board or a schematic that isn't a backup (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
+3. **Old versions:** if several paths differ only in a version number, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. It recognises a version number by a `v` or `rev` in front of it. A path without a version number is the oldest version, because makers usually start to number with the second one. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
+4. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
+
+The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
+
+The program uses all documents that are left:
+
+- **Several boards:** a module can consist of several boards, so the program uses all of them. The same holds for several schematics or BOMs.
 - **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account.
-- **Documents without components:** if a document names nothing but things of the kind `not a component`, the program doesn't use it. Examples are the board of a front panel, and a board that the maker has created but not drawn yet.
+
+### Examples: `documents_used(documents)`
+
+| documents | result | Remark |
+|---|---|---|
+| `main: A, control: B` | control, main | two boards |
+| `v1/main: A, v2/main: B, release/main: A` | v2/main | the copy in `release` is as old as `v1` |
+| `v1/main: A, v2/main: B, v3/main: A` | v3/main | the maker went back to the first version |
+| `v1/main: A, v2/main: empty` | v1/main | `v2` isn't drawn yet |
+| `main: A, backup/main: B` | main | |
+| `main: empty, backup/main: A` | backup/main | |
+| `main: A, copy/main: A` | copy/main | either of them would do |
+
+The letter behind each path stands for the contents. Two documents with the same letter are identical.
 
 ## When do two documents name the same component?
 
@@ -266,7 +296,7 @@ This doesn't hold for two documents of the same kind. If two boards both name `R
 
 ## Which board does a placement file belong to?
 
-A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the placement file of a board that we don't have would end up with another board.
+A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the placement file of a board that we don't have would end up with another board. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
@@ -274,7 +304,7 @@ The program doesn't work out which schematic belongs to which board, because no 
 
 ## What is in `module-documents.tsv`?
 
-It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). For a placement file, it also says which board it belongs to. For gerbers, it says what they show. Step 4 reads all of this from here.
+It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). If the information comes from an earlier run, the line says so, and whether it is out of date (see step 2). For a placement file, the line also says which board it belongs to, or why it belongs to none. For gerbers, it says what they show. Step 4 reads all of this from here.
 
 ## What is each component?
 
@@ -464,7 +494,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | What the program finds | Grade |
 |---|---|
 | The board has no SMD components | `no-smd` |
-| Nobody can tell where each component sits: there is no placement file, and one can't be made from the board either. That is the case if a component has no reference, if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
+| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference, if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
@@ -488,7 +518,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | We have given a module another folder in `places.tsv` | It reads the documents in that folder that it hasn't read before. Then it updates this module |
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
-The same documents, word lists and scripts always give the same results, on every computer. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
+The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
 
 # How to change this page
 

@@ -1,6 +1,6 @@
 # Component program: the three versions
 
-**Now:** the specification is written, and there is no program code yet. d says when the alpha begins.
+**Now:** the specification is written, and there is no program code yet. An independent agent that saw only the pages in `spec/` has checked them once (2026-12-24), and its four findings are settled. In a second round, it tries the rules on real files. d says when the alpha begins.
 
 ## Alpha: the whole shape, but rough
 
@@ -36,7 +36,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
-- When a module has two similar boards, a placement file can be given to the wrong one.
+- When a module has two similar boards, a placement file can be given to the wrong one. If it fits both equally well, it is given to neither, and the grade can be too low.
+- When two folders number the same two boards in opposite order, both boards count as old, and the module has no board.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
 - The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
@@ -143,6 +144,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
-- Whether a fresh agent reads only these pages before the alpha begins, and lists every point where it would have to guess. This is a proposal.
 - How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out.
 - Whether logos should be counted.
