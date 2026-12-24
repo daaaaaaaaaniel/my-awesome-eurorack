@@ -97,7 +97,7 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that, and the component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
-- **A repo index for each maker's repo.** It names all files in the maker's repo, also those that we have no copy of. The program compares it with the local repo and so notices that a document is missing.
+- **A repo index for each maker's repo.** It names the files in the maker's repo that can be documents, also those that we have no copy of. Other files, such as photos, don't matter (d, 2026-12-23). The program compares it with the local repo and so notices that a document is missing.
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
 
