@@ -5,30 +5,39 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec.md](spec.md), so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). Where `spec.md` has no good rule yet, the alpha follows [crutch.md](crutch.md) (d, 2026-12-24).
+- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23).
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** they are kept in our own repo (d, 2026-12-23), so they can become public. An agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
-- **Acceptable faults:** what [crutch.md](crutch.md) names under 'What it gets wrong', the known shortcomings below, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
+- **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
-- **Finished when:** the program runs from start to end and shows whether the shape works, which crutches do the most harm, and which rules are wrong.
+- **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
 
 **Known shortcomings**
 
-These don't come from a crutch. They are written down here without a solution. What the crutches get wrong stands in [crutch.md](crutch.md).
+Some are errors in the rules, others are gaps. They are written down here without a solution.
 
 *What a component is*
 
+- Displays and test sockets in the shape of a DIP chip are taken for chips.
+- Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
+- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
 - One module (p1155) gets too many THT components. The cause is only partly known.
 
 *Which documents count*
 
+- A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
+- Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
 - Assembly templates and solder stencils count as boards.
+- When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
+- When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
+- When a module has two similar boards, a placement file can be given to the wrong one. If it fits both equally well, it is given to neither, and the grade can be too low.
+- When two folders number the same two boards in opposite order, both boards count as old, and the module has no board.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
 - The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
@@ -45,6 +54,7 @@ These don't come from a crutch. They are written down here without a solution. W
 
 - A new module without a board or a schematic, for example one with only a BOM or gerbers.
 - A new module in a folder that `data/skips.tsv` names, or in a repo that has none of our modules.
+- A new module whose board looks like a backup or an old version of a board that we have.
 - A new module whose board replaces an old one under the same file name.
 - A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
@@ -54,16 +64,22 @@ These don't come from a crutch. They are written down here without a solution. W
 
 *Modules that share a board*
 
+- Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
+- A passive module that shares a board with an SMD circuit is called SMD.
 - When modules share a board, the generated BOM of each one contains the components of all of them.
 
 *BOMs*
 
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
+- A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
+- A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
+- The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
+- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
 *What nobody notices*
@@ -80,9 +96,9 @@ These don't come from a crutch. They are written down here without a solution. W
 
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
-- **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed, and to replace the crutches. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
+- **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **What it adds to the alpha:**
-  - **A more thorough THT/SMD answer** (d, 2026-12-24). The rule for it isn't written yet. [The crutch that it replaces](crutch.md#documents-for-the-thtsmd-answer) names two ideas.
+  - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
@@ -93,7 +109,6 @@ These don't come from a crutch. They are written down here without a solution. W
   - every difference from today's results is explained, and d has seen the differences and says yes
   - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
   - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
-  - `crutch.md` is empty: each crutch has been replaced, or has moved to `spec.md` with a reason of its own. This point is a proposal
   - the replaced scripts are gone, and `CLAUDE.md` describes the new program
 
 ## Full version: what doesn't exist today
