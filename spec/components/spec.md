@@ -40,7 +40,7 @@ If something changes, the program makes only those things again that are made fr
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, `places.tsv` | parts table (`parts-table.tsv`), `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, document list, extraction report | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`), assembly grades (`grades.tsv`) |
 
-Everything in the last column is made by this program, in the folder `data/components/`. The local repos and the repo index come from our other scripts. We maintain `places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders that don't belong to any module.
+Everything in the last column is made by this program, in the folder `data/components/`. The local repos and the repo index come from our other scripts. We maintain `places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders and files that don't belong to any module.
 
 The program works on several local repos at the same time. If it fails on one of them, it reports the error and continues with the others. For the local repo that failed, the results of the last successful run stay in use. If a run is interrupted, the next run continues with the local repos that weren't finished.
 
@@ -88,18 +88,15 @@ There are four different reasons why the program can lack information for a resu
 
 # Step 1: Find the documents
 
-A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo and picks out the documents that belong to at least one of our modules. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents are missing or unreadable, because such a document could have changed a result.
+A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo that has at least one of our modules. It picks out the documents and checks whether a module needs them. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents are missing or unreadable, because such a document could have changed a result.
 
 Our other scripts download the files and keep the local repos up to date. That isn't part of this program. [phases.md](phases.md) lists what the program needs from them.
 
-This section covers which files the program looks at, how it recognises a document, and how it notices that a document is missing or unreadable.
+This section covers which files the program looks at, how it recognises a document, which module a document belongs to, and how it notices that a document is missing or unreadable.
 
 ## Which files does the program look at?
 
-A file has to meet two conditions:
-
-- **It belongs to at least one module.** The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. Step 1 uses it to leave out documents that no module needs. `places.tsv` has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. A folder includes everything inside it, except the folders and files that `places.tsv` gives to other modules, and the folders in `data/skips.tsv`. Single files are named when several modules share a folder, or when a module uses a file from outside its folder.
-- **Its ending is one that documents have.** For each ending, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them. If the program meets an ending that isn't in the word list, it reports the ending.
+The program looks at every file whose ending is one that documents have. For each ending, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them. If the program meets an ending that isn't in the word list, it reports the ending.
 
 The program also looks at the files inside `.zip` files. It never opens files that are addressed to AI agents, not even inside a `.zip` file (d, 2026-12-22). The alpha leaves out modules whose documents don't come from a maker's repo.
 
@@ -129,6 +126,25 @@ Some endings are used for only one kind of document. For example, a `.kicad_pcb`
 
 The program looks into a file only if the file is new or has changed. The same holds for `.zip` files.
 
+## Which module does a document belong to?
+
+The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
+
+| Where the document is | What the program does |
+|---|---|
+| It is one of the files of a module, or it is in the folder of a module. A folder includes everything inside it, except what `places.tsv` gives to other modules and what `data/skips.tsv` names | Step 2 reads the document |
+| `data/skips.tsv` names the document or its folder | It leaves the document out, because we have decided that no module needs it |
+| Anywhere else | It lists the document as belonging to no module. Step 2 doesn't read it |
+
+## What if nobody has decided yet where a document belongs?
+
+A maker can add a new module to a repo that we already have. Our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report on two things:
+
+- **Boards and schematics that belong to no module.** The program doesn't use them. The report has one line for each folder that contains some. It leaves out other documents, because a single `.csv` file rarely means a new module.
+- **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and backups.
+
+The report also covers boards and schematics that are missing or unreadable. It doesn't hold up any result. An entry disappears as soon as somebody has decided where the document belongs. The decision goes into `places.tsv` if the document belongs to a module, and into `data/skips.tsv` if it doesn't.
+
 ## How does the program notice that a document is missing or unreadable?
 
 In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the program lists it as missing. A `.jpg` file can't be a document, so it isn't in the repo index, and it doesn't matter if it is missing. If the word list `file-types.tsv` doesn't contain the ending yet, the program reports the ending, so that we can add it.
@@ -139,11 +155,11 @@ If a document is no longer in the repo index, because the maker has removed it, 
 
 ## What is in the document list?
 
-The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, and whether the document is readable, missing or unreadable. If a document consists of several files, the line names all of them.
+The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, whether the document belongs to a module, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them.
 
 # Step 2: Extract the components
 
-Step 2 starts with the document list from step 1. The program goes through this list and reads one document after the other. From each document, it takes the relevant information about the components and records it in the saved components.
+Step 2 starts with the document list from step 1. The program goes through this list and reads one document after the other, except those that belong to no module. From each document, it takes the relevant information about the components and records it in the saved components.
 
 This step exists so that the program has to read each document only once. All later steps work with the saved components and never open a document. So it makes no difference how many modules use a document. If we improve a rule in step 3 or 4, no document has to be read again.
 
@@ -237,7 +253,7 @@ This section covers how the program chooses the documents of a module, how it wo
 - **Backups:** the program uses a maker's backup only if the module has no other board or schematic (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
 - **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account.
 
-`module-documents.tsv` records which documents each module has, also the missing and unreadable ones. It says whether the program uses each document, and why not if it doesn't.
+`module-documents.tsv` records which documents each module has, also the missing and unreadable ones. It says whether the program uses each document, why not if it doesn't, and whether the document is new (see step 1).
 
 ## What is each component?
 
@@ -385,7 +401,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable.
 
-`answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, and the reason if it is blank.
+`answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the reason if it is blank.
 
 ### Examples: `answer(components)`
 
@@ -411,7 +427,7 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 - If a board and its schematic don't name the same references, or give one of them different values, the program makes two BOMs, one from each. Both contain a warning that names these references, in a field of its own (d, 2026-09-28).
 - If a board of the module is missing, the program makes no BOM until we have a copy of the board. If a board is unreadable, the program uses the documents that it can read, and the BOM names the unreadable board.
 - Components that are marked `not fitted` are at the end of the BOM.
-- Each BOM names the document that it was made from. Wherever we link to it, the link says that we made it and not the maker.
+- Each BOM names the document that it was made from, and says if this document is new. Wherever we link to it, the link says that we made it and not the maker.
 
 A generated BOM can only contain what is on the board or in the schematic. Knobs, cables and often the panel aren't there.
 
@@ -432,7 +448,7 @@ The program grades each board and looks only at its SMD components. If the maker
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 - If a module has several boards, it gets the lowest of their grades. If one of them is missing, the module gets no grade until we have a copy of the board. If one is unreadable, the grade comes from the other boards and names the unreadable one.
 
-`grades.tsv` has one line for each board: the grade, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
+`grades.tsv` has one line for each board: the grade, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
 # When the program runs again
 

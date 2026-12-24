@@ -6,7 +6,7 @@
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
 - **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
-- **Before it starts:** a script fills `places.tsv` once from what is recorded today.
+- **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** an agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
 - **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
@@ -29,7 +29,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
-- Boards of other designs in a module's folder count for the module when no module is recorded for them.
+- Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
 - Assembly templates and solder stencils count as boards.
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
@@ -43,6 +43,13 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - What a maker has changed since our other scripts saved the list.
 - Some files of a deleted repo, if our saved list of that repo is only partial.
 - What is inside a missing `.zip` file. Our other scripts don't keep `.zip` files over 5 MB, so these are missing in every run, unless they are in the backup.
+
+*New modules that nobody notices*
+
+- A new module without a board or a schematic, for example one with only a BOM or gerbers.
+- A new module in a folder that `data/skips.tsv` names, or in a repo that has none of our modules.
+- A new module whose board looks like a backup or an old version of a board that we have.
+- A new module whose board replaces an old one under the same file name.
 
 *Modules that share a board*
 
