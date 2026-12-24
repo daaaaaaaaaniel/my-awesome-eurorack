@@ -43,6 +43,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
+- When a module has two boards and one of them exists only as a backup, this board is left out. By d's rule (2026-09-28), a backup is only left out if its original is there too.
+
 *What our saved list can't show*
 
 - Documents that a maker published somewhere else, for example on a website, or in another repo that the maker's repo only links to. The program calls them 'not available'.
@@ -73,10 +75,14 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
+- A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
+- A BOM without references isn't recognised if its file doesn't have 'BOM' in its name.
+- When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
+- When a maker forgot a reference in a row, a component is missing, even if the quantity is right.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
-- The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
+- The same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
@@ -91,6 +97,17 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Files addressed to AI agents are recognised only by their name or folder. One with a name we don't know gets opened.
 - Ordinary files can contain text addressed to AI agents too, for example in a cell of a BOM. It gets in when it stands in a saved field, mostly the description, and agents read the saved components later.
 - Personal details, such as a name or an e-mail address, can get in the same way.
+
+*What the specification doesn't say yet*
+
+- How the lines of a PDF are divided into columns.
+- Which gerber file is which layer, and how close an opening has to be to a drilled hole to lie on it.
+- How to recognise a solder stencil, or the gerbers of a front panel.
+- How a heading is compared with the words in `field-names.tsv`.
+- Which cells mean yes in a column such as 'DNP', and which mean no in one such as 'Populate'.
+- That columns with positions can only be recognised by their heading.
+- What happens if a file, such as a README, contains several tables.
+- What exactly a version number is, for example in `v1b`, `v1.10` or `psu_v2_170`.
 
 ## Beta: as good as today or better, with less work for the computer
 
