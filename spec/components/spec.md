@@ -1,6 +1,6 @@
 # Component program: specification of the alpha
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules, but not which symbols, words or limits the program has to look for, for example to recognise a version (d, 2026-12-24). These are in [crutch.md](crutch.md) and in the word lists, and this page links to them. Only the file extensions are listed here. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules, but not which symbols, words or limits the program has to look for, for example to recognise a version (d, 2026-12-24). These are in [crutch.md](crutch.md) and in the word lists, and this page links to them. This page only names symbols that a file format defines, such as its extension or `dnp` in KiCad, because these can't mislead (d, 2026-12-24). To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -122,12 +122,12 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 | What the program finds in the file | What the file is |
 |---|---|
 | the format of a KiCad, Eagle or EasyEDA board or schematic | that board or schematic |
-| the data of a board, inside a web page | an iBOM |
+| the word `pcbdata`, in an `.html` file | an iBOM |
 | a table with a column of references, a column for x and a column for y | a placement file |
 | any other table with a column of references, or any other table in a file whose name says that it is a BOM | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
 
-[crutch.md](crutch.md#iboms-and-boms) says how the program recognises an iBOM, and a name that says 'BOM'.
+[crutch.md](crutch.md#file-names-that-say-bom) says when the name of a file says that it is a BOM.
 
 ## Which module does a document belong to?
 
@@ -194,7 +194,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `footprint` | `Resistor_SMD:R_0805` | |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
-| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only` |
+| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
 | `side` | `top` | the side of the board |
 | `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
@@ -217,7 +217,15 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 - **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The name alone doesn't show it, because a component can also be called `U14R`.
 - **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them. It recognises them by the type of the symbol and not by the name, because a connector can also be called `GND`.
 - **Pads:** all pads with the same number count as one, because they are one point of the circuit. All pads without a number count as one too. If one of them is flat, they count as a flat pad. Otherwise, a front panel with two mounting holes would look like a component. Holes without copper don't count. An iBOM doesn't show the numbers, so there every pad counts. An Eagle schematic contains the footprints of its components, so it shows the pads too.
-- **Instructions from the maker** go into the field `marks`. A file can say that a component isn't fitted, that it doesn't belong in a BOM or in a placement file, or that it is only on the board. Each file format [says this in its own way](crutch.md#marks-in-boards-schematics-and-iboms).
+- **Instructions from the maker** go into the field `marks`. They only count if they are switched on, so `dnp no` isn't a mark:
+
+  | In the file | Mark |
+  |---|---|
+  | `dnp` in KiCad, `populate="no"` in Eagle | `not fitted` |
+  | `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
+  | on the list `skipped` in an iBOM | `not in BOM` |
+  | `exclude_from_pos_files` in KiCad | `not in placement file` |
+  | `board_only` in KiCad | `board only` |
 
 ### Examples: `pads(flat, drilled)`
 
@@ -566,4 +574,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page or [crutch.md](crutch.md) first, and then the code. If a rule prescribes specific symbols to match, they belong in `crutch.md` or in a word list, and this page only describes the rule. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. If a rule prescribes specific symbols to match, they belong in `crutch.md` or in a word list, unless a file format defines them. This page then only describes the rule. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.

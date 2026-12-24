@@ -1,6 +1,6 @@
 # Crutches: patterns that fill gaps in the specification
 
-[spec.md](spec.md) says what counts, and why. Its rules are 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page gives it a simple pattern. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+[spec.md](spec.md) says what counts, and why. Its rules are 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page gives it a simple pattern. Only symbols that a file format defines are in `spec.md`. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
 - **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
@@ -17,36 +17,15 @@ Capitals never matter in these patterns.
 
 **What it gets wrong:** the leftovers of other programs count as documents. If the program can't open one of them, it looks like an unreadable document.
 
-## iBOMs and BOMs
+## File names that say BOM
 
-**Gap:** the program has to recognise [the data of a board inside a web page, and a file name that says 'BOM'](spec.md#how-does-the-program-recognise-a-document).
+**Gap:** a table without references only counts as a BOM if [the name of the file says so](spec.md#how-does-the-program-recognise-a-document).
 
-**Pattern:**
-
-- **An iBOM** is an `.html` file that contains the word `pcbdata`.
-- **A file name says that the file is a BOM** if it contains the letters `BOM`.
+**Pattern:** the file name contains the letters `BOM`.
 
 **What it gets wrong:** a BOM without references isn't recognised if its file has another name, such as `parts.csv`.
 
 # Step 2: Extract the components
-
-## Marks in boards, schematics and iBOMs
-
-**Gap:** makers can [mark a component](spec.md#how-does-the-program-read-boards-schematics-and-iboms), for example as not fitted. Each file format has its own words for this.
-
-**Pattern:**
-
-| In the file | Mark |
-|---|---|
-| `dnp` in KiCad, `populate="no"` in Eagle | `not fitted` |
-| `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
-| on the list `skipped` in an iBOM | `not in BOM` |
-| `exclude_from_pos_files` in KiCad | `not in placement file` |
-| `board_only` in KiCad | `board only` |
-
-A mark only counts if it is switched on. `(dnp no)` means that the component is fitted.
-
-**What it gets wrong:** a mark that a maker writes in another way, for example as a sentence in a text field, isn't recognised.
 
 ## Encoding of a text file
 
