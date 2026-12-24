@@ -221,7 +221,7 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 
 ## How does the program read BOMs and placement files?
 
-BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page. [crutch.md](crutch.md#columns-in-a-pdf) says how the program makes a table from it. The program then has to find out what each column contains. It does this in two stages:
+BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. The program then has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
 2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. A heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
@@ -253,9 +253,20 @@ Some makers write into the table that a component isn't fitted. The word list `c
 - **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component.
 - **An empty cell** says nothing, so the component counts as fitted. The same holds for a cell in one of these columns that isn't in the word list, but the program names it in the extraction report.
 
+The same words count in fields that a maker has added to the components in a board or a schematic, such as a field called 'DNP'.
+
 ## What does the program read from gerbers?
 
-Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the paste layers of both sides or the mask layers of both sides. The program records this in the extraction report. How it recognises the layers, and when an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
+Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the file with the holes, and the paste layers of both sides or the mask layers of both sides. It writes into the extraction report what the gerbers show:
+
+| What the gerbers show | What it means |
+|---|---|
+| at least one flat pad | The board can have SMD components |
+| no flat pads, but holes for components | All of its components are THT |
+| no flat pads and no holes for components | Nothing is soldered to it. It is a front panel, for example, and doesn't count for the answer |
+| nothing, because a file that the program needs isn't there | Nobody knows |
+
+How the program recognises the layers, the holes for components, and whether an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
 
 ## What if a document that was read before is now missing or unreadable?
 
@@ -279,7 +290,7 @@ This section covers how the program chooses the documents of a module, how it co
 The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
 1. **Solder stencils and front panels:** it leaves out a solder stencil, because this is a copy of a board with all its components, but nothing is soldered to it. It also leaves out the gerbers of a front panel, because they look like a board without SMD components (d, 2026-12-24). The program can only recognise them [by their names](crutch.md#solder-stencils-and-front-panels), and a name can mislead. So every result of the module names the files that were left out for this reason.
-2. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
+2. **Documents without components:** it leaves out a document that names nothing at all, or nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
 3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch.md#backups) recognises them. If a backup has no original, the program uses it like any other document.
 4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
@@ -435,7 +446,7 @@ This answer tells a builder which soldering to expect. `THT` means that no SMD s
 The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says. For the answer, the program uses only one kind of document. It ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
 
 1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the kind at which it stops doesn't lead to an answer, the answer stays blank.
-2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`, namely if they show that none of the module's boards has flat pads.
+2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, at least one of the module's gerbers has to show that all components of its board are THT, and none may show a flat pad or lack a file that the program needs.
 3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 
 This is a simple rule for the prototype. A later version has to be more thorough (d, 2026-12-23). [phases.md](phases.md) says how that could look.

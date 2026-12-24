@@ -9,13 +9,13 @@ Capitals never matter in these patterns.
 
 # Step 2: Extract the components
 
-## Columns in a PDF
+## Columns in a PDF or a text file
 
-**Gap:** the program [reads BOMs in PDFs](spec.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins.
+**Gap:** the program [reads BOMs in PDFs](spec.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins. The same is true of text files that separate their columns only with spaces, such as KiCad's `.pos` files.
 
 **Pattern:**
 
-1. The program turns the PDF into text with `pdftotext -layout`, which keeps the distances between the words.
+1. The program turns a PDF into text with `pdftotext -layout`, which keeps the distances between the words. It uses a text file as it is.
 2. In each line, two or more spaces separate two cells.
 3. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
 4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one.
@@ -42,7 +42,7 @@ Capitals never matter in these patterns.
 
 ## Gerbers: layers and holes
 
-**Gap:** the program checks whether [every opening lies on a drilled hole](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, and how close is close enough.
+**Gap:** the program checks whether [every opening lies on a drilled hole, and whether there are holes for components](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, how close is close enough, and which holes are for components.
 
 **Pattern:**
 
@@ -52,6 +52,7 @@ Capitals never matter in these patterns.
   3. The file name. `paste` means a paste layer. `mask` means a mask layer, if the name doesn't contain `paste` too. `top`, `front` or a single `F` means the front. `bottom`, `bot`, `back` or a single `B` means the back.
 - **Which files show the holes:** those with the endings `.drl`, `.xln`, `.exc` and `.drd`.
 - **When an opening lies on a hole:** if their middles are less than 0.2 mm apart.
+- **Which holes are for components:** those with a diameter from 0.6 to 1.6 mm. Smaller ones only connect two layers, and larger ones are for screws, or in a front panel for jacks and pots.
 
 **What it gets wrong:**
 
@@ -76,7 +77,7 @@ The program never leaves out the board file of a front panel because of its name
 
 **What it gets wrong:**
 
-- A front panel with another name isn't recognised. If the module has no other document that the program can use, its answer is then wrongly `THT`.
+- A front panel with another name isn't recognised. That only matters if the panel has holes of the size for components. If the module has no other document that the program can use, its answer is then wrongly `THT`.
 - The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter`. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
 
 ### Examples: `left_out(document)`
