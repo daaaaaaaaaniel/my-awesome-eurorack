@@ -260,7 +260,7 @@ The document list from step 1 says which documents belong to the module. Often t
 
 ## Which board does a schematic or a placement file belong to?
 
-A module can have several boards. Then step 4 has to know which schematic and which placement file belong to which board. File names don't show this reliably, so the program compares the components: a schematic or a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the documents of a board that we don't have would end up with another board.
+A module can have several boards. Then step 4 has to know which schematic and which placement file belong to which board. It isn't decided yet how the program finds this out, and the rule here is only a proposal (see [phases.md](phases.md)). File names don't show it reliably, so the program compares the components: a schematic or a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the documents of a board that we don't have would end up with another board.
 
 Two components are the same if they have the same reference and the same value. If one of the documents names no value, the reference is enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value.
 
@@ -314,7 +314,7 @@ Names of footprints are often put together from several words, such as `LED_0805
 
 If a name contains several words from the word list, the program uses the one that is nearest to the top of the word list and answers the question. In `LED_0805`, the word `LED` shows the kind, and `0805` shows that it is SMD.
 
-Spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. If the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for the other packages in the word list that begin with a zero. In a value, `805` is an ordinary number.
+Spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. If the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package. The word list itself contains only the full names, such as `0805`.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -437,7 +437,7 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 
 Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic.
 
-- An iBOM counts as a BOM (d, 2026-09-26). So a module with an iBOM gets no generated BOM.
+- In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
 - The program makes one BOM for each board that it uses, and one for each schematic that belongs to none of these boards.
 - A generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
 - If a board and its schematic don't name the same references, or give one of them different values, the program makes two BOMs, one from each. Both contain a warning that names these references, in a field of its own (d, 2026-09-28). The comparison leaves out what is marked `board only`, because a schematic can't name it.
@@ -460,7 +460,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
-- The number can be in any document of the module that the program uses, for example in a BOM. It counts for a component of the board if the reference and the value are the same.
+- The number can come from any document that the program uses for the module: a board, a schematic, a BOM, an iBOM or a placement file (d, 2026-12-24). It counts for the component of the board that has the same reference and the same value. If one of the two documents names no value, the reference is enough. If two documents give different numbers, that doesn't change the grade, because one number is enough.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 - If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.

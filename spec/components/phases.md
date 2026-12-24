@@ -137,5 +137,7 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
+- Which schematic and which placement file belong to which board, if a module has several boards. d, 2026-12-24: 'this is a good question and idk if we have an answer'. The rule on [spec.md](spec.md), 'more than half of the components', is only a proposal and hasn't been tried on real documents.
+- Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out.
 - Whether logos should be counted.
