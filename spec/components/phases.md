@@ -153,6 +153,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `fingerprint` is Git's hash of the file. The program only compares it with the one from the last run.
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
+  - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
 - **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space).
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec.md](spec.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
