@@ -7,7 +7,7 @@
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
 - **What it contains:** everything on [spec.md](spec.md): all four steps, all kinds of document, all four results, for all modules.
 - **Acceptable faults:** wrong values, components that aren't recognised, files that the program fails to open, long runs. A step, a kind of document or a result may not be missing altogether.
-- **Where its results go:** only into the program's own files. The main table and the website stay as they are.
+- **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end over all repos and makes all four results.
 
 ## Beta: as good as today or better, with less work for the computer
