@@ -24,6 +24,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Displays and test sockets in the shape of a DIP chip are taken for chips.
 - Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
+- Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
@@ -37,7 +38,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
-- When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
+- When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
@@ -147,7 +148,7 @@ The program gets everything in one folder, the input folder. A script of ours fi
 
 All of them are text files in UTF-8. Tabs separate the columns, the first line names them, and quotation marks have no special meaning. `repo` is always written as `OWNER/REPO`.
 
-- **`repo-index`** has one line for each file in the maker's repo.
+- **`repo-index`** has one line for each file in the maker's repo, and for each file of a module that the maker has deleted from it.
   - `fingerprint` is Git's hash of the file. The program only compares it with the one from the last run.
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.

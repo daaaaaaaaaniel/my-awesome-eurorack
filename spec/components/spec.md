@@ -70,7 +70,7 @@ The program works on several local repos at the same time. If it fails on one of
 
 1. **Save what is relevant, and save it unchanged.** Most of what a document contains doesn't matter for this program, and the document itself stays in the local repo. So the program saves only the fields that step 2 lists. It saves them the way the document writes them and corrects nothing.
 2. **Don't guess.** If the documents don't settle a result, the program leaves it blank and records the reason. It never waits for a person to decide.
-3. **Don't repeat work whose outcome can't have changed.** The program reads a document once, and all later steps use what it saved. It reads the document again only if the document has changed, or if the program itself has changed in a way that can affect what it saves from this document. The same holds for results: the program works out a result again only if something that the result depends on has changed.
+3. **Don't repeat work whose outcome can't have changed.** The program reads a document once, and all later steps use what it saved. It reads the document again only if the document has changed, or if the program itself has changed in a way that can affect what it saves from this document. It also tries every document again that it couldn't read in the last run, because the cause can have passed, for example if the computer was busy. The same holds for results: the program works out a result again only if something that the result depends on has changed.
 
 ## When information isn't there
 
@@ -101,7 +101,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program ignores files that an operating system or another program has left behind by itself, because they [only look like documents](crutch.md#files-that-only-look-like-documents). The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. A `!` only means this behind the name of an archive, because it can also be a part of a file name. The program ignores files that an operating system or another program has left behind by itself, because they [only look like documents](crutch.md#files-that-only-look-like-documents). The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -117,7 +117,7 @@ The program also looks at the files inside `.zip` files and other archives. If a
 
 The program doesn't use pictures, or PDFs that only contain pictures, even if they show a schematic or a BOM.
 
-Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds, or also for files that aren't documents. For example, a `.csv` file can be a BOM, a placement file or something else, and a `.pdf` file can be a BOM or a manual. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
+Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds, or also for files that aren't documents. For example, a `.csv` file can be a BOM, a placement file or something else, and a `.pdf` file can be a BOM or a manual. For these, the program looks into the file. If the content is in another known format than the extension says, the content counts. For example, some `.xls` files are really `.xlsx` files. Step 2 explains how it finds out what the columns of a table contain.
 
 | What the program finds in the file | What the file is |
 |---|---|
@@ -158,7 +158,7 @@ The same report names file extensions that aren't in the word list `file-types.t
 
 In every run, the program goes through the repo index. If it names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it isn't, the program lists the file, but doesn't know whether it is a document at all. If an archive is missing and `places.tsv` names a file inside it, that file is missing too, and its own extension counts. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
 
-If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. If a document consists of several files and one of them is missing or unreadable, the whole document is. If a schematic names a sheet that isn't in the repo index, the schematic is unreadable.
+If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. The same holds if the program fails on a document for any other reason. One document never stops the program from reading the others. If a document consists of several files and one of them is missing or unreadable, the whole document is. If a schematic names a sheet that isn't in the repo index, the schematic is unreadable.
 
 If a document is no longer in the repo index, because the maker has removed it, the program takes it off the document list. Its components disappear from the results. If a file that can't be a document, such as a photo, was added or removed, the program does nothing.
 
@@ -241,39 +241,64 @@ The inputs are the numbers of the pads.
 
 BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. If a text file doesn't show its encoding, the program [assumes one](crutch.md#encoding-of-a-text-file) and says so in the extraction report. References and most values are readable in any case, because they only contain plain letters and digits.
 
-The program then has to find out what each column contains. It does this in two stages:
+The program then has to find out what each column contains:
 
-1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
-2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. A heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
+1. **If the heading is known,** the column contains what the heading says. The word list `field-names.tsv` says what the known headings mean. A heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. Only `#` counts as the word 'number', so `Mfr. #` is the same as `mfr number`.
+2. **If the heading isn't known, or if there is none,** the program looks at the cells. Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
+
+There are three exceptions. Everything is counted with references and quantities, so for these two, a heading alone isn't enough. And the form of a value is so clear that it counts more than a heading:
+
+- **References:** most cells also have to contain at least one reference. Some makers write 'References' above a column with part numbers.
+- **Quantities:** if the table has references, most quantities also have to match them.
+- **Values:** if most cells of a column have the form of a value, it contains the values, even if its heading says something else. If another column is called 'Value', but its cells don't have this form, it isn't used.
 
 | Information | Typical form of a cell |
 |---|---|
-| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column. A heading alone isn't enough for this column |
+| reference | one or more references and nothing else, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any reference occurs twice in the column |
 | value | a number with a prefix, or with a unit of resistance, capacitance, inductance or frequency, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` marks the known packages |
-| quantity | a whole number that matches the number of references in the same row. Only rows with references count for this |
+| quantity | a whole number that matches the number of references in the same row, or one that is written as a multiple, such as `2x`. Only rows with references count for the match |
 | tolerance, voltage, power | a percentage, or a number with a unit of voltage or power, such as `1%`, `50V` or `1/4W` |
 
-- **Which cells count:** only the filled ones below the row with the headings.
+- **Which cells count:** only the filled ones below the row with the headings, and only in rows with at least two filled cells. A row with a single filled cell is usually a title, or a text that isn't part of the table.
 - **Which rows count for values:** only those for resistors, capacitors and inductors, because only these have such values. In the other rows, the same column often contains names such as `TL072`. So the program looks for the references first. If a table has no such rows, all rows count. Once the program knows that a column contains the values, it saves all cells of the column.
 - **How values and quantities are written, and which rows are for resistors, capacitors and inductors:** [crutch.md](crutch.md#forms-of-values-and-quantities) has the exact forms.
 - **What 'most cells' and 'hardly any' mean, and how long the number in a reference can be:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
-- **If the cells say one thing and the heading says another,** the program doesn't use the column.
-- **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
+- **If several columns could contain the same information by their cells,** for example because a table without headings has two columns with values, the program uses none of them. It also doesn't use a column whose cells have two of the forms.
+- **If several known headings mean the same,** such as 'LCSC' and 'JLC', the program compares the columns row by row. If only one of them is filled, or if they say the same, it uses that. If they differ, it leaves the field blank.
 
-The extraction report names every column that wasn't used for one of these reasons.
+The extraction report names every column that wasn't used for one of these reasons, and every row in which two columns differ.
+
+### Examples: `columns(headings, rows)`
+
+| headings | rows | result | Remark |
+|---|---|---|---|
+| `Qty; Designator; MPN` | `2; R1, R2; RC0805FR-07 / 1; C1; GRM1885C1H` | quantity; reference; part number | part numbers often contain a package |
+| `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
+| `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
+| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | -; value | the heading isn't known, and `R1` is there twice |
+| `Designator; References` | `R1; Yageo 0805 / C1; Murata GRM1885 / U1; TL072` | reference; - | part numbers under the heading 'References' |
+| `Reference; Value` | `U1; TL072 / U2; NE555 / Q1; BC547` | reference; value | |
+| `Reference; Part number` | `R1; 10k / C1; 100n / U1; TL072` | reference; value | |
+| `Quantity; Designator` | `1; 2 BT1, BT2 / 2; 3 C1, C5, C11 / 3; 2 C2, C6` | -; reference | a PDF in which two columns became one. The numbers under 'Quantity' only count the rows |
+| `#; Part` | `2x; red knob / 4x; screw` | quantity; - | |
+| `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
+| | `R1, R2; 10k; 2 / C1; 100n; 1 / U1; TL072; 1` | reference; value; quantity | no headings |
+| | `R1; 10k; 22k / C1; 10n; 22n` | reference; -; - | two columns with values |
+
+A semicolon separates two columns, and ` / ` separates two rows. A `-` in the result means that the column isn't used.
 
 The program also has to find the row with the headings, and the end of the table. [crutch.md](crutch.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
 
-If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components.
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components. Some programs also write all components into a file twice, once one by one and once in groups. So if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one.
 
 If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
 
 Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
 
-- **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`. Only the heading shows what such a column contains, because its cells can look like quantities.
+- **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`.
 - **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component. They have to be the whole cell.
 - **Words and marks such as `?`, `-` or `n/a`** count as an empty cell in every column.
 - **An empty cell** says nothing, so the component counts as fitted. The same holds for a cell in one of these columns that isn't in the word list, but the program names it in the extraction report.
@@ -298,7 +323,7 @@ How the program recognises which files belong together, the layers, the holes fo
 What an earlier run has saved from a document stays in use if the file is missing now, or if the maker has changed the file and the program can't read the changed one. Otherwise, results that were fine before would disappear. **Steps 3 and 4 then treat the document as readable,** so none of their rules for missing or unreadable documents apply to it. This holds for all results, and also for what the gerbers showed.
 
 - **If the maker has changed the file since then, or we have changed how the program reads it,** the saved information is out of date. Every result that uses it says so.
-- **If the file is here and still the same, but the program can't read it any more,** the document counts as unreadable. Then the cause is a change that we have made to the program, and the old result would hide that.
+- **If the file is here and still the same, but the program can't read it any more,** the document counts as unreadable. Then the cause is usually a change that we have made to the program, and the old result would hide that. If the cause was something that passes, the next run can read the document again.
 
 The document list still says that the file is missing or unreadable, so that we can download it or improve the program.
 
@@ -560,7 +585,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 # When the program runs again
 
-`python3 data/components/update.py --input FOLDER --output FOLDER` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome.
+`python3 data/components/update.py --input FOLDER --output FOLDER` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
 
 | What has changed | What the program does |
 |---|---|

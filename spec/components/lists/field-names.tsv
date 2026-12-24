@@ -211,3 +211,13 @@ sheetname	ignore
 sheetfile	ignore
 sheet name	ignore
 sheet file	ignore
+parts	reference
+mfr number	part number
+mfg number	part number
+manufacturer number	part number
+retailer	shop
+catalogue	other order number
+catalog	other order number
+vendor part number	other order number
+lcsc part number optional	lcsc
+location	reference

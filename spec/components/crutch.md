@@ -31,7 +31,7 @@ Capitals never matter in these patterns.
 
 **Gap:** a text file [doesn't always show its encoding](spec.md#how-does-the-program-read-boms-and-placement-files).
 
-**Pattern:** if the file begins with the mark for UTF-16, it is read as UTF-16. Otherwise, it is read as UTF-8, and if that isn't possible, as Windows-1252.
+**Pattern:** if the file begins with the mark for UTF-16, or if it contains zero bytes, it is read as UTF-16. The places of the zero bytes show which byte of a character comes first. Otherwise, it is read as UTF-8, and if that isn't possible, as Windows-1252.
 
 **What it gets wrong:** in a file with another encoding, for example from China or Japan, descriptions are garbled, and so are symbols such as `Ω` and `µ`.
 
@@ -48,7 +48,7 @@ Capitals never matter in these patterns.
 
 **What it gets wrong:**
 
-- If only one space separates two columns, they become one. The program then doesn't recognise it, and names it in the extraction report.
+- If only one space separates two columns, they become one, and a cell beside them can end up under the wrong heading. The program only notices this in the references and quantities, because these have to match.
 - If a long cell goes over several lines, each line becomes a row of its own. Some components are then there without their value or package, or are counted twice.
 - If a PDF contains several different tables, their columns get mixed up.
 
@@ -59,7 +59,7 @@ Capitals never matter in these patterns.
 **Pattern:**
 
 - **Headings:** the row that contains the most known headings. If several rows contain equally many, the first of them counts. If no row contains any, the table has no headings.
-- **Beginning:** the row below the headings, or the first row if there are none.
+- **Beginning:** the row below the headings, or the first row if there are none. If the same headings are there again further down, a new table begins there.
 - **End:** an `.html` or `.md` file shows by itself where each table ends. Every other file, and each sheet of a spreadsheet, counts as one table, even with empty rows in between.
 
 **What it gets wrong:**
@@ -78,25 +78,26 @@ Capitals never matter in these patterns.
 - **Units of tolerance, voltage and power:** %, V and W.
 - **Decimal point:** a point or a comma. The prefix or the unit can also stand in its place, as in `4k7`.
 - **Rows for resistors, capacitors and inductors:** those whose references have the letters `R`, `C` or `L`, and no other letters.
-- **Quantities:** an `x` can stand beside the number, as in `x16` or `2x`.
+- **Quantities:** an `x` beside the number means a multiple, as in `x16` or `2x`.
 
 **What it gets wrong:** a cell that contains more than the value, such as `10k 1%`, doesn't have this form. If most cells are like this, the program can only recognise the column by its heading.
 
 ## Limits for the columns of a table
 
-**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and in a column of references, hardly any reference occurs twice. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
+**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and if the heading isn't known, hardly any reference may occur twice. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
 
 **Pattern:**
 
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
+- **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fourth point. It contains a reference if at least one word is.
 - **The number in a reference** has at most three digits. This only matters for recognising the column.
 
 **What it gets wrong:**
 
-- A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
+- A short BOM without a known heading for the references isn't recognised if one reference is there twice, because that is already more than one in ten. The same happens if a BOM names many chips a second time for their sockets.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
-- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised. So a BOM that names only chips loses its values, even if the heading is 'Value'.
+- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references if its heading isn't known, or if it says 'References'.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
 
 ## References in a row of a BOM
@@ -109,7 +110,7 @@ Capitals never matter in these patterns.
 2. It splits the rest into words, at commas, semicolons and spaces.
 3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
 4. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
-5. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`.
+5. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. An underscore behind the first letter counts as a letter, as in `C_FB_A1`.
 
 In boards, schematics, iBOMs and placement files, every reference stays as it is.
 
@@ -129,6 +130,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 | `D7, D8 (see R11)` | 2 | D7 D8 | |
 | `DOWN-TRIG, OUT, U14R` | 3 | DOWN-TRIG OUT U14R | |
 | `DOWN-TRIG, OUT, U14R` | | U14R | nothing confirms the other two |
+| `M_R38, C_FB_A1` | | M_R38 C_FB_A1 | |
 | `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
 | `red knob` | 1 | | |
 | `Resistors` | | | a title |
@@ -150,7 +152,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 
 **What it gets wrong:**
 
-- Files from older versions of Eagle have other extensions, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file. Such gerbers don't lead to an answer.
+- Files from older versions of Eagle have other extensions, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file, or don't say how the numbers in the file are meant. Such gerbers don't lead to an answer.
 - Some openings don't belong to a component, for example test points. A board that has them doesn't get the answer `THT`, even if it has no SMD components.
 
 # Step 3: Build the parts table
