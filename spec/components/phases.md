@@ -1,6 +1,13 @@
 # Component program: the three versions
 
-**Now** (2026-12-24): the specification of the alpha is written. An external agent has built steps 1 and 2 of the alpha, but they aren't in our repo yet. Steps 3 and 4 are missing.
+**Now** (2026-12-24): an external agent has built the alpha, and it runs from start to end. It isn't in our repo yet. The faults that it showed are recorded for the beta, among the [known shortcomings](#alpha-the-whole-shape-but-rough) and in [crutch.md](crutch.md).
+
+**What the test of the alpha showed** (another agent ran it and compared the results, 2026-12-24):
+
+- **Eleven modules that an independent agent had worked out by hand:** all THT/SMD answers match, also the ones that are blank because the documents don't settle them. [review-results-dad673804.tsv](review-results-dad673804.tsv) has them. They were worked out with the version dad673804 of the pages. For p754, the later corrections change the answer, and the alpha gives the new one.
+- **987 other modules from 367 repos:** no repo failed, and every module has a result.
+- **Compared with the main table:** 837 of these modules have a folder of their own, so they can be compared. For 565 of them, both the alpha and the main table have an answer, and 553 of these answers are the same. Only the alpha has an answer for 19 modules, and only the main table for 115. That is partly because the input for the test wasn't complete.
+- **Time:** the first run took 27 minutes. A second run without changes took a few minutes.
 
 **How the specification was checked:** an independent agent that saw only the pages in `spec/` has checked them in two rounds (2026-12-24). In the second round, it tried the rules on the real files of eleven modules. Its verdict was: 'Yes: I could now build the alpha from these pages.' All of its findings are settled. The first try of steps 1 and 2 then showed faults in the rules for BOMs, and these are corrected.
 
@@ -29,12 +36,13 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
-- One module (p1155) gets too many THT components. The cause is only partly known.
+- When a part with drilled pads has a name that the word lists don't know, its kind stays unknown, even if it is only a switch, such as `SP4T` or `ON-OFF`. The answer can then stay blank or become `both`. About 17 modules with a board are blank for a reason like this. It probably also explains why p1155 gets too many THT components.
 
 *Which documents count*
 
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
 - Assembly templates count as boards.
+- When a maker's board is empty, but there is a backup of it, the backup counts as a board of its own, because the program leaves out empty boards before it looks for backups. If we have no copy of the backup, the answer is blank. This happens in 11 modules, for example p70, p212 and p266.
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
@@ -42,6 +50,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
+- When a schematic and a board name the same parts differently, such as `Pi` and `Pi1`, the module gets two nearly equal BOMs (seen in p181 and p182).
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
@@ -77,6 +86,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
+- A row with the quantity 0 leaves the answer open (seen in p379).
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
@@ -193,5 +203,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
-- How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out. A proposal, not decided: the alpha first runs on the eleven modules that the independent agent worked out by hand, and somebody looks at every difference. [review-results-dad673804.tsv](review-results-dad673804.tsv) has these results. They are a comparison, not the truth. They were worked out for the version dad673804 of the pages, and the last column says which of them the later corrections change.
+- Whether the alpha is finished. By its [definition](#alpha-the-whole-shape-but-rough) it is, because it runs from start to end and shows which rules are wrong. d hasn't said yes to that yet.
 - Whether logos should be counted.

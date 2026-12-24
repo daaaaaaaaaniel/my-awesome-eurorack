@@ -80,6 +80,7 @@ Capitals never matter in these patterns.
 
 - A heading with an addition, such as 'Value (metric)', isn't known.
 - A component with `10k DNP` in one cell counts as fitted.
+- If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
 
 ## Forms of the cells in a column
 
@@ -146,7 +147,7 @@ They are written as on [spec.md](spec.md#examples-columnsheadings-rows).
 **Pattern:**
 
 - **Tables without references:** if any of the tables in a file have a column of references, the program uses only those.
-- **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one.
+- **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one. Only tables of the same kind can replace each other, so a placement file never replaces a BOM.
 
 **What it gets wrong:** when a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table.
 
@@ -225,6 +226,7 @@ The program never leaves out the board file of a front panel because of its name
 
 - A front panel with another name isn't recognised. That only matters if the panel has holes of the size for components. If the module has no other document that the program can use, its answer is then wrongly `THT`.
 - The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter`. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
+- A schematic with `stencil` in its name still counts, although the board with the same name is left out. The module then gets a second, similar BOM (seen in p03).
 
 ### Examples: `left_out(document)`
 
@@ -268,6 +270,7 @@ The program never leaves out the board file of a front panel because of its name
 **What it gets wrong:**
 
 - Old versions that are marked in another way, for example by a date, count as further boards.
+- A version isn't recognised if it follows the name directly, as in `ilseREV2` (seen in p243).
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - When two folders number the same two boards in opposite order, both boards count as old, and the module has no board.
 - A new module whose board looks like an old version of a board that we have isn't reported, so nobody notices it.
@@ -330,7 +333,10 @@ A reference that is on two of the boards has the same footprint and the same val
 
 **Pattern:** if the document shows fewer than two pads for something, it is `not a component`.
 
-**What it gets wrong:** connectors with a single contact, such as blade terminals, count as `not a component`.
+**What it gets wrong:**
+
+- Connectors with a single contact, such as blade terminals, count as `not a component`.
+- Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. For example, it has `solder pad`, but not `SolderPads` (seen in p1174). If the pads are flat, they even count as SMD.
 
 ## Words in names
 
@@ -343,7 +349,10 @@ A reference that is on two of the boards has the same footprint and the same val
 - **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is.
 - **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
-**What it gets wrong:** a known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
+**What it gets wrong:**
+
+- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
+- A name can contain an SMD word and a THT word. KiCad calls ordinary THT diodes `D_DO-35_SOD27` and `D_DO-41_SOD81`. `SOD` stands higher in the word list, so they are taken for SMD if the document doesn't show the pads. This leads to wrong answers (seen in p606, p732 and p1140).
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
