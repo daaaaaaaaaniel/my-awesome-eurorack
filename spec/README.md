@@ -11,3 +11,17 @@ This page gives an overview of the functions that the project needs, with one li
 | **module details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides and links | no page yet |
 | **main table** | puts the information about all modules together and makes `eurorack-open-source.csv` from it | no page yet |
 | **website** | shows the modules, their details and their documents | no page yet |
+
+## What has no place in the table yet
+
+- Checking results before they are published, and showing what a person has to decide.
+- The list of commercial DIY modules, and the list of cases.
+
+## Where functions overlap
+
+These are notes, not solutions.
+
+- **Schematic and layout:** the component program already finds the boards, schematics and gerbers that it can use. Module details also needs schematics that are PDFs or pictures.
+- **BOMs:** the component program reads BOMs in the maker's repo, also a table with references inside a README. Shopping carts and online sheets are only links, and so are BOMs that the program can't read, such as pictures. The links belong to module details. If a module has only such a BOM, the component program still generates one.
+- **Deleted files:** both the crawler and the backup keep files that a maker has deleted.
+- **Noticing changes:** the crawler looks for changes in the repos of our modules. The repos that we have left out also have to be checked for changes, and today a script of the list of modules does that.
