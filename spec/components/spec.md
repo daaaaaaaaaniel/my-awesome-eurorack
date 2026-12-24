@@ -98,7 +98,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 A file has to meet two conditions:
 
-- **It belongs to at least one module.** This is what `places.tsv` is for. It has one line for each module: the module's number in our list of modules (`data/modules.tsv`), the local repo, and the folder of the module, its files, or both. We add a line whenever we add a module. A folder includes everything inside it, except the folders and files that `places.tsv` gives to other modules, and the folders in `data/skips.tsv`. Single files are named when several modules share a folder, or when a module uses a file from outside its folder.
+- **It belongs to at least one module.** The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. Step 1 uses it to leave out documents that no module needs. `places.tsv` has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. A folder includes everything inside it, except the folders and files that `places.tsv` gives to other modules, and the folders in `data/skips.tsv`. Single files are named when several modules share a folder, or when a module uses a file from outside its folder.
 - **Its ending is one that documents have.** For each ending, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them. If the program meets an ending that isn't in the word list, it reports the ending.
 
 The program also looks at the files inside `.zip` files. It never opens files that are addressed to AI agents, not even inside a `.zip` file (d, 2026-12-22). The alpha leaves out modules whose documents don't come from a maker's repo.
@@ -221,7 +221,7 @@ The program keeps the components that an earlier run saved from this document. I
 
 # Step 3: Build the parts table
 
-After step 2, the program has a large number of saved components, but it doesn't know yet which of them belong to a module or what they are. In step 3, it brings this information together. For each module, the program chooses the documents that describe the module and takes their saved components. Then it works out what kind of component each one is, and whether it is SMD or THT. The outcome is the parts table.
+After step 2, the program has a large number of saved components. They are sorted by document, not by module, and nothing says yet what kind of component each one is. In step 3, the program brings this information together. For each module, the program chooses the documents that describe the module and takes their saved components. Then it works out what kind of component each one is, and whether it is SMD or THT. The outcome is the parts table.
 
 All results in step 4 are based on the parts table. That way, two results can't disagree about what a component is.
 
