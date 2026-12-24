@@ -105,7 +105,7 @@ The program also looks at the files inside `.zip` files and other archives. It n
 | Document | Endings | Results that use it |
 |---|---|---|
 | Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all |
-| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | all |
+| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | parts table, THT/SMD answer, assembly grade |
 | BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html`, and `.pdf` if it contains text | all |
 | Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | all |
 | Placement file | `.csv`, `.tsv`, `.pos`, `.txt`, `.xlsx`, `.xls`, `.ods` | parts table, assembly grade |
@@ -443,7 +443,8 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 
 Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic.
 
-- In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
+- In the alpha, the program makes no generated BOM for an iBOM (d, 2026-12-24).
+- **Not decided yet:** if a module has an iBOM and also a board or a schematic, but no other BOM, does the program make a BOM from the board or the schematic? The rules below don't answer this (see [phases.md](phases.md)).
 - The program makes one BOM for each board that it uses.
 - It also makes one for each schematic that names a component that none of these boards has. This happens if the module has no board, if one of its boards is unreadable, or if the schematic names another value, for example if `R11` is `470R` on the board and `470K` in the schematic.
 - Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
