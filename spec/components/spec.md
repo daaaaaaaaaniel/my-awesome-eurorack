@@ -26,7 +26,7 @@ makers' files → saved components → parts table → THT/SMD answer
 - **Generated BOM:** a BOM made by us, when the maker published none that the program can use.
 - **Assembly grade:** could a factory solder the module's SMD parts from the maker's files?
 
-Files that this page names without a folder are in `data/components/`.
+Files that this page names without a folder are in `data/components/`. Everything that the program saves is kept in the repo, so that every computer has it, also components saved from an older version of a file (d, 2026-12-23).
 
 **Three rules for everything**
 

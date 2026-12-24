@@ -7,6 +7,7 @@
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
 - **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
 - **Before it starts:** a script fills `places.tsv` once from what is recorded today.
+- **Before the saved components are pushed for the first time:** an agent looks at what the makers' notes in `other` contain, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push of the branch, whatever it is for.
 - **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
