@@ -139,6 +139,6 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that has an iBOM and also a board or a schematic, but no other BOM, gets a generated BOM from the board or the schematic. This has to be decided before that part of the alpha is built.
-- Whether a later version makes a generated BOM for an iBOM. The alpha doesn't (d, 2026-12-24).
+- Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out.
 - Whether logos should be counted.
