@@ -100,7 +100,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 **Every module has a place in its repo:** a folder, or files when several modules share a folder. The module list (`data/modules.tsv`) names the place.
 
-- **A folder** stands for everything in it, except the places of other modules and the folders in `data/skips.tsv`.
+- **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
 - **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so step 4 looks at all cases. The parts table and the generated BOMs name the modules that share a file.
 
 **A module is everything that has to be soldered to build it once.** So:
@@ -158,7 +158,7 @@ The answer comes from one kind of document. The program tries them in this order
 - **Gerbers** can only give the answer `THT`, when the board can't have flat pads.
 - **When a board and a BOM disagree,** nothing is corrected. Both are saved as they are, and the parts table shows both. The THT/SMD answer follows the first kind in the order above, so the board.
 
-**The answer only stands when it is the same in every case that the files allow.** Otherwise it is blank, and the reason names the components.
+**The answer only stands when it is the same in every case that the files allow.** Otherwise it is blank, and the reason names what is open: the components, or the modules with the same place.
 
 | What the files leave open | The cases |
 |---|---|
