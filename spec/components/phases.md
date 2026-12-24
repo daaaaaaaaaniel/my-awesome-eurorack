@@ -5,7 +5,7 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
+- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23).
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** an agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
 - **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
@@ -108,7 +108,7 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 ## What the component program needs from our other scripts
 
-The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. A program of its own, the crawler, may be written for the downloading later. That isn't decided, and [its page](../crawler/spec.md) only collects what we already know. The component program relies on four things:
+The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. It isn't decided whether a program of its own, the crawler, will be written for the downloading. [Its page](../crawler/spec.md) only collects what we already know. The component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
 - **A repo index for each maker's repo.** This is our saved list of the files in the maker's repo, also of those that we have no copy of. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.

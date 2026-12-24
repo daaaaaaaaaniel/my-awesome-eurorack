@@ -1,6 +1,6 @@
 # Crawler: first notes
 
-**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler is a program that may be written later, to crawl and download the makers' repos. Whether it will be written is open. d, 2026-12-24: 'We may rewrite that one via a spec too, eventually, or we may not.'
+**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler would be a program that crawls and downloads the makers' repos. It isn't decided whether it will be written. d, 2026-12-24: 'We may rewrite that one via a spec too, eventually, or we may not.'
 
 ## What the crawler is for
 
@@ -42,8 +42,9 @@ A saved list doesn't show everything that a maker has published. The [known shor
 
 What to watch out for:
 
-- **Git downloads contents without asking** when a command needs them. A plain `git diff` does this, because it looks for renamed files that are similar. So the comparison may only use names and fingerprints (`--no-renames` or `-M100%`), and Git can be told not to download anything by itself (`GIT_NO_LAZY_FETCH=1`). A renamed file is then only recognised if its contents are the same.
+- **Git downloads contents without asking** when a command needs them. A plain `git diff` does this, because it looks for renamed files that are similar. So the comparison must use only names and fingerprints (`--no-renames` or `-M100%`), and Git can be told not to download anything by itself (`GIT_NO_LAZY_FETCH=1`). A renamed file is then only recognised if its contents are the same.
 - **The list has no file sizes,** and asking Git for them downloads the files. For d's yes, the sizes have to come from GitHub in another way.
+- **Git LFS:** some makers keep large files in Git LFS, a separate store. For such a file, Git only brings a small pointer and not the file itself.
 - **A file can't be downloaded later if the repo is gone.** So every file that we need has to be downloaded right away, and the backup is still needed.
 - **A maker can rewrite the history of a repo.** The version that we use has to be marked, so that Git doesn't clean it up.
 

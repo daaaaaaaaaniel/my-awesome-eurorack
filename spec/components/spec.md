@@ -62,16 +62,16 @@ There are four different reasons why the program can lack information for a resu
 | not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |
 
 - **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for an old version, a backup or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one. If an earlier run saved the components of the missing file, the program uses those.
-- **Some missing files may not be documents at all,** such as a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
+- **For some missing files, nobody knows whether they are documents,** for example a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
 - **Whether a document is incomplete depends on the result.** A BOM without packages is incomplete for the THT/SMD answer, but it can be enough to order the components. So the program never calls a document incomplete in general. It names the result that it couldn't work out and the information that it would need.
-- **'Not available' doesn't mean 'never made'.** The maker may have a board and not have published it, or may have published it somewhere else. The program can't tell the difference and doesn't claim to know.
+- **'Not available' doesn't mean 'never made'.** It is possible that the maker has a board but hasn't published it, or has published it somewhere else. The program can't tell the difference and doesn't claim to know.
 
 ## Words used on this page
 
 | Word | Meaning |
 |---|---|
 | component program, the program | the program that this page specifies |
-| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. A program of its own may be written for the downloading later, [the crawler](../crawler/spec.md) |
+| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. It isn't decided whether a program of its own, [the crawler](../crawler/spec.md), will be written for the downloading |
 | local repo | our copy of the files from one maker's repo |
 | repo index | our saved list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
