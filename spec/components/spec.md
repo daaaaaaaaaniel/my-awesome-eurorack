@@ -245,7 +245,7 @@ After step 2, the program has a large number of saved components. They are sorte
 
 All results in step 4 are based on the parts table. That way, two results can't disagree about what a component is.
 
-This section covers how the program chooses the documents of a module, which of them belong together, how it works out what a component is, and what the parts table contains.
+This section covers how the program chooses the documents of a module, how it compares them, how it works out what a component is, and what the parts table contains.
 
 ## Which documents does the program use for a module?
 
@@ -258,17 +258,23 @@ The document list from step 1 says which documents belong to the module. Often t
 - **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account.
 - **Documents without components:** if a document names nothing but things of the kind `not a component`, the program doesn't use it. Examples are the board of a front panel, and a board that the maker has created but not drawn yet.
 
-## Which board does a schematic or a placement file belong to?
+## When do two documents name the same component?
 
-A module can have several boards. Then step 4 has to know which schematic and which placement file belong to which board. It isn't decided yet how the program finds this out, and the rule here is only a proposal (see [phases.md](phases.md)). File names don't show it reliably, so the program compares the components: a schematic or a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the documents of a board that we don't have would end up with another board.
+Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value.
 
-Two components are the same if they have the same reference and the same value. If one of the documents names no value, the reference is enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value.
+This doesn't hold for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
 
-Several documents can belong to one board, for example a placement file for the front and one for the back. The program then takes them together.
+## Which board does a placement file belong to?
+
+A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the placement file of a board that we don't have would end up with another board.
+
+Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
+
+The program doesn't work out which schematic belongs to which board, because no result needs it. One schematic can also cover several boards.
 
 ## What is in `module-documents.tsv`?
 
-It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, whether the document is new (see step 1), and which board it belongs to. For gerbers, it also says what they show. Step 4 reads all of this from here.
+It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). For a placement file, it also says which board it belongs to. For gerbers, it says what they show. Step 4 reads all of this from here.
 
 ## What is each component?
 
@@ -438,10 +444,12 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic.
 
 - In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
-- The program makes one BOM for each board that it uses, and one for each schematic that belongs to none of these boards.
-- A generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
-- If a board and its schematic don't name the same references, or give one of them different values, the program makes two BOMs, one from each. Both contain a warning that names these references, in a field of its own (d, 2026-09-28). The comparison leaves out what is marked `board only`, because a schematic can't name it.
-- If a board is missing, the program makes no BOM for the module until we have a copy of the board. The same holds for a missing schematic if the module has no board. If a board is unreadable, the program uses the other documents, and each BOM names the unreadable board.
+- The program makes one BOM for each board that it uses.
+- It also makes one for each schematic that names a component that none of these boards has. This happens if the module has no board, if one of its boards is unreadable, or if the schematic names another value, for example if `R11` is `470R` on the board and `470K` in the schematic.
+- Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
+- If the module has boards and schematics, every generated BOM contains a warning about the components that are only on a board or only in a schematic, in a field of its own (d, 2026-09-28). For this, the program compares all boards together with all schematics together. The warning says where the component is missing, but not that something is wrong. For example, a maker can publish two boards, but the schematic of only one.
+- These two comparisons only cover what a generated BOM lists. They leave out components that are marked `board only`, because a schematic can't name them.
+- If a board is missing, the program makes no BOM for the module until we have a copy of the board. The same holds for a missing schematic if the module has no board. If a board is unreadable, or a schematic is missing or unreadable, the program uses the other documents, and each BOM names the document that it couldn't use.
 - Each BOM names the document that it was made from, and says if this document is new. Wherever we link to it, the link says that we made it and not the maker.
 - `generated-boms/` has one folder for each module, named after the module's number. So one link leads to all generated BOMs of a module, however many there are.
 
@@ -460,7 +468,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
-- The number can come from any document that the program uses for the module: a board, a schematic, a BOM, an iBOM or a placement file (d, 2026-12-24). It counts for the component of the board that has the same reference and the same value. If one of the two documents names no value, the reference is enough. If two documents give different numbers, that doesn't change the grade, because one number is enough.
+- The number can come from any document that the program uses for the module: a board, a schematic, a BOM, an iBOM or a placement file (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). If two documents give different numbers, that doesn't change the grade, because one number is enough.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 - If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
