@@ -93,4 +93,4 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
-- Whether the THT/SMD answer should come from all documents of a module together (an idea of d's), and whether logos should be counted.
+- Whether the THT/SMD answer should come from all files of a module together (an idea of d's), and whether logos should be counted.
