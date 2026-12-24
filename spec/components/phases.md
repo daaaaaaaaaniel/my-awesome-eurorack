@@ -29,11 +29,15 @@
 
 ## Beta: as good as today or better, with less work for the computer
 
-- **What it is for:** it replaces today's scripts.
+- **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
+- **What it doesn't replace:** `data/repofile.py` with its file store, our private backup, and `data/backup_files.py`.
 - **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
-- **Finished when:** every difference from today's results is explained, d has seen the differences and says yes, the old scripts are gone, and `CLAUDE.md` describes the new program.
+- **Finished when:**
+  - every difference from today's results is explained, and d has seen the differences and says yes
+  - everything that reads a replaced file reads the new one. `data/backup_files.py` finds files for the backup through `comp_basis`, `part-observations.tsv` and `cpl-shipped.tsv`. Without the change, the backup misses files and nobody notices. The website's `site/build.py` reads replaced files too, and so do other scripts in `data/` that use `comp_basis`
+  - the replaced scripts are gone, and `CLAUDE.md` describes the new program
 
 ## Full version: what doesn't exist today
 

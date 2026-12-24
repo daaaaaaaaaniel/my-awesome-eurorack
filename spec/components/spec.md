@@ -53,8 +53,7 @@ Files that this page names without a folder are in `data/components/`.
 - **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others, and that repo keeps its earlier results. After an interruption, the finished repos stay finished.
 - **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules that don't come from a GitHub repo (d, 2026-12-23).
 - **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
-- **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
-- **Nothing is downloaded** without d's yes. The program names the missing files, with their size. `data/repofile.py` downloads a missing file by itself, so the program only asks it for files that are on the computer.
+- **The program gets every file through `data/repofile.py`,** which knows the backup, the file store and the files addressed to AI agents. That script isn't part of this program. The program only asks it for files that are on the computer, and names the missing ones with their size.
 
 **The list of files is saved and used again.** It is in `documents.tsv`, with one line for each file, also for files that are missing or can't be opened. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, the skipped folders, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file: a short code that changes when the file changes. A `.zip` file is opened once to see which files are in it.
 
@@ -66,7 +65,7 @@ Two things to know:
 **When a maker deletes something** (d, 2026-12-23):
 
 - **A single file:** its components no longer count.
-- **A whole repo, or all files of a module:** the module's results stay. The program goes on with the last recorded commit that had the files, and reads them from our private backup through `data/repofile.py`. The backup is only read, never changed or published.
+- **A whole repo, or all files of a module:** the module's results stay. The program goes on with the last recorded commit that had the files.
 
 # Step 2: Extract
 
@@ -129,7 +128,7 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 **A module is everything that has to be soldered to build it once.** So:
 
 - **All documents of one kind are put together,** because a module can be built from several boards.
-- **Backups** are only used when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
+- **A maker's backup copies** are only used when the module has no other board or schematic (d, 2026-09-28). A backup copy has `backup`, `autosave` or `-bak` in its path.
 - **Two files with the same contents** are one document.
 - **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their paths differ only in version numbers, such as `v1/main` and `v2/main`, or `main` and `main v2`. A version number stands after `v` or `rev`. A path without one is the oldest, because makers start to number with the second version.
 
@@ -169,7 +168,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 
 `parts-table.tsv` has one line for each group of equal components of one document and module. From the beta on, it replaces `data/part-observations.tsv`. A line has:
 
-- the module, the document, its kind, and whether it is used. Older versions and unused backups are in the table too
+- the module, the document, its kind, and whether it is used. Older versions and unused backup copies are in the table too
 - the fields of step 2, without position and rotation. Components are equal when all these fields except the reference are the same. The line names every reference, also one that occurs twice
 - `kind`, and `soldered`: `SMD`, `THT` or unknown
 - order numbers, in the column of their shop, with `lists/field-names.tsv`
