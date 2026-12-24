@@ -56,6 +56,8 @@ These are notes, not solutions. In the first four cases, two functions still wor
 - **Which files are missing:** `components` works this out for its results, and `download` has to know it too.
 - **Where a new module could be:** `components` reports boards and schematics that belong to no module, and `modules` looks for possible modules.
 
+**Proposal for the first two cases, not decided:** `modules` works out once, for all files, which of them belong to a module and which version counts. `components` and `details` only read it. The alpha doesn't depend on this.
+
 The rule doesn't settle the other two cases, because they aren't about a fact:
 
 - **Deleted files:** both `download` and `backup` keep files that a maker has deleted.
