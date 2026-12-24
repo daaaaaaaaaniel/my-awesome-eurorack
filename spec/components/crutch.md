@@ -109,7 +109,7 @@ The first four patterns help with [choosing the documents of a module](spec.md#w
 
 - **Solder stencils:** a board whose file name contains `stencil`, or gerbers whose name contains it.
 - **Front panels:** gerbers whose name contains `panel`, `faceplate` or `frontplate`. The words `panelized` and `panelised` don't count, because they mean a sheet with several copies of a board.
-- **What the name of gerbers is:** the name of the archive or the folder that they are directly in. If that is only called `gerber` or `gerbers`, the name of the folder above it. Folders further up don't count, because a folder such as `panel_and_expanders` can also hold real boards. Gerbers are also left out if every single file has the word in its name.
+- **What the name of gerbers is:** if all gerbers of an archive [belong together](#gerbers-layers-and-holes), the name of the archive, whatever its subfolders are called. Otherwise, the name of the folder that they are directly in. If this name is only `gerber` or `gerbers`, the name of the folder or archive above it counts. Those further up don't count, because a folder such as `panel_and_expanders` can also hold real boards. Gerbers are also left out if every single file has the word in its name.
 
 The program never leaves out the board file of a front panel because of its name. Some makers put components on such a board, so its components decide.
 
@@ -124,7 +124,9 @@ The program never leaves out the board file of a front panel because of its name
 |---|---|---|
 | `vca-stencil.kicad_pcb` | yes | |
 | `front-panel.kicad_pcb` | no | its components decide |
-| `gerbers/vca-panel.zip` | yes | |
+| `gerbers/vca-panel.zip` | yes | also if the gerbers are in a subfolder such as `CAM/GerberFiles/` |
+| `boards.zip!panel/` | yes | the folders of this archive count by themselves |
+| `boards.zip!main/` | no | |
 | `Panel/gerbers/` | yes | gerbers in a folder |
 | `panel_and_expanders/main/` | no | |
 | `vca_panelized.zip` | no | several copies of a real board |
