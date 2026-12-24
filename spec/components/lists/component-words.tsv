@@ -106,6 +106,8 @@ neopixel	panel hardware
 header	panel hardware	THT
 headers	panel hardware	THT
 pin header	panel hardware	THT
+pinheader	panel hardware	THT
+pinsocket	panel hardware	THT
 pinhead	panel hardware	THT
 pinhd	panel hardware	THT
 pin socket	panel hardware	THT
@@ -249,11 +251,3 @@ disc	other	THT
 0309	other	THT
 0411	other	THT
 socket	panel hardware	
-201		SMD
-402		SMD
-603		SMD
-805		SMD
-204	other	THT
-207	other	THT
-309	other	THT
-411	other	THT

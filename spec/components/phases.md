@@ -32,10 +32,13 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
 - Assembly templates and solder stencils count as boards.
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
+- When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
-- When a module has two similar boards, a placement file can be given to the wrong one. The same can happen when the right board is missing or unreadable.
+- When a module has two similar boards, a placement file or a schematic can be given to the wrong one.
+- When a schematic covers several boards, the generated BOM of the largest board has a warning that isn't justified. When a board and its schematic have less than half of their components in common, both get a BOM, but without a warning.
+- The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
 *What our saved list can't show*
@@ -57,9 +60,13 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
 - A passive module that shares a board with an SMD circuit is called SMD.
+- When modules share a board, the generated BOM of each one contains the components of all of them.
 
 *BOMs*
 
+- When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
+- A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
+- A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
 - A BOM in another language than English mostly leads to blanks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
@@ -85,7 +92,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **What it adds to the alpha:**
-  - **A more thorough THT/SMD answer. Only a proposal:** d hasn't decided which version brings it. The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' The answer could come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
+  - **A more thorough THT/SMD answer. Only a proposal:** d hasn't decided which version brings it. The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
@@ -111,12 +118,16 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 ## What the component program needs from our other scripts
 
-The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. It isn't decided whether a program of its own, the crawler, will be written for the downloading. [Its page](../crawler/spec.md) only collects what we already know. The component program relies on four things:
+The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. It isn't decided whether a program of its own, the crawler, will be written for the downloading. [Its page](../crawler/spec.md) only collects what we already know. The component program relies on five things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
 - **A repo index for each maker's repo.** This is our saved list of all files in the maker's repo, also of those that we have no copy of. There is one list for all our programs (d, 2026-12-24, see [the overview](../README.md#one-rule-for-all-functions)). The component program compares it with the local repo and so notices that a document is missing. It ignores files such as photos by itself, and a missing photo doesn't matter to it (d, 2026-12-23).
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a module, we keep its files, so that the module keeps its results. [The notes on the crawler](../crawler/spec.md#what-d-has-decided) have the exact rule.
+
+- **One list of the paths of files that are addressed to AI agents,** for all our programs.
+
+**Where the alpha gets these from:** all five exist today, in or through `data/repofile.py`. But the makers' files aren't in one folder for each repo. They are stored under their fingerprints, partly in the file store and partly in the private backup. So the alpha needs a small part that lists the files of a repo and opens one of them, and only this part has to change if a crawler is written. It must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
 
 Nothing looks for changes in the repos of our modules yet. Until something does, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later. The notes on the crawler also say [what has to happen](../crawler/spec.md#what-has-to-happen-when-a-maker-changes-something) before the component program can see a new file.
 

@@ -77,6 +77,10 @@ position y	y
 center y mm	y
 posy	y
 midy	y
+rotation	rotation
+rot	rotation
+angle	rotation
+orientation	rotation
 manufacturer	manufacturer
 manufacturer name	manufacturer
 mfr	manufacturer

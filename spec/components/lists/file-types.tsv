@@ -1,167 +1,167 @@
-ending	what to do
-kicad_pcb	open
-brd	open
-kicad_sch	open
-sch	open
-json	open
-html	open
-htm	open
-csv	open
-tsv	open
-xlsx	open
-xls	open
-ods	open
-pos	open
-txt	open
-md	open
-markdown	open
-rst	open
-zip	open
-tar	open
-tgz	open
-gz	open
-gbr	open
-ger	open
-gtl	open
-gbl	open
-gts	open
-gbs	open
-gtp	open
-gbp	open
-gto	open
-gbo	open
-gko	open
-gm1	open
-pho	open
-drl	open
-xln	open
-exc	open
-pdf	open
-doc	ignore
-docx	ignore
-odt	ignore
-rtf	ignore
-pages	ignore
-numbers	can't open yet
-pcbdoc	can't open yet
-schdoc	can't open yet
-prjpcb	ignore
-dsn	can't open yet
-dch	can't open yet
-dip	can't open yet
-fzz	can't open yet
-fz	can't open yet
-diy	can't open yet
-lay6	can't open yet
-lay	can't open yet
-epro	can't open yet
-eprj	can't open yet
-net	ignore
-xml	ignore
-rar	can't open yet
-7z	can't open yet
-tm7	can't open yet
-sch-bak	open
-kicad_pcb-bak	open
-png	ignore
-jpg	ignore
-jpeg	ignore
-gif	ignore
-webp	ignore
-bmp	ignore
-tif	ignore
-tiff	ignore
-heic	ignore
-svg	ignore
-ai	ignore
-eps	ignore
-psd	ignore
-xcf	ignore
-kicad_pro	ignore
-kicad_prl	ignore
-pro	ignore
-kicad_mod	ignore
-kicad_sym	ignore
-kicad_wks	ignore
-kicad_dru	ignore
-lib	ignore
-dcm	ignore
-lbr	ignore
-bck	ignore
-stl	ignore
-step	ignore
-stp	ignore
-scad	ignore
-f3d	ignore
-f3z	ignore
-3mf	ignore
-fcstd	ignore
-obj	ignore
-dxf	ignore
-fpd	ignore
-c	ignore
-cpp	ignore
-cc	ignore
-h	ignore
-hpp	ignore
-ino	ignore
-py	ignore
-js	ignore
-ts	ignore
-css	ignore
-rs	ignore
-go	ignore
-java	ignore
-asm	ignore
-s	ignore
-ld	ignore
-mk	ignore
-cmake	ignore
-sh	ignore
-bat	ignore
-hex	ignore
-bin	ignore
-elf	ignore
-uf2	ignore
-dfu	ignore
-map	ignore
-o	ignore
-a	ignore
-wav	ignore
-aif	ignore
-aiff	ignore
-mp3	ignore
-ogg	ignore
-flac	ignore
-mp4	ignore
-mov	ignore
-ttf	ignore
-otf	ignore
-woff	ignore
-woff2	ignore
-yml	ignore
-yaml	ignore
-toml	ignore
-ini	ignore
-cfg	ignore
-lock	ignore
-gitignore	ignore
-gitattributes	ignore
-gitmodules	ignore
-asb	open
-ast	open
-apr	open
-gpt	open
-gpb	open
-g1	open
-g2	open
-g3	open
-g4	open
-g5	open
-g6	open
-g7	open
-g8	open
-g9	open
-gm2	open
-gm3	open
-drd	open
+ending	what to do	can be
+kicad_pcb	open	board
+brd	open	board
+kicad_sch	open	schematic
+sch	open	schematic
+json	open	board, schematic
+html	open	iBOM, BOM
+htm	open	iBOM, BOM
+csv	open	BOM, placement file
+tsv	open	BOM, placement file
+xlsx	open	BOM, placement file
+xls	open	BOM, placement file
+ods	open	BOM, placement file
+pos	open	placement file
+txt	open	BOM, placement file
+md	open	BOM
+markdown	open	BOM
+rst	open	BOM
+zip	open	archive
+tar	open	archive
+tgz	open	archive
+gz	open	archive
+gbr	open	gerbers
+ger	open	gerbers
+gtl	open	gerbers
+gbl	open	gerbers
+gts	open	gerbers
+gbs	open	gerbers
+gtp	open	gerbers
+gbp	open	gerbers
+gto	open	gerbers
+gbo	open	gerbers
+gko	open	gerbers
+gm1	open	gerbers
+pho	open	gerbers
+drl	open	gerbers
+xln	open	gerbers
+exc	open	gerbers
+pdf	open	BOM
+doc	ignore	
+docx	ignore	
+odt	ignore	
+rtf	ignore	
+pages	ignore	
+numbers	can't open yet	BOM
+pcbdoc	can't open yet	board
+schdoc	can't open yet	schematic
+prjpcb	ignore	
+dsn	can't open yet	board, schematic
+dch	can't open yet	schematic
+dip	can't open yet	board
+fzz	can't open yet	board, schematic
+fz	can't open yet	board, schematic
+diy	can't open yet	board
+lay6	can't open yet	board
+lay	can't open yet	board
+epro	can't open yet	board, schematic
+eprj	can't open yet	board, schematic
+net	ignore	
+xml	ignore	
+rar	can't open yet	archive
+7z	can't open yet	archive
+tm7	can't open yet	board, schematic
+sch-bak	open	schematic
+kicad_pcb-bak	open	board
+png	ignore	
+jpg	ignore	
+jpeg	ignore	
+gif	ignore	
+webp	ignore	
+bmp	ignore	
+tif	ignore	
+tiff	ignore	
+heic	ignore	
+svg	ignore	
+ai	ignore	
+eps	ignore	
+psd	ignore	
+xcf	ignore	
+kicad_pro	ignore	
+kicad_prl	ignore	
+pro	ignore	
+kicad_mod	ignore	
+kicad_sym	ignore	
+kicad_wks	ignore	
+kicad_dru	ignore	
+lib	ignore	
+dcm	ignore	
+lbr	ignore	
+bck	ignore	
+stl	ignore	
+step	ignore	
+stp	ignore	
+scad	ignore	
+f3d	ignore	
+f3z	ignore	
+3mf	ignore	
+fcstd	ignore	
+obj	ignore	
+dxf	ignore	
+fpd	ignore	
+c	ignore	
+cpp	ignore	
+cc	ignore	
+h	ignore	
+hpp	ignore	
+ino	ignore	
+py	ignore	
+js	ignore	
+ts	ignore	
+css	ignore	
+rs	ignore	
+go	ignore	
+java	ignore	
+asm	ignore	
+s	ignore	
+ld	ignore	
+mk	ignore	
+cmake	ignore	
+sh	ignore	
+bat	ignore	
+hex	ignore	
+bin	ignore	
+elf	ignore	
+uf2	ignore	
+dfu	ignore	
+map	ignore	
+o	ignore	
+a	ignore	
+wav	ignore	
+aif	ignore	
+aiff	ignore	
+mp3	ignore	
+ogg	ignore	
+flac	ignore	
+mp4	ignore	
+mov	ignore	
+ttf	ignore	
+otf	ignore	
+woff	ignore	
+woff2	ignore	
+yml	ignore	
+yaml	ignore	
+toml	ignore	
+ini	ignore	
+cfg	ignore	
+lock	ignore	
+gitignore	ignore	
+gitattributes	ignore	
+gitmodules	ignore	
+asb	open	gerbers
+ast	open	gerbers
+apr	open	gerbers
+gpt	open	gerbers
+gpb	open	gerbers
+g1	open	gerbers
+g2	open	gerbers
+g3	open	gerbers
+g4	open	gerbers
+g5	open	gerbers
+g6	open	gerbers
+g7	open	gerbers
+g8	open	gerbers
+g9	open	gerbers
+gm2	open	gerbers
+gm3	open	gerbers
+drd	open	gerbers

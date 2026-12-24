@@ -36,7 +36,7 @@ A saved list doesn't show everything that a maker has published. The [known shor
 
 ## Ideas, not decided
 
-**Keep each maker's repo as a Git clone, and fetch what is new in every run.** This is an idea of d's (2026-12-24) for finding new modules in repos that we already have. d also asked whether a clone could contain only the files that we need. Git can do that. We have only tried it with a small invented repo, not with the makers' repos.
+**Keep each maker's repo as a Git clone, and fetch what is new in every run.** This is an idea of d's (2026-12-24) for finding new modules in repos that we already have. d also asked whether a clone could contain only the files that we need. Git can do that. Our lists of files are already made with step 1, by `data/repofile.py`. We have tried the other steps only with a small invented repo.
 
 1. A partial clone (`git clone --filter=blob:none --no-checkout`) has all file names and fingerprints, but no contents.
 2. A sparse checkout downloads only the files with the endings that we need. It can leave out files addressed to AI agents by their path.
