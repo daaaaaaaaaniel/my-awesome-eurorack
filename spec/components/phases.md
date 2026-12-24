@@ -6,6 +6,9 @@
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
 - **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch.md](crutch.md) adds the patterns that `spec.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
+- **Who writes it:** an external agent, in a clean room (d, 2026-12-24). It sees only the pages and some example files, not our old scripts. So it follows the specification and doesn't take over the faults of the old scripts.
+- **Language:** Python, and not Rust for now (d, 2026-12-24). Python has good tools for the many kinds of files, and the rules will change often. Speed matters less, because the program reads each document only once. If a step is too slow, it can be rewritten alone later, because the steps only hand files to each other.
+- **Where it runs:** in the project's Linux container (Ubuntu 24.04 and Python 3.12, with `pdftotext`, LibreOffice, and the Python packages `openpyxl` and `xlrd`). On d's computer itself, `pdftotext` isn't installed.
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** they are kept in our own repo (d, 2026-12-23), so they can become public. An agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
 - **Acceptable faults:** errors in the rules on [spec.md](spec.md), what the patterns in [crutch.md](crutch.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
@@ -49,7 +52,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *New modules that nobody notices*
 
 - A new module without a board or a schematic, for example one with only a BOM or gerbers.
-- A new module in a folder that `data/skips.tsv` names, or in a repo that has none of our modules.
+- A new module in a folder that `skips.tsv` names, or in a repo that has none of our modules.
 - A new module whose board replaces an old one under the same file name.
 - A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
@@ -124,14 +127,49 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that. It isn't decided whether a program of its own, the crawler, will be written for the downloading. [Its page](../crawler/spec.md) only collects what we already know. The component program relies on five things:
 
-- **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which extensions such files have.
-- **A repo index for each maker's repo.** This is our saved list of all files in the maker's repo, also of those that we have no copy of. There is one list for all our programs (d, 2026-12-24, see [the overview](../README.md#one-rule-for-all-functions)). The component program compares it with the local repo and so notices that a document is missing. It ignores files such as photos by itself, and a missing photo doesn't matter to it (d, 2026-12-23).
+- **Copies of the makers' files,** at least of all files that can be documents. `lists/file-types.tsv` says which extensions such files have.
+- **A repo index for each maker's repo.** This is our saved list of all files in the maker's repo, also of those that we have no copy of. There is one list for all our programs (d, 2026-12-24, see [the overview](../README.md#one-rule-for-all-functions)). From it, the component program knows that a document is missing. It ignores files such as photos by itself, and a missing photo doesn't matter to it (d, 2026-12-23).
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a module, we keep its files, so that the module keeps its results. [The notes on the crawler](../crawler/spec.md#what-d-has-decided) have the exact rule.
-
 - **One list of the paths of files that are addressed to AI agents,** for all our programs.
 
-**Where the alpha gets these from:** all five exist today, in or through `data/repofile.py`. But the makers' files aren't in one folder for each repo. They are stored under their fingerprints, partly in the file store and partly in the private backup. So the alpha needs a small part that lists the files of a repo and opens one of them, and only this part has to change if a crawler is written. It must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
+### The form of the input
+
+The program gets everything in one folder, the input folder. A script of ours fills it before each run. If a crawler is written, it can fill the same folder.
+
+| File | Columns |
+|---|---|
+| `repo-index/OWNER/REPO.tsv`, one for each maker's repo | `path`, `fingerprint`, `copy` |
+| `places.tsv` | `module`, `repo`, `folder`, `files` |
+| `skips.tsv` | `repo`, `path`, `reason` |
+| `agent-paths.tsv` | `kind`, `text` |
+
+All of them are text files in UTF-8. Tabs separate the columns, the first line names them, and quotation marks have no special meaning. `repo` is always written as `OWNER/REPO`.
+
+- **`repo-index`** has one line for each file in the maker's repo.
+  - `fingerprint` is Git's hash of the file. The program only compares it with the one from the last run.
+  - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. If it is empty, or if there is no file at this place, the file is missing.
+  - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
+- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space).
+- **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.
+- **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec.md](spec.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
+- **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
+
+  | `kind` | What `text` is |
+  |---|---|
+  | `file` | the whole name of the file |
+  | `end of file name` | the end of the file's name |
+  | `folder` | the whole name of any folder in the path |
+  | `folders` | two folders in the path, one directly inside the other, such as `docs/agents` |
+  | `begin of name` | the beginning of the name of the file, or of any folder in the path |
+
+If `places.tsv`, `skips.tsv` or `agent-paths.tsv` isn't there, if `agent-paths.tsv` is empty, or if not a single copy can be found, the program stops and says why. Otherwise, it could open files that it must not open, or every module would get a blank.
+
+The program only reads the input folder, and writes only into the output folder. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
+
+The input folder never goes to GitHub, because the full paths show where our copies are, also those in the private backup.
+
+**Where the alpha gets the input from:** everything except `places.tsv` exists today, in or through `data/repofile.py` and in `data/skips.tsv`. The script that fills the input folder must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
 
 Nothing looks for changes in the repos of our modules yet. Until something does, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later. The notes on the crawler also say [what has to happen](../crawler/spec.md#what-has-to-happen-when-a-maker-changes-something) before the component program can see a new file.
 

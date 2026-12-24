@@ -19,8 +19,8 @@ For each local repo, the program first reads all the documents, and then works o
 |---|---|
 | component program, the program | the program that this page specifies |
 | our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. It isn't decided whether a program of its own, [the crawler](../crawler/spec.md), will be written for the downloading |
-| local repo | our copy of the files from one maker's repo |
-| repo index | our saved list of all files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of, and files that don't matter for this program, such as photos |
+| local repo | our copy of the files from one maker's repo. The files don't have to be in one folder, because the repo index says where each copy is |
+| repo index | our saved list of all files in one maker's repo, with a fingerprint for each, and the place of our copy. It also names files that we have no copy of, and files that don't matter for this program, such as photos |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
 | module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
 | component | one thing that a document names or draws for a module, such as a resistor or a jack |
@@ -55,12 +55,14 @@ If something changes, the program makes only those things again that are made fr
 
 | Step | For each | What the program does | What it uses | What it makes |
 |---|---|---|---|---|
-| 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `data/skips.tsv` | document list (`documents.tsv`) |
+| 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `skips.tsv`, `agent-paths.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`), assembly grades (`grades.tsv`) |
 
-Everything in the last column is made by this program, in the folder `data/components/`. The local repos and the repo index come from our other scripts. [phases.md](phases.md) says where the alpha gets them. We maintain `data/places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders and files that don't belong to any module.
+The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/`.
+
+Everything else comes from the input folder, except for the word lists. The input folder contains the repo index of each maker's repo and three tables. `places.tsv` says which folder or files each module has. `skips.tsv` names folders and files that don't belong to any module. `agent-paths.tsv` has patterns for files that the program never opens. Our other scripts fill the input folder, but we decide ourselves what stands in `places.tsv`, `skips.tsv` and the word lists. [phases.md](phases.md#the-form-of-the-input) describes the exact form of the input.
 
 The program works on several local repos at the same time. If it fails on one of them, it continues with the others. For the local repo that failed, the results of the last successful run stay in use. If a run is interrupted, the next run continues with the local repos that weren't finished.
 
@@ -99,7 +101,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. It never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone. [phases.md](phases.md) says where the list of these paths is. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -129,12 +131,12 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 
 The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
 
-`places.tsv` and `data/skips.tsv` both name folders and files. For each document, the program uses the entry that fits it most closely: an entry for the file itself comes before one for its folder, and a folder comes before the folder that contains it.
+`places.tsv` and `skips.tsv` both name folders and files. For each document, the program uses the entry that fits it most closely: an entry for the file itself comes before one for its folder, and a folder comes before the folder that contains it.
 
 | Where the closest entry is | What the program does |
 |---|---|
 | in `places.tsv` | It notes in the document list which module the document belongs to. If several modules have this same entry, they share the document. Step 2 reads the document |
-| in `data/skips.tsv` | It leaves the document out, because we have decided that no module needs it. If `places.tsv` has the same entry, `places.tsv` counts |
+| in `skips.tsv` | It leaves the document out, because we have decided that no module needs it. If `places.tsv` has the same entry, `places.tsv` counts |
 | There is none | It lists the document as belonging to no module. Step 2 doesn't read it |
 
 Only step 1 works this out and uses `places.tsv`. All later steps read it from the document list, so they can't disagree about it.
@@ -146,13 +148,13 @@ A maker can add a new module to a repo that we already have. The program sees it
 - **Boards and schematics that belong to no module.** The program doesn't use them. The report has one line for each folder that contains some. It leaves out other documents, because a single `.csv` file rarely means a new module.
 - **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and old versions.
 
-This also holds for boards and schematics that are missing or unreadable. The report doesn't hold up any result. An entry disappears as soon as somebody has decided where the document belongs. The decision goes into `places.tsv` if the document belongs to a module, and into `data/skips.tsv` if it doesn't.
+This also holds for boards and schematics that are missing or unreadable. The report doesn't hold up any result. An entry disappears as soon as somebody has decided where the document belongs. The decision goes into `places.tsv` if the document belongs to a module, and into `skips.tsv` if it doesn't.
 
 The same report names file extensions that aren't in the word list `file-types.tsv`, and local repos on which the program failed.
 
 ## How does the program notice that a document is missing or unreadable?
 
-In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it is used for several kinds, the program lists the file, but doesn't know whether it is a document at all. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
+In every run, the program goes through the repo index. If it names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it is used for several kinds, the program lists the file, but doesn't know whether it is a document at all. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
 
 If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. If a document consists of several files and one of them is missing or unreadable, the whole document is.
 
@@ -543,7 +545,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 # When the program runs again
 
-`python3 data/components/update.py` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `data/skips.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome.
+`python3 data/components/update.py --input FOLDER --output FOLDER` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome.
 
 | What has changed | What the program does |
 |---|---|
