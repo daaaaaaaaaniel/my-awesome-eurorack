@@ -20,3 +20,5 @@
 - Compare a module's documents with each other, to find mistakes.
 - Open files of more drawing programs, such as Altium and DipTrace.
 - Decide whether logos should be counted (d).
+
+**Not decided yet:** how answers given by hand pass over to the rules.

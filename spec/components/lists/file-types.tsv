@@ -36,47 +36,47 @@ pho	open
 drl	open
 xln	open
 exc	open
-pdf	can't be used
-doc	can't be used
-docx	can't be used
-odt	can't be used
-rtf	can't be used
-pages	can't be used
-numbers	can't be used
-pcbdoc	can't be used
-schdoc	can't be used
-prjpcb	can't be used
-dsn	can't be used
-dch	can't be used
-dip	can't be used
-fzz	can't be used
-fz	can't be used
-diy	can't be used
-lay6	can't be used
-lay	can't be used
-epro	can't be used
-eprj	can't be used
-net	can't be used
-xml	can't be used
-rar	can't be used
-7z	can't be used
-tm7	can't be used
+pdf	open
+doc	ignore
+docx	ignore
+odt	ignore
+rtf	ignore
+pages	ignore
+numbers	can't open yet
+pcbdoc	can't open yet
+schdoc	can't open yet
+prjpcb	ignore
+dsn	can't open yet
+dch	can't open yet
+dip	can't open yet
+fzz	can't open yet
+fz	can't open yet
+diy	can't open yet
+lay6	can't open yet
+lay	can't open yet
+epro	can't open yet
+eprj	can't open yet
+net	ignore
+xml	ignore
+rar	can't open yet
+7z	can't open yet
+tm7	can't open yet
 sch-bak	open
 kicad_pcb-bak	open
-png	can't be used
-jpg	can't be used
-jpeg	can't be used
-gif	can't be used
-webp	can't be used
-bmp	can't be used
-tif	can't be used
-tiff	can't be used
-heic	can't be used
-svg	can't be used
-ai	can't be used
-eps	can't be used
-psd	can't be used
-xcf	can't be used
+png	ignore
+jpg	ignore
+jpeg	ignore
+gif	ignore
+webp	ignore
+bmp	ignore
+tif	ignore
+tiff	ignore
+heic	ignore
+svg	ignore
+ai	ignore
+eps	ignore
+psd	ignore
+xcf	ignore
 kicad_pro	ignore
 kicad_prl	ignore
 pro	ignore

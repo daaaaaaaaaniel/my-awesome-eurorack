@@ -17,51 +17,51 @@ dev board	accessory
 devboard	accessory	
 soundcard	accessory	
 esp 32 dev kit	accessory	
-slidepot	panel hardware	
-phonejack	panel hardware	
-mmled	panel hardware	
-power 16	panel hardware	
-power 10	panel hardware	
-avr icsp	panel hardware	
-icsp	panel hardware	
-pj 302	panel hardware	
-pj 302 m	panel hardware	
+slidepot	panel hardware	THT
+phonejack	panel hardware	THT
+mmled	panel hardware	THT
+power 16	panel hardware	THT
+power 10	panel hardware	THT
+avr icsp	panel hardware	THT
+icsp	panel hardware	THT
+pj 302	panel hardware	THT
+pj 302 m	panel hardware	THT
 tc 33	panel hardware	
 tc 33 x	panel hardware	
 talltrimmer	panel hardware	
 pb 6149	panel hardware	
-fe 08	panel hardware	
-ma 08	panel hardware	
-ma 05	panel hardware	
-ma 03	panel hardware	
-1 x 01	panel hardware	
-1 x 02	panel hardware	
-1 x 03	panel hardware	
-1 x 04	panel hardware	
-1 x 05	panel hardware	
-1 x 06	panel hardware	
-1 x 07	panel hardware	
-1 x 08	panel hardware	
-1 x 10	panel hardware	
-1 x 12	panel hardware	
-1 x 2	panel hardware	
-1 x 3	panel hardware	
-1 x 5	panel hardware	
-1 x 8	panel hardware	
-2 x 01	panel hardware	
-2 x 02	panel hardware	
-2 x 03	panel hardware	
-2 x 04	panel hardware	
-2 x 05	panel hardware	
-2 x 06	panel hardware	
-2 x 07	panel hardware	
-2 x 08	panel hardware	
-2 x 10	panel hardware	
-2 x 12	panel hardware	
-2 x 2	panel hardware	
-2 x 3	panel hardware	
-2 x 5	panel hardware	
-2 x 8	panel hardware	
+fe 08	panel hardware	THT
+ma 08	panel hardware	THT
+ma 05	panel hardware	THT
+ma 03	panel hardware	THT
+1 x 01	panel hardware	THT
+1 x 02	panel hardware	THT
+1 x 03	panel hardware	THT
+1 x 04	panel hardware	THT
+1 x 05	panel hardware	THT
+1 x 06	panel hardware	THT
+1 x 07	panel hardware	THT
+1 x 08	panel hardware	THT
+1 x 10	panel hardware	THT
+1 x 12	panel hardware	THT
+1 x 2	panel hardware	THT
+1 x 3	panel hardware	THT
+1 x 5	panel hardware	THT
+1 x 8	panel hardware	THT
+2 x 01	panel hardware	THT
+2 x 02	panel hardware	THT
+2 x 03	panel hardware	THT
+2 x 04	panel hardware	THT
+2 x 05	panel hardware	THT
+2 x 06	panel hardware	THT
+2 x 07	panel hardware	THT
+2 x 08	panel hardware	THT
+2 x 10	panel hardware	THT
+2 x 12	panel hardware	THT
+2 x 2	panel hardware	THT
+2 x 3	panel hardware	THT
+2 x 5	panel hardware	THT
+2 x 8	panel hardware	THT
 display	panel hardware	
 displays	panel hardware	
 lcd	panel hardware	
@@ -71,25 +71,25 @@ seven segment	panel hardware
 bar graph	panel hardware	
 bargraph	panel hardware	
 7 seg	panel hardware	
-potentiometer	panel hardware	
-pot	panel hardware	
+potentiometer	panel hardware	THT
+pot	panel hardware	THT
 trimpot	panel hardware	
 trimmer	panel hardware	
-pots	panel hardware	
-fader	panel hardware	
-slider	panel hardware	
-joystick	panel hardware	
-encoder	panel hardware	
-encoders	panel hardware	
-rotary encoder	panel hardware	
-rotary switch	panel hardware	
-jack	panel hardware	
-jacks	panel hardware	
-audiojack	panel hardware	
-thonkiconn	panel hardware	
-pj 301	panel hardware	
-pj 398	panel hardware	
-pj 366	panel hardware	
+pots	panel hardware	THT
+fader	panel hardware	THT
+slider	panel hardware	THT
+joystick	panel hardware	THT
+encoder	panel hardware	THT
+encoders	panel hardware	THT
+rotary encoder	panel hardware	THT
+rotary switch	panel hardware	THT
+jack	panel hardware	THT
+jacks	panel hardware	THT
+audiojack	panel hardware	THT
+thonkiconn	panel hardware	THT
+pj 301	panel hardware	THT
+pj 398	panel hardware	THT
+pj 366	panel hardware	THT
 switch	panel hardware	
 switches	panel hardware	
 sw	panel hardware	
@@ -103,34 +103,34 @@ cherry mx	panel hardware
 led	panel hardware	
 leds	panel hardware	
 neopixel	panel hardware	
-header	panel hardware	
-headers	panel hardware	
-pin header	panel hardware	
-pinhead	panel hardware	
-pinhd	panel hardware	
-pin socket	panel hardware	
+header	panel hardware	THT
+headers	panel hardware	THT
+pin header	panel hardware	THT
+pinhead	panel hardware	THT
+pinhd	panel hardware	THT
+pin socket	panel hardware	THT
 connector	panel hardware	
 connectors	panel hardware	
 conn	panel hardware	
-terminal	panel hardware	
-terminal block	panel hardware	
-box header	panel hardware	
-idc	panel hardware	
+terminal	panel hardware	THT
+terminal block	panel hardware	THT
+box header	panel hardware	THT
+idc	panel hardware	THT
 jst	panel hardware	
 usb	panel hardware	
 midi	panel hardware	
-din 5	panel hardware	
-rd 901	panel hardware	
-rk 09	panel hardware	
-rk 097	panel hardware	
-rv 09	panel hardware	
-alpha 9 mm	panel hardware	
-3296	panel hardware	
-3362	panel hardware	
-3386	panel hardware	
-slide potentiometer	panel hardware	
-slide pot	panel hardware	
-potentiometers	panel hardware	
+din 5	panel hardware	THT
+rd 901	panel hardware	THT
+rk 09	panel hardware	THT
+rk 097	panel hardware	THT
+rv 09	panel hardware	THT
+alpha 9 mm	panel hardware	THT
+3296	panel hardware	THT
+3362	panel hardware	THT
+3386	panel hardware	THT
+slide potentiometer	panel hardware	THT
+slide pot	panel hardware	THT
+potentiometers	panel hardware	THT
 heatsink	accessory	
 heat sink	accessory	
 screw	accessory	

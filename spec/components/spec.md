@@ -22,7 +22,7 @@ Files that this page names without a folder are in `data/components/`.
 
 **Three rules for everything**
 
-1. **Save what the file says.** Don't correct it and don't judge it.
+1. **Save what the file says.** Don't correct it. What the file doesn't say stays blank.
 2. **Don't guess.** When the files don't settle a result, it stays blank, and the reason is saved with it. The program never waits for anybody.
 3. **Do again only what changed.**
 
@@ -30,14 +30,15 @@ Files that this page names without a folder are in `data/components/`.
 
 | Document | File types | What it is used for | Prototype |
 |---|---|---|---|
-| Board | KiCad, Eagle, EasyEDA | all four results | yes |
-| Interactive BOM (iBOM) | web page made by KiCad's iBOM plug-in | THT/SMD answer, parts table | yes |
-| BOM | spreadsheet, `.csv`, text, web page | THT/SMD answer, parts table, assembly grade | yes |
+| Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all four results | yes |
+| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | THT/SMD answer, parts table | yes |
+| BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html` | THT/SMD answer, parts table, assembly grade | yes |
 | BOM in a PDF | `.pdf` that contains text | the same as any other BOM | no |
-| Schematic | KiCad, Eagle, EasyEDA | THT/SMD answer, parts table, generated BOM | no |
-| Placement file | `.csv`, `.pos`, spreadsheet | parts table, assembly grade | no |
-| Gerbers | gerber and drill files | THT/SMD answer | no |
-| Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` ... | not used | no |
+| Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | THT/SMD answer, parts table, generated BOM | no |
+| Placement file | `.csv`, `.pos`, `.txt`, `.xlsx`, `.xls` | parts table, assembly grade | no |
+| Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer | no |
+| Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used | no |
+| Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used | no |
 
 [phases.md](phases.md) says what is built when.
 
@@ -45,9 +46,9 @@ Files that this page names without a folder are in `data/components/`.
 
 - **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others.
 - **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module.
-- **`lists/file-types.tsv`** says which file endings are opened. The program reports endings that aren't in the file.
+- **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
 - **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
-- **Nothing is downloaded** without d's yes. The program names the files that are missing, with their size.
+- **Nothing is downloaded** without d's yes. The program names the missing files, with their size.
 
 # Step 2: Extract
 
@@ -67,15 +68,15 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 | `other` | `Tolerance=1%` | everything else that the file says about the component, under the maker's own name |
 
 - **The contents show what a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM.
-- **A blank** means that the file doesn't say.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
-- **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
+- **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. When this is true of several columns, the one with the most different references is taken, because package names such as `R0805` repeat. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
+- **A BOM line without references** counts as many components as its quantity says.
 - **A column that isn't recognised** goes to `other`. A BOM without a recognised column for references or quantities settles no result, and neither does a line without both.
 - **Gerbers** name no components. The program only saves whether the board can have flat pads: `no` when every opening in the paste layer, or in the mask layer, lies on a drilled hole.
 
-**Boards, schematics and iBOMs are counted twice.** The second count is a plain search for the word that begins a component in this type of file. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
+**Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row, and each of them must have given at least one line. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
-**When a file can't be opened,** the components saved from it earlier stay. The other files go on.
+**When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay.
 
 `documents.tsv` has one line for each file: its path, the kind of document, a fingerprint (a short code that changes when the file changes), both counts, and what went wrong.
 
@@ -84,7 +85,6 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 - KiCad: makers can rename the copper layers, so the names come from the board's own layer table.
 - KiCad: the sheets of one schematic are separate files. One sheet can be used several times, each time with other references.
 - Schematics: a chip drawn in several units (`U1A`, `U1B`, `U1.1`) is one component. Signs for supply voltages and ground aren't components.
-- `.sch` and `.brd` files can come from several programs.
 - Every sheet of a spreadsheet is a table of its own.
 
 ### Examples: `references(cell)`
@@ -108,11 +108,9 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 - **All documents of one kind are put together,** because a module can be built from several boards.
 - **Backups** are only used when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
-- **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their names differ only in the version, such as `Mixer v1` and `Mixer v2`. A version is a number after `v` or `rev`. A name without one is the oldest.
-- **A component that is in two documents is counted once.** It is the same component when its reference and its value are the same; without a reference it is never the same. So a copy of a board adds nothing. Two boards can each have their own R1 with 10k; then one is missing from the count, but not from the parts table or the generated BOMs.
-- **When one of the two documents shows this component as SMD and the other as THT,** its mounting is unknown.
-
-For example, a module uses the components of `main.kicad_pcb` and `control.kicad_pcb`. When the maker adds `main v2.kicad_pcb`, that one replaces `main.kicad_pcb`.
+- **Two files with the same contents** are one document.
+- **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their paths differ only in version numbers, such as `v1/main` and `v2/main`, or `main` and `main v2`. A version number stands after `v` or `rev`. A path without one is the oldest, because makers start to number with the second version.
+- **When two documents of one kind have a component with the same reference and the same value,** it can be one component that is drawn twice, or two components. Nothing shows which, so step 4 looks at both cases. Components without a reference are always different ones.
 
 # Step 4: Work out
 
@@ -131,7 +129,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | `accessory` | knob, screw, heatsink, ready-made plug-in board |
 | `not a component` | hole, logo, test point, wire pad, anything with fewer than two pads |
 
-**SMD or THT:** a component with a flat pad is SMD, one with only drilled pads is THT. When the file shows no pads, `lists/component-words.tsv` or the field `mounting` says it. For example, `0805` is SMD and `axial` is THT.
+**SMD or THT:** a component with a flat pad is SMD, one with only drilled pads is THT. When the file shows no pads, `lists/component-words.tsv` or the field `mounting` says it. For example, `0805` is SMD, and `axial` and `jack` are THT. An LED can be either, so its mounting stays unknown.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -144,6 +142,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | `boards:TEENSY_DIL28` | | U2 | 0 | 28 | accessory THT |
 | `0603` | 10nF | C1 | | | part SMD |
 | | 10k | R4 | | | part |
+| | LED 3mm red | D1 | | | panel hardware |
 
 ## THT/SMD answer
 
@@ -157,10 +156,19 @@ The answer comes from one kind of document. The program tries them in this order
 
 - **Transistors and panel hardware** never count as THT parts (d, 2026-09-26). But an SMD LED does make a module `SMD`.
 - **Accessories and things that aren't components** are left out.
-- **What isn't certain:** unknown components, unknown mountings, and components marked `not fitted`, `not in BOM` or `board only`, because the builder may have to solder them. The answer only stands when it would be the same in every case. Otherwise it is blank, and the reason names the components.
-- **Panel hardware with an unknown mounting** is left out. Most BOMs name a jack without saying more.
 - **Gerbers** can only give the answer `THT`, when the board can't have flat pads.
-- **When a board and a BOM disagree,** the board settles the answer. The parts table shows what each of them says.
+- **When a board and a BOM disagree,** nothing is corrected. Both are saved as they are, and the parts table shows both. The THT/SMD answer follows the first kind in the order above, so the board.
+
+**The answer only stands when it is the same in every case that the files allow.** Otherwise it is blank, and the reason names the components.
+
+| What the files leave open | The cases |
+|---|---|
+| a component is unknown | it is a THT part, an SMD part or nothing that counts. Its pads, when they are known, rule some of these out |
+| a mounting is unknown | SMD or THT. With the letters `U` or `IC` it can be a THT chip |
+| a component is marked `not fitted`, `not in BOM` or `board only` | the builder solders it, or doesn't |
+| two documents of one kind have the same reference with the same value | it is one component, or two |
+
+**A file that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind of document settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
 **What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. The main table is built from it. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. The sentence that people read as evidence is made from these fields, and no program reads it.
 
@@ -175,6 +183,7 @@ The answer comes from one kind of document. The program tries them in this order
 | `42 part SMD, 12 transistor THT` | SMD | |
 | `3 part THT, 2 panel hardware SMD` | SMD | two tiny LEDs |
 | `10 part THT, 3 part` | | the three could be SMD |
+| `10 part THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 part SMD, 2 part THT, 3 part` | SMD | at most five THT parts |
 
 ## Parts table
@@ -185,7 +194,7 @@ The answer comes from one kind of document. The program tries them in this order
 
 `data/derived-boms/`, for every module without a BOM that the program can use.
 
-- Each board that step 3 uses gets its own BOM, so an older version gets none. Without a board, each schematic does.
+- Each board that step 3 uses gets its own BOM. Without a board, each schematic does.
 - When a board has a reference that its schematic doesn't have, or the other way round, two BOMs are made, one from each. Both carry a warning, in a field of its own, that names these references (d, 2026-09-28).
 - A BOM lists everything that has to be bought, also panel hardware and accessories. Components marked `not fitted` stand at the end.
 - Each BOM names the file it was made from, and its link says that we made it.
@@ -212,7 +221,7 @@ Only SMD components are judged. When the maker provides a placement file for the
 - `python3 data/components/update.py` does all four steps from start to end. Building the main table starts it.
 - Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
 - A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. A module's new place only changes results.
-- For example, when a maker changes a BOM, only this BOM is opened again. Its lines in the parts table are replaced, and an answer that came from the board stays.
+- For example, when a maker changes a BOM, only this BOM is opened again and only its lines in the parts table change. An answer that came from the board stays.
 - New answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
 - A mistake is corrected in a rule or a word list.
 
@@ -220,5 +229,4 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 - This page is changed first, then the code.
 - Examples aren't rules. `python3 spec/components/spec_test.py` tries them on the program.
-- The files in `lists/` belong to this page.
 - After a change, an agent reads the whole page to find contradictions.
