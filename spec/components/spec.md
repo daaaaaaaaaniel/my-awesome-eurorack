@@ -1,4 +1,6 @@
-# Component program: specification
+# Component program: specification of the alpha
+
+**This page describes the alpha,** the first version of the program. Its rules are a first version too, and some of them are still wrong. Building the alpha shows which ones. Then this page is corrected, and the beta is built from the corrected page. [phases.md](phases.md) describes the versions and lists the errors we already know of.
 
 # Overview
 
@@ -39,8 +41,6 @@ Files that this page names without a folder are in `data/components/`.
 | Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer |
 | Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used |
 | Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used |
-
-This page describes the alpha and the beta, which follow the same rules. The alpha may still lack parts of it, the beta may not. What it says about the main table and the merge into `main` begins with the beta. [phases.md](phases.md) says what each version is for. The full version gets a specification of its own.
 
 # Step 1: Find
 
@@ -101,7 +101,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 # Step 3: Choose
 
-**Every module has a place in its repo:** a folder, or files when several modules share a folder. The module list (`data/modules.tsv`) names the place.
+**Every module has a place in its repo:** a folder, or files when several modules share a folder. In the alpha, `places.tsv` names the place of every module. A script fills it once from what is recorded today. From the beta on, the place is a field of the module list (`data/modules.tsv`).
 
 - **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
 - **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so step 4 looks at all cases. The parts table and the generated BOMs name the modules that share a file.
@@ -173,7 +173,7 @@ The answer comes from one kind of document. The program tries them in this order
 
 **A file that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind of document settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
-**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. The main table is built from it. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. The sentence that people read as evidence is made from these fields, and no program reads it.
+**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. From the beta on, the main table is built from it. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. From the beta on, the sentence that people read as evidence is made from these fields, and no program reads it.
 
 ### Examples: `answer(components)`
 
@@ -191,11 +191,11 @@ The answer comes from one kind of document. The program tries them in this order
 
 ## Parts table
 
-`data/part-observations.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2, but without position and rotation. Components are equal when all these fields except the reference are the same. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`.
+`parts-table.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2, but without position and rotation. Components are equal when all these fields except the reference are the same. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`. From the beta on, this table replaces `data/part-observations.tsv`.
 
 ## Generated BOM
 
-`data/derived-boms/`, for every module without a BOM that the program can use.
+`generated-boms/`, for every module without a BOM that the program can use. From the beta on, this folder replaces `data/derived-boms/`.
 
 - Each board that step 3 uses gets its own BOM. Without a board, each schematic does.
 - When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
@@ -221,11 +221,11 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 # Keeping everything up to date
 
-- `python3 data/components/update.py` does all four steps from start to end. Building the main table starts it.
+- `python3 data/components/update.py` does all four steps from start to end. From the beta on, building the main table starts it.
 - Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
 - A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. A module's new place only changes results.
 - For example, when a maker changes a BOM, only this BOM is opened again and only its lines in the parts table change. An answer that came from the board stays.
-- New answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
+- From the beta on, new answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
 - A mistake is corrected in a rule or a word list.
 
 # How this page is used

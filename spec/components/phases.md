@@ -5,15 +5,30 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec.md](spec.md), so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
-- **Acceptable faults:** wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
+- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But parts may still be missing (d, 2026-12-23).
+- **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
-- **Finished when:** the program runs from start to end and shows whether the shape works.
+- **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
+
+**Errors we already know of**
+
+- Displays and test sockets in the shape of a DIP chip are taken for chips.
+- Footprints that take an SMD or a THT part are taken for SMD.
+- Ordinary jacks drawn on flat pads are taken for SMD.
+- Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
+- A passive module that shares a board with an SMD circuit is called SMD.
+- A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
+- Two boards that differ only in the version number can be different circuits. Then one of them is left out.
+- Boards of other designs in a module's folder count for the module when no module is recorded for them.
+- Assembly templates and solder stencils count as boards.
+- A size guide printed on a board, with one footprint of each size, counts as parts.
+- A wrongly read value isn't noticed by the program.
+- One module (p1155) gets too many THT parts. The cause is only partly known.
 
 ## Beta: as good as today or better, with less work for the computer
 
 - **What it is for:** it replaces today's scripts.
-- **What it contains:** everything on [spec.md](spec.md), with the errors of the alpha corrected and its gaps filled. First, the old scripts are searched for anything that the alpha forgot (d, 2026-12-23).
+- **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:** every difference from today's results is explained, d has seen the differences and says yes, the old scripts are gone, and `CLAUDE.md` describes the new program.
