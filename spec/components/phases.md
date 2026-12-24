@@ -43,7 +43,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
-- When a module has two boards and one of them exists only as a backup, this board is left out. By d's rule (2026-09-28), a backup is only left out if its original is there too.
+- When a maker has renamed a board, a backup with the old name counts as a further board.
+- When a module has several backups of a board, but not the original, each of them counts as a board, unless they have version numbers.
 
 *What our saved list can't show*
 
@@ -105,9 +106,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - How to recognise a solder stencil, or the gerbers of a front panel.
 - How a heading is compared with the words in `field-names.tsv`.
 - Which cells mean yes in a column such as 'DNP', and which mean no in one such as 'Populate'.
-- That columns with positions can only be recognised by their heading.
 - What happens if a file, such as a README, contains several tables.
-- What exactly a version number is, for example in `v1b`, `v1.10` or `psu_v2_170`.
+- Whether the program opens an archive that is inside another archive.
 
 ## Beta: as good as today or better, with less work for the computer
 

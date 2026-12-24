@@ -61,7 +61,7 @@ There are four different reasons why the program can lack information for a resu
 | incomplete | The program can read the document, but the document doesn't say enough for this result | a BOM without packages | Usually only the maker | It gives a result only if the result is the same in every possible case |
 | not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |
 
-- **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for an old version, a backup or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one.
+- **The program waits only for a missing file that it needs.** That is a board or a schematic that it would use for the result. It doesn't wait for a document that step 3 leaves out, such as an old version or an identical copy. It doesn't wait for a file in a format that it can't open either, because a copy wouldn't help. It treats such a file like an unreadable one.
 - **A document that an earlier run has read counts as readable for all results,** also if its file is missing now, or if the maker has changed the file and the program can't read it any more. [Step 2](#what-if-a-document-that-was-read-before-is-now-missing-or-unreadable) has the exact rule.
 - **For some missing files, nobody knows whether they are documents,** for example a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
 - **Whether a document is incomplete depends on the result.** A BOM without packages is incomplete for the THT/SMD answer, but it can be enough to order the components. So the program never calls a document incomplete in general. It names the result that it couldn't work out and the information that it would need.
@@ -144,7 +144,7 @@ Only step 1 works this out and uses `places.tsv`. All later steps read it from t
 A maker can add a new module to a repo that we already have. The program sees its files only after our other scripts have fetched them, together with the newer repo index. Even then, our tables don't know this module, so without a warning nobody would notice it (d, 2026-12-24). That is why the program ends each run with a report. It lists two groups of documents:
 
 - **Boards and schematics that belong to no module.** The program doesn't use them. The report has one line for each folder that contains some. It leaves out other documents, because a single `.csv` file rarely means a new module.
-- **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and backups.
+- **New boards and schematics in the folder of a module.** A board or schematic is new if it is in the folder, but `places.tsv` doesn't name it. It can be a new version, a second board of this module, or a new module, and the program can't tell which. It uses the document for the module in whose folder it is, and the results of this module name it as new. The report leaves out documents that step 3 doesn't use, such as identical copies and old versions.
 
 This also holds for boards and schematics that are missing or unreadable. The report doesn't hold up any result. An entry disappears as soon as somebody has decided where the document belongs. The decision goes into `places.tsv` if the document belongs to a module, and into `data/skips.tsv` if it doesn't.
 
@@ -216,7 +216,7 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 BOMs and placement files are tables, and every maker arranges them differently. So the program first has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
-2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Descriptions, manufacturers, part numbers and order numbers have no typical form.
+2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
 
 | Information | Typical form of a cell |
 |---|---|
@@ -263,8 +263,8 @@ This section covers how the program chooses the documents of a module, how it co
 The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
 1. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
-2. **Backups:** it leaves out a maker's backup if the module has a board or a schematic that isn't a backup (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
-3. **Old versions:** if several paths differ only in a version number, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. It recognises a version number by a `v` or `rev` in front of it. A path without a version number is the oldest version, because makers usually start to number with the second one. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
+2. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path. The original isn't a backup and has the same file name, apart from these words and from version numbers. If a backup has no original, the program uses it like any other document.
+3. **Old versions:** if several paths differ only in a version number, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. The next section says how it recognises versions. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 4. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
@@ -283,10 +283,29 @@ The program uses all documents that are left:
 | `v1/main: A, v2/main: B, v3/main: A` | v3/main | the maker went back to the first version |
 | `v1/main: A, v2/main: empty` | v1/main | `v2` isn't drawn yet |
 | `main: A, backup/main: B` | main | |
+| `main: A, backup/control: B` | backup/control, main | the control board exists only as a backup |
+| `main_v2: B, backup/main_v1: A` | main_v2 | |
 | `main: empty, backup/main: A` | backup/main | |
 | `main: A, copy/main: A` | copy/main | either of them would do |
 
 The letter behind each path stands for the contents. Two documents with the same letter are identical.
+
+## How does the program recognise versions?
+
+- **What a version number is:** a number directly behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Capitals don't matter. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
+- **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers and the punctuation marks next to them.
+- **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
+
+### Examples: `newest(paths)`
+
+| paths | result | Remark |
+|---|---|---|
+| `v1/main, v2/main` | v2/main | |
+| `main, main_v2` | main_v2 | |
+| `main_v1.9, main_v1.10` | main_v1.10 | |
+| `main_rev3a, main_rev3b` | main_rev3b | |
+| `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
+| `mav1, mav2` | mav1, mav2 | no version numbers |
 
 ## When do two documents name the same component?
 
