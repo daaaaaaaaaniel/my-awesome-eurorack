@@ -112,7 +112,6 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 - **All other columns need a heading,** such as description, manufacturer, part number and order numbers. The heading also decides when two columns look the same.
 - **When the look and a known heading contradict each other,** the column is noted as not recognised.
 - **The heading row** is the row with the most known headings. When no row has any, there is no heading row, and every row is read.
-- **Spreadsheets drop zeros at the beginning.** `805` is saved as `0805` when the rest of the column looks like packages. No other value is changed.
 
 **Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row, or of all filled rows when there is none: each of them was either read or counted as not read. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
@@ -158,7 +157,7 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 
 The program looks up the component's words in `lists/component-words.tsv`, first in the footprint's name (without its library), then in the value. When neither has a known word, the letters of the reference decide, with `lists/reference-letters.tsv`. When several words fit, the one that stands higher in the file decides. When nothing fits, the component is unknown.
 
-Only whole words fit. A name is cut into words at every sign and between letters and digits: `R0805` holds the word `0805`, and `C120641` doesn't hold `1206`.
+Only whole words fit. A name is cut into words at every sign and between letters and digits: `R0805` holds the word `0805`, and `C120641` doesn't hold `1206`. A word of three digits only counts in a footprint: there, `805` is the package `0805`, because spreadsheets drop zeros at the beginning. In a value, it is a number.
 
 | Kind | What it is |
 |---|---|
@@ -181,6 +180,8 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | `parts:PinHeader_1x05` | | J1 | 0 | 5 | panel hardware THT |
 | `boards:TEENSY_DIL28` | | U2 | 0 | 28 | accessory THT |
 | `0603` | 10nF | C1 | | | part SMD |
+| `805` | 10nF | C2 | | | part SMD |
+| | 402 | R5 | | | part |
 | | 10k | R4 | | | part |
 | | LED 3mm red | D1 | | | panel hardware |
 
