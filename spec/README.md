@@ -19,8 +19,8 @@ This page gives an overview of the functions that the project needs, with one li
 | **backup** | keeps private copies of files that could disappear | no page yet |
 | **modules** | records which repos we take. It finds possible modules in them, and records what is a module, what isn't, and where the files of each module are | no page yet |
 | **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides and links | no page yet |
-| **table** | makes the main table, `eurorack-open-source.csv`, with one row for each module. It works nothing out itself, it only brings together what other functions have saved. From `components`, it takes only the THT/SMD answer. Everything else comes from `modules` and `details`. The parts table, the generated BOMs and the assembly grade aren't in the main table. It isn't decided whether the grade gets a column there | no page yet |
-| **website** | shows the modules, their details and their documents. It reads the main table. What isn't in there, it reads directly from the other functions: from `components`, the parts table, the generated BOMs, the assembly grade and the list of each module's documents; from `modules` and `details`, the evidence for what the main table says | no page yet |
+| **table** | makes the main table, `eurorack-open-source.csv`, with one row for each module. It works nothing out itself. It only brings together what other functions have saved: the THT/SMD answer from `components`, and everything else from `modules` and `details` | no page yet |
+| **website** | shows the modules, their details and their documents | no page yet |
 
 ## What has no place in this overview yet
 
