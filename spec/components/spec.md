@@ -271,9 +271,9 @@ A board and an iBOM come first because they show how each component is soldered.
 | two documents of one kind have the same reference with the same value | it is one component that is drawn twice, or two. Spaces and capitals don't make values different |
 | a document belongs to several modules | each of its components belongs to this module, or doesn't. At least one that isn't panel hardware, an accessory or a THT transistor does |
 
-**A document that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also those from other programs.
+**A document that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind settles nothing, and the next kind is tried. The answer then names the document, because it could have changed the answer. A missing file whose ending fits several kinds, such as `.csv`, doesn't stop any kind; the answer only names it. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also those from other programs.
 
-**What is saved:** `answers.tsv` has the answer of each module, the documents it comes from, and the reason for a blank. From the beta on, the main table (`eurorack-open-source.csv`) is built from it. The numbers that people see as evidence, such as the number of SMD components in each document, are counted from the parts table.
+**What is saved:** `answers.tsv` has the answer of each module, the documents it comes from, those that couldn't be opened but could have changed it, and the reason for a blank. From the beta on, the main table (`eurorack-open-source.csv`) is built from it. The numbers that people see as evidence, such as the number of SMD components in each document, are counted from the parts table.
 
 ### Examples: `answer(components)`
 
