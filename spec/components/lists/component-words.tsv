@@ -1,133 +1,251 @@
-word	kind
-arduino	plug-in board
-teensy	plug-in board
-daisy	plug-in board
-daisy seed	plug-in board
-pico	plug-in board
-raspberry pi pico	plug-in board
-esp 32 devkit	plug-in board
-blue pill	plug-in board
-bluepill	plug-in board
-xiao	plug-in board
-seeed	plug-in board
-breakout	plug-in board
-trinket	plug-in board
-beaglebone	plug-in board
-dev board	plug-in board
-devboard	plug-in board
-soundcard	plug-in board
-esp 32 dev kit	plug-in board
-display	display
-displays	display
-lcd	display
-oled	display
-7 segment	display
-seven segment	display
-bar graph	display
-bargraph	display
-7 seg	display
-potentiometer	panel hardware
-pot	panel hardware
-trimpot	panel hardware
-trimmer	panel hardware
-pots	panel hardware
-fader	panel hardware
-slider	panel hardware
-joystick	panel hardware
-encoder	panel hardware
-encoders	panel hardware
-rotary encoder	panel hardware
-rotary switch	panel hardware
-jack	panel hardware
-jacks	panel hardware
-audiojack	panel hardware
-thonkiconn	panel hardware
-pj 301	panel hardware
-pj 398	panel hardware
-pj 366	panel hardware
-switch	panel hardware
-switches	panel hardware
-sw	panel hardware
-button	panel hardware
-buttons	panel hardware
-pushbutton	panel hardware
-push button	panel hardware
-tact	panel hardware
-key	panel hardware
-cherry mx	panel hardware
-led	panel hardware
-leds	panel hardware
-neopixel	panel hardware
-header	panel hardware
-headers	panel hardware
-pin header	panel hardware
-pinhead	panel hardware
-pinhd	panel hardware
-pin socket	panel hardware
-socket	panel hardware
-connector	panel hardware
-connectors	panel hardware
-conn	panel hardware
-terminal	panel hardware
-terminal block	panel hardware
-box header	panel hardware
-idc	panel hardware
-jst	panel hardware
-usb	panel hardware
-midi	panel hardware
-din 5	panel hardware
-rd 901	panel hardware
-rk 09	panel hardware
-rk 097	panel hardware
-rv 09	panel hardware
-alpha 9 mm	panel hardware
-3296	panel hardware
-3362	panel hardware
-3386	panel hardware
-slide potentiometer	panel hardware
-slide pot	panel hardware
-potentiometers	panel hardware
-heatsink	mechanical
-heat sink	mechanical
-screw	mechanical
-standoff	mechanical
-spacer	mechanical
-knob	mechanical
-nut	mechanical
-washer	mechanical
-torx	mechanical
-knobs	mechanical
-screws	mechanical
-spacers	mechanical
-nuts	mechanical
-test point	test pad
-testpoint	test pad
-test pad	test pad
-testpad	test pad
-wire pad	wire pad
-wirepad	wire pad
-solder wire	wire pad
-solderwire	wire pad
-solder pad	wire pad
-touch pad	not a component
-touchpad	not a component
-logo	not a component
-fiducial	not a component
-mounting hole	not a component
-mountinghole	not a component
-net tie	not a component
-nettie	not a component
-frame	not a component
-oshw	not a component
-weee	not a component
-rohs	not a component
-ce mark	not a component
-symbol	not a component
-graphic	not a component
-label	not a component
-board outline	not a component
-solder jumper	not a component
-solder bridge	not a component
-solderjumper	not a component
-pcb outline	not a component
-kibuzzard	not a component
+word	kind	soldered
+arduino	accessory	
+teensy	accessory	
+daisy	accessory	
+daisy seed	accessory	
+pico	accessory	
+raspberry pi pico	accessory	
+esp 32 devkit	accessory	
+blue pill	accessory	
+bluepill	accessory	
+xiao	accessory	
+seeed	accessory	
+breakout	accessory	
+trinket	accessory	
+beaglebone	accessory	
+dev board	accessory	
+devboard	accessory	
+soundcard	accessory	
+esp 32 dev kit	accessory	
+slidepot	panel hardware	
+phonejack	panel hardware	
+mmled	panel hardware	
+power 16	panel hardware	
+power 10	panel hardware	
+avr icsp	panel hardware	
+icsp	panel hardware	
+pj 302	panel hardware	
+pj 302 m	panel hardware	
+tc 33	panel hardware	
+tc 33 x	panel hardware	
+talltrimmer	panel hardware	
+pb 6149	panel hardware	
+fe 08	panel hardware	
+ma 08	panel hardware	
+ma 05	panel hardware	
+ma 03	panel hardware	
+1 x 01	panel hardware	
+1 x 02	panel hardware	
+1 x 03	panel hardware	
+1 x 04	panel hardware	
+1 x 05	panel hardware	
+1 x 06	panel hardware	
+1 x 07	panel hardware	
+1 x 08	panel hardware	
+1 x 10	panel hardware	
+1 x 12	panel hardware	
+1 x 2	panel hardware	
+1 x 3	panel hardware	
+1 x 5	panel hardware	
+1 x 8	panel hardware	
+2 x 01	panel hardware	
+2 x 02	panel hardware	
+2 x 03	panel hardware	
+2 x 04	panel hardware	
+2 x 05	panel hardware	
+2 x 06	panel hardware	
+2 x 07	panel hardware	
+2 x 08	panel hardware	
+2 x 10	panel hardware	
+2 x 12	panel hardware	
+2 x 2	panel hardware	
+2 x 3	panel hardware	
+2 x 5	panel hardware	
+2 x 8	panel hardware	
+display	panel hardware	
+displays	panel hardware	
+lcd	panel hardware	
+oled	panel hardware	
+7 segment	panel hardware	
+seven segment	panel hardware	
+bar graph	panel hardware	
+bargraph	panel hardware	
+7 seg	panel hardware	
+potentiometer	panel hardware	
+pot	panel hardware	
+trimpot	panel hardware	
+trimmer	panel hardware	
+pots	panel hardware	
+fader	panel hardware	
+slider	panel hardware	
+joystick	panel hardware	
+encoder	panel hardware	
+encoders	panel hardware	
+rotary encoder	panel hardware	
+rotary switch	panel hardware	
+jack	panel hardware	
+jacks	panel hardware	
+audiojack	panel hardware	
+thonkiconn	panel hardware	
+pj 301	panel hardware	
+pj 398	panel hardware	
+pj 366	panel hardware	
+switch	panel hardware	
+switches	panel hardware	
+sw	panel hardware	
+button	panel hardware	
+buttons	panel hardware	
+pushbutton	panel hardware	
+push button	panel hardware	
+tact	panel hardware	
+key	panel hardware	
+cherry mx	panel hardware	
+led	panel hardware	
+leds	panel hardware	
+neopixel	panel hardware	
+header	panel hardware	
+headers	panel hardware	
+pin header	panel hardware	
+pinhead	panel hardware	
+pinhd	panel hardware	
+pin socket	panel hardware	
+connector	panel hardware	
+connectors	panel hardware	
+conn	panel hardware	
+terminal	panel hardware	
+terminal block	panel hardware	
+box header	panel hardware	
+idc	panel hardware	
+jst	panel hardware	
+usb	panel hardware	
+midi	panel hardware	
+din 5	panel hardware	
+rd 901	panel hardware	
+rk 09	panel hardware	
+rk 097	panel hardware	
+rv 09	panel hardware	
+alpha 9 mm	panel hardware	
+3296	panel hardware	
+3362	panel hardware	
+3386	panel hardware	
+slide potentiometer	panel hardware	
+slide pot	panel hardware	
+potentiometers	panel hardware	
+heatsink	accessory	
+heat sink	accessory	
+screw	accessory	
+standoff	accessory	
+spacer	accessory	
+knob	accessory	
+nut	accessory	
+washer	accessory	
+torx	accessory	
+knobs	accessory	
+screws	accessory	
+spacers	accessory	
+nuts	accessory	
+test point	not a component	
+testpoint	not a component	
+test pad	not a component	
+testpad	not a component	
+wire pad	wire pad	
+wirepad	wire pad	
+solder wire	wire pad	
+solderwire	wire pad	
+solder pad	wire pad	
+touch pad	not a component	
+touchpad	not a component	
+logo	not a component	
+fiducial	not a component	
+mounting hole	not a component	
+mountinghole	not a component	
+net tie	not a component	
+nettie	not a component	
+frame	not a component	
+oshw	not a component	
+weee	not a component	
+rohs	not a component	
+ce mark	not a component	
+symbol	not a component	
+graphic	not a component	
+label	not a component	
+board outline	not a component	
+solder jumper	not a component	
+solder bridge	not a component	
+solderjumper	not a component	
+pcb outline	not a component	
+kibuzzard	not a component	
+array	part	
+network	part	
+smd	part	SMD
+smt	part	SMD
+0201	part	SMD
+0402	part	SMD
+0603	part	SMD
+0805	part	SMD
+1206	part	SMD
+1210	part	SMD
+1812	part	SMD
+2010	part	SMD
+2512	part	SMD
+so	part	SMD
+soic	part	SMD
+sop	part	SMD
+ssop	part	SMD
+tssop	part	SMD
+msop	part	SMD
+vssop	part	SMD
+tsop	part	SMD
+vsop	part	SMD
+qfn	part	SMD
+vqfn	part	SMD
+wqfn	part	SMD
+dfn	part	SMD
+wson	part	SMD
+qfp	part	SMD
+lqfp	part	SMD
+tqfp	part	SMD
+plcc	part	SMD
+bga	part	SMD
+sot	part	SMD
+sod	part	SMD
+sma	part	SMD
+smb	part	SMD
+smc	part	SMD
+melf	part	SMD
+minimelf	part	SMD
+dpak	part	SMD
+d 2 pak	part	SMD
+to 252	part	SMD
+to 263	part	SMD
+smdip	part	SMD
+sc 70	part	SMD
+sc 88	part	SMD
+do 214	part	SMD
+sip 3	transistor	THT
+dip	chip	THT
+pdip	chip	THT
+cdip	chip	THT
+dil	chip	THT
+sip	chip	THT
+to 92	transistor	THT
+to 220	transistor	THT
+to 3	transistor	THT
+to 126	transistor	THT
+to 247	transistor	THT
+to 18	transistor	THT
+to 39	transistor	THT
+tht	part	THT
+through hole	part	THT
+axial	part	THT
+radial	part	THT
+do 41	part	THT
+do 35	part	THT
+do 201	part	THT
+do 27	part	THT
+disc	part	THT
+0204	part	THT
+0207	part	THT
+0309	part	THT
+0411	part	THT
+socket	panel hardware	

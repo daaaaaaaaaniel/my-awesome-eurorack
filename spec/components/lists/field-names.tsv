@@ -1,0 +1,183 @@
+name	meaning
+reference	reference
+references	reference
+ref	reference
+refs	reference
+refdes	reference
+ref des	reference
+designator	reference
+designators	reference
+reference designator	reference
+reference designators	reference
+quantity	quantity
+quantities	quantity
+qty	quantity
+amount	quantity
+count	quantity
+pcs	quantity
+pieces	quantity
+number of parts	quantity
+quantity per board	quantity
+qty per board	quantity
+value	value
+values	value
+val	value
+footprint	footprint
+package	footprint
+footprint name	footprint
+pcb footprint	footprint
+case	footprint
+case package	footprint
+package type	footprint
+pattern	footprint
+housing	footprint
+size	footprint
+mounting	mounting
+mount	mounting
+mounting type	mounting
+mount type	mounting
+smt type	mounting
+smd tht	mounting
+tht smd	mounting
+technology	mounting
+dnp	not fitted
+dnf	not fitted
+do not fit	not fitted
+do not place	not fitted
+do not populate	not fitted
+do not install	not fitted
+do not mount	not fitted
+fitted	fitted
+populate	fitted
+populated	fitted
+place	fitted
+placed	fitted
+install	fitted
+mounted	fitted
+side	side
+layer	side
+board side	side
+x	x
+mid x	x
+pos x	x
+center x	x
+centre x	x
+x position	x
+position x	x
+center x mm	x
+posx	x
+midx	x
+y	y
+mid y	y
+pos y	y
+center y	y
+centre y	y
+y position	y
+position y	y
+center y mm	y
+posy	y
+midy	y
+manufacturer	manufacturer
+manufacturer name	manufacturer
+mfr	manufacturer
+mfr name	manufacturer
+mfg	manufacturer
+manf	manufacturer
+mf	manufacturer
+mpn	part number
+mfr pn	part number
+mfr part	part number
+mfr part number	part number
+mfg part	part number
+mfg part number	part number
+manufacturer part	part number
+manufacturer part number	part number
+manufacturer part no	part number
+manufacturer pn	part number
+part number manufacturer	part number
+lcsc	lcsc
+lcsc part	lcsc
+lcsc part number	lcsc
+lcsc part no	lcsc
+lcsc pn	lcsc
+lcsc sku	lcsc
+lcsc number	lcsc
+lcsc order number	lcsc
+jlcpcb	lcsc
+jlcpcb part	lcsc
+jlcpcb part number	lcsc
+jlcpcb part no	lcsc
+jlcpcb pn	lcsc
+jlcpcb sku	lcsc
+jlcpcb number	lcsc
+jlcpcb order number	lcsc
+jlc	lcsc
+jlc part	lcsc
+jlc part number	lcsc
+jlc part no	lcsc
+jlc pn	lcsc
+jlc sku	lcsc
+jlc number	lcsc
+jlc order number	lcsc
+mouser	mouser
+mouser part	mouser
+mouser part number	mouser
+mouser part no	mouser
+mouser pn	mouser
+mouser sku	mouser
+mouser number	mouser
+mouser order number	mouser
+digikey	digikey
+digikey part	digikey
+digikey part number	digikey
+digikey part no	digikey
+digikey pn	digikey
+digikey sku	digikey
+digikey number	digikey
+digikey order number	digikey
+digi key	digikey
+digi key part	digikey
+digi key part number	digikey
+digi key part no	digikey
+digi key pn	digikey
+digi key sku	digikey
+digi key number	digikey
+digi key order number	digikey
+tayda	tayda
+tayda part	tayda
+tayda part number	tayda
+tayda part no	tayda
+tayda pn	tayda
+tayda sku	tayda
+tayda number	tayda
+tayda order number	tayda
+part number	other order number
+part no	other order number
+partnumber	other order number
+pn	other order number
+order code	other order number
+order number	other order number
+order no	other order number
+sku	other order number
+supplier part	other order number
+supplier part number	other order number
+farnell	other order number
+newark	other order number
+reichelt	other order number
+conrad	other order number
+arrow	other order number
+thonk	other order number
+rs components	other order number
+tme	other order number
+octopart	other order number
+aliexpress	other order number
+musikding	other order number
+synthcube	other order number
+futurlec	other order number
+ki	ignore
+sim	ignore
+spice	ignore
+sheetname	ignore
+sheetfile	ignore
+sheet name	ignore
+sheet file	ignore

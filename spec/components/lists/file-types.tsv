@@ -1,167 +1,167 @@
-ending	treatment
-kicad_pcb	drawing
-brd	drawing
-kicad_sch	drawing
-sch	drawing
-json	look inside
-html	look inside
-htm	look inside
-csv	look inside
-tsv	look inside
-xlsx	look inside
-xls	look inside
-ods	look inside
-pos	look inside
-txt	look inside
-md	look inside
-markdown	look inside
-rst	look inside
-zip	archive
-tar	archive
-tgz	archive
-gz	archive
-gbr	look inside
-ger	look inside
-gtl	look inside
-gbl	look inside
-gts	look inside
-gbs	look inside
-gtp	look inside
-gbp	look inside
-gto	look inside
-gbo	look inside
-gko	look inside
-gm1	look inside
-pho	look inside
-drl	look inside
-xln	look inside
-exc	look inside
-pdf	needs a transcript
-doc	needs a transcript
-docx	needs a transcript
-odt	needs a transcript
-rtf	needs a transcript
-pages	needs a transcript
-numbers	needs a transcript
-pcbdoc	can't open yet
-schdoc	can't open yet
-prjpcb	can't open yet
-dsn	can't open yet
-dch	can't open yet
-dip	can't open yet
-fzz	can't open yet
-fz	can't open yet
-diy	can't open yet
-lay6	can't open yet
-lay	can't open yet
-epro	can't open yet
-eprj	can't open yet
-net	can't open yet
-xml	can't open yet
-rar	can't open yet
-7z	can't open yet
-tm7	can't open yet
-sch-bak	drawing
-kicad_pcb-bak	drawing
-png	picture
-jpg	picture
-jpeg	picture
-gif	picture
-webp	picture
-bmp	picture
-tif	picture
-tiff	picture
-heic	picture
-svg	picture
-ai	picture
-eps	picture
-psd	picture
-xcf	picture
-kicad_pro	no document
-kicad_prl	no document
-pro	no document
-kicad_mod	no document
-kicad_sym	no document
-kicad_wks	no document
-kicad_dru	no document
-lib	no document
-dcm	no document
-lbr	no document
-bck	no document
-stl	no document
-step	no document
-stp	no document
-scad	no document
-f3d	no document
-f3z	no document
-3mf	no document
-fcstd	no document
-obj	no document
-dxf	no document
-fpd	no document
-c	no document
-cpp	no document
-cc	no document
-h	no document
-hpp	no document
-ino	no document
-py	no document
-js	no document
-ts	no document
-css	no document
-rs	no document
-go	no document
-java	no document
-asm	no document
-s	no document
-ld	no document
-mk	no document
-cmake	no document
-sh	no document
-bat	no document
-hex	no document
-bin	no document
-elf	no document
-uf2	no document
-dfu	no document
-map	no document
-o	no document
-a	no document
-wav	no document
-aif	no document
-aiff	no document
-mp3	no document
-ogg	no document
-flac	no document
-mp4	no document
-mov	no document
-ttf	no document
-otf	no document
-woff	no document
-woff2	no document
-yml	no document
-yaml	no document
-toml	no document
-ini	no document
-cfg	no document
-lock	no document
-gitignore	no document
-gitattributes	no document
-gitmodules	no document
-asb	look inside
-ast	look inside
-apr	look inside
-gpt	look inside
-gpb	look inside
-g1	look inside
-g2	look inside
-g3	look inside
-g4	look inside
-g5	look inside
-g6	look inside
-g7	look inside
-g8	look inside
-g9	look inside
-gm2	look inside
-gm3	look inside
-drd	look inside
+ending	what to do
+kicad_pcb	open
+brd	open
+kicad_sch	open
+sch	open
+json	open
+html	open
+htm	open
+csv	open
+tsv	open
+xlsx	open
+xls	open
+ods	open
+pos	open
+txt	open
+md	open
+markdown	open
+rst	open
+zip	open
+tar	open
+tgz	open
+gz	open
+gbr	open
+ger	open
+gtl	open
+gbl	open
+gts	open
+gbs	open
+gtp	open
+gbp	open
+gto	open
+gbo	open
+gko	open
+gm1	open
+pho	open
+drl	open
+xln	open
+exc	open
+pdf	can't be used
+doc	can't be used
+docx	can't be used
+odt	can't be used
+rtf	can't be used
+pages	can't be used
+numbers	can't be used
+pcbdoc	can't be used
+schdoc	can't be used
+prjpcb	can't be used
+dsn	can't be used
+dch	can't be used
+dip	can't be used
+fzz	can't be used
+fz	can't be used
+diy	can't be used
+lay6	can't be used
+lay	can't be used
+epro	can't be used
+eprj	can't be used
+net	can't be used
+xml	can't be used
+rar	can't be used
+7z	can't be used
+tm7	can't be used
+sch-bak	open
+kicad_pcb-bak	open
+png	can't be used
+jpg	can't be used
+jpeg	can't be used
+gif	can't be used
+webp	can't be used
+bmp	can't be used
+tif	can't be used
+tiff	can't be used
+heic	can't be used
+svg	can't be used
+ai	can't be used
+eps	can't be used
+psd	can't be used
+xcf	can't be used
+kicad_pro	ignore
+kicad_prl	ignore
+pro	ignore
+kicad_mod	ignore
+kicad_sym	ignore
+kicad_wks	ignore
+kicad_dru	ignore
+lib	ignore
+dcm	ignore
+lbr	ignore
+bck	ignore
+stl	ignore
+step	ignore
+stp	ignore
+scad	ignore
+f3d	ignore
+f3z	ignore
+3mf	ignore
+fcstd	ignore
+obj	ignore
+dxf	ignore
+fpd	ignore
+c	ignore
+cpp	ignore
+cc	ignore
+h	ignore
+hpp	ignore
+ino	ignore
+py	ignore
+js	ignore
+ts	ignore
+css	ignore
+rs	ignore
+go	ignore
+java	ignore
+asm	ignore
+s	ignore
+ld	ignore
+mk	ignore
+cmake	ignore
+sh	ignore
+bat	ignore
+hex	ignore
+bin	ignore
+elf	ignore
+uf2	ignore
+dfu	ignore
+map	ignore
+o	ignore
+a	ignore
+wav	ignore
+aif	ignore
+aiff	ignore
+mp3	ignore
+ogg	ignore
+flac	ignore
+mp4	ignore
+mov	ignore
+ttf	ignore
+otf	ignore
+woff	ignore
+woff2	ignore
+yml	ignore
+yaml	ignore
+toml	ignore
+ini	ignore
+cfg	ignore
+lock	ignore
+gitignore	ignore
+gitattributes	ignore
+gitmodules	ignore
+asb	open
+ast	open
+apr	open
+gpt	open
+gpb	open
+g1	open
+g2	open
+g3	open
+g4	open
+g5	open
+g6	open
+g7	open
+g8	open
+g9	open
+gm2	open
+gm3	open
+drd	open

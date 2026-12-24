@@ -1,19 +1,19 @@
-letters	says
-R	simple part
-C	simple part
-L	simple part
-RN	simple part
-RA	simple part
-FB	simple part
-D	other part
-Q	other part
-T	other part
-U	other part
-IC	other part
-F	other part
-K	other part
-Y	other part
-ZD	other part
+letters	kind
+R	part
+C	part
+L	part
+RN	part
+RA	part
+FB	part
+D	part
+Q	part
+T	part
+U	part
+IC	part
+F	part
+K	part
+Y	part
+ZD	part
 J	panel hardware
 P	panel hardware
 CN	panel hardware
@@ -27,10 +27,14 @@ POT	panel hardware
 LED	panel hardware
 DS	panel hardware
 JACK	panel hardware
-HS	mechanical
-MP	mechanical
-SCR	mechanical
-TP	test pad
+HS	accessory
+MP	accessory
+SCR	accessory
+TP	not a component
 WP	wire pad
 FID	not a component
 LOGO	not a component
+JP	panel hardware
+SJ	not a component
+SV	panel hardware
+VR	panel hardware
