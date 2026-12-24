@@ -1,6 +1,8 @@
 # Component program: specification of the alpha
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype, and building it will show which rules have to change.
+
+This page says what should be true, and why. In some places, we don't have a good rule yet. There, this page links to [crutch.md](crutch.md), which says exactly what the alpha does instead. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -122,7 +124,7 @@ Some endings are used for only one kind of document. For example, a `.kicad_pcb`
 | the format of a KiCad, Eagle or EasyEDA board or schematic | that board or schematic |
 | the word `pcbdata`, in an `.html` file | an iBOM |
 | a table with a column of references and columns with positions | a placement file |
-| any other table with a column of references, or any other table in a file with 'BOM' in its name | a BOM |
+| any other table that lists components. How the alpha recognises such a table is [a crutch](crutch.md#what-counts-as-a-bom) | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
 
 ## Which module does a document belong to?
@@ -216,24 +218,24 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 BOMs and placement files are tables, and every maker arranges them differently. So the program first has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
-2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Descriptions, manufacturers, part numbers and order numbers have no typical form.
+2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
 
 | Information | Typical form of a cell |
 |---|---|
-| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then at most three digits, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
+| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
 | value | a number with a prefix, or with the unit Ω (also written as R), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF` |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` names the known packages |
 | quantity | a whole number that matches the number of references in the same row |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
-- **Which cells count:** only the filled ones, without the headings. 'Most cells' means more than half of them.
-- **How often a reference can occur twice:** 'hardly any' means at most one in ten references of the column.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
 - **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
 
-The extraction report names every column that wasn't used for one of these reasons. The two limits are rough, and the alpha will show whether they are right.
+The extraction report names every column that wasn't used for one of these reasons.
 
-To find the headings, the program looks for the row that contains the most words from `field-names.tsv`. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
+The program also looks for the row that contains the headings. If the table has no headings, it treats every row as a row with components.
+
+We don't have good limits yet: how many cells are 'most cells', how a reference differs from the name of a part such as `TL072`, and which row contains the headings. The alpha uses [a crutch](crutch.md#columns-of-a-table) for them.
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components. If a spreadsheet has several sheets, the program reads each sheet as a separate table.
 
@@ -263,8 +265,8 @@ This section covers how the program chooses the documents of a module, how it co
 The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
 1. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
-2. **Backups:** it leaves out a maker's backup if the module has a board or a schematic that isn't a backup (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path.
-3. **Old versions:** if several paths differ only in a version number, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. It recognises a version number by a `v` or `rev` in front of it. A path without a version number is the oldest version, because makers usually start to number with the second one. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
+2. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). How the alpha recognises both is [a crutch](crutch.md#backups).
+3. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest one (d, 2026-09-26), because that is the one that somebody would build today. How the alpha recognises versions is [a crutch](crutch.md#versions). If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 4. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
@@ -286,17 +288,17 @@ The program uses all documents that are left:
 | `main: empty, backup/main: A` | backup/main | |
 | `main: A, copy/main: A` | copy/main | either of them would do |
 
-The letter behind each path stands for the contents. Two documents with the same letter are identical.
+The letter behind each path stands for the contents. Two documents with the same letter are identical. The examples show the order. That `v2` is a version and `backup` a backup comes from the crutches.
 
 ## When do two documents name the same component?
 
-Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. When the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value.
+Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. How the alpha compares values is [a crutch](crutch.md#equal-values).
 
 This doesn't hold for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
 
 ## Which board does a placement file belong to?
 
-A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board that has the most of its components, if that is more than half of them. If no board has more than half, it belongs to none. Otherwise, the placement file of a board that we don't have would end up with another board. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
+A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components of the placement file with those of each board. If this doesn't show which board the file is for, it belongs to none. How the alpha decides this is [a crutch](crutch.md#boards-and-their-placement-files).
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
@@ -338,7 +340,7 @@ Two rules prevent wrong conclusions:
 
 The program uses the first of these that is available:
 
-1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT.
+1. **The pads.** If all pads of a component are flat, it is SMD. If all are drilled, it is THT. If it has both, the alpha uses [a crutch](crutch.md#components-with-flat-and-drilled-pads).
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT.
 
@@ -348,7 +350,7 @@ If none of these is available, the program records that it is unknown whether th
 
 Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. The program splits a name into its words before it compares them with a word list. It splits at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`. Capitals don't matter. If an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
 
-If a name contains several words from the word list, the program uses the one that is nearest to the top of the word list and answers the question. In `LED_0805`, the word `LED` shows the kind, and `0805` shows that it is SMD.
+One name can answer both questions. In `LED_0805`, the word `LED` shows the kind, and `0805` shows that it is SMD. If a name contains several words that answer the same question, the alpha uses [a crutch](crutch.md#known-words-in-a-name).
 
 Spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. If the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package. The word list itself contains only the full names, such as `0805`.
 
@@ -379,7 +381,7 @@ Spreadsheets often remove a zero at the beginning of a number, so `0805` turns i
 
 ## How many components does a row of a BOM stand for?
 
-The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. If it has none, the program uses the quantity. If the references and the quantity don't match, the program uses the references. Step 2 has already written the difference into `notes`.
+The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. If it has none, the program uses the quantity. If the references and the quantity don't match, the alpha uses [a crutch](crutch.md#rows-whose-references-and-quantity-dont-match). Step 2 has already written the difference into `notes`.
 
 ### Examples: `references(cell)`
 
@@ -412,13 +414,13 @@ This answer tells a builder which soldering to expect. `THT` means that no SMD s
 
 ### Which documents does the program use for the answer?
 
-The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says. For the answer, the program uses only one kind of document. It ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
+The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says. For the answer, the program ignores everything of the kinds `accessory` and `not a component`, and uses the documents that show the soldering best:
 
-1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the kind at which it stops doesn't lead to an answer, the answer stays blank.
-2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`, namely if they show that none of the module's boards has flat pads.
-3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
+- **Boards and iBOMs come first,** because they show the pads of each component.
+- **Gerbers can only lead to the answer `THT`,** namely if they show that none of the module's boards has flat pads.
+- **Panel hardware alone leads to an answer only if there is nothing better.** For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 
-This is a simple rule for the prototype. A later version has to be more thorough (d, 2026-12-23). [phases.md](phases.md) says how that could look.
+We don't have a good rule yet for the documents after the boards, or for what happens if the best documents don't lead to an answer. The alpha uses [a crutch](crutch.md#documents-for-the-thtsmd-answer): it chooses one kind of document.
 
 ### How does the program work out the answer?
 
@@ -441,13 +443,13 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, it is of the kind `other` |
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
 | Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them |
-| Which components belong to this module, if it shares a document with other modules | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
+| Which components belong to this module, if it shares a document with other modules | The document doesn't show it, so the alpha uses [a crutch](crutch.md#modules-that-share-a-document) |
 
 ### What if a document is missing or unreadable?
 
 - **A missing board:** the answer stays blank until we have a copy of the board, because a board is the best source.
-- **A missing schematic:** the answer stays blank only if the program reaches the schematics, so if no board, iBOM or BOM names anything but panel hardware.
-- **An unreadable document:** if the program reaches a kind of document and one of these documents is unreadable, it doesn't use the others of this kind either, because they show only a part of the module. It continues with the next kind, and the answer names the unreadable document. If a document could be of several kinds, such as a damaged `.csv` file, the program doesn't leave out any kind and only names the file.
+- **A missing schematic:** the answer stays blank only if it would come from the schematics, because no better document leads to it.
+- **An unreadable document:** the program uses the next best documents, and the answer names the unreadable one. Which documents are the next best is part of [the same crutch](crutch.md#documents-for-the-thtsmd-answer).
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable.
 
@@ -522,4 +524,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page first, and then the code. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. A rule stands on only one of the two pages. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
