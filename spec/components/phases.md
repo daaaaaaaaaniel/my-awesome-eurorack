@@ -31,6 +31,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - Boards of other designs in a module's folder count for the module when no module is recorded for them.
 - Assembly templates and solder stencils count as boards.
+- When one of a module's boards is missing or unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - Documents that a maker keeps in a second repo and only links from the first aren't found.
@@ -69,7 +70,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **What it contains:** everything on the corrected [spec.md](spec.md), without gaps. Its first job is to correct the rules with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **What it adds to the alpha:**
-  - **A more thorough THT/SMD answer.** The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' The answer could come from all documents of a module together, which is an idea of d's. Doing this in the beta is a proposal, and the rule for it isn't written yet.
+  - **A more thorough THT/SMD answer. Only a proposal:** d hasn't decided which version brings it. The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' The answer could come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program and takes the THT/SMD answers from it. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
@@ -97,7 +98,7 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 The component program doesn't download files and doesn't back them up (d, 2026-12-23). Our other scripts do that, and the component program relies on four things:
 
 - **A local repo for each maker's repo,** with copies of all files that can be documents. `lists/file-types.tsv` says which endings such files have.
-- **A repo index for each maker's repo.** It names the files in the maker's repo that can be documents, also those that we have no copy of. Other files, such as photos, don't matter (d, 2026-12-23). The program compares it with the local repo and so notices that a document is missing.
+- **A repo index for each maker's repo.** It names the files in the maker's repo, also those that we have no copy of. It leaves out only files whose ending the program ignores according to `lists/file-types.tsv`, such as photos, because they don't matter (d, 2026-12-23). Files with an ending that isn't in `lists/file-types.tsv` stay in the repo index, so that the program can report the ending. The program compares it with the local repo and so notices that a document is missing.
 - **A fingerprint for each file in the repo index.** With it, the program notices that a document has changed, even if we don't have a copy of the new version yet.
 - **Deleted modules stay.** If a maker deletes a whole repo, or all documents of a module, our other scripts keep the files in the local repo and in the repo index. So the module keeps its results (d, 2026-12-23). If a maker removes only a single file, our other scripts take it out of the local repo and the repo index.
 

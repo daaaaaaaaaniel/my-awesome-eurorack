@@ -57,7 +57,7 @@ The program works on several local repos at the same time. If it fails on one of
 | component program, the program | the program that this page specifies |
 | our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up |
 | local repo | our copy of the files from one maker's repo |
-| repo index | a list of the files in one maker's repo that can be documents, with a fingerprint for each. It also names files that we have no copy of |
+| repo index | a list of the files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of. It leaves out files that can't be documents, such as photos: those whose ending the program ignores according to the word list `file-types.tsv` |
 | document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
 | missing document | a document that is in the maker's repo, but not in our local repo. If a maker never published a BOM, the module simply has no BOM, and nothing is missing |
 | unreadable document | a document that the program can't read, because it is damaged or because the program doesn't support its format yet |
@@ -125,7 +125,7 @@ The program looks into a file only if the file is new or has changed. The same h
 | The maker has added or removed a file that isn't a document, such as a photo | Nothing |
 | The maker never published such a document. For example, there is no BOM | Nothing. No document is missing |
 
-In every run, the program compares the local repo with the repo index. If the repo index names a file that isn't in the local repo, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the repo index names it. A `.jpg` file can't be a document, so the repo index doesn't name it, and nobody notices if it is missing.
+In every run, the program compares the local repo with the repo index. If the repo index names a file that isn't in the local repo, the file is missing. Nobody can look into a missing file, so only its ending shows whether it can be a document. A `.csv` file could be a BOM, so the program lists it as missing. A `.jpg` file can't be a document, so it isn't in the repo index, and it doesn't matter if it is missing. If the word list `file-types.tsv` doesn't contain the ending yet, the program reports the ending, so that we can add it.
 
 ## What is in the document list?
 
