@@ -53,14 +53,28 @@ class Classifier:
                     found.add(self.rank[word])
         return [self.rows[i] for i in sorted(found)]
 
+    # crutch-beta.md: Words in descriptions
+    def panel_description(self,text):
+        """The words that say how it is soldered, if the text describes panel hardware."""
+        words = self.matches(text)
+        kinds = [w for w in words if w['kind']]
+        if not kinds or kinds[0]['kind']!='panel hardware':
+            return []
+        plain = [w for w in words if w['soldered'] and not w['kind'] and not w['package']]
+        return plain + [w for w in kinds if w['kind']=='panel hardware']
+
     # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref):
         fp = self.matches(footprint_name(row.get('footprint','')),True)
         words = fp + self.matches(row.get('value',''))
         letter_kind = self.letters.get(ref_letters(ref),'')
         kind = next((w['kind'] for w in words if w['kind']),letter_kind)
-        solder = row.get('mounting') or next((w['soldered'] for w in words if w['soldered']),'')
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
+        if not words and flat=='' and drilled=='' and letter_kind not in ('chip','transistor'):
+            described = self.panel_description(row.get('description',''))
+            if described:
+                kind,words = 'panel hardware',described
+        solder = row.get('mounting') or next((w['soldered'] for w in words if w['soldered']),'')
         if flat!='' and drilled!='':
             if int(flat)+int(drilled)<2:
                 kind = 'not a component'

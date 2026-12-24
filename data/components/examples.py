@@ -32,6 +32,11 @@ def kind(footprint,value,reference,flat,drilled):
     return ' '.join(v for v in (k,s) if v and v!='unknown')
 
 
+def kind_from_description(description,footprint,value,reference):
+    k,s,*_ = classifier.identify(dict(description=description,footprint=footprint,value=value),reference)
+    return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
 def document(name,fp,points=()):
     return dict(document=name,kind='board',status='readable',fingerprint=fp,new='no',
                 points=points,has_parts=fp!='empty')
@@ -86,6 +91,7 @@ def answer_with_gerbers(components,gerbers):
 
 
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
-           columns=columns, kind=kind, documents_used=documents_used, boards_used=boards_used,
+           columns=columns, kind=kind,
+           kind_from_description=kind_from_description, documents_used=documents_used, boards_used=boards_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)
