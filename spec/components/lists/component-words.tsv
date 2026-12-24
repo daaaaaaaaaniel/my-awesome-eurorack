@@ -175,53 +175,53 @@ solder bridge	not a component
 solderjumper	not a component	
 pcb outline	not a component	
 kibuzzard	not a component	
-array	part	
-network	part	
-smd	part	SMD
-smt	part	SMD
-0201	part	SMD
-0402	part	SMD
-0603	part	SMD
-0805	part	SMD
-1206	part	SMD
-1210	part	SMD
-1812	part	SMD
-2010	part	SMD
-2512	part	SMD
-so	part	SMD
-soic	part	SMD
-sop	part	SMD
-ssop	part	SMD
-tssop	part	SMD
-msop	part	SMD
-vssop	part	SMD
-tsop	part	SMD
-vsop	part	SMD
-qfn	part	SMD
-vqfn	part	SMD
-wqfn	part	SMD
-dfn	part	SMD
-wson	part	SMD
-qfp	part	SMD
-lqfp	part	SMD
-tqfp	part	SMD
-plcc	part	SMD
-bga	part	SMD
-sot	part	SMD
-sod	part	SMD
-sma	part	SMD
-smb	part	SMD
-smc	part	SMD
-melf	part	SMD
-minimelf	part	SMD
-dpak	part	SMD
-d 2 pak	part	SMD
-to 252	part	SMD
-to 263	part	SMD
-smdip	part	SMD
-sc 70	part	SMD
-sc 88	part	SMD
-do 214	part	SMD
+array	other	
+network	other	
+smd	other	SMD
+smt	other	SMD
+0201	other	SMD
+0402	other	SMD
+0603	other	SMD
+0805	other	SMD
+1206	other	SMD
+1210	other	SMD
+1812	other	SMD
+2010	other	SMD
+2512	other	SMD
+so	chip	SMD
+soic	chip	SMD
+sop	chip	SMD
+ssop	chip	SMD
+tssop	chip	SMD
+msop	chip	SMD
+vssop	chip	SMD
+tsop	chip	SMD
+vsop	chip	SMD
+qfn	chip	SMD
+vqfn	chip	SMD
+wqfn	chip	SMD
+dfn	chip	SMD
+wson	chip	SMD
+qfp	chip	SMD
+lqfp	chip	SMD
+tqfp	chip	SMD
+plcc	chip	SMD
+bga	chip	SMD
+sot	transistor	SMD
+sod	other	SMD
+sma	other	SMD
+smb	other	SMD
+smc	other	SMD
+melf	other	SMD
+minimelf	other	SMD
+dpak	transistor	SMD
+d 2 pak	transistor	SMD
+to 252	transistor	SMD
+to 263	transistor	SMD
+smdip	chip	SMD
+sc 70	transistor	SMD
+sc 88	transistor	SMD
+do 214	other	SMD
 sip 3	transistor	THT
 dip	chip	THT
 pdip	chip	THT
@@ -235,25 +235,25 @@ to 126	transistor	THT
 to 247	transistor	THT
 to 18	transistor	THT
 to 39	transistor	THT
-tht	part	THT
-through hole	part	THT
-axial	part	THT
-radial	part	THT
-do 41	part	THT
-do 35	part	THT
-do 201	part	THT
-do 27	part	THT
-disc	part	THT
-0204	part	THT
-0207	part	THT
-0309	part	THT
-0411	part	THT
+tht	other	THT
+through hole	other	THT
+axial	other	THT
+radial	other	THT
+do 41	other	THT
+do 35	other	THT
+do 201	other	THT
+do 27	other	THT
+disc	other	THT
+0204	other	THT
+0207	other	THT
+0309	other	THT
+0411	other	THT
 socket	panel hardware	
-201	part	SMD
-402	part	SMD
-603	part	SMD
-805	part	SMD
-204	part	THT
-207	part	THT
-309	part	THT
-411	part	THT
+201	other	SMD
+402	other	SMD
+603	other	SMD
+805	other	SMD
+204	other	THT
+207	other	THT
+309	other	THT
+411	other	THT

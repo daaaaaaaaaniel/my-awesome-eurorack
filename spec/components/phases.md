@@ -25,7 +25,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no known word.
 - One module (p1155) gets too many THT parts. The cause is only partly known.
 
-*Which files count*
+*Which documents count*
 
 - A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
@@ -33,7 +33,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Assembly templates and solder stencils count as boards.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
-- Files that a maker keeps in a second repo and only links from the first aren't found.
+- Documents that a maker keeps in a second repo and only links from the first aren't found.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until its place is corrected.
 - When a module has two similar boards, a placement file can be given to the wrong one.
 
@@ -57,7 +57,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *What nobody notices*
 
 - A wrongly read value isn't noticed by the program.
-- Both counts of a file can miss the same kind of entry. Then nothing warns us.
+- Both counts of a document can miss the same kind of entry. Then nothing warns us.
 
 *Text written by others*
 
@@ -86,11 +86,11 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
 - **Its rules** aren't on [spec.md](spec.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
 
-The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each file. The consolidated list has one entry for each real part, however many modules use it.
+The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
 ## Not decided yet
 
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
-- Whether the THT/SMD answer should come from all files of a module together (an idea of d's), and whether logos should be counted.
+- Whether the THT/SMD answer should come from all documents of a module together (an idea of d's), and whether logos should be counted.

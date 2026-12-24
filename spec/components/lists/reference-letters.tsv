@@ -1,19 +1,19 @@
 letters	kind
-R	part
-C	part
-L	part
-RN	part
-RA	part
-FB	part
-D	part
-Q	part
-T	part
-U	part
-IC	part
-F	part
-K	part
-Y	part
-ZD	part
+R	other
+C	other
+L	other
+RN	other
+RA	other
+FB	other
+D	other
+Q	transistor
+T	other
+U	chip
+IC	chip
+F	other
+K	other
+Y	other
+ZD	other
 J	panel hardware
 P	panel hardware
 CN	panel hardware
