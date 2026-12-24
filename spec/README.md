@@ -56,7 +56,11 @@ These are notes, not solutions. In the first four cases, two functions still wor
 - **Which files are missing:** `components` works this out for its results, and `download` has to know it too.
 - **Where a new module could be:** `components` reports boards and schematics that belong to no module, and `modules` looks for possible modules.
 
-**Proposal for the first two cases, not decided:** `modules` works out once, for all files, which of them belong to a module and which version counts. `components` and `details` only read it. The alpha doesn't depend on this.
+**Proposal for three of these cases, not decided:** `modules` works out once, for all files, which module a file belongs to, and whether the file is current, an older version, a backup or an identical copy. It also reports where a new module could be. For this, it needs only the paths, the fingerprints and our own decisions, and doesn't open any file. Each function then decides for itself whether it can use a file. For example, a board without components belongs to the module, but `components` can't use it.
+
+This makes sure that all functions give the same answer. It doesn't make sure that the files fit together: if a maker changes only the board, the panel of version 1 is still the right one for the board of version 2.
+
+The alpha doesn't depend on this. The rules would move only when `modules` has a specification of its own.
 
 The rule doesn't settle the other two cases, because they aren't about a fact:
 
