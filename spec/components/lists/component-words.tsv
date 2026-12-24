@@ -1,11 +1,11 @@
-entry	kind
+word	kind
 arduino	plug-in board
 teensy	plug-in board
 daisy	plug-in board
 daisy seed	plug-in board
 pico	plug-in board
 raspberry pi pico	plug-in board
-esp 32	plug-in board
+esp 32 devkit	plug-in board
 blue pill	plug-in board
 bluepill	plug-in board
 xiao	plug-in board
@@ -16,6 +16,7 @@ beaglebone	plug-in board
 dev board	plug-in board
 devboard	plug-in board
 soundcard	plug-in board
+esp 32 dev kit	plug-in board
 display	display
 displays	display
 lcd	display
@@ -99,17 +100,17 @@ knobs	mechanical
 screws	mechanical
 spacers	mechanical
 nuts	mechanical
-test point	wire or test pad
-testpoint	wire or test pad
-test pad	wire or test pad
-testpad	wire or test pad
-wire pad	wire or test pad
-wirepad	wire or test pad
-solder wire	wire or test pad
-solderwire	wire or test pad
-solder pad	wire or test pad
-touch pad	wire or test pad
-touchpad	wire or test pad
+test point	test pad
+testpoint	test pad
+test pad	test pad
+testpad	test pad
+wire pad	wire pad
+wirepad	wire pad
+solder wire	wire pad
+solderwire	wire pad
+solder pad	wire pad
+touch pad	not a component
+touchpad	not a component
 logo	not a component
 fiducial	not a component
 mounting hole	not a component

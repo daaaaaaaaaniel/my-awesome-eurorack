@@ -1,41 +1,41 @@
-ending	opened_as
-kicad_pcb	board
-brd	board
-kicad_sch	schematic
-sch	schematic
-json	json
-html	html
-htm	html
-csv	table
-tsv	table
-xlsx	table
-xls	table
-ods	table
-pos	table
-txt	text
-md	text
-markdown	text
-rst	text
+ending	treatment
+kicad_pcb	drawing
+brd	drawing
+kicad_sch	drawing
+sch	drawing
+json	look inside
+html	look inside
+htm	look inside
+csv	look inside
+tsv	look inside
+xlsx	look inside
+xls	look inside
+ods	look inside
+pos	look inside
+txt	look inside
+md	look inside
+markdown	look inside
+rst	look inside
 zip	archive
 tar	archive
 tgz	archive
 gz	archive
-gbr	gerbers
-ger	gerbers
-gtl	gerbers
-gbl	gerbers
-gts	gerbers
-gbs	gerbers
-gtp	gerbers
-gbp	gerbers
-gto	gerbers
-gbo	gerbers
-gko	gerbers
-gm1	gerbers
-pho	gerbers
-drl	gerbers
-xln	gerbers
-exc	gerbers
+gbr	look inside
+ger	look inside
+gtl	look inside
+gbl	look inside
+gts	look inside
+gbs	look inside
+gtp	look inside
+gbp	look inside
+gto	look inside
+gbo	look inside
+gko	look inside
+gm1	look inside
+pho	look inside
+drl	look inside
+xln	look inside
+exc	look inside
 pdf	needs a transcript
 doc	needs a transcript
 docx	needs a transcript
@@ -61,8 +61,8 @@ xml	can't open yet
 rar	can't open yet
 7z	can't open yet
 tm7	can't open yet
-sch-bak	schematic
-kicad_pcb-bak	board
+sch-bak	drawing
+kicad_pcb-bak	drawing
 png	picture
 jpg	picture
 jpeg	picture
@@ -148,3 +148,20 @@ lock	no document
 gitignore	no document
 gitattributes	no document
 gitmodules	no document
+asb	look inside
+ast	look inside
+apr	look inside
+gpt	look inside
+gpb	look inside
+g1	look inside
+g2	look inside
+g3	look inside
+g4	look inside
+g5	look inside
+g6	look inside
+g7	look inside
+g8	look inside
+g9	look inside
+gm2	look inside
+gm3	look inside
+drd	look inside

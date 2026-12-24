@@ -1,55 +1,44 @@
 # Tests
 
-How we find out that the program does what these pages say, and that what they say is right. The words are explained in [overview.md](overview.md).
+How we find mistakes in these pages and in the program. A script tries the examples; the rest is found by reading.
 
-## 1. What must be true
+# The examples
 
-1. Every example in these pages gives the result that stands there.
-2. The same documents always give the same saved components and results, whatever else the program did before.
-3. What is saved is what the maker's document says, also in documents that nobody thought of when the rules were written.
+**Code:** `spec_test.py`
 
-| What could go wrong | What finds it |
-|---|---|
-| The code does something else than the pages say | the examples (section 2) |
-| Both agree and are wrong | a look at real documents (section 4) |
-| A rule is right for the documents we know, and wrong for the next one | the second count, the kind `unsure`, and questions, instead of guesses |
-| An example is forgotten when a rule changes | the examples stand on the page of the rule and are read from there |
+`python3 spec/components/spec_test.py` reads the examples from the pages and tries them on the program.
 
-## 2. The examples
-
-`python3 spec/components/spec_test.py` reads the examples from the pages and tries them on the code.
-
-- **Heading:** `### Examples:` and the name of the function with its inputs, such as `values.same(a, b)`. `(invented)` behind it says that the example isn't from a real document.
+- **Heading:** `### Examples:` and the function with its inputs, such as `values.same(a, b)`.
 - **Columns:** the inputs in the same order, then `result`. A column after that is a remark.
 - **Cells** are text, without the backticks. `\|` stands for `|`.
-- `data/components/examples.py` translates between these texts and the scripts, and does nothing else. It holds one function for each name.
 
-The test also checks the pages: every page is in the overview, every link leads somewhere, every list is well formed, and no example table is unreadable.
+It also finds links that lead nowhere, tables with a missing cell, word lists with a name that isn't defined, and a function that stands under two rules.
 
-**A new misreading becomes an example first.** The test fails, and then the code or the list is corrected.
+**Code:** `examples.py`
 
-## 3. Checks while the program works
+It translates between the texts in the tables and the functions, and does nothing else.
 
-| Check | When |
-|---|---|
-| the second count ([extraction.md](extraction.md), section 9) | for every document that is extracted |
-| `update.py --check` finds nothing left to do | after every update of all modules |
-| the same bytes when documents are done in another order, one by one, and in the Linux container instead of on the Mac | when a script for extraction changes, on the modules in `data/test-rows.tsv` |
+# Reading the pages
 
-## 4. A look at real documents
+A script can't tell whether two sentences contradict each other. So an agent reads the pages whenever a rule was changed: the changed rule, everything that links to it, and everything it links to. Before the code of a page is written, an agent reads the whole page. It asks:
 
-Before the results are built on a kind of document, a person or an agent compares the saved components of a few documents with the documents themselves. They are chosen to be as different as possible: an old and a new version of the drawing program, unusual headings, sub-sheets,
-another language, a very large and a very small one. What was looked at and what was found is written down in section 6.
+1. **Is it stated once?** Search the other pages for the same subject.
+2. **Can it be coded?** Say for each rule what its function gets and what it returns. Every name, field and file in it has to be defined.
+3. **Is there a case without an answer,** or a row that can never be reached?
+4. **What would still go wrong** if the program did exactly this?
+5. **Is there a rule that only an example shows?** Then it has to be written as a rule.
+6. **Is each name exact?** Ask at every 'the', 'it' and 'this' what is meant. If two answers are possible, write the name.
+7. **Is it needed?** A sentence that changes nothing in the program, and doesn't explain a rule or a word, goes.
 
-## 5. Comparison with the old scripts
+# When the program misreads something
 
-d, 2026-12-23: the old results are a benchmark, not the target. For each old script, two questions:
+First look at the rule. If the rule gives the wrong result, it is changed. If it gives the right one, the code is wrong. In both cases the case is added to the examples.
 
-- **Does it record something about a component that we don't save?** Then it gets a field, or a reason why not.
-- **Does it notice something that our rules miss?** Then we ask what should happen. The rule is changed only when there is a reason that would hold without the old script.
+# A look at real documents
 
-The answers are written down in section 6.
+**The program checks itself** in one way: [the second count](extraction.md#the-second-count). That finds a missing entry, but not a wrong one. So before results are built on a kind of document, a person or an agent compares the saved components of a few documents with the documents themselves. They are chosen
+to be as different as possible: an old and a new version of the drawing program, unusual headings, sub-sheets, another language, a very large and a very small one.
 
-## 6. What was checked, and what came of it
+When a script for extraction was changed, the modules in `data/test-rows.tsv` are extracted twice, in another order and once in the Linux container. The files have to be the same to the last byte.
 
-Not done yet.
+**The old results are a benchmark, not the target** (d, 2026-12-23). Where the new program gives another result, the maker's document shows which is right.

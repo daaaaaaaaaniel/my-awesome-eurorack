@@ -1,19 +1,19 @@
 letters	says
-R	a resistor, capacitor or coil
-C	a resistor, capacitor or coil
-L	a resistor, capacitor or coil
-RN	a resistor, capacitor or coil
-RA	a resistor, capacitor or coil
-FB	a resistor, capacitor or coil
-D	a soldered part
-Q	a soldered part
-T	a soldered part
-U	a soldered part
-IC	a soldered part
-F	a soldered part
-K	a soldered part
-Y	a soldered part
-ZD	a soldered part
+R	simple part
+C	simple part
+L	simple part
+RN	simple part
+RA	simple part
+FB	simple part
+D	other part
+Q	other part
+T	other part
+U	other part
+IC	other part
+F	other part
+K	other part
+Y	other part
+ZD	other part
 J	panel hardware
 P	panel hardware
 CN	panel hardware
@@ -30,7 +30,7 @@ JACK	panel hardware
 HS	mechanical
 MP	mechanical
 SCR	mechanical
-TP	wire or test pad
-WP	wire or test pad
+TP	test pad
+WP	wire pad
 FID	not a component
 LOGO	not a component

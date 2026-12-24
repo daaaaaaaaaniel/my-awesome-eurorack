@@ -1,111 +1,182 @@
 # Step 2: extraction
 
-This page says how each kind of document is opened and what is taken from it. The fields are explained in [saved-components.md](saved-components.md), the other words in [overview.md](overview.md).
+This step opens each document once and saves what the document says. The saved fields are described on [saved-components.md](saved-components.md). A saved field that a section of this page doesn't name stays blank.
 
-The tables that say where something is in a file rest on general knowledge of these formats. They are **to check** against real files before the script for that kind is written.
+**What must be true at the end.** If a rule below breaks one of these, the rule is wrong:
 
-## 1. What must be true when this step is done
+1. Every entry of a document is saved, or is left out by a rule on this page.
+2. Each saved field holds what the document says in that place. Nothing is filled in, corrected or judged. Holes and logos are saved too.
+3. Where a document can be understood in more than one way, somebody was asked.
 
-1. Every entry of a document was dealt with: saved, or left out by a rule on this page.
-2. Each field holds what the document says there, and nothing from anywhere else.
-3. Where a document can be understood in more than one way, somebody was asked. The script didn't choose.
-4. The result doesn't depend on which other documents were extracted before.
+# Every document
 
-## 2. What could go wrong
+## What kind of document is it?
 
-| What could go wrong | What prevents it |
+**Code:** `extraction.kind`
+
+The contents of the file decide. 'Heading row' is explained at `bom.heading_row`.
+
+| When | Kind of document | Why |
+|---|---|---|
+| a recorded decision names the kind of the file | the kind in the decision | |
+| the file is a transcript | BOM | |
+| the file begins with `(kicad_pcb`; or is XML with `<eagle` and `<board>`; or is JSON whose `docType`, at the top or in `head`, is 3 | board | these are the forms of KiCad, Eagle and EasyEDA |
+| the file begins with `(kicad_sch` or `EESchema`; or is XML with `<eagle` and `<schematic>`; or is JSON whose `docType`, at the top or in `head`, is 1 or 5 | schematic | these are the forms of KiCad, Eagle and EasyEDA |
+| the file is a web page with `pcbdata` | interactive BOM | |
+| the file holds `%FS`, or a line `M48` | gerbers | gerber files state their number format with `%FS`, and drill files begin with `M48` |
+| the file has a table with a heading row and with columns for `reference`, `x` and `y` | placement file | |
+| the file has a table with a heading row | BOM | |
+| the file has the treatment `drawing` | not known; the state is `can't be opened` | the file comes from a drawing program, but in a form this program doesn't know, such as an old version |
+| the file's name holds `bom`, `bill of materials` or `parts list` | BOM, with the question 'which column is what?' | the maker says that the file is a BOM |
+| anything else | none; the state is `no document` | most tables and texts are about something else |
+
+## Text
+
+**Code:** `extraction.text`
+
+| When | Encoding | Why |
+|---|---|---|
+| a recorded decision names the encoding of the file | the encoding in the decision | |
+| the file begins with the UTF-16 mark (byte order mark) | UTF-16 | |
+| the whole file is valid UTF-8 | UTF-8 | |
+| anything else | question: 'which encoding?' The kind of document stays not known | a wrong encoding gives readable but wrong text |
+
+## Names: states of a document
+
+| Name | Meaning |
 |---|---|
-| An entry has a form that the script doesn't expect, and is skipped | every document is counted a second time (section 9) |
-| A drawing program changes its file format | the same: the counts differ, or no entry is found although the file isn't empty |
-| Text is read in the wrong encoding, and values become nonsense | a file whose encoding isn't certain raises a question (section 3) |
-| A column of a BOM is taken for something else | the heading and the cells both have to fit; otherwise it is a question (section 6) |
-| Half of a document is missing, such as a sub-sheet | the state is `question` and the problem names the missing file |
-| A web page or settings file is taken for a BOM | it needs a heading row with the right meanings (section 6) |
+| `extracted` | every entry of the document was dealt with |
+| `empty` | the document is complete and holds no components, such as a board that nobody has drawn yet |
+| `question` | somebody has to answer a question about the document first. The components found so far are saved |
+| `can't be opened` | the file is damaged, locked, or in a form the program doesn't know |
+| `not there` | the file couldn't be fetched |
+| `no document` | the file was opened and names no components |
 
-## 3. Rules for every document
+A file that isn't opened has the name of its [treatment](documents.md#names-what-may-happen-to-a-file) as its state.
 
-- **Record, don't judge.** Holes, logos and test pads are saved too. What they are is decided in step 3, where the rule can be changed without opening the file again.
-- **Never fill in.** A field that isn't given stays blank.
-- **When the contents don't fit the ending,** the contents decide, if the program knows them. Otherwise the state is `not opened`, and the problem says what the file looks like.
-- **Encoding:** UTF-8, or UTF-16 when the file begins with the mark for it. Anything else is a question ('which encoding?'), because every wrong guess gives readable but wrong text.
-- **A file that opens but has no entries** is `empty` only when its form is known and complete. A file that stops in the middle is `not opened`.
+## The state of a document
 
-## 4. Boards
+**Code:** `extraction.state`
 
-**One component for each footprint placed on the board.**
+| When | State | Why |
+|---|---|---|
+| the treatment of the file says that the file isn't opened | the name of the treatment | |
+| the file couldn't be fetched | `not there` | a missing file must not look like an empty one |
+| `extraction.kind` gives `no document` or `can't be opened` | the state from `extraction.kind` | |
+| the file can't be opened, or its contents stop in the middle | `can't be opened` | |
+| a rule on this page raised a question about the file | `question` | |
+| `second_count.count` gives another number than the extraction | `question`: 'why do the counts differ?' | the extraction missed something |
+| another file that belongs to the document is missing, such as a sub-sheet | `question`: 'where is the missing file?' | only a part of the document would be used |
+| the document has no entries | `empty` | |
+| anything else | `extracted` | |
 
-| Field | KiCad (`.kicad_pcb`) | Eagle (`.brd`, XML) | EasyEDA (`.json`, a board has `docType` 3) |
+# Boards
+
+**Code:** `boards.extract`
+
+One component for each footprint that is placed on the board. The first column names the saved field.
+
+| Field | KiCad (`(kicad_pcb`) | Eagle (XML) | EasyEDA (JSON) |
 |---|---|---|---|
-| one entry is | a `footprint` block, before KiCad 6 a `module` block | an `element` | a record that begins with `LIB~` |
-| `footprint` | the text after `footprint` or `module`, in full | `library:package` | the attribute `package` |
-| `ref` | property `Reference`, before KiCad 7 the text marked `reference` | `name` | the text marked `P` |
-| `value` | property `Value`, or the text marked `value` | `value` | the attribute `Value`, else the text marked `N` |
-| `flat` | pads of the type `smd` on a copper layer. One only on the paste or mask layer is an opening for solder, not a pad | `smd` in the package | pads on the top or bottom layer without a hole |
-| `drilled` | pads `thru_hole` | `pad` in the package | pads on all layers with a hole |
+| one entry is | a `footprint` block, before KiCad 6 a `module` block, directly under the board | an `element` | a record that begins with `LIB~` |
+| `footprint` | the text after `footprint` or `module` | `library:package` | the attribute `package` |
+| `ref` | property `Reference`, in older versions the text marked `reference` | `name` | the text marked `P`, except EasyEDA's own numbers (`gge12`) |
+| `value` | property `Value`, in older versions the text marked `value` | `value` | the attribute `Value`, else the text marked `N` |
+| `flat` | pads `smd` on a copper layer. The copper layers are those that the board's own `layers` block calls `signal`, `power`, `mixed` or `jumper`: makers rename them. `*.Cu` means all of them. A pad on no copper layer is only an opening for solder | `smd` in the package | pads on layer 1 or 2 without a hole |
+| `drilled` | pads `thru_hole` | `pad` in the package | pads with a hole and copper |
 | `bare_holes` | pads `np_thru_hole` | `hole` in the package | holes without copper |
-| `contacts` | pads `connect` | can't be told: blank | can't be told: blank |
-| `side` | the layer of the footprint | `bottom` when the rotation is mirrored (`M`) | the side of its flat pads; blank when it has none |
-| `mounting` | the mark `smd` or `through_hole` | can't be told: blank | can't be told: blank |
-| `marks` | `dnp`, `exclude_from_bom`, `exclude_from_pos_files`, `board_only`; before KiCad 6 `virtual`, which means not in the BOM and not in the placement file | `populate="no"` → not fitted | none known |
-| `linked` | `yes` when it names its place in the schematic | can't be told: blank | can't be told: blank |
-| `other` | every other property | every attribute | every other attribute |
+| `contacts` | pads `connect` | blank | blank |
+| `side` | the layer of the footprint | `bottom` when `rot` begins with `M`, else `top` | the side of the flat pads; blank when the component has no flat pads |
+| `mounting` | the mark `smd` or `through_hole` | blank | blank |
+| `marks` | by the table 'What KiCad says' | blank | blank |
+| `other` | every other property | every `attribute` | every other attribute |
 
-- **A footprint without a name, a reference or a value** is saved with blanks. A nameless hole is still a hole.
-- **Eagle keeps the drawing of a package apart from the element.** When it can't be found, or two libraries could be meant, the pads stay blank and the state is `question`.
-- **EasyEDA gives numbers of its own** to things without a reference (`gge123`). They aren't references: blank.
-- Files of older or other forms (Eagle before version 6, EasyEDA's professional edition) are `not opened`.
+| What KiCad says | Saved mark |
+|---|---|
+| `dnp` | `not fitted` |
+| `exclude_from_bom` | `not in BOM` |
+| `exclude_from_pos_files` | `not in placement file` |
+| `virtual` (before KiCad 6) | `not in BOM` and `not in placement file` |
+| `board_only` | `board only` |
+| the component names no place in a schematic (`path`), and more than half of the board's components with pads do | `not in schematic` |
 
-## 5. Schematics
+- **Eagle:** a package is found by library and name. When the package is missing, or two packages with different pads have that library and name, the pad fields stay blank and a question is raised.
+- **A footprint without a name, reference or value** is saved with blanks. A nameless hole is still a hole.
 
-**One component for each reference,** not for each symbol: a chip can be drawn as several units (U1A, U1B). It has the fields of its first unit; a field that is blank there is taken from the next unit.
+# Schematics
 
-- **Pads aren't shown** in a schematic: those four fields are blank. `footprint` is the one the designer chose, if any.
-- **Supply symbols are left out,** the signs for +12V and ground, and so are drawing frames. They stand for a connection, not for a thing. In KiCad their reference begins with `#`; in Eagle their device has no package.
-- **Without a number** (`R?`): saved as written. Each is a component of its own, because they can't be told apart.
+**Code:** `schematics.extract`
 
-| | KiCad (`.kicad_sch`, before KiCad 6 `.sch`) | Eagle (`.sch`, XML) | EasyEDA (`.json`, `docType` 1 or 5) |
+One component for each reference. A chip that is drawn as several units is one component: a field that is blank on the first unit is taken from the next unit. A schematic doesn't show pads.
+
+| | KiCad (`(kicad_sch`, before KiCad 6 `EESchema`) | Eagle (XML) | EasyEDA (JSON) |
 |---|---|---|---|
-| one entry is | a placed symbol; before KiCad 6 a `$Comp` block | a `part` | a record that begins with `LIB~` |
-| `symbol` | the library name of the symbol | `library:deviceset` and device | the attribute `spiceSymbolName` |
-| marks | `in_bom no`, `dnp yes`. `on_board no` goes to `other` | `populate="no"` | none known |
-| several files | sub-sheets are files of their own | one file | one file with several sheets |
+| one entry is | a placed `symbol`, not one of the library in the same file; before KiCad 6 a `$Comp` block | a `part` | a record that begins with `LIB~` |
+| units of one chip | have the same reference | are one `part` | are called `U1.1`, `U1.2`; the reference is U1 |
+| not a component | the reference begins with `#`: a sign for a supply, or a frame | the device has no package | there is no attribute `package` |
+| `symbol` | `lib_id` | `library:deviceset` and device | the attribute `spiceSymbolName` |
+| `footprint` | property `Footprint` | `library:package` of the device | the attribute `package` |
+| `marks` | `in_bom no`: `not in BOM`. `dnp yes`: `not fitted` | blank | blank |
+| other files | sub-sheets | none | none |
 
-- **Sub-sheets belong to the schematic that calls them up.** The document is the file that no other schematic of the module calls up. If all are called up by another, it is a question.
-- **A sub-sheet that is used three times** gives its components three times, each time with the references that the file records for that use.
-- **Eagle's design blocks** (`modules`) can be used several times as well. The program doesn't follow them yet: the state is `question`.
-- A schematic that is only a PDF or a picture isn't extracted.
+- **Sub-sheets belong to the schematic that calls them up.** The document is the one that no other schematic of the module calls up. A sub-sheet that is used three times gives its components three times, each with the reference that the schematic records for that use.
+- **References without a number** (`R?`): each symbol is a component of its own, because the symbols can't be told apart.
+- **Eagle's design blocks** (`moduleinst`) aren't followed. A schematic with one raises a question.
 
-## 6. BOMs
+# Tables: BOMs and placement files
 
-Makers write BOMs freely, so a script can only be sure in part. This section says how it gets as far as it can, and when it asks.
+## Find the rows and cells
 
-### Find the table
+**Code:** `bom.table`
 
-1. **The file becomes rows and cells.** Text: the separator is the one of tab, `;`, `,` and `|` that gives the same number of cells in the most rows. Spreadsheet: what a cell shows, not its formula. Web page: its tables.
-   Text page (`.md`, `.txt`): its tables, if it has any.
-2. **Each sheet and each table is looked at by itself.** When several are BOMs, each is a document.
-3. **The heading row** is the first row in which at least two cells have a known meaning, and one of these is the reference or the quantity. Reason: a list that has neither can't say how many of
-   something are needed, so it isn't a BOM.
-4. **With columns for the reference and for both positions** it is a placement file (section 7), otherwise a BOM.
-5. **When there is no heading row,** it is `no document`. But when its name holds `bom`, `bill of materials` or `parts list`, the maker says that it is a BOM, and the state is `question`: 'which column is what?'
+| When | Rows and cells | Why |
+|---|---|---|
+| the file is a spreadsheet | `data/sheets.py` gives them. A cell is what the spreadsheet shows, not its formula. Each sheet is a document of its own | |
+| the file is a web page, or a text page (`.md`, `.txt`) with tables | the rows and cells of its tables. Each table is a document of its own | |
+| the file's ending is `.pos` | cells are separated by spaces. A `#` at the beginning of a row is dropped | KiCad writes this form |
+| anything else | cells are separated by whichever of tab, `;`, `,` and `\|` gives the same number of cells in the most rows | |
 
-### Recognise the columns
+## Names: meanings of a column
 
-`lists/headings.tsv` gives headings and their meanings: `reference`, `quantity`, `value`, `footprint`, `mounting`, `not fitted`, `fitted`, `side`, `x` and `y`. A heading is compared piece by piece ([documents.md](documents.md), section 8), without
-anything in brackets, and has to be the same as the entry, not only hold it. 'Resale value' isn't 'Value'.
+| Name | The cells hold | Saved in |
+|---|---|---|
+| `reference` | references | `ref` |
+| `quantity` | how many | `quantity` |
+| `value` | the value or the name of the component | `value` |
+| `footprint` | the shape | `footprint` |
+| `mounting` | SMD or THT | `mounting` |
+| `not fitted` | `yes` when the component isn't soldered on | the mark `not fitted`, for `yes` |
+| `fitted` | `no` when the component isn't soldered on | the mark `not fitted`, for `no` |
+| `side` | the side of the board | `side` |
+| `x`, `y` | the place on the board | nowhere |
 
-1. **Some headings can mean several things.** 'Component' can stand above references or above names. The list gives such headings rank 2 or 3. They only count when no column of a lower rank has that meaning.
-2. **The reference column must also hold references:** in at least half of its filled cells there is nothing else. Reason: 'Reference' can also stand for a shop's order number. Half is enough because screws and knobs have no reference.
-3. **When two columns have the same meaning and rank** and differ, it is a question.
-4. **Any other heading is no problem.** Its cells are saved in `other` under the maker's heading.
+## The heading row
 
-**A recorded decision goes before all this.** It says for this document which row holds the headings and what a column means.
+**Code:** `bom.heading_row`
 
-**A reference** is one to eight letters or `_`, a number, and at most one letter: R11, U1A, LED_3.
+The heading row is the first row of the table in which at least two cells have a meaning by `lists/headings.tsv`, one of them `reference` or `quantity`. A recorded decision can name another row.
+
+**Why:** a table that says neither which components nor how many isn't a BOM.
+
+## What a column means
+
+**Code:** `bom.columns`
+
+Anything in brackets is dropped from a heading. Then the heading is looked up in `lists/headings.tsv`, which gives it a meaning and a rank. A heading that can mean several things is there several times, with a different rank for each meaning: 'Component' can stand above references (rank 2) or above names (rank 3). The meanings are
+tried in the order of their ranks.
+
+| When | The column | Why |
+|---|---|---|
+| a recorded decision gives the meaning of the column | has the meaning in the decision | |
+| the heading isn't in `lists/headings.tsv`, or all its meanings were refused | has no meaning. Its cells are saved in `other` under the maker's heading | |
+| the meaning to be tried is `reference`, and fewer than half of the column's filled cells hold a reference | is refused this meaning; the heading's next meaning is tried | 'Reference' can also stand above a shop's order numbers. Screws have no reference, so half is enough |
+| the meaning to be tried belongs already to a column with a lower rank | is refused this meaning; the heading's next meaning is tried | |
+| another column has the same meaning with the same rank, and its cells differ | has no meaning, and a question is raised | |
+| anything else | has the meaning to be tried | |
 
 ### Examples: `bom.columns(headings)` (invented)
 
-Headings and results are separated by ` ; `. Only the headings are looked at here, as if the cells always fitted and no two columns differed. `other` is saved under its own heading.
+As if the cells always fitted.
 
 | headings | result |
 |---|---|
@@ -116,91 +187,125 @@ Headings and results are separated by ` ; `. Only the headings are looked at her
 | `Designator ; Mid X ; Mid Y ; Layer` | reference ; x ; y ; side |
 | `What ; How many ; Where` | other ; other ; other |
 
-### Take the rows
+## Names: meanings of a cell
 
-1. **A row is a BOM line when it has a reference or a quantity.** Other filled rows, such as 'Resistors' above a group, are left out. The program lists them, so that somebody can see that nothing was lost.
-2. **References** are separated by commas, semicolons, slashes or spaces. **A range** (`R1-R4`) stands for all in it when both ends have the same letters and the second number is higher. Otherwise the `-` only separates two references. Other text in the cell goes to `other`.
-3. **Each reference becomes one component** with the fields of its line. A line without references becomes one component that stands for its quantity.
-4. **Quantity:** the first whole number in the cell, so that `2x` and `2 pcs` are 2.
-5. **Not fitted:** when a column `not fitted` holds a word for yes, a column `fitted` a word for no, or the value itself says so. `lists/words-in-cells.tsv` has these words.
-6. **Mounting** and **side:** the words are in the same list. A word that isn't there goes to `other`.
-7. **The heading row may come again** further down: it is left out. A different heading row begins a new table in the same document.
+| Name | Used in the columns |
+|---|---|
+| `yes`, `no` | `not fitted`, `fitted` |
+| `not fitted value` | `value`. The component gets the mark `not fitted`, because some makers write 'DNP' where the value belongs |
+| `SMD`, `THT` | `mounting` |
+| `top`, `bottom` | `side` |
+
+`lists/words-in-cells.tsv` gives the words for each meaning. A cell in the columns `not fitted`, `fitted`, `mounting` and `side` with any other word is saved in `other`.
+
+## The rows below
+
+**Code:** `bom.rows`
+
+| When | The row | Why |
+|---|---|---|
+| the row has the same cells as the heading row | is left out | long BOMs repeat their headings |
+| the row is a heading row with other cells | begins a new document | |
+| the reference cell holds one or more references | is a BOM line. Each reference becomes one component with the fields of the row | |
+| the quantity cell holds a number | is a BOM line. The row becomes one component without a reference | such as four knobs |
+| anything else | is left out, and the report names the row | such as 'Resistors' above a group |
+
+The quantity is the first whole number in the quantity cell. For example, `2x` and `2 pcs` are 2.
+
+## References
+
+**Code:** `bom.references`
+
+A reference is one to eight letters or `_`, then a number, then at most one letter or `_` with a number: R11, U1A, C7_1. References in a cell are separated by commas, semicolons, slashes or spaces. Any other text in the cell is saved in `other` under the maker's heading.
+
+| When a `-` stands between two references | It means | Why |
+|---|---|---|
+| the second number is higher, and the second reference has the same letters or none | all references from the first to the second | |
+| anything else | only these two references | |
 
 ### Examples: `bom.references(cell)` (invented)
-
-References in the result are separated by a space.
 
 | cell | result |
 |---|---|
 | `R1,R2` | R1 R2 |
 | `R1-R4` | R1 R2 R3 R4 |
 | `R1-C4` | R1 C4 |
+| `C7_1, C7_2` | C7_1 C7_2 |
 | `C1; C2 C5` | C1 C2 C5 |
 | `R1/R2 (matched)` | R1 R2 |
 | `red knob` | |
 
-### When a script can't open it: transcripts
+## Transcripts
 
-An agent copies the BOM of a PDF, a picture or a page of prose into `data/components/transcripts/<doc>.tsv`.
+**Code:** `bom.transcript`
 
-- The headings are ours (`reference`, `quantity`, `value`, `footprint`, `mounting`), and the maker's own for everything else.
+An agent copies the BOM of a PDF, a picture or a page of prose into `data/components/transcripts/<doc>.tsv`, and records the transcript as a decision in `transcripts.tsv`. `<doc>` is the number of the original. The transcript is then a BOM like any other, saved with the path and fingerprint of the original.
+
+- The headings are the names from 'Names: meanings of a column'. A column without one of these meanings keeps the maker's heading.
 - **Word for word.** Nothing is corrected, completed or explained. What can't be read is written as `[unreadable]`.
-- **Before copying,** the agent counts the lines in the original. That number is recorded and is the second count.
-- The document keeps the path and fingerprint of the original. A transcript is a copy of one version: when the original changes, it isn't used any more, and a question is raised.
+- **The agent counts the lines in the original first,** before copying.
 
-## 7. Placement files and interactive BOMs
+# Interactive BOMs
 
-**Placement file:** a table as in section 6. A `.pos` file is separated by spaces, and its headings follow a `#`. One component for each row with a reference. Value, footprint and side are saved when there is a
-column for them. The files for top and bottom are two documents.
+**Code:** `ibom.extract`
 
-**Interactive BOM:** a web page that KiCad's plug-in InteractiveHtmlBom writes. It holds the data of the whole board under the name `pcbdata`, as text or compressed (LZ-String, Base64). Any other web page is looked at as in section 6.
+KiCad's plug-in InteractiveHtmlBom writes a web page with the data of the whole board under the name `pcbdata`, as text or packed (LZ-String, Base64).
 
 | Field | Taken from |
 |---|---|
-| one entry is | one of `footprints` (older: `modules`) |
-| `ref`, `side` | `ref`; `layer` F or B |
-| `flat`, `drilled` | its pads of the type `smd` and `th` |
-| `bare_holes`, `contacts` | can't be told: blank |
-| `value`, `footprint`, `other` | the fields of its BOM part, under the names given in the page's settings |
-| `marks` | in the list `skipped` → not in BOM |
+| one entry is | one of `footprints`, in older pages of `modules` |
+| `ref` | `ref` |
+| `side` | `layer`: F or B |
+| `flat`, `drilled` | the number of pads of the type `smd` and `th` |
+| `value`, `footprint`, `other` | `bom.fields`, under the names in the page's `config`. In older pages the rows of `bom.both`: quantity, value, footprint, references |
+| `marks` | `not in BOM` when `bom.skipped` names the component |
 
-## 8. Gerbers
+# Gerbers
 
-All gerber files in one folder or archive are one document. They draw the bare board and name no components, so only facts are saved:
+**Code:** `gerbers.extract`
+
+All gerber files in one folder or archive are one document. Gerbers draw the bare board and name no components, so only these facts are saved:
 
 | Fact | Meaning |
 |---|---|
-| `paste_layers`, `paste_openings`, `paste_on_holes` | layers that show where solder paste is printed, the openings on them, and how many of those lie on a drilled hole |
-| `mask_layers`, `mask_openings`, `mask_on_holes` | the same for the layers that show where the copper is left uncovered |
-| `drill_files`, `component_holes` | files with holes, and holes of 0.6 to 1.6 mm |
+| `paste_layers`, `mask_layers`, `drill_files` | how many files of each layer |
+| `paste_openings`, `mask_openings` | how many openings the files of this layer show |
+| `paste_on_holes`, `mask_on_holes` | how many of these openings lie on a drilled hole: the centre of the opening and the centre of the hole are less than 0.2 mm apart. **Why 0.2:** the files round their numbers differently, and a flat pad is never that close to a hole |
+| `component_holes` | how many holes have a diameter of 0.6 to 1.6 mm. Smaller holes connect layers, larger holes are for screws |
 
-**Why these:** a flat pad needs an opening without a hole under it. So these numbers can show that a board has no flat pads, and that is the only thing gerbers can tell about components.
+**Why these facts:** a flat pad needs an opening without a hole under it. So the facts can show that a board has no flat pads.
 
-- **An opening lies on a hole** when their centres are less than 0.2 mm apart. The two files round their numbers differently; a flat pad is never that close to a hole of its own. For a slot, the centre is its middle.
-- **0.6 to 1.6 mm** fits the wires of common parts. Smaller holes connect layers, larger ones are for screws. (To check.)
-- Which layer a file shows is told by its ending, by its name, or by what it says about itself. `lists/gerber-layers.tsv` has the endings and words. A layer that can't be told is named in `problem`.
-- Units and number format are those the file states. When it states none, the state is `not opened`: a wrong scale would put every opening beside its hole.
+## Names: layers
 
-## 9. The second count
+| Name | A file of this layer shows |
+|---|---|
+| `paste` | where solder paste is printed |
+| `mask` | where the copper is left uncovered |
+| `drill` | the holes |
 
-Each document is counted again, in a way that shares nothing with the extraction. The number has to be the same as `entries`.
+`lists/gerber-layers.tsv` gives the file endings and words for each layer. Files of other layers aren't used. A gerber or drill file that doesn't state its unit has the state `can't be opened`. **Why:** a wrong scale would put every opening beside its hole.
+
+# The second count
+
+**Code:** `second_count.count`
+
+Each document is counted a second time, by a script that uses no part of the other scripts. The second count gives the number of entries that the document has.
 
 | Document | What is counted |
 |---|---|
-| KiCad board | the word `(footprint` or `(module`, followed by a space or a new line |
-| Eagle board | the word `<element`, followed by a space |
-| KiCad schematic | the word `(lib_id`; before KiCad 6 `$Comp`. Once in each sheet file |
-| Eagle schematic | the word `<part`, followed by a space |
-| EasyEDA | `LIB~` at the beginning of a record |
-| interactive BOM | `"ref":` in the unpacked data |
+| KiCad board | `(footprint` or `(module`, followed by a space or a new line |
+| Eagle board | `<element`, followed by a space or a new line |
+| KiCad schematic | `(lib_id`; before KiCad 6 `$Comp`. Once in each sheet file |
+| Eagle schematic | `<part`, followed by a space or a new line |
+| EasyEDA | `"LIB~` |
+| interactive BOM | `"ref": "` in the unpacked data, with or without the space |
 | BOM, placement file | the filled rows below the heading row |
-| transcript | the lines the agent counted in the original |
-| gerbers | none |
+| transcript | the number of lines the agent recorded |
+| gerbers | nothing, because gerbers have no entries |
 
-When the numbers differ, what was found is saved, the state is `question`, and the problem gives both numbers.
+# What this step doesn't notice
 
-## 10. What can still go wrong after this
-
-- **Both counts miss the same thing,** for example a form that uses neither word. Then only a comparison with the module's other documents shows it.
-- **A column is recognised wrongly although heading and cells fit,** for example 'Value' above prices. A person looking at a sample can see it ([tests.md](tests.md), section 3).
-- **An agent makes a mistake in a transcript.** The count finds a missing line, not a wrong digit.
+- A form of entry that both counts miss.
+- A column whose heading and cells both fit a meaning, although the maker meant something else, such as 'Value' above prices.
+- A wrong digit in a transcript.
+- Eagle's and KiCad's variants of one board, with different components fitted. Only the board as drawn is saved.

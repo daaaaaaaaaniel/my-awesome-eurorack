@@ -1,108 +1,99 @@
 # Step 3: which documents count, and what each component is
 
-This step uses only what was saved in step 2 and changes nothing in it. Part A decides which documents count for a module. Part B says what kind of thing a component is, so that every result means the
-same by 'an SMD part' or 'panel hardware'. The words are explained in [overview.md](overview.md).
+This step uses only the saved components of step 2, and doesn't change them.
 
-# Part A: which documents count
-
-**Out:** `data/components/counting.tsv`, one line for each module and each of its documents: `module`, `doc`, `counts` (`yes`, `no` or `question`) and `reason`.
-
-## A1. What must be true
+**What must be true at the end.** If a rule below breaks one of these, the rule is wrong:
 
 1. A component that a builder solders once is counted once.
 2. A component of another module, or of a version that is no longer built, isn't counted.
-3. For every document it can be seen why it counts or doesn't.
-4. Where the documents don't tell, somebody was asked.
+3. A component gets a kind only when something in its document says so.
+4. Where a module's documents don't tell which of them count, somebody was asked.
 
-## A2. What could go wrong
+# Which documents count
 
-| What could go wrong | What prevents it |
-|---|---|
-| Two versions of a board are added up | documents that share most of their components are recognised as the same board, whatever their names are (A4) |
-| Two different circuits are taken for versions, because one is called `v2` | names never decide whether two documents are the same thing, only which one is newer (A5) |
-| The parts of a module that is built from two boards are not added up | documents with different components all count (A3) |
-| Boards of two modules lie in one folder and are added up | that can't be told from the boards themselves, so somebody confirms it (A6) |
-| An SMD build and a THT build of the same circuit are added up | same references, but soldered in another way: a question (A4) |
-| Small boards look alike by chance | below five components, only an exact match counts (A4) |
+**Code:** `counting.counts`
 
-## A3. The rules
+The rule looks at one document of one module. All documents of a kind that count for a module are added up, because a module can be built from several boards. The outcome is saved in `data/components/counting.tsv`: `module`, `doc`, `counts`, `reason`.
 
-For each module and each kind of document. The first line that applies decides:
-
-| | When | Counts | `reason` |
+| When | `counts` | `reason` | Why |
 |---|---|---|---|
-| 1 | a recorded decision names documents of this kind for this module | exactly those it names | the reason in the decision |
-| 2 | its state isn't `extracted` | no | the state |
-| 3 | several modules have the same folder | question | `shared folder` |
-| 4 | it holds neither soldered parts nor panel hardware (part B) | no | `nothing to solder` |
-| 5 | it is the same board as another document, and the other one is chosen (A4, A5) | no | `copy of ...` or `older version of ...` |
-| 6 | it is the same board as another one, and it can't be told which to choose | question | `which one is built?`, with both names |
-| 7 | anything else | yes | `current` |
+| a recorded decision says that the document counts for the module | `yes` | the reason in the decision | somebody looked. One document can count for several modules, when a board holds several circuits |
+| a recorded decision says that the document doesn't count, or that another document of the same kind counts for the module | `no` | the reason in the decision | |
+| the state of the document isn't `extracted` | `no` | the state | |
+| the folder of the document belongs to several modules | `question` | `for which module?` | a wrong guess would give a module its neighbour's components, and nothing would look wrong |
+| the document has no soldered part, panel hardware or display | `no` | `nothing to solder` | makers often draw a front panel in a board program |
+| `counting.choose` removed the document from its group | `no` | `copy of <name>` or `older than <name>` | |
+| the group of the document has several documents left | `question` | `which is built?`, with the names | |
+| the document has the relation `two builds` or `can't be told` to a document that wasn't removed | `question` | `which is built?`, with the names | |
+| anything else | `yes` | `current` | |
 
-**All documents of a kind that count are added up,** because a module can be built from several boards.
+When two or more documents of one kind count for a module without a recorded decision, a question is raised: 'are these all boards of this module?' The question holds nothing up. Until somebody answers it, the documents are added up, because the boards of one module usually lie together.
 
-- **Why line 1 goes first:** somebody looked. A decision can also bring in a document from outside the folder. When it names one that no longer exists, a question is raised; it isn't skipped.
-- **Why line 3 asks and doesn't compare names:** a wrong guess gives a module its neighbour's components, and nothing would look wrong. One document may count for several modules, when one board holds several
-  circuits. Each module then has its own decision.
-- **Why line 4 is needed:** makers often draw a front panel in a board program. It holds only holes and pictures. Its contents say so, whatever its name is.
+# How two documents are related
 
-## A4. Is it the same board?
+**Code:** `counting.relation`
 
-Two documents of one kind are compared, component by component. Compared are soldered parts and panel hardware. A component that occurs twice in one document with the same reference, value and footprint is
-taken once: some files hold the same board several times, for making several at once.
+Two documents of one kind for the same module are compared. Only soldered parts, panel hardware and displays are compared; in the table, 'components' means these. **The smaller document** is the one with fewer components. When a document has several components with the same reference, value and
+footprint, one of them is compared, because some files hold a board several times, for making several at once. Values are compared by `values.same`.
 
-When one document has a reference twice with different values, each of them is compared, and one that fits is enough.
+## Names: relations
 
-'Of the smaller one' means of the document with fewer components. The first line that applies decides:
-
-| | When | They are |
-|---|---|---|
-| 1 | the smaller one has fewer than 5 components: all of them are on the larger one with the same reference, value and footprint | a copy |
-| 2 | the smaller one has fewer than 5 components, and line 1 doesn't apply | different |
-| 3 | at least 90% of the smaller one are on the larger one with the same reference, value and footprint | a copy |
-| 4 | at least half of the smaller one have the same reference and footprint there, and less than half of them have a value in both | can't be told |
-| 5 | at least half of the smaller one have the same reference and value there. More than half of those are soldered in another way (flat in one, drilled in the other) | two builds |
-| 6 | at least half of the smaller one have the same reference and value there | versions |
-| 7 | anything else | different |
-
-- **Why reference and value together:** every board has an R1, and most resistors of a maker have the same footprint. Only the value shows whether it is the same R1. Values are compared by `values.same` (A7).
-- **Why half:** makers use a few values, such as 10k and 100nF, again and again, so different boards agree here and there by chance. Agreeing in half of all places by chance is very unlikely.
-- **Why 90% and not all:** a copy often lacks a hole or has one corrected value. Which of the two is chosen then makes hardly any difference.
-
-`copy` and `versions` go on to A5. `Two builds` and `can't be told` are a question at once.
-
-### Examples: `counting.relation(a, b)` (invented)
-
-Each component is written as reference, value and footprint, with ` ; ` between them. Here, 0805 is flat and `axial` is drilled.
-
-| a | b | result |
-|---|---|---|
-| `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `R1 10k 0805 ; R2 1K 0805 ; R3 47k 0805 ; C1 0.1uF 0805 ; C2 1uF 0805 ; C3 10nF 0805` | copy |
-| `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `R1 10k 0805 ; R2 1k 0805 ; R3 33k 0805 ; C1 100nF 0805 ; C2 10uF 0805` | versions |
-| `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `R1 10k axial ; R2 1k axial ; R3 47k axial ; C1 100nF axial ; C2 1uF axial` | two builds |
-| `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `R1 220k 0805 ; R2 4k7 0805 ; R3 1M 0805 ; C1 100nF 0805 ; C2 22pF 0805` | different |
-| `R1 - 0805 ; R2 - 0805 ; R3 - 0805 ; C1 - 0805 ; C2 - 0805` | `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | can't be told |
-| `J1 in jack ; J2 out jack` | `J1 in jack ; J2 cv jack ; J3 out jack` | different |
-
-`-` stands for a blank value.
-
-## A5. Which one is chosen
-
-All documents of a kind that are copies or versions of each other, directly or through a third one, form a group. One of them counts. The first line that leaves exactly one decides:
-
-| | Kept in the group |
+| Name | Meaning |
 |---|---|
-| 1 | those outside a folder for old things, if there are any. It is such a folder when its name holds `old`, `archive`, `archived`, `obsolete`, `deprecated`, `backup` or `backups`: the maker's own word for it |
-| 2 | those with the highest version, if all have a version in their name, or else in the name of a folder |
-| 3 | those with the latest date, if all have a date there |
-| 4 | when all that are left are copies of each other: the one with the most components, then the shortest path, then the first by the alphabet |
-| 5 | otherwise it can't be told: a question |
+| `copy` | the smaller document shows the same board as the larger one, or a part of that board |
+| `versions` | the documents show one circuit at different times |
+| `two builds` | the documents show one circuit, soldered in different ways |
+| `different` | the documents show two boards |
+| `can't be told` | the documents' names and contents don't say which of these is right |
 
-- **A version** is `v`, `ver`, `version` or `rev` with a number behind it, which may have dots: `v1.2`, `Rev3`. A capital `V` right before a number is one too, also inside a word: `FilterV2BOM`. A number alone isn't, because
-  it can belong to the name. A space, dot, `-` or `_` may stand before the number. Versions are compared number by number, and
-  a missing number counts as 0: 1.10 is newer than 1.9, and 1 is the same as 1.0.
-- **A date** is a year, month and day: `2024-03-01` or `20240301`. The dates of the files themselves aren't used: git doesn't keep them.
-- **Why the version has to be on all of them:** when only one of two has a number, the other can be the first version or the newest.
+## The choice
+
+| When | Relation | Why |
+|---|---|---|
+| the smaller document has fewer than 5 components, and all of them are in the larger document with the same reference, value and footprint | `copy` | |
+| the smaller document has fewer than 5 components | `different` | so few components can be alike by chance |
+| at least 90% of the smaller document's components are in the larger document with the same reference, value and footprint | `copy` | a copy often lacks a hole or has a corrected value |
+| at least half of the smaller document's components are in the larger document with the same reference and value, and most of these are flat in one document and drilled in the other | `two builds` | |
+| at least half of the smaller document's components are in the larger document with the same reference and value | `versions` | every board has an R1, but different boards rarely give R1 the same value |
+| the names of both documents are the same, apart from version and date | `can't be told` | the names say 'versions', the contents say 'different boards' |
+| at least 90% of the smaller document's components are in the larger document with the same value and footprint, but another reference | `can't be told` | the smaller document is a copy with other references, or a small board with only common parts |
+| at least half of the smaller document's components are in the larger document with the same reference and footprint, and most of these have no value in one of the documents | `can't be told` | without values, nothing shows whether R1 is the same R1 |
+| anything else | `different` | |
+
+### Examples: `counting.relation(name_a, a, name_b, b)` (invented)
+
+A component is written as reference, value and footprint; `-` is a blank value. Here, 0805 is flat and `axial` is drilled.
+
+| name_a | a | name_b | b | result |
+|---|---|---|---|---|
+| `main` | `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `all` | `R1 10k 0805 ; R2 1K 0805 ; R3 47k 0805 ; C1 0.1uF 0805 ; C2 1uF 0805 ; C3 10nF 0805` | copy |
+| `vca` | `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `vca new` | `R1 10k 0805 ; R2 1k 0805 ; R3 33k 0805 ; C1 100nF 0805 ; C2 10uF 0805` | versions |
+| `vca smd` | `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | `vca tht` | `R1 10k axial ; R2 1k axial ; R3 47k axial ; C1 100nF axial ; C2 1uF axial` | two builds |
+| `main` | `R1 10k 0805 ; R2 1k 0805 ; Q1 AB1 sot23 ; D1 CD2 sod123 ; U1 EF3 soic8` | `controls` | `R1 220k 0805 ; R2 4k7 0805 ; C1 1uF 0805 ; C2 1uF 0805 ; C3 22pF 0805` | different |
+| `vca v1` | `R1 10k 0805 ; R2 1k 0805 ; Q1 AB1 sot23 ; D1 CD2 sod123 ; U1 EF3 soic8` | `vca v2` | `R1 220k 0805 ; R2 4k7 0805 ; C1 1uF 0805 ; C2 1uF 0805 ; C3 22pF 0805` | can't be told |
+| `main` | `R1 - 0805 ; R2 - 0805 ; R3 - 0805 ; C1 - 0805 ; C2 - 0805` | `all` | `R1 10k 0805 ; R2 1k 0805 ; R3 47k 0805 ; C1 100nF 0805 ; C2 1uF 0805` | can't be told |
+| `in` | `J1 in jack ; J2 out jack` | `out` | `J1 in jack ; J2 cv jack ; J3 out jack` | different |
+
+# Which one of a group counts
+
+**Code:** `counting.choose`
+
+Documents with the relation `copy` or `versions`, directly or through a third document, are a **group**. The steps in the table are done one after the other, and again from step 1 until no step removes a document any more. No step removes the last document of a group.
+
+| Step | Removed are | The step is skipped when | Why |
+|---|---|---|---|
+| 1 | documents in a folder whose name holds `old`, `archive`, `archived`, `obsolete`, `deprecated`, `backup` or `backups` | | the maker says that they are old |
+| 2 | documents that are a `copy` of another document in the group. Of two equally large documents, the one with the longer path is removed; with equally long paths, the one later in the alphabet | both documents have a version or date, and these differ | when one file holds a whole board and two files hold its halves, the halves are copies of the whole |
+| 3 | documents with a lower version than the highest in the group | a document in the group has no version | a document without a version can be the first or the newest |
+| 4 | documents with an earlier date than the latest in the group | a document in the group has no date | a document without a date can be the first or the newest. The dates of the files aren't used, because git doesn't keep them |
+
+## Version and date in a name
+
+**Code:** `counting.version`
+
+- **A version** is `v`, `ver`, `version` or `rev`, then perhaps a space, dot, `-` or `_`, then a number that may have dots. A capital `V` right before a number begins a version too, also inside a word. A number alone isn't a version, because the number can belong to the name.
+- **A date** is a year, month and day, with or without `-` between them.
+- Version and date are looked for in the file's name. When the file's name has none, they are looked for in the names of the folders above the file, the nearest folder first.
 
 ### Examples: `counting.version(name)` (invented)
 
@@ -116,6 +107,12 @@ The version, then the date; `-` when there is none.
 | `Filter 3.brd` | - ; - |
 | `mv2 mixer.brd` | - ; - |
 
+## Which version is newer?
+
+**Code:** `counting.newer`
+
+Versions are compared number by number. A missing number counts as 0.
+
 ### Examples: `counting.newer(version_a, version_b)` (invented)
 
 | version_a | version_b | result |
@@ -124,108 +121,79 @@ The version, then the date; `-` when there is none.
 | 2 | 2.1 | b |
 | 1.0 | 1 | same |
 
-## A6. Two or more different boards
+# What kind of thing a component is
 
-Different boards in one module's folder are added up, and the module is listed: 'are these all boards of this module?' The answer is a recorded decision. Until then the sum is used, because in a folder of
-its own a module's boards usually belong together; but it is a guess, and the list says so.
+**Code:** `kinds.kind_of`
 
-## A7. When are two values the same?
+The kind of a component is worked out when a rule needs it, and isn't saved. So a change in a word list never makes the program open a maker's file again.
 
-A value can be written in several ways. `values.same` reads a number, a prefix (p, n, u or µ, m, k, M, G) and a unit (R, Ω, ohm, F, H) as an amount. The prefix or the R can stand in place of the decimal point.
+## Names: kinds of component
 
-- A small or capital `k` is the same. `m` and `M` aren't: one is a thousandth, the other a million.
-- A number alone is the same as the same number with R, Ω or ohm.
-- When there is anything else in the text, such as a voltage or a part number, the texts have to be the same, apart from capitals and spaces. Reason: whether `10uF` and `10uF 25V` are the same part is a judgement.
+The first five are the **soldered parts**.
 
-### Examples: `values.same(a, b)` (invented)
-
-| a | b | result |
-|---|---|---|
-| `.1uF` | `0.1uF` | yes |
-| `0.1uF` | `100nF` | yes |
-| `4k7` | `4.7K` | yes |
-| `4R7` | `4.7` | yes |
-| `470R` | `470K` | no |
-| `10M` | `10m` | no |
-| `10uF 25V` | `10uF` | no |
-| `AB123CP` | `ab123cp` | yes |
-
-# Part B: what kind of thing a component is
-
-The kind is worked out when it is needed and isn't saved. So a better word list never makes the program open a file again.
-
-## B1. What must be true
-
-1. A component gets a kind only when something in the document says so.
-2. When it can't be told, the component says so itself, and no result rests on a guess.
-3. The same component gets the same kind in every kind of file.
-
-## B2. What could go wrong
-
-| What could go wrong | What prevents it |
-|---|---|
-| The name of a library is misleading: a resistor in a library called `usb` | the component's own name goes before the library's |
-| The name describes a purpose: a resistor with the value 'LED' | for resistors, capacitors and coils, the value isn't asked |
-| A hole or logo is counted as a component | the pads say that there is nothing to solder (line 2) |
-| A name that nobody has seen before | the kind is `unsure`, and a result only stands when it doesn't matter (section B5) |
-| A display that has the shape of a chip is taken for one | a chip's shape alone isn't enough (line 4) |
-
-## B3. The kinds
-
-| Kind | Meaning |
+| Name | Meaning |
 |---|---|
 | `SMD part` | a circuit part soldered on flat pads |
 | `THT chip` | a chip with one or two rows of pins through the board (SIP, DIP), or the socket for it |
-| `THT transistor` | a transistor or regulator with three wires through the board |
+| `THT transistor` | a transistor or regulator with wires through the board |
 | `THT part` | any other circuit part with wires through the board |
 | `unknown` | a circuit part, but the document doesn't show how it is soldered |
-| `panel hardware` | what the user of a module touches or plugs into, and what connects boards: jacks, pots, switches, LEDs, displays, connectors, headers |
-| `plug-in board` | a small ready-made board on pin headers |
+| `panel hardware` | what the user of a module touches or plugs into, and what connects boards: jacks, pots, switches, LEDs, connectors, headers |
+| `display` | a screen, or a row of lights in one part |
+| `plug-in board` | a small ready-made board that goes on with pin headers |
 | `mechanical` | screws, spacers, knobs, heatsinks |
-| `wire or test pad` | a place to solder a wire or hold a measuring pin |
+| `wire pad` | a place to solder a wire |
+| `test pad` | a place to hold a measuring pin |
 | `not a component` | holes, logos and marks for the machine |
 | `unsure` | a circuit part or panel hardware; the document doesn't say which |
 
-The first five are the **soldered parts**. Panel hardware is soldered as well. It is kept apart because nearly every module has it, so it doesn't tell a builder how one module differs from another (d).
+## Names: what a reference can say
 
-## B4. How the kind is found
+`lists/reference-letters.tsv` says what the letters of a reference mean. Capitals don't matter.
 
-Words are compared as in [documents.md](documents.md), section 8. A footprint has a library and an **own name**: in `usb:R_0805` the own name is `R_0805`. The lists are `component-words.tsv`, `package-words.tsv` (sizes and shapes) and `reference-letters.tsv`.
-`display` in the first list means panel hardware; it is kept apart for line 4.
+| Name | Meaning |
+|---|---|
+| `simple part` | a resistor, capacitor or coil |
+| `other part` | another circuit part |
 
-The first line that applies decides:
+A reference can also say one of the [kinds of component](#names-kinds-of-component).
 
-| | When | Kind |
+## The choice
+
+- **The own name** of a footprint is the part after the library: in `usb:R_0805` the library is `usb`, and the own name is `R_0805`.
+- **Chip-shaped** is a component when the own name holds a word that `lists/package-words.tsv` gives the kind `THT chip`, the component has no flat pads, and the component has at least 4 drilled pads or its document shows no pads.
+
+| When | Kind | Why |
 |---|---|---|
-| 1 | a recorded decision names this footprint or part number | as decided |
-| 2 | the document shows pads, and there are neither flat nor drilled ones | not a component |
-| 3 | there is exactly one pad | wire or test pad. A component connects at least two points |
-| 4 | the own name says DIP, SIP or DIL, there are at least 4 drilled pads or none are shown, and no flat ones. **And** the footprint or value holds a word for a display, or the reference is one of panel hardware | panel hardware |
-| 5 | the same shape, and the own name doesn't say that it is a row of resistors (`array`, `network`) | THT chip. Three pins aren't more work than a transistor, so it takes four |
-| 6 | the own name holds a word of `component-words.tsv` | what the list says |
-| 7 | the own name holds a word of `package-words.tsv` | a soldered part, B5 |
-| 8 | the reference is one of a resistor, capacitor or coil | a soldered part, B5 |
-| 9 | the value, else the library, else the symbol, holds a word of `component-words.tsv` | what the list says |
-| 10 | the letters of the reference are in `reference-letters.tsv`; capitals don't matter | what the list says: a soldered part, panel hardware or mechanical |
-| 11 | nothing says anything | unsure |
+| a recorded decision names the component's footprint, value or part number | the kind in the decision | |
+| the document shows pads, and the component has no flat and no drilled pads | `not a component` | there is nothing to solder |
+| the own name holds a word that `lists/component-words.tsv` gives the kind `test pad`, or the reference says `test pad` | `test pad` | |
+| the component has exactly one pad | `wire pad` | a circuit part connects at least two points |
+| the component is chip-shaped, and the footprint or value holds a word that `lists/component-words.tsv` gives the kind `display` or `plug-in board` | that kind | some displays and plug-in boards have the shape of a chip |
+| the component is chip-shaped, and the reference says `panel hardware` | `panel hardware` | some connectors have the shape of a chip |
+| the component is chip-shaped, and the own name holds neither `array` nor `network` | `THT chip` | arrays and networks are rows of resistors. The socket of a chip counts as a chip, because the socket is what gets soldered |
+| the own name holds a word of `lists/component-words.tsv` | the kind in `lists/component-words.tsv` | the own name describes the component itself |
+| the own name holds a word of `lists/package-words.tsv` | the kind that `kinds.soldered` gives | |
+| the reference says `simple part`, and the component has at most 2 pads or its document shows no pads | the kind that `kinds.soldered` gives | a resistor with more pads can be a trimmer. The value isn't asked, because the value 'LED' of a resistor names a purpose |
+| the value, else the library, else the symbol holds a word of `lists/component-words.tsv` | the kind in `lists/component-words.tsv` | the library is asked late, because a library called `usb` can also hold resistors |
+| the reference says `other part` | the kind that `kinds.soldered` gives | |
+| the reference says a kind of component | the kind that the reference says | the reference is asked last, because makers use some letters for several things |
+| anything else | `unsure` | |
 
-**Why this order:** pads are facts. The footprint's own name describes the thing itself. The reference is the maker's own classification, but some letters are used for several things. When a name holds words for two kinds, the one that stands
-higher in the list counts: a 'header for a display board' is plugged in.
+## How a circuit part is soldered
 
-## B5. How a soldered part is soldered
+**Code:** `kinds.soldered`
 
-| | When | Kind |
+| When | Kind | Why |
 |---|---|---|
-| 1 | it has a flat pad | SMD part. With flat and drilled pads too, because it needs flat soldering |
-| 2 | its own name holds a word for the size of a transistor, such as TO-92; or it has three drilled pads and the reference Q, U or IC | THT transistor |
-| 3 | it has drilled pads | THT part |
-| 4 | no pads are shown, and the document says `mounting` | SMD part or THT part |
-| 5 | no pads are shown, and the footprint, else the value and the other fields together, hold words of `package-words.tsv` for only one way of soldering | that kind. When several THT words are found, a chip goes before a transistor, and a transistor before a part: the more exact word counts |
-| 6 | anything else | unknown |
-
-**A chip only counts as a THT chip when the name of its shape says so** (d, 2026-10-24). A display or a power converter can have many pins and the reference U.
-
-**Panel hardware and `unsure` things** with a flat pad are called **flat**. That matters for the THT/SMD answer.
+| the component has a flat pad | `SMD part` | drilled pads beside the flat pad don't matter: the flat pad needs SMD soldering |
+| the component has drilled pads, and the own name holds a word that `lists/package-words.tsv` gives the kind `THT transistor` | `THT transistor` | |
+| the component has 3 drilled pads, and the reference is Q, U or IC with a number | `THT transistor` | |
+| the component has drilled pads | `THT part` | a component with the reference U and many pins can be a power converter. Only the own name makes a component a chip (d, 2026-10-24) |
+| the saved field `mounting` is `SMD` | `SMD part` | |
+| the saved field `mounting` is `THT` | `THT part` | |
+| the footprint holds words of `lists/package-words.tsv`; or the footprint holds none, and the value and `other` together do | the kind of the word that stands highest in `lists/package-words.tsv`. But when some of the words say `SMD part` and some another kind: `unknown` | |
+| anything else | `unknown` | |
 
 ### Examples: `kinds.kind_of(footprint, reference, value, flat, drilled)` (invented)
 
@@ -238,7 +206,8 @@ A blank `flat` and `drilled` means that the document doesn't show pads.
 | `parts:R_axial` | R1 | LED | 0 | 2 | THT part |
 | `parts:DIL16` | U1 | AB123 | 0 | 16 | THT chip |
 | `parts:DIP-8_Socket` | U2 | AB123 | 0 | 8 | THT chip |
-| `displays:DIL12` | U3 | | 0 | 12 | panel hardware |
+| `displays:DIL12` | U3 | | 0 | 12 | display |
+| `parts:DIL10` | J2 | | 0 | 10 | panel hardware |
 | `parts:R_Array_SIP9` | RN1 | 10k | 0 | 9 | THT part |
 | `parts:SMDIP-4` | U4 | AB123 | 4 | 0 | SMD part |
 | `parts:TO-92` | Q1 | AB123 | 0 | 3 | THT transistor |
@@ -246,13 +215,16 @@ A blank `flat` and `drilled` means that the document doesn't show pads.
 | `parts:PinHeader_1x05` | J1 | | 0 | 5 | panel hardware |
 | `parts:Slider60` | R9 | B10K | 0 | 3 | panel hardware |
 | `parts:Hole3mm` | H1 | | 0 | 0 | not a component |
+| `parts:TestPoint_2mm` | TP1 | | 1 | 0 | test pad |
+| `parts:TEENSY_DIL28` | U6 | | 0 | 28 | plug-in board |
+| `parts:TallTrim` | R7 | 10k | 0 | 5 | unsure |
 | `parts:Something` | X1 | | 0 | 4 | unsure |
 | `0603` | C1 | 10nF | | | SMD part |
 | | R4 | 10k | | | unknown |
 | | | red knob | | | mechanical |
 
-# What can still go wrong after this step
+# What this step doesn't notice
 
-- **A version that is no longer built counts,** because it is the only one in the folder. Nothing in the files shows that.
-- **Two builds have different references.** Then they look like two different boards and are added up. The list of A6 brings somebody to look.
-- **A word in a list is right for one maker and wrong for another.** The recorded decisions settle single cases. When they pile up, the list is wrong.
+- That the only version in a folder is no longer built.
+- Two builds of one circuit with different references. The program takes them for different boards, and asks whether they are all boards of the module.
+- A word that one maker uses in another sense than most makers. A recorded decision settles such a case.

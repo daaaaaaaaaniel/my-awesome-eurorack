@@ -1,236 +1,331 @@
 # Step 4: the results
 
-Each result has a section of its own. All use the saved components, the documents that count, and the kinds of [counting.md](counting.md). None opens a maker's file. The words are explained in
-[overview.md](overview.md).
+This page describes the four results, one after the other. A result uses the saved components, `counting.tsv` and the kinds of component. No result opens a maker's file.
 
-**What must be true of every result:**
+**What must be true of every result.** If a rule below breaks one of these, the rule is wrong:
 
-1. It can be traced to the documents it was made from.
-2. It says so when it can't tell. A blank is right; a guess is wrong, because somebody orders parts by it.
+1. The result can be traced to the documents from which it was made.
+2. When the documents don't settle a result, the result says so. A blank is right and a guess is wrong, because somebody orders parts by the result.
 3. The same saved components always give the same result.
 
-# A. The THT/SMD answer
+# What each result does with a component
 
-## A1. What it is for
+**Code:** `results.USE`
 
-d, 2026-09-26: `THT` tells a builder that no tools for SMD soldering are needed. `both` says that there is SMD soldering and a real amount of THT soldering. `SMD` says that there is very little THT soldering. **Blank** means that it
-can't be told.
+The marks of a component are looked up first, then its kind. In the table, `no` means that the result leaves the component out, and `perhaps` means that nobody knows whether the component is soldered: the result must be the same with and without it. `flat` means: yes, if the component has a flat pad. `apart` means that the
+component stands at the end of the BOM, apart from the rest.
 
-| What could go wrong | What prevents it |
-|---|---|
-| A builder without SMD tools buys a module marked THT and finds one tiny part | one flat pad anywhere is enough to rule out THT, also on panel hardware (A3) |
-| The answer rests on a document that says little, while a better one is there | the kinds of document are asked in the order of how directly they show the soldering (A2) |
-| The better document couldn't be opened, and nobody notices | then the program doesn't go on to a weaker one (A2) |
-| A few components can't be recognised, and the answer is given as if they weren't there | it only stands if they couldn't change it (A4) |
+| Kind or mark | THT/SMD answer | Parts table | Generated BOM | Assembly grade |
+|---|---|---|---|---|
+| `SMD part` | as SMD part | yes | yes | yes |
+| `THT chip` | as chip | yes | yes | no |
+| `THT transistor` | as transistor | yes | yes | no |
+| `THT part` | as THT part | yes | yes | no |
+| `unknown` | can be an SMD part, THT part or transistor; with the reference U or IC also a chip | yes | yes | no |
+| `unsure` | with a flat pad: can be panel hardware or an SMD part. Without: can be panel hardware or a THT part | yes | yes | flat |
+| `panel hardware` | as panel hardware | yes | yes | flat |
+| `display` | as panel hardware | yes | yes | flat |
+| `plug-in board` | no | yes | yes | no |
+| `mechanical` | no | yes | yes | no |
+| `wire pad` | no | no | apart | no |
+| `test pad` | no | no | no | no |
+| `not a component` | no | no | no | no |
+| `not fitted` | perhaps | yes | apart | no |
+| `not in BOM` | perhaps | yes | no | no |
+| `not in placement file` | yes | yes | yes | no |
+| `board only` | perhaps | yes | no | no |
+| `not in schematic` | perhaps | yes | yes | yes |
 
-## A2. Which documents
+**Why:**
 
-1. The kinds are asked in this order: **board, interactive BOM, BOM, schematic, gerbers**. The first one that settles the answer decides. All documents of that kind that count are taken together.
-2. **Why this order:** a board and an interactive BOM show the pads. The interactive BOM comes second, because it is made from a board and may be older. A BOM says what is bought. A schematic says what was planned. Gerbers name no
-   components.
-3. **When a document of an earlier kind is `not opened` or waits for an answer to a question, later kinds aren't asked.** The answer stays as it was, or blank if there was none.
+- *Panel hardware* is counted by itself in the THT/SMD answer. Nearly every module has panel hardware, so panel hardware doesn't tell a builder how one module differs from another (d).
+- *A plug-in board* goes on with pin headers, whatever its own pads look like (d, 2026-12-22).
+- *A wire pad* shows that something is wired there and may have to be bought, but not what.
+- *`not fitted`* can mean 'not needed', or 'the factory leaves this out, and the builder solders it'. Some makers mark all jacks and pots that way.
+- *The parts table* shows every component that somebody could look for, whatever its marks are.
 
-The first document that settles it isn't necessarily the best one (d, 2026-12-23). Something better is planned in [phases.md](phases.md).
+# The THT/SMD answer
 
-## A3. The answer
+d, 2026-09-26: `THT` tells a builder that no tools for SMD soldering are needed. `both` says that there is SMD soldering and a real amount of THT soldering. `SMD` says that there is very little THT soldering. **Blank** means that the documents don't settle the answer.
 
-Counted over these documents: **chips** (THT chip), **THT parts** (THT part), **transistors** (THT transistor), **SMD parts**, and **panel hardware**, flat and other. Everything else is ignored, also plug-in boards (d, 2026-12-22):
-they go on pin headers, whatever their own pads look like.
+## Which documents are asked
 
-**SMD is present** when there is an SMD part or flat panel hardware. The first line that applies decides:
+**Code:** `answer.documents`
 
-| | When | Answer |
+The kinds of document are asked in this order: **board, interactive BOM, BOM, schematic, gerbers**. A board and an interactive BOM show the pads, and the interactive BOM may be older than the board. A BOM says what is bought, a schematic what was planned. Gerbers name no components.
+
+| When | Then | Why |
 |---|---|---|
-| 1 | SMD is present, with at least one chip | both |
-| 2 | SMD is present, with more than 5 THT parts | both |
-| 3 | SMD is present, with at least one soldered part | SMD |
-| 4 | SMD is present, but only in panel hardware, and there are no soldered parts | not settled |
-| 5 | SMD isn't present, and there is at least one soldered part | THT |
-| 6 | only panel hardware, none of it flat, on a board or interactive BOM | THT, unless a later kind of document names a soldered part |
-| 7 | anything else | not settled |
+| a document of this kind has the state `question` or `not there`, or `question` in the column `counts` of `counting.tsv` | the answer isn't settled, and no later kind is asked | this document may be usable soon, and a weaker kind of document could give another answer |
+| documents of this kind count, and `answer.answer` or `answer.gerbers` settles the answer | the answer is settled | the first kind that settles the answer isn't necessarily the best (d, 2026-12-23); the plans are in [phases.md](phases.md) |
+| this kind is the last one | the answer isn't settled | |
+| anything else | the next kind is asked | |
 
-- **Why 5, and why one chip is enough** (d, 2026-09-26): a handful of THT parts is little work beside the SMD parts. A chip alone has many pins.
-- **Why transistors don't decide** (d, 2026-09-26): they are quick to solder.
-- **Why line 4 isn't settled:** flat panel hardware can be a large jack that anybody can solder, or a tiny LED. A question is raised.
-- **Why line 6 is an answer** (d, 2026-09-26): the board shows that there is nothing to solder flat. The condition is there because the board may only carry the controls of a circuit that is drawn elsewhere.
+## What the components say
 
-**Gerbers** settle it in one case. There are component holes, and either there is a paste layer and every paste opening lies on a hole, or there is a mask layer and every mask opening does. Then the board has no flat pads, and the answer is
-`THT`. Otherwise they settle nothing: an opening beside a hole can also be a test pad or a logo.
+**Code:** `answer.answer`
 
-## A4. Components that can't be told
+The rule counts the components of the documents that `answer.documents` chose. In the table, 'soldered part' means an SMD part, THT part, chip or transistor. **SMD is needed** when the documents have an SMD part, or panel hardware with a flat pad.
 
-The answer stands only when it is the same **whatever they are**. Each can be:
-
-| Kind | Can be |
-|---|---|
-| `unknown` | an SMD part or a THT part; with the reference U or IC also a chip |
-| `unsure`, flat | an SMD part or flat panel hardware |
-| `unsure`, not flat | a THT part or other panel hardware |
-
-If two possibilities give different answers, this kind of document doesn't settle it, and the next is asked. When none settles it, the program lists the components that stood in the way.
-
-### Examples: `results.answer(chips, tht, transistors, smd, flat_panel, panel, unknown, unknown_chips, unsure_flat, unsure)` (invented)
-
-`panel` is panel hardware that isn't flat, `unknown_chips` are unknown parts with the reference U or IC, `unsure` are unsure ones that aren't flat. The document is a board, and no later kind names a soldered part. `-` means not settled.
-
-| chips | tht | transistors | smd | flat_panel | panel | unknown | unknown_chips | unsure_flat | unsure | result | Why |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3 | 56 | 2 | 0 | 0 | 17 | 0 | 0 | 0 | 0 | THT | |
-| 0 | 4 | 0 | 42 | 0 | 31 | 0 | 0 | 0 | 0 | SMD | four THT parts are little work |
-| 0 | 5 | 0 | 40 | 0 | 10 | 0 | 0 | 0 | 0 | SMD | |
-| 0 | 6 | 0 | 40 | 0 | 10 | 0 | 0 | 0 | 0 | both | |
-| 1 | 0 | 0 | 40 | 0 | 10 | 0 | 0 | 0 | 0 | both | one chip is enough |
-| 0 | 0 | 12 | 40 | 0 | 10 | 0 | 0 | 0 | 0 | SMD | transistors don't decide |
-| 0 | 3 | 0 | 0 | 2 | 10 | 0 | 0 | 0 | 0 | SMD | the flat parts are LEDs, but they need SMD soldering |
-| 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | THT | a board with only jacks |
-| 0 | 0 | 0 | 0 | 2 | 4 | 0 | 0 | 0 | 0 | - | |
-| 0 | 10 | 0 | 0 | 0 | 4 | 3 | 0 | 0 | 0 | - | the three could be SMD parts |
-| 0 | 2 | 0 | 40 | 0 | 4 | 3 | 0 | 0 | 0 | SMD | at most five THT parts |
-| 0 | 2 | 0 | 40 | 0 | 4 | 4 | 0 | 0 | 0 | - | there could be six |
-| 0 | 2 | 0 | 40 | 0 | 4 | 0 | 1 | 0 | 0 | - | it could be a chip |
-| 2 | 0 | 0 | 40 | 0 | 4 | 9 | 0 | 0 | 3 | both | nothing can change that |
-
-## A5. What is written
-
-- In `data/modules.tsv`: the answer in `components`, how sure it is in `comp_conf`, and the evidence in `comp_basis`.
-- `comp_conf` is `Stated` when a BOM says it, `Strong` when pads, footprints or gerbers show it. Without an answer it is `Weak` when there were documents that didn't settle it, and `Deferred` when there were none.
-- **The evidence** is one line of text for people: the kind of document, the files that counted, the numbers of A3, and every document of that kind that didn't count, with its reason. No part of this program reads it back; it has its own
-  tables. Its exact form is **to check**, because the website takes numbers and file names from it.
-
-**An answer given by a person or an agent** is a recorded decision and goes before the program's answer. The program works out its own all the same, and lists the modules where the two differ.
-
-# B. The parts table
-
-**What it is for:** to find out which modules use a certain part, and what each document says about it.
-
-| What could go wrong | What prevents it |
-|---|---|
-| A part can't be found, because the module's documents weren't taken in | the table is made for every module each time something changes; modules without any line are listed with the reason |
-| A part of an old version is taken for a part of the module | every line says whether its document counts |
-| A shop's number stands under the wrong shop | a number only goes under a shop that its field names |
-
-1. **All extracted documents are in it,** not only those that count: an older version is still evidence about a part. Each document stays apart.
-2. **Left out** are things that aren't components, and wire and test pads. Nobody looks for them.
-3. **One line for each group of equal components of one document.** They are equal when everything but the reference is the same. All references are listed, in natural order: R2 before R10.
-
-| Column | Contents |
-|---|---|
-| module, repo, commit | where it belongs |
-| document, its kind, and the board it belongs to | the board is the document itself; for another document it is the module's counted board, if there is exactly one |
-| references, how many | |
-| value, footprint | as saved. When the value is blank, the name of the symbol, because it often says what it is |
-| `smd` or `tht` | from the pads; blank when the document shows none |
-| number of pads | flat and drilled |
-| maker's name and part number; numbers of LCSC, Mouser, Digi-Key and Tayda; other suppliers | from `other`, see below |
-| marks | as saved |
-| counts | blank when the document counts, else the reason why not |
-
-The names and order of the columns in `data/part-observations.tsv` are **to check** with the programs that use it.
-
-**Suppliers.** `lists/supplier-fields.tsv` says which field names belong to which column. A number whose field names no supplier ('Part number', 'Order code') goes to 'other suppliers' together with the field's name, because it could be anybody's. A field
-'Supplier part' belongs to the supplier named in the field 'Supplier' beside it. A cell that only says yes, no, or nothing known isn't a number.
-
-# C. Generated BOMs
-
-**What they are for:** a builder can order the parts of a module whose maker published no usable BOM.
-
-| What could go wrong | What prevents it |
-|---|---|
-| Somebody takes our BOM for the maker's | every link says that it is generated, and from what |
-| A part is missing, and the builder finds out while soldering | everything that has to be bought is kept, also jacks and knobs; what isn't known is said |
-| Board and schematic disagree, and we choose the wrong one | then both BOMs are made, with a warning that names the differences |
-
-## C1. Which modules
-
-Every module with a board or schematic that counts and **no BOM of the maker that could be extracted**. When the maker's BOM is only a PDF, it is linked beside the generated one, never replaced by it (d, 2026-12-22). When a BOM of the maker is extracted later,
-the generated one is removed with its link.
-
-## C2. From which document
-
-1. **The boards that count,** one after the other, because a board shows what is soldered.
-2. **A schematic belongs to a board** when both have the same name without the ending, or when each is the only one that counts. Then they are compared:
-   - **They agree:** each component also gets the fields that only the schematic has, such as part numbers.
-   - **They disagree:** nothing is added, and a second BOM is made from the schematic. We can't know which one is right.
-3. **Without a board:** the schematic.
-
-This is the same for KiCad, Eagle and EasyEDA.
-
-**They agree** when both have the same references, with the same footprint (without its library) and the same value ([counting.md](counting.md), A7). A value that only one of them gives is no difference. Neither is a jack, connector or other panel hardware whose name
-differs while its footprint is the same, because makers write its purpose there; both names are shown. What the BOM leaves out isn't compared.
-
-## C3. What is in it
-
-- **Kept:** soldered parts, panel hardware, plug-in boards, mechanical things and unsure ones. All have to be bought.
-- **Left out:** things that aren't components, test pads, and what is marked `not fitted`, `not in BOM` or `board only`.
-- **Wire pads** come last, apart from the rest: something is wired there, but the file doesn't say what.
-- **Nothing from outside** the module's documents. A missing value stays blank, and the link says how many are missing.
-- One line for each group with the same value, footprint and other fields, in the order of the first reference. Columns: board, quantity, references, value, footprint, then every other field.
-
-It is saved in `data/derived-boms/<module>.tsv`, the second one in `<module>-schematic.tsv`. Its link in `data/bom-links.tsv` says from which documents and commit it was made, how many parts it has, and the warning if there is one.
-
-# D. The assembly grade
-
-**What it is for:** could a factory solder the module's SMD parts with the maker's files, without anybody working on them first?
-
-A factory needs three things:
-
-| It needs | Because | Where it is |
+| When | Answer | Why |
 |---|---|---|
-| the bare board | something has to be soldered on | gerbers, or a board from which they can be made |
-| the places | a machine has to know where each part goes | a placement file, or a board from which it can be made |
-| the parts | it has to know exactly which part, not only '10k' | a part number for each SMD part, in the BOM or on the board |
+| SMD is needed, and there is a chip | both | one chip has many pins to solder (d, 2026-09-26) |
+| SMD is needed, and there are more than 5 THT parts | both | up to 5 THT parts are little work beside the SMD parts (d, 2026-09-26). Transistors aren't counted here, because they are quick to solder |
+| SMD is needed, and there is a soldered part | SMD | |
+| SMD is needed | not settled, and a question is raised | only panel hardware has flat pads. That can be a large jack that anybody can solder, or a tiny LED |
+| there is a soldered part | THT | |
+| there is panel hardware, the document is a board or interactive BOM, and no other document that counts for the module names a soldered part | THT | the board shows that nothing has to be soldered flat (d, 2026-09-26). But when another document names a soldered part, the board only carries the controls of a circuit that is drawn elsewhere |
+| anything else | not settled | |
 
-| What could go wrong | What prevents it |
-|---|---|
-| Files for another version of the board are taken | a placement file has to have the references of the counted board (D1) |
-| Hand-soldered jacks are missing from the BOM, and the module gets a bad grade | only SMD parts are judged (D2) |
-| A module drawn with another program isn't graded | all boards are judged alike |
+**When a component can be several things,** the answer is worked out for each possibility. When the answers differ, the answer isn't settled, and `comp_basis` names the components that caused it.
 
-## D1. The files for a factory
+### Examples: `answer.answer(document, components, elsewhere)` (invented)
 
-- They are the module's gerbers, placement files and BOMs. Makers often put them together in a folder such as `production/` or `jlcpcb/`. **Files in one folder, or in folders inside it, belong together.** What the folder is called doesn't matter.
-- **A placement file belongs to the counted board** that has at least 90% of its references. If no board has, it is for another version or variant and isn't used. A module without a board that counts keeps its placement files.
-- References in the placement file that the board doesn't have are counted and shown.
-- **The program records which of the three are there,** so that the website can say what is missing.
+`elsewhere` says whether another document names a soldered part. `-` means not settled.
 
-## D2. The grade
+| document | components | elsewhere | result | Remark |
+|---|---|---|---|---|
+| board | `3 THT chip ; 56 THT part ; 2 THT transistor ; 17 panel hardware` | no | THT | |
+| board | `42 SMD part ; 4 THT part ; 31 panel hardware` | no | SMD | |
+| board | `40 SMD part ; 5 THT part` | no | SMD | |
+| board | `40 SMD part ; 6 THT part` | no | both | |
+| board | `40 SMD part ; 1 THT chip` | no | both | |
+| board | `40 SMD part ; 12 THT transistor` | no | SMD | |
+| board | `3 THT part ; 2 flat panel hardware` | no | SMD | two tiny LEDs need SMD soldering |
+| board | `4 panel hardware` | no | THT | a board with only jacks |
+| board | `4 panel hardware` | yes | - | the circuit is elsewhere |
+| board | `2 flat panel hardware ; 4 panel hardware` | no | - | |
+| BOM | `10 THT part ; 3 unknown` | no | - | the three could be SMD parts |
+| BOM | `40 SMD part ; 2 THT part ; 3 unknown` | no | SMD | |
+| BOM | `40 SMD part ; 2 THT part ; 4 unknown` | no | - | there could be six THT parts |
+| BOM | `40 SMD part ; 1 unknown chip` | no | - | |
+| BOM | `40 SMD part ; 2 THT chip ; 9 unknown ; 3 unsure` | no | both | nothing can change that |
+| board | `30 THT part ; 60 perhaps SMD part` | no | - | a printed size guide, or real parts |
 
-**Which parts are judged:** the SMD parts. When there is a placement file, those that are in it, because the maker chose them for the machine (d, 2026-09-28). Without one, those on the board that aren't marked `not fitted`, `not in placement file` or `board only`.
+## What gerbers say
 
-**Problems** are things somebody has to correct first: a part without a reference or number, a reference that occurs twice, a part that the drawing program would leave out of the placement file. The last can only be seen in KiCad, which exports by the mark `smd`: a
-part with only flat pads and without that mark is left out. That is a difference between the programs, not between our rules.
+**Code:** `answer.gerbers`
 
-The first line that applies decides:
-
-| | When | Grade |
+| When | Answer | Why |
 |---|---|---|
-| 1 | there are no SMD parts | no SMD parts |
-| 2 | there are neither gerbers nor a board; or neither a placement file nor a board; or there is a problem and no placement file | needs work |
-| 3 | not every SMD part has a part number | part numbers missing |
-| 4 | anything else | ready |
+| `component_holes` and `paste_layers` are more than 0, and `paste_on_holes` equals `paste_openings` | THT | the board has no flat pad |
+| `component_holes` and `mask_layers` are more than 0, and `mask_on_holes` equals `mask_openings` | THT | the board has no flat pad |
+| anything else | not settled | an opening beside a hole can also be a test pad or a logo |
 
-- **All part numbers are equal** (d, 2026-09-28): LCSC, a manufacturer's number, Mouser or Digi-Key. A factory can order from all of them or take parts that are sent in. Which kind it is, is recorded beside the grade.
+## What is written
+
+**Code:** `answer.write`
+
+The answer is written in three columns of `data/modules.tsv`. An answer in a recorded decision goes before the program's own answer.
+
+`components` holds the answer, or a blank when the answer isn't settled. `comp_conf` says how sure the answer is:
+
+| When the answer | `comp_conf` | Why |
+|---|---|---|
+| comes from a recorded decision, or was settled by a BOM | `Stated` | a person wrote it down |
+| was settled by another kind of document | `Strong` | the drawing shows it |
+| isn't settled, and a document counts for the module | `Weak` | |
+| anything else | `Deferred` | there is nothing to go by yet |
+
+`comp_basis` is the evidence, one line of text:
+
+| When | `comp_basis` |
+|---|---|
+| a recorded decision gives the answer | the reason in the decision |
+| a board, interactive BOM, BOM or schematic settled the answer | the text described under 'The numbers in `comp_basis`' |
+| gerbers settled the answer | `gerbers (files=<number>: <file names>): <n> component holes, every opening lies on a hole` |
+| the module has a document that counts, or a question | `not settled: `, and then for each kind of document that was asked the components or questions that prevented an answer |
+| anything else | `no document names components` |
+
+**The numbers in `comp_basis`.** The website reads the numbers and file names from this text:
+
+`<source> (files=<number>: <file names, separated by commas>): smd=<n> tht_passive=<n> tht_to=<n> tht_ic=<n> (panel excluded) smd_ic=<n> panel=<n>; not counted: <file name> (<reason>), ...`
+
+| In this text | stands for |
+|---|---|
+| `<source>` | `kicad footprints`, `eagle packages` or `easyeda pcb json` for a board, by the field `made_with`; `ibom pads`; `BOM`; `schematic` |
+| `smd`, `tht_passive`, `tht_to`, `tht_ic`, `panel` | the SMD parts, THT parts, transistors, chips and panel hardware |
+| `smd_ic` | the SMD parts with the reference U or IC |
+
+# The parts table
+
+The parts table shows which modules use a certain part, and what each document says about that part. The file is `data/part-observations.tsv`.
+
+## The lines
+
+**Code:** `parts_table.lines`
+
+- **All extracted documents are in the parts table,** also documents that don't count, because an older version is still evidence about a part. Components of different documents are never put together.
+- **One line for each group of equal components of one document.** Components are equal when all saved fields but `ref` are the same.
+- **References are in natural order:** R2 before R10.
+
+## Names: columns of the parts table
+
+| Name | Holds |
+|---|---|
+| `row_id`, `repo`, `sha` | the module, its repo and the commit |
+| `source_type` | `kicad`, `eagle` or `easyeda-pcb` for a board; `kicad-sch`, `eagle-sch` or `easyeda-sch` for a schematic; `ibom`; `bom`; `placement` |
+| `source_file` | the document |
+| `board` | for a board: the document itself. For any other document: the board that counts for the module, if exactly one does |
+| `refs`, `qty` | the references, and how many components |
+| `value` | the value. When the value is blank: the name of the symbol, because a symbol's name often says what the component is |
+| `footprint` | the footprint |
+| `mount`, `pads` | `smd` when there is a flat pad, else `tht`; and the number of flat and drilled pads. Blank when the document shows none |
+| `manufacturer`, `mpn` | the company that makes the part, and the company's number for the part |
+| `lcsc`, `mouser`, `digikey`, `tayda` | the order number at LCSC, Mouser, Digi-Key or Tayda |
+| `other_supplier` | any other order number, with the name of its field |
+| `not_fitted` | the marks |
+| `superseded` | blank when the document counts, else the reason why not |
+
+## Which number goes in which column
+
+**Code:** `parts_table.supplier`
+
+The rule looks at one field that was saved in `other`. `BOM_` at the beginning of a field's name is ignored, because EasyEDA adds it.
+
+| When | Column | Why |
+|---|---|---|
+| the text of the field is one of the words for `yes` or `no` in `lists/words-in-cells.tsv`, or has neither letters nor digits | none | the text isn't an order number |
+| the field is called 'Supplier part', and the same component has a field 'Supplier' that names a shop | the column of the shop in the field 'Supplier' | |
+| `lists/supplier-fields.tsv` has the field's name | the column in `lists/supplier-fields.tsv` | a number goes under a shop only when its field names that shop |
+| anything else | none | |
+
+# Generated BOMs
+
+Generated BOMs are for builders who want to order the parts of a module whose maker published no usable BOM.
+
+## Which modules get one
+
+**Code:** `generated_boms.modules`
+
+| When | Generated BOM | Why |
+|---|---|---|
+| a BOM of the maker counts for the module | none. A BOM generated earlier is removed together with its link | the maker's BOM is better than ours |
+| neither a board nor a schematic counts for the module | none | |
+| anything else | one. When the maker has a BOM that no script can open, such as a PDF, both are linked | our BOM never replaces the maker's (d, 2026-12-22) |
+
+## From which document
+
+**Code:** `generated_boms.sources`
+
+| When | It is made from | Why |
+|---|---|---|
+| no board counts for the module | the schematic | |
+| the board has no schematic of its own | the board | a board shows what is soldered |
+| `generated_boms.agree` finds no difference between the board and its own schematic | the board. Each component also gets the fields that only the schematic has, such as part numbers | |
+| anything else | two BOMs are made, one from the board and one from the schematic. Both links carry a warning that names the differences | nobody knows which of the two is right |
+
+A schematic is **the board's own** when the board and the schematic have the same name without the ending, or when only one board and one schematic count for the module. When several boards count, the BOM lists them one after the other.
+
+## Do board and schematic agree?
+
+**Code:** `generated_boms.agree`
+
+The rule compares the components with the same reference. Only components for which the [table of uses](#what-each-result-does-with-a-component) says `yes` for the generated BOM are compared.
+
+| When | The components are | Why |
+|---|---|---|
+| only the board or only the schematic has a component with this reference | different | |
+| both name a footprint, and the own names of the footprints differ | different | the library is ignored, because the same shape can be in several libraries |
+| the board or the schematic gives no value | the same | |
+| `values.same` says that the values are the same | the same | |
+| the component is panel hardware | the same, and the BOM shows both values | makers write the purpose of a jack or pot where its value belongs |
+| anything else | different | |
+
+## What a generated BOM looks like
+
+**Code:** `generated_boms.write`
+
+- `data/derived-boms/<module>.tsv`, and for a second one `<module>-schematic.tsv`. Columns: `board`, `qty`, `references`, `value`, `footprint`, then every other field.
+- One line for each group with the same value, footprint and other fields, in the order of the first reference. Wire pads come last.
+- **Nothing from outside** the module's documents. A missing value stays blank.
+- **Its link in `data/bom-links.tsv`** is of the kind `generated from board` or `generated from schematic`. The link's text names the documents and the commit, the number of parts, the number of missing values, and the warning, if there is one. **Why:** nobody should take a generated BOM for the maker's BOM.
+
+# The assembly grade
+
+The assembly grade says whether a factory could solder the SMD parts of a module with the maker's files, without anybody working on the files first. A factory needs the bare board, the place of each part, and a part number for each part. **A part number** is any text that `parts_table.supplier` puts into a column other than `manufacturer`.
+
+## The files for a factory
+
+**Code:** `grade.files`
+
+The files for a factory are the module's gerbers, placement files and BOMs. When they are in one folder, or in folders inside one folder, they belong together, whatever that folder is called.
+
+| When the placement file | It is | Why |
+|---|---|---|
+| has at least 90% of its references on a board that counts for the module | used for that board. The report and `cpl-shipped.tsv` give the number of references that aren't on the board | |
+| belongs to a module without a board that counts | used by itself | |
+| anything else | not used | the placement file was made for another version |
+
+## Which parts are judged
+
+**Code:** `grade.judged`
+
+| When | Judged are | Why |
+|---|---|---|
+| a placement file is used for the board | the components in the placement file that have a flat pad on the board, or that the board or BOM calls SMD | the maker chose these components for the machine (d, 2026-09-28) |
+| anything else | the components of the board for which the [table of uses](#what-each-result-does-with-a-component) says `yes` or `flat` for the assembly grade | |
+
+## Problems
+
+**Code:** `grade.problems`
+
+A judged component has a problem in each of these cases:
+
+- The component has no reference, or a reference without a number.
+- Another component of the board has the same reference.
+- The component is on a KiCad board and has only flat pads, and its field `mounting` isn't `SMD`. **Why only KiCad:** KiCad leaves such a component out when it writes a placement file. Eagle and EasyEDA go by the pads.
+
+## Names: grades
+
+| Name | Meaning |
+|---|---|
+| `parts-identified` | the files are complete |
+| `cpl-ready` | the board can be soldered, but somebody has to find out which parts are meant |
+| `needs-cleanup` | somebody has to work on the files first |
+| `no-smd` | there is nothing for the factory to solder |
+
+## The choice
+
+**Code:** `grade.grade`
+
+| When | Grade | Why |
+|---|---|---|
+| the module has neither a board that counts nor a placement file | blank | |
+| no component is judged | `no-smd` | |
+| the module has neither gerbers nor a board that counts | `needs-cleanup` | gerbers can be made from a board |
+| no placement file is used, and a judged component has a problem | `needs-cleanup` | a placement file can only be made from a board without problems |
+| a judged component has no part number | `cpl-ready` | |
+| anything else | `parts-identified` | |
+
+- **Every kind of part number is as good as any other** (d, 2026-09-28): a factory can order from any shop, or solder parts that somebody sends in.
 - **SMD parts on the back are no problem** (d, 2026-09-28): the factory turns the board over.
-- **A module with several boards** gets the lowest grade of those with SMD parts, because all of them are needed.
-- **A module without a board and without a placement file** has no grade.
+- **When a module has several boards,** each board gets a grade. The module gets the lowest of these grades, because all boards are needed. From low to high: `needs-cleanup`, `cpl-ready`, `parts-identified`. Boards with `no-smd` are only used when all boards have `no-smd`.
 
-### Examples: `results.grade(smd_parts, with_number, problems, gerbers, placement, board)` (invented)
+### Examples: `grade.grade(judged, with_number, problems, gerbers, placement, board)` (invented)
 
-| smd_parts | with_number | problems | gerbers | placement | board | result |
+| judged | with_number | problems | gerbers | placement | board | result |
 |---|---|---|---|---|---|---|
-| 0 | 0 | 0 | yes | no | yes | no SMD parts |
-| 40 | 40 | 0 | yes | yes | yes | ready |
-| 40 | 40 | 0 | no | no | yes | ready |
-| 40 | 38 | 0 | yes | yes | yes | part numbers missing |
-| 40 | 40 | 2 | no | no | yes | needs work |
-| 40 | 40 | 2 | yes | yes | yes | ready |
-| 40 | 40 | 0 | no | yes | no | needs work |
+| 0 | 0 | 0 | yes | no | yes | no-smd |
+| 40 | 40 | 0 | yes | yes | yes | parts-identified |
+| 40 | 40 | 0 | no | no | yes | parts-identified |
+| 40 | 38 | 0 | yes | yes | yes | cpl-ready |
+| 40 | 40 | 2 | no | no | yes | needs-cleanup |
+| 40 | 40 | 2 | yes | yes | yes | parts-identified |
+| 40 | 40 | 0 | no | yes | no | needs-cleanup |
 
-What is written: for each module the grade, what it rests on, the kind of part numbers, which of the three things are there, and the references that don't fit; for each board and each placement file its own numbers. The files are `data/cpl-rows.tsv`, `data/cpl-audit.tsv` and
-`data/cpl-shipped.tsv`; their columns and the names of the grades are **to check** with the website.
+## What is written
 
-# What can still go wrong after this step
+**Code:** `grade.write`
 
-- **The documents agree and are all wrong.** Nothing in the files shows it.
-- **A module has a part that is in no document of the kind that decides,** such as a chip that is only in the BOM. The planned answer from all documents together would see it.
-- **A part number is there, but it is the wrong one,** or can't be bought any more. The grade says that the files are complete, not that they are right.
+| File | One line for | Columns |
+|---|---|---|
+| `data/cpl-rows.tsv` | each module | `id`, `repo`, `module_name`, `grade`; `source` (`shipped` when `grade.judged` used a placement file, else `board`); `part_numbers` (`LCSC`, `MPN/SKU` or `mixed`); `board_grade` (the grade as if the module had no placement files); `shipped_grade` (the grade with the placement files; blank when the module has none); `shipped_refs_not_on_board` (the number from `grade.files`) |
+| `data/cpl-audit.tsv` | each board | `id`, `repo`, `board`, `grade`, `smd`, `smd_with_pn`, `smd_with_lcsc`, `back_side_smd`, `kicad_version`, `issues`, `issue_footprints` |
+| `data/cpl-shipped.tsv` | each module with placement files | `id`, `repo`, `placement_files`, `placed_refs`, `sides`, `bom_files`, `smd_with_lcsc`, `smd_with_pn`, `refs_not_on_board`, `grade`, `part_numbers` |
+
+# What the results don't notice
+
+- That a module's documents agree and are all wrong.
+- A part that is missing in the kind of document that decided, such as a chip that is only in the BOM.
+- That a part number is the wrong one, or can't be bought any more.

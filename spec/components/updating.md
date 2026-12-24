@@ -1,105 +1,116 @@
 # Updating
 
-This page says when something is done again, what starts it, and what happens to an answer that would change. The words are explained in [overview.md](overview.md).
+This page says when something is done again, what starts it, what happens when it fails, and what happens to an answer that would change.
 
-## 1. What must be true
+**What must be true.** If a rule below breaks one of these, the rule is wrong:
 
-1. Everything that is saved fits the documents, scripts, lists and decisions as they are now, or the program says what doesn't.
+1. Everything saved fits the documents, scripts, word lists and decisions as they are now, or the report says what doesn't.
 2. Nothing is done again without a reason.
 3. Nobody has to remember to start it.
 4. An answer that people rely on doesn't change unseen.
 
-## 2. What could go wrong
+# What everything is made from
 
-| What could go wrong | What prevents it |
-|---|---|
-| A rule is changed, and old results stay | each result remembers what it was made from, including the rules (section 3) |
-| Somebody forgets to raise a version number | there are none; a fingerprint changes by itself (section 3) |
-| One result is updated and another isn't | one program does all of them, and building the main table starts it (section 4) |
-| The program is broken off halfway | what was finished is complete; the rest is still due (section 5) |
-| A file can't be fetched for a day, and a good result becomes blank | what was saved stays (section 5) |
-| A mistake in a script changes many answers at once | the new answers are provisional (section 6) |
-
-## 3. The rule
-
-**Something is done again when what it was made from has changed, and only then.**
+**Code:** `update.MADE_FROM`
 
 | Made | From |
 |---|---|
-| the saved components of a document | the document; the script and lists for its kind; the recorded decisions about it |
-| which documents count for a module | the saved components of its documents; the script and lists for counting; the recorded decisions |
-| a result of a module | the saved components of the documents this result uses; which of them count; the script and lists for this result; the recorded decisions |
+| the saved components of a document | the document; the scripts, word lists and recorded decisions that step 2 uses for this kind of document |
+| the lines of a module in `counting.tsv` | the saved components of the module's documents; the scripts, word lists and recorded decisions that step 3 uses |
+| a result of a module | the lines of the module in `counting.tsv`; the saved components that the result uses; the scripts, word lists and recorded decisions that the result uses |
 
-- For each thing that was made, the program saves one fingerprint of everything it was made from, in `data/components/made.tsv`: `module`, `what` (`counting`, `answer`, `parts table`, `generated BOM` or `assembly grade`), `made_from`. For documents it is in
-  `documents.tsv`.
-- **A change that makes no difference stops there.** When a document is extracted again and the same components come out, nothing after it is done again.
-- **A changed remark in a script counts as a change too.** The program can't tell whether a change matters. Doing it again shows that it doesn't.
+# When something is made again
 
-**Example (invented):** a maker corrects a typing mistake in the BOM. The BOM has another fingerprint and is extracted again. Board and schematic haven't, so nobody opens them. The parts table shows the BOM, so its lines are replaced. The THT/SMD answer came from the board and stays.
+**Code:** `update.due`
 
-## 4. What starts it
+For each thing in the column 'Made', the program saves one fingerprint of everything in the column 'From'. For the saved components of a document, the fingerprint is in `documents.tsv`. For everything else, the fingerprint is in `data/components/made.tsv`: `module`; `what` (`counting`, or the name of the result); `made_from` (the fingerprint).
 
-`python3 data/components/update.py` does everything that is due.
+| When | Then | Why |
+|---|---|---|
+| no fingerprint is saved, or the saved fingerprint differs from today's | the thing is made again | |
+| anything else | the thing stays as it is | |
 
-| Started by | For |
+- **A change without an effect stops early.** When a document is extracted again and the saved components are the same as before, step 3 and the results aren't made again.
+- **A changed remark in a script counts as a change too.** The program can't tell whether a change in a script matters.
+- **There are no version numbers.** **Why:** somebody would have to know what a change affects, and remember to raise the number.
+
+**Example (invented):** a maker corrects a typing mistake in the BOM. The BOM has another fingerprint and is extracted again; board and schematic aren't opened. The parts table shows the BOM, so its lines are made again. The THT/SMD answer came from the board and stays.
+
+# Running the program
+
+**Code:** `update.main`
+
+`python3 data/components/update.py` makes everything that `update.due` finds. `data/generate.py` starts the program whenever `data/generate.py` builds the main table (`eurorack-open-source.csv`). `data/commit_chunk.py` starts it for new modules, and a person or an agent can start it by hand. The program doesn't watch GitHub: when somebody records a newer commit in
+`data/inventory.tsv`, the changed files have other fingerprints, and `update.due` finds them.
+
+| Option | It does |
 |---|---|
-| `data/generate.py`, whenever it builds the main table | all modules |
-| the program that adds modules to the table | the new modules |
-| a person or an agent, with `--ids=p1,p2` | those modules |
+| `--ids=p1,p2` or `--repo=owner/name` | only these modules |
+| `--check` | says what is due, and changes nothing |
+| `--download` | also fetches files that aren't on the computer |
+| `--jobs=4` | works on four repos at the same time. Without `--jobs`: two |
 
-`--check` says what is due and changes nothing. The program doesn't watch GitHub: it uses the commits recorded in `data/inventory.tsv`. When somebody records a newer commit, the changed files have other fingerprints, and that starts the rest.
+**The order:** the examples of these pages are tried. Then, for each repo in a process of its own, documents are found and extracted. Then, for each module, step 3 and the results are made. At the end the program prints the **report**: what changed, what is provisional, what failed, which questions are open, and everything that the rules on other pages want in the report.
 
-## 5. The order, and what happens when something fails
+**Why a process for each repo:** an error in one can't harm another, and nothing remembered from one module reaches the next.
 
-1. The examples of this specification are tried ([tests.md](tests.md)). If one fails, the program stops before it changes anything.
-2. For each repo: find the documents, and extract those that are due. Repos don't depend on each other.
-3. For each module: counting, then the results that are due.
-4. The program lists what changed, what is provisional, what failed and which questions are open.
+| When | Exit code | The main table |
+|---|---|---|
+| an example fails, or `decisions.load` stopped the program | 2. No file was changed | isn't built |
+| a rule of `update.failed` was used | 1 | is built |
+| anything else | 0 | is built |
 
-| What fails | What happens |
-|---|---|
-| A new version of a document can't be fetched or opened | the components of the old version stay, with the old fingerprint. `problem` says that a newer one couldn't be opened. It is tried again next time |
-| A document that was never extracted can't be opened | `not opened` |
-| A script stops with an error | the same for this document, with the error as the problem. The other documents go on |
-| The repo is gone | what was saved stays, and the program names the repo |
-| The program is broken off | a file is written under another name and put in place when it is complete. What isn't done is still due |
+# When something fails
 
-**The program ends with** 0 when all went well, 1 when something failed that is in its list, 2 when it stopped before changing anything. The main table is built after 0 and 1, not after 2.
+**Code:** `update.failed`
 
-**A document that is no longer in the commit** is removed with its components, and what depended on it is done again. Git keeps the old state.
+| When | What happens | Why |
+|---|---|---|
+| the repo is gone from GitHub | everything saved for the repo stays, and the report names the repo | |
+| the document is no longer in the pinned commit | the document and its components are removed from the saved files. Git keeps the old state | the maker removed the document |
+| the document was extracted before, and now can't be fetched or opened, or a script stops with an error | the components and the fingerprint of the old version stay, and `problem` says what failed. The next run tries again | a file that can't be fetched for a day must not make a good result blank |
+| the document was never extracted, and a script stops with an error | the state is `can't be opened`, and `problem` holds the error. The other documents go on | |
+| the program is broken off | finished files stay; everything else is still due. Every file is written under another name, and renamed when it is complete | no file is ever left half written |
+| anything else | the document gets its state as in [step 2](extraction.md#the-state-of-a-document) | |
 
-## 6. When a THT/SMD answer would change
+# When a THT/SMD answer would change
 
-The new answer is **provisional** until the difference has been explained (d, 2026-12-23).
+**Code:** `update.provisional`
 
-1. The program adds a line to `data/components/provisional.tsv`. The main table and the website keep the current answer and its evidence.
-2. An agent opens the maker's document and finds out which answer is right under the rules. If the rules don't settle it, the question goes to d.
-3. The agent records the outcome with its reason. `improvement`: the next update puts the new answer in place. `mistake`: the current answer stays, the script or list is corrected, and the case becomes an example in this specification. When it can't be corrected now, the right answer is
-   recorded as a decision.
+| When | What happens | Why |
+|---|---|---|
+| a recorded decision gives the answer | the answer in the decision stays. When the program's own answer differs, the report names the module | |
+| no answer has ever been worked out for the module | the new answer is written at once | the module is new, and whoever adds a module looks at its answer |
+| the new answer is the same as the current one | the new evidence is written at once. When the evidence differs, the report names the module | |
+| anything else | the new answer is **provisional**: it is written in `data/components/provisional.tsv`, and the main table keeps the current answer | the difference has to be explained first (d, 2026-12-23) |
 
-| Column | Meaning |
+An agent then opens the maker's document and finds out which answer is right under the rules. If the rules don't settle it, the question goes to d.
+
+| Column of `provisional.tsv` | Meaning |
 |---|---|
 | `module`, `current`, `new` | both answers; `blank` for a blank one |
-| `new_evidence` | the evidence for the new one |
-| `cause` | which document, script, list or decision changed |
-| `outcome` | blank while it is open; `improvement`, `mistake`, or `gone` when the new answer became the same as the current one |
+| `new_evidence` | the evidence for the new answer |
+| `cause` | which document, script, word list or decision changed |
+| `outcome` | one of the [outcomes](#names-outcomes). Blank until the difference is explained |
 | `reason`, `by` | why, and who found out |
 
-- **Why a table of its own:** it is about a few modules at a time, and nobody should take a provisional answer for the answer.
-- **The line stays** as a record. While it is open, it always shows the newest new answer.
-- **From blank to an answer** is a change too. A module that is new in the table has no current answer: its first one is written at once, and whoever adds the module looks at it.
-- **When only the evidence changes,** it is replaced at once and the module is listed.
-- **An answer given by a person or an agent** is never replaced by the program. A difference is listed.
+## Names: outcomes
 
-The other results aren't judgements but show what the documents say. They have no provisional state. What changed in them is listed, and git shows it line by line.
+| Name | Written by | What happens then |
+|---|---|---|
+| `improvement` | the agent | the next update puts the new answer in place |
+| `mistake` | the agent | the current answer stays. The agent corrects the rule, word list or script. When that isn't possible yet, the agent records the right answer as a decision |
+| `gone` | the program | nothing. The new answer became the same as the current one |
 
-## 7. Questions
+A line in `provisional.tsv` is never removed. **Why a file of its own:** only a few modules have a provisional answer at any time, and nobody should mistake a provisional answer for the current one.
 
-`data/components/questions.tsv` lists everything that waits for a recorded decision: `module`, `repo`, `path`, `question`, `what_waits`. The program writes it anew each time, so a question disappears when it is answered or no longer comes up.
+The parts table, the generated BOMs and the assembly grade are written at once, and the report names what changed. **Why:** they show what the documents say, and aren't judgements about a module.
 
-**A decision about what is in a document** is made for one version of it and records the fingerprint. When the document changes, the decision is still used, and the question 'does this still hold?' is raised. A transcript isn't used any more, because it is a copy of the old version.
+# Questions
 
-## 8. What can still go wrong after this
+**Code:** `update.questions`
 
-- **Questions pile up** and nobody answers them. The affected results stay as they were or blank. The list says what waits for each question, so that the important ones can go first.
-- **Somebody records an improvement without looking.** The reason and the name are there, so it can be found.
+`data/components/questions.tsv` holds everything that waits for a recorded decision: `module`, `repo`, `path`, `question`, `what_waits`. Every run writes the file anew, so a question disappears when somebody has answered it, or when no rule raises it any more. `what_waits` names the results that can't be
+made until then, so that the important questions can go first.
+
+**One question belongs to no other rule:** when no document of a module names components, and it has files that are `needs a transcript`, `can't open yet` or `picture`, the program asks 'does one of these hold a BOM?' With other documents it doesn't ask, or there would be a question for every photo.
