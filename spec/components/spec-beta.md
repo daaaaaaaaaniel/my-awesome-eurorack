@@ -301,7 +301,7 @@ Gerbers don't name components. They only show the shapes on the board. But they 
 
 | What the gerbers show | What it means |
 |---|---|
-| at least one flat pad | The board can have SMD components |
+| at least one flat pad | The board can have SMD components. But the flat pad can also be something else, for example a test point |
 | no flat pads, but holes for components | All of its components are THT |
 | no flat pads and no holes for components | Nothing is soldered to it. It is a front panel, for example, and doesn't count for the answer |
 | nothing, because a file that the program needs isn't there or can't be read | Nobody knows |
@@ -470,13 +470,24 @@ This answer tells a builder which soldering to expect. `THT` means that no SMD s
 
 ### Which documents does the program use for the answer?
 
-The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says. For the answer, the program uses only one kind of document. It ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
+The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says.
 
-1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the kind at which it stops doesn't lead to an answer, the answer stays blank.
-2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, at least one of the module's gerbers has to show that all components of its board are THT, and none may show a flat pad or lack a file that the program needs.
+**The documents of a module complete each other** (d, 2026-12-24). If one document leaves something open, another one can settle it. But it never overrules what the first one says. So far, only gerbers settle something that another document leaves open. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what comes next.
+
+The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
+
+1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the kind at which it stops leaves the answer open, the program [also looks at the gerbers](#what-if-the-documents-are-incomplete). If they don't settle it either, the answer stays blank.
+2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
 3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 
-This is a simple rule for the prototype. A later version has to be more thorough (d, 2026-12-23). [phases.md](phases.md) says how that could look.
+### When do gerbers show that everything is THT?
+
+Both of these have to be true:
+
+- **At least one of the module's gerbers shows that all components of its board are THT,** and none shows a flat pad or lacks a file that the program needs.
+- **The gerbers cover all boards of the module.** Otherwise, a board without gerbers could have SMD components. [This pattern](crutch-beta.md#gerbers-for-every-board) says how the program recognises that.
+
+If the gerbers show a flat pad, they don't settle anything. They don't rule out `THT` either, because the flat pad can be a test point.
 
 ### How does the program work out the answer?
 
@@ -491,7 +502,7 @@ This is a simple rule for the prototype. A later version has to be more thorough
 
 ### What if the documents are incomplete?
 
-Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, the program leaves the answer blank and names what the documents don't say. It chooses the kind of document only once, before it goes through the possibilities. If a possibility leaves only panel hardware, this leads to the answer. If it leaves nothing at all, there is no answer for it, and the result stays blank.
+Sometimes the documents allow more than one possibility. For example, a BOM names three resistors, but doesn't say whether they are SMD or THT. Then the program works out the answer for each possibility. If the answer is always the same, the program uses it. If it isn't, but `THT` is one of the possible answers and the gerbers [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht), the answer is `THT`. Otherwise, the program leaves the answer blank and names what the documents don't say. It chooses the kind of document only once, before it goes through the possibilities. If a possibility leaves only panel hardware, this leads to the answer. If it leaves nothing at all, there is no answer for it, and the result stays blank.
 
 | What the documents don't say | The possibilities |
 |---|---|
@@ -508,7 +519,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 - **A missing schematic:** the answer stays blank only if the program reaches the schematics, so if no board, iBOM or BOM names anything but panel hardware.
 - **An unreadable document:** if the program reaches a kind of document and one of these documents is unreadable, it doesn't use the others of this kind either, because they show only a part of the module. It continues with the next kind, and the answer names the unreadable document. If a document could be of several kinds, such as a damaged `.csv` file, the program doesn't leave out any kind and only names the file.
 
-Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable.
+Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable. For gerbers, this also holds if they settle something that another document leaves open, because the missing document could show a further board.
 
 `answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
 
@@ -528,6 +539,15 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 | `42 other SMD, 1 chip` | | the chip is called `U1`, so it could be a THT chip |
 | `42 other SMD, 1 transistor` | SMD | |
 | `42 other SMD, 5 or 6 other THT` | | a row has five references, but the quantity 6 |
+
+### Examples: `answer_with_gerbers(components, gerbers)`
+
+| components | gerbers | result | Remark |
+|---|---|---|---|
+| `10 other THT, 3 other` | `everything is THT` | THT | the gerbers settle what the BOM leaves open |
+| `42 other SMD, 6 other THT` | `everything is THT` | both | the document already leads to an answer, so the gerbers don't matter |
+| `42 other SMD, 1 chip` | `everything is THT` | | the document names SMD components, so `THT` isn't possible |
+| `10 other THT, 3 other` | `flat pad` | | the flat pad could be a test point |
 
 ## Generated BOM
 
