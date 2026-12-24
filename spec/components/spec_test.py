@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tries the examples in spec.md and crutch.md on the program.   python3 spec/components/spec_test.py [FOLDER]
 FOLDER holds examples.py (default data/components), with one function in RUN for each heading '### Examples: `name(inputs)`'.
-Exit code 0: every example gives the result on the page; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an ending, or spec.md doesn't link to a crutch; 3: there is no program yet."""
+Exit code 0: every example gives the result on the page; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an extension, or spec.md doesn't link to a crutch; 3: there is no program yet."""
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); CODE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "..", "data", "components")
 

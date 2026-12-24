@@ -39,7 +39,7 @@ A saved list doesn't show everything that a maker has published. The [known shor
 **Keep each maker's repo as a Git clone, and fetch what is new in every run.** This is an idea of d's (2026-12-24) for finding new modules in repos that we already have. d also asked whether a clone could contain only the files that we need. Git can do that. Our lists of files are already made with step 1, by `data/repofile.py`. We have tried the other steps only with a small invented repo.
 
 1. A partial clone (`git clone --filter=blob:none --no-checkout`) has all file names and fingerprints, but no contents.
-2. A sparse checkout downloads only the files with the endings that we need. It can leave out files addressed to AI agents by their path.
+2. A sparse checkout downloads only the files with the extensions that we need. It can leave out files addressed to AI agents by their path.
 3. `git fetch` brings the newer list in every run, still without contents. If we compare it with the version that we use, we see which files are new, changed or deleted.
 
 `git fetch` suits us better than `git pull`. It leaves the files in our folder as they are, so d can see the changes before saying yes to a download. `git pull` changes the files at once, and those that the maker has deleted disappear from the folder.

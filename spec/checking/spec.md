@@ -10,7 +10,7 @@ These things come together here:
 
 - boards and schematics that nobody has decided about
 - missing files that have to be downloaded
-- file endings that no list knows
+- file extensions that no list knows
 - answers that have changed
 - the check whether the alpha has worked
 

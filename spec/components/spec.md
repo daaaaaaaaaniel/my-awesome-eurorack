@@ -85,7 +85,7 @@ There are four different reasons why the program can lack information for a resu
 | placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL |
 | paste layer, mask layer | two of the gerbers. They show where solder paste goes, and where the protective lacquer is left open |
 | fingerprint | a short code that is calculated from the contents of one or more files. If the contents change, the fingerprint changes too |
-| word list | a table in `spec/components/lists/` that tells the program what file endings, headings, names or cells mean |
+| word list | a table in `spec/components/lists/` that tells the program what file extensions, headings, names or cells mean |
 
 # Step 1: Find the documents
 
@@ -97,13 +97,13 @@ This section covers which files the program looks at, how it recognises a docume
 
 ## Which files does the program look at?
 
-The program looks at every file whose ending is one that documents have. For each ending, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
+The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
 The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. It never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone. [phases.md](phases.md) says where the list of these paths is. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
-| Document | Endings | Results that use it |
+| Document | Extensions | Results that use it |
 |---|---|---|
 | Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all |
 | Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | all |
@@ -115,7 +115,7 @@ The program also looks at the files inside `.zip` files and other archives. If a
 
 The program doesn't use pictures, or PDFs that only contain pictures, even if they show a schematic or a BOM.
 
-Some endings are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other endings are used for several kinds. For example, a `.csv` file can be a BOM, a placement file or something else. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
+Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds. For example, a `.csv` file can be a BOM, a placement file or something else. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
 
 | What the program finds in the file | What the file is |
 |---|---|
@@ -148,11 +148,11 @@ A maker can add a new module to a repo that we already have. The program sees it
 
 This also holds for boards and schematics that are missing or unreadable. The report doesn't hold up any result. An entry disappears as soon as somebody has decided where the document belongs. The decision goes into `places.tsv` if the document belongs to a module, and into `data/skips.tsv` if it doesn't.
 
-The same report names file endings that aren't in the word list `file-types.tsv`, and local repos on which the program failed.
+The same report names file extensions that aren't in the word list `file-types.tsv`, and local repos on which the program failed.
 
 ## How does the program notice that a document is missing or unreadable?
 
-In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its ending shows what it can be. If the ending is used for only one kind of document, the program knows what is missing. If it is used for several kinds, the program lists the file, but doesn't know whether it is a document at all. A missing file whose ending the program ignores, such as `.jpg`, doesn't matter.
+In every run, the program compares the local repo with the repo index. If the repo index names a file, but there is no copy of it on this computer, the file is missing. Nobody can look into a missing file, so only its extension shows what it can be. If the extension is used for only one kind of document, the program knows what is missing. If it is used for several kinds, the program lists the file, but doesn't know whether it is a document at all. A missing file whose extension the program ignores, such as `.jpg`, doesn't matter.
 
 If the program can't open a document, because the document is damaged or its format isn't supported yet, the document is unreadable. If a document consists of several files and one of them is missing or unreadable, the whole document is.
 

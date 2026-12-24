@@ -51,15 +51,15 @@ Capitals never matter in these patterns.
 
 - **Which layer a file is:** the program uses the first of these that says it.
   1. The file itself, if it has a line with `FileFunction`.
-  2. The ending: `.gtp` is the paste layer of the front and `.gbp` that of the back, `.gts` is the mask layer of the front and `.gbs` that of the back.
+  2. The extension: `.gtp` is the paste layer of the front and `.gbp` that of the back, `.gts` is the mask layer of the front and `.gbs` that of the back.
   3. The file name. `paste` means a paste layer. `mask` means a mask layer, if the name doesn't contain `paste` too. `top`, `front` or a single `F` means the front. `bottom`, `bot`, `back` or a single `B` means the back.
-- **Which files show the holes:** those with the endings `.drl`, `.xln`, `.exc` and `.drd`.
+- **Which files show the holes:** those with the extensions `.drl`, `.xln`, `.exc` and `.drd`.
 - **When an opening lies on a hole:** if their middles are less than 0.2 mm apart.
 - **Which holes are for components:** those with a diameter from 0.6 to 1.6 mm. Smaller ones only connect two layers, and larger ones are for screws, or in a front panel for jacks and pots.
 
 **What it gets wrong:**
 
-- Files from older versions of Eagle have other endings, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file. Such gerbers don't lead to an answer.
+- Files from older versions of Eagle have other extensions, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file. Such gerbers don't lead to an answer.
 - Some openings don't belong to a component, for example test points. A board that has them doesn't get the answer `THT`, even if it has no SMD components.
 
 # Step 3: Build the parts table
