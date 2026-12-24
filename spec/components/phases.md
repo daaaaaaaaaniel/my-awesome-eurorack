@@ -36,7 +36,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
-- When a part with drilled pads has a name that the word lists don't know, its kind stays unknown, even if it is only a switch, such as `SP4T` or `ON-OFF`. The answer can then stay blank or become `both`. About 17 modules with a board are blank for a reason like this. It probably also explains why p1155 gets too many THT components.
+- Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. The answer then becomes `both` instead of `THT` (seen in p884).
 
 *Which documents count*
 
@@ -85,6 +85,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
+- If a BOM names the package only in the title above a group of rows, such as 'resistors 0603', the program doesn't use it (seen in p285 to p287).
+- References that only name the letter once, such as `R3,5,9,11`, aren't recognised. Such BOMs in PDFs count as `not a document` (seen in p489 to p498).
+- In some PDFs, the program mixes up the columns or loses the packages (seen in p32 to p35 and p201).
+- If a BOM or a schematic marks jacks, pots or LEDs as `not in BOM`, the answer can stay blank, although every builder needs them (seen in p282 and p528).
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - A row with the quantity 0 leaves the answer open (seen in p379).
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
@@ -92,12 +96,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
-
-*Runs that differ*
-
-- Now and then, the program can't read a PDF, although nothing is wrong with it. In the big test, this happened with 10 PDFs. The next run reads them, because the program tries unreadable documents again. So a new run is only complete after a second one, and two runs can give different results.
-  - **The cause** (found on 2026-12-24): for each PDF, the program puts a temporary file into the output folder, deletes it at once, and still reads from it. If the output folder is shared between the Mac and the container, this sometimes fails. In a trial, 5 of 1,021 attempts failed there, and none of 1,136 in the container's own folder.
-  - **The solution for the beta:** the temporary file goes into the container's own folder. The place in the code is `pdf_text` in `data/components/patterns.py`.
 
 *What nobody notices*
 
