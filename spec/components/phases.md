@@ -158,7 +158,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
   - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
-- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
+- **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
+- **When the work on it begins:** when the beta is finished, also if the beta still uses the crutch. The beta stays in use while the full version is being developed (d, 2026-12-24).
+- **Its rules** aren't on [spec-beta.md](spec-beta.md). The full version gets a specification of its own, and that also says which faults are acceptable and what else has to be done before it is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each document. The consolidated list has one entry for each real part, however many modules use it.
 
