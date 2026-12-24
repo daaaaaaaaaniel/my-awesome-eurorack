@@ -179,15 +179,15 @@ array	other
 network	other	
 smd		SMD
 smt		SMD
-0201	other	SMD
-0402	other	SMD
-0603	other	SMD
-0805	other	SMD
-1206	other	SMD
-1210	other	SMD
-1812	other	SMD
-2010	other	SMD
-2512	other	SMD
+0201		SMD
+0402		SMD
+0603		SMD
+0805		SMD
+1206		SMD
+1210		SMD
+1812		SMD
+2010		SMD
+2512		SMD
 so	chip	SMD
 soic	chip	SMD
 sop	chip	SMD
@@ -235,8 +235,8 @@ to 126	transistor	THT
 to 247	transistor	THT
 to 18	transistor	THT
 to 39	transistor	THT
-tht	other	THT
-through hole	other	THT
+tht		THT
+through hole		THT
 axial	other	THT
 radial	other	THT
 do 41	other	THT
@@ -249,10 +249,10 @@ disc	other	THT
 0309	other	THT
 0411	other	THT
 socket	panel hardware	
-201	other	SMD
-402	other	SMD
-603	other	SMD
-805	other	SMD
+201		SMD
+402		SMD
+603		SMD
+805		SMD
 204	other	THT
 207	other	THT
 309	other	THT
