@@ -1,6 +1,6 @@
 # Component program: specification of the alpha
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules, but not which symbols, words or limits the program has to look for, for example to recognise a version (d, 2026-12-24). These are in [crutch.md](crutch.md) and in the word lists, and this page links to them. This page only names symbols that a file format defines, such as its extension or `dnp` in KiCad, because these can't mislead (d, 2026-12-24). To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules. If the program needs specific symbols, words or limits for a rule, for example to recognise a version, they are usually in [crutch.md](crutch.md) or in a word list, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -574,4 +574,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page or [crutch.md](crutch.md) first, and then the code. If a rule prescribes specific symbols to match, they belong in `crutch.md` or in a word list, unless a file format defines them. This page then only describes the rule. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. Specific symbols to match usually belong in `crutch.md` or in a word list. But that is a guide and not a rule. There are exceptions, so look at each case by itself (d, 2026-12-24). The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.

@@ -1,6 +1,6 @@
 # Crutches: patterns that fill gaps in the specification
 
-[spec.md](spec.md) says what counts, and why. Its rules are 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page gives it a simple pattern. Only symbols that a file format defines are in `spec.md`. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+[spec.md](spec.md) says what counts, and why. Its rules are mostly 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page usually gives it a simple pattern. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
 - **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
