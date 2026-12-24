@@ -50,6 +50,13 @@ Files that this page names without a folder are in `data/components/`.
 - **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
 - **Nothing is downloaded** without d's yes. The program names the missing files, with their size.
 
+**The list of files is saved and used again.** It is in `documents.tsv`, with one line for each file, also for files that are missing or can't be opened. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, the skipped folders, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file: a short code that changes when the file changes. A `.zip` file is opened once to see which files are in it.
+
+Two things to know:
+
+- **The program doesn't look for changes on GitHub.** It sees a maker's change when a newer commit has been recorded for the repo.
+- **Missing files are looked for on the computer again in every run.**
+
 # Step 2: Extract
 
 Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't say which module it belongs to.
@@ -81,7 +88,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 **When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay.
 
-`documents.tsv` has one line for each file: its path, the kind of document, a fingerprint (a short code that changes when the file changes), both counts, and what went wrong. For a board, it also has the origin that the board names for placement files.
+For each file, `documents.tsv` has the path, the fingerprint, the kind of document, both counts, and what went wrong. For a board, it also has the origin that the board names for placement files.
 
 **Easy to get wrong:**
 
@@ -223,7 +230,7 @@ Only SMD components are judged. When the maker provides a placement file for the
 
 - `python3 data/components/update.py` does all four steps from start to end. From the beta on, building the main table starts it.
 - Everything that the program makes has a fingerprint of what it was made from. When the fingerprint changes, that one thing is made again.
-- A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. A module's new place only changes results.
+- A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. When a module gets another place, only files that were never opened before are opened.
 - For example, when a maker changes a BOM, only this BOM is opened again and only its lines in the parts table change. An answer that came from the board stays.
 - From the beta on, new answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
 - A mistake is corrected in a rule or a word list.
