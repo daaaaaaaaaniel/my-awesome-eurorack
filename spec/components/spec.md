@@ -117,7 +117,7 @@ The program also looks at the files inside `.zip` files and other archives. If a
 
 The program doesn't use pictures, or PDFs that only contain pictures, even if they show a schematic or a BOM.
 
-Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds, or also for files that aren't documents. For example, a `.csv` file can be a BOM, a placement file or something else, and a `.pdf` file can be a BOM or a manual. For these, the program looks into the file. If the content is in another known format than the extension says, the content counts. For example, some `.xls` files are really `.xlsx` files. Step 2 explains how it finds out what the columns of a table contain.
+Some extensions are used for only one kind of document. For example, a `.kicad_pcb` file is always a board. Other extensions are used for several kinds, or also for files that aren't documents. For example, a `.csv` file can be a BOM, a placement file or something else, and a `.pdf` file can be a BOM or a manual. For these, the program looks into the file. Step 2 explains how it finds out what the columns of a table contain.
 
 | What the program finds in the file | What the file is |
 |---|---|
