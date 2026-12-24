@@ -126,6 +126,23 @@ class Decisions(unittest.TestCase):
         self.assertEqual(self.answer([self.b,self.layer,other],rows),'SMD')
         self.assertEqual(self.answer([self.b,self.layer,doc('x.sch','schematic',status='missing')],rows),'')
 
+    def test_gerbers_settle_open_answers(self):
+        rows=[part(self.t,soldered='THT'),part(self.t,'C9',soldered='unknown')]
+        self.assertEqual(self.answer([self.t],rows),'')
+        result=decide([self.t,self.layer],rows)['answer']['value']
+        self.assertEqual((result['answer'],result['source'],result['reason']),('THT','BOM | gerbers',''))
+        self.assertIn(self.layer['document'],result['documents'])
+        # The gerbers have to cover every board, and nothing may be missing or unreadable.
+        second=doc('list2.csv','BOM')
+        two=rows+[part(second,'R7',soldered='THT')]
+        self.assertEqual(self.answer([self.t,second,self.layer],two),'')
+        more=doc('fab2.zip','gerbers',gerbers='no flat pads, but holes for components')
+        self.assertEqual(self.answer([self.t,second,self.layer,more],two),'THT')
+        for other in (doc('x.zip','gerbers',gerbers='at least one flat pad'),doc('x.zip','gerbers',gerbers='unknown'),
+                      doc('x.sch','schematic',status='missing'),doc('x.sch','schematic',status='unreadable')):
+            self.assertEqual(self.answer([self.t,self.layer,other],rows),'')
+        self.assertEqual(self.answer([self.t,self.layer],[part(self.t),part(self.t,'C9',soldered='unknown')]),'SMD')
+
     def test_unknown_and_optional(self):
         a=part(self.b,component_kind='unknown')
         self.assertEqual(solder.conclusions([a])[0],'SMD')

@@ -12,7 +12,7 @@ from common import (Problem, atomic, code_stamp, digest, encode, message, option
 from parts_table import (DETAIL, MD, PARTS, finish_report, refkey, snapshots,
                          stage_info, valkey)
 from patterns import placeholder
-from solder import choose, conclusions, IGNORE
+from solder import choose, conclusions, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents'.split()+REPORTING
@@ -216,17 +216,23 @@ def calculate(module,all_docs,all_parts,old,stamps):
     details=evidence(docs,selected,excluded)
     shared=[d['document'] for d in selected if ' | ' in d['modules']]
     names=join(d['document'] for d in selected)
+    layers=[d for d in docs if d['kind']=='gerbers']
+    settled=evidence(docs,selected+layers,excluded)
     def answer():
         if reason:
             value,why='',reason
         elif kind=='gerbers':
             value,why='THT',''
         else:
-            value,why=conclusions(rows,shared)
+            value,why,possible=conclusions(rows,shared)
+            if settled_by_gerbers(value,possible,docs,len(selected)):
+                return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
+                            documents=join(d['document'] for d in selected+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','variants']
-    reuse('answer',[stamps['answer'],kind,names,shared,details,reason,
+    reuse('answer',[stamps['answer'],kind,names,shared,details,reason,settled,
+                    [[d[k] for k in ('document','status','gerbers')] for d in layers],
                     [[p[k] for k in needed] for p in rows]],answer)
     supplied=maker_supplied(docs,parts)
     drawings=[d for d in docs if d['kind'] in ('board','schematic')]

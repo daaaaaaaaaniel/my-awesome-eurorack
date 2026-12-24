@@ -109,7 +109,8 @@ def subset(options,n):
 
 
 def conclusions(rows,shared_docs=()):
-    """One row per group of parts. No guesses about which document to use here."""
+    """One row per group of parts. No guesses about which document to use here.
+    Returns the answer, the reason if there is none, and every answer that is possible."""
     issues=set()
     base = ZERO
     named = defaultdict(list)
@@ -167,7 +168,7 @@ def conclusions(rows,shared_docs=()):
         else:
             size*=1+comb(len(records),q)
             if size>50000:
-                return '', 'incomplete · too many overlapping quantity conflicts'
+                return '', 'incomplete · too many overlapping quantity conflicts', set()
             linked.append([records,*combinations(records,q)])
             affected.update(k for k,_,_ in records)
     for key,items in named.items():
@@ -186,10 +187,31 @@ def conclusions(rows,shared_docs=()):
         states.update(current)
     answers={verdict(s) for s in states if not shared or s[3]}
     if len(answers)==1 and '' not in answers:
-        return next(iter(answers)),''
+        return next(iter(answers)),'',answers
     if not answers:
-        return '', 'incomplete · no possible assignment of shared parts'
-    return '', 'incomplete · '+(', '.join(sorted(issues)) or 'no relevant components')
+        return '', 'incomplete · no possible assignment of shared parts', answers
+    return '', 'incomplete · '+(', '.join(sorted(issues)) or 'no relevant components'), answers
+
+
+# spec-beta.md: What if a document is missing or unreadable?
+def problems(docs):
+    return {d['status']+' '+d['kind'] for d in docs
+            if d['status']!='readable' and d['kind'] in ('board','schematic','BOM')}
+
+
+# spec-beta.md: When do gerbers show that everything is THT?
+# crutch-beta.md: Gerbers for every board
+def gerbers_show_tht(docs,boards):
+    """`boards` is the number of documents that the program uses for the answer."""
+    layers = [d for d in docs if d['kind']=='gerbers']
+    tht = [d for d in layers if d['gerbers']=='no flat pads, but holes for components']
+    return (len(tht)>=max(1,boards) and not problems(docs) and
+            all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers))
+
+
+# spec-beta.md: What if the documents are incomplete?
+def settled_by_gerbers(answer,possible,docs,boards):
+    return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)
 
 
 # spec-beta.md: Which documents does the program use for the answer?
@@ -212,14 +234,10 @@ def choose(docs,parts):
             return kind,sources,rows,''
         if rows and not panels:
             panels=(kind,sources,rows,'')
-    problems={d['status']+' '+d['kind'] for d in docs
-              if d['status']!='readable' and d['kind'] in ('board','schematic','BOM')}
-    if problems:
-        return '',[],[], ', '.join(sorted(problems))+' · no other usable source'
+    if problems(docs):
+        return '',[],[], ', '.join(sorted(problems(docs)))+' · no other usable source'
     layers = [d for d in docs if d['kind']=='gerbers']
-    findings = {d['gerbers'] for d in layers if d['status']=='readable'}
-    if ('no flat pads, but holes for components' in findings and
-            all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers)):
+    if gerbers_show_tht(docs,len(panels[1]) if panels else 0):
         return 'gerbers',layers,[],''
     if panels:
         return panels

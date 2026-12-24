@@ -6,7 +6,7 @@ import re
 from common import Words, pads
 from parts_table import Classifier, select_documents
 from patterns import name_reason, quantity, references
-from solder import conclusions
+from solder import conclusions, settled_by_gerbers
 from tables import analyse
 
 classifier = Classifier()
@@ -63,7 +63,7 @@ def newest(paths):
     return selected([document(p,p) for p in paths.split(', ')])
 
 
-def answer(components):
+def concluded(components):
     rows=[]
     for item in components.split(', '):
         n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD|THT))?',item).groups()
@@ -71,9 +71,21 @@ def answer(components):
                          component_kind=kind,soldered=mount or 'unknown',variants='',
                          chip_reference='yes' if kind=='chip' else 'no',
                          known_package='no',marks='',value=''))
-    return conclusions(rows)[0]
+    return conclusions(rows)
+
+
+def answer(components):
+    return concluded(components)[0]
+
+
+def answer_with_gerbers(components,gerbers):
+    shown={'everything is THT':'no flat pads, but holes for components','flat pad':'at least one flat pad'}
+    layers=[dict(kind='gerbers',status='readable',gerbers=shown[gerbers])]
+    result,_,possible=concluded(components)
+    return 'THT' if settled_by_gerbers(result,possible,layers,1) else result
 
 
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, documents_used=documents_used, boards_used=boards_used,
-           left_out=left_out, newest=newest, answer=answer)
+           left_out=left_out, newest=newest, answer=answer,
+           answer_with_gerbers=answer_with_gerbers)

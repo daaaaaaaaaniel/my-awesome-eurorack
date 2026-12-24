@@ -56,7 +56,7 @@ def main():
         rows.append(dict(module=i, repo=m['repo'], folder=m['module_dir'], table=m['components'] or 'blank', program=r['answer'] or 'blank',
             source=used, reason=r['reason'], documents=r['documents'], missing=r['missing'], unreadable=r['unreadable'], new=r['new'],
             counts=' | '.join(f'{k[0]}: {n} {k[1]} {k[2]}' for k, n in counts[i].most_common()),
-            examples=' | '.join(f'{k[1]} {k[2]}: {e}' for k, e in examples[i] if not used or k[0] == used),
+            examples=' | '.join(f'{k[1]} {k[2]}: {e}' for k, e in examples[i] if not used or k[0] in used.split(' | ')),
             other_documents=' | '.join(f"{d['kind']} {d['document']} ({d['status']}{', '+d['why'] if d['why'] else ''}{', '+d['gerbers'] if d['gerbers'] else ''})" for d in docs[i]),
             table_basis=m['comp_basis']))
     tsv(a.output/'differences.tsv', FIELDS, rows)
