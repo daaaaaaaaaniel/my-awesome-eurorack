@@ -186,6 +186,12 @@ voltage	voltage
 voltage rating	voltage
 rated voltage	voltage
 max voltage	voltage
+power	power
+power rating	power
+rated power	power
+wattage	power
+watt	power
+watts	power
 ki	ignore
 sim	ignore
 spice	ignore

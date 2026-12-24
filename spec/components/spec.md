@@ -87,9 +87,9 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 | `quantity` | `4` | from a BOM line without references |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
 | `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number of each shop |
-| `description`, `tolerance`, `voltage` | `film resistor`, `1%`, `50V` | |
+| `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 
-**Only these fields are saved** (d, 2026-12-23), because the maker's file stays available for everything else. That also holds for the extra fields that makers add to components in drawings. Position, rotation, description, tolerance and voltage aren't used for the four results. They are saved for the full version.
+**Only these fields are saved** (d, 2026-12-23), because the maker's file stays available for everything else. That also holds for the extra fields that makers add to components in drawings. Position, rotation, description, tolerance, voltage and power aren't used for the four results. They are saved for the full version.
 
 **What isn't recognised is noted, not copied.** The note stands in `documents.tsv`, once for each file, for example: 'not recognised: `Shelf`, `Checked by`; 3 lines not read'. When such notes show a useful column in many BOMs, it is added to `lists/field-names.tsv`, and the files are opened again.
 
