@@ -4,8 +4,8 @@
 
 [spec-beta.md](spec-beta.md) says what counts, and why. Its rules are mostly 'symbol-agnostic' (d, 2026-12-24). Where the program needs specific symbols, words or limits to recognise something, this page usually gives it a simple pattern. For example, `spec-beta.md` says that only the newest version counts, and this page says how the program recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
-- **How long this page is needed:** during the work on the beta, but less and less. 'Ideally, the crutch will become less necessary as we make improvements towards finishing the beta spec. A better spec means less reliance on the crutch' (d, 2026-12-24).
-- **When a pattern is wrong,** the easiest fix comes first, also if that is another pattern. The best fix comes later (d, 2026-12-24). It can be a better rule in the spec that makes the pattern unnecessary.
+- **How long this page is needed:** as long as the program needs its patterns. It should become less necessary, but that is an aim and not a condition for [finishing the beta](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer). 'Ideally, the crutch will become less necessary as we make improvements towards finishing the beta spec. A better spec means less reliance on the crutch' (d, 2026-12-24).
+- **When a pattern is wrong,** the easiest fix comes first, also if that is another pattern. If we already know a better one, we try it out, for example a rule in the spec that makes the pattern unnecessary (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
 
 Capitals never matter in these patterns.
