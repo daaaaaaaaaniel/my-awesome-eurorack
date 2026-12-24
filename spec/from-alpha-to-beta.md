@@ -44,6 +44,7 @@ It's easy to judge an alpha as strictly as a beta. But correcting every fault at
 - **Among the fast fixes,** take those first that correct wrong results, and then those that help the most modules.
 - **Try out an idea before you write it down as a rule.** The results of the last run are often enough for that, and it takes minutes. An idea that sounds as if it would settle many cases can turn out to settle only a few.
 - **Also try it on cases whose right answer is known.** That shows whether the idea is right, and not only how much it settles.
+- **Write down what the trial showed,** also if the idea isn't used. Otherwise, somebody tries it again. Each program has a page for this, for example [trials.md](components/trials.md).
 - **Numbers decide the order, not what is right.** A rule can be right even if it settles only a few cases today.
 
 ## The workflow for one fault
