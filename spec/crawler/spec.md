@@ -30,6 +30,7 @@ A saved list doesn't show everything that a maker has published. The [known shor
 
 - How often to look for changes.
 - What happens if d says no to a download, or if a file can't be downloaded. The list and the files could then no longer change together.
+- Whether fetching only the newer list of files also needs d's yes, or just the download of the files.
 - Whether the crawler should close any of the gaps under 'What isn't solved'.
 - Whether the crawler also gets the files of modules that come from a web page and not from a repo.
 

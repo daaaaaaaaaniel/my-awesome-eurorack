@@ -22,6 +22,14 @@ This page gives an overview of the functions that the project needs, with one li
 | **table** | makes the main table, `eurorack-open-source.csv`. The main table has one row for each module, with everything that somebody needs to know about the module and that fits into one cell. From `components`, that is the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The rest comes from `modules` and `details`. Longer lists, such as the parts table and the BOMs themselves, stay in their own files, and the main table links to them. `table` works nothing out itself, it only brings together what the other functions have saved | no page yet |
 | **website** | shows the modules, their details and their documents | no page yet |
 
+## Where gaps are recorded
+
+A gap is recorded as soon as somebody uncovers it, and it stays recorded until it is resolved (d, 2026-12-24).
+
+- **Gaps between the functions:** on this page, in the sections 'What has no place in this overview yet' and 'Where functions still overlap'.
+- **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'.
+- **Gaps in the crawler:** in [its notes](crawler/spec.md), under 'What isn't solved' and 'What isn't decided'.
+
 ## What has no place in this overview yet
 
 - Checking results before they are published, and showing what a person has to decide.

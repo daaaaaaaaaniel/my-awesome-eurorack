@@ -51,6 +51,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A new module in a folder that `data/skips.tsv` names, or in a repo that has none of our modules.
 - A new module whose board looks like a backup or an old version of a board that we have.
 - A new module whose board replaces an old one under the same file name.
+- A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
 *Modules that share a board*
 
@@ -94,6 +95,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **Finished when:**
   - every difference from today's results is explained, and d has seen the differences and says yes
   - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
+  - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
   - the replaced scripts are gone, and `CLAUDE.md` describes the new program
 
 ## Full version: what doesn't exist today
@@ -123,4 +125,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
+- Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether logos should be counted.
