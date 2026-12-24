@@ -35,7 +35,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
-- When a module has two similar boards, a placement file can be given to the wrong one.
+- When a module has two similar boards, a placement file can be given to the wrong one. The same can happen when the right board is missing or unreadable.
+- A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
 *What our saved list can't show*
 
@@ -86,7 +87,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A more thorough THT/SMD answer. Only a proposal:** d hasn't decided which version brings it. The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' The answer could come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
-  - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade and a link to the generated BOMs (d, 2026-12-24). So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
+  - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
   - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
 - **Where its results go:** into the main table and onto the website.

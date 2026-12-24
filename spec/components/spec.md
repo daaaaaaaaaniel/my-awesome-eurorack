@@ -9,7 +9,7 @@ Makers publish boards, schematics, BOMs and other documents for their modules. T
 - **Parts table:** the components of the module, as each of its documents names them.
 - **THT/SMD answer:** whether somebody who builds the module has to solder THT components, SMD components or both.
 - **Generated BOM:** a BOM that the program makes from the maker's board or schematic. Only modules without a usable BOM from the maker get one.
-- **Assembly grade:** how much of the information that a factory needs to solder the SMD components by machine is in the maker's documents.
+- **Assembly grade:** for each board, how much of the information that a factory needs to solder the SMD components by machine is in the maker's documents.
 
 For each local repo, the program first reads all the documents, and then works out the results for each module. A local repo is our copy of the files from one maker's repo.
 
@@ -436,7 +436,7 @@ A generated BOM can only contain what is on the board or in the schematic. Knobs
 
 A factory that solders SMD components by machine needs to know two things about each of them: where it sits on the board, and which part it is. The assembly grade says how much of this is in the maker's documents.
 
-The program grades each board and looks only at its SMD components. If the maker published a placement file for the board, the program looks only at the SMD components in that file. A placement file doesn't always say which board it is for, so the program assigns it to the board that has the most of its components.
+The program gives each board that it uses a grade of its own (d, 2026-12-24), because a factory order is made for a board and not for a module. It looks only at the SMD components of the board. If the maker published a placement file for the board, the program looks only at the SMD components in that file. A placement file doesn't always say which board it is for, so the program assigns it to the board that has the most of its components.
 
 | What the program finds | Grade |
 |---|---|
@@ -447,9 +447,10 @@ The program grades each board and looks only at its SMD components. If the maker
 
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
-- If a module has several boards, it gets the lowest of their grades. If one of them is missing, the module gets no grade until we have a copy of the board. If one is unreadable, the grade comes from the other boards and names the unreadable one.
+- If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
+- If a module has no board on our saved list, there is nothing to grade. The reason is then `not available`.
 
-`grades.tsv` has one line for each module, with its grade, or the reason if it has none. It also has one line for each board: the grade, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
+`grades.tsv` has one line for each board, and one for each module without a board. It contains the name of the board, the grade or the reason why there is none, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
 # When the program runs again
 

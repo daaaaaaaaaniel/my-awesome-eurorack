@@ -13,13 +13,13 @@ This page gives an overview of the functions that the project needs, with one li
 
 | Function | What it does | Page |
 |---|---|---|
-| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade | [specification](components/spec.md), [versions](components/phases.md) |
+| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec.md), [versions](components/phases.md) |
 | **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
 | **backup** | keeps private copies of files that could disappear | no page yet |
 | **modules** | records which repos we take. It finds possible modules in them, and records what is a module, what isn't, and where the files of each module are | no page yet |
 | **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides and links | no page yet |
-| **table** | makes the main table, `eurorack-open-source.csv`. The main table has one row for each module, with everything that somebody needs to know about the module and that fits into one cell. From `components`, that is the THT/SMD answer, the assembly grade and a link to the generated BOMs (d, 2026-12-24). The rest comes from `modules` and `details`. Longer lists, such as the parts table and the BOMs themselves, stay in their own files, and the main table links to them. `table` works nothing out itself, it only brings together what the other functions have saved | no page yet |
+| **table** | makes the main table, `eurorack-open-source.csv`. The main table has one row for each module, with everything that somebody needs to know about the module and that fits into one cell. From `components`, that is the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The rest comes from `modules` and `details`. Longer lists, such as the parts table and the BOMs themselves, stay in their own files, and the main table links to them. `table` works nothing out itself, it only brings together what the other functions have saved | no page yet |
 | **website** | shows the modules, their details and their documents | no page yet |
 
 ## What has no place in this overview yet
