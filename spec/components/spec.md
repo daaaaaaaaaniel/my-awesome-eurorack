@@ -53,9 +53,10 @@ Files that this page names without a folder are in `data/components/`.
 - **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others, and that repo keeps its earlier results. After an interruption, the finished repos stay finished.
 - **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules that don't come from a GitHub repo (d, 2026-12-23).
 - **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
-- **The program gets every file through `data/repofile.py`,** which knows the backup, the file store and the files addressed to AI agents. That script isn't part of this program. The program only asks it for files that are on the computer, and names the missing ones with their size.
+- **The program only uses files that are on the computer.** It names the missing ones, with their size. Getting files and backing them up isn't part of this program (d, 2026-12-23).
+- **Files addressed to AI agents** are never opened, also not inside a `.zip` file (d, 2026-12-22).
 
-**The list of files is saved and used again.** It is in `documents.tsv`, with one line for each file, also for files that are missing or can't be opened. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, the skipped folders, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file: a short code that changes when the file changes. A `.zip` file is opened once to see which files are in it. Files inside it that are addressed to AI agents are never opened either (d, 2026-12-22): the program checks their paths with the same script.
+**The list of files is saved and used again.** It is in `documents.tsv`, with one line for each file, also for files that are missing or can't be opened. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, the skipped folders, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file: a short code that changes when the file changes. A `.zip` file is opened once to see which files are in it.
 
 Two things to know:
 
@@ -120,7 +121,7 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 
 ## Which files belong to a module?
 
-**Every module has a place in its repo:** a folder, files, or both. Files are named when several modules share a folder, or when a file of the module lies outside its folder. In the alpha, `places.tsv` names the place of every module. A script fills it once from what is recorded today. From the beta on, the place is a field of the module list (`data/modules.tsv`).
+**Every module has a place in its repo:** a folder, files, or both. Files are named when several modules share a folder, or when a file of the module lies outside its folder. `places.tsv` names the place of every module.
 
 - **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
 - **A file can belong to several modules,** for example a board with three circuits. Nothing shows which component belongs to which module, so the parts table has all of them under each module.
@@ -166,7 +167,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 
 ## What is in the parts table?
 
-`parts-table.tsv` has one line for each group of equal components of one document and module. From the beta on, it replaces `data/part-observations.tsv`. A line has:
+`parts-table.tsv` has one line for each group of equal components of one document and module. A line has:
 
 - the module, the document, its kind, and whether it is used. Older versions and unused backup copies are in the table too
 - the fields of step 2, without position and rotation. Components are equal when all these fields except the reference are the same. The line names every reference, also one that occurs twice
@@ -224,7 +225,7 @@ A board and an iBOM come first because they show how each component is soldered.
 
 ## Generated BOM
 
-`generated-boms/`, for every module without a BOM that the program can use. From the beta on, this folder replaces `data/derived-boms/`.
+`generated-boms/`, for every module without a BOM that the program can use.
 
 - Each board that is used gets its own BOM. Without a board, each schematic does.
 - When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
