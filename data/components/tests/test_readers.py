@@ -3,8 +3,8 @@ import io
 import json
 from pathlib import Path
 import sys
-import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -28,8 +28,7 @@ class Readers(unittest.TestCase):
     def plan(self, text, name='BOM.csv'):
         if isinstance(text,str):
             text = text.encode()
-        with tempfile.TemporaryDirectory() as tmp:
-            return tables.inspect_tables(text,name,name.split('.')[-1],self.words,[],Path(tmp))
+        return tables.inspect_tables(text,name,name.split('.')[-1],self.words,[])
 
     def read(self,text,name='BOM.csv',kind='BOM'):
         plans, warning = self.plan(text,name)
@@ -45,6 +44,19 @@ class Readers(unittest.TestCase):
         self.assertEqual(patterns.references('OUT UP-DN',2),['OUT','UP-DN'])
         with self.assertRaises(common.Problem):
             patterns.references("A1-A999999999")
+
+    def test_pdf_text_stays_out_of_the_output_folder(self):
+        # A deleted file in a folder that the Mac shares can't always be read back.
+        used = []
+        real = patterns.tempfile.TemporaryFile
+        def spy(*a,**k):
+            used.append((a,k))
+            return real(*a,**k)
+        done = patterns.subprocess.CompletedProcess([],0)
+        with patch.object(patterns.tempfile,'TemporaryFile',spy), \
+             patch.object(patterns.subprocess,'run',return_value=done):
+            self.assertEqual(patterns.pdf_text(b'%PDF'),'')
+        self.assertEqual(used,[((),{})])
 
     def test_boundaries(self):
         self.assertFalse(patterns.reference_column(['R1001','R2']))

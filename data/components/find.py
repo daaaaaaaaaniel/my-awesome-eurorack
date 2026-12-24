@@ -148,7 +148,7 @@ class Scan:
             elif can==['board']:
                 self.record(path,fp,'board')
             else:
-                tables, warning = inspect_tables(data,path,ext,self.words,self.rules,self.state)
+                tables, warning = inspect_tables(data,path,ext,self.words,self.rules)
                 if not tables:
                     self.record(path,fp,'not a document',reason=warning or 'no qualifying table')
                     return

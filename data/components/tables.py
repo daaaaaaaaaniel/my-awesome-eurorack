@@ -120,7 +120,7 @@ def package(cell, words):
                for i in range(len(tokens)) for size in (1,2,3) if i+size<=len(tokens))
 
 
-def inspect_tables(data, path, ext, words, rules, tmp):
+def inspect_tables(data, path, ext, words, rules):
     """Read a table once. Pass the column plan and raw cells to step 2."""
     warning, unit = '', ''
     notices = set()
@@ -128,7 +128,7 @@ def inspect_tables(data, path, ext, words, rules, tmp):
         tables = spreadsheet(data, ext, rules, notices)
     else:
         if ext=='pdf':
-            text = pdf_text(data, tmp)
+            text = pdf_text(data)
         else:
             text, warning = decode_text(data)
         if ext in ('html','htm') and re.search(r'\bpcbdata\b', text, re.I):

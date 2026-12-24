@@ -310,12 +310,14 @@ def text_tables(text, ext, notices=None):
     yield layout(text,notices)
 
 
-def pdf_text(data, tmp):
+def pdf_text(data):
     # crutch.md: Columns in a PDF or a text file. Give Poppler no path or URL.
-    with tempfile.TemporaryFile(dir=tmp) as stream:
+    # phases.md, 'Runs that differ': the file must be in the computer's own temporary folder. In an output folder
+    # that the Mac shares with the container, a file that is already deleted can't always be read back.
+    with tempfile.TemporaryFile() as stream:
         try:
             proc = subprocess.run(['pdftotext','-layout','-','-'], input=data, stdout=stream,
-                                  stderr=subprocess.DEVNULL, timeout=40, cwd=tmp)
+                                  stderr=subprocess.DEVNULL, timeout=40, cwd=tempfile.gettempdir())
         except FileNotFoundError as e:
             raise Problem("pdftotext is unavailable") from e
         if proc.returncode:

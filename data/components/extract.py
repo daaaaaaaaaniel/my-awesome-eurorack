@@ -79,7 +79,7 @@ class Reader:
         if kind in ('BOM','placement file'):
             plan = read_json(pending(self.folder,path,kind),None)
             if plan is None:
-                plans,_ = tables.inspect_tables(load(path),path,ext,self.words,self.rules,self.folder)
+                plans,_ = tables.inspect_tables(load(path),path,ext,self.words,self.rules)
                 if kind not in plans:
                     raise Problem("table classification changed, run find first")
                 plan = plans[kind]

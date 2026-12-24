@@ -2,17 +2,27 @@
 
 This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-alpha.md](../../spec/components/spec-alpha.md) says what it does and why, [crutch-alpha.md](../../spec/components/crutch-alpha.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the alpha stands and lists its known shortcomings.
 
-An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The code here is exactly what it delivered. Since then, rules have only moved from one page to the other or been explained better, and the word lists are the same. The comments in the code still use the old names `spec.md` and `crutch.md` for `spec-alpha.md` and `crutch-alpha.md`. Some comments also name `PROMPT.md` and `ANSWERS.md`. The agent got these two files with its task, and they aren't in this repo.
+An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The commit `ea17984f8` has the code exactly as it was delivered. Since then, the work on the beta has begun: `fill_input.py` is new, and `pdf_text` puts its temporary file into the computer's own temporary folder. The rules have only moved from one page to the other or been explained better, and the word lists are the same. The comments in the code still use the old names `spec.md` and `crutch.md` for `spec-alpha.md` and `crutch-alpha.md`. Some comments also name `PROMPT.md` and `ANSWERS.md`. The agent got these two files with its task, and they aren't in this repo.
 
 ## Run the program
 
 It needs Linux with Python 3.12 or later, openpyxl, xlrd and Poppler's `pdftotext`. The project's container has all of these. The program uses no network and no office application.
 
-```sh
-docker/run.sh python3 data/components/update.py --input data/components/input --output data/components
-```
+1. Fill the input folder. This takes about half a minute, downloads nothing, and works on the Mac too:
 
-- **Input folder:** `data/components/input/`. [phases.md](../../spec/components/phases.md#the-form-of-the-input) describes what has to be in it. No script fills it yet. It must never go to GitHub, because it shows where our copies of the makers' files are.
+   ```sh
+   python3 data/components/fill_input.py
+   ```
+
+2. Run the program, with the copies connected read-only and without internet:
+
+   ```sh
+   docker run --rm --network none -v "$PWD":/repo -v STORE:/file-store:ro -v BACKUP:/backup:ro -w /repo eurorack-linux python3 data/components/update.py --input data/components/input --output data/components
+   ```
+
+   `python3 data/repofile.py --stats` shows the two folders `STORE` and `BACKUP`. `docker/run.sh` works too, but it connects the store so that it can be changed, and it has internet.
+
+- **Input folder:** `data/components/input/`. [phases.md](../../spec/components/phases.md#the-form-of-the-input) describes what has to be in it. `fill-report.tsv` in the same folder names everything that `fill_input.py` left out or had to decide. The program doesn't read it. The folder must never go to GitHub, because it shows where our copies of the makers' files are.
 - **Output folder:** `data/components/`, beside the code. d decides first which results may be pushed.
 - **Git ignores everything in `data/components/` except the code** (see `.gitignore` there), so neither the input nor a result gets committed by accident.
 
