@@ -28,19 +28,19 @@ Files that this page names without a folder are in `data/components/`.
 
 **The files that the program uses**
 
-| Document | File types | What it is used for | Prototype |
-|---|---|---|---|
-| Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all four results | yes |
-| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | THT/SMD answer, parts table | yes |
-| BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html` | THT/SMD answer, parts table, assembly grade | yes |
-| BOM in a PDF | `.pdf` that contains text | the same as any other BOM | no |
-| Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | THT/SMD answer, parts table, generated BOM | no |
-| Placement file | `.csv`, `.pos`, `.txt`, `.xlsx`, `.xls` | parts table, assembly grade | no |
-| Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer | no |
-| Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used | no |
-| Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used | no |
+| Document | File types | What it is used for |
+|---|---|---|
+| Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all four results |
+| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | THT/SMD answer, parts table |
+| BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html` | THT/SMD answer, parts table, assembly grade |
+| BOM in a PDF | `.pdf` that contains text | the same as any other BOM |
+| Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | THT/SMD answer, parts table, generated BOM |
+| Placement file | `.csv`, `.pos`, `.txt`, `.xlsx`, `.xls` | parts table, assembly grade |
+| Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer |
+| Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used |
+| Drawing from another program | Altium, DipTrace, Fritzing and others | not yet used |
 
-[phases.md](phases.md) says what is built when.
+This page describes the alpha and the beta, which follow the same rules. What it says about the main table and the merge into `main` begins with the beta. [phases.md](phases.md) says what each version is for. The full version gets a specification of its own.
 
 # Step 1: Find
 
@@ -62,11 +62,14 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 | `footprint` | `Resistor_SMD:R_0805` | the shape that the component is soldered to |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank when the file doesn't show pads |
 | `side` | `top` | |
+| `x`, `y`, `unit` | `101.6`, `55.2`, `mm` | the position on the board, as the file says it, measured from the file's own origin |
+| `rotation` | `90` | in degrees, as the file says it |
 | `mounting` | `SMD` | only when the file says so in words |
 | `marks` | `not fitted` | also `not in BOM`, `not in placement file`, `board only` |
 | `quantity` | `4` | from a BOM line without references |
 | `other` | `Tolerance=1%` | everything else that the file says about the component, under the maker's own name |
 
+- **Position and rotation** aren't used for the four results. They are saved for the full version, because an assembly order needs them.
 - **The contents show what a file is,** not its name. Boards and schematics say so at their beginning. A web page that contains `pcbdata` is an iBOM. A table with columns for the reference and for the position is a placement file. Any other table with a reference column, or with BOM in its file name, is a BOM.
 - **A BOM line with several references** becomes one line for each. `R1-R4` means R1, R2, R3 and R4.
 - **The reference column of a BOM** is recognised by its cells, whatever its heading says: more than half of them look like `R1` or `R1, R2`. When this is true of several columns, the one with the most different references is taken, because package names such as `R0805` repeat. The other columns are recognised by their headings, with `lists/field-names.tsv`. The heading row is the row with the most known headings.
@@ -78,7 +81,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 **When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay.
 
-`documents.tsv` has one line for each file: its path, the kind of document, a fingerprint (a short code that changes when the file changes), both counts, and what went wrong.
+`documents.tsv` has one line for each file: its path, the kind of document, a fingerprint (a short code that changes when the file changes), both counts, and what went wrong. For a board, it also has the origin that the board names for placement files.
 
 **Easy to get wrong:**
 
@@ -188,7 +191,7 @@ The answer comes from one kind of document. The program tries them in this order
 
 ## Parts table
 
-`data/part-observations.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`.
+`data/part-observations.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2, but without position and rotation. Components are equal when all these fields except the reference are the same. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`.
 
 ## Generated BOM
 
