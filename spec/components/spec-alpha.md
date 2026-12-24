@@ -1,8 +1,8 @@
 # Component program: specification of the alpha
 
-**This page is archived.** It shows the specification of the alpha as it was when the alpha was finished (2026-12-24), and it doesn't change any more. The work goes on in [spec-beta.md](spec-beta.md).
+**This page is archived.** It shows the specification of the alpha as it was when the alpha was finished (2026-12-24), and it doesn't change any more. Its patterns are in [crutch-alpha.md](crutch-alpha.md), and its word lists in `lists-alpha/`. The work goes on in [spec-beta.md](spec-beta.md).
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules. If the program needs specific symbols, words or limits for a rule, for example to recognise a version, they are usually in [crutch.md](crutch.md) or in a word list, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules. If the program needs specific symbols, words or limits for a rule, for example to recognise a version, they are usually in [crutch-alpha.md](crutch-alpha.md) or in a word list, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -103,7 +103,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. A `!` only means this behind the name of an archive, because it can also be a part of a file name. The program ignores files that an operating system or another program has left behind by itself, because they [only look like documents](crutch.md#files-that-only-look-like-documents). The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. A `!` only means this behind the name of an archive, because it can also be a part of a file name. The program ignores files that an operating system or another program has left behind by itself, because they [only look like documents](crutch-alpha.md#files-that-only-look-like-documents). The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -129,7 +129,7 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 | any other table with a column of references, or any other table in a file whose name says that it is a BOM | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
 
-[crutch.md](crutch.md#file-names-that-say-bom) says when the name of a file says that it is a BOM.
+[crutch-alpha.md](crutch-alpha.md#file-names-that-say-bom) says when the name of a file says that it is a BOM.
 
 ## Which module does a document belong to?
 
@@ -241,12 +241,12 @@ The inputs are the numbers of the pads.
 
 ## How does the program read BOMs and placement files?
 
-BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. If a text file doesn't show its encoding, the program [assumes one](crutch.md#encoding-of-a-text-file) and says so in the extraction report. References and most values are readable in any case, because they only contain plain letters and digits.
+BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch-alpha.md](crutch-alpha.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. If a text file doesn't show its encoding, the program [assumes one](crutch-alpha.md#encoding-of-a-text-file) and says so in the extraction report. References and most values are readable in any case, because they only contain plain letters and digits.
 
 The program then has to find out what each column contains:
 
-1. **If the heading is known,** the column contains what the heading says, because the maker has written it there for this purpose. The word list `field-names.tsv` says what the known headings mean. Makers spell the same heading in different ways, such as `Part-No.` and `part no`. [crutch.md](crutch.md#spelling-of-headings-and-cells) says which spellings count as the same.
-2. **If the heading isn't known, or if there is none,** the program looks at the cells. References, values, footprints, quantities, tolerances, voltages and powers have a typical form, such as `R1`, `10k` or `0805`. [crutch.md](crutch.md#forms-of-the-cells-in-a-column) describes these forms. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
+1. **If the heading is known,** the column contains what the heading says, because the maker has written it there for this purpose. The word list `field-names.tsv` says what the known headings mean. Makers spell the same heading in different ways, such as `Part-No.` and `part no`. [crutch-alpha.md](crutch-alpha.md#spelling-of-headings-and-cells) says which spellings count as the same.
+2. **If the heading isn't known, or if there is none,** the program looks at the cells. References, values, footprints, quantities, tolerances, voltages and powers have a typical form, such as `R1`, `10k` or `0805`. [crutch-alpha.md](crutch-alpha.md#forms-of-the-cells-in-a-column) describes these forms. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
 
 There are three exceptions. Everything is counted with references and quantities, so for these two, a heading alone isn't enough. And the form of a value is so clear that it counts more than a heading:
 
@@ -257,7 +257,7 @@ There are three exceptions. Everything is counted with references and quantities
 When the program looks at the cells, it follows these rules:
 
 - **Titles and other text don't belong to the table,** so the program doesn't take them into account.
-- **Not every cell needs this form,** because makers also write notes or names of parts into such a column. [crutch.md](crutch.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
+- **Not every cell needs this form,** because makers also write notes or names of parts into such a column. [crutch-alpha.md](crutch-alpha.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
 - **If several columns could contain the same information by their cells,** for example because a table without headings has two columns with values, the program uses none of them. It also doesn't use a column whose cells have two of the forms. In both cases, the cells don't settle what the column contains.
 
 **If several known headings mean the same,** such as 'LCSC' and 'JLC', the program compares the columns row by row. If only one of them is filled, or if they say the same, it uses that. If they differ, it leaves the field blank.
@@ -276,13 +276,13 @@ The extraction report names every column that wasn't used for one of these reaso
 | | `R1, R2; 10k; 2 / C1; 100n; 1 / U1; TL072; 1` | reference; value; quantity | no headings |
 | | `R1; 10k; 22k / C1; 10n; 22n` | reference; -; - | two columns with values |
 
-A semicolon separates two columns, and ` / ` separates two rows. A `-` in the result means that the column isn't used. [crutch.md](crutch.md#examples-columnsheadings-rows) has more examples, for the patterns.
+A semicolon separates two columns, and ` / ` separates two rows. A `-` in the result means that the column isn't used. [crutch-alpha.md](crutch-alpha.md#examples-columnsheadings-rows) has more examples, for the patterns.
 
-The program also has to find the row with the headings, and the end of the table. [crutch.md](crutch.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
+The program also has to find the row with the headings, and the end of the table. [crutch-alpha.md](crutch-alpha.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
 
-If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. But not every table adds something. Some are shopping lists, which name the same components again. Some programs write all components into a file twice, once one by one and once in groups. And some tables have nothing to do with components. The program leaves out all of these. Otherwise, components would count twice, or things would count that aren't components. [crutch.md](crutch.md#tables-that-add-nothing) says how it recognises them.
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. But not every table adds something. Some are shopping lists, which name the same components again. Some programs write all components into a file twice, once one by one and once in groups. And some tables have nothing to do with components. The program leaves out all of these. Otherwise, components would count twice, or things would count that aren't components. [crutch-alpha.md](crutch-alpha.md#tables-that-add-nothing) says how it recognises them.
 
 If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
 
@@ -306,7 +306,7 @@ Gerbers don't name components. They only show the shapes on the board. But they 
 | no flat pads and no holes for components | Nothing is soldered to it. It is a front panel, for example, and doesn't count for the answer |
 | nothing, because a file that the program needs isn't there or can't be read | Nobody knows |
 
-How the program recognises which files belong together, the layers, the holes for components, and whether an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
+How the program recognises which files belong together, the layers, the holes for components, and whether an opening lies on a hole, is in [crutch-alpha.md](crutch-alpha.md#gerbers-layers-and-holes).
 
 ## What if a document that was read before is now missing or unreadable?
 
@@ -329,12 +329,12 @@ This section covers how the program chooses the documents of a module, how it co
 
 The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
-1. **Solder stencils and front panels:** it leaves out a solder stencil, because this is a copy of a board with all its components, but nothing is soldered to it. It also leaves out the gerbers of a front panel, because they look like a board without SMD components (d, 2026-12-24). [crutch.md](crutch.md#solder-stencils-and-front-panels) says how the program recognises them. It can be wrong about that, so every result of the module names the files that were left out for this reason.
+1. **Solder stencils and front panels:** it leaves out a solder stencil, because this is a copy of a board with all its components, but nothing is soldered to it. It also leaves out the gerbers of a front panel, because they look like a board without SMD components (d, 2026-12-24). [crutch-alpha.md](crutch-alpha.md#solder-stencils-and-front-panels) says how the program recognises them. It can be wrong about that, so every result of the module names the files that were left out for this reason.
 2. **Documents without components:** it leaves out a document that names nothing at all, or nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
-3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch.md#backups) recognises them. If a backup has no original, the program uses it like any other document.
-4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
+3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch-alpha.md#backups) recognises them. If a backup has no original, the program uses it like any other document.
+4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch-alpha.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps one that isn't new, because somebody has already decided that it belongs to the module (see step 1). If there are still several, it keeps the one whose path comes first in the alphabet.
-6. **The same board in two files:** some makers publish a board a second time with small changes, or publish the whole board and also its two halves. Components that are drawn in two files should count only once (d, 2026-12-23). Otherwise, somebody could order them twice. So if the components of a board are already on a larger board of the module, the program leaves out the smaller one. [This pattern](crutch.md#the-same-board-in-two-files) recognises it.
+6. **The same board in two files:** some makers publish a board a second time with small changes, or publish the whole board and also its two halves. Components that are drawn in two files should count only once (d, 2026-12-23). Otherwise, somebody could order them twice. So if the components of a board are already on a larger board of the module, the program leaves out the smaller one. [This pattern](crutch-alpha.md#the-same-board-in-two-files) recognises it.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
 
@@ -358,17 +358,17 @@ The program uses all documents that are left:
 | `main: empty, backup/main: A` | backup/main | |
 | `main: A, copy/main: A` | copy/main | either of them would do |
 
-The letter behind each path stands for the contents. Two documents with the same letter are identical. The patterns for versions, backups and stencils are in [crutch.md](crutch.md), and also the examples for the same board in two files.
+The letter behind each path stands for the contents. Two documents with the same letter are identical. The patterns for versions, backups and stencils are in [crutch-alpha.md](crutch-alpha.md), and also the examples for the same board in two files.
 
 ## When do two documents name the same component?
 
-Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `10k` and `10 K`. [crutch.md](crutch.md#spelling-of-values-and-references) says which spellings count as the same.
+Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `10k` and `10 K`. [crutch-alpha.md](crutch-alpha.md#spelling-of-values-and-references) says which spellings count as the same.
 
 This doesn't hold for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
 
 ## Which board does a placement file belong to?
 
-A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board whose components it names. [crutch.md](crutch.md#boards-and-their-placement-files) says how many have to be the same. If no board has enough of them, the file belongs to none. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
+A module can have several boards, and file names don't show reliably which of them a placement file is for. So the program compares the components: a placement file belongs to the board whose components it names. [crutch-alpha.md](crutch-alpha.md#boards-and-their-placement-files) says how many have to be the same. If no board has enough of them, the file belongs to none. If two boards have equally many, it belongs to none either, because nothing shows which of them it is for.
 
 Several placement files can belong to one board, for example one for the front and one for the back. The program then takes them together.
 
@@ -393,7 +393,7 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 | `other` | everything else in the circuit, such as resistors, capacitors and diodes |
 | `not a component` | things that are only drawn like a component: holes, logos, test points, wire pads |
 
-A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. The program sorts this out first, and [crutch.md](crutch.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
+A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. The program sorts this out first, and [crutch-alpha.md](crutch-alpha.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
 
 1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
@@ -418,9 +418,9 @@ If none of these is available, the program records that it is unknown whether th
 
 ### How does the program find a word in a name?
 
-Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. The program ignores [the name of the library](crutch.md#names-of-libraries-in-footprints) in a footprint, because it says nothing about the component.
+Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. The program ignores [the name of the library](crutch-alpha.md#names-of-libraries-in-footprints) in a footprint, because it says nothing about the component.
 
-The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch.md](crutch.md#words-in-names) says how, and also where a word begins and ends.
+The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch-alpha.md](crutch-alpha.md#words-in-names) says how, and also where a word begins and ends.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -446,7 +446,7 @@ The same package can also be spelled in different ways. For example, spreadsheet
 
 ## How many components does a row of a BOM stand for?
 
-The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch.md](crutch.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
+The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch-alpha.md](crutch-alpha.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
 
 ## What is in the parts table?
 
@@ -556,7 +556,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | What the program finds | Grade |
 |---|---|
 | The board has no SMD components that a factory has to place | `no-smd` |
-| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only [a placeholder](crutch.md#placeholders-for-references), if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
+| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only [a placeholder](crutch-alpha.md#placeholders-for-references), if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
@@ -584,4 +584,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page or [crutch.md](crutch.md) first, and then the code. Before you add a rule, check it against [this guide](../evaluating-a-spec.md#what-belongs-in-the-spec-and-what-in-the-crutch). It helps to decide which of the two pages a sentence belongs on. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch-alpha.md](crutch-alpha.md) first, and then the code. Before you add a rule, check it against [this guide](../evaluating-a-spec.md#what-belongs-in-the-spec-and-what-in-the-crutch). It helps to decide which of the two pages a sentence belongs on. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.

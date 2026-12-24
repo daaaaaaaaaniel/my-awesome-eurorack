@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tries the examples in spec-beta.md and crutch.md on the program.   python3 spec/components/spec_test.py [FOLDER]
+"""Tries the examples in spec-beta.md and crutch-beta.md on the program.   python3 spec/components/spec_test.py [FOLDER]
 FOLDER holds examples.py (default data/components), with one function in RUN for each heading '### Examples: `name(inputs)`'.
 Exit code 0: every example gives the result on the page, or its function isn't in RUN yet and is named as not built; 1: one doesn't, a word list is damaged, a table of examples isn't found, the page and file-types.tsv disagree about an extension, or spec-beta.md doesn't link to a crutch; 3: there is no program yet."""
 import os, re, sys
@@ -12,7 +12,7 @@ def examples(text):
             cells = [c.strip().strip("`") for c in row.strip("|").split("|")]; n = len(inputs.split(","))
             yield name, cells[:n], cells[n]
 
-page, crutches = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in ("spec-beta.md", "crutch.md"))
+page, crutches = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in ("spec-beta.md", "crutch-beta.md"))
 wrong, tried = [], [*examples(page), *examples(crutches)]
 for f in sorted(os.listdir(os.path.join(HERE, "lists"))):
     rows = [l.split("\t") for l in open(os.path.join(HERE, "lists", f), encoding="utf-8").read().splitlines()]
@@ -25,7 +25,7 @@ for kind, ends in re.findall(r"^\| ([^|]+) \| ([^|]*`\.\w+`[^|]*) \| [^|]+ \|$",
 for name in re.findall(r"^### Examples: `(\w+)", page + "\n" + crutches, re.M):
     if name not in [t[0] for t in tried]: wrong.append(f"the examples for {name} weren't found: their table has to follow the heading directly")
 for title in re.findall(r"^## (.+)$", crutches, re.M):
-    if f"(crutch.md#{re.sub(r'[^a-z0-9 -]', '', title.lower()).replace(' ', '-')})" not in page: wrong.append(f"spec-beta.md doesn't link to the crutch '{title}'")
+    if f"(crutch-beta.md#{re.sub(r'[^a-z0-9 -]', '', title.lower()).replace(' ', '-')})" not in page: wrong.append(f"spec-beta.md doesn't link to the crutch '{title}'")
 there = os.path.exists(os.path.join(CODE, "examples.py"))
 if there:
     sys.path.insert(0, CODE); from examples import RUN

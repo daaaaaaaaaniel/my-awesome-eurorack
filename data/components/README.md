@@ -1,8 +1,8 @@
 # Component program (alpha)
 
-This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-alpha.md](../../spec/components/spec-alpha.md) says what it does and why, [crutch.md](../../spec/components/crutch.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the alpha stands and lists its known shortcomings.
+This program reads the boards, schematics, BOMs and other documents that makers publish, and works out which components each module has. [spec-alpha.md](../../spec/components/spec-alpha.md) says what it does and why, [crutch-alpha.md](../../spec/components/crutch-alpha.md) has the patterns, and [phases.md](../../spec/components/phases.md) says where the alpha stands and lists its known shortcomings.
 
-An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The code here is exactly what it delivered. Since then, rules have only moved from one page to the other or been explained better, and the word lists are the same. The comments in the code still call `spec-alpha.md` by its old name, `spec.md`. Some comments also name `PROMPT.md` and `ANSWERS.md`. The agent got these two files with its task, and they aren't in this repo.
+An external agent wrote the code from these pages, in version `3063021a3` (24 December 2026). The code here is exactly what it delivered. Since then, rules have only moved from one page to the other or been explained better, and the word lists are the same. The comments in the code still use the old names `spec.md` and `crutch.md` for `spec-alpha.md` and `crutch-alpha.md`. Some comments also name `PROMPT.md` and `ANSWERS.md`. The agent got these two files with its task, and they aren't in this repo.
 
 ## Run the program
 

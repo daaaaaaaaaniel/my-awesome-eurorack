@@ -1,6 +1,6 @@
 # Component program: the three versions
 
-**Now:** the alpha is finished, and the work towards the beta begins (d, 2026-12-24). An external agent has built the alpha, and it runs from start to end. Its code is in [data/components](../../data/components/README.md), exactly as the agent delivered it. Its results aren't in our repo: git ignores them until d has decided about them. The script that fills the input folder isn't written yet. The faults that it showed are recorded for the beta, among the [known shortcomings](#alpha-the-whole-shape-but-rough) and in [crutch.md](crutch.md).
+**Now:** the alpha is finished, and the work towards the beta begins (d, 2026-12-24). An external agent has built the alpha, and it runs from start to end. Its code is in [data/components](../../data/components/README.md), exactly as the agent delivered it. Its results aren't in our repo: git ignores them until d has decided about them. The script that fills the input folder isn't written yet. The faults that it showed are recorded for the beta, among the [known shortcomings](#alpha-the-whole-shape-but-rough) and in [crutch-beta.md](crutch-beta.md).
 
 **What the test of the alpha showed** (another agent ran it and compared the results, 2026-12-24):
 
@@ -14,19 +14,19 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec-alpha.md](spec-alpha.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch.md](crutch.md) adds the patterns that `spec-alpha.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
+- **What it contains:** it aims at everything on [spec-alpha.md](spec-alpha.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch-alpha.md](crutch-alpha.md) adds the patterns that `spec-alpha.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
 - **Who writes it:** an external agent, in a clean room (d, 2026-12-24). It sees only the pages and some example files, not our old scripts. So it follows the specification and doesn't take over the faults of the old scripts.
 - **Language:** Python, and not Rust for now (d, 2026-12-24). Python has good tools for the many kinds of files, and the rules will change often. Speed matters less, because the program reads each document only once. If a step is too slow, it can be rewritten alone later, because the steps only hand files to each other.
 - **Where it runs:** in the project's Linux container (Ubuntu 24.04 and Python 3.12, with `pdftotext`, LibreOffice, and the Python packages `openpyxl` and `xlrd`). On d's computer itself, `pdftotext` isn't installed.
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** they are kept in our own repo (d, 2026-12-23), so they can become public. An agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
-- **Acceptable faults:** errors in the rules on [spec-alpha.md](spec-alpha.md), what the patterns in [crutch.md](crutch.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
+- **Acceptable faults:** errors in the rules on [spec-alpha.md](spec-alpha.md), what the patterns in [crutch-alpha.md](crutch-alpha.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
 
 **Known shortcomings**
 
-Some are errors in the rules, others are gaps. They are written down here without a solution. What the patterns in [crutch.md](crutch.md) get wrong stands there, with each pattern.
+Some are errors in the rules, others are gaps. They are written down here without a solution. What the patterns in [crutch-alpha.md](crutch-alpha.md) get wrong stands there, with each pattern.
 
 *What a component is*
 
@@ -113,7 +113,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - **What it is for:** it replaces today's scripts for the components, the parts table, the generated BOMs and the assembly grade.
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
-- **Its specification:** [spec-beta.md](spec-beta.md). It began as a copy of [spec-alpha.md](spec-alpha.md), which stays as an archive and doesn't change any more (d, 2026-12-24).
+- **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
 - **What it contains:** everything on `spec-beta.md`, without gaps. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
@@ -123,7 +123,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - **If other components are SMD anyway,** the components with a choice don't count as THT, because the builder can solder them as SMD too. The answer is `both` only 'if a mix of SMD and THT is required (factoring all the other existing criteria)' (d, 2026-12-24).
     - **When this holds:** only if the documents show that the footprint takes both. If they don't say how a component is soldered, the answer stays open, as [spec-beta.md](spec-beta.md#what-if-the-documents-are-incomplete) says. A description such as 'DIP-14/SOIC-14' isn't enough, because it can simply name the packages in which a chip is sold.
     - **Not decided:** how such components count for the assembly grade.
-    - **Where it goes:** the rule goes into `spec-beta.md`, and how the program recognises such footprints goes into `crutch.md` or a word list.
+    - **Where it goes:** the rule goes into `spec-beta.md`, and how the program recognises such footprints goes into `crutch-beta.md` or a word list.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
