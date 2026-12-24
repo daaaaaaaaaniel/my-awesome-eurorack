@@ -1,12 +1,14 @@
 # Crawler: first notes
 
-**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler would be a program that crawls and downloads the makers' repos. It isn't decided whether it will be written. d, 2026-12-24: 'We may rewrite that one via a spec too, eventually, or we may not.'
+**This page is a collection of notes about a program that isn't designed yet, so nobody should build from it.** The crawler would be a program that finds changes in the makers' repos and downloads the files. In the [overview](../README.md), these are two functions, `crawler` and `download`, because d's yes stands between them. It isn't decided whether one program does both, or whether the crawler will be written at all. d, 2026-12-24: 'We may rewrite that one via a spec too, eventually, or we may not.'
 
 ## What the crawler is for
 
 The crawler would keep two things up to date for each maker's repo: the local repo, which is our copy of the files, and the repo index, which is our saved list of the files. Other programs would only read them.
 
 The first of these other programs is the component program. [Its plan](../components/phases.md#what-the-component-program-needs-from-our-other-scripts) lists what it needs.
+
+The crawler would also find repos that d has newly starred on GitHub (d, 2026-12-24). It would only find them. The function `modules` in the overview records whether we take a repo.
 
 ## What has to happen when a maker changes something
 
