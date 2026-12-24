@@ -54,7 +54,7 @@ Files that this page names without a folder are in `data/components/`.
 - **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules that don't come from a GitHub repo (d, 2026-12-23).
 - **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
 - **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
-- **Nothing is downloaded** without d's yes. The program names the missing files, with their size.
+- **Nothing is downloaded** without d's yes. The program names the missing files, with their size. `data/repofile.py` downloads a missing file by itself, so the program only asks it for files that are on the computer.
 
 **The list of files is saved and used again.** It is in `documents.tsv`, with one line for each file, also for files that are missing or can't be opened. The list of a repo is only made again when something it was made from changes: the repo's recorded commit, the places of its modules, the skipped folders, `lists/file-types.tsv` or the script. Even then only new and changed files are opened, because the repo's own file list has a fingerprint for each file: a short code that changes when the file changes. A `.zip` file is opened once to see which files are in it.
 
