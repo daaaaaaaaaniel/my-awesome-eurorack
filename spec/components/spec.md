@@ -428,6 +428,7 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 - If a board of the module is missing, the program makes no BOM until we have a copy of the board. If a board is unreadable, the program uses the documents that it can read, and the BOM names the unreadable board.
 - Components that are marked `not fitted` are at the end of the BOM.
 - Each BOM names the document that it was made from, and says if this document is new. Wherever we link to it, the link says that we made it and not the maker.
+- `generated-boms/` has one folder for each module, named after the module's number. So one link leads to all generated BOMs of a module, however many there are.
 
 A generated BOM can only contain what is on the board or in the schematic. Knobs, cables and often the panel aren't there.
 
@@ -448,7 +449,7 @@ The program grades each board and looks only at its SMD components. If the maker
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
 - If a module has several boards, it gets the lowest of their grades. If one of them is missing, the module gets no grade until we have a copy of the board. If one is unreadable, the grade comes from the other boards and names the unreadable one.
 
-`grades.tsv` has one line for each board: the grade, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
+`grades.tsv` has one line for each module, with its grade, or the reason if it has none. It also has one line for each board: the grade, whether the board is new, the number of SMD components, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
 # When the program runs again
 
