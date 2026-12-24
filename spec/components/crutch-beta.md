@@ -386,7 +386,7 @@ A reference that is on two of the boards has the same footprint and the same val
 - The letters of the reference don't stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch.
 - Of all words in the description that name a kind, the one nearest to the top of the word list names panel hardware.
 
-**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses what the word list says about this panel hardware. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
+**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
 
 **What it gets wrong:**
 
