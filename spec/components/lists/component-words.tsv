@@ -148,11 +148,11 @@ test point	not a component
 testpoint	not a component	
 test pad	not a component	
 testpad	not a component	
-wire pad	wire pad	
-wirepad	wire pad	
-solder wire	wire pad	
-solderwire	wire pad	
-solder pad	wire pad	
+wire pad	not a component	
+wirepad	not a component	
+solder wire	not a component	
+solderwire	not a component	
+solder pad	not a component	
 touch pad	not a component	
 touchpad	not a component	
 logo	not a component	

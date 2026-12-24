@@ -12,12 +12,11 @@
 
 **The prototype** opens boards, iBOMs and BOMs. It makes the THT/SMD answer and the parts table. Everything is started by hand, and nothing goes to the website.
 
-**The full version** adds schematics, placement files, gerbers, generated BOMs, the assembly grade and the automatic updates. The files that today's answers are based on are taken over as decisions.
+**The full version** adds schematics, placement files, gerbers, generated BOMs, the assembly grade and the automatic updates. It also reads BOMs in PDFs. For folders with several modules, a script writes the file names into the module list once, from the files that today's answers were made from.
 
 **Ideas for improvements**
 
 - Work out the THT/SMD answer from all documents of a module together (d, 2026-12-23).
 - Compare a module's documents with each other, to find mistakes.
-- Copy BOMs from PDFs and pictures.
 - Open files of more drawing programs, such as Altium and DipTrace.
 - Decide whether logos should be counted (d).
