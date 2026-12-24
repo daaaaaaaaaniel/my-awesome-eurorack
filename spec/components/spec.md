@@ -157,6 +157,8 @@ Only whole words fit. A name is cut into words at every sign and between letters
 
 The answer comes from one kind of document. The program tries them in this order: board, iBOM, BOM, schematic, gerbers. The first kind that names more than panel hardware settles the answer. When no kind does, the panel hardware settles it, with the same table: only drilled jacks and pots give `THT` (d, 2026-09-26).
 
+A board and an iBOM come first because they show how each component is soldered.
+
 | When | Answer |
 |---|---|
 | something is SMD, and there is a THT chip or more than 5 THT parts | `both` |
@@ -238,5 +240,6 @@ Only SMD components are judged. When the maker provides a placement file for the
 # How this page is used
 
 - This page is changed first, then the code.
+- When a result differs from today's, the maker's file shows which one is right.
 - Examples aren't rules. `python3 spec/components/spec_test.py` tries them on the program.
 - After a change, an agent reads the whole page to find contradictions.
