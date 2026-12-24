@@ -26,7 +26,7 @@ Each step reads only what earlier steps saved, never a later result.
 | What the program saves | Made from | Not affected by |
 |---|---|---|
 | **Saved components:** the relevant information about the components in each document | the documents and the word lists | which module a document belongs to |
-| **Parts table:** the components of each module, and what each one is | the saved components, the list of each module's folder or files, and the word lists | components that were only moved on the board |
+| **Parts table:** the components of each module, and what each one is | the saved components, the document list, and the word lists | components that were only moved on the board |
 | **THT/SMD answer, generated BOMs, assembly grade** | the parts table, plus what the gerbers show and which documents are missing or unreadable | each other |
 
 If something changes, the program makes only those things again that are made from it. For example, a new rule for the THT/SMD answer changes neither the saved components nor the parts table. One local repo never affects another.
@@ -37,7 +37,7 @@ If something changes, the program makes only those things again that are made fr
 |---|---|---|---|---|
 | 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `data/skips.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
-| 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, `places.tsv` | parts table (`parts-table.tsv`), `module-documents.tsv` |
+| 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components | parts table (`parts-table.tsv`), `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, document list, extraction report | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`), assembly grades (`grades.tsv`) |
 
 Everything in the last column is made by this program, in the folder `data/components/`. The local repos and the repo index come from our other scripts. We maintain `places.tsv`, `data/skips.tsv` and the word lists ourselves. `places.tsv` says which folder or files each module has, and `data/skips.tsv` names folders and files that don't belong to any module.
@@ -88,7 +88,7 @@ There are four different reasons why the program can lack information for a resu
 
 # Step 1: Find the documents
 
-A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo that has at least one of our modules. It picks out the documents and checks whether a module needs them. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents are missing or unreadable, because such a document could have changed a result.
+A local repo contains many files, and most of them don't matter for this program: photos, firmware, panel files. In step 1, the program goes through the files of each local repo that has at least one of our modules. It picks out the documents and works out which modules they belong to. The outcome is the document list, `documents.tsv`. It tells step 2 which documents to read and what kind of document each one is, so that step 2 doesn't have to search. It also shows which documents are missing or unreadable, because such a document could have changed a result.
 
 Our other scripts download the files and keep the local repos up to date. That isn't part of this program. [phases.md](phases.md) lists what the program needs from them.
 
@@ -132,9 +132,11 @@ The program doesn't recognise modules by itself. We decide what a module is when
 
 | Where the document is | What the program does |
 |---|---|
-| It is one of the files of a module, or it is in the folder of a module. A folder includes everything inside it, except what `places.tsv` gives to other modules and what `data/skips.tsv` names | Step 2 reads the document |
+| It is one of the files of a module, or it is in the folder of a module. A folder includes everything inside it, except what `places.tsv` gives to other modules and what `data/skips.tsv` names | It notes in the document list which module the document belongs to, or which modules if several share it. Step 2 reads the document |
 | `data/skips.tsv` names the document or its folder | It leaves the document out, because we have decided that no module needs it |
 | Anywhere else | It lists the document as belonging to no module. Step 2 doesn't read it |
+
+Only step 1 works this out and uses `places.tsv`. All later steps read it from the document list, so they can't disagree about it.
 
 ## What if nobody has decided yet where a document belongs?
 
@@ -155,7 +157,7 @@ If a document is no longer in the repo index, because the maker has removed it, 
 
 ## What is in the document list?
 
-The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, whether the document belongs to a module, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them.
+The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them.
 
 # Step 2: Extract the components
 
@@ -245,7 +247,7 @@ This section covers how the program chooses the documents of a module, how it wo
 
 ## Which documents does the program use for a module?
 
-`places.tsv` gives the folder or the files of the module. Often they contain more than one builder needs, such as old versions and copies. The parts table should contain every component that is needed to build the module once, and no component twice. So the program chooses:
+The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program chooses:
 
 - **Several boards:** the program uses all of them, because a module can consist of several boards. The same holds for several schematics or BOMs.
 - **Identical copies:** if two documents have exactly the same contents, the program uses only one of them.
