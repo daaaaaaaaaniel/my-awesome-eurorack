@@ -115,6 +115,15 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
 - **What it contains:** everything on `spec-beta.md`, without gaps. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
+- **How we work on it.** 'First, I want the easiest fix. Later, I want the best fix' (d, 2026-12-24). The workflow is d's, with a few additions:
+  1. Pick an issue that can be fixed. Modules with the same fault for the same reason belong to one issue.
+  2. Find the easiest fix, and decide where it belongs: in the spec, in the crutch, in a word list, only in the code, or in several of these.
+  3. Write the fix there.
+  4. Run the program again on the modules that the fix can affect, because it can repair one module and break another. If the fix doesn't work, go back to step 2.
+  5. Take the issue off the list of known faults. If a better fix is known, write it down beside the easy one, for later.
+  6. Move on to the next issue.
+
+  If an issue needs a decision from d, write down the question and go on with the next issue.
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer** (in the beta: d, 2026-12-24). The alpha uses only the first kind of document that names something other than panel hardware. d, 2026-12-23: 'This is not a good rule, but it seems fine for a prototype. In a future version, we need to be more thorough.' A small first step would be to go on to the next kind of document when one doesn't lead to an answer. The answer could also come from all documents of a module together, which is an idea of d's. The rule for it isn't written yet.
   - **Components that the builder can solder either way.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. In the ILSE (p243), this holds for 42 resistors and 11 capacitors.
