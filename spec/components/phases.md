@@ -11,22 +11,55 @@
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
 
-**Errors we already know of**
+**Known shortcomings**
+
+Some are errors in the rules, others are gaps. They are written down here without a solution.
+
+*What a component is*
 
 - Displays and test sockets in the shape of a DIP chip are taken for chips.
 - Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
-- Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
-- A passive module that shares a board with an SMD circuit is called SMD.
+- A size guide printed on a board, with one footprint of each size, counts as parts.
+- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no known word.
+- One module (p1155) gets too many THT parts. The cause is only partly known.
+
+*Which files count*
+
 - A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
 - Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - Boards of other designs in a module's folder count for the module when no module is recorded for them.
 - Assembly templates and solder stencils count as boards.
-- A size guide printed on a board, with one footprint of each size, counts as parts.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
+- When a module needs the same board twice, its parts are counted once.
+- Files that a maker keeps in a second repo and only links from the first aren't found.
+- When a maker renames a module's folder, the module looks deleted. Its old results stay until its place is corrected.
+- When a module has two similar boards, a placement file can be given to the wrong one.
+
+*Modules that share a board*
+
+- Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
+- A passive module that shares a board with an SMD circuit is called SMD.
+
+*BOMs*
+
 - A BOM in another language than English mostly leads to blanks.
+- A BOM that lists an SMD and a THT option in one table is read as one build.
+- When the BOM is newer than the board, the THT/SMD answer still follows the board.
+- When a BOM line has a quantity of 4 but names 3 references, 3 components are saved, and nothing warns us.
+- The same value written in two ways, such as `100n` and `0.1uF`, counts as two values.
+- Part numbers aren't checked. A wrong or discontinued number counts as a part number.
+
+*What nobody notices*
+
 - A wrongly read value isn't noticed by the program.
-- One module (p1155) gets too many THT parts. The cause is only partly known.
+- Both counts of a file can miss the same kind of entry. Then nothing warns us.
+
+*Text written by others*
+
+- Files addressed to AI agents are recognised only by their name or folder. One with a name we don't know gets opened.
+- Ordinary files can contain text addressed to AI agents too, for example in a cell of a BOM. It is saved word for word in `other`, and agents read the saved components later.
+- A maker's notes in a BOM can contain personal details, such as a name or an e-mail address. They are saved in `other` as well.
 
 ## Beta: as good as today or better, with less work for the computer
 
