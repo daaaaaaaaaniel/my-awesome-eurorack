@@ -1,13 +1,60 @@
 # Crutches: patterns that fill gaps in the specification
 
-[spec.md](spec.md) says what counts, and why. Where it can't say reliably how to recognise that, this page gives the alpha a simple pattern (d, 2026-12-24). For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+[spec.md](spec.md) says what counts, and why. Its rules are 'symbol-agnostic' (d, 2026-12-24). Where the alpha needs specific symbols, words or limits to recognise something, this page gives it a simple pattern. For example, `spec.md` says that only the newest version counts, and this page says how the alpha recognises a version. The patterns are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
 
 - **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
 - **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
 
 Capitals never matter in these patterns.
 
+# Step 1: Find the documents
+
+## Files that only look like documents
+
+**Gap:** the program ignores [files that an operating system or another program has left behind](spec.md#which-files-does-the-program-look-at). It has to recognise them.
+
+**Pattern:** macOS leaves everything in a folder called `__MACOSX`, and files whose names begin with `._`. Excel leaves files whose names begin with `~$`.
+
+**What it gets wrong:** the leftovers of other programs count as documents. If the program can't open one of them, it looks like an unreadable document.
+
+## iBOMs and BOMs
+
+**Gap:** the program has to recognise [the data of a board inside a web page, and a file name that says 'BOM'](spec.md#how-does-the-program-recognise-a-document).
+
+**Pattern:**
+
+- **An iBOM** is an `.html` file that contains the word `pcbdata`.
+- **A file name says that the file is a BOM** if it contains the letters `BOM`.
+
+**What it gets wrong:** a BOM without references isn't recognised if its file has another name, such as `parts.csv`.
+
 # Step 2: Extract the components
+
+## Marks in boards, schematics and iBOMs
+
+**Gap:** makers can [mark a component](spec.md#how-does-the-program-read-boards-schematics-and-iboms), for example as not fitted. Each file format has its own words for this.
+
+**Pattern:**
+
+| In the file | Mark |
+|---|---|
+| `dnp` in KiCad, `populate="no"` in Eagle | `not fitted` |
+| `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
+| on the list `skipped` in an iBOM | `not in BOM` |
+| `exclude_from_pos_files` in KiCad | `not in placement file` |
+| `board_only` in KiCad | `board only` |
+
+A mark only counts if it is switched on. `(dnp no)` means that the component is fitted.
+
+**What it gets wrong:** a mark that a maker writes in another way, for example as a sentence in a text field, isn't recognised.
+
+## Encoding of a text file
+
+**Gap:** a text file [doesn't always show its encoding](spec.md#how-does-the-program-read-boms-and-placement-files).
+
+**Pattern:** if the file begins with the mark for UTF-16, it is read as UTF-16. Otherwise, it is read as UTF-8, and if that isn't possible, as Windows-1252.
+
+**What it gets wrong:** in a file with another encoding, for example from China or Japan, descriptions are garbled, and so are symbols such as `Ω` and `µ`.
 
 ## Columns in a PDF or a text file
 
@@ -25,6 +72,36 @@ Capitals never matter in these patterns.
 - If only one space separates two columns, they become one. The program then doesn't recognise it, and names it in the extraction report.
 - If a long cell goes over several lines, each line becomes a row of its own. Some components are then there without their value or package, or are counted twice.
 - If a PDF contains several different tables, their columns get mixed up.
+
+## Where a table begins and ends
+
+**Gap:** the program has to find [the row with the headings, and the end of a table](spec.md#how-does-the-program-read-boms-and-placement-files).
+
+**Pattern:**
+
+- **Headings:** the row that contains the most known headings. If several rows contain equally many, the first of them counts. If no row contains any, the table has no headings.
+- **Beginning:** the row below the headings, or the first row if there are none.
+- **End:** an `.html` or `.md` file shows by itself where each table ends. Every other file, and each sheet of a spreadsheet, counts as one table, even with empty rows in between.
+
+**What it gets wrong:**
+
+- When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
+- If a sheet contains several tables with different columns, they get mixed up.
+
+## Forms of values and quantities
+
+**Gap:** the program recognises values [by their prefix or unit, and only in the rows for resistors, capacitors and inductors](spec.md#how-does-the-program-read-boms-and-placement-files). It needs to know how makers write them.
+
+**Pattern:**
+
+- **Prefixes:** p, n, u, µ, m, k, M and G.
+- **Units:** Ω, which can also be written as `R` or `ohm`, F, H and Hz.
+- **Units of tolerance, voltage and power:** %, V and W.
+- **Decimal point:** a point or a comma. The prefix or the unit can also stand in its place, as in `4k7`.
+- **Rows for resistors, capacitors and inductors:** those whose references have the letters `R`, `C` or `L`, and no other letters.
+- **Quantities:** an `x` can stand beside the number, as in `x16` or `2x`.
+
+**What it gets wrong:** a cell that contains more than the value, such as `10k 1%`, doesn't have this form. If most cells are like this, the program can only recognise the column by its heading.
 
 ## Limits for the columns of a table
 
@@ -208,6 +285,14 @@ The limits come from a comparison of 198 modules with several boards. Boards tha
 
 A reference that is on two of the boards has the same footprint and the same value on both.
 
+## Names of libraries in footprints
+
+**Gap:** the program ignores [the name of the library in a footprint](spec.md#how-does-the-program-find-a-word-in-a-name). It has to know which part of the footprint that is.
+
+**Pattern:** everything before the first colon, as in KiCad. In `Resistor_SMD:R_0805`, this is `Resistor_SMD`.
+
+**What it gets wrong:** if another program writes the library in another way, its name counts as a part of the footprint, and a word in it can mislead.
+
 ## Boards and their placement files
 
 **Gap:** a placement file belongs to [the board whose components it names](spec.md#which-board-does-a-placement-file-belong-to). But a file and its board are rarely exactly the same, for example because the maker has changed the board since then. Nobody knows yet how much has to be the same.
@@ -218,3 +303,13 @@ A reference that is on two of the boards has the same footprint and the same val
 
 - When a module has two similar boards, a placement file can be given to the wrong one.
 - When a board has changed a lot since its placement file was made, the file belongs to none.
+
+# Step 4: Work out the results
+
+## Placeholders for references
+
+**Gap:** a component that only has a placeholder [counts as a component without a reference](spec.md#assembly-grade). The program has to recognise placeholders.
+
+**Pattern:** a reference is a placeholder if it contains `*` or `?`, such as `REF**` or `R?`.
+
+**What it gets wrong:** other placeholders count as references. If several components have the same one, the grade is still right, because it is the same for components with equal references.

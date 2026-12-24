@@ -71,8 +71,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
-- A BOM without references isn't recognised if its file doesn't have 'BOM' in its name.
-- When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.

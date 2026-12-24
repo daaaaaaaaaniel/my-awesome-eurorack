@@ -1,6 +1,6 @@
 # Component program: specification of the alpha
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. In a few places, the program needs an exact pattern, for example to recognise a version. [crutch.md](crutch.md) has these patterns, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. This page describes the rules, but not which symbols, words or limits the program has to look for, for example to recognise a version (d, 2026-12-24). These are in [crutch.md](crutch.md) and in the word lists, and this page links to them. Only the file extensions are listed here. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -101,7 +101,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose extension is one that documents have, such as `.csv`. For each extension, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program ignores what macOS and Excel leave behind, because it only looks like documents: everything in a folder called `__MACOSX`, and files whose names begin with `._` or `~$`. The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. The path of a file in an archive is written with a `!`, for example `pcb.zip!main.json`. The program ignores files that an operating system or another program has left behind by itself, because they [only look like documents](crutch.md#files-that-only-look-like-documents). The program never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone, with the patterns in `agent-paths.tsv`. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -122,10 +122,12 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 | What the program finds in the file | What the file is |
 |---|---|
 | the format of a KiCad, Eagle or EasyEDA board or schematic | that board or schematic |
-| the word `pcbdata`, in an `.html` file | an iBOM |
+| the data of a board, inside a web page | an iBOM |
 | a table with a column of references, a column for x and a column for y | a placement file |
-| any other table with a column of references, or any other table in a file with 'BOM' in its name | a BOM |
+| any other table with a column of references, or any other table in a file whose name says that it is a BOM | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
+
+[crutch.md](crutch.md#iboms-and-boms) says how the program recognises an iBOM, and a name that says 'BOM'.
 
 ## Which module does a document belong to?
 
@@ -192,7 +194,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `footprint` | `Resistor_SMD:R_0805` | |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
-| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
+| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only` |
 | `side` | `top` | the side of the board |
 | `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
@@ -215,15 +217,7 @@ Boards, schematics and iBOMs have a fixed format, so the program can find each c
 - **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The name alone doesn't show it, because a component can also be called `U14R`.
 - **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them. It recognises them by the type of the symbol and not by the name, because a connector can also be called `GND`.
 - **Pads:** all pads with the same number count as one, because they are one point of the circuit. All pads without a number count as one too. If one of them is flat, they count as a flat pad. Otherwise, a front panel with two mounting holes would look like a component. Holes without copper don't count. An iBOM doesn't show the numbers, so there every pad counts. An Eagle schematic contains the footprints of its components, so it shows the pads too.
-- **Instructions from the maker** go into the field `marks`:
-
-  | In the file | Mark |
-  |---|---|
-  | `dnp` in KiCad, `populate="no"` in Eagle | `not fitted` |
-  | `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
-  | `exclude_from_pos_files` in KiCad | `not in placement file` |
-  | `board_only` in KiCad | `board only` |
-  | on the list `skipped` in an iBOM | `not in BOM` |
+- **Instructions from the maker** go into the field `marks`. A file can say that a component isn't fitted, that it doesn't belong in a BOM or in a placement file, or that it is only on the board. Each file format [says this in its own way](crutch.md#marks-in-boards-schematics-and-iboms).
 
 ### Examples: `pads(flat, drilled)`
 
@@ -237,7 +231,7 @@ The inputs are the numbers of the pads.
 
 ## How does the program read BOMs and placement files?
 
-BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. Text files are usually in UTF-8 or UTF-16. The program reads any other text file as Windows-1252 and says so in the extraction report, because references and most values only contain plain letters and digits.
+BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page, and some text files separate their columns only with spaces. [crutch.md](crutch.md#columns-in-a-pdf-or-a-text-file) says how the program makes a table from them. If a text file doesn't show its encoding, the program [assumes one](crutch.md#encoding-of-a-text-file) and says so in the extraction report. References and most values are readable in any case, because they only contain plain letters and digits.
 
 The program then has to find out what each column contains. It does this in two stages:
 
@@ -247,24 +241,25 @@ The program then has to find out what each column contains. It does this in two 
 | Information | Typical form of a cell |
 |---|---|
 | reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column. A heading alone isn't enough for this column |
-| value | a number with a prefix (p, n, u, µ, m, k, M or G), or with the unit Ω (also written as R or ohm), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
+| value | a number with a prefix, or with a unit of resistance, capacitance, inductance or frequency, such as `10k`, `4k7`, `470R` or `100nF`. Capitals and spaces don't matter, so `100 nf` has this form too |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` marks the known packages |
-| quantity | a whole number that matches the number of references in the same row. Only rows with references count for this. An `x` can stand beside it, as in `x16` or `2x` |
-| tolerance, voltage, power | `1%`, `50V`, `1/4W` |
+| quantity | a whole number that matches the number of references in the same row. Only rows with references count for this |
+| tolerance, voltage, power | a percentage, or a number with a unit of voltage or power, such as `1%`, `50V` or `1/4W` |
 
 - **Which cells count:** only the filled ones below the row with the headings.
-- **Which rows count for values:** only those with references such as `R1`, `C1` or `L1`, so with no other letters. Only resistors, capacitors and inductors have such values. In the other rows, the same column often contains names such as `TL072`. So the program looks for the references first. If a table has no such rows, all rows count. Once the program knows that a column contains the values, it saves all cells of the column.
+- **Which rows count for values:** only those for resistors, capacitors and inductors, because only these have such values. In the other rows, the same column often contains names such as `TL072`. So the program looks for the references first. If a table has no such rows, all rows count. Once the program knows that a column contains the values, it saves all cells of the column.
+- **How values and quantities are written, and which rows are for resistors, capacitors and inductors:** [crutch.md](crutch.md#forms-of-values-and-quantities) has the exact forms.
 - **What 'most cells' and 'hardly any' mean, and how long the number in a reference can be:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
 - **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
 
 The extraction report names every column that wasn't used for one of these reasons.
 
-To find the headings, the program looks for the row that contains the most known headings. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
+The program also has to find the row with the headings, and the end of the table. [crutch.md](crutch.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
 
 If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
 
-If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components. A PDF, a `.csv` file and a sheet of a spreadsheet always count as one table, even with empty rows in between.
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. If any of the tables have a column of references, the program uses only those. The others are often shopping lists, which name the same components again, or have nothing to do with components.
 
 If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
 
@@ -386,7 +381,7 @@ If none of these names a kind, the program records the kind as unknown.
 Two rules prevent wrong conclusions:
 
 - **Some words don't name a kind.** For example, `SOT-23` is a package for transistors, chips and diodes. In the word list, such a word only says SMD or THT. The program then looks further: at the other words in the footprint, then at the value and the reference.
-- **A THT component is only a `chip` or a `transistor` if it has a typical THT package for one,** such as `DIP-8` or `TO-92`. The word list marks these packages with the kind and with THT. Without such a package, the letters `U` and `Q` aren't enough, because makers also use them for voltage converters and crystals. The program then calls the component `other`.
+- **A THT component is only a `chip` or a `transistor` if it has a typical THT package for one,** such as `DIP-8` or `TO-92`. The word list marks these packages with the kind and with THT. Without such a package, the letters of the reference aren't enough, because makers use the same letters for other things, such as voltage converters and crystals. The program then calls the component `other`.
 
 ### Is it SMD or THT?
 
@@ -400,7 +395,7 @@ If none of these is available, the program records that it is unknown whether th
 
 ### How does the program find a word in a name?
 
-Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. The program splits a name into its words before it compares them with a word list. It splits at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`. Capitals don't matter. The program ignores the part of a footprint before the colon, because that is only the name of the library. If an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
+Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. The program splits a name into its words before it compares them with a word list. It splits at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`. Capitals don't matter. The program ignores [the name of the library](crutch.md#names-of-libraries-in-footprints) in a footprint, because it says nothing about the component. If an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
 
 If a name contains several words from the word list, the program uses the one that is nearest to the top of the word list and answers the question. In `LED_0805`, the word `LED` shows the kind, and `0805` shows that it is SMD.
 
@@ -482,7 +477,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 | What the documents don't say | The possibilities |
 |---|---|
-| Whether a component is SMD or THT | It is SMD, or it is THT. If a chip or a transistor is THT, it is then of the kind `other`, because the document names no typical THT package (see step 3). If its reference begins with `U` or `IC`, it can also be a THT `chip` |
+| Whether a component is SMD or THT | It is SMD, or it is THT. If a chip or a transistor is THT, it is then of the kind `other`, because the document names no typical THT package (see step 3). If the letters of its reference stand for a chip in the word list `reference-letters.tsv`, it can also be a THT `chip` |
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, it is of the kind `other` |
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
 | How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says |
@@ -543,7 +538,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | What the program finds | Grade |
 |---|---|
 | The board has no SMD components that a factory has to place | `no-smd` |
-| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only a placeholder such as `REF**` or `R?`, if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
+| Nobody can tell where each component sits: no placement file belongs to the board, and one can't be made from the board either. That is the case if a component has no reference or only [a placeholder](crutch.md#placeholders-for-references), if two components have the same one, or if a KiCad board doesn't mark an SMD component as SMD in the field `mounting`, because KiCad can then leave it out of a placement file | `needs-cleanup` |
 | The positions are known, but at least one component has no part number or order number | `cpl-ready` |
 | The positions are known, and every component has a part number or an order number | `parts-identified` |
 
@@ -571,4 +566,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page or [crutch.md](crutch.md) first, and then the code. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. If a rule prescribes specific symbols to match, they belong in `crutch.md` or in a word list, and this page only describes the rule. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.
