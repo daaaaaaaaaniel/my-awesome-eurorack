@@ -1,0 +1,328 @@
+"""Table recognition (find) and extraction of the selected rows (extract)."""
+import io
+import re
+import warnings
+import zipfile
+from collections import Counter
+from itertools import zip_longest
+
+from patterns import decode_text, text_tables, pdf_text, word_tokens
+from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
+from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
+                    check_xml, norm, xml)
+from patterns import most, quantity, reference_column, references
+
+
+# spec.md: How does the program read BOMs and placement files?
+def string(x):
+    if x is None:
+        return ''
+    if isinstance(x, float) and x.is_integer():
+        return str(int(x))
+    return str(x)
+
+
+def ods(data):
+    tree = xml(data)
+    for item in tree.iter():
+        item.tag = item.tag.split('}')[-1]
+        item.attrib = {k.split('}')[-1]: v for k,v in item.attrib.items()}
+    for sheet in tree.findall('.//spreadsheet/table'):
+        rows = []
+        total = 0
+        for tr in sheet.iter('table-row'):
+            row = []
+            for c in tr:
+                if c.tag not in ('table-cell','covered-table-cell'):
+                    continue
+                count = int(c.get('number-columns-repeated','1'))
+                val = '\n'.join(''.join(p.itertext()) for p in c.findall('p'))
+                val = val or c.get('string-value', c.get('value',''))
+                if count > 16384 or count < 1:
+                    raise Problem("ODS column limit")
+                row.extend([val]*count)
+            while row and not row[-1]:
+                row.pop()
+            if row:
+                count = int(tr.get('number-rows-repeated','1'))
+                total += count * sum(bool(v) for v in row)
+                if count < 1 or total > MAX_CELLS:
+                    raise Problem("ODS repetition limit")
+                rows.extend([row]*count)
+        yield sheet.get('name',''), rows
+
+
+def compact(rows):
+    """Bound filled cells, discarding empty formatting and unused columns."""
+    cells, columns, total = [],set(),0
+    for row in rows:
+        used = {i:string(v) for i,v in enumerate(row) if v is not None and string(v).strip()}
+        if used:
+            total += len(used)
+            if total>MAX_CELLS:
+                raise Problem('filled cell limit')
+            columns.update(used)
+            cells.append(used)
+    cols = sorted(columns)
+    return [[row.get(i,'') for i in cols] for row in cells]
+
+
+def spreadsheet(data, ext, rules, notices):
+    if ext == 'xls':
+        import xlrd
+        if data.startswith(b'PK\x03\x04'):
+            raise Problem("unexpected ZIP in XLS")
+        book = xlrd.open_workbook(file_contents=data, on_demand=True,ragged_rows=True)
+        try:
+            for name in book.sheet_names():
+                sh = book.sheet_by_name(name)
+                yield name, compact(sh.row_values(i) for i in range(sh.nrows))
+                book.unload_sheet(name)
+        finally:
+            book.release_resources()
+        return
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        entries = z.infolist()
+        if len(entries)>MAX_ENTRIES or sum(a.file_size for a in entries)>MAX_TOTAL:
+            raise Problem("spreadsheet archive limit")
+        for a in entries:
+            if blocked(a.filename, rules) or a.file_size > MAX_FILE:
+                raise Problem("blocked or oversized spreadsheet member")
+        if ext == 'ods':
+            for name,rows in ods(z.read('content.xml')):
+                yield name,compact(rows)
+            return
+        # Validate before handing XML to openpyxl, including relationship files.
+        for a in entries:
+            if a.filename.lower().endswith(('.xml','.rels','.vml')):
+                content = z.read(a)
+                check_xml(content)
+                if a.filename.startswith('xl/worksheets/') and b'<f' in content:
+                    for cell in xml(content).iterfind('.//{*}c'):
+                        if cell.find('{*}f') is not None and not cell.findtext('{*}v'):
+                            notices.add('formula without a stored result')
+                            break
+    import openpyxl
+    book = openpyxl.load_workbook(io.BytesIO(data), read_only=True, data_only=True, keep_links=False)
+    try:
+        for sheet in book.worksheets:
+            sheet.reset_dimensions()
+            yield sheet.title, compact(sheet.iter_rows(values_only=True))
+    finally:
+        book.close()
+
+
+def package(cell, words):
+    if len(cell.split()) != 1:
+        return False
+    tokens = word_tokens(footprint_name(cell))
+    return any(' '.join(tokens[i:i+size]) in words.packages
+               for i in range(len(tokens)) for size in (1,2,3) if i+size<=len(tokens))
+
+
+def inspect_tables(data, path, ext, words, rules, tmp):
+    """Read a table once. Pass the column plan and raw cells to step 2."""
+    warning, unit = '', ''
+    notices = set()
+    if ext in ('xls','xlsx','ods'):
+        tables = spreadsheet(data, ext, rules, notices)
+    else:
+        if ext=='pdf':
+            text = pdf_text(data, tmp)
+        else:
+            text, warning = decode_text(data)
+        if ext in ('html','htm') and re.search(r'\bpcbdata\b', text, re.I):
+            return {'iBOM': None}, warning
+        if ext in ('txt','pos'):
+            m = re.search(r'(?im)^[# ]*units?\s*[=:]\s*(mm|mil[s]?|inch(?:es)?)\b',text)
+            unit = m[1] if m else ''
+        tables = ((str(i), rows) for i,rows in enumerate(text_tables(text,ext,notices),1))
+    plans = []
+    with warnings.catch_warnings(record=True) as diagnostics:
+        warnings.simplefilter("always", UserWarning)
+        for label, rows in tables:
+            if sum(bool(v) for row in rows for v in row)>MAX_CELLS:
+                raise Problem('filled cell limit')
+            for n,(heads,body) in enumerate(boundaries(rows,words),1):
+                plan = analyse(heads,body,words)
+                plans.append(dict(plan,label=label if n==1 else f'{label} #{n}'))
+    notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
+    warning = ' | '.join(filter(None,[warning]+sorted(notices)))
+    have_ref = any('reference' in p['keys'] for p in plans)
+    result, excluded = {}, []
+    for p in plans:
+        if have_ref and 'reference' not in p['keys']:
+            excluded.append(p['label'])
+            continue
+        keys = p['keys']
+        coords = [keys.index(k) for k in ('x','y') if k in keys]
+        positioned = len(coords)==2 and any(
+            all(i<len(r) and words.clean(r[i]) for i in coords) for r in p['rows'])
+        if ext=='pos' or ('reference' in keys and positioned):
+            kind = 'placement file'
+        elif have_ref or bom_name(path):
+            kind = 'BOM'
+        else:
+            continue
+        result.setdefault(kind,dict(tables=[],unit=unit,excluded=excluded,repeated=[]))['tables'].append(p)
+    if ext=='pos' and not result:
+        raise Problem("no placement table")
+    for plan in result.values():
+        remove_repeats(plan,words)
+    return result, warning
+
+
+def extract_tables(plan, kind, out):
+    out.info['tables'] = ' | '.join(t['label'] for t in plan['tables'])
+    for label in plan['repeated']:
+        out.warnings.add('left out repeated table: '+label)
+    for label in plan['excluded']:
+        out.warnings.add('left out table without references: '+label)
+    for table in plan['tables']:
+        label = table['label']
+        out.omitted.update(label+': '+s for s in table['omitted'])
+        for n,original in enumerate(table['rows'],1):
+            conflicts = []
+            cells,fields = resolve(table['names'],table['keys'],original,out.words,conflicts)
+            out.warnings.update(f'{label}, data row {n}: '+c for c in conflicts)
+            ref, raw = cells.get('reference',''), cells.get('quantity','')
+            qty = quantity(raw)
+            if raw and qty is None:
+                out.warnings.add('invalid quantity '+raw)
+            refs = references(ref,qty) if kind=='BOM' else ([ref] if ref else [])
+            if not refs and (qty is None or kind!='BOM'):
+                out.skipped += 1
+                continue
+            row = {}
+            if qty is not None and refs and qty!=len(refs):
+                row['notes'] = f'the quantity is {qty}, but there are {len(refs)} references'
+            if kind=='placement file':
+                if not cells.get('x') or not cells.get('y'):
+                    out.warnings.add('missing position for '+ref)
+                units = {m[1] for h,k,v in fields if k in ('x','y')
+                         for m in re.finditer(r'(mm|mils?|inches?)\b',h+' '+v,re.I)}
+                row['unit'] = next(iter(units)) if len(units)==1 else plan['unit']
+                fields = [f for f in fields if f[1]!='quantity']
+            out.add(row, [(h,k if k else 'ignore',v) for h,k,v in fields])
+    if not out.rows:
+        out.warnings.add("no rows with usable references or quantities")
+
+
+# spec.md: How does the program read BOMs and placement files?
+def resolve(names, keys, row, words, conflicts=None):
+    by_key = {}
+    fields = []
+    for name,key,raw in zip(names,keys,row):
+        value = words.clean(raw)
+        fields.append((name,key or 'ignore',value))
+        if key and value and key not in ('ignore','other_order_number'):
+            by_key.setdefault(key,set()).add(value)
+    cells = {}
+    for k,values in by_key.items():
+        if len(values)==1:
+            cells[k]=next(iter(values))
+        elif conflicts is not None:
+            labels = [n for n,key in zip(names,keys) if key==k]
+            conflicts.append('conflicting '+k+' in '+' / '.join(labels))
+    return cells,fields
+
+
+def analyse(headings,rows,words):
+    width = max([len(headings)]+[len(r) for r in rows])
+    names = headings+['']*(width-len(headings))
+    heads = [words.fields.get(norm(c)) for c in names]
+    keys = heads.copy()
+    valid = [[words.clean(v) for v in r] for r in rows]
+    valid = [r for r in valid if sum(bool(v) for v in r)>=2]
+    cols = list(zip_longest(*valid,fillvalue=''))
+    cols.extend([('',)*len(valid)]*(width-len(cols)))
+    forms = [set() for _ in cols]
+    issues = {}
+    for i,col in enumerate(cols):
+        filled = [v.strip() for v in col if v]
+        if heads[i]=='reference':
+            if not reference_column(filled,True):
+                keys[i]=None
+                issues[i]='too few reference cells'
+        elif not heads[i]:
+            if reference_column(filled):
+                forms[i].add('reference')
+            if most(sum(package(v,words) for v in filled),len(filled)):
+                forms[i].add('footprint')
+            for k,pattern in SHAPES.items():
+                if most(sum(bool(pattern.fullmatch(''.join(v.split()))) for v in filled),len(filled)):
+                    forms[i].add(k)
+
+    def inferred():
+        occupied = set(filter(None,keys))
+        options = [f-occupied for f in forms]
+        counts = Counter(k for choices in options for k in choices)
+        return [next(iter(f)) if len(f)==1 and counts[next(iter(f))]==1 else None for f in options]
+
+    provisional = [k or x for k,x in zip(keys,inferred())]
+    refs = [references(resolve(names,provisional,r,words)[0].get('reference','')) for r in valid]
+    use = {i for i,group in enumerate(refs) if passive(group)}
+    shaped = set()
+    for i,col in enumerate(cols):
+        values = [v for j,v in enumerate(col) if v and (not use or j in use)]
+        if most(sum(bool(VALUE.fullmatch(''.join(v.split()))) for v in values),len(values)):
+            shaped.add(i)
+        matches = [(quantity(v),len(group)) for v,group in zip(col,refs) if v and group]
+        agrees = most(sum(q==n for q,n in matches),len(matches))
+        if heads[i]=='quantity' and 'reference' in provisional and not agrees:
+            keys[i]=None
+            issues[i]='quantities do not match most references'
+        if not heads[i]:
+            filled = [v for v in col if v]
+            if agrees or most(sum(map(multiple,filled)),len(filled)):
+                forms[i].add('quantity')
+    if shaped:
+        for i,key in enumerate(keys):
+            if i in shaped:
+                if heads[i]:
+                    keys[i]='value'
+                    issues.pop(i,None)
+                else:
+                    forms[i].add('value')
+            elif key=='value':
+                keys[i]=None
+                issues[i]='another column has the form of values'
+    for i,k in enumerate(inferred()):
+        if not heads[i]:
+            keys[i]=k
+        if keys[i] is None and (names[i] or any(cols[i])):
+            issues.setdefault(i,'ambiguous or already named' if forms[i] else 'unrecognised')
+    names = [n or f'column {i+1}' for i,n in enumerate(names)]
+    omitted = [names[i]+' ('+why+')' for i,why in sorted(issues.items())]
+    return dict(names=names,keys=keys,rows=rows,omitted=omitted)
+
+
+def signature(table,words):
+    result = Counter()
+    for row in table['rows']:
+        cells,_ = resolve(table['names'],table['keys'],row,words)
+        qty = quantity(cells.get('quantity',''))
+        refs = references(cells.get('reference',''),qty)
+        val = ''.join(cells.get('value','').casefold().split())
+        for ref in refs:
+            result[ref.casefold(),val]+=1
+        if not refs and qty:
+            result['',val]+=qty
+    return result
+
+
+def remove_repeats(plan,words):
+    # GAP: Compare tables of the same document kind. A placement sheet must
+    # not remove a BOM that supplies the same references and values.
+    tables = plan['tables']
+    if len(tables)<2:
+        return
+    stamps = [signature(t,words) for t in tables]
+    keep = []
+    for i,current in enumerate(stamps):
+        if current and any(current<other or (current==other and j<i)
+                           for j,other in enumerate(stamps)):
+            plan['repeated'].append(tables[i]['label'])
+        else:
+            keep.append(tables[i])
+    plan['tables']=keep

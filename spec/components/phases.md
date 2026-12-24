@@ -1,6 +1,6 @@
 # Component program: the three versions
 
-**Now** (2026-12-24): an external agent has built the alpha, and it runs from start to end. It isn't in our repo yet. The faults that it showed are recorded for the beta, among the [known shortcomings](#alpha-the-whole-shape-but-rough) and in [crutch.md](crutch.md).
+**Now:** the alpha is finished, and the work towards the beta begins (d, 2026-12-24). An external agent has built the alpha, and it runs from start to end. Its code is in [data/components](../../data/components/README.md), exactly as the agent delivered it. Its results aren't in our repo: git ignores them until d has decided about them. The script that fills the input folder isn't written yet. The faults that it showed are recorded for the beta, among the [known shortcomings](#alpha-the-whole-shape-but-rough) and in [crutch.md](crutch.md).
 
 **What the test of the alpha showed** (another agent ran it and compared the results, 2026-12-24):
 
@@ -203,5 +203,4 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
-- Whether the alpha is finished. By its [definition](#alpha-the-whole-shape-but-rough) it is, because it runs from start to end and shows which rules are wrong. d hasn't said yes to that yet.
 - Whether logos should be counted.

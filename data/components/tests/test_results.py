@@ -1,0 +1,213 @@
+"""Invented modules and components for Steps 3 and 4."""
+from collections import defaultdict
+import json
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from common import encode
+import parts_table as pt
+import patterns
+import results
+import solder
+
+
+def doc(path='main.kicad_pcb',kind='board',**extra):
+    row=dict(module='p1',local_repo='maker/synth',document=path,kind=kind,modules='p1',
+             status='readable',used='yes',new='no',why='',reason='',previous='no',
+             out_of_date='no',placement_board='',gerbers='',has_parts=True,
+             fingerprint=path,files=[],points=[])
+    row.update(extra)
+    return row
+
+
+def part(source,refs='R1',**changes):
+    record = dict.fromkeys(pt.PARTS,'')
+    record.update({k:source[k] for k in pt.PARTS[:5]})
+    names=refs.split() or ([''] if source['kind']=='board' else [])
+    record.update(references=encode(names),component_kind='other',soldered='SMD',
+                  mounting='SMD',known_package='yes',chip_reference='no',
+                  count=str(len(names) or 1),value='10k',footprint='R_0805')
+    record.update(changes)
+    return record
+
+
+def decide(docs,rows,cache=None):
+    return results.calculate('p1',docs,rows,cache or {},dict(answer='a',grade='b',boms='c'))
+
+
+class Choice(unittest.TestCase):
+    def test_version_comparison(self):
+        first=patterns.version('A/REV 2.0/main-v1b.kicad_pcb')
+        second=patterns.version('a/rev2/main_v1a.kicad_pcb')
+        self.assertEqual(first[0],second[0])
+        self.assertGreater(first[1],second[1])
+        self.assertEqual(patterns.version('board_v1.0.brd'),patterns.version('board_v1.brd'))
+        self.assertEqual(patterns.version('board_v1.0.brd')[0],patterns.version('board.brd')[0])
+        self.assertEqual(patterns.backup_key('X/_autosave-main_v3.kicad_pcb-bak'),'main.kicad_pcb')
+
+    def test_earlier_decision_and_currency(self):
+        group=[doc('b',fingerprint='same'),doc('a',fingerprint='same',new='yes'),
+               doc('z',fingerprint='same',status='missing')]
+        pt.select_documents(group)
+        self.assertEqual([d['document'] for d in group if d['used']=='yes'],['b'])
+        group[0]['out_of_date']='yes'
+        pt.select_documents(group)
+        self.assertEqual([d['document'] for d in group if d['used']=='yes'],['a'])
+
+    def test_obsolete_across_folders(self):
+        group=[doc('v1/a',fingerprint='x'),doc('v2/a',fingerprint='y'),
+               doc('release/b',fingerprint='x')]
+        pt.select_documents(group)
+        self.assertEqual(group[2]['why'],'copy of old version')
+
+    def test_gerber_names(self):
+        self.assertEqual(patterns.name_reason('PANEL/GERBERS/','gerbers'),'front panel')
+        self.assertFalse(patterns.name_reason('board-panelised.zip','gerbers'))
+        self.assertFalse(patterns.name_reason('panel/board/gerbers/','gerbers'))
+        self.assertTrue(patterns.name_reason('x.zip','gerbers',['x.zip!face-plate.gts','x.zip!face_plate.drl']))
+        self.assertFalse(patterns.name_reason('stencil.sch','schematic'))
+
+    def test_board_threshold_and_multiplicity(self):
+        a=[('r'+str(i),'A:R','') for i in range(10)]
+        b=[(r,'B:R','' if i<5 else '1k') for i,(r,*_) in enumerate(a[:-1])]
+        self.assertTrue(patterns.contained(patterns.board_signature(a),patterns.board_signature(b)))
+        b[-1]=b[0]
+        self.assertFalse(patterns.contained(patterns.board_signature(a),patterns.board_signature(b)))
+
+    def test_assignment_tie_and_half(self):
+        self.assertFalse(patterns.placement_choice({'a':2,'b':2},3)[0])
+        self.assertFalse(patterns.placement_choice({'a':2},4)[0])
+        self.assertEqual(patterns.placement_choice({'a':3},4)[0],'a')
+        self.assertEqual(pt.placement_matches([('r1','','10k'),('r1','','')],
+                                             [('r1','',''),('r1','','10k'),('r1','','10k')]),2)
+
+    def test_smd_flag_and_mounting(self):
+        c=pt.Classifier()
+        self.assertEqual(c.identify(dict(footprint='SMD:unknown',mounting='THT'),'U14R')[:2],('other','THT'))
+        self.assertEqual(c.identify(dict(footprint='C120641'),'R1')[:2],('other','unknown'))
+        self.assertEqual(c.identify(dict(footprint='x:207'),'R1')[:2],('other','THT'))
+        self.assertEqual(c.identify(dict(footprint='DIP-8',flat_pads='1',drilled_pads='2'),'U1')[:2],
+                         ('chip','SMD'))
+
+    def test_grouping_keeps_mismatches(self):
+        base=dict.fromkeys(pt.DETAIL,'')
+        groups=pt.group_parts('BOM',[dict(base,references=x,quantity=q) for x,q in
+                               [('R1-R2','3'),('R3-R4','1'),('R5','1'),('R5','1')]],pt.Classifier())
+        self.assertEqual(len(groups),3)
+        self.assertEqual(json.loads(groups[2]['references']),['R5','R5'])
+        self.assertEqual([r['quantity'] for r in groups[:2]],['3','1'])
+
+
+class Decisions(unittest.TestCase):
+    def setUp(self):
+        self.b=doc()
+        self.s=doc('main.sch','schematic')
+        self.p=doc('top.pos','placement file',placement_board=self.b['document'])
+        self.t=doc('list.csv','BOM')
+        self.layer=doc('fab.zip','gerbers',gerbers='no flat pads, but holes for components')
+
+    def answer(self,docs,rows):
+        return decide(docs,rows)['answer']['value']['answer']
+
+    def test_missing_and_unreadable(self):
+        rows=[part(self.b),part(self.t,soldered='THT')]
+        self.assertEqual(self.answer([self.b,self.t,doc('bad',status='unreadable')],rows),'THT')
+        self.assertEqual(self.answer([self.b,self.t,doc('bad',status='missing')],rows),'')
+        self.assertEqual(self.answer([self.b,self.t,doc('bad','unknown',status='missing')],rows),'SMD')
+        self.assertEqual(self.answer([self.b,doc('bad','schematic',status='missing')],rows),'SMD')
+        self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s)]),'')
+
+    def test_gerber_before_panels(self):
+        rows=[part(self.b,component_kind='panel hardware')]
+        self.assertEqual(self.answer([self.b,self.layer],rows),'THT')
+        other=doc('other.zip','gerbers',gerbers='unknown')
+        self.assertEqual(self.answer([self.b,self.layer,other],rows),'SMD')
+        self.assertEqual(self.answer([self.b,self.layer,doc('x.sch','schematic',status='missing')],rows),'')
+
+    def test_unknown_and_optional(self):
+        a=part(self.b,component_kind='unknown')
+        self.assertEqual(solder.conclusions([a])[0],'SMD')
+        a['known_package']='no'
+        self.assertEqual(solder.conclusions([a])[0],'')
+        self.assertEqual(solder.conclusions([part(self.b,marks='board only')])[0],'')
+        self.assertEqual(solder.conclusions([part(self.b,marks='not in placement file')])[0],'SMD')
+
+    def test_shared_minimum(self):
+        self.b['modules']='p1 | p2'
+        self.assertEqual(self.answer([self.b],[part(self.b),part(self.b,'J1',soldered='THT',
+                         component_kind='panel hardware')]),'SMD')
+        self.assertEqual(self.answer([self.b],[part(self.b),part(self.b,'R2',soldered='THT')]),'')
+
+    def test_repeated_names(self):
+        one=part(self.t,'R1 R2 R3 R4 R5',soldered='THT')
+        two=part(doc('more.csv','BOM'),'R1',soldered='THT')
+        smd=part(self.t,'L1')
+        self.assertEqual(solder.conclusions([smd,one,two])[0],'')
+        two['document']=one['document']
+        self.assertEqual(solder.conclusions([smd,one,two])[0],'both')
+        two['document']='other'
+        two['value']='5K'
+        self.assertEqual(solder.conclusions([smd,one,two])[0],'both')
+
+    def test_quantity_and_duplicate_interact(self):
+        rows=[part(self.t,'R1 R2 R3 R4 R5 R6',quantity='5',soldered='THT'),
+              part(doc('x','BOM'),'R1',soldered='THT'),part(self.t,'C1')]
+        self.assertEqual(solder.conclusions(rows)[0],'')
+        rows[0]['quantity']='7'
+        self.assertEqual(solder.conclusions(rows)[0],'both')
+
+    def test_number_transfer_and_position_scope(self):
+        rows=[part(self.b,'R1 R2 R3'),part(self.p,'R1'),part(self.t,'r1',value='10 K',lcsc='C1')]
+        d=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']
+        self.assertEqual((d['smd'],d['not_in_placement'],d['graded'],d['lcsc'],d['grade']),
+                         (3,2,1,1,'parts-identified'))
+        self.p['placement_board']='other'
+        d=decide([self.b,self.t,self.p],rows)['grade/main.kicad_pcb']['value']
+        self.assertEqual(d['grade'],'cpl-ready')
+
+    def test_cleanup_and_exclusions(self):
+        for bad in (part(self.b,'R*'),part(self.b,'?'),part(self.b,''),part(self.b,'R1 R1'),
+                    part(self.b,'R2',mounting='')):
+            d=decide([self.b],[bad])['grade/main.kicad_pcb']['value']
+            self.assertEqual(d['grade'],'needs-cleanup')
+        for flag in ('not in BOM','not fitted','not in placement file'):
+            d=decide([self.b],[part(self.b,marks=flag)])['grade/main.kicad_pcb']['value']
+            self.assertEqual(d['grade'],'no-smd')
+
+    def test_jacks_only_and_cross_board_numbers(self):
+        second=doc('b.kicad_pcb')
+        rows=[part(self.b),part(self.p,'J1'),part(self.b,'J1',soldered='THT'),part(second,lcsc='C9')]
+        result=decide([self.b,self.p,second],rows)
+        self.assertEqual(result['grade/main.kicad_pcb']['value']['grade'],'cpl-ready')
+        self.assertEqual(result['grade/b.kicad_pcb']['value']['grade'],'parts-identified')
+
+    def test_generated_warnings_and_order(self):
+        rows=[part(self.b,'C2',marks='not fitted'),part(self.b,'C3',marks='not in BOM'),
+              part(self.b,'C1',marks='board only'),part(self.s,'C4')]
+        made=decide([self.b,self.s],rows)['boms']['value']['files']
+        self.assertEqual(len(made),2)
+        board=next(v for k,v in made.items() if 'board-' in k)
+        self.assertEqual([r['references'] for r in board],['C1','C2'])
+        self.assertIn('C2',board[0]['missing_in_schematics'])
+        self.assertNotIn('C1',board[0]['missing_in_schematics'])
+        self.assertIn('C4',board[0]['missing_on_boards'])
+        self.assertFalse(decide([self.b,self.t],rows+[part(self.t)])['boms']['value']['files'])
+
+    def test_generated_missing_rules(self):
+        self.s['status']='missing'
+        self.assertTrue(decide([self.b,self.s],[part(self.b)])['boms']['value']['files'])
+        self.b['status']='missing'
+        self.s['status']='readable'
+        self.assertFalse(decide([self.b,self.s],[part(self.s)])['boms']['value']['files'])
+
+    def test_stale_and_reuse(self):
+        self.b.update(previous='yes',out_of_date='yes')
+        docs=[self.b,self.t]
+        initial=decide(docs,[part(self.b),part(self.t)])
+        changed=decide(docs,[part(self.b),part(self.t,part_number='xyz')],initial)
+        self.assertIs(initial['answer'],changed['answer'])
+        self.assertIs(initial['boms'],changed['boms'])
+        self.assertEqual(initial['answer']['value']['out_of_date'],'main.kicad_pcb')
+        self.assertEqual(changed['grade/main.kicad_pcb']['value']['grade'],'parts-identified')

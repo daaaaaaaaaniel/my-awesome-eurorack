@@ -1,0 +1,322 @@
+"""Step 4. Three independent decisions made only from the Step 3 tables."""
+import sys
+sys.dont_write_bytecode = True
+
+from collections import Counter, defaultdict
+from itertools import groupby
+import json
+import re
+
+from common import (Problem, atomic, code_stamp, digest, encode, message, options,
+                    parallel, read_json, read_table, state_dir, tsv)
+from parts_table import (DETAIL, MD, PARTS, finish_report, refkey, snapshots,
+                         stage_info, valkey)
+from patterns import placeholder
+from solder import choose, conclusions, IGNORE
+
+REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
+ANSWERS = 'module answer reason source documents'.split()+REPORTING
+INDEX = 'module generated_by_program documents reason'.split()+REPORTING
+SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
+NUMBERS = ['part_number']+SHOPS
+GRADES = ('module board grade reason smd not_in_placement graded identified '+ ' '.join(NUMBERS)
+          +' placement_files improve').split()+REPORTING
+BOM = ('module document kind count references value footprint component_kind soldered '
+       'missing_on_boards missing_in_schematics').split()+[k for k in DETAIL if k not in
+       ('value','footprint')]+REPORTING
+
+
+def join(items):
+    return ' | '.join(dict.fromkeys(items))
+
+
+def evidence(docs,selected,excluded):
+    def paths(group,test):
+        return join(d['document'] for d in group if test(d))
+    return dict(missing=paths(docs,lambda d:d['status']=='missing'),
+                unreadable=paths(docs,lambda d:d['status']=='unreadable'),
+                new=paths(selected,lambda d:d['new']=='yes'),left_out=excluded,
+                previous=paths(selected,lambda d:d['previous']=='yes'),
+                out_of_date=paths(selected,lambda d:d['out_of_date']=='yes'))
+
+
+def key(doc):
+    return doc['document'],doc['kind']
+
+
+def parts_of(group,parts):
+    return [row for d in group for row in parts[key(d)]]
+
+
+def individuals(rows):
+    for row in rows:
+        for ref in json.loads(row['references']):
+            yield ref,row
+
+
+# spec.md: When do two documents name the same component?
+class Matches:
+    def __init__(self,rows):
+        self.index=defaultdict(list)
+        for ref,row in individuals(rows):
+            if refkey(ref):
+                self.index[refkey(ref)].append(row)
+
+    def matches(self,ref,row):
+        value=valkey(row['value'])
+        return [r for r in self.index.get(refkey(ref),()) if not value or not valkey(r['value'])
+                or valkey(r['value'])==value]
+
+
+# spec.md: Generated BOM
+def allowed(row):
+    return row['component_kind']!='not a component' and 'not in BOM' not in row['marks']
+
+
+def differences(rows,other):
+    return [(ref,row) for ref,row in individuals(rows) if 'board only' not in row['marks']
+            and not other.matches(ref,row)]
+
+
+def warning(items):
+    return join((ref or '(no reference)')+' '+row['value']+' ['+row['document']+']'
+                for ref,row in items)
+
+
+def maker_supplied(docs,parts):
+    return any(d['kind'] in ('BOM','iBOM') and d['status']=='readable' and any(
+        int(p['count'])>0 or json.loads(p['references']) for p in parts[key(d)]) for d in docs)
+
+
+def generate(module,docs,parts,excluded):
+    sources=[d for d in docs if d['kind'] in ('board','schematic') and d['status']=='readable']
+    boards=[d for d in sources if d['kind']=='board']
+    schematics=[d for d in sources if d['kind']=='schematic']
+    index=dict(module=module,**evidence(docs,sources,excluded))
+    made={}
+    def stop(reason):
+        index['reason']=reason
+        return dict(index=index,files=made)
+    if maker_supplied(docs,parts):
+        return stop('maker supplied a usable BOM or iBOM')
+    for kind in ('board','schematic'):
+        if (kind=='board' or not boards) and any(d['kind']==kind and d['status']=='missing' for d in docs):
+            return stop('missing '+kind)
+    eligible={key(d):[r for r in parts[key(d)] if allowed(r)] for d in sources}
+    def comparable(group):
+        return [r for r in parts_of(group,eligible) if 'board only' not in r['marks']]
+    left,right=comparable(boards),comparable(schematics)
+    only_sch=differences(right,Matches(left))
+    only_board=differences(left,Matches(right))
+    missing_on_boards = warning(only_sch) if boards and schematics else ''
+    missing_in_schematics = warning(only_board) if boards and schematics else ''
+    selected = []
+    for d in sources:
+        if d['kind']=='schematic' and not any(r['document']==d['document'] for _,r in only_sch):
+            continue
+        rows=eligible[key(d)]
+        if not rows:
+            continue
+        selected.append(d)
+        path=d['document']
+        slug=re.sub('[^A-Za-z0-9_-]+','-',path.split('/')[-1]).strip('-')[:48]
+        filename='generated-'+d['kind']+'-'+slug+'-'+digest(key(d))[:12]+'.tsv'
+        info=evidence(docs,sources,excluded)
+        info['new']='yes' if d['new']=='yes' else 'no'
+        made[filename]=[]
+        for row in sorted(rows,key=lambda r:'not fitted' in r['marks']):
+            item=dict(row,**info,missing_on_boards=missing_on_boards,
+                      missing_in_schematics=missing_in_schematics)
+            item['references']=', '.join(json.loads(row['references']))
+            made[filename].append({k:re.sub(r'[\t\r\n]',' ',str(item.get(k,''))) for k in BOM})
+    if not made:
+        return stop('unreadable drawings' if any(d['kind'] in ('board','schematic') and
+                    d['status']=='unreadable' for d in docs) else 'not available · no eligible drawing parts')
+    index.update(generated_by_program=join('generated-boms/'+module+'/'+name for name in made),
+                 documents=join(d['document'] for d in selected))
+    return dict(index=index,files=made)
+
+
+# spec.md: Assembly grade
+def eligible_smd(row):
+    return (row['soldered']=='SMD' and row['component_kind'] not in IGNORE and
+            not set(row['marks'].split(' | ')) & {'not fitted','not in BOM','not in placement file'})
+
+
+def supplier_sources(board,docs):
+    return [d for d in docs if d['status']=='readable' and (d['kind'] in ('BOM','schematic','iBOM')
+            or (d['kind']=='placement file' and d['placement_board']==board['document']))]
+
+
+def grade(module,board,docs,parts,excluded):
+    if board is None:
+        return dict(module=module,reason='not available',**evidence(docs,[],excluded))
+    sources=supplier_sources(board,docs)
+    info=evidence(docs,[board]+sources,excluded)
+    info['new']=board['new']
+    result=dict(module=module,board=board['document'],**info)
+    if board['status']!='readable':
+        result.update(reason=board['status'],improve='supply a readable board')
+        return result
+    placement=[d for d in sources if d['kind']=='placement file']
+    smd=[(ref,r) for ref,r in individuals(parts[key(board)]) if eligible_smd(r)]
+    cpl=Matches(parts_of(placement,parts))
+    covered=[(ref,r) for ref,r in smd if cpl.matches(ref,r)]
+    target=covered or smd
+    result.update(smd=len(smd),not_in_placement=len(smd)-len(covered),graded=len(target),
+                  placement_files=join(d['document'] for d in placement))
+    numbers=Matches(parts_of(sources,parts))
+    count=Counter()
+    for ref,r in target:
+        candidates=[r]+numbers.matches(ref,r)
+        fields={k for k in NUMBERS if any(other[k].strip() for other in candidates)}
+        count.update(fields)
+        if fields:
+            count['identified']+=1
+    for k in NUMBERS+['identified']:
+        result[k]=count[k]
+    refs=[refkey(ref) for ref,_ in target]
+    fixes=[]
+    if not covered:
+        if any(placeholder(ref) for ref in refs):
+            fixes.append('give each SMD part a reference')
+        if len(set(refs))!=len(refs):
+            fixes.append('make SMD references unique')
+        if board['document'].lower().endswith(('.kicad_pcb','.kicad_pcb-bak')) and any(
+                r['mounting']!='SMD' for _,r in target):
+            fixes.append('mark every SMD footprint as SMD in KiCad')
+    if not target:
+        result['grade']='no-smd'
+    elif fixes:
+        result.update(grade='needs-cleanup',improve=join(fixes)+' or supply a matching placement file')
+    elif count['identified']<len(target):
+        result.update(grade='cpl-ready',improve='add a part or order number for '+
+                      str(len(target)-count['identified'])+' SMD parts')
+    else:
+        result['grade']='parts-identified'
+    return result
+
+
+# spec.md: When the program runs again
+def calculate(module,all_docs,all_parts,old,stamps):
+    docs=[d for d in all_docs if d['used']=='yes']
+    excluded=join(d['document'] for d in all_docs if d['why'].startswith(('solder stencil','front panel')))
+    parts=defaultdict(list)
+    for row in all_parts:
+        if row['used']=='yes':
+            parts[key(row)].append(row)
+    cache={}
+    def reuse(label,inputs,compute):
+        stamp=digest(inputs)
+        last=old.get(label,{})
+        cache[label]=last if last.get('key')==stamp else dict(key=stamp,value=compute())
+        return cache[label]['value']
+
+    kind,selected,rows,reason=choose(docs,parts)
+    details=evidence(docs,selected,excluded)
+    shared=[d['document'] for d in selected if ' | ' in d['modules']]
+    names=join(d['document'] for d in selected)
+    def answer():
+        if reason:
+            value,why='',reason
+        elif kind=='gerbers':
+            value,why='THT',''
+        else:
+            value,why=conclusions(rows,shared)
+        return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
+    needed=['document','references','quantity','count','value','marks','component_kind','soldered',
+            'known_package','chip_reference','variants']
+    reuse('answer',[stamps['answer'],kind,names,shared,details,reason,
+                    [[p[k] for k in needed] for p in rows]],answer)
+    supplied=maker_supplied(docs,parts)
+    drawings=[d for d in docs if d['kind'] in ('board','schematic')]
+    reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,
+                  [] if supplied else parts_of(drawings,parts)],lambda:generate(module,docs,parts,excluded))
+    boards=[d for d in docs if d['kind']=='board']
+    for d in boards or [None]:
+        label='grade/'+d['document'] if d else 'grade/'
+        sources=supplier_sources(d,docs) if d else []
+        fields=['document','kind','references','value']+NUMBERS
+        reused=[ [p[k] for k in fields] for p in parts_of(sources,parts)
+                if p['kind']=='placement file' or any(p[k] for k in NUMBERS)]
+        reuse(label,[stamps['grade'],d,parts[key(d)] if d else [],sources,
+                     evidence(docs,[],excluded),reused],lambda:grade(module,d,docs,parts,excluded))
+    return cache
+
+
+def make_repo(repo,out,modules,docs,parts):
+    path=state_dir(out,repo)/'results.json'
+    previous=read_json(path,{})
+    by_module=defaultdict(list)
+    for p in parts:
+        by_module[p['module']].append(p)
+    current={}
+    base=code_stamp('results','parts_table')
+    stamps=dict(answer=[base,code_stamp('solder')],grade=[base,code_stamp('patterns/4')],boms=base)
+    for module in modules:
+        current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
+                                  previous.get(module,{}),stamps)
+    atomic(path,encode(current))
+    return len(current)
+
+
+def jobs(out,assignments,failed):
+    def groups(name,fields):
+        data=read_table(out/name,fields,output=True)
+        for repo,rows in groupby(data,key=lambda r:r['local_repo']):
+            yield repo,list(rows)
+    docs=groups('module-documents.tsv',MD)
+    parts=groups('parts-table.tsv',PARTS)
+    d,p=next(docs,None),next(parts,None)
+    for repo in sorted(assignments):
+        a,b=[],[]
+        if d and d[0]==repo:
+            a,d=d[1],next(docs,None)
+        if p and p[0]==repo:
+            b,p=p[1],next(parts,None)
+        if repo not in failed:
+            yield repo,out,assignments[repo],a,b
+
+
+def run(root,out):
+    assignments,issues,failed=stage_info(out,'results')
+    for repo,_,error in parallel(make_repo,jobs(out,assignments,failed)):
+        if error:
+            issues.append(dict(local_repo=repo,issue='repo failed',path='results',detail=error))
+    answers,grades,index=[],[],[]
+    made={}
+    for cache in snapshots(out,assignments,'results'):
+        answers.append(cache['answer']['value'])
+        grades.extend(cache[k]['value'] for k in sorted(cache) if k.startswith('grade/'))
+        product=cache['boms']['value']
+        index.append(product['index'])
+        module=product['index']['module']
+        folder=out/'generated-boms'/module
+        folder.mkdir(parents=True,exist_ok=True)
+        made[module]=sorted(product['files'])
+        for name,rows in product['files'].items():
+            tsv(folder/name,BOM,rows)
+    manifest=out/'.state'/'generated.json'
+    for module,names in read_json(manifest,{}).items():
+        if not re.fullmatch(r'[\w.-]+',module) or module in ('.','..'):
+            continue
+        folder=out/'generated-boms'/module
+        for name in set(names)-set(made.get(module,[])):
+            if re.fullmatch(r'generated-[\w.-]+\.tsv',name):
+                (folder/name).unlink(missing_ok=True)
+        if module not in made and folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
+    atomic(manifest,encode(made))
+    tsv(out/'answers.tsv',ANSWERS,answers)
+    tsv(out/'grades.tsv',GRADES,grades)
+    tsv(out/'generated-boms.tsv',INDEX,index)
+    finish_report(out,issues)
+    print(f'{len(answers)} modules, {sum(map(len,made.values()))} generated BOMs, '
+          f'{len(grades)} board or module grade entries')
+
+
+if __name__=='__main__':
+    try:
+        run(*options())
+    except (OSError,ValueError) as e:
+        sys.exit(message(e))
