@@ -4,11 +4,11 @@
 
 ## What the crawler is for
 
-The crawler would keep two things up to date for each maker's repo: the local repo, which is our copy of the files, and the repo index, which is our saved list of the files. Other programs would only read them.
+The crawler would keep two things up to date for each maker's repo: the local repo, which is our copy of the files, and the repo index, which is our saved list of all files in the repo. Other programs would only read them, by [the rule for all functions](../README.md#one-rule-for-all-functions).
 
 The first of these other programs is the component program. [Its plan](../components/phases.md#what-the-component-program-needs-from-our-other-scripts) lists what it needs.
 
-The crawler would also find repos that d has newly starred on GitHub (d, 2026-12-24). It would only find them. The function `modules` in the overview records whether we take a repo.
+The crawler would look for changes in the repos of our modules and in those that we have left out. It would also find repos that d has newly starred on GitHub (d, 2026-12-24). It would only find them. The function `modules` records whether we take a repo.
 
 ## What has to happen when a maker changes something
 

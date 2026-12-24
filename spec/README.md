@@ -2,15 +2,24 @@
 
 This page gives an overview of the functions that the project needs, with one line for each (d, 2026-12-24). It lists functions, not programs. It isn't decided whether each function gets a program of its own, or whether one program does several of them. For example, one program could find, download and back up the makers' files (d, 2026-12-24).
 
+## One rule for all functions
+
+**Each fact is worked out by one function only, and all the others read it** (d, 2026-12-24).
+
+- **Why:** if two functions work out the same fact, they can disagree. For example, the website could show a BOM from version 2 of a module next to a schematic from version 1.
+- **What it costs:** a mistake reaches every function that reads the fact. But it has to be corrected in one place only.
+
+## The functions
+
 | Function | What it does | Page |
 |---|---|---|
-| **components** | reads documents and extracts component information. From this, it works out the parts table, the THT/SMD answer, the generated BOMs and the assembly grade | [specification](components/spec.md), [versions](components/phases.md) |
-| **crawler** | finds what has changed in the makers' repos that we have, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
+| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade | [specification](components/spec.md), [versions](components/phases.md) |
+| **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
 | **backup** | keeps private copies of files that could disappear | no page yet |
 | **modules** | records which repos we take. It finds possible modules in them, and records what is a module, what isn't, and where the files of each module are | no page yet |
 | **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides and links | no page yet |
-| **table** | puts the information about all modules together and makes `eurorack-open-source.csv` from it | no page yet |
+| **table** | makes the main table, `eurorack-open-source.csv`, with one row for each module. It works nothing out itself. It only brings together what other functions have saved: the THT/SMD answer from `components`, and everything else from `modules` and `details` | no page yet |
 | **website** | shows the modules, their details and their documents | no page yet |
 
 ## What has no place in this overview yet
@@ -18,12 +27,26 @@ This page gives an overview of the functions that the project needs, with one li
 - Checking results before they are published, and showing what a person has to decide.
 - The list of commercial DIY modules, and the list of cases.
 
-## Where functions overlap
+## Who works out what
 
-These are notes, not solutions.
+The rule settles these cases, in which two functions need the same fact:
 
-- **Schematic and layout:** the component program already finds the boards, schematics and gerbers that it can use. The function `details` also needs schematics that are PDFs or pictures.
-- **BOMs:** the component program reads BOMs in the maker's repo, also a table with references inside a README. Shopping carts and online sheets are only links, and so are BOMs that the program can't read, such as pictures. The links belong to `details`. If a module has only such a BOM, the component program still generates one.
-- **Which documents count:** `modules` only records where the files of a module are. Which of them count, such as the newest version and not a backup copy, is decided in step 3 of the component program. `details` needs the same decision, for example to link the current schematic. If two functions decide this separately, they can disagree.
+| Fact | Worked out by | Read by |
+|---|---|---|
+| Which files a maker's repo contains | `crawler`. It makes one full list for each repo, with every file | all functions. Each one ignores the files that it doesn't need |
+| What has changed in a repo | `crawler`, also for repos that we have left out | `download`, `modules` |
+| Which boards, schematics, gerbers and BOMs a module has, and which of them count, for example only the newest version | `components`, for now. It saves this in `module-documents.tsv` | `details`. It adds what `components` doesn't read: schematics as PDFs or pictures, and links to shopping carts and online sheets |
+
+## Where functions still overlap
+
+These are notes, not solutions. In the first four cases, two functions still work out the same fact:
+
+- **Which files belong to a module:** `modules` records the folder of a module. `components` works out which documents in this folder belong to the module, and `details` has to do the same for photos, panels and licences.
+- **Which version counts:** `components` decides this only for the documents that it reads. For schematics as PDFs or pictures and for panels, `details` would have to decide it.
+- **Which files are missing:** `components` works this out for its results, and `download` has to know it too.
+- **Where a new module could be:** `components` reports boards and schematics that belong to no module, and `modules` looks for possible modules.
+
+The rule doesn't settle the other two cases, because they aren't about a fact:
+
 - **Deleted files:** both `download` and `backup` keep files that a maker has deleted.
-- **Noticing changes:** the crawler looks for changes in the repos of our modules. The repos that we have left out also have to be checked for changes, and today a script of its own does that.
+- **Generated BOMs:** if a module's only BOM is a shopping cart or an online sheet, `components` still generates a BOM.
