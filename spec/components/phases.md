@@ -57,6 +57,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A new module whose board replaces an old one under the same file name.
 - A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
+*Modules with boards in several repos*
+
+- `places.tsv` has only one local repo for each module. One module (p29) has its boards in two repos, so the program finds only a part of them.
+
 *Modules that share a board*
 
 - Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
@@ -136,7 +140,7 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
-- How THT/SMD answers given by hand pass over to the rules. The beta needs this.
+- How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - Whether a fresh agent reads only these pages before the alpha begins, and lists every point where it would have to guess. This is a proposal.

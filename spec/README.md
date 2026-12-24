@@ -18,11 +18,11 @@ This page gives an overview of the functions that the project needs, with one li
 | **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec.md), [versions](components/phases.md) |
 | **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
-| **backup** | keeps private copies of files that could disappear | no page yet |
-| **modules** | records which repos we take. It finds possible modules in them, and records what is a module, what isn't, and where the files of each module are | no page yet |
-| **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides and links | no page yet |
-| **table** | makes the main table, `eurorack-open-source.csv`. The main table has one row for each module, with everything that somebody needs to know about the module and that fits into one cell. From `components`, that is the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The rest comes from `modules` and `details`. Longer lists, such as the parts table and the BOMs themselves, stay in their own files, and the main table links to them. `table` works nothing out itself, it only brings together what the other functions have saved | no page yet |
-| **website** | shows the modules, their details and their documents | no page yet |
+| **backup** | keeps private copies of files that could disappear | [first notes](backup/spec.md) |
+| **modules** | records which repos we take. It finds possible modules in them, and records what is a module, what isn't, and where the files of each module are | [first notes](modules/spec.md) |
+| **details** | collects what isn't about components: maker, type, licence, schematic and layout, panel and HP, photos, build guides, links, notes, and whether the module is a prototype | [first notes](details/spec.md) |
+| **table** | makes the main table, `eurorack-open-source.csv`, with one row for each module. It works nothing out itself, it only brings together what the other functions have saved | [first notes](table/spec.md) |
+| **website** | shows the modules, their details and their documents | [first notes](website/spec.md) |
 
 ## Where gaps are recorded
 
@@ -30,12 +30,18 @@ A gap is recorded as soon as somebody uncovers it, and it stays recorded until i
 
 - **Gaps between the functions:** on this page, in the sections 'What has no place in this overview yet' and 'Where functions still overlap'.
 - **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'.
-- **Gaps in the crawler:** in [its notes](crawler/spec.md), under 'What isn't solved' and 'What isn't decided'.
+- **Gaps in another function:** in its notes, under 'What isn't solved' and 'What isn't decided'.
 
 ## What has no place in this overview yet
 
-- Checking results before they are published, and showing what a person has to decide.
-- The list of commercial DIY modules, and the list of cases.
+- **Checking results before they are published, and showing what a person has to decide.** No function does this yet. These things would come together there:
+  - boards and schematics that nobody has decided about
+  - missing files that have to be downloaded
+  - file endings that no list knows
+  - answers that have changed
+  - the check whether the alpha has worked
+- **When an entry made by hand ends.** People have given some answers by hand, for example THT/SMD answers and decisions about single photos. d, 2026-12-23: 'How do we know when to be finished with hand-management of a specific item, so that the regular rules can take over for it?' A proposal, not decided: the rules take over as soon as they give the same answer from the same evidence. The answer given by hand then becomes a test.
+- **The list of commercial DIY modules, and the list of cases.**
 
 ## Who works out what
 
@@ -56,11 +62,7 @@ These are notes, not solutions. In the first four cases, two functions still wor
 - **Which files are missing:** `components` works this out for its results, and `download` has to know it too.
 - **Where a new module could be:** `components` reports boards and schematics that belong to no module, and `modules` looks for possible modules.
 
-**Proposal for three of these cases, not decided:** `modules` works out once, for all files, which module a file belongs to, and whether the file is current, an older version, a backup or an identical copy. It also reports where a new module could be. For this, it needs only the paths, the fingerprints and our own decisions, and doesn't open any file. Each function then decides for itself whether it can use a file. For example, a board without components belongs to the module, but `components` can't use it.
-
-This makes sure that all functions give the same answer. It doesn't make sure that the files fit together: if a maker changes only the board, the panel of version 1 is still the right one for the board of version 2.
-
-The alpha doesn't depend on this. The rules would move only when `modules` has a specification of its own.
+There is a proposal for all of them except the missing files: `modules` works them out once for everybody. d hasn't decided this yet. It stands in [the notes on `modules`](modules/spec.md#proposal-not-decided).
 
 The rule doesn't settle the other two cases, because they aren't about a fact:
 
