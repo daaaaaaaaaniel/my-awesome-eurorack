@@ -68,7 +68,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
-- A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
 - A BOM without references isn't recognised if its file doesn't have 'BOM' in its name.
 - When a table has no headings, a row that happens to contain a word from `field-names.tsv` is taken for the headings.
 - When a maker forgot a reference in a row, a component is missing, even if the quantity is right.
@@ -78,7 +77,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
-- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
 - Part numbers aren't checked. A wrong or discontinued number counts as a part number.
 
 *What nobody notices*

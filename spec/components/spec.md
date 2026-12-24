@@ -228,14 +228,14 @@ BOMs and placement files are tables, and every maker arranges them differently. 
 
 | Information | Typical form of a cell |
 |---|---|
-| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then at most three digits, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
+| reference | one or more references, such as `R1`, `C4, C7` or `R1-R4`. Each has letters and then a number, sometimes with an addition such as `_1`. Hardly any occurs twice in the column |
 | value | a number with a prefix, or with the unit Ω (also written as R), F, H or Hz, such as `10k`, `4k7`, `470R` or `100nF` |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` names the known packages |
 | quantity | a whole number that matches the number of references in the same row |
 | tolerance, voltage, power | `1%`, `50V`, `1/4W` |
 
 - **Which cells count:** only the filled ones, without the headings.
-- **What 'most cells' and 'hardly any' mean:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
+- **What 'most cells' and 'hardly any' mean, and how long the number in a reference can be:** [crutch.md](crutch.md#limits-for-the-columns-of-a-table) has the limits.
 - **If the cells say one thing and the heading says another,** the program doesn't use the column.
 - **If the cells and the heading don't settle it,** for example because a table without headings has two columns with values, the program uses none of the columns in question.
 

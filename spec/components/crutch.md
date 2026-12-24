@@ -28,16 +28,19 @@ Capitals never matter in these patterns.
 
 ## Limits for the columns of a table
 
-**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and in a column of references, hardly any reference occurs twice. Nobody knows yet which limits are right.
+**Gap:** the program recognises a column [by the form of its cells](spec.md#how-does-the-program-read-boms-and-placement-files). It uses a form if most cells have it, and in a column of references, hardly any reference occurs twice. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
 
 **Pattern:**
 
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column.
+- **The number in a reference** has at most three digits.
 
 **What it gets wrong:**
 
 - A short BOM in which one reference is there twice isn't recognised, because that is already more than one in ten.
+- A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
+- Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references, or isn't recognised.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
 
 ## Gerbers: layers and holes
