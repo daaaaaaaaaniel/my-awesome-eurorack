@@ -50,8 +50,8 @@ Files that this page names without a folder are in `data/components/`.
 
 # Step 1: Find
 
-- **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others.
-- **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module.
+- **The program works repo by repo,** several at a time. An error in one repo doesn't stop the others, and that repo keeps its earlier results. After an interruption, the finished repos stay finished.
+- **It lists the files that belong to at least one module** of the repo, including files inside `.zip` files. Step 3 says which files belong to a module. The alpha leaves out modules that don't come from a GitHub repo (d, 2026-12-23).
 - **`lists/file-types.tsv`** says for each file ending whether the program opens the file, can't open it yet, or ignores it. The program reports endings that aren't in the list.
 - **Files addressed to AI agents** are never opened (d, 2026-12-22). `data/repofile.py` knows them.
 - **Nothing is downloaded** without d's yes. The program names the missing files, with their size.
@@ -62,6 +62,11 @@ Two things to know:
 
 - **The program doesn't look for changes on GitHub.** It sees a maker's change when a newer commit has been recorded for the repo.
 - **Missing files are looked for on the computer again in every run.**
+
+**When a maker deletes something** (d, 2026-12-23):
+
+- **A single file:** its components no longer count.
+- **A whole repo, or all files of a module:** the module's results stay. The program goes on with the last recorded commit that had the files, and reads them from our private backup through `data/repofile.py`. The backup is only read, never changed or published.
 
 # Step 2: Extract
 
@@ -92,7 +97,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 
 **Every file that names components is counted twice.** In a drawing or an iBOM, the second count is a plain search for the word that begins a component in this type of file. In a table, it is the number of filled rows below the heading row, and each of them must have given at least one line. When the two counts differ, something was missed, and the file is treated like one that can't be opened. A wrongly read value isn't noticed this way: an agent compares samples with the makers' files whenever step 2 changes.
 
-**When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay.
+**When a file can't be opened,** or is missing on the computer, the components saved from it earlier stay. When they come from an older version of the file, every result that rests on them says so.
 
 For each file, `documents.tsv` has the path, the fingerprint, the kind of document, both counts, and what went wrong. For a board, it also has the origin that the board names for placement files.
 
@@ -116,10 +121,10 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 
 ## Which files belong to a module?
 
-**Every module has a place in its repo:** a folder, or files when several modules share a folder. In the alpha, `places.tsv` names the place of every module. A script fills it once from what is recorded today. From the beta on, the place is a field of the module list (`data/modules.tsv`).
+**Every module has a place in its repo:** a folder, files, or both. Files are named when several modules share a folder, or when a file of the module lies outside its folder. In the alpha, `places.tsv` names the place of every module. A script fills it once from what is recorded today. From the beta on, the place is a field of the module list (`data/modules.tsv`).
 
 - **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
-- **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so the parts table has all of them under each module.
+- **A file can belong to several modules,** for example a board with three circuits. Nothing shows which component belongs to which module, so the parts table has all of them under each module.
 
 **A module is everything that has to be soldered to build it once.** So:
 
@@ -190,7 +195,7 @@ A board and an iBOM come first because they show how each component is soldered.
 - **Gerbers** can only give the answer `THT`, when the board can't have flat pads.
 - **When a board and a BOM disagree,** nothing is corrected. Both are saved as they are, and the parts table shows both. The THT/SMD answer follows the first kind in the order above, so the board.
 
-**The answer only stands when it is the same in every case that the files allow.** Otherwise it is blank, and the reason names what is open: the components, or the modules with the same place.
+**The answer only stands when it is the same in every case that the files allow.** Otherwise it is blank, and the reason names what is open: the components, or the modules that share a file.
 
 | What the files leave open | The cases |
 |---|---|
@@ -198,7 +203,7 @@ A board and an iBOM come first because they show how each component is soldered.
 | a mounting is unknown | SMD or THT. With the letters `U` or `IC` it can be a THT chip |
 | a component is marked `not fitted`, `not in BOM` or `board only` | the builder solders it, or doesn't |
 | two documents of one kind have the same reference with the same value | it is one component that is drawn twice, or two. Spaces and capitals don't make values different |
-| several modules have the same place | a component belongs to this module, or doesn't. At least one part or chip does |
+| a file belongs to several modules | each of its components belongs to this module, or doesn't. At least one part or chip does |
 
 **A file that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind of document settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
@@ -224,12 +229,12 @@ A board and an iBOM come first because they show how each component is soldered.
 
 - Each board that is used gets its own BOM. Without a board, each schematic does.
 - When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
-- A BOM lists everything that has to be bought, also panel hardware and accessories. Components marked `not fitted` stand at the end.
+- A BOM lists what is in the drawing. Knobs, cables and often the panel are missing. Components marked `not fitted` stand at the end.
 - Each BOM names the file it was made from, and its link says that we made it.
 
 ## Assembly grade
 
-Only SMD components are judged. When the maker provides a placement file for the board, only those in the file are judged.
+Only SMD components are judged. When the maker provides a placement file for the board, only those in the file are judged. A placement file belongs to the board that has the most of its components.
 
 | When | Grade |
 |---|---|
@@ -251,6 +256,7 @@ Only SMD components are judged. When the maker provides a placement file for the
 - A file is only opened again when the file itself changes, or a script or word list that step 2 uses for it. When a module gets another place, only files that were never opened before are opened.
 - For example, when a maker changes a BOM, only this BOM is opened again and only its lines in the parts table change. An answer that came from the board stays.
 - From the beta on, new answers are written on a branch. Before they are merged into `main`, an agent explains every difference: is it an improvement or a mistake? (d, 2026-12-23)
+- The same files with the same scripts and word lists give the same results on every computer. Better scripts give better results, and that is intended (d, 2026-12-23).
 - A mistake is corrected in a rule or a word list.
 
 # How this page is used

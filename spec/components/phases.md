@@ -22,6 +22,8 @@
 - Boards of other designs in a module's folder count for the module when no module is recorded for them.
 - Assembly templates and solder stencils count as boards.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
+- When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
+- A BOM in another language than English mostly leads to blanks.
 - A wrongly read value isn't noticed by the program.
 - One module (p1155) gets too many THT parts. The cause is only partly known.
 
@@ -46,5 +48,6 @@ The consolidated list isn't the parts table. The parts table has one line for ea
 
 ## Not decided yet
 
+- Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
 - Whether the THT/SMD answer should come from all documents of a module together (an idea of d's), and whether logos should be counted.
