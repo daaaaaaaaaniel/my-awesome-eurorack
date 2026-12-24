@@ -4,23 +4,29 @@
 
 # Overview
 
-The program goes through the makers' repos. It opens each file once, saves the components that the file names, and works out four results for each module from the saved components.
+The program goes through the makers' repos. It opens each file once, saves the components that the file names, and makes four results for each module.
 
 | Step | What happens | Script |
 |---|---|---|
 | 1. Find | list the files of a repo | `find.py` |
 | 2. Extract | open each file once and save its components | `extract.py` |
-| 3. Choose | decide which files and components belong to each module | `choose.py` |
-| 4. Work out | make the four results | `results.py` |
+| 3. Build the parts table | join the components to their modules, and say what each one is | `parts_table.py` |
+| 4. Work out | make the other three results from the parts table | `results.py` |
 
-Files that this page names without a folder are in `data/components/`.
+```
+makers' files → saved components → parts table → THT/SMD answer
+                                               → generated BOMs
+                                               → assembly grade
+```
 
-**The four results**
+**Each step reads only what earlier steps saved.** The three results on the right don't read each other.
 
+- **Parts table:** the components of all modules in one table.
 - **THT/SMD answer:** `THT`, `SMD`, `both` or blank, for each module.
-- **Parts table:** all saved components of all modules in one table.
 - **Generated BOM:** a BOM made by us, when the maker published none that the program can use.
 - **Assembly grade:** could a factory solder the module's SMD parts from the maker's files?
+
+Files that this page names without a folder are in `data/components/`.
 
 **Three rules for everything**
 
@@ -33,10 +39,10 @@ Files that this page names without a folder are in `data/components/`.
 | Document | File types | What it is used for |
 |---|---|---|
 | Board | `.kicad_pcb` (KiCad), `.brd` (Eagle), `.json` (EasyEDA) | all four results |
-| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | THT/SMD answer, parts table |
-| BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html` | THT/SMD answer, parts table, assembly grade |
+| Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | parts table, THT/SMD answer |
+| BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html` | parts table, THT/SMD answer, assembly grade |
 | BOM in a PDF | `.pdf` that contains text | the same as any other BOM |
-| Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | THT/SMD answer, parts table, generated BOM |
+| Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | parts table, THT/SMD answer, generated BOM |
 | Placement file | `.csv`, `.pos`, `.txt`, `.xlsx`, `.xls` | parts table, assembly grade |
 | Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer |
 | Any other PDF, and every picture | `.pdf`, `.jpg`, `.png` and similar | not used |
@@ -106,12 +112,14 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 | `C7_1; C7_2` | C7_1 C7_2 |
 | `red knob` | |
 
-# Step 3: Choose
+# Step 3: Build the parts table
+
+## Which files belong to a module?
 
 **Every module has a place in its repo:** a folder, or files when several modules share a folder. In the alpha, `places.tsv` names the place of every module. A script fills it once from what is recorded today. From the beta on, the place is a field of the module list (`data/modules.tsv`).
 
 - **A folder** stands for everything in it. The folders and files inside it that are places of other modules don't belong to it, and neither do the folders in `data/skips.tsv`.
-- **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so step 4 looks at all cases. The parts table and the generated BOMs name the modules that share a file.
+- **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so the parts table has all of them under each module.
 
 **A module is everything that has to be soldered to build it once.** So:
 
@@ -119,9 +127,8 @@ For each file, `documents.tsv` has the path, the fingerprint, the kind of docume
 - **Backups** are only used when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
 - **Two files with the same contents** are one document.
 - **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their paths differ only in version numbers, such as `v1/main` and `v2/main`, or `main` and `main v2`. A version number stands after `v` or `rev`. A path without one is the oldest, because makers start to number with the second version.
-- **When two documents of one kind have a component with the same reference and the same value,** it can be one component that is drawn twice, or two components. Nothing shows which, so step 4 looks at both cases. Values are the same when they differ only in spaces and capitals. Components without a reference are always different ones.
 
-# Step 4: Work out
+`module-files.tsv` has one line for each file of a module: its kind of document, whether it is used, what the gerbers show, and what went wrong when the file was opened.
 
 ## What kind of thing is a component?
 
@@ -153,6 +160,19 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | | 10k | R4 | | | part |
 | | LED 3mm red | D1 | | | panel hardware |
 
+## What is in the parts table?
+
+`parts-table.tsv` has one line for each group of equal components of one document and module. From the beta on, it replaces `data/part-observations.tsv`. A line has:
+
+- the module, the document, its kind, and whether it is used. Older versions and unused backups are in the table too
+- the fields of step 2, without position and rotation. Components are equal when all these fields except the reference are the same. The line names every reference, also one that occurs twice
+- `kind`, and `soldered`: `SMD`, `THT` or unknown
+- order numbers, in the column of their shop, with `lists/field-names.tsv`
+
+# Step 4: Work out
+
+The other three results are made from the parts table. Two things aren't components and come from `module-files.tsv`: what the gerbers show, and which files couldn't be opened.
+
 ## THT/SMD answer
 
 The answer comes from one kind of document. The program tries them in this order: board, iBOM, BOM, schematic, gerbers. The first kind that names more than panel hardware settles the answer. When no kind does, the panel hardware settles it, with the same table: only drilled jacks and pots give `THT` (d, 2026-09-26).
@@ -177,12 +197,12 @@ A board and an iBOM come first because they show how each component is soldered.
 | a component is unknown | it is a THT part, an SMD part or nothing that counts. Its pads, when they are known, rule some of these out |
 | a mounting is unknown | SMD or THT. With the letters `U` or `IC` it can be a THT chip |
 | a component is marked `not fitted`, `not in BOM` or `board only` | the builder solders it, or doesn't |
-| two documents of one kind have the same reference with the same value | it is one component, or two |
+| two documents of one kind have the same reference with the same value | it is one component that is drawn twice, or two. Spaces and capitals don't make values different |
 | several modules have the same place | a component belongs to this module, or doesn't. At least one part or chip does |
 
 **A file that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind of document settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
-**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. From the beta on, the main table is built from it. `documents.tsv` has the numbers for each file: SMD parts, THT parts, THT chips, THT transistors and panel hardware. There is no total for the module. From the beta on, the sentence that people read as evidence is made from these fields, and no program reads it.
+**What is saved:** `answers.tsv` has the answer of each module, the files it comes from, and the reason for a blank. From the beta on, the main table is built from it. The numbers that people see as evidence, such as the SMD parts of each file, are counted from the parts table.
 
 ### Examples: `answer(components)`
 
@@ -198,15 +218,11 @@ A board and an iBOM come first because they show how each component is soldered.
 | `10 part THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 part SMD, 2 part THT, 3 part` | SMD | at most five THT parts |
 
-## Parts table
-
-`parts-table.tsv`. One line for each group of equal components of one document, with its module and the fields of step 2, but without position and rotation. Components are equal when all these fields except the reference are the same. All documents are in the table, also older versions, and each line says whether step 3 uses its document. Order numbers go into the column of their shop, with `lists/field-names.tsv`. From the beta on, this table replaces `data/part-observations.tsv`.
-
 ## Generated BOM
 
 `generated-boms/`, for every module without a BOM that the program can use. From the beta on, this folder replaces `data/derived-boms/`.
 
-- Each board that step 3 uses gets its own BOM. Without a board, each schematic does.
+- Each board that is used gets its own BOM. Without a board, each schematic does.
 - When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
 - A BOM lists everything that has to be bought, also panel hardware and accessories. Components marked `not fitted` stand at the end.
 - Each BOM names the file it was made from, and its link says that we made it.

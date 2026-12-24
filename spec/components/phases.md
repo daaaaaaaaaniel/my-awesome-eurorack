@@ -39,6 +39,7 @@
 - **What it contains** (d, 2026-12-23; the list isn't complete):
   - one consolidated list of all parts, each matched to distributors such as Tayda, Digi-Key and LCSC
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
+  - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
 - **Its rules** aren't on [spec.md](spec.md). The full version gets a specification of its own, and that also says which faults are acceptable and when it is finished.
 
 The consolidated list isn't the parts table. The parts table has one line for each group of equal components in each file. The consolidated list has one entry for each real part, however many modules use it.
