@@ -5,16 +5,16 @@
 ## Alpha: the whole shape, but rough
 
 - **What it is for:** a rapid prototype that shows whether the whole program works in this shape.
-- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23).
+- **What it contains:** it aims at everything on [spec.md](spec.md), the specification of the alpha, so it isn't made smaller on purpose. But gaps are acceptable (d, 2026-12-23). [crutch.md](crutch.md) adds the patterns that `spec.md` doesn't have. It is only needed during the alpha and the time before the beta (d, 2026-12-24).
 - **Before it starts:** a script fills `places.tsv` once from our list of modules, `data/modules.tsv`. For most modules, it can take over the folder. Where several modules share a folder, it has to name the files of each module. It also names the boards that today's results come from, and the schematics that exist today. So the first report shows the boards that nobody has decided about so far, and it can be long.
 - **Before the saved components are pushed for the first time:** they are kept in our own repo (d, 2026-12-23), so they can become public. An agent looks at the free texts in them, mostly descriptions, and d decides with that knowledge. A push takes along everything that was committed before, so this holds for the first push after the saved components were committed, whatever that push is for.
-- **Acceptable faults:** errors in the rules on [spec.md](spec.md), wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
+- **Acceptable faults:** errors in the rules on [spec.md](spec.md), what the patterns in [crutch.md](crutch.md) get wrong, wrong values, components that aren't recognised, files that the program fails to open, long runs, and missing parts of the program. The alpha lists what is missing, so that nobody takes a gap for a result.
 - **Where its results go:** only into `data/components/`, also the parts table and the generated BOMs. Today's files, the main table and the website stay as they are.
 - **Finished when:** the program runs from start to end and shows whether the shape works, and which rules are wrong.
 
 **Known shortcomings**
 
-Some are errors in the rules, others are gaps. They are written down here without a solution.
+Some are errors in the rules, others are gaps. They are written down here without a solution. What the patterns in [crutch.md](crutch.md) get wrong stands there, with each pattern.
 
 *What a component is*
 
@@ -27,24 +27,18 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Which documents count*
 
-- A version is only recognised by a number after `v` or `rev` in the path. Other old versions count as further boards.
-- Two boards that differ only in the version number can be different circuits. Then one of them is left out.
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
-- Assembly templates and solder stencils count as boards.
+- Assembly templates count as boards.
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. Its old results stay until `places.tsv` is corrected.
 - When a module has two similar boards, a placement file can be given to the wrong one. If it fits both equally well, it is given to neither, and the grade can be too low.
-- When two folders number the same two boards in opposite order, both boards count as old, and the module has no board.
 - When a maker published two boards, but the schematic of only one, the warning in the generated BOMs names all components of the other board. When two boards have the same reference with the same value, and it is missing in one schematic, the warning doesn't name it.
 - When one schematic covers a readable board and an unreadable one, the BOM from the schematic repeats the components of the readable board.
-- The gerbers of a front panel look like a board without SMD components. When a module has no other document that the program can use, its answer is then wrongly `THT`.
 - A module without a board gets no assembly grade, even if the maker published gerbers, a placement file and a BOM, and a factory could work with these.
 
-- When a maker has renamed a board, a backup with the old name counts as a further board.
-- When a module has several backups of a board, but not the original, each of them counts as a board, unless they have version numbers.
 
 *What our saved list can't show*
 
@@ -57,7 +51,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - A new module without a board or a schematic, for example one with only a BOM or gerbers.
 - A new module in a folder that `data/skips.tsv` names, or in a repo that has none of our modules.
-- A new module whose board looks like a backup or an old version of a board that we have.
 - A new module whose board replaces an old one under the same file name.
 - A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
@@ -98,16 +91,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Files addressed to AI agents are recognised only by their name or folder. One with a name we don't know gets opened.
 - Ordinary files can contain text addressed to AI agents too, for example in a cell of a BOM. It gets in when it stands in a saved field, mostly the description, and agents read the saved components later.
 - Personal details, such as a name or an e-mail address, can get in the same way.
-
-*What the specification doesn't say yet*
-
-- How the lines of a PDF are divided into columns.
-- Which gerber file is which layer, and how close an opening has to be to a drilled hole to lie on it.
-- How to recognise a solder stencil, or the gerbers of a front panel.
-- How a heading is compared with the words in `field-names.tsv`.
-- Which cells mean yes in a column such as 'DNP', and which mean no in one such as 'Populate'.
-- What happens if a file, such as a README, contains several tables.
-- Whether the program opens an archive that is inside another archive.
 
 ## Beta: as good as today or better, with less work for the computer
 

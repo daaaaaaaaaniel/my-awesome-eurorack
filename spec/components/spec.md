@@ -1,6 +1,6 @@
 # Component program: specification of the alpha
 
-This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
+This page specifies the alpha, the first version of the component program. The alpha is a prototype. Its rules are a first attempt, and building it will show which of them are wrong. The beta will be built from the corrected page. In a few places, the program needs an exact pattern, for example to recognise a version. [crutch.md](crutch.md) has these patterns, and this page links to them. To build the alpha, you need both pages. [phases.md](phases.md) describes the versions and lists the known shortcomings of the alpha.
 
 # Overview
 
@@ -85,7 +85,7 @@ There are four different reasons why the program can lack information for a resu
 | placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL |
 | paste layer, mask layer | two of the gerbers. They show where solder paste goes, and where the protective lacquer is left open |
 | fingerprint | a short code that is calculated from the contents of one or more files. If the contents change, the fingerprint changes too |
-| word list | a table in `spec/components/lists/` that tells the program what file endings, headings or names mean |
+| word list | a table in `spec/components/lists/` that tells the program what file endings, headings, names or cells mean |
 
 # Step 1: Find the documents
 
@@ -99,7 +99,7 @@ This section covers which files the program looks at, how it recognises a docume
 
 The program looks at every file whose ending is one that documents have. For each ending, the word list `file-types.tsv` says whether the program can open such files, can't open them yet, or ignores them, and which kinds of documents they can be.
 
-The program also looks at the files inside `.zip` files and other archives. It never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone. [phases.md](phases.md) says where the list of these paths is. The alpha leaves out modules whose documents don't come from a maker's repo.
+The program also looks at the files inside `.zip` files and other archives. If an archive contains another archive, it opens that one too, but none that is inside the second one. It never opens files that are addressed to AI agents, not even inside an archive (d, 2026-12-22). It recognises them by their path alone. [phases.md](phases.md) says where the list of these paths is. The alpha leaves out modules whose documents don't come from a maker's repo.
 
 ## How does the program recognise a document?
 
@@ -188,7 +188,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `footprint` | `Resistor_SMD:R_0805` | |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
-| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. A column such as 'Populate' with the cell 'no' also means `not fitted` |
+| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
 | `side` | `top` | the side of the board |
 | `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
@@ -204,19 +204,27 @@ The extraction report has one line for each document. It says whether the progra
 
 ## How does the program read boards, schematics and iBOMs?
 
-Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Four things need care:
+Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Five things need care:
 
 - **Copper layers in KiCad:** a maker can rename them. The program takes their names from the layer table of the board.
 - **Schematics with several sheets:** each sheet is a file of its own, and the main sheet names the others. A maker can use one sheet several times. Then its components exist several times too, each time with other references.
 - **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`.
 - **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them.
+- **Instructions from the maker** go into the field `marks`:
+
+  | In the file | Mark |
+  |---|---|
+  | `dnp` in KiCad, `populate="no"` in Eagle | `not fitted` |
+  | `exclude_from_bom` or `in_bom no` in KiCad | `not in BOM` |
+  | `exclude_from_pos_files` in KiCad | `not in placement file` |
+  | `board_only` in KiCad | `board only` |
 
 ## How does the program read BOMs and placement files?
 
-BOMs and placement files are tables, and every maker arranges them differently. So the program first has to find out what each column contains. It does this in two stages:
+BOMs and placement files are tables, and every maker arranges them differently. A PDF has no table at all, only text at certain places on a page. [crutch.md](crutch.md#columns-in-a-pdf) says how the program makes a table from it. The program then has to find out what each column contains. It does this in two stages:
 
 1. **It looks at the cells.** Some information has a typical form, which the table below shows. If most cells of a column have one of these forms, the program knows what the column contains.
-2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
+2. **If the cells aren't enough, it looks at the heading.** The word list `field-names.tsv` says what the known headings mean. A heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. The program needs the heading in three cases: if two columns have the same form, if one column fits two forms, and if a column contains information without a typical form. Everything that isn't in the table has no typical form, for example descriptions, manufacturers, part numbers, order numbers and positions.
 
 | Information | Typical form of a cell |
 |---|---|
@@ -233,13 +241,21 @@ BOMs and placement files are tables, and every maker arranges them differently. 
 
 The extraction report names every column that wasn't used for one of these reasons. The two limits are rough, and the alpha will show whether they are right.
 
-To find the headings, the program looks for the row that contains the most words from `field-names.tsv`. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
+To find the headings, the program looks for the row that contains the most known headings. If several rows contain equally many, it takes the first of them. If no row contains any, the table has no headings, and the program treats every row as a row with components.
 
-If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components. If a spreadsheet has several sheets, the program reads each sheet as a separate table.
+If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
+
+If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. The program ignores the others. This doesn't hold for a PDF, which always counts as one table.
+
+Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
+
+- **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`.
+- **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component.
+- **An empty cell** says nothing, so the component counts as fitted. The same holds for a cell in one of these columns that isn't in the word list, but the program names it in the extraction report.
 
 ## What does the program read from gerbers?
 
-Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the paste layers of both sides or the mask layers of both sides. The program records this in the extraction report.
+Gerbers don't name components. They only show the shapes on the board. But they can show that a board has no SMD components: an SMD component needs a flat pad, and a flat pad is an opening in the paste layer or the mask layer without a drilled hole. If every opening lies on a drilled hole, on the front and on the back, the board has no flat pads. To know this, the program needs the paste layers of both sides or the mask layers of both sides. The program records this in the extraction report. How it recognises the layers, and when an opening lies on a hole, is in [crutch.md](crutch.md#gerbers-layers-and-holes).
 
 ## What if a document that was read before is now missing or unreadable?
 
@@ -262,10 +278,11 @@ This section covers how the program chooses the documents of a module, how it co
 
 The document list from step 1 says which documents belong to the module. Often these are more than one builder needs, because old versions and copies are among them. The parts table should contain every component that is needed to build the module once, and no component twice. So the program leaves out some of the documents, in this order:
 
-1. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
-2. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). It recognises a backup by `backup`, `autosave` or `-bak` in the path. The original isn't a backup and has the same file name, apart from these words and from version numbers. If a backup has no original, the program uses it like any other document.
-3. **Old versions:** if several paths differ only in a version number, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. The next section says how it recognises versions. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
-4. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
+1. **Solder stencils and front panels:** it leaves out a solder stencil, because this is a copy of a board with all its components, but nothing is soldered to it. It also leaves out the gerbers of a front panel, because they look like a board without SMD components (d, 2026-12-24). The program can only recognise them [by their names](crutch.md#solder-stencils-and-front-panels), and a name can mislead. So every result of the module names the files that were left out for this reason.
+2. **Documents without components:** it leaves out a document that names nothing but things of the kind `not a component`. Examples are the board of a front panel, and a board that the maker has created but not drawn yet. This doesn't hold for gerbers, which never name components. It doesn't hold for missing and unreadable documents either, because nobody knows what they contain.
+3. **Backups:** it leaves out a maker's backup if the module has the original too (d, 2026-09-28). [This pattern](crutch.md#backups) recognises them. If a backup has no original, the program uses it like any other document.
+4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
+5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps the one whose path comes first in the alphabet.
 
 The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
 
@@ -285,27 +302,11 @@ The program uses all documents that are left:
 | `main: A, backup/main: B` | main | |
 | `main: A, backup/control: B` | backup/control, main | the control board exists only as a backup |
 | `main_v2: B, backup/main_v1: A` | main_v2 | |
+| `main: A, main-stencil: B` | main | |
 | `main: empty, backup/main: A` | backup/main | |
 | `main: A, copy/main: A` | copy/main | either of them would do |
 
-The letter behind each path stands for the contents. Two documents with the same letter are identical.
-
-## How does the program recognise versions?
-
-- **What a version number is:** a number directly behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Capitals don't matter. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
-- **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers and the punctuation marks next to them.
-- **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
-
-### Examples: `newest(paths)`
-
-| paths | result | Remark |
-|---|---|---|
-| `v1/main, v2/main` | v2/main | |
-| `main, main_v2` | main_v2 | |
-| `main_v1.9, main_v1.10` | main_v1.10 | |
-| `main_rev3a, main_rev3b` | main_rev3b | |
-| `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
-| `mav1, mav2` | mav1, mav2 | no version numbers |
+The letter behind each path stands for the contents. Two documents with the same letter are identical. The patterns for versions, backups and stencils are in [crutch.md](crutch.md).
 
 ## When do two documents name the same component?
 
@@ -470,7 +471,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable.
 
-`answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the reason if it is blank.
+`answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out because of their names, and the reason if it is blank.
 
 ### Examples: `answer(components)`
 
@@ -541,4 +542,4 @@ The same documents, word lists and scripts always give the same results, on ever
 
 # How to change this page
 
-Change this page first, and then the code. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples show. After a change, an agent reads the whole page to find contradictions.
+Change this page or [crutch.md](crutch.md) first, and then the code. The examples illustrate the rules and don't replace them. `python3 spec/components/spec_test.py` checks whether the program gives the results that the examples on both pages show. After a change, an agent reads the whole page to find contradictions.

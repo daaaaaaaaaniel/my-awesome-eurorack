@@ -1,0 +1,121 @@
+# Crutches: patterns that fill gaps in the specification
+
+[spec.md](spec.md) says what the program has to do, and why. In a few places, the program also needs an exact pattern, for example to recognise a version. This page has these patterns. They are 'simple solutions that are not necessarily correct but are workable and repeatable and unambiguous' (d, 2026-12-24).
+
+- **How long this page is needed:** only during the alpha and the time before the beta (d, 2026-12-24).
+- **What each entry says:** the gap that it fills, the pattern, and what the pattern gets wrong. All other shortcomings are in [phases.md](phases.md).
+
+Capitals never matter in these patterns.
+
+# Step 2: Extract the components
+
+## Columns in a PDF
+
+**Gap:** the program [reads BOMs in PDFs](spec.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins.
+
+**Pattern:**
+
+1. The program turns the PDF into text with `pdftotext -layout`, which keeps the distances between the words.
+2. In each line, two or more spaces separate two cells.
+3. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
+4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one.
+
+**What it gets wrong:**
+
+- If only one space separates two columns, they become one. The program then doesn't recognise it, and names it in the extraction report.
+- If a long cell goes over several lines, each line becomes a row of its own. Some components are then there without their value or package, or are counted twice.
+- If a PDF contains several different tables, their columns get mixed up.
+
+## Gerbers: layers and holes
+
+**Gap:** the program checks whether [every opening lies on a drilled hole](spec.md#what-does-the-program-read-from-gerbers). For this, it has to know which file is which layer, and how close is close enough.
+
+**Pattern:**
+
+- **Which layer a file is:** the program uses the first of these that says it.
+  1. The file itself, if it has a line with `FileFunction`.
+  2. The ending: `.gtp` is the paste layer of the front and `.gbp` that of the back, `.gts` is the mask layer of the front and `.gbs` that of the back.
+  3. The file name. `paste` means a paste layer. `mask` means a mask layer, if the name doesn't contain `paste` too. `top`, `front` or a single `F` means the front. `bottom`, `bot`, `back` or a single `B` means the back.
+- **Which files show the holes:** those with the endings `.drl`, `.xln`, `.exc` and `.drd`.
+- **When an opening lies on a hole:** if their middles are less than 0.2 mm apart.
+
+**What it gets wrong:**
+
+- Files from older versions of Eagle have other endings, such as `.stc` for a mask layer. Some programs write the holes into a `.txt` file. Such gerbers don't lead to an answer.
+- Some openings don't belong to a component, for example test points. A board that has them doesn't get the answer `THT`, even if it has no SMD components.
+
+# Step 3: Build the parts table
+
+All patterns of this step help with [choosing the documents of a module](spec.md#which-documents-does-the-program-use-for-a-module).
+
+## Solder stencils and front panels
+
+**Gap:** the program leaves out solder stencils and the gerbers of front panels, but their contents don't show what they are. d, 2026-12-24, about going by the file name: 'yes that seems like the simplest solution'.
+
+**Pattern:** spaces and punctuation marks don't matter here, so `front_plate` is the same as `frontplate`.
+
+- **Solder stencils:** a board whose file name contains `stencil`, or gerbers whose name contains it.
+- **Front panels:** gerbers whose name contains `panel`, `faceplate` or `frontplate`. The words `panelized` and `panelised` don't count, because they mean a sheet with several copies of a board.
+- **What the name of gerbers is:** the name of the archive or the folder that they are directly in. If that is only called `gerber` or `gerbers`, the name of the folder above it. Folders further up don't count, because a folder such as `panel_and_expanders` can also hold real boards. Gerbers are also left out if every single file has the word in its name.
+
+The program never leaves out the board file of a front panel because of its name. Some makers put components on such a board, so its components decide.
+
+**What it gets wrong:**
+
+- A front panel with another name isn't recognised. If the module has no other document that the program can use, its answer is then wrongly `THT`.
+- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter`. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
+
+### Examples: `left_out(document)`
+
+| document | result | Remark |
+|---|---|---|
+| `vca-stencil.kicad_pcb` | yes | |
+| `front-panel.kicad_pcb` | no | its components decide |
+| `gerbers/vca-panel.zip` | yes | |
+| `Panel/gerbers/` | yes | gerbers in a folder |
+| `panel_and_expanders/main/` | no | |
+| `vca_panelized.zip` | no | several copies of a real board |
+| `touch_panel_filter/` | yes | wrong, this is a real board |
+
+## Backups
+
+**Gap:** the program leaves out a maker's backup if the module has the original too. It has to recognise both.
+
+**Pattern:**
+
+- **A backup** has `backup`, `autosave` or `-bak` in its path.
+- **The original** isn't a backup and has the same file name, apart from these words and from version numbers.
+
+**What it gets wrong:**
+
+- When a maker has renamed a board, a backup with the old name counts as a further board.
+- When a module has several backups of a board, but not the original, each of them counts as a board, unless they have version numbers.
+- A new module whose board looks like a backup of a board that we have isn't reported, so nobody notices it.
+
+## Versions
+
+**Gap:** the program uses only the newest version of a document. It has to recognise versions, and which one is the newest.
+
+**Pattern:**
+
+- **What a version number is:** a number directly behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. Only a dot joins two numbers, so `v2_170` is version 2 of something called `170`.
+- **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers and the punctuation marks next to them.
+- **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
+
+**What it gets wrong:**
+
+- Old versions that are marked in another way, for example by a date, count as further boards.
+- Two boards that differ only in the version number can be different circuits. Then one of them is left out.
+- When two folders number the same two boards in opposite order, both boards count as old, and the module has no board.
+- A new module whose board looks like an old version of a board that we have isn't reported, so nobody notices it.
+
+### Examples: `newest(paths)`
+
+| paths | result | Remark |
+|---|---|---|
+| `v1/main, v2/main` | v2/main | |
+| `main, main_v2` | main_v2 | |
+| `main_v1.9, main_v1.10` | main_v1.10 | |
+| `main_rev3a, main_rev3b` | main_rev3b | |
+| `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
+| `mav1, mav2` | mav1, mav2 | no version numbers |

@@ -15,7 +15,7 @@ This page gives an overview of the functions that the project needs, with one li
 
 | Function | What it does | Page |
 |---|---|---|
-| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec.md), [versions](components/phases.md) |
+| **components** | reads documents and extracts component information. From this, it makes the parts table, which lists the components of each module. It also works out the THT/SMD answer, the generated BOMs and the assembly grade of each board | [specification](components/spec.md), [patterns for the alpha](components/crutch.md), [versions](components/phases.md) |
 | **crawler** | makes the list of files of each maker's repo, finds what has changed in these repos, and finds repos that d has newly starred | [first notes](crawler/spec.md) |
 | **download** | gets the files from GitHub after d's yes, and saves them on this computer together with the newer list of files | in the notes on the crawler |
 | **backup** | keeps private copies of files that could disappear | [first notes](backup/spec.md) |
@@ -30,7 +30,7 @@ This page gives an overview of the functions that the project needs, with one li
 A gap is recorded as soon as somebody uncovers it, and it stays recorded until it is resolved (d, 2026-12-24).
 
 - **Gaps between the functions:** on this page, in the sections 'What has no place in this overview yet' and 'Where functions still overlap'.
-- **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'.
+- **Gaps in the component program:** in [phases.md](components/phases.md), under 'Known shortcomings' and 'Not decided yet'. If a pattern fills a gap for now, in [crutch.md](components/crutch.md).
 - **Gaps in another function:** in its notes, under 'What isn't solved' and 'What isn't decided'.
 
 ## What has no place in this overview yet
