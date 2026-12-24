@@ -101,8 +101,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 **Every module has a place in its repo:** a folder, or files when several modules share a folder. The module list (`data/modules.tsv`) names the place.
 
 - **A folder** stands for everything in it, except the places of other modules and the folders in `data/skips.tsv`.
-- **A file can be the place of several modules,** for example when they are built on the same board. Then everything in the file belongs to each of them.
-- **When two modules have the same folder as their place,** nothing shows which file belongs to which module, so their results stay blank.
+- **Several modules can have the same place,** for example three circuits on one board. Nothing shows which component belongs to which module, so step 4 looks at all cases. The parts table and the generated BOMs name the modules that share a file.
 
 **A module is everything that has to be soldered to build it once.** So:
 
@@ -110,7 +109,7 @@ Each component becomes one line in `saved/<owner>_<repo>.tsv`. The line doesn't 
 - **Backups** are only used when the module has no other board or schematic (d, 2026-09-28). A backup has `backup`, `autosave` or `-bak` in its path.
 - **Two files with the same contents** are one document.
 - **Only the newest version is used** (d, 2026-09-26). Two documents are versions when their paths differ only in version numbers, such as `v1/main` and `v2/main`, or `main` and `main v2`. A version number stands after `v` or `rev`. A path without one is the oldest, because makers start to number with the second version.
-- **When two documents of one kind have a component with the same reference and the same value,** it can be one component that is drawn twice, or two components. Nothing shows which, so step 4 looks at both cases. Components without a reference are always different ones.
+- **When two documents of one kind have a component with the same reference and the same value,** it can be one component that is drawn twice, or two components. Nothing shows which, so step 4 looks at both cases. Values are the same when they differ only in spaces and capitals. Components without a reference are always different ones.
 
 # Step 4: Work out
 
@@ -167,6 +166,7 @@ The answer comes from one kind of document. The program tries them in this order
 | a mounting is unknown | SMD or THT. With the letters `U` or `IC` it can be a THT chip |
 | a component is marked `not fitted`, `not in BOM` or `board only` | the builder solders it, or doesn't |
 | two documents of one kind have the same reference with the same value | it is one component, or two |
+| several modules have the same place | a component belongs to this module, or doesn't. At least one part or chip does |
 
 **A file that couldn't be opened isn't forgotten.** When nothing is saved from it earlier, its kind of document settles nothing, and the next kind is tried. Panel hardware alone and gerbers only settle the answer when every board, schematic and BOM of the module could be opened, also the drawings from other programs.
 
@@ -195,7 +195,7 @@ The answer comes from one kind of document. The program tries them in this order
 `data/derived-boms/`, for every module without a BOM that the program can use.
 
 - Each board that step 3 uses gets its own BOM. Without a board, each schematic does.
-- When a board has a reference that its schematic doesn't have, or the other way round, two BOMs are made, one from each. Both carry a warning, in a field of its own, that names these references (d, 2026-09-28).
+- When a board and its schematic differ, two BOMs are made, one from each. They differ when a reference is missing in one of them, or has another value. Both BOMs carry a warning, in a field of its own, that names these references (d, 2026-09-28).
 - A BOM lists everything that has to be bought, also panel hardware and accessories. Components marked `not fitted` stand at the end.
 - Each BOM names the file it was made from, and its link says that we made it.
 
