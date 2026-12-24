@@ -13,6 +13,26 @@ Makers publish boards, schematics, BOMs and other documents for their modules. T
 
 For each local repo, the program first reads all the documents, and then works out the results for each module. A local repo is our copy of the files from one maker's repo.
 
+## Words used on this page
+
+| Word | Meaning |
+|---|---|
+| component program, the program | the program that this page specifies |
+| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. It isn't decided whether a program of its own, [the crawler](../crawler/spec.md), will be written for the downloading |
+| local repo | our copy of the files from one maker's repo |
+| repo index | our saved list of all files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of, and files that don't matter for this program, such as photos |
+| document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
+| module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
+| component | one thing that a document names or draws for a module, such as a resistor or a jack |
+| reference, value | the component's name in the document, such as `R11`, and what it is, such as `470R` |
+| package | the shape of the component itself, such as `0805` or `DIP-8` |
+| footprint | the shape on the board that the component is soldered to. It is usually named after the package |
+| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
+| placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL |
+| paste layer, mask layer | two of the gerbers. They show where solder paste goes, and where the protective lacquer is left open |
+| fingerprint | a short code that is calculated from the contents of one or more files. If the contents change, the fingerprint changes too |
+| word list | a table in `spec/components/lists/` that tells the program what file extensions, headings, names or cells mean |
+
 ## What is made from what
 
 ```
@@ -66,26 +86,6 @@ There are four different reasons why the program can lack information for a resu
 - **For some missing files, nobody knows whether they are documents,** for example a `.csv` or a `.zip` file. The program doesn't wait for them. The result only names them.
 - **Whether a document is incomplete depends on the result.** A BOM without packages is incomplete for the THT/SMD answer, but it can be enough to order the components. So the program never calls a document incomplete in general. It names the result that it couldn't work out and the information that it would need.
 - **'Not available' doesn't mean 'never made'.** It is possible that the maker has a board but hasn't published it, or has published it somewhere else. The program can't tell the difference and doesn't claim to know.
-
-## Words used on this page
-
-| Word | Meaning |
-|---|---|
-| component program, the program | the program that this page specifies |
-| our other scripts | the scripts that we maintain outside of the component program. For example, they download the makers' files and back them up. It isn't decided whether a program of its own, [the crawler](../crawler/spec.md), will be written for the downloading |
-| local repo | our copy of the files from one maker's repo |
-| repo index | our saved list of all files in one maker's repo, with a fingerprint for each. It also names files that we have no copy of, and files that don't matter for this program, such as photos |
-| document | source material from a maker that names components or shows how they are soldered. Usually one file. All sheets of a schematic together are one document, and so are all gerbers in one folder or one `.zip` file. Files that the program makes are never called documents |
-| module | one thing that somebody builds. Its documents are in a folder of a local repo, or are named one by one |
-| component | one thing that a document names or draws for a module, such as a resistor or a jack |
-| reference, value | the component's name in the document, such as `R11`, and what it is, such as `470R` |
-| package | the shape of the component itself, such as `0805` or `DIP-8` |
-| footprint | the shape on the board that the component is soldered to. It is usually named after the package |
-| flat pad, drilled pad | the metal spot where a component is soldered: on the surface of the board, or around a hole |
-| placement file | a document that says where each component sits on the board, for a machine that places them. Also called CPL |
-| paste layer, mask layer | two of the gerbers. They show where solder paste goes, and where the protective lacquer is left open |
-| fingerprint | a short code that is calculated from the contents of one or more files. If the contents change, the fingerprint changes too |
-| word list | a table in `spec/components/lists/` that tells the program what file extensions, headings, names or cells mean |
 
 # Step 1: Find the documents
 
