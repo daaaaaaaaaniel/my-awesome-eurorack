@@ -137,4 +137,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - How THT/SMD answers given by hand pass over to the rules. The beta needs this.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
+- How we recognise whether the alpha has worked. It is finished when it runs and shows which rules are wrong, but it isn't decided who looks at which results to find that out.
 - Whether logos should be counted.
