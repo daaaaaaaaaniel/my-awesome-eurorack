@@ -177,8 +177,8 @@ pcb outline	not a component
 kibuzzard	not a component	
 array	other	
 network	other	
-smd	other	SMD
-smt	other	SMD
+smd		SMD
+smt		SMD
 0201	other	SMD
 0402	other	SMD
 0603	other	SMD
@@ -207,7 +207,7 @@ lqfp	chip	SMD
 tqfp	chip	SMD
 plcc	chip	SMD
 bga	chip	SMD
-sot	transistor	SMD
+sot		SMD
 sod	other	SMD
 sma	other	SMD
 smb	other	SMD
@@ -219,8 +219,8 @@ d 2 pak	transistor	SMD
 to 252	transistor	SMD
 to 263	transistor	SMD
 smdip	chip	SMD
-sc 70	transistor	SMD
-sc 88	transistor	SMD
+sc 70		SMD
+sc 88		SMD
 do 214	other	SMD
 sip 3	transistor	THT
 dip	chip	THT

@@ -180,7 +180,7 @@ For each file, `files.tsv` has the path, the fingerprint, which kind of document
 
 ## What kind of thing is a component?
 
-The program looks up the component's words in `lists/component-words.tsv`, first in the footprint's name (without its library, which stands before the colon), then in the value. When neither has a known word, the letters of the reference decide, with `lists/reference-letters.tsv`. When several words fit, the one that stands higher in the word list decides. When nothing fits, the component is unknown.
+The program looks up the component's words in `lists/component-words.tsv`, first in the footprint's name (without its library, which stands before the colon), then in the value. When neither has a word that names a kind, the letters of the reference decide, with `lists/reference-letters.tsv`. When several words fit, the one that stands higher in the word list decides. A word for a package that is used for several kinds, such as `SOT-23`, only says SMD or THT, and the search for the kind goes on. When nothing names a kind, the component is unknown.
 
 Only whole words fit. A name is cut into words at every sign and between letters and digits: `R0805` holds the word `0805`, and `C120641` doesn't hold `1206`. A word of three digits only counts in a footprint: there, `805` is the package `0805`, because spreadsheets drop zeros at the beginning. In a value, it is a number.
 
@@ -214,6 +214,7 @@ Only whole words fit. A name is cut into words at every sign and between letters
 | | LED 3mm red | D1 | | | panel hardware |
 | `parts:SOIC-8` | TL072 | U3 | 8 | 0 | chip SMD |
 | `parts:SOT-23` | BC847 | Q2 | 3 | 0 | transistor SMD |
+| `parts:SOT-23` | LMV321 | U6 | 5 | 0 | chip SMD |
 | `parts:Converter_5V` | | U4 | 0 | 3 | other THT |
 | | TL072 | U5 | | | chip |
 
@@ -250,7 +251,7 @@ A board and an iBOM come first because they show how each component is soldered.
 
 | What the documents leave open | The cases |
 |---|---|
-| a component is unknown | it is `other`, SMD or THT, or nothing that counts. Its pads, when they are known, rule some of these out |
+| a component is unknown | it is `other`, SMD or THT, or nothing that counts. What is known about its pads or its package rules some of these out |
 | it is unknown whether a component is SMD or THT | it is SMD or THT. When it is THT, a chip or a transistor counts as `other`, but with the letters `U` or `IC` it can also be a THT `chip` |
 | a component is marked `not fitted`, `not in BOM` or `board only` | the builder solders it, or doesn't |
 | two documents of one kind have the same reference with the same value | it is one component that is drawn twice, or two. Spaces and capitals don't make values different |

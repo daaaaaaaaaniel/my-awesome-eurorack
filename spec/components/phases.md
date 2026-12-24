@@ -22,7 +22,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - A size guide printed on a board, with one footprint of each size, counts as parts.
-- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no known word.
+- A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
+- An SMD LED whose footprint only names a size, such as `0805`, is called `other`. The THT/SMD answer stays the same.
 - One module (p1155) gets too many THT parts. The cause is only partly known.
 
 *Which documents count*
