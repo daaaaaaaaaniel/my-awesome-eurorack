@@ -81,13 +81,13 @@ Capitals never matter in these patterns.
 **Pattern:**
 
 - **Headings:** a heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. Only `#` counts as the word 'number', so `Mfr. #` is the same as `mfr number`.
-- **Cells that say that a component isn't fitted, or that count as empty:** they have to be the whole cell.
+- **Cells that say that a component isn't fitted, or that count as empty:** they have to be the whole cell. Only in the value, a word that means `not fitted` can also stand beside something else, as in `10k DNP`. Points and brackets don't matter, so `D.N.P.` is the same as `DNP`.
 
 **What it gets wrong:**
 
 - A heading with an addition, such as 'Value (metric)', isn't known.
 - A heading such as 'Notes' or 'Specs' isn't in the word lists, because the cells below it contain all sorts of things. If one of them is the only place that says what a component is, the program doesn't know it.
-- A component with `10k DNP` in one cell counts as fitted.
+- A value such as `10k [optional]` or `470nF or omit` counts as fitted.
 - If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
 
 ## Forms of the cells in a column
@@ -102,6 +102,7 @@ Capitals never matter in these patterns.
 | value | a number with a prefix, or with a unit of resistance, capacitance, inductance or frequency, such as `10k`, `4k7`, `470R` or `100nF`. Spaces don't matter, so `100 nf` has this form too |
 | footprint | one word that contains a known package, such as `0805`, `SOT-23` or `DIP-8`. The word list `component-words.tsv` marks the known packages |
 | quantity | a whole number that matches the number of references in the same row, or one that is written as a multiple, such as `2x`. Only rows with references count for the match |
+| mounting | one of the words that [say SMD or THT outright](#words-in-names) and nothing else, except an addition in brackets, such as `SMT`, `Thru-hole` or `SMD (1608)`. It counts for its own row, whatever the other cells contain |
 | tolerance, voltage, power | a percentage, or a number with a unit of voltage or power, such as `1%`, `50V` or `1/4W` |
 
 - **Prefixes:** p, n, u, µ, m, k, M and G.
@@ -543,11 +544,12 @@ The column `component` contains what the names and pads say. All of these have a
 
 - **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
 - **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
-- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. These are `smd`, `smt`, `surface mount`, `tht`, `th`, `pth` and `through hole`. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
+- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. These are `smd`, `smt`, `surface mount`, `tht`, `th`, `pth` and `through hole`. In the word list, `metal film` and `1/4 W` stand for THT too, because nearly all makers write this only about resistors with wires. They are at the end, so any package counts more. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
 - **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. But if the number belongs to an entry with several words, such as `do 201`, it stays as it is. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
 **What it gets wrong:**
 
+- An SMD resistor that is only described as '1/4 W' or 'metal film' is taken for THT.
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
 - A part whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a pin header.
 
@@ -614,23 +616,28 @@ The column `component` contains what the names and pads say. All of these have a
 
 **Gap:** [two kinds of footprints](spec-beta.md#is-it-smd-or-tht) have flat pads, although the builder can solder a THT part there. The files don't say so directly.
 
-**Pattern:** the name of the footprint shows it:
+**Pattern:**
 
 - **Ordinary jacks and pots on flat pads:** if it is panel hardware and the name contains `no hole`, `no holes` or `pad mount`, it is THT.
+- **Pots and encoders with drilled legs:** if the name contains `pot`, `potentiometer` or `encoder`, and at least three pads are drilled, it is THT. The flat pads then only hold the case (seen in p1086).
+- **Panel hardware that is described as THT:** if its description says `through hole`, and neither its name nor its description says SMD outright, it is THT. For example, some makers put an ordinary pin header on flat pads (seen in p1128).
 - **Footprints for both types:** if the name contains a word that says SMD outright and another one that says THT outright, it is `SMD or THT`. [These are the words](#words-in-names) that count. This doesn't hold for panel hardware, because makers call a pin header `PTH-2X5-SMD` even if it only has flat pads.
 
 **What it gets wrong:**
 
-- If the name says nothing of the kind, the component is taken for SMD.
+- If neither the name nor the description says anything of the kind, the component is taken for SMD.
 
-### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+### Examples: `kind_by_pads(footprint, value, reference, flat_pads, drilled_pads, description)`
 
-| footprint | value | reference | flat_pads | drilled_pads | result |
-|---|---|---|---|---|---|
-| `3.5MM-JACK-SWITCH-13MM-NOHOLES` | JACK | J1 | 8 | 0 | panel hardware THT |
-| `potentiometer_2hp_back_pad_mount` | POT | RV1 | 1 | 3 | panel hardware THT |
-| `R (hybrid SMD-THT)` | 100k | R36 | 2 | 0 | other SMD or THT |
-| `PTH-0.05-2X5-SHROUDED-SMD` | | J2 | 10 | 0 | panel hardware SMD |
+| footprint | value | reference | flat_pads | drilled_pads | description | result |
+|---|---|---|---|---|---|---|
+| `3.5MM-JACK-SWITCH-13MM-NOHOLES` | JACK | J1 | 8 | 0 | | panel hardware THT |
+| `potentiometer_2hp_back_pad_mount` | POT | RV1 | 1 | 3 | | panel hardware THT |
+| `R (hybrid SMD-THT)` | 100k | R36 | 2 | 0 | | other SMD or THT |
+| `PTH-0.05-2X5-SHROUDED-SMD` | | J2 | 10 | 0 | | panel hardware SMD |
+| `ALPS_POT_SQUAREHOLES` | 10k | POT1 | 4 | 3 | | panel hardware THT |
+| `USB_Micro-B` | | J3 | 5 | 2 | | panel hardware SMD |
+| `PinHeader_1x10_P2.54mm` | | J4 | 10 | 0 | Through hole angled pin header | panel hardware THT |
 
 ## Files and folders whose name says THT
 
@@ -642,22 +649,46 @@ The column `component` contains what the names and pads say. All of these have a
 
 - If such a file also names a few SMD components without saying so, the program takes them for THT.
 
+## BOMs that only name THT parts
+
+**Gap:** the components that a BOM leaves open [count as THT if its maker builds with THT parts](spec-beta.md#which-documents-does-the-program-use-for-the-answer). The BOM doesn't say this itself.
+
+**Pattern:** the program first lets the documents complete each other. Then the BOM names at least ten THT components of the kind `other`, and no component that is SMD or `SMD or THT`, whatever its kind. THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
+
+**What it gets wrong:**
+
+- If a BOM contains SMD components, but doesn't say so for any of them, they count as THT.
+
+### Examples: `rest_is_tht(components)`
+
+| components | result | Remark |
+|---|---|---|
+| `53 other THT, 7 other, 1 chip` | yes | |
+| `9 other THT, 3 other` | | too few to be sure |
+| `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD parts |
+| `4 chip THT, 20 other` | | the resistors can be SMD |
+
 ## Words in descriptions
 
 **Gap:** the program may use [the description](spec-beta.md#what-kind-of-component-is-it) if the footprint and the value say nothing about the kind. But it only compares words, and many words in descriptions mean something else. For example, KiCad describes SMD capacitors with the words 'square end terminal', and Eagle describes a resistor as 'Resistor, US symbol'.
 
-**Pattern:** the program only takes one thing from a description, that something is panel hardware. All of these have to be true:
+**Pattern:** the program only uses a description if the document doesn't show the pads of the component.
 
-- The document doesn't show the pads of the component.
-- Neither the footprint nor the value contains a word from `component-words.tsv`.
-- The letters of the reference don't stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch.
-- Of all words in the description that name a kind, the one nearest to the top of the word list names panel hardware.
+**The kind:** the program only looks for it if neither the footprint nor the value contains a word from `component-words.tsv`. Of all words in the description that name a kind, the one nearest to the top of the word list counts. What follows from it depends on the kind:
 
-**Whether it is SMD or THT:** a word in the description that [says it outright](#words-in-names) decides, such as `SMT` or `through hole`. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
+- **`panel hardware` and `accessory`** count, unless the letters of the reference stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch. Only accessories and words with `header` count there too, because no chip is described like this.
+- **`other`** only counts if the letters of the reference say nothing about the kind.
+- **All other kinds** don't count.
+
+**Whether it is SMD or THT:** the program only looks for it if neither the footprint nor the value shows it.
+
+- **For panel hardware,** a word that [says it outright](#words-in-names) decides, such as `SMT` or `through hole`. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT.
+- **For everything else,** all words in the description that say SMD or THT have to say the same. Packages count too, such as `SOD-123`. 'DIP-14/SOIC-14' says nothing, because it names both.
 
 **What it gets wrong:**
 
-- If only the description says that something is a chip or a resistor, or in which package it is, the program doesn't use that.
+- If only the description says that something is a chip, for example 'Op Amp', the program doesn't know the kind.
+- If a description only names one of several packages in which a chip is sold, and the maker uses another one, the program takes the wrong one.
 
 ### Examples: `kind_from_description(description, footprint, value, reference)`
 
@@ -666,10 +697,16 @@ The column `component` contains what the names and pads say. All of these have a
 | `10k linear pot, 15mm shaft` | | | R1 | panel hardware THT |
 | `Vertical jack connector` | | | J1 | panel hardware THT |
 | `Switch, 6mm, SMT` | | | SW1 | panel hardware SMD |
+| `2x4 2.54mm male pinheader` | | | U3 | panel hardware THT |
+| `Quad analog switch, DIP-14/SOIC-14` | | CD4066 | U1 | chip |
+| `Aluminium Knobs` | | | | accessory |
+| `Capacitor Ceramic` | | 100n | | other |
+| `Resistor 1/4W` | | 10k | | other THT |
+| `Fast switching diode, SOD-323` | | 1N4148WS | D1 | other SMD |
 | `Resistor, US symbol` | | 10k | R2 | other |
 | `LED current limiting resistor` | | 1k | R3 | other |
+| `Trimm resistor` | | 10k | R4 | panel hardware |
 | `Capacitor SMD 0805, square end terminal` | `C_0805` | 100n | C1 | other SMD |
-| `Quad analog switch, DIP-14/SOIC-14` | | CD4066 | U1 | chip |
 
 ## Names of libraries in footprints
 

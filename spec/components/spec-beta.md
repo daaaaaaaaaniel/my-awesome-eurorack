@@ -254,6 +254,8 @@ The program then has to find out what each column contains:
 2. **If the heading isn't known, or if there is none,** the program looks at the cells. References, values, footprints, quantities, tolerances, voltages and powers have a typical form, such as `R1`, `10k` or `0805`. [crutch-beta.md](crutch-beta.md#forms-of-the-cells-in-a-column) describes these forms. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
 3. **If the heading is unclear,** the cells count first, and then what the heading usually means. For example, some makers write 'Part' above the references, and others above a description such as 'pin header'. The word list `unclear-field-names.tsv` says which headings are unclear, and what they usually mean. First, the program treats such a heading as if it weren't known. If the cells don't show what the column contains, the usual meaning counts, but only if no other column already contains this information. If two unclear headings mean the same, the left one counts.
 
+Some makers write `SMD` beside single components, in a column without a heading (seen in p209). A cell that only says `SMD` or `THT` can't mean anything else. So the program uses it for its row, whatever the rest of the column contains, unless a known heading says that the column contains something else. [crutch-beta.md](crutch-beta.md#forms-of-the-cells-in-a-column) says which spellings count.
+
 There are three exceptions. Everything is counted with references and quantities, so for these two, a heading alone isn't enough. And the form of a value is so clear that it counts more than a heading:
 
 - **References:** the cells also have to contain references. Some makers write 'References' above a column with part numbers.
@@ -299,11 +301,11 @@ If a row names the shop in a column such as 'Supplier', its general order number
 Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
 
 - **In a column such as 'DNP' or 'Populate',** a cell can say yes or no. A yes under 'DNP' and a no under 'Populate' both mean `not fitted`.
-- **Words such as `DNP` or `do not fit`** mean `not fitted` in every column, also as the value of a component.
+- **Words such as `DNP` or `do not fit`** mean `not fitted` in every column. This also holds if such a word is the value of a component or stands beside it, as in `2u2 [DNP]`.
 - **Words and marks such as `?`, `-` or `n/a`** count as an empty cell in every column.
 - **An empty cell** says nothing, so the component counts as fitted. The same holds for a cell in one of these columns that isn't in the word list, but the program names it in the extraction report.
 
-The same words count in fields that a maker has added to the components in a board or a schematic, such as a field called 'DNP'.
+The same words count in boards, schematics and iBOMs: in the value, and in fields that a maker has added to the components, such as a field called 'DNP'.
 
 ## What does the program read from gerbers?
 
@@ -425,11 +427,11 @@ Three rules prevent wrong conclusions:
 The program uses the first of these that is available:
 
 1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT. There are two exceptions, and [this pattern](crutch-beta.md#flat-pads-that-dont-mean-smd) says how the program recognises them:
-   - **Ordinary jacks and pots on flat pads.** Some makers draw flat pads for panel hardware that is made for holes. It stays THT, because the builder needs no tools for SMD soldering (d, 2026-12-19).
+   - **Ordinary jacks and pots on flat pads.** Some makers draw flat pads for panel hardware that is made for holes. Others add flat pads that only hold the case, beside the drilled ones for the legs. It stays THT, because the builder needs no tools for SMD soldering (d, 2026-12-19).
    - **Footprints for both types.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. The program then records `SMD or THT`.
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
-4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
+4. **The description.** The program has to be as careful here as with the kind, and [the same pattern](crutch-beta.md#words-in-descriptions) says how.
 5. **The title above the component,** such as 'SMT parts' or 'Resistors 0603'. [This pattern](crutch-beta.md#titles-in-a-bom) says what counts.
 6. **The name of the file or of its folders,** such as `BOM_THT.xlsx`. It comes last, because it was written for the whole module. [This pattern](crutch-beta.md#files-and-folders-whose-name-says-tht) says what counts.
 
@@ -506,6 +508,8 @@ The documents of a module can disagree. For example, a BOM can be older than the
 **The documents of a module complete each other** (d, 2026-12-24). If one document leaves something open, another one can settle it, but it never overrules what the first one says:
 
 - **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes over what is missing. If they contradict each other, it stays open. For example, if a BOM only says that `U1` is a chip, and the schematic shows it in the package `DIP-8`, it counts as a THT `chip`.
+- **Kinds that only the letters of a reference show:** these letters are a habit and not a statement. For example, `R5` can be a resistor or a pot. So if other documents name the kind of the same component and agree, that counts more than the letters.
+- **The rest of a BOM:** if a BOM names many THT components and not a single SMD one, its maker builds with THT parts, even if some rows don't say so. If components of this BOM are still open after that, they count as THT too. [This pattern](crutch-beta.md#boms-that-only-name-tht-parts) says when this holds.
 - **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
 
 The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
@@ -525,6 +529,7 @@ The program ignores everything of the kinds `accessory` and `not a component`. T
 | `R1 10k: other` | `R1: other SMD` | other SMD | this document names no value |
 | `X1: unknown` | `X1: panel hardware / X1: panel hardware THT` | panel hardware THT | one of them only says the kind |
 | `U1 TL072: chip` | `U1 TL072: chip THT` | chip THT | the other document names a package such as `DIP-8` |
+| `R5 100k: other` | `R5 100k: panel hardware THT` | panel hardware THT | only the letter `R` says that it is a resistor |
 | `U1 TL072: chip` | `U1 TL072: other THT` | other THT | nothing names a typical THT package for a chip (see step 3) |
 
 Each entry contains the reference, the value if there is one, and what the document says about the component. ` / ` separates two documents.
@@ -571,7 +576,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable. For gerbers, this also holds if they settle something that another document leaves open, because the missing document could show a further board.
 
-`answers.tsv` contains the answer for each module, the documents that it comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
+`answers.tsv` contains the answer for each module, the documents that it comes from, also those that only filled a gap, the BOMs whose open components counted as THT because of the rest, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
 
 ### Examples: `answer(components)`
 
@@ -583,8 +588,8 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 | `42 other SMD, 1 chip THT` | both | |
 | `42 other SMD, 12 transistor THT` | SMD | |
 | `3 other THT, 2 panel hardware SMD` | SMD | two tiny LEDs |
-| `10 other THT, 3 other` | | the three could be SMD |
-| `10 other THT, 2 panel hardware` | | the two could be SMD LEDs |
+| `9 other THT, 3 other` | | the three could be SMD |
+| `9 other THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 other SMD, 2 other THT, 3 other` | SMD | even if the three are THT, there are only five |
 | `42 other SMD, 1 chip` | | the chip is called `U1`, so it could be a THT chip |
 | `10 other THT, 53 other SMD or THT` | THT | the builder can choose THT parts |
@@ -596,10 +601,10 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 
 | components | gerbers | result | Remark |
 |---|---|---|---|
-| `10 other THT, 3 other` | `everything is THT` | THT | the gerbers settle what the BOM leaves open |
+| `9 other THT, 3 other` | `everything is THT` | THT | the gerbers settle what the BOM leaves open |
 | `42 other SMD, 6 other THT` | `everything is THT` | both | the document already leads to an answer, so the gerbers don't matter |
 | `42 other SMD, 1 chip` | `everything is THT` | | the document names SMD components, so `THT` isn't possible |
-| `10 other THT, 3 other` | `flat pad` | | the flat pad could be a test point |
+| `9 other THT, 3 other` | `flat pad` | | the flat pad could be a test point |
 
 ## Generated BOM
 
