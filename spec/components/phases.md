@@ -30,9 +30,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *What a component is*
 
-- Displays and test sockets in the shape of a DIP chip are taken for chips.
-- Footprints that take an SMD or a THT part are taken for SMD.
-- Ordinary jacks drawn on flat pads are taken for SMD.
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
 - Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. The answer then becomes `both` instead of `THT` (seen in p884).
@@ -40,10 +37,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *Which documents count*
 
 - Boards of other designs in a module's folder count for the module until somebody has decided where they belong. So the results of the module can be wrong. They name such a board as new.
-- Assembly templates count as boards.
+- Assembly templates and boards that are only an empty template count as boards, until somebody names them in `data/components-skips.tsv`.
 - When a maker's board is empty, but there is a backup of it, the backup counts as a board of its own, because the program leaves out empty boards before it looks for backups. If we have no copy of the backup, the answer is blank. This happens in 11 modules, for example p70, p212 and p266.
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
-- When a BOM doesn't name the packages, the answer is blank, even if the schematic would show them. When modules share a board, the answer is often blank, even if each module has a BOM of its own.
+- When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
@@ -110,10 +107,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **How we work on it:** as described in [From alpha to beta](../from-alpha-to-beta.md), which holds for all programs. When a test needs a sample of modules, `data/test-rows.tsv` has 100 modules with files of every kind. A change in the word lists can be tested without the main table: boards show by their pads whether a component is SMD or THT, so we can compare that with what its name says.
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
-    - **First, the gerbers:** if another document leaves the answer open, they can settle it. The rule is in [spec-beta.md](spec-beta.md#when-do-gerbers-show-that-everything-is-tht).
-    - **Later, the single holes:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks up the same component in the module's other documents. The rule for [when two documents name the same component](spec-beta.md#when-do-two-documents-name-the-same-component) exists already.
-    - **What has to be settled for the single holes:** how the program recognises that both documents belong to the same version of the board, and what holds if two documents contradict each other. Until then, the order of the documents decides, so a board counts more than a BOM.
-    - **What has already been tried** for this answer, and what didn't work, is in [trials.md](trials.md).
+    - **How they do this** is in [spec-beta.md](spec-beta.md#which-documents-does-the-program-use-for-the-answer). What has already been tried, and what didn't work, is in [trials.md](trials.md).
+    - **Not solved:** how the program recognises that two documents belong to different versions of a board. Until then, the same reference and value have to be enough.
   - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
     - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
     - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
@@ -175,8 +170,8 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
-- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. The notes in `data/modules.tsv` say this about 12 modules in four groups, for example p904 to p909.
-- **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.
+- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. In our repo, `data/same-hardware.tsv` says which modules these are. At the moment, there are 12 in four groups, for example p904 to p909.
+- **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo. It is filled from two tables in our repo: `data/skips.tsv`, and `data/components-skips.tsv` for files that only the component program should leave out.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
 
@@ -194,7 +189,7 @@ The program only reads the input folder, and writes only into the output folder.
 
 The input folder never goes to GitHub, because the full paths show where our copies are, also those in the private backup.
 
-**Where the alpha gets the input from:** everything except `places.tsv` exists today, in or through `data/repofile.py` and in `data/skips.tsv`. The script that fills the input folder must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
+**Where the alpha gets the input from:** everything except `places.tsv` existed already, in or through `data/repofile.py` and in `data/skips.tsv`. The script that fills the input folder must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
 
 Nothing looks for changes in the repos of our modules yet. Until something does, the report on undecided boards and schematics only shows those that are on today's lists, not what makers add later. The notes on the crawler also say [what has to happen](../crawler/spec.md#what-has-to-happen-when-a-maker-changes-something) before the component program can see a new file.
 

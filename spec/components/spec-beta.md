@@ -129,7 +129,7 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 | any other table with a column of references, or any other table in a file whose name says that it is a BOM | a BOM |
 | none of these | not a document. The program notes this in the document list, so that it doesn't look into the same file again |
 
-[crutch-beta.md](crutch-beta.md#file-names-that-say-bom) says when the name of a file says that it is a BOM.
+[crutch-beta.md](crutch-beta.md#file-names-that-say-what-a-file-is) says when the name of a file shows that it is a BOM, or that it isn't one.
 
 ## Which module does a document belong to?
 
@@ -289,6 +289,8 @@ If a row has neither a reference nor a quantity, the program skips it. Such a ro
 
 A long list of references can go over several rows, most often in a PDF. The program puts these rows together again, because they are one row of the BOM. [crutch-beta.md](crutch-beta.md#lists-of-references-over-several-rows) says how it notices this.
 
+In some PDFs, the quantity and the value stand so close together that they look like one cell, such as `5 100nF`. The program separates them, because otherwise it would save a wrong value. [crutch-beta.md](crutch-beta.md#quantities-in-the-column-with-the-values) says how it recognises such cells.
+
 If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. But not every table adds something. Some are shopping lists, which name the same components again. Some programs write all components into a file twice, once one by one and once in groups. And some tables have nothing to do with components. The program leaves out all of these. Otherwise, components would count twice, or things would count that aren't components. [crutch-beta.md](crutch-beta.md#tables-that-add-nothing) says how it recognises them.
 
 If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
@@ -369,9 +371,9 @@ The letter behind each path stands for the contents. Two documents with the same
 
 ## When do two documents name the same component?
 
-Step 4 often has to know whether two documents of different kinds, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `10k` and `10 K`. [crutch-beta.md](crutch-beta.md#spelling-of-values-and-references) says which spellings count as the same.
+The program often has to know whether two documents, such as a board and a BOM, mean the same component. They do if the reference and the value are the same. The reference alone isn't enough, because two boards of a module can both have an `R1`. Only if one of the documents names no value, the reference has to be enough. Makers can spell the same value or reference in different ways, such as `100n` and `0.1uF`. [crutch-beta.md](crutch-beta.md#spelling-of-values-and-references) says which spellings count as the same.
 
-This doesn't hold for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
+When the program counts components, this isn't enough for two documents of the same kind. If two boards both name `R1` with `10k`, it can be the same resistor, drawn twice, or two of them. Step 4 takes this uncertainty into account.
 
 ## Which board does a placement file belong to?
 
@@ -497,11 +499,14 @@ This answer tells a builder which soldering to expect. `THT` means that no SMD s
 
 The documents of a module can disagree. For example, a BOM can be older than the board. The program doesn't correct either of them, and the parts table shows what each one says.
 
-**The documents of a module complete each other** (d, 2026-12-24). If one document leaves something open, another one can settle it. But it never overrules what the first one says. So far, only gerbers settle something that another document leaves open. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what comes next.
+**The documents of a module complete each other** (d, 2026-12-24). If one document leaves something open, another one can settle it, but it never overrules what the first one says:
+
+- **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes it over. If they contradict each other, it stays open.
+- **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
 
 The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
 
-1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the kind at which it stops leaves the answer open, the program [also looks at the gerbers](#what-if-the-documents-are-incomplete). If they don't settle it either, the answer stays blank.
+1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the other documents and the gerbers can't settle what this kind leaves open, the answer stays blank.
 2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
 3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
 

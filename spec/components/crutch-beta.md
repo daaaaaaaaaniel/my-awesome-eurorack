@@ -20,13 +20,16 @@ Capitals never matter in these patterns.
 
 **What it gets wrong:** the leftovers of other programs count as documents. If the program can't open one of them, it looks like an unreadable document.
 
-## File names that say BOM
+## File names that say what a file is
 
-**Gap:** a table without references only counts as a BOM if [the name of the file says so](spec-beta.md#how-does-the-program-recognise-a-document).
+**Gap:** a table without references only counts as a BOM if [the name of the file says so](spec-beta.md#how-does-the-program-recognise-a-document). And the text of a schematic in a PDF can look like a table with references, although it isn't a BOM.
 
-**Pattern:** the file name contains the letters `BOM`.
+**Pattern:** the file is a BOM if its name contains the letters `BOM`. A PDF isn't a BOM if its name contains `schem`, but not `BOM`. Capitals don't matter.
 
-**What it gets wrong:** a BOM without references isn't recognised if its file has another name, such as `parts.csv`.
+**What it gets wrong:**
+
+- A BOM without references isn't recognised if its file has another name, such as `parts.csv`.
+- If a PDF contains a schematic and a BOM, but its name only says `schematic`, the program doesn't read the BOM.
 
 # Step 2: Extract the components
 
@@ -156,6 +159,28 @@ The program does this before it works out what each column contains.
 
 A semicolon separates two columns, and ` / ` separates two rows.
 
+## Quantities in the column with the values
+
+**Gap:** [the quantity and the value can stand in one cell](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but a value can also begin with a number and a space, such as `1 uF`.
+
+**Pattern:** a number at the beginning of the cell, as in `5 100nF`, or with an `x` at its end, as in `100nF x5`, is a quantity if both of these are true:
+
+- In at least four of five cells of the column that have such a number, it is equal to the number of references in the same row.
+- At least one of these rows has two or more references. Otherwise, the column could simply contain values such as `1 uF`.
+
+Then all numbers in this place are quantities, also those that don't match. They count as the quantity of the row, unless the table has a column for it.
+
+**What it gets wrong:** if every row has only one reference, the number stays in the value.
+
+### Examples: `values(references, cells)`
+
+| references | cells | result | Remark |
+|---|---|---|---|
+| `C1, C5, C7 / R1, R2 / U1` | `3 100nf / 2 10k / 1 TL072` | 100nf; 10k; TL072 | |
+| `C1, C2 / D1, D2, D3` | `100nF x2 / 1N4148 x3` | 100nF; 1N4148 | |
+| `C1 / C2 / R1` | `1 uF / 1 nF / 10k` | 1 uF; 1 nF; 10k | no row has two references |
+| `C1, C2 / C3` | `10 uF / 47 uF` | 10 uF; 47 uF | the numbers don't match |
+
 ## Limits for the columns of a table
 
 **Gap:** the program recognises a column [by the form of its cells](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
@@ -199,7 +224,7 @@ They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows
 **Pattern:**
 
 - **Tables without references:** if any of the tables in a file have a column of references, the program uses only those.
-- **Tables that only name references:** if more than half of the references in a table stand in rows that say nothing else about their components, the program leaves the table out. In most cases, it is the text of a schematic, or a list of the pins of a chip. Titles don't count, but a quantity does. If the name of the file [says that it is a BOM](#file-names-that-say-bom), the table stays, because then the program has probably lost the other columns of a real BOM.
+- **Tables that only name references:** if more than half of the references in a table stand in rows that say nothing else about their components, the program leaves the table out. In most cases, it is the text of a schematic, or a list of the pins of a chip. Titles don't count, but a quantity does. If the name of the file [says that it is a BOM](#file-names-that-say-what-a-file-is), the table stays, because then the program has probably lost the other columns of a real BOM.
 - **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one. Only tables of the same kind can replace each other, so a placement file never replaces a BOM.
 
 The extraction report names every table that was left out. If no table of a file is left, the file isn't a BOM, and the document list gives this reason.
@@ -381,9 +406,33 @@ A reference that is on two of the boards has the same footprint and the same val
 
 **Gap:** the program has to know [when two documents name the same component](spec-beta.md#when-do-two-documents-name-the-same-component), but makers can spell the same value or reference in different ways.
 
-**Pattern:** when the program compares values, it ignores spaces and capitals: `10k` and `10 K` are the same value. In references, it ignores capitals too, but `R1` and `R01` are different.
+**Pattern:**
 
-**What it gets wrong:** the same value written in two ways, such as `100n` and `0.1uF`, counts as two values. `1M` and `1m` count as the same value, because capitals don't matter.
+- **Values:** the program ignores spaces, capitals, stars and everything in brackets. So `100k`, `100 K`, `100k *` and `100k (Linear)` are the same.
+- **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
+- **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
+- **References:** only capitals don't matter. `R1` and `R01` are different.
+
+**What it gets wrong:**
+
+- `10k lin` and `10k` count as two values, even if both mean the same pot.
+- `1M` and `1m` count as the same value, because capitals don't matter.
+
+### Examples: `same_value(first, second)`
+
+| first | second | result |
+|---|---|---|
+| 100n | 0.1uF | yes |
+| 4k7 | 4.7K | yes |
+| 470 | 470R | yes |
+| 2,2µF | 2.2uF | yes |
+| `10k *` | 10k | yes |
+| `100k (Linear)` | 100k | yes |
+| `100k 0.1%` | 100k | yes |
+| `10u/25V` | 10uF | yes |
+| `10u bipolar` | 10u | |
+| 1N4001 | 1N4004 | |
+| 100n | 100p | |
 
 ## Things that aren't components
 
@@ -486,7 +535,8 @@ The column `component` contains what the names and pads say. All of these have a
 
 **Pattern:** something is panel hardware if one of these is true, whatever the word list says about its names:
 
-- **Pots and trimmers:** its value is a resistance, such as `10k` or `B100K`, and it has three to five drilled pads and no flat ones. A resistor only has two. If the name of the footprint contains `array` or `network`, or if the letters of the reference are `RN`, it is a group of resistors instead.
+- **Pots and trimmers with a letter in their value:** its value is a resistance with the letter A, B or C before or after it, such as `B100K` or `10kA`. The letter says how the resistance changes when somebody turns the pot. `100mA` doesn't count, because it is a current.
+- **Pots and trimmers with their pads:** its value is a resistance, such as `10k`, and it has three to five drilled pads and no flat ones. A resistor only has two. If the name of the footprint contains `array` or `network`, or if the letters of the reference are `RN`, it is a group of resistors instead.
 - **Displays and test sockets:** the footprint names the package of a THT chip, but the letters of the reference stand for panel hardware, such as `DISP` or `J`.
 
 **What it gets wrong:**
@@ -503,6 +553,8 @@ The column `component` contains what the names and pads say. All of these have a
 | `SIP-3` | 20k | RV1 | 0 | 3 | panel hardware THT |
 | `R_Array_SIP5` | 100k | R4 | 0 | 5 | other THT |
 | `R_Axial_P7.62mm` | 100k | R5 | 0 | 2 | other THT |
+| | B100K | R7 | | | panel hardware |
+| `Fuse_1206` | 100mA | F1 | | | other SMD |
 | `DIL12` | QDSP6064 | DISP1 | 0 | 12 | panel hardware THT |
 | `DIP-20_Socket` | | J3 | 0 | 20 | panel hardware THT |
 | `DIP-20_Socket` | | U3 | 0 | 20 | chip THT |
