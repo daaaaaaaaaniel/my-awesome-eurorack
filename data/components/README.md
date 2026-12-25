@@ -64,15 +64,16 @@ Run it after `update.py`, in the same container. It takes about four minutes.
 python3 data/components/diagnose.py
 ```
 
-It writes five files into `data/components/current/diagnosis/`:
+It writes six files into `data/components/current/diagnosis/`:
 
 - `bom-headings.tsv`: every different heading in the BOMs, what the program takes it for, and samples of the cells below it
 - `bom-columns.tsv`: every column of every BOM, with three of its cells
 - `boms-not-read.tsv`: files that are called a BOM, but in which the program found no table
 - `unknown-words.tsv`: words that the word list doesn't contain, only from components whose kind or soldering is open
 - `open-components.tsv`: these components themselves, only from modules without an answer
+- `boards-disagree.tsv`: components in BOMs and schematics where the program says SMD or THT, but the boards of at least two other makers show the opposite for the same footprint name. Either the maker or the program is wrong there. Names without a digit don't count
 
-A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In the last two files, these modules come first.
+A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In `unknown-words.tsv` and `open-components.tsv`, these modules come first.
 
 ## Run the program
 

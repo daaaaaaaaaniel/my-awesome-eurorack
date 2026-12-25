@@ -10,9 +10,11 @@ Run it after update.py. It uses the results in data/components/current, or --inp
 - boms-not-read.tsv: files that look like a BOM, but in which the program found no table, or which it couldn't read
 - unknown-words.tsv: words that the word list doesn't contain, in the names of components whose kind or soldering is open
 - open-components.tsv: these components themselves, only for modules without an answer
+- boards-disagree.tsv: components in BOMs and schematics where the program says SMD or THT, but the boards of other makers
+  show the opposite for the same footprint name
 
-A module is 'unclear' here if the program reads its components, but has no answer, and the main table has none either. In the
-last two files, these modules come first."""
+A module is 'unclear' here if the program reads its components, but has no answer, and the main table has none either. In
+unknown-words.tsv and open-components.tsv, these modules come first."""
 import sys
 sys.dont_write_bytecode = True
 
@@ -39,6 +41,7 @@ NOT_READ = 'modules modules_without_answer repo document reason sample'.split()
 UNKNOWN = ('word unclear_modules repos components modules modules_without_answer found_in kind_open soldering_open letters without_answer '
            'example_1 example_2 example_3').split()
 OPEN = 'module unclear repo document kind references count component_kind soldered value footprint title description marks notes'.split()
+DISAGREE = 'module repo document kind references count component_kind value footprint program_says boards_show makers'.split()
 
 HERE = Path(__file__).resolve().parent
 found = []
@@ -206,6 +209,39 @@ def open_components(out,blank,unclear):
             yield dict(r,repo=r['local_repo'],unclear='yes' if r['module'] in unclear else 'no',references=' '.join(json.loads(r['references'])))
 
 
+def name_of(row):
+    """The footprint name that counts for the comparison: without the library, capitals and punctuation marks"""
+    name = norm(footprint_name(row['footprint']))
+    return name if re.search(r'\d',name) and row['component_kind'] not in (*IGNORE,'panel hardware') else ''
+
+
+def maker(row):
+    return row['local_repo'].split('/')[0].casefold()
+
+
+def boards_disagree(rows):
+    """`rows`: the whole parts table. All names are collected first, so the order of the modules makes no difference."""
+    shown = defaultdict(lambda:defaultdict(set))         # name -> maker -> what the pads show
+    for r in rows:
+        if r['kind'] in ('board','iBOM') and name_of(r):
+            flat,drilled = int(r['flat_pads'] or 0),int(r['drilled_pads'] or 0)
+            if flat or drilled:
+                shown[name_of(r)][maker(r)].add('SMD' if flat else 'THT')
+    result = {}
+    for r in rows:
+        if r['used']!='yes' or r['kind'] not in ('BOM','schematic') or r['soldered'] not in ('SMD','THT') or not name_of(r):
+            continue
+        others = [said for who,said in shown.get(name_of(r),{}).items() if who!=maker(r)]
+        pads = set().union(*others)
+        if len(others)<2 or len(pads)!=1 or r['soldered'] in pads:
+            continue
+        line = dict(r,repo=r['local_repo'],program_says=r['soldered'],boards_show=next(iter(pads)),makers=len(others))
+        same = result.setdefault(tuple(line[k] for k in DISAGREE if k not in ('references','count')),dict(line,references=[],count=0))
+        same['references'] += json.loads(r['references'])
+        same['count'] += int(r['count'])
+    return [dict(r,references=' '.join(r['references'])) for r in result.values()]
+
+
 def unknown_words(out,blank,unclear):
     """Words, and words with the number after them, because the word list also has entries such as `sot 23`."""
     classifier = Classifier()
@@ -258,7 +294,7 @@ def unknown_words(out,blank,unclear):
         modules = {i[0] for i in w['parts']}
         examples = [w['examples'][m] for m in sorted(w['examples'],key=lambda m:(m not in unclear,m not in blank,m))][:3]
         # The repos of the unclear modules, or else of all modules, with the number of modules
-        repos = Counter(repo_of[m] for m in modules & unclear or modules)
+        repos = Counter(repo_of[m] for m in sorted(modules & unclear or modules))
         yield dict(word=word,unclear_modules=len(modules & unclear),repos=' '.join(f'{k}:{n}' for k,n in repos.most_common(8)),components=sum(w['parts'].values()),modules=len(modules),modules_without_answer=len(modules & blank),
             found_in=' '.join(f'{k}:{n}' for k,n in w['where'].most_common()),
             kind_open=sum(w['parts'][i] for i in w['kind']),soldering_open=sum(w['parts'][i] for i in w['solder']),
@@ -297,6 +333,9 @@ def run(root,out):
     tsv(folder/'boms-not-read.tsv',NOT_READ,missed)
     tsv(folder/'unknown-words.tsv',UNKNOWN,unknown)
     tsv(folder/'open-components.tsv',OPEN,sorted(open_components(out,blank,unclear),key=lambda r:(r['unclear']=='no',r['repo'])))
+    disagree = boards_disagree(list(read_table(out/'parts-table.tsv',output=True)))
+    tsv(folder/'boards-disagree.tsv',DISAGREE,disagree)
+    print(f"{sum(r['count'] for r in disagree)} components in {len(disagree)} lines contradict the boards of other makers")
     print(f"{len({(c['repo'],c['document']) for c in columns})} BOMs, {len(columns)} columns, {len(headings)} different headings, "
           f'{len(missed)} files not read, {len(unknown)} unknown words, {len(blank)} modules without an answer, {len(unclear)} of them unclear')
 
