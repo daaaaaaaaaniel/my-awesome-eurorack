@@ -25,7 +25,7 @@ SAVED = ("local_repo document kind references quantity value footprint flat_pads
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
-           "gerbers previous out_of_date saved_fingerprint tables").split()
+           "gerbers drawn_on previous out_of_date saved_fingerprint tables").split()
 
 
 class Problem(ValueError):

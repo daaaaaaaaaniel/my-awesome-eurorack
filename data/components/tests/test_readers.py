@@ -291,11 +291,12 @@ class Readers(unittest.TestCase):
         designs.diylc(('<project><title/><components>'+item('semiconductors.TransistorTO92','<name>Q1</name><value>BC547</value>')+
                        item('passive.Resistor','<name>R1</name><value value="5.6" unit="K"/>')+item('passive.Resistor','<name>R2</name><value value="100.0" unit="K"/>')+
                        item('passive.PotentiometerPanel','<name/><resistance value="1.0" unit="M"/>')+item('semiconductors.LEDSymbol','<name>D4</name>')+
-                       item('passive.ResistorSMD','<name>R3</name>')+item('connectivity.TraceCut','<name>Cut1</name>')+item('boards.VeroBoard','<name>B</name>')+
+                       item('passive.ResistorSMD','<name>R3</name>')+item('connectivity.TraceCut','<name>Cut1</name>')+item('boards.Breadboard','')+item('boards.VeroBoard','<name>B</name>')+item('tube.TubeSocket','<name>V1</name>')+
                        '</components></project>').encode(),self.out)
         self.assertEqual([(r['references'],r['value'],r['footprint'],r['mounting']) for r in self.out.rows],
                          [('Q1','BC547','Transistor TO92','THT'),('R1','5.6K','Resistor','THT'),('R2','100K','Resistor','THT'),
                           ('','1M','Potentiometer Panel','THT'),('D4','','LED Symbol','THT'),('R3','','Resistor SMD','SMD')])
+        self.assertEqual((self.out.info['drawn_on'],sorted(self.out.warnings)),('stripboard',['left out, unknown class diylc.tube.TubeSocket']))
         with self.assertRaises(common.Problem):
             designs.diylc(b'<html/>',self.out)
 

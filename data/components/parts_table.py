@@ -308,7 +308,7 @@ def leave_out_schematics(docs,another_board):
                 continue
             if another_board and same and all(b['why'] for b in same):
                 d['why']='its board is left out: '+same[0]['why']
-            elif ext=='sch' and (newer:=next((n for e,n in schematics if e=='kicad_sch' and not n['why']),None)):
+            elif ext=='sch' and (newer:=next((n for e,n in schematics if e=='kicad_sch' and not n['why'] and n['status']=='readable'),None)):
                 d['why']='older format of '+newer['document']
 
 
@@ -371,6 +371,17 @@ def select_documents(docs):
             d['why']='front panel drawn a second time'
             kept.remove((d,sig))
     leave_out_schematics(docs,bool(kept))
+    # spec-beta.md: Which documents does the program use for a module? (Layout drawings beside a board, or beside each other)
+    drawings = [d for d in active() if d['kind']=='layout drawing']
+    if kept or any(d['kind']=='iBOM' and d['status']=='readable' for d in active()):
+        for d in drawings:
+            d['why']='the module has a board or an iBOM'
+    else:
+        order = ['stripboard','perfboard','breadboard']
+        drawings.sort(key=lambda d:(d['status']!='readable',order.index(d['drawn_on']) if d['drawn_on'] in order else len(order),
+                                    -d['components'],d['document']))
+        for d in drawings[1:]:
+            d['why']='another layout drawing counts: '+drawings[0]['document']
     # crutch-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
     larger,completing = [],[]
@@ -451,6 +462,7 @@ def build_module(module,repo,evidence,classifier):
         groups = group_parts(d['kind'],rows,classifier,name_says_tht(repo+'/'+d['document']))
         d['has_parts']=any(g['component_kind']!='not a component' for g in groups)
         real = [g for g in groups if g['component_kind']!='not a component']
+        d['components']=sum(g['count'] for g in real)
         d['panel_only']=(all(g['component_kind']=='panel hardware' for g in real) and
                          sum(g['count'] for g in real if g['connected']=='no')*2>sum(g['count'] for g in real))
         if d['kind']=='BOM':
@@ -495,7 +507,7 @@ def collect(by_module,repo,out,documents,extracted):
         info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
-        for k in ('status','reason','previous','out_of_date','gerbers'):
+        for k in ('status','reason','previous','out_of_date','gerbers','drawn_on'):
             info[k]=report[k]
         if info['previous']=='yes':
             info['reason']=info['status']+' · '+info['reason']

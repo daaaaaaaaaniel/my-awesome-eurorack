@@ -95,9 +95,10 @@ def chips_with_socket(chips,sockets):
     needed,there = Counter(),Counter()
     for _,n,pins in chips:
         needed[pins] += n
+    unknown = needed.pop(0,0)           # a socket can also be for one of these
     for n,pins in sockets:
         there[pins] += n
-    return [name for name,_,pins in chips if pins and there[pins]>=needed[pins]]
+    return [name for name,_,pins in chips if pins and there[pins]>=needed[pins]+unknown]
 
 
 BOARDS = 'boards of other modules'

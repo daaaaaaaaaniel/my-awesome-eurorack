@@ -129,8 +129,8 @@ class Scan:
             return
         # Only open a definite, standalone board in step 2. During recognition,
         # stage the bytes already read or the parsed table so the source is read once.
-        if can==['board'] and len(archive_parts(path))==1:
-            self.record(path,fp,'board')
+        if can in (['board'],['layout drawing']) and len(archive_parts(path))==1:
+            self.record(path,fp,can[0])
             return
         start = len(self.facts)
         try:
@@ -150,8 +150,8 @@ class Scan:
                     return
             elif can==['schematic']:
                 self.record(path,fp,'schematic',children=sheet_names(data,path))
-            elif can==['board']:
-                self.record(path,fp,'board')
+            elif can in (['board'],['layout drawing']):
+                self.record(path,fp,can[0])
             else:
                 tables, warning = inspect_tables(data,path,ext,self.words,self.rules)
                 if not tables:

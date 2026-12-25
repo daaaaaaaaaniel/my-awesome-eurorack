@@ -135,13 +135,6 @@ def subset(options,n):
     return table[n]
 
 
-# crutch-beta.md: Shared boards with few THT components
-def few_tht(rows):
-    known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
-    return (not any(info[1]=='unknown' or info[0]=='chip socket' or list(info[:2])==['chip','THT'] for info,_ in known) and
-            sum(n for info,n in known if list(info[:2])==['other','THT'])<=5)
-
-
 def conclusions(rows,shared_docs=()):
     """One row per group of parts. No guesses about which document to use here.
     Returns the answer, the reason if there is none, and every answer that is possible."""
@@ -223,8 +216,6 @@ def conclusions(rows,shared_docs=()):
                 current=combine(current,overlap(group,issues))
         states.update(current)
     answers={verdict(s) for s in states if not shared or s[3]}
-    if shared and len(answers)>1 and few_tht(rows):
-        answers.discard('THT')
     if len(answers)==1 and '' not in answers:
         return next(iter(answers)),'',answers
     if not answers:
@@ -348,10 +339,33 @@ def facts(row):
     return [([row[k] for k in CLASS],int(row['count']))]
 
 
+def named_tht(documents):
+    """How many THT components of the kind `other` the documents name together. One that is in two of them counts once."""
+    named,loose = Counter(),[0]
+    for group in documents:
+        here,n = Counter(),0
+        for row,i,(info,count) in group:
+            if list(info[:2])==['other','THT']:
+                refs = json.loads(row['references'])
+                for ref in refs[i:i+1] if row['variants'] else refs:
+                    here[refkey(ref),valkey(row['value'])] += 1
+                n += 0 if refs else count
+        named |= here
+        loose.append(n)
+    # Without a value, the reference is enough.
+    valued = {ref for ref,value in named if value}
+    return sum(n for (ref,value),n in named.items() if value or ref not in valued)+max(loose)
+
+
 def rest_is_tht(rows):
     """Do all BOMs of a module together, or all schematics, name at least ten THT components of the kind `other`, and nothing that is SMD?"""
-    known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
-    return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
+    by_doc = defaultdict(list)
+    for row in rows:
+        by_doc[row['document']] += [(row,i,f) for i,f in enumerate(facts(row)) if f[0][0] not in IGNORE]
+    known = [f for group in by_doc.values() for _,_,f in group]
+    return (named_tht(by_doc.values())>=10 and
+            # If the program recognises nothing in one of them, it can contain SMD components.
+            all(any(info[0]!='unknown' for _,_,(info,_) in group) for group in by_doc.values() if group) and
             # Without a chip or a transistor, the BOM probably leaves out what the factory has already soldered.
             any(info[0] in ('chip','chip socket','transistor') for info,_ in known) and
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
@@ -380,7 +394,7 @@ def rest_as_tht(rows):
 def choose(docs,parts):
     panels = None
     bad = []
-    for kind in ('board','iBOM','BOM','schematic'):
+    for kind in ('board','iBOM','layout drawing','BOM','schematic'):
         group = [d for d in docs if d['kind']==kind]
         missing = [d for d in group if d['status']=='missing']
         if missing and kind in ('board','schematic'):

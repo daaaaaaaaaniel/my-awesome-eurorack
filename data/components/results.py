@@ -19,11 +19,15 @@ ANSWERS = 'module answer reason source documents rest_tht'.split()+REPORTING
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
-GRADES = ('module board grade reason smd not_in_placement graded identified '+ ' '.join(NUMBERS)
+GRADES = ('module board grade reason smd unclear not_in_placement graded identified '+ ' '.join(NUMBERS)
           +' placement_files improve').split()+REPORTING
 BOM = ('module document kind count references value footprint component_kind soldered '
        'missing_on_boards missing_in_schematics').split()+[k for k in DETAIL if k not in
        ('value','footprint')]+REPORTING
+
+
+# spec-beta.md: Generated BOM. A layout drawing counts like a board here.
+BOARDS = ('board','layout drawing')
 
 
 def join(items):
@@ -83,7 +87,7 @@ def maker_supplied(docs,parts):
     if not any_bom(docs,parts):
         return False
     bom=rows('BOM','iBOM')
-    drawn=rows('board' if any(d['kind']=='board' for d in docs) else 'schematic')
+    drawn=rows(*BOARDS if any(d['kind'] in BOARDS for d in docs) else ['schematic'])
     return usable({refkey(ref) for ref,_ in individuals(bom) if ref},
                   sum(int(r['count']) for r in bom if r['references']=='[]'),
                   [refkey(ref) for ref,_ in individuals(drawn)])
@@ -95,8 +99,8 @@ def any_bom(docs,parts):
 
 
 def generate(module,docs,parts,excluded):
-    sources=[d for d in docs if d['kind'] in ('board','schematic') and d['status']=='readable']
-    boards=[d for d in sources if d['kind']=='board']
+    sources=[d for d in docs if d['kind'] in (*BOARDS,'schematic') and d['status']=='readable']
+    boards=[d for d in sources if d['kind'] in BOARDS]
     schematics=[d for d in sources if d['kind']=='schematic']
     index=dict(module=module,**evidence(docs,sources,excluded))
     made={}
@@ -126,7 +130,7 @@ def generate(module,docs,parts,excluded):
         selected.append(d)
         path=d['document']
         slug=re.sub('[^A-Za-z0-9_-]+','-',path.split('/')[-1]).strip('-')[:48]
-        filename='generated-'+d['kind']+'-'+slug+'-'+digest(key(d))[:12]+'.tsv'
+        filename='generated-'+d['kind'].replace(' ','-')+'-'+slug+'-'+digest(key(d))[:12]+'.tsv'
         info=evidence(docs,sources,excluded)
         info['new']='yes' if d['new']=='yes' else 'no'
         made[filename]=[]
@@ -136,7 +140,7 @@ def generate(module,docs,parts,excluded):
             item['references']=', '.join(json.loads(row['references']))
             made[filename].append({k:re.sub(r'[\t\r\n]',' ',str(item.get(k,''))) for k in BOM})
     if not made:
-        return stop('unreadable drawings' if any(d['kind'] in ('board','schematic') and
+        return stop('unreadable drawings' if any(d['kind'] in (*BOARDS,'schematic') and
                     d['status']=='unreadable' for d in docs) else 'not available · no eligible drawing parts')
     index.update(generated_by_program=join('generated-boms/'+module+'/'+name for name in made),
                  documents=join(d['document'] for d in selected))
@@ -144,9 +148,17 @@ def generate(module,docs,parts,excluded):
 
 
 # spec-beta.md: Assembly grade
-def eligible_smd(row):
-    return (row['soldered'] in ('SMD','SMD or THT') and row['component_kind'] not in IGNORE and
+def eligible(row):
+    return (row['component_kind'] not in IGNORE and
             not set(row['marks'].split(' | ')) & {'not fitted','not in BOM','not in placement file'})
+
+
+def eligible_smd(row):
+    return row['soldered'] in ('SMD','SMD or THT') and eligible(row)
+
+
+def is_unclear(row):
+    return row['soldered']=='unknown' and row['component_kind']!='panel hardware' and eligible(row)
 
 
 def supplier_sources(board,docs):
@@ -193,7 +205,7 @@ def set_grade(result,fixes=()):
         result.update(grade='needs-cleanup',improve=join(fixes)+' or supply a matching placement file')
     elif result['identified']<result['graded']:
         result.update(grade='cpl-ready',improve='add a part or order number for '+
-                      str(result['graded']-result['identified'])+' SMD parts')
+                      str(result['graded']-result['identified'])+(' parts' if result['unclear'] and not result.get('board') else ' SMD parts'))
     else:
         result['grade']='parts-identified'
     return result
@@ -204,16 +216,23 @@ def grade_placement(module,docs,parts,placed,excluded,helping=()):
     sources=supplier_sources(None,[*docs,*helping])
     found={}
     for ref,r in individuals(placed):
-        r=dict(r,soldered='SMD') if r['soldered']=='unknown' and r['component_kind']!='panel hardware' else r
-        if eligible_smd(r):
+        if eligible(r):
             found.setdefault((refkey(ref),valkey(r['value'])),(ref,r))
-    target=list(found.values())
-    if not any(r['soldered']=='SMD' for _,r in target):
-        target=[]
-    result=dict(module=module,smd=len(target),not_in_placement=0,graded=len(target),
+    smd=[p for p in found.values() if eligible_smd(p[1])]
+    if not any(r['soldered']=='SMD' for _,r in smd):
+        smd=[]
+    unclear=[p for p in found.values() if is_unclear(p[1])]
+    result=dict(module=module,smd=len(smd),unclear=len(unclear),not_in_placement=0,graded=len(smd+unclear),
                 placement_files=join(d['document'] for d in sources if d['kind']=='placement file'),
                 **evidence(docs,sources,excluded))
-    count_numbers(result,target,sources,parts)
+    count_numbers(result,smd+unclear,sources,parts)
+    return grade_from_placement(result)
+
+
+def grade_from_placement(result):
+    if result['unclear'] and not result['smd']:
+        result.update(reason='nothing says whether the components are SMD',improve='say which components are SMD')
+        return result
     return set_grade(result)
 
 
@@ -234,7 +253,7 @@ def grade(module,board,docs,parts,excluded,helping=()):
         smd=[]          # the builder can use THT parts for all of them
     covered=[(ref,r) for ref,r in smd if cpl.matches(ref,r)]
     target=covered or smd
-    result.update(smd=len(smd),not_in_placement=len(smd)-len(covered),graded=len(target),
+    result.update(smd=len(smd),unclear=sum(is_unclear(r) for _,r in individuals(parts[key(board)])),not_in_placement=len(smd)-len(covered),graded=len(target),
                   placement_files=join(d['document'] for d in placement))
     count_numbers(result,target,sources,parts)
     refs=[refkey(ref) for ref,_ in target]
@@ -297,7 +316,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
                     [[p[k] for k in needed] for p in rows]],answer)
     supplied=maker_supplied(docs,parts)
-    drawings=[d for d in docs if d['kind'] in ('board','schematic')]
+    drawings=[d for d in docs if d['kind'] in (*BOARDS,'schematic')]
     reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,
                   [] if supplied else parts_of(drawings,parts)],lambda:generate(module,docs,parts,excluded))
     boards=[d for d in docs if d['kind']=='board']
