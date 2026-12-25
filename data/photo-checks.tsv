@@ -347,7 +347,7 @@ p224	Board_Images/vco1-board-components.png	keep	n95=110 white=0.00 soft=0.058 s
 p224	Board_Images/vco1-board-panel.jpg	drop	flat panel artwork (JPEG named panel) n95=21 white=0.00 soft=0.037 strong=0.089
 p224	Board_Images/vco1-board-pots.jpg	keep	n95=29 white=0.00 soft=0.042 strong=0.107
 p224	Board_Images/vco1-board-pots.png	drop	flat graphic n95=26 white=0.00 soft=0.044 strong=0.107
-p224	Collateral/340-3094-3906.jpg	keep	n95=20 white=0.79 soft=0.039 strong=0.158
+p224	Collateral/340-3094-3906.jpg	drop	drawing on white (JPEG) n95=20 white=0.79 soft=0.039 strong=0.158
 p224	Panel_Renders/VCO1-render2.jpg	keep	n95=10 white=0.00 soft=0.042 strong=0.085
 p224	Panel_Renders/VCO1-render3.jpg	keep	n95=27 white=0.00 soft=0.044 strong=0.081
 p225	render.png	drop	flat graphic n95=3 white=0.38 soft=0.010 strong=0.039
@@ -590,7 +590,7 @@ p362	hardware/TELEXo/board/images/TXo_Top_Top.png	drop	flat graphic n95=44 white
 p362	hardware/TELEXo/board/stencil_frame/txo_bottom.png	drop	flat graphic n95=5 white=0.67 soft=0.017 strong=0.044
 p362	hardware/TELEXo/board/stencil_frame/txo_top.png	drop	flat graphic n95=4 white=0.73 soft=0.017 strong=0.044
 p363	tbd4vcv/tbd4vcv.png	drop	flat graphic n95=25 white=0.02 soft=0.052 strong=0.131
-p366	Hardware_v3/lcd_18pin.jpg	keep	n95=6 white=0.77 soft=0.039 strong=0.156
+p366	Hardware_v3/lcd_18pin.jpg	drop	drawing on white (JPEG) n95=6 white=0.77 soft=0.039 strong=0.156
 p368	pictures/components.jpg	keep	n95=167 white=0.24 soft=0.105 strong=0.207
 p368	pictures/components.png	keep	n95=65 white=0.18 soft=0.126 strong=0.172
 p368	pictures/front.jpg	keep	n95=40 white=0.20 soft=0.079 strong=0.115
@@ -618,7 +618,7 @@ p377	MF-X1/Images/mf-x1_maasijam-00305.jpg	keep	n95=40 white=0.85 soft=0.030 str
 p377	MF-X1/Images/mf-x1_maasijam-00306.jpg	keep	n95=53 white=0.90 soft=0.016 strong=0.038
 p377	MF-X1/Images/mf-x1_maasijam-00307.jpg	keep	n95=6 white=0.92 soft=0.008 strong=0.030
 p377	MF-X1/Images/mf-x1_maasijam-00308.jpg	keep	n95=27 white=0.87 soft=0.026 strong=0.041
-p378	MF-X2/Images/mf-x2_gate_connector.jpg	keep	n95=138 white=0.70 soft=0.046 strong=0.101
+p378	MF-X2/Images/mf-x2_gate_connector.jpg	drop	drawing on white (JPEG) n95=138 white=0.70 soft=0.046 strong=0.101
 p378	MF-X2/Images/mf-x2_pcb_back.jpg	keep	n95=85 white=0.21 soft=0.247 strong=0.076
 p378	MF-X2/Images/mf-x2_pcb_side.jpg	drop	line art (JPEG) n95=30 white=0.35 soft=0.252 strong=0.043
 p379	MONOFA/Images/monofa_maasijam-00343.jpg	keep	n95=122 white=0.25 soft=0.112 strong=0.093
@@ -690,7 +690,7 @@ p387	zSUM-4/photos/zSum_Side.jpg	keep	n95=23 white=0.89 soft=0.019 strong=0.033
 p388	10_miniboard/doc/avrdude_win.png	drop	flat graphic n95=24 white=0.09 soft=0.015 strong=0.081
 p388	10_miniboard/doc/miniboard.jpg	keep	n95=203 white=0.32 soft=0.112 strong=0.118
 p395	hardware/spink0_adaption/060_spink0_MB/pics/PI-Zero-W.jpg	keep	n95=116 white=0.46 soft=0.066 strong=0.115
-p395	hardware/spink0_adaption/060_spink0_MB/spink0_MB.jpg	keep	n95=9 white=0.88 soft=0.068 strong=0.107
+p395	hardware/spink0_adaption/060_spink0_MB/spink0_MB.jpg	drop	drawing on white (JPEG) n95=9 white=0.88 soft=0.068 strong=0.107
 p398	dual comparator/images/pcb-600.jpg	keep	n95=261 white=0.03 soft=0.214 strong=0.215
 p398	dual comparator/images/pcb.jpg	keep	n95=247 white=0.03 soft=0.248 strong=0.142
 p398	dual comparator/images/pcb.png	keep	n95=247 white=0.03 soft=0.248 strong=0.142
@@ -1062,7 +1062,7 @@ p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/MINI+ADSR+BACK.jpg	keep	n95=820 wh
 p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/P1022036.jpg	keep	n95=524 white=0.01 soft=0.126 strong=0.061
 p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/P1022037.jpg	keep	n95=630 white=0.02 soft=0.146 strong=0.057
 p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/P1022038.jpg	keep	n95=120 white=0.02 soft=0.122 strong=0.041
-p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/SIMPLE+ADSR.jpg	keep	n95=11 white=0.87 soft=0.073 strong=0.108
+p604	ENVELOPE GENERATOR/LMNC - 1157 Mini Adsr/SIMPLE+ADSR.jpg	drop	drawing on white (JPEG) n95=11 white=0.87 soft=0.073 strong=0.108
 p605	FILTER/LMNC - 1113 Rene Schmitz Filter/performance+filter+kosmo+2.jpg	keep	n95=205 white=0.02 soft=0.128 strong=0.160
 p605	FILTER/LMNC - 1113 Rene Schmitz Filter/rs20.png	drop	flat graphic n95=10 white=0.85 soft=0.028 strong=0.136
 p606	LFO/LMNC - 1145 Kosmo Vclfo/IMG_1501.jpg	keep	n95=187 white=0.01 soft=0.126 strong=0.125
@@ -1071,7 +1071,7 @@ p606	LFO/LMNC - 1145 Kosmo Vclfo/KOSMO+VCLFO.jpg	keep	n95=104 white=0.02 soft=0.
 p606	LFO/LMNC - 1145 Kosmo Vclfo/PCB+1.jpg	drop	line art (JPEG) n95=8 white=0.93 soft=0.093 strong=0.080
 p606	LFO/LMNC - 1145 Kosmo Vclfo/PCB/VCLFO10.jpg	drop	line art (JPEG) n95=8 white=0.93 soft=0.093 strong=0.080
 p606	LFO/LMNC - 1145 Kosmo Vclfo/VCLFO10.jpg	drop	line art (JPEG) n95=8 white=0.93 soft=0.093 strong=0.080
-p606	LFO/LMNC - 1145 Kosmo Vclfo/image-asset.jpg	keep	n95=80 white=0.69 soft=0.043 strong=0.127
+p606	LFO/LMNC - 1145 Kosmo Vclfo/image-asset.jpg	drop	drawing on white (JPEG) n95=80 white=0.69 soft=0.043 strong=0.127
 p607	MIXER/TR82 - Mixer/Mixer.png	drop	flat graphic n95=11 white=0.24 soft=0.028 strong=0.177
 p607	MIXER/TR82 - Mixer/P1030498.jpg	keep	n95=68 white=0.01 soft=0.043 strong=0.041
 p608	MIXER/Unbuffered mixer/my build/IMG_20200805_181146.jpg	keep	n95=590 white=0.01 soft=0.182 strong=0.106
@@ -1142,7 +1142,7 @@ p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/IMG_3364.jpg	keep	n95=259 white=0.01 
 p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/IMG_3365.jpg	keep	n95=257 white=0.01 soft=0.139 strong=0.095
 p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/IMG_3366.jpg	keep	n95=314 white=0.01 soft=0.139 strong=0.094
 p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/KOSMO+QUAD+VCA+MIXER+DIY.jpg	keep	n95=172 white=0.02 soft=0.106 strong=0.111
-p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/image-asset.jpg	keep	n95=15 white=0.88 soft=0.043 strong=0.100
+p614	VCA/LMNC - 1183 - 1184 Quad VCA Mixer/image-asset.jpg	drop	drawing on white (JPEG) n95=15 white=0.88 soft=0.043 strong=0.100
 p615	VCO/Kassutronics - Avalanche VCO/source/AvalancheVCO3D.png	drop	flat graphic n95=46 white=0.71 soft=0.037 strong=0.060
 p616	VCO/LMNC - performance VCO/1222+vco+pcb.jpg	keep	n95=132 white=0.00 soft=0.187 strong=0.127
 p616	VCO/LMNC - performance VCO/1222+vco.jpg	keep	n95=129 white=0.01 soft=0.146 strong=0.124
@@ -1162,7 +1162,7 @@ p620	modules/clock-ii-0.1/IMG_7939.jpg	keep	n95=81 white=0.00 soft=0.186 strong=
 p620	modules/clock-ii-0.1/IMG_7940.jpg	keep	n95=137 white=0.05 soft=0.157 strong=0.061
 p624	modules/envelope-generator-0.1/120261487_329993841599944_7534801166032359359_n.jpg	keep	n95=106 white=0.00 soft=0.251 strong=0.169
 p624	modules/envelope-generator-0.1/120289221_1353894038149836_4651630800853322006_n.jpg	keep	n95=220 white=0.01 soft=0.186 strong=0.108
-p624	modules/envelope-generator-0.1/120293099_1090446031370195_5736719928597258817_n.jpg	keep	n95=5 white=0.88 soft=0.040 strong=0.122
+p624	modules/envelope-generator-0.1/120293099_1090446031370195_5736719928597258817_n.jpg	drop	drawing on white (JPEG) n95=5 white=0.88 soft=0.040 strong=0.122
 p624	modules/envelope-generator-0.1/120343094_3458159520910993_5205335999587442971_n.jpg	keep	n95=135 white=0.00 soft=0.155 strong=0.066
 p624	modules/envelope-generator-0.1/120372086_372614983916642_6702556476307056191_n.jpg	drop	line art (JPEG) n95=5 white=0.85 soft=0.160 strong=0.165
 p624	modules/envelope-generator-0.1/120502642_807393879997170_6119586835084667851_n.jpg	keep	n95=104 white=0.02 soft=0.236 strong=0.133
