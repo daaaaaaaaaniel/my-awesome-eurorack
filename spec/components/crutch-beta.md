@@ -86,6 +86,7 @@ Capitals never matter in these patterns.
 **What it gets wrong:**
 
 - A heading with an addition, such as 'Value (metric)', isn't known.
+- A heading such as 'Notes' or 'Specs' isn't in the word lists, because the cells below it contain all sorts of things. If one of them is the only place that says what a component is, the program doesn't know it.
 - A component with `10k DNP` in one cell counts as fitted.
 - If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
 
@@ -390,7 +391,7 @@ If two boards have equally many components, one that isn't new counts as the lar
 
 - It has only panel hardware.
 - More than half of it isn't connected to anything.
-- Each of its references is also on another board that counts for the module. The values and footprints can differ.
+- Each of its references is also on another board that counts for the module. They can be spread over several boards, and the values and footprints can differ.
 
 The references alone aren't enough. `J1`, `J2` and so on begin again on every board, so an expander with jacks of its own often has the same references as the main board (seen in p11).
 
@@ -412,6 +413,36 @@ The references alone aren't enough. `J1`, `J2` and so on begin again on every bo
 | `main: R1-R20, control: R1-R10 C1-C5` | control, main | two different boards |
 
 A reference that is on two of the boards has the same footprint and the same value on both.
+
+## The same BOM in two files
+
+**Gap:** the program [counts the components of a BOM only once](spec-beta.md#which-documents-does-the-program-use-for-a-module), but the two files are rarely exactly the same. For example, a BOM for the factory often lacks the THT parts, and some columns get lost when the program reads a PDF.
+
+**Pattern:** the program begins with the BOM that has the most references, and keeps it. Then it goes on to the next smaller BOM, and compares it with each larger one that it has kept. It only counts as a copy if all of these are true for one of them:
+
+- At least nine in ten of its references are also in the larger BOM.
+- Of the references that have a value in both BOMs, at least three in four have the same value.
+- At least half of its references have a value in both BOMs. If not, at least nine in ten references of the larger BOM also have to be in the smaller one.
+
+The name and the format of the files don't matter. If two BOMs have equally many references, one that isn't a PDF counts as the larger one, because the program can misread the columns of a PDF. After that, the one counts that says for more components whether they are SMD or THT. If that doesn't settle it, the one whose path comes first in the alphabet counts. Things of the kinds `accessory` and `not a component` don't count here.
+
+**What it gets wrong:**
+
+- If a module has two different boards, and the BOM of one of them happens to have the same references and mostly the same values as the BOM of the other, its components are missing.
+- A BOM without references is never recognised as a copy, so its components count twice.
+- If a part of the values is misread, both BOMs count.
+
+### Examples: `boms_used(boms)`
+
+| boms | result | Remark |
+|---|---|---|
+| `bom.csv: R1-R20 10k; bom.pdf: R1-R20 10k` | bom.csv | equally many references |
+| `all.csv: R1-R20 10k, C1-C20 100n; factory.csv: C1-C20 100n` | all.csv | |
+| `main.csv: R1-R20 10k; control.csv: R1-R10 47k` | control.csv, main.csv | the values differ |
+| `main.csv: R1-R20; control.csv: R1-R10` | control.csv, main.csv | nothing shows that these are the same components |
+| `a.csv: R1-R20; b.csv: R1-R19` | a.csv | nearly all references are the same |
+
+Behind each file name are the references, and their value if there is one.
 
 ## Spelling of values and references
 
@@ -660,7 +691,7 @@ The column `component` contains what the names and pads say. All of these have a
 
 **What it gets wrong:**
 
-- A BOM with only the THT parts counts as usable if these are more than half of all components (seen in p758).
+- A BOM with only the THT parts, or only the SMD parts, counts as usable if these are more than half of all components (seen in p758 and p1244).
 - If the maker's BOM names most of the components, but leaves out one of several boards, the module gets no BOM for this board (seen in p369).
 
 ### Examples: `usable(maker, boards)`

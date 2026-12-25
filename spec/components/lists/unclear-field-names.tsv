@@ -1,0 +1,13 @@
+name	meaning
+part	description
+part type	description
+component	description
+components	description
+name	description
+type	description
+part value	value
+comment	value
+comments	value
+device	footprint
+pcb	footprint
+pcb package	footprint
