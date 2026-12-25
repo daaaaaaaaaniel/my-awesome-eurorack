@@ -161,6 +161,26 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
+**What the comparison with today's generated BOMs and assembly grades showed** (2026-12-25, with the results of the full run of that day). Both kinds of results aren't as good as today's yet. Nothing here has been corrected so far.
+
+*Generated BOMs.* Today, 236 modules have one.
+
+- For 195 of them, the program makes one too. In 128, the components and their values are the same. What the new BOMs lack are 172 pads for testing or for wires, solder bridges and logos, but no other components. Only two of the test points are parts that somebody can buy (p03 and p281). The pads for wires can stand for a jack or a pot, as described under 'Parts that are connected with wires'.
+- For the other 41, the program makes none, because the maker's own BOM is usable. In three of these BOMs, the program loses values or references. In p447 and p450, only one space stands between the headings `Qty` and `Value`, so it takes both columns for one. In p237, the references of the jacks end up in the description. [An earlier idea for such columns](trials.md) made other BOMs worse. Another idea: if a heading consists of two headings from the word list, it stands for two columns.
+- In p630, today's BOM is wrong and the new one is right: it says `100nF`, like the text on the board, and not `220nF`.
+- **BOMs that nobody needs:** beside the BOMs from boards, the program makes 117 from schematics. At least 28 of them lead to superfluous or doubled components:
+  - 17 come from a schematic whose board the program leaves out, for example because it is only a front panel. In p108 and other modules of the same maker, the jacks are then in two BOMs, and somebody could order them twice. Idea: if a module has another board that the program uses, a schematic is left out together with the board of the same name.
+  - 8 come from an old `.sch` file, although there is a newer `.kicad_sch` with the same name. Idea: only the newer one counts.
+  - 3 come from automatic backups in p02 whose originals no longer exist.
+- In p898, the board holds six copies of the same circuit, so the parts table has each component six times. No other module has such a board.
+
+*Assembly grades.* Today, 500 modules have one.
+
+- **27 modules would lose their grade.** Their boards are missing or in a format that the program can't read, mostly DipTrace. For 25 of them, today's grade comes from the maker's placement file. Idea: if the program can't use a board, it grades the placement file and the BOM.
+- Of the boards that both grade, 494 have the same grade and 57 another one. 32 of the 57 are better, because the program also finds part numbers in BOMs and schematics.
+- 8 boards get a lower grade than today. In p394, p872 and p874, the numbers are there, but the BOM writes the value differently, for example `TL072CDT` instead of `TL072`. So the program takes them for other components. In p530, the values really differ, so the lower grade is right.
+- 63 boards have a grade today, but not in the new results. 50 of them have no SMD components, and their modules have other boards with a grade.
+
 ## Full version: what doesn't exist today
 
 - **What it is for:** connecting the parts of all modules with the distributors that sell them.
