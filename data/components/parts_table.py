@@ -9,7 +9,7 @@ import re
 import part_numbers
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, split_references, state_dir, tsv)
-from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
+from patterns import (BACKUP, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
@@ -25,6 +25,10 @@ LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
 # crutch-beta.md: Flat pads that don't mean SMD
 THT_ON_FLAT_PADS = re.compile(r'(?<![a-z])(?:no[\W_]*holes?|pad[\W_]*mount)(?![a-z])',re.I)
 LEGS = {'pot','potentiometer','encoder'}
+
+
+# crutch-beta.md: Things that aren't components
+BARE_BOARD = re.compile(r'(?:pcb|panel|faceplate)[\W_]*$',re.I)
 
 
 # crutch-beta.md: Panel hardware that looks like something else
@@ -111,7 +115,7 @@ class Classifier:
         if int(row['drilled_pads'])>=3 and LEGS & set(word_tokens(footprint_name(name))):
             return True
         plain = {w['soldered'] for w in self.matches(name)+self.matches(text) if w['word'] in self.outright}
-        return 'SMD' not in plain and any(w['word']=='through hole' for w in self.matches(text))
+        return 'SMD' not in plain and any(w['word'] in ('through hole','thru hole') for w in self.matches(text))
 
     # crutch-beta.md: Titles in a BOM
     def from_title(self,title):
@@ -134,8 +138,34 @@ class Classifier:
             return True
         if not kind and ref.strip().upper().startswith(('PCB','PPCB')):
             return True
+        if not kind and self.bare_board(row,ref):
+            return True
         ordinary = re.fullmatch(r'\d+',ref.strip()[len(ref_letters(ref)):]) and ref_letters(ref) in self.letters
         return row.get('connected')=='no' and not ordinary and (kind,solder)!=('panel hardware','THT')
+
+    def bare_board(self,row,ref):
+        text = row.get('value','').strip() or row.get('description','').strip()
+        return bool(not ref.strip() and BARE_BOARD.search(text) and len(text.split())<=8)
+
+    # crutch-beta.md: Things that aren't components (A bare board can have SMD parts that are already soldered)
+    def soldered_by_factory(self,row):
+        beside = [row.get('maker_notes','')]+([row.get('description','')] if row.get('value','').strip() else [])
+        return any({'smd','smt'} & set(word_tokens(text)) for text in beside)
+
+    # spec-beta.md: Is it SMD or THT? (The maker's notes)
+    def with_notes(self,row):
+        """The row, with what the notes say if nothing else shows how the component is soldered. They never show its kind."""
+        if row['soldered']!='unknown' or not row['maker_notes'] or row['variants'] or row['component_kind']=='not a component':
+            return row
+        notes,kind = self.matches(row['maker_notes']),row['component_kind']
+        solder = self.described_soldering(notes,kind)
+        if not solder:
+            return row
+        if solder=='THT' and kind in ('chip','transistor') and not any(
+                w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in notes):
+            kind = 'other'
+        # What another document of the module says still counts more.
+        return dict(row,component_kind=kind,soldered=solder,own_facts=row['own_facts'] or json.dumps([row[k] for k in CLASS]))
 
     # crutch-beta.md: Panel hardware that looks like something else
     def disguised_panel(self,row,ref,fp,letter_kind):
@@ -193,23 +223,38 @@ class Classifier:
             solder = 'SMD or THT'
         if self.wired_panel(row,ref):
             kind,solder,by_letters = 'panel hardware','THT',False
+        socket = '' if letter_kind=='panel hardware' else chip_or_socket(
+            row.get('value',''),footprint,row.get('description',''),ref_letters(ref))
+        if socket:
+            kind,by_letters = socket,False
+            if not pads_shown:
+                said = fp+self.matches(row.get('value',''))+self.matches(row.get('description',''))
+                solder = row.get('mounting') or next((w['soldered'] for w in said if w['word'] in self.outright),'THT')
         if not solder and named_tht:
             solder = 'THT'
-        if self.not_a_component(row,ref,kind,solder):
+        if not kind and self.bare_board(row,ref) and self.soldered_by_factory(row):
+            solder = 'SMD'
+        elif self.not_a_component(row,ref,kind,solder):
             kind,by_letters = 'not a component',False
         if kind=='not a component':
             solder = ''
-        if solder=='THT' and kind in ('chip','transistor') and not any(
+        if not socket and solder=='THT' and kind in ('chip','transistor') and not any(
                 w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in words):
             kind='other'
         return (kind or 'unknown',solder or ('unknown' if kind!='not a component' else ''),
-                'yes' if proteus or any(w['package']=='yes' for w in words) else 'no',
+                'yes' if proteus or socket or any(w['package']=='yes' for w in words) else 'no',
                 'yes' if letter_kind=='chip' else 'no','yes' if by_letters else 'no')
 
 
 # crutch-beta.md: Files and folders whose name says THT
 def name_says_tht(path):
     return bool(re.search(r' (?:tht|through hole) ',' '+' '.join(word_tokens(path))+' '))
+
+
+# crutch-beta.md: Sockets of chips
+def socketed(info):
+    """The facts about a component whose reference also belongs to a chip socket"""
+    return (info[0],'THT',*info[2:]) if tuple(info[:2])==('chip','unknown') else tuple(info)
 
 
 def ref_letters(ref):
@@ -240,6 +285,9 @@ class Matches:
         return [r for r in self.index.get(refkey(ref),()) if not value or not valkey(r['value'])
                 or valkey(r['value'])==value]
 
+    def sockets(self,ref):
+        return [r for r in self.index.get(refkey(ref),()) if r['component_kind']=='chip socket']
+
 
 def placement_matches(board,placement):
     # Pair equal stated values first, then use remaining unnamed values once each.
@@ -258,6 +306,34 @@ def placement_matches(board,placement):
         first,second = min(left.total()-exact,y),min(right.total()-exact,x)
         n+=exact+first+second+min(y-first,x-second)
     return n
+
+
+# crutch-beta.md: The same board in two files
+DRAWN_TWICE = ('same board as ','front panel drawn a second time')
+
+
+# spec-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
+def leave_out_schematics(docs,another_board):
+    """`another_board`: the program can read a board of the module that has components, and uses it."""
+    def drawings(kind):
+        found = defaultdict(list)
+        for d in docs:
+            if d['kind']==kind:
+                stem,_,ext = d['document'].casefold().rpartition('.')
+                found[stem].append((ext,d))
+        return found
+    boards = drawings('board')
+    for stem,schematics in drawings('schematic').items():
+        same = [d for _,d in boards[stem]]
+        schematics = [(ext,d) for ext,d in schematics if not d['why']]
+        newer = next((d for ext,d in schematics if ext=='kicad_sch' and d['status']=='readable'),None)
+        for ext,d in schematics:
+            if ext=='sch' and newer:
+                d['why']='older format of '+newer['document']
+            elif another_board and same and all(b['why'] for b in same):
+                d['why']='its board is left out: '+same[0]['why']
+                # Its components are on a larger board, but it can name part numbers that this one lacks.
+                d['completes']=any(b['why'].startswith(DRAWN_TWICE) for b in same)
 
 
 # spec-beta.md: Which documents does the program use for a module?
@@ -308,7 +384,7 @@ def select_documents(docs):
         sig = board_signature(d['points'])
         for other,bigger in kept:
             if contained(sig,bigger):
-                d['why']='same board as '+other['document']
+                d['why']=DRAWN_TWICE[0]+other['document']
                 break
         else:
             kept.append((d,sig))
@@ -316,22 +392,34 @@ def select_documents(docs):
     for d,sig in kept[::-1]:
         others = {ref for b,_ in kept if b is not d for ref,_,_ in b['points']}
         if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
-            d['why']='front panel drawn a second time'
+            d['why']=DRAWN_TWICE[1]
             kept.remove((d,sig))
+    leave_out_schematics(docs,bool(kept))
+    # spec-beta.md: Which documents does the program use for a module? (Layout drawings beside a board, or beside each other)
+    drawings = [d for d in active() if d['kind']=='layout drawing']
+    if kept or any(d['kind']=='iBOM' and d['status']=='readable' for d in active()):
+        for d in drawings:
+            d['why']='the module has a board or an iBOM'
+    else:
+        order = ['stripboard','perfboard','breadboard']
+        drawings.sort(key=lambda d:(d['status']!='readable',order.index(d['drawn_on']) if d['drawn_on'] in order else len(order),
+                                    -d['components'],d['document']))
+        for d in drawings[1:]:
+            d['why']='another layout drawing counts: '+drawings[0]['document']
     # crutch-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
-    larger,completing = [],[]
+    larger = []
     for d,values in sorted(boms,key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document'])):
         same = next((other for other,v in larger if same_bom(values,v)),None)
         if same:
             d['why']='same BOM as '+same['document']
-            completing.append(d['document'])
+            d['completes']=True
         else:
             larger.append((d,values))
     # spec-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
-        if d['kind']=='BOM' and d['document'] in completing:
+        if d.get('completes'):
             d['used']='completes'
         if d['kind']!='placement file':
             continue
@@ -349,12 +437,22 @@ CLASS = ['component_kind','soldered','known_package','chip_reference','kind_by_l
 
 def group_parts(kind,rows,classifier,named_tht=False):
     groups = {}
+    # crutch-beta.md: Sockets of chips. The socket can have a row of its own, with the reference of its chip.
+    sockets = set()
+    if kind=='BOM':
+        for row in rows:
+            for ref in references(row['references'],quantity(row['quantity'])):
+                if classifier.identify(row,ref,named_tht)[0]=='chip socket':
+                    sockets.add(refkey(ref))
+    def identify(row,ref):
+        info = classifier.identify(row,ref,named_tht)
+        return socketed(info) if ref and refkey(ref) in sockets else info
     for i,row in enumerate(rows):
         qty = quantity(row['quantity']) if kind=='BOM' else None
         refs = references(row['references'],qty) if kind=='BOM' else split_references(row['references'])
         mismatch = bool(refs and qty is not None and qty!=len(refs))
         details = tuple(row[k] for k in DETAIL)
-        variants = [classifier.identify(row,r,named_tht) for r in refs or ['']]
+        variants = [identify(row,r) for r in refs or ['']]
         def store(labels,info,count,extra=''):
             key = details,info,i if mismatch else None
             if key not in groups:
@@ -388,12 +486,13 @@ def build_module(module,repo,evidence,classifier):
         groups = group_parts(d['kind'],rows,classifier,name_says_tht(repo+'/'+d['document']))
         d['has_parts']=any(g['component_kind']!='not a component' for g in groups)
         real = [g for g in groups if g['component_kind']!='not a component']
+        d['components']=sum(g['count'] for g in real)
         d['panel_only']=(all(g['component_kind']=='panel hardware' for g in real) and
                          sum(g['count'] for g in real if g['connected']=='no')*2>sum(g['count'] for g in real))
         if d['kind']=='BOM':
             d['bom'],d['known'] = defaultdict(set),0
             for g in real:
-                if g['component_kind']!='accessory':
+                if g['component_kind'] not in ('accessory','chip socket'):
                     d['known']+=g['count'] if g['soldered']!='unknown' else 0
                     for ref in filter(None,map(refkey,json.loads(g['references']))):
                         d['bom'][ref] |= {valkey(g['value'])}-{''}
@@ -432,7 +531,7 @@ def collect(by_module,repo,out,documents,extracted):
         info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
-        for k in ('status','reason','previous','out_of_date','gerbers'):
+        for k in ('status','reason','previous','out_of_date','gerbers','drawn_on'):
             info[k]=report[k]
         if info['previous']=='yes':
             info['reason']=info['status']+' · '+info['reason']
@@ -523,10 +622,11 @@ def run(root,out):
             issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))
     # Write full tables from per-repo checkpoints without keeping all parts in memory.
     tsv(out/'module-documents.tsv',MD,(r for s in snapshots(out,assignments,'parts') for r in s['docs']))
-    # spec-beta.md: What can a part number from another module show? The saved parts of each repo stay without these facts.
+    # spec-beta.md: What can other modules show? The saved parts of each repo stay without these facts.
     known = part_numbers.Known(r for s in snapshots(out,assignments,'parts') for r in s['parts'])
     tsv(out/'part-numbers.tsv',part_numbers.TABLE,known.table())
-    tsv(out/'parts-table.tsv',PARTS,(known.fill(r,CLASS) for s in snapshots(out,assignments,'parts') for r in s['parts']))
+    classifier = Classifier()
+    tsv(out/'parts-table.tsv',PARTS,(classifier.with_notes(r) for s in snapshots(out,assignments,'parts') for r in known.completed(s['parts'],CLASS)))
     issues = [i for i in issues if i['issue']!='new drawing']
     new = defaultdict(set)
     for s in snapshots(out,assignments,'parts'):

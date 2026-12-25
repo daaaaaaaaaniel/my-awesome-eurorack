@@ -1,4 +1,4 @@
-"""Eagle XML and EasyEDA Standard."""
+"""Eagle XML, EasyEDA Standard and DIY Layout Creator."""
 import json
 import re
 
@@ -64,6 +64,32 @@ def eagle(data,kind,out):
                       if a.get('value') is not None})
         marks = ['not fitted'] if item.get('populate')=='no' else []
         out.add(row,out.custom(attrs.items()),marks)
+
+
+# spec-beta.md: How does the program read boards, schematics and iBOMs? (Files of DIY Layout Creator)
+DRAWN_ON = {'VeroBoard':'stripboard','PerfBoard':'perfboard','Breadboard':'breadboard'}
+
+
+def diylc(data,out):
+    components = xml(data).find('components')
+    if components is None:
+        raise Problem('no components of DIY Layout Creator')
+    boards = set()
+    for item in components:
+        *_,group,name = ['',*item.tag.split('.')]
+        if group not in ('passive','semiconductors','electromechanical'):
+            # wires, cuts, labels and the board itself
+            if group=='boards':
+                boards.add(DRAWN_ON.get(name,''))
+            elif group not in ('connectivity','misc','shapes'):
+                out.warnings.add('left out, unknown class '+item.tag)
+            continue
+        value = next((v for tag in ('value','resistance','capacitance') if (v:=item.find(tag)) is not None),None)
+        amount = '' if value is None else value.text or value.get('value','').removesuffix('.0')+value.get('unit','')
+        out.add(dict(references=(item.findtext('name') or '').strip(),value=' '.join(amount.split()),
+                     footprint=re.sub(r'(?<=[a-z])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])',' ',name),
+                     mounting='SMD' if re.search('SMD|SOIC',name) else 'THT'))
+    out.info['drawn_on'] = next((b for b in DRAWN_ON.values() if b in boards),'')
 
 
 def json_kind(obj):

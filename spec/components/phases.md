@@ -32,7 +32,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
-- Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. The answer then becomes `both` instead of `THT` (seen in p884).
 
 *Which documents count*
 
@@ -42,6 +41,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
+- When a maker writes a version number with an underscore, such as `Rev 1_0` and `Rev 1_1`, the program doesn't notice that one is newer. In p417 and p421, it takes the two BOMs for copies of each other and uses the older one, because that one has more references. An underscore can't simply count like the point in `1.1`, because in other names the number behind it means something else, as in `v2_170`, where `170` is the name of the board.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
@@ -68,37 +68,44 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Modules that share a board*
 
+- p1065 to p1067 share a board on which nearly everything is SMD. Their answer stays blank, because the program can't rule out that one of the modules only has the few THT parts. A pattern for this would only have helped with this one board.
 - A passive module that shares a board with an SMD circuit is called SMD.
 - When modules share a board, the generated BOM of each one contains the components of all of them.
 
 *BOMs*
 
-- The answers `THT` of thirteen modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). For twelve of them, somebody has looked at other evidence that the program can't read, and it shows THT too (2026-12-25). For p1153, there is none: its BOM names no package for 17 capacitors, and there is no photo and no board.
+- The answers `THT` of thirteen modules rest on the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts). For twelve of them, somebody has looked at other evidence that the program can't read, and it shows THT too (2026-12-25). For p1153, there is none: its BOM names no package for 17 capacitors, and there is no photo and no board.
   - **Photos of all parts, or of the finished board:** p597, p604, p605, p609, p611, p613, p614 and p640. In p616, the photo shows the empty board, and all of its pads are drilled.
   - **Other documents:** drawings of the board (p268), a second BOM that names the packages (p292), and an assembly guide with photos of each step (p883).
 - The program doesn't look at photos or at drawings of a stripboard, although they can settle an answer that the BOM leaves open. A person has to check whether the picture shows the same circuit: in the folder of p597, the stripboard drawing `PT2399+DIY+DELAY.jpg` belongs to a simpler delay (d found it, 2026-12-25).
-- The program confuses chips with their sockets. In p384, p597, p611, p1131, p1132, p1133 and p1136, it takes chips or their sockets for panel hardware, as in 'TL074 Quad Opamp (and 14 pin ic socket)'. In 55 modules, a BOM has rows that only name a socket, and the program takes most of these for chips. So the parts tables of these modules are wrong. The pattern [sockets of chips](crutch-beta.md#sockets-of-chips) corrects this.
-- The program takes sizes for pin headers, because `3.2x2.5mm` contains `2x2`. So it takes crystals, capacitors, a battery holder and screws for panel hardware (p171, p376, p414, p415, p574, p746, p1186, p1237, p1254, p1255 and p1256). d on the crystal, 2026-12-25: 'you have identified a real bug that ought to be corrected.' The rule for sizes under [words in names](crutch-beta.md#words-in-names) corrects this.
-- In 125 of 27,241 components that a BOM and a board of the same module both name, the program gives them different kinds, so at least one of the two is wrong. With the rule for sizes, 116 are left. For example, the program takes `TL074D` with `SO14` for `other`, and voltage regulators sometimes for a chip and sometimes for a transistor. Nobody has looked through all of them yet. `kinds.py` in the trial scripts lists them.
+- In 118 of 27,388 components that a BOM and a board of the same module both name, the program gives them different kinds, so at least one of the two is wrong (run of 2026-12-25). The two largest groups:
+  - 55 pots in 7 modules. The board only has pads for their wires, such as `1X01`, and the program calls these `not a component` (for example p552).
+  - 25 voltage regulators and converters in 16 modules. They are `chip` in the BOM and `other` on the board.
+- Some BOMs list sockets in rows of their own, without saying for which chip. But the number of pins narrows it down (d, 2026-12-25): an '8 pin DIP IC socket' belongs to a chip with 8 pins, and not to one with 14 or 16. [This pattern](crutch-beta.md#sockets-of-chips) uses it, but it isn't always enough. p310 lists three sockets with 8 pins and one with 14, but its `CD4022` has 16 pins. So nothing shows that this chip is THT.
 - A shop's page says how a part is soldered, but the program doesn't open any pages. d settled the TL074 of p597 in this way (2026-12-25): the BOM links to a search at the shop Rapid, which sells the `TL074CN` with the package `DIL-14`, so it is THT. In 18 modules without an answer, the BOM has links to shops, or part numbers or order numbers for parts that are still open: p245, p379, p417, p419, p497, p562 to p565, p567 to p571, p869, p1094, p1105 and p1112. Somebody is to look these up by hand, but later (d, 2026-12-25: 'do this later'). The full version is meant to connect the parts with the shops anyway.
+- The program can't read the files of Fritzing (`.fzz`), and six modules without an answer have such files. [trials.md](trials.md) names them and says what is in these files.
 - The program doesn't read files with the extension `.BOM`, which some versions of Eagle write. `ClockDelay.BOM` (p292) names a package for every component.
 - The EasyEDA files and gerbers of p640 are in `.zip` files with a password, so nobody can read them without it.
-- The BOM of p805 belongs to no module in `places.tsv`, so the answer stays blank. The file is called 'Dual Power', but the schematic 'DualPower'. The BOM only names THT parts.
-- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
-- Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
+- A row that names the bare board with a word for a jack, such as `Eurorack_MIDIThru4_TRS` (p563), counts as panel hardware.
+- A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
+- The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
+- The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
+- If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
+- A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
+- Fritzing files aren't read (p06, p295, p296, p1105, p1106 and p1107). They name every part, but the package only stands in the name of a model, such as `generic_ic_dip_16_300mil`. This is left for the full version.
+- Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer can stay blank, as in p332.
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
-- When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
-- In some PDFs, the program loses most of the columns, so only the references are left (seen in p380, p417, p425, p474, p883 and p1108).
+- In a few PDFs, the program still loses columns, so only the references are left: all of p380, and some rows of p1108.
+- In a few rows of PDFs, components without a reference get lost. In p242, these are eight jacks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
-- In six BOMs of one maker, a table about the pins of a chip stands beside the components, and the program takes one of its rows for the headings (p562, p563, p569, p571, p869 and p1094).
-- Some headings aren't in the word list, although their cells are useful: `Tech` and `SMD, BGA, LCC, OR TH` stand above cells such as `SMD`, and `嘉立创元件编号` stands above the order numbers of LCSC (p72). The heading `SMT Type` is in the list, but its cells say something else, such as `Extend`.
+- In six BOMs of one maker, a table about the pins of a chip stands beside the components, and the program takes one of its rows for the headings (p562, p563, p569, p571, p869 and p1094). It also adds the links of this table to the descriptions of the components, so a capacitor is described with '74HC HCT04'.
+- The heading `嘉立创元件编号` isn't in the word list, although it stands above the order numbers of LCSC (p72). The heading `SMT Type` is in the list, but its cells say something else, such as `Extend`.
 - In p72, the BOM and the board write the value of the same connector differently, `2X8PIN` and `CONN_2X8_SMD_HW`. So the program doesn't recognise the component, and the board loses its order number and gets a lower grade.
 - Two BOMs count for a module although it isn't clear that they belong to it: the one for the other power supply in `modules/01-psu/supplementary/` (p535), and the experimental board of p540. The latter belongs in `data/components-skips.tsv`.
-- A better way to read the BOMs of three modules by the same maker is written down, but two of their answers are still open, because `S-V` isn't known as a package (p417 and p419).
+- The program can read the BOMs of three modules by the same maker now, but two of their answers are still open, because `S-V` isn't known as a package (p417 and p419).
 - A row with the quantity 0 leaves the answer open (seen in p379).
-- A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
@@ -106,7 +113,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *What nobody notices*
 
-- If the program misses a component or misreads a value in a document, it doesn't notice. The beta adds a check for that.
+- If the program misreads a value in a document, it doesn't notice. For missed components, there is [a check](spec-beta.md#how-does-the-program-notice-that-it-missed-a-component).
+- The check for missed components doesn't notice if the program loses single rows of a BOM. The extraction report quotes rows that look like it, but somebody has to read them.
 
 *Text written by others*
 
@@ -125,13 +133,17 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
     - **How they do this** is in [spec-beta.md](spec-beta.md#which-documents-does-the-program-use-for-the-answer). What has already been tried, and what didn't work, is in [trials.md](trials.md).
     - **Not solved:** how the program recognises that two documents belong to different versions of a board. Until then, the same reference and value have to be enough.
-  - **Knowledge about parts that passes from one module to another.** [A part number or an order number](spec-beta.md#what-can-a-part-number-from-another-module-show) that is in documents of several modules fills the blank fields. This was planned for the full version, but d has moved it into the beta (2026-12-25). In a trial, it filled SMD or THT for 223 lines in 59 modules, but no blank answer.
+  - **Knowledge about parts that passes from one module to another.** [A part number or an order number](spec-beta.md#what-can-other-modules-show) that is in documents of several modules fills the blank fields. This was planned for the full version, but d has moved it into the beta (2026-12-25). In the run of 2026-12-25, 5,693 lines of the parts table got at least one field from another module, and in 63 modules this includes the kind, or SMD or THT. But no blank answer was filled by it.
   - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
     - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
     - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
-  - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
+  - **[A check that no component was missed](spec-beta.md#how-does-the-program-notice-that-it-missed-a-component).** The program counts the components of each document a second time in a simpler way.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
+    - **THT/SMD answers that were worked out by hand** stay in the main table, whether a person or Claude worked them out (d, 2026-12-25). Some right answers come from something that the program can't read, such as the drawings of p1267 or a name in the PDF schematic of p137. If the program has no answer there, its blank doesn't replace the one in the table.
+    - **Fields that somebody left blank on purpose** need the same care. For p1215, the evidence in the table says that the schematic is only started, but the program reads it and says `THT`. The reviewer of the third round found this (2026-12-25). Not decided: how the script recognises such a field.
+    - **Each of these answers has a note** that says who worked it out, and what it is based on. Many old answers don't say who it was. Then the note says so, and doesn't guess.
+    - **Not decided:** how the script recognises such an answer. The table has no field for it. Today, only the wording of the evidence (`comp_basis`) shows that an answer doesn't come from the program.
   - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
 - **What it perhaps adds, or else a later version:**
   - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24). The program already counts such a part if its footprint says that it is for wires, and [crutch-beta.md](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how it recognises it. All others are still missing.
@@ -140,10 +152,65 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected. This also holds for the parts table: if the program takes a chip for a jack, that is wrong, even if the THT/SMD answer stays the same (d, 2026-12-25).
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
-  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished)
-  - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
-  - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
-  - the replaced scripts are gone, and `CLAUDE.md` describes the new program
+  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished). For this program, they mean:
+    - **Read:** a module counts as read if the program can find out from the maker's documents which components it has. This isn't about the THT/SMD answer (d, 2026-12-25).
+    - **The kinds of results** are the THT/SMD answers, the parts table, the generated BOMs and the assembly grades.
+    - **The data behind a result** are the components. It isn't enough that the module's THT/SMD answer is right.
+    - **Comparing with the old scripts:** their saved results in `data/` are enough. The old scripts don't run again for this. d, 2026-12-25: 'I don't want to run the old script ever again if we can avoid it.' The times are known too: their last complete run took 33 minutes for 1,016 modules, and only worked out THT/SMD answers (2026-12-22, [issue 9](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/9)). The beta took 10:48 minutes for 1,161 modules, with all its results (2026-12-24). After more rules had been added, reading everything anew took 11:26 minutes for 1,162 modules, with nothing else running, and gave the same results as the run before (2026-12-25). While the computer was busy, it took 23:47 minutes. A run without any change took 4 minutes.
+  - the new program has replaced the old scripts:
+    - the main table, the website and the backup use its results. Everything that reads a replaced file reads the new one. Otherwise the backup misses files and nobody notices
+    - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
+    - the old scripts are gone, and `CLAUDE.md` describes the new program
+
+**How far the seven conditions are met** (2026-12-25, after the third round of rules. The fourth round isn't built yet.)
+
+| Condition | Met? | What is missing |
+|---|---|---|
+| 1. The program can read more modules than the old scripts | yes | 94 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
+| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below |
+| 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
+| 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
+| 5. The program works reliably | nearly | The same check |
+| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met |
+| 7. The new program has replaced the old scripts | no | Another session does this |
+
+**Where the program and the main table have different answers:**
+
+| Module | Table | Program | Who is right |
+|---|---|---|---|
+| p183 | `both` | `SMD` | the program: one of the six THT parts is an Arduino Nano, and plug-in boards count like panel hardware (d, 2026-12-22) |
+| p1207 | `both` | `SMD` | the program, for the same reason: the sixth part is a plug-in noise board |
+| p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
+| p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
+| p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
+| p884 | `THT` | `both` | the table: the maker's BOM only names THT parts. The two SMD resistors on the front panel have no value, aren't in the BOM, and are only connected to each other. So the front panel gets an entry in `components-skips.tsv` |
+
+**What the comparison with today's results showed** (2026-12-25, with the results of the third round)
+
+*Parts table.* It was compared with `data/part-observations.tsv`.
+
+- **Boards, schematics and iBOMs:** no component is missing, apart from those on boards that the program leaves out on purpose, such as old versions.
+- **BOMs:** most references that are only in the old table are misreadings, such as `DIODES`. Three BOMs lost real components (p301, p562 and p563), and in about ten others, some components have no part number or value. The fourth round corrects these.
+
+*Generated BOMs.* Today, 236 modules have one.
+
+- For 195 of them, the program makes one too. In 139, the components and their values are the same. What the new BOMs lack are pads for testing or for wires, solder bridges and logos. Only two of the test points are parts that somebody can buy (p03 and p281). The pads for wires can stand for a jack or a pot, as described under 'Parts that are connected with wires'.
+- For the other 41, the program makes none, because the maker's own BOM is usable.
+- In p630, today's BOM is wrong and the new one is right: it says `100nF`, like the text on the board, and not `220nF`.
+- In p1055, the program uses version 2 of the board, and today's BOM comes from version 3. In p921 and p1088, a few components are only on a smaller board that the program leaves out. The fourth round corrects p1055, and adds a warning for the other two.
+- In p898, the board holds six copies of the same circuit, so the parts table has each component six times. No other module has such a board.
+
+*Assembly grades.* Today, 500 modules have one.
+
+- 498 of them have one in the new results too. For p1182 and p1183, the maker has only published BOMs. For p73 and p75, the grade is lower, because their files name the same part quite differently.
+- 38 boards have a better grade than today, because the program also finds part numbers in BOMs and schematics.
+- 5 boards have a lower one. In p353, p530 and p1156, that is right: some components have no number, or the BOM names another value. In p1096, the maker has written the same number into two fields, `C914913` and ` C914913` with a space in front. The program takes this for a contradiction and uses neither. That is our mistake, and the fourth round corrects it. In p394, the maker writes `33K$` for `33K`, which the fourth round corrects.
+
+**What the check of the new answers showed** (2026-12-25, with the results of the full run of that day). The program has a THT/SMD answer for 77 modules whose field in the main table is blank. No wrong answer was found among them. One can't be checked: p1153, see [Not decided yet](#not-decided-yet).
+
+- **21 answers rest on gerbers,** 12 of them together with a BOM. All of them are `THT`. A second reader, written only for this check, found no flat pad on any of these boards. No text of these makers mentions SMD. For 11 modules, the README even says that everything is through-hole, for example 'Only through-hole parts' (p464).
+- **The other 56 answers** rest on what the BOM, the schematic or the board says about the components. In most of them, it names packages such as `SO14`, `0805` or `DIL14`. Three more answers than [listed above](#alpha-the-whole-shape-but-rough) rest on the pattern for BOMs that only name THT parts. In p467 and p644, the gerbers show no flat pads, and in p805, the names are those of THT parts.
+- **Two answers are right by our rules, but weak.** The schematic of p476 has three SMD switches, and nothing says how its five resistors and capacitors are soldered. Even if all of them are THT, the answer stays `SMD`. The design of p1202 isn't finished: its board doesn't contain the circuit yet, so `both` only comes from the schematic.
 
 ## Full version: what doesn't exist today
 
@@ -186,7 +253,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
-- **`places.tsv`** has one line for each module, or several if its files are in several local repos. `data/more-places.tsv` in our repo names these other repos. At the moment, this only concerns p29, whose two boards are in repos of their own. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. In our repo, `data/same-hardware.tsv` says which modules these are. At the moment, there are 12 in four groups, for example p904 to p909.
+- **`places.tsv`** has one line for each module, or several if its files are in several local repos. At the moment, this only concerns p29, whose two boards are in repos of their own. The script fills this table from [our list of the files of each module](#our-list-of-the-files-of-each-module). In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. At the moment, there are 12 in four groups, for example p904 to p909.
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo. It is filled from two tables in our repo: `data/skips.tsv`, and `data/components-skips.tsv` for files that only the component program should leave out.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
@@ -198,12 +265,55 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   | `folder` | the whole name of any folder in the path |
   | `folders` | two folders in the path, one directly inside the other, such as `docs/agents` |
   | `begin of name` | the beginning of the name of the file, or of any folder in the path |
+  | `end of file name in folder` | the folder and the end of the file's name, such as `ai/.md`. It fits if the file lies directly in a folder with this name |
 
 If `places.tsv`, `skips.tsv` or `agent-paths.tsv` isn't there, if `agent-paths.tsv` is empty, or if not a single copy can be found, the program stops and says why. Otherwise, it could open files that it must not open, or every module would get a blank.
 
-The program only reads the input folder, and writes only into the output folder. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
+The program only reads the input folder. It writes only into the output folder, and keeps [the results of the run before](spec-beta.md#when-the-program-runs-again) beside it. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
 
 The input folder never goes to GitHub, because the full paths show where our copies are, also those in the private backup.
+
+### Our list of the files of each module
+
+`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it.
+
+**Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis` in `data/modules.tsv`. When the main table takes its answers from the component program, this column will contain the program's own results. Then the program would read them as input, and a wrong assignment would confirm itself in every run.
+
+**Its columns:** those of `places.tsv`, and also `note`. `note` says why a module has an entry of its own kind, for example because its board is in another repo. `places.tsv` is a copy of this list without the notes.
+
+**How the list was made:** once, from the last `places.tsv` that came from the old results (2026-12-25). It contains only paths inside the makers' repos, and never the places of our copies.
+
+**What the script does with it:**
+
+- **It reads neither `comp_basis` nor `data/part-observations.tsv`.** From `data/modules.tsv`, it only takes the module's number, repo, folder, pinned commit and the date of that commit. If modules of the same repo have different commits, the date says which one is the newest. For a repo that is only in the list, the commit comes from `data/inventory.tsv`.
+- **A module that isn't in the list:** what happens depends on whether somebody has to decide something.
+  - **It has its folder to itself:** the script takes the repo and the folder from `data/modules.tsv` and goes on. The module's boards and schematics count as [new](spec-beta.md#what-if-nobody-has-decided-yet-where-a-document-belongs), and `fill-report.tsv` names the module.
+  - **It shares its folder with other modules, or the list gives a file in its folder to another module:** nobody knows yet which files are the new module's. The script names the module and stops before it changes the input folder. Otherwise, the module could lose its files to the other one, and nobody would notice. In p381's folder, for example, there are nine files that p380 uses too.
+
+  So whoever adds a module to `data/modules.tsv` only adds a line here if the folder doesn't show which files belong to it. Modules whose documents are on a web page and not in a repo aren't in the list, and the script doesn't stop because of them (p1146 and p1265).
+- **A file from the folder of another module:** if the list gives it to a module, the module that the folder belongs to loses it, unless the list names the file there too.
+- **Entries that no longer fit:** the script names modules that are only in the list, modules whose repo is different in both tables, and files that no longer exist in the maker's repo.
+- **New boards and schematics are still reported.** The list says what somebody has decided, or what we used before. A board in a module's folder that isn't in the list is [new](spec-beta.md#what-if-nobody-has-decided-yet-where-a-document-belongs). Boards that were new when the list was made aren't in it, so they stay new until somebody decides.
+
+**What happens to the other tables:**
+
+| Table in `data/` | What it says | What happens to it |
+|---|---|---|
+| `more-places.tsv` | files of a module in another repo, or under an unusual name | the new list takes it over, with its notes |
+| `same-hardware.tsv` | modules that only differ in their firmware | the new list takes it over, with its notes |
+| `comp_pins.tsv` | which of several files is the module | the new list takes over which files count. The files that don't count go into `components-skips.tsv`, with the same reason |
+| `bom-links.tsv`, `html-boms.tsv` | links to the makers' BOMs | they stay, because the website needs them, but this script no longer reads them. The new list has the files. If somebody finds a BOM outside of the module's folder later, it has to be added to both |
+| `skips.tsv`, `components-skips.tsv` | files that no module needs | they stay an input, see below |
+| `skip-panels.tsv` | the module that a folder in `skips.tsv` belongs to | it stays an input |
+
+**Folders in `skips.tsv` that belong to a module:** this table also names folders that only have no module of their own, for example 'control sub-board, pooled in the X row'. The program must not skip them. So the script leaves an entry of `skips.tsv` out of the input if one of these is true:
+
+1. `skip-panels.tsv` says which module the folder belongs to.
+2. The reason doesn't say that nobody needs the folder, with words such as 'superseded', 'backup' or 'experiment', and the folder is inside the folder of a module, or our list gives one of its files to a module.
+
+All other entries are skipped. If our list names a single file in such a folder, this file still counts for its module, because [an entry for the file itself](spec-beta.md#which-module-does-a-document-belong-to) comes before one for its folder. An example is the BOM in an old version's folder that we link to.
+
+None of these tables is deleted yet, because old scripts still read some of them. The change of the main table to the new program also removes what nobody reads any more.
 
 **Where the alpha gets the input from:** everything except `places.tsv` existed already, in or through `data/repofile.py` and in `data/skips.tsv`. The script that fills the input folder must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
 
@@ -211,12 +321,13 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 
 ## Not decided yet
 
+- What a full check consists of until the new program takes over. `CLAUDE.md` says that finished work only goes to `main` after a full check, and that every module is run again with `data/rerun_rows.py` for it. But that is the old script, and d doesn't want to run it again: 'I don't want to run the old script ever again if we can avoid it' (2026-12-25). The rule about how much to check after a change to the scripts also uses it. This has to be decided before the next work goes to `main`, also before the branch with this page is merged.
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
-- How THT/SMD answers given by hand pass over to the rules. The beta needs this. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
+- When the rules take over from a THT/SMD answer that was given by hand. d has decided that such an answer stays as long as the program has none (2026-12-25), but not when it ends. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - Whether logos should be counted.
 - Whether `chip` and `transistor` become one kind (d's idea, 2026-12-25). For the THT/SMD answer, the program needs a difference, because a THT transistor beside SMD components doesn't lead to `both`, but a THT chip does. But it only depends on the package, such as `TO-92` or `DIP-8`. So the kind can get one name, if the program looks at the package for the answer. It would also be more correct: a voltage regulator such as `78L05` is a chip, although the program calls it a transistor. The names only matter to people when they see them in a BOM on the website, so this can wait until then.
 - How the main table shows modules whose maker has only published a schematic that names no packages, about 125 modules. In the main table, the column `components` has no precedent for this case: it can stay blank or get a label of its own, such as `no layout`. d was asked on 2026-12-25.
-- Whether the program may use the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). d asked first whether other documents can settle these modules (2026-12-25), and for twelve of thirteen they do. So the question only decides p1153 and modules that are added later. Until d answers, the pattern stays on the page.
+- Whether the answer `THT` of p1153 goes into the main table. It rests only on the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), and nothing else confirms it. The pattern itself stays. d decides about the answer together with all other changed answers.

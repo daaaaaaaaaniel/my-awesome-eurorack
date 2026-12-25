@@ -11,15 +11,15 @@ from common import (Problem, atomic, code_stamp, digest, encode, message, option
                     parallel, read_json, read_table, state_dir, tsv)
 from parts_table import (DETAIL, MD, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
-from patterns import placeholder
-from solder import builder_needs, choose, completed, conclusions, factory_marks, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
+from patterns import footprint_name, placeholder, valkey
+from solder import bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents rest_tht'.split()+REPORTING
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
-GRADES = ('module board grade reason smd not_in_placement graded identified '+ ' '.join(NUMBERS)
+GRADES = ('module board grade reason smd unclear not_in_placement graded identified '+ ' '.join(NUMBERS)
           +' placement_files improve').split()+REPORTING
 BOM = ('module document kind count references value footprint component_kind soldered '
        'missing_on_boards missing_in_schematics').split()+[k for k in DETAIL if k not in
@@ -79,7 +79,7 @@ def usable(named,unnamed,drawn):
 def maker_supplied(docs,parts):
     def rows(*kinds):
         return [r for d in docs if d['kind'] in kinds and d['status']=='readable'
-                for r in parts[key(d)] if r['component_kind'] not in IGNORE]
+                for r in parts[key(d)] if r['component_kind'] not in (*IGNORE,'chip socket')]
     if not any_bom(docs,parts):
         return False
     bom=rows('BOM','iBOM')
@@ -144,14 +144,97 @@ def generate(module,docs,parts,excluded):
 
 
 # spec-beta.md: Assembly grade
-def eligible_smd(row):
-    return (row['soldered'] in ('SMD','SMD or THT') and row['component_kind'] not in IGNORE and
+def eligible(row):
+    return (row['component_kind'] not in IGNORE and
             not set(row['marks'].split(' | ')) & {'not fitted','not in BOM','not in placement file'})
+
+
+def eligible_smd(row):
+    return row['soldered'] in ('SMD','SMD or THT') and eligible(row)
+
+
+def is_unclear(row):
+    return row['soldered']=='unknown' and row['component_kind']!='panel hardware' and eligible(row)
 
 
 def supplier_sources(board,docs):
     return [d for d in docs if d['status']=='readable' and (d['kind'] in ('BOM','schematic','iBOM')
-            or (d['kind']=='placement file' and d['placement_board']==board['document']))]
+            or (d['kind']=='placement file' and (board is None or d['placement_board']==board['document'])))]
+
+
+# crutch-beta.md: General names of parts
+def same_part(first,second):
+    """(reference, value, footprint) of a component on the board and of one in another document"""
+    def bare(text):
+        return re.sub(r'[\W_]','',text.casefold())
+    names=[bare(footprint_name(part[2])) for part in (first,second)]
+    if refkey(first[0])!=refkey(second[0]) or '' in (first[0].strip(),*names) or names[0]!=names[1]:
+        return False
+    a,b=(part[1].casefold().strip() for part in (first,second))
+    if valkey(a)[:1]==valkey(b)[:1]=='#':
+        return False
+    def contains(text,part,where=''):
+        return bool(re.search(where+re.escape(part)+(r'(?!\d)' if part[-1:].isdigit() else ''),text))
+    # A number alone, such as `4001`, can also be the name of a part.
+    for amount,other in ((a,b),(b,a)):
+        if valkey(amount).startswith('#') and not amount.isdigit():
+            return contains(other,amount,'^')
+    return contains(a,b) or contains(b,a) or not all(re.search(r'\d',v) for v in (a,b))
+
+
+class Numbers(Matches):
+    """The rows of other documents whose numbers count for a component"""
+    def of(self,ref,row):
+        same=self.matches(ref,row)
+        return same+[r for r in self.index.get(refkey(ref),()) if not any(r is s for s in same) and
+                     same_part((ref,row['value'],row['footprint']),(ref,r['value'],r['footprint']))]
+
+
+def count_numbers(result,target,sources,parts):
+    numbers,count=Numbers(parts_of(sources,parts)),Counter()
+    for ref,r in target:
+        candidates=[r]+numbers.of(ref,r)
+        fields={k for k in NUMBERS if any(other[k].strip() for other in candidates)}
+        count.update(fields)
+        if fields:
+            count['identified']+=1
+    for k in NUMBERS+['identified']:
+        result[k]=count[k]
+
+
+def set_grade(result,fixes=()):
+    if not result['graded']:
+        result['grade']='no-smd'
+    elif fixes:
+        result.update(grade='needs-cleanup',improve=join(fixes)+' or supply a matching placement file')
+    elif result['identified']<result['graded']:
+        result.update(grade='cpl-ready',improve='add a part or order number for '+
+                      str(result['graded']-result['identified'])+(' parts' if result['unclear'] and not result.get('board') else ' SMD parts'))
+    else:
+        result['grade']='parts-identified'
+    return result
+
+
+def grade_placement(module,docs,parts,placed,excluded,helping=()):
+    """The program can't read any board of the module. `placed`: the rows of its placement files, completed by the other documents"""
+    sources=supplier_sources(None,[*docs,*helping])
+    found=[(ref,r) for ref,r in individuals(placed) if eligible(r)]
+    smd=[p for p in found if eligible_smd(p[1])]
+    if not any(r['soldered']=='SMD' for _,r in smd):
+        smd=[]
+    unclear=[p for p in found if is_unclear(p[1])]
+    result=dict(module=module,smd=len(smd),unclear=len(unclear),not_in_placement=0,graded=len(smd+unclear),
+                placement_files=join(d['document'] for d in sources if d['kind']=='placement file'),
+                **evidence(docs,sources,excluded))
+    count_numbers(result,smd+unclear,sources,parts)
+    return grade_from_placement(result)
+
+
+def grade_from_placement(result):
+    if result['unclear'] and not result['smd']:
+        result.update(reason='nothing says whether the components are SMD',improve='say which components are SMD')
+        return result
+    return set_grade(result)
 
 
 def grade(module,board,docs,parts,excluded,helping=()):
@@ -171,18 +254,9 @@ def grade(module,board,docs,parts,excluded,helping=()):
         smd=[]          # the builder can use THT parts for all of them
     covered=[(ref,r) for ref,r in smd if cpl.matches(ref,r)]
     target=covered or smd
-    result.update(smd=len(smd),not_in_placement=len(smd)-len(covered),graded=len(target),
+    result.update(smd=len(smd),unclear=sum(is_unclear(r) for _,r in individuals(parts[key(board)])),not_in_placement=len(smd)-len(covered),graded=len(target),
                   placement_files=join(d['document'] for d in placement))
-    numbers=Matches(parts_of(sources,parts))
-    count=Counter()
-    for ref,r in target:
-        candidates=[r]+numbers.matches(ref,r)
-        fields={k for k in NUMBERS if any(other[k].strip() for other in candidates)}
-        count.update(fields)
-        if fields:
-            count['identified']+=1
-    for k in NUMBERS+['identified']:
-        result[k]=count[k]
+    count_numbers(result,target,sources,parts)
     refs=[refkey(ref) for ref,_ in target]
     fixes=[]
     if not covered:
@@ -193,16 +267,7 @@ def grade(module,board,docs,parts,excluded,helping=()):
         if board['document'].lower().endswith(('.kicad_pcb','.kicad_pcb-bak')) and any(
                 r['mounting']!='SMD' for _,r in target):
             fixes.append('mark every SMD footprint as SMD in KiCad')
-    if not target:
-        result['grade']='no-smd'
-    elif fixes:
-        result.update(grade='needs-cleanup',improve=join(fixes)+' or supply a matching placement file')
-    elif count['identified']<len(target):
-        result.update(grade='cpl-ready',improve='add a part or order number for '+
-                      str(len(target)-count['identified'])+' SMD parts')
-    else:
-        result['grade']='parts-identified'
-    return result
+    return set_grade(result,fixes)
 
 
 # spec-beta.md: When the program runs again
@@ -224,8 +289,8 @@ def calculate(module,all_docs,all_parts,old,stamps):
 
     full=completed(parts)
     kind,selected,rows,reason=choose(docs,full)
-    rest=[]
-    if kind=='BOM':
+    named,rest=rows,[]
+    if kind in ('BOM','schematic'):
         rows,rest=rest_as_tht(rows)
     chosen={key(d) for d in selected}
     fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
@@ -242,24 +307,40 @@ def calculate(module,all_docs,all_parts,old,stamps):
             value,why='THT',''
         else:
             value,why,possible=conclusions(rows,shared)
+            if kind=='BOM' and value=='THT':
+                enough=bom_is_enough(named,schematics,gerbers_show_tht(docs,len(selected)))
+                if not enough:
+                    value,why='','incomplete · the BOM names no chip and no transistor, so it can leave out SMD components'
+                elif len(enough)>1:
+                    more=[d for d in docs+helping if d['kind']==enough[1] and d['status']=='readable']
+                    return dict(module=module,answer=value,reason='',source=join(enough),
+                                documents=join(d['document'] for d in selected_too+more),
+                                **dict(evidence(docs,selected_too+more,excluded),rest_tht=join(rest)))
             if settled_by_gerbers(value,possible,docs,len(selected)):
                 return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
                             documents=join(d['document'] for d in selected_too+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','kind_by_letters','variants','own_facts']
-    reuse('answer',[stamps['answer'],kind,names,shared,details,reason,settled,
+    schematics=[r for d in docs+helping if d['kind']=='schematic' and d['status']=='readable' for r in full.get(key(d),())] if kind=='BOM' else []
+    reuse('answer',[stamps['answer'],[[r[k] for k in ('component_kind','variants')] for r in schematics],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
-                    [[p[k] for k in needed] for p in rows]],answer)
+                    [[p[k] for k in needed] for p in rows],[p['component_kind'] for p in named]],answer)
     supplied=maker_supplied(docs,parts)
     drawings=[d for d in docs if d['kind'] in ('board','schematic')]
     reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,
                   [] if supplied else parts_of(drawings,parts)],lambda:generate(module,docs,parts,excluded))
     boards=[d for d in docs if d['kind']=='board']
+    placement=[d for d in docs if d['kind']=='placement file' and d['status']=='readable']
+    if placement and not any(d['status']=='readable' for d in boards):
+        placed,sources=parts_of(placement,full),supplier_sources(None,docs+helping)
+        reuse('grade/',[stamps['grade'],placed,sources,evidence(docs,[],excluded),parts_of(sources,parts)],
+              lambda:grade_placement(module,docs,parts,placed,excluded,helping))
+        return cache
     for d in boards or [None]:
         label='grade/'+d['document'] if d else 'grade/'
         sources=supplier_sources(d,docs+helping) if d else []
-        fields=['document','kind','references','value']+NUMBERS
+        fields=['document','kind','references','value','footprint']+NUMBERS
         reused=[ [p[k] for k in fields] for p in parts_of(sources,parts)
                 if p['kind']=='placement file' or any(p[k] for k in NUMBERS)]
         reuse(label,[stamps['grade'],d,parts[key(d)] if d else [],sources,

@@ -173,7 +173,7 @@ class Readers(unittest.TestCase):
 
     def test_outright_words(self):
         c=pt.Classifier()
-        self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole'})
+        self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole','thru hole'})
         # '2 54 mm' only suggests THT, so the name of the library counts more.
         self.assertEqual(c.identify(dict(footprint='Strip_SMD:Strip_P2.54mm'),'J1')[1],'SMD')
 
@@ -268,6 +268,37 @@ class Readers(unittest.TestCase):
         self.out=common.Reading(self.words)
         self.assertEqual(len(self.read('Ref,Val,PosX,PosY,Side\nC1,1u,1,2,top\nC2,1u,,,top\n','pos.csv','placement file')),1)
         self.assertEqual((self.out.skipped,sorted(self.out.warnings)[-1]),(1,'left out, no position: C2'))
+
+    def test_single_space_before_a_column(self):
+        text='\n'.join(['Ref   Value     Package   Rot']+[f'R{i}    {i}k        R_0805    90' for i in range(1,6)]+['C1    Electroly C_0805    0 x'])
+        rows=patterns.layout(text,single_spaces=True)
+        self.assertEqual(rows[-1],['C1','Electroly','C_0805','0 x'])
+        self.assertEqual(patterns.layout(text)[-1],['C1','','Electroly C_0805','0 x'])       # as in a PDF
+        self.assertEqual(patterns.layout('A  B  C\nx y  z',single_spaces=True)[1],['x y','','z'])      # too few lines for a column
+
+    def test_maker_notes(self):
+        self.read('Reference,Value,Notes\nR1,10k,SMD only\nR2,1k,-\n')
+        self.assertEqual([r.get('maker_notes','') for r in self.out.rows],['SMD only',''])
+        # Only from BOMs
+        self.assertEqual([k for _,k,_ in self.out.custom([('Notes','x'),('MPN','y')])],[None,'part_number'])
+        self.out=common.Reading(self.words)
+        self.read('Ref,Val,PosX,PosY,Side,Notes\nC1,1u,1,2,top,SMD only\n','pos.csv','placement file')
+        self.assertNotIn('maker_notes',self.out.rows[0])
+
+    def test_diy_layout_creator(self):
+        def item(name,inside):
+            return f'<diylc.{name}>{inside}</diylc.{name}>'
+        designs.diylc(('<project><title/><components>'+item('semiconductors.TransistorTO92','<name>Q1</name><value>BC547</value>')+
+                       item('passive.Resistor','<name>R1</name><value value="5.6" unit="K"/>')+item('passive.Resistor','<name>R2</name><value value="100.0" unit="K"/>')+
+                       item('passive.PotentiometerPanel','<name/><resistance value="1.0" unit="M"/>')+item('semiconductors.LEDSymbol','<name>D4</name>')+
+                       item('passive.ResistorSMD','<name>R3</name>')+item('connectivity.TraceCut','<name>Cut1</name>')+item('boards.Breadboard','')+item('boards.VeroBoard','<name>B</name>')+item('tube.TubeSocket','<name>V1</name>')+
+                       '</components></project>').encode(),self.out)
+        self.assertEqual([(r['references'],r['value'],r['footprint'],r['mounting']) for r in self.out.rows],
+                         [('Q1','BC547','Transistor TO92','THT'),('R1','5.6K','Resistor','THT'),('R2','100K','Resistor','THT'),
+                          ('','1M','Potentiometer Panel','THT'),('D4','','LED Symbol','THT'),('R3','','Resistor SMD','SMD')])
+        self.assertEqual((self.out.info['drawn_on'],sorted(self.out.warnings)),('stripboard',['left out, unknown class diylc.tube.TubeSocket']))
+        with self.assertRaises(common.Problem):
+            designs.diylc(b'<html/>',self.out)
 
     def test_references_in_one_line(self):
         for names in (['R1'],[''],['',''],['R1','','R2'],['A,B','R1'],['a\\','b, c',''],['a\\,','\\'],['x\\\\,y'],['',',','']):

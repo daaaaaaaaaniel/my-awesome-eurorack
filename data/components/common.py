@@ -21,11 +21,11 @@ MAX_CELLS = 2_000_000
 DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads connected "
          "mounting marks side manufacturer part_number lcsc mouser digikey "
-         "tayda other_order_number title description tolerance voltage power notes").split()
+         "tayda other_order_number title description maker_notes tolerance voltage power notes").split()
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
-           "gerbers previous out_of_date saved_fingerprint tables").split()
+           "gerbers drawn_on previous out_of_date saved_fingerprint tables").split()
 
 
 class Problem(ValueError):
@@ -146,7 +146,6 @@ class Words:
 
         self.plain = outright_words(rows('component-words'))
         self.says = {norm(r['word']): r['soldered'] for r in rows('component-words') if r['word'] in self.plain}
-        self.says['thruhole'] = 'THT'
         self.letters = {r['letters'].upper() for r in rows('reference-letters')}
 
     def outright(self, s):
@@ -202,6 +201,7 @@ def blocked(name, rules):
     for kind, word in rules:
         if ((kind == 'file' and parts[-1] == word)
             or (kind == 'end of file name' and parts[-1].endswith(word))
+            or (kind == 'end of file name in folder' and parts[-2:-1] == [word.split('/')[0]] and parts[-1].endswith(word.split('/')[1]))
             or (kind == 'folder' and word in parts[:-1])
             or (kind == 'folders' and ('/' + word + '/') in ('/' + '/'.join(parts[:-1]) + '/'))
             or (kind == 'begin of name' and any(p.startswith(word) for p in parts))):
@@ -219,7 +219,8 @@ def inputs(root, repos=None):
             raise Problem("missing " + name + ".tsv")
     rules = [(r['kind'], r['text'].casefold()) for r in
              read_table(root/'agent-paths.tsv', ('kind','text'))]
-    if not rules or any(not s or k not in {'file','end of file name','folder','folders','begin of name'}
+    if not rules or any(not s or k not in {'file','end of file name','end of file name in folder','folder','folders','begin of name'}
+                        or k == 'end of file name in folder' and s.count('/') != 1
                         for k,s in rules):
         raise Problem("empty or invalid agent-paths.tsv")
     places, skips = [], []
@@ -240,10 +241,13 @@ def inputs(root, repos=None):
     raise Problem("no copy found in the indexed repos")
 
 
+CURRENT = HERE/'current'         # the results of the newest run
+
+
 def options():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--input', type=Path, required=True)
-    p.add_argument('--output', type=Path, required=True)
+    p = argparse.ArgumentParser(description='README.md in this folder describes how to run the program.')
+    p.add_argument('--input', type=Path, default=HERE/'input', help='default: input/ beside the code')
+    p.add_argument('--output', type=Path, default=CURRENT, help='default: current/ beside the code. Another folder is only for trials')
     args = p.parse_args()
     if args.output.resolve().is_relative_to(args.input.resolve()):
         p.error('please use an output folder outside the input')
@@ -398,7 +402,9 @@ class Reading:
         self.rows.append(row)
 
     def custom(self, items):
-        return [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+        # spec-beta.md: What does the program save? The maker's notes only come from BOMs.
+        meanings = [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+        return [(k,None if key=='maker_notes' else key,v) for k,key,v in meanings]
 
 
 # spec-beta.md: How does the program read boards, schematics and iBOMs?

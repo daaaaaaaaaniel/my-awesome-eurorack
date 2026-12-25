@@ -70,6 +70,58 @@ class Update(unittest.TestCase):
         self.assertEqual(snapshot(self.out),snapshot(self.root/'new'))
         shutil.rmtree(self.root/'new')
 
+    def test_one_archived_run(self):
+        home=self.root/'data/components'
+        def update(code=0):
+            done=subprocess.run([sys.executable,'-B','data/components/update.py','--input','input'],cwd=self.root,
+                                stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            self.assertEqual(done.returncode,code)
+        def text(folder):
+            return (home/folder/'parts-table.tsv').read_text()
+        def folders():
+            return sorted(p.name for p in home.iterdir() if p.is_dir())
+        def value(new):
+            self.files['unit/BOM.csv']=f'Ref,Value,MPN\nR1,{new},abc\n'
+            self.refresh()
+        update()
+        self.assertEqual(folders(),['current'])                 # nothing to archive yet
+        first=text('current')
+        value('5k6')
+        update()
+        self.assertEqual(folders(),['current','previous'])
+        self.assertEqual(text('previous'),first)
+        self.assertFalse((home/'previous/.state').exists())
+        second=text('current')
+        # A folder with another name is left alone.
+        shutil.copytree(home/'previous',home/'checkpoint')
+        update()                                                # nothing changed, so the archive stays
+        self.assertEqual((text('previous'),text('current')),(first,second))
+        value('8k2')
+        update()
+        self.assertEqual((folders(),text('previous'),text('checkpoint')),(['checkpoint','current','previous'],second,first))
+        shutil.rmtree(home/'checkpoint')
+        # An interrupted run leaves the last complete results in the archive.
+        third,places=text('current'),self.places.read_text()
+        self.places.write_text('wrong\n')
+        update(1)
+        self.assertEqual(text('previous'),second)
+        (home/'current/parts-table.tsv').write_text('half\n')
+        self.places.write_text(places)
+        value('9k1')
+        update()
+        self.assertEqual((folders(),text('previous')),(['current','previous'],third))
+        # A change in a single file of a subfolder counts too.
+        file=next((home/'current/saved').glob('*.tsv'))
+        good=file.read_text()
+        file.write_text('older\n')
+        shutil.rmtree(home/'current/.state')
+        update()
+        self.assertEqual(file.read_text(),good)
+        self.assertEqual((home/'previous'/file.relative_to(home/'current')).read_text(),'older\n')
+        third=text('previous')
+        self.update('trial')                                    # a trial has no archive and touches neither of them
+        self.assertEqual((folders(),text('previous')),(['current','previous'],third))
+
     def test_a_long_repo_does_not_hold_up_the_others(self):
         start = time.monotonic()
         done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))

@@ -149,13 +149,35 @@ def reference_column(cells, named=False):
 
 
 # crutch-beta.md: Columns in a PDF or a text file
-def layout(text, notices=None):
+def layout(text, notices=None, single_spaces=False):
+    """`single_spaces`: in a text file, one space also separates two cells if the next word begins where a column begins."""
     lines = []
     for line in text.splitlines():
         cells = [(m.start(),m.end(),m[0]) for m in re.finditer(r'[^ ]+(?: [^ ]+)*', line)]
         if cells:
             lines.append(cells)
+    if single_spaces:
+        begins = column_starts([[start for start,_,_ in cells] for cells in lines if len(cells)>=3])
+        columns = {place for place,n in begins.items() if n>=begins.enough}
+        lines = [[part for cell in cells for part in split_at(cell,columns)] for cells in lines]
     return into_columns(lines,notices)
+
+
+class Starts(Counter):
+    enough = 0
+
+
+def column_starts(lines):
+    """How many lines have the beginning of a cell at each place, and how many make a column. `lines`: with three or more cells"""
+    begins = Starts(place for starts in lines for place in set(starts))
+    begins.enough = max(3,len(lines)*12/100)
+    return begins
+
+
+def split_at(cell,columns):
+    start,end,text = cell
+    places = [start,*(start+m.end() for m in re.finditer(' ',text) if start+m.end() in columns),end+1]
+    return [(a,b-1,text[a-start:b-1-start]) for a,b in zip(places,places[1:])]
 
 
 def into_columns(lines, notices=None):
@@ -229,10 +251,8 @@ def placed_words(pages, notices=None):
             else:
                 result.append((left,right,text))
         return result
-    wide = [row for row in map(cells,lines) if len(row)>=3]
-    begins = Counter(place for row in wide for place in {round(c[0]) for c in row})
-    enough = max(3,len(wide)*12/100)
-    columns = [p for p in begins if begins[p]+max(begins[p-1],begins[p+1])>=enough]
+    begins = column_starts([[round(c[0]) for c in row] for row in map(cells,lines) if len(row)>=3])
+    columns = [p for p in begins if begins[p]+max(begins[p-1],begins[p+1])>=begins.enough]
     return into_columns([cells(line,columns) for line in lines],notices)
 
 
@@ -406,7 +426,32 @@ def library_name(text):
 
 # spec-beta.md: How does the program find a word in a name?
 def word_tokens(name):
-    return re.findall(r'[^\W\d_]+|\d+',name.casefold())
+    return re.findall(r'[^\W\d_]+|\d+|×',without_sizes(name.casefold()))
+
+
+# crutch-beta.md: Words in names (Sizes aren't pin headers)
+def without_sizes(name):
+    """`×` instead of an `x` that belongs to a size. No entry of the word list has this sign."""
+    def sign(m):
+        left = re.search(r'(?:\d[.,])?\d+$',name[:m.start()])[0]
+        right = re.match(r'(\d+(?:[.,]\d+)?)\s*(mm)?',name[m.end():])
+        return '×' if re.search('[.,]',left+right[1]) or right[2] else m[0]
+    return re.sub(r'(?<=\d)[\W_]*x[\W_]*(?=\d)',sign,name) if 'x' in name else name
+
+
+# crutch-beta.md: Sockets of chips
+CHIP_SOCKET = re.compile(r'\b(?:(?:ic|dip|dil)(?: \d+)?(?: pins?)?|\d+ pins?(?: \d+)?) sockets?\b')
+SOCKET_SIZE = re.compile(r'(?:(?:ic|dip|dil|pins?|sockets?|\d{1,2}) )+')
+
+
+def chip_or_socket(value,footprint,description,letters):
+    """`chip` or `chip socket`, if one of the texts names the socket of a chip. `letters`: those of the reference"""
+    value,*others = (' '.join(word_tokens(t)) for t in (value,footprint_name(footprint),description))
+    if not any(map(CHIP_SOCKET.search,(value,*others))):
+        return ''
+    size = SOCKET_SIZE.fullmatch(value+' ') and re.search(r'\d|socket',value)
+    only = letters in ('SK','SKT','SOCKET') or CHIP_SOCKET.search(value) or size or not value and CHIP_SOCKET.search(others[1])
+    return 'chip socket' if only else 'chip'
 
 
 # crutch-beta.md: Where a table begins and ends
@@ -496,7 +541,7 @@ def text_tables(text, ext, notices=None):
         return
     if ext=='pos':
         text = re.sub(r'(?m)^# (?=\S)', '  ',text)
-    yield layout(text,notices)
+    yield layout(text,notices,single_spaces=True)
 
 
 def poppler(data, how):
@@ -571,7 +616,7 @@ def name_reason(path,kind,files=()):
 
 
 # crutch-beta.md: Versions
-VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+)*)([a-z]?)',re.I)
+VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+|_\d{1,2}(?![^\W_]))*)([a-z]?)',re.I)
 BACKUP = re.compile(r'backup|autosave|-bak',re.I)
 
 
@@ -591,7 +636,7 @@ def version(path):
         if not part or part=='/':
             continue
         for match in VERSION.finditer(part):
-            fields = list(map(int,match[1].split('.')))
+            fields = list(map(int,re.split('[._]',match[1])))
             while len(fields)>1 and fields[-1]==0:
                 fields.pop()
             numbers.append((tuple(fields),match[2]))

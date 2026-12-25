@@ -6,10 +6,13 @@ An external agent wrote the first version, the alpha, from `spec-alpha.md` and `
 
 `compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
 
-The program now runs on the rules of the beta up to 25 December 2026. Two things have changed in its files since the alpha:
+The program now runs on the rules of the beta up to 25 December 2026. These things have changed in its files since the alpha:
 
 - Equal components of a document share one line in `saved/`, and positions on the board aren't saved any more.
-- `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where.
+- `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where. The names of footprints and the numbers of pins on the boards of all modules fill gaps too. The column then says `boards of other modules`.
+- The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The program only uses it for SMD or THT, and only if nothing else shows this. The column `own_facts` then says what the row looked like before. The field `notes` is something else: there, the program says what it noticed in a row.
+- Files of DIY Layout Creator (`.diy`) are read as `layout drawing`, a kind of document of their own. The program only uses one if it can read no board and no iBOM of the module. It makes no BOM from it. The column `drawn_on` in `extraction-report.tsv` says whether it is for a stripboard, a perfboard or a breadboard.
+- `grades.tsv` can have a line without a board. The grade then comes from the placement files, because the program can't read any board of the module. The column `unclear` counts the components for which no document says whether they are SMD.
 
 ## Files outside this folder that must stay
 
@@ -20,17 +23,21 @@ The component program needs the files below, although they aren't in `data/compo
 | File | What it is for |
 |---|---|
 | `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. **It is the only script in `data/` that the program needs,** and `docker/run.sh` needs it too |
-| `data/modules.tsv` | the modules, their repos and folders, and the files that today's answers come from (`comp_basis`). `compare_table.py` and `diagnose.py` read it too |
+| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it. `compare_table.py` and `diagnose.py` read it too |
+| `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
 | `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |
 | `data/skips.tsv` | folders and files that don't belong to a module |
-| `data/components-skips.tsv` | files that no module can use for its components |
+| `data/components-skips.tsv` | files that no module can use for its components, also the boards that a person has ruled out in `comp_pins.tsv` |
 | `data/skip-panels.tsv` | which module a folder from `skips.tsv` belongs to after all |
-| `data/comp_pins.tsv` | which of several files belong to a module, if a person has decided it |
-| `data/more-places.tsv` | further repos and files of a module that a person has named |
-| `data/same-hardware.tsv` | modules that share the same hardware |
-| `data/html-boms.tsv` | BOMs whose names don't show that they are BOMs |
-| `data/bom-links.tsv` | our links to BOMs |
-| `data/part-observations.tsv` | the old parts table. It shows which files belong to a module, for example inside archives. Only an old script writes it, and that one doesn't run any more (d, 2026-12-25). So nothing can make this file again, except from git |
+
+**When you add a module to `data/modules.tsv`,** also add a line to `data/module-files.tsv`. Otherwise, `fill_input.py` names the module and stops.
+
+- `folder` is the module's folder in the repo, and a dot stands for the whole repo. If several modules share the folder, it stays empty for all of them, and `files` has to name the files of each one.
+- `files` names all schematics, and also every file that the folder alone doesn't give to the module. A board or schematic that isn't named counts as new.
+- If you name a file from the folder of another module, that module loses it. If both use it, name it for both.
+- `fill-report.tsv` in the input folder says which lines of the list no longer fit.
+
+**`fill_input.py` no longer reads these tables** (2026-12-25): `comp_pins.tsv`, `more-places.tsv`, `same-hardware.tsv`, `html-boms.tsv`, `bom-links.tsv` and `part-observations.tsv`, all in `data/`. Other scripts and the website still use some of them.
 
 **For the program itself (`update.py`).**
 
@@ -58,21 +65,22 @@ The program doesn't need the file lists in `data/trees/`. Only the old scripts u
 
 `diagnose.py` is a separate tool that we only use during development. It lists what the program couldn't use, such as headings and words that aren't in the word lists, so that somebody can look for patterns. It changes no result, and the program doesn't need it.
 
-Run it after `update.py`, in the same container and with the same two folders. It takes about four minutes.
+Run it after `update.py`, in the same container. It takes about four minutes.
 
 ```sh
-python3 data/components/diagnose.py --input data/components/input --output data/components
+python3 data/components/diagnose.py
 ```
 
-It writes five files into the folder `diagnosis/` in the output folder:
+It writes six files into `data/components/current/diagnosis/`:
 
 - `bom-headings.tsv`: every different heading in the BOMs, what the program takes it for, and samples of the cells below it
 - `bom-columns.tsv`: every column of every BOM, with three of its cells
 - `boms-not-read.tsv`: files that are called a BOM, but in which the program found no table
 - `unknown-words.tsv`: words that the word list doesn't contain, only from components whose kind or soldering is open
 - `open-components.tsv`: these components themselves, only from modules without an answer
+- `boards-disagree.tsv`: components in BOMs and schematics where the program says SMD or THT, but the boards of at least two other makers show the opposite for the same footprint name. Either the maker or the program is wrong there. Names without a digit don't count
 
-A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In the last two files, these modules come first.
+A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In `unknown-words.tsv` and `open-components.tsv`, these modules come first.
 
 ## Run the program
 
@@ -87,22 +95,26 @@ It needs Linux with Python 3.12 or later, openpyxl, xlrd and Poppler's `pdftotex
 2. Run the program, with the copies connected read-only and without internet:
 
    ```sh
-   docker run --rm --network none -v "$PWD":/repo -v STORE:/file-store:ro -v BACKUP:/backup:ro -w /repo eurorack-linux python3 data/components/update.py --input data/components/input --output data/components
+   docker run --rm --network none -v "$PWD":/repo -v STORE:/file-store:ro -v BACKUP:/backup:ro -w /repo eurorack-linux python3 data/components/update.py
    ```
 
    `python3 data/repofile.py --stats` shows the two folders `STORE` and `BACKUP`. `docker/run.sh` works too, but it connects the store so that it can be changed, and it has internet.
 
 - **Input folder:** `data/components/input/`. [phases.md](../../spec/components/phases.md#the-form-of-the-input) describes what has to be in it. `fill-report.tsv` in the same folder names everything that `fill_input.py` left out or had to decide. The program doesn't read it. The folder must never go to GitHub, because it shows where our copies of the makers' files are.
-- **Output folder:** `data/components/`, beside the code. d decides first which results may be pushed.
+- **Results:** `data/components/current/`. Every run uses this folder and brings it up to date, so nobody has to name one. d decides first which results may be pushed.
+- **The run before that:** `data/components/previous/`. `update.py` keeps this one older run by itself, to save disk space, and the next run replaces it (d, 2026-12-25). The program never reads it; it is only there to compare with. **If an older run is still needed,** give its folder another name that says what it is for, such as `checkpoint-2026-12-25/`. The program leaves such a folder alone. If a run changes no result, the archive stays as it is. It doesn't have `.state/`, which only saves time in the next run. While a run is going on, or after one that was interrupted, there is also a folder `previous.copy/`. The next complete run tidies it up.
+- **Trials:** `--output FOLDER` writes into another folder, without an archive. Delete that folder when nobody needs the trial any more.
 - **Git ignores everything in `data/components/` except the code** (see `.gitignore` there), so neither the input nor a result gets committed by accident.
 
-To run one step at a time, use the same command with `find.py`, `extract.py`, `parts_table.py` and `results.py`, in that order. Keep the same private output folder. Run the full command again after a change. The index must give the current fingerprint for each copy. At most two repositories run at once.
+To run one step at a time, use the same command with `find.py`, `extract.py`, `parts_table.py` and `results.py`, in that order. They use `current/` too, but only `update.py` keeps the older run. Run the full command again after a change. The index must give the current fingerprint for each copy. At most two repositories run at once.
 
 ## Start with these results
 
-- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs whose unclear components counted as THT, because all others are THT.
+All of these are in `data/components/current/`.
+
+- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
-- `grades.tsv` gives a grade for each selected board. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
+- `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.
 - `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
@@ -112,7 +124,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 - `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
 - `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
 - `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
-- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, choose a new empty output folder.
+- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.
 
@@ -125,7 +137,7 @@ docker/run.sh python3 -B spec/components/spec_test.py
 docker/run.sh python3 -B -m unittest discover -s data/components/tests
 ```
 
-The checker runs all nine example groups on the two pages. The separate tests use invented files.
+The checker runs all examples on the two pages. The separate tests use invented files.
 
 ## Limits
 

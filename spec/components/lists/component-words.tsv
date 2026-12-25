@@ -60,7 +60,6 @@ ma 03	panel hardware	THT
 display	panel hardware		
 displays	panel hardware		
 lcd	panel hardware		
-oled	panel hardware		
 7 segment	panel hardware		
 seven segment	panel hardware		
 bar graph	panel hardware		
@@ -188,6 +187,11 @@ jst	panel hardware
 usb	panel hardware		
 midi	panel hardware		
 din 5	panel hardware	THT	
+din connector	panel hardware	THT	
+trs connector	panel hardware	THT	
+trs	panel hardware	THT	
+rv 16 af	panel hardware	THT	
+oled	panel hardware	THT	
 rd 901	panel hardware	THT	
 rk 09	panel hardware	THT	
 rk 097	panel hardware	THT	

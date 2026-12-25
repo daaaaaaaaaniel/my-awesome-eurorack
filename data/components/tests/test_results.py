@@ -6,6 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import common
 from common import encode
 import part_numbers
 import parts_table as pt
@@ -76,13 +77,58 @@ class Choice(unittest.TestCase):
         rows=[row('a',10,'other','THT'),row('a',2,'chip','unknown'),row('a',1,'accessory','unknown'),row('b',3,'other','unknown')]
         self.assertFalse(solder.rest_is_tht([rows[0],row('a',2,'other','unknown')]))        # no chip and no transistor
         after,used=solder.rest_as_tht(rows)
-        self.assertEqual(used,['a'])                    # each BOM by itself
+        self.assertEqual(used,['a','b'])                # all BOMs together
         self.assertEqual([(r['component_kind'],r['soldered']) for r in after],
-                         [('other','THT'),('other','THT'),('accessory','unknown'),('other','unknown')])
+                         [('other','THT'),('other','THT'),('accessory','unknown'),('other','THT')])
         self.assertEqual(solder.rest_as_tht(rows[:1]),(rows[:1],[]))        # nothing was open
         # SMD in a row whose references say different things counts too.
         mixed=row('a',2,'mixed','mixed',json.dumps([['other','SMD','no','no','no'],['other','unknown','no','no','no']]))
         self.assertEqual(solder.rest_as_tht(rows+[mixed])[1],[])
+        self.assertEqual(solder.rest_as_tht(rows+[dict(mixed,document='b')])[1],[])     # one BOM with SMD is enough
+
+    def test_rest_of_several_boms(self):
+        def row(name,refs,kind='other',solder='THT',value='10k',**more):
+            return dict(dict(document=name,references=json.dumps(refs),count=str(len(refs)),component_kind=kind,soldered=solder,value=value,known_package='no',
+                             chip_reference='no',kind_by_letters='no',variants=''),**more)
+        names=lambda a,b: [f'R{i}' for i in range(a,b)]
+        chip=row('a',['U1'],'chip','unknown')
+        for second,enough in (((3,9),False),((3,10),True)):
+            self.assertEqual(solder.rest_is_tht([chip,row('a',names(0,6)),row('b',names(*second),value='10 K')]),enough)
+        # Another value is another component, and without a value the reference is enough.
+        self.assertTrue(solder.rest_is_tht([chip,row('a',names(0,6)),row('b',names(0,4),value='1k')]))
+        self.assertFalse(solder.rest_is_tht([chip,row('a',names(0,9)),row('b',names(0,9),value='')]))
+        # Without references, only the BOM with the most of them counts.
+        loose=lambda name,n: row(name,[],count=str(n))
+        self.assertFalse(solder.rest_is_tht([chip,loose('a',9),loose('b',9)]))
+        self.assertTrue(solder.rest_is_tht([chip,loose('a',9),row('b',['R1'])]))
+        # The program recognises nothing in the second BOM.
+        enough=[chip,row('a',names(0,20))]
+        self.assertTrue(solder.rest_is_tht(enough))
+        self.assertFalse(solder.rest_is_tht(enough+[row('b',['X1'],'unknown','unknown')]))
+        self.assertTrue(solder.rest_is_tht(enough+[row('b',['X1'],'unknown','unknown'),row('b',['J1'],'panel hardware','unknown')]))
+
+    def test_layout_drawings(self):
+        def used(*docs):
+            pt.select_documents(docs)
+            return [d['document'] for d in docs if d['used']=='yes']
+        def drawing(name,on,n=5,**more):
+            return doc(name,'layout drawing',**dict(dict(drawn_on=on,components=n),**more))
+        drawings=lambda: [drawing('a.diy','breadboard',9),drawing('b.diy','perfboard'),drawing('d.diy','stripboard'),drawing('c.diy','stripboard'),drawing('e.diy','stripboard',4)]
+        self.assertEqual(used(*drawings()),['c.diy'])
+        self.assertEqual(used(*drawings()[:2]),['b.diy'])
+        self.assertEqual(used(doc('ibom.html','iBOM'),*drawings()),['ibom.html'])
+        self.assertEqual(used(doc(points=[('r1','f','1')]),*drawings()),['main.kicad_pcb'])
+        # A board that nobody can read, or one without components, isn't enough.
+        self.assertEqual(used(doc(status='unreadable'),*drawings()[:1]),['main.kicad_pcb','a.diy'])
+        self.assertEqual(used(doc(has_parts=False),*drawings()[:1]),['a.diy'])
+        self.assertEqual(used(drawing('a.diy','',status='unreadable'),drawing('b.diy','breadboard')),['b.diy'])
+        # It counts before the BOMs, but has no BOM and no grade of its own.
+        one=drawing('a b.diy','stripboard')
+        bom=doc('bom.csv','BOM')
+        made=decide([bom,one],[part(one,soldered='THT'),part(bom)])
+        self.assertEqual((made['answer']['value']['answer'],made['answer']['value']['source']),('THT','layout drawing'))
+        self.assertFalse(decide([one],[part(one,soldered='THT')])['boms']['value']['files'])
+        self.assertEqual(made['grade/']['value']['reason'],'not available')
 
     def test_kind_by_letters(self):
         c=pt.Classifier()
@@ -124,6 +170,144 @@ class Choice(unittest.TestCase):
         table=list(part_numbers.Known([mine,board,dict(board,module='p3',local_repo='o/p3',soldered='THT')]).table())
         self.assertEqual([(t['number_in'],t['number'],t['manufacturer'],t['modules'],t['contradictions']) for t in table],
                          [('lcsc','c123','TI','p1 p2 p3','soldered: SMD / THT')])
+
+    def test_footprints_and_chips_of_other_modules(self):
+        def row(module,owner,kind='board',**facts):
+            return dict(dict.fromkeys(pt.PARTS,''),module=module,local_repo=owner+'/r',document=module+kind,kind=kind,used='yes',references='[]',
+                        **dict(dict(count='1',component_kind='other',soldered='SMD',flat_pads='2',drilled_pads='0',known_package='no',chip_reference='no',kind_by_letters='no'),**facts))
+        def fill(boms,*boards):
+            known=part_numbers.Known([*boms,*boards])
+            return [(r['component_kind'],r['soldered'],r['from_other_modules']) for r in known.completed(boms,pt.CLASS)]
+        bom=lambda **facts: row('p1','me','BOM',**dict(dict(soldered='unknown',flat_pads='',drilled_pads=''),**facts))
+        mine=bom(footprint='CAP_6.3x7')
+        a,b=row('p2','anna',footprint='lib:cap-6.3X7'),row('p3','ben',footprint='CAP6.3x7')
+        shown='soldered: boards of other modules'
+        self.assertEqual(fill([mine],a,b),[('other','SMD',shown)])
+        for boards in ((a,),(a,dict(b,local_repo='Anna/two')),(a,b,row('p4','carl',footprint='CAP_6.3x7',flat_pads='0',drilled_pads='2')),(a,dict(b,footprint='CAP_63x7'))):
+            self.assertEqual(fill([mine],*boards),[('other','unknown','')])
+        # Not for panel hardware, and never against what the document says.
+        self.assertEqual(fill([dict(mine,component_kind='panel hardware')],a,b),[('panel hardware','unknown','')])
+        self.assertEqual(fill([dict(mine,soldered='THT')],a,b),[('other','THT','')])
+        tht=[dict(r,flat_pads='0',drilled_pads='8') for r in (a,b)]
+        self.assertEqual(fill([dict(mine,component_kind='chip')],*tht),[('other','THT',shown)])
+        # The boards know how many pins a chip has, and the BOM lists the sockets.
+        chip=row('p2','anna',component_kind='chip',soldered='THT',value='TL072CP',flat_pads='0',drilled_pads='8')
+        ics=bom(component_kind='chip',value='TL072',count='2')
+        socket=bom(component_kind='chip socket',soldered='THT',value='8 pin DIL socket',count='2')
+        self.assertEqual(fill([ics,socket],chip),[('chip','THT',shown),('chip socket','THT','')])
+        self.assertEqual(fill([ics,dict(socket,count='1')],chip)[0][1],'unknown')
+        self.assertEqual(fill([ics,socket],chip,dict(chip,value='TL072',drilled_pads='14'))[0][1],'unknown')
+        self.assertEqual(fill([ics,dict(socket,document='second BOM')],chip)[0][1],'unknown')
+        # A socket can also be for a chip whose number of pins nobody knows.
+        other=bom(component_kind='chip',value='XYZ1')
+        self.assertEqual(fill([ics,socket,other],chip)[0][1],'unknown')
+        self.assertEqual([r[1] for r in fill([ics,dict(socket,count='3'),other],chip)],['THT','THT','unknown'])
+        self.assertEqual([part_numbers.chip_name(v) for v in ('TL072CP 8 pins','SN74HC14N','4051BE','LM13700N/NOPB','quad','555')],['TL072','SN74HC14','4051','LM13700','',''])
+        # Some BOMs only have the name in the description.
+        self.assertEqual(fill([dict(ics,value='',description='TL072 op amp'),socket],chip)[0][1],'THT')
+        # A component of unknown kind counts as a chip if the boards know it.
+        some=dict(other,component_kind='unknown')
+        self.assertEqual([r[1] for r in fill([ics,socket,some],chip)],['THT','THT','unknown'])
+        self.assertEqual(fill([ics,socket,dict(some,value='TL072')],chip)[0][1],'unknown')
+
+    def test_maker_notes(self):
+        c=pt.Classifier()
+        def row(what,solder,notes,**more):
+            return dict(dict.fromkeys(pt.PARTS,''),references='["Q1"]',count='1',component_kind=what,soldered=solder,known_package='no',
+                        chip_reference='no',kind_by_letters='no',maker_notes=notes)|more
+        read=lambda *args,**more: ' '.join(c.with_notes(row(*args,**more))[k] for k in pt.CLASS[:2])
+        self.assertEqual(read('transistor','unknown','SMD, pre-soldered'),'transistor SMD')
+        self.assertEqual(read('transistor','unknown','through hole'),'other THT')
+        self.assertEqual(read('transistor','unknown','TO-92'),'transistor THT')
+        # They only count if nothing else shows it, and never for the kind.
+        self.assertEqual(read('other','SMD','through hole'),'other SMD')
+        self.assertEqual(read('unknown','unknown','potentiometer'),'unknown THT')
+        self.assertEqual(c.identify(dict(value='see note',maker_notes='SMD potentiometer'),'')[:2],('unknown','unknown'))
+        # What another document of the module says counts more.
+        noted=c.with_notes(row('other','unknown','SMD',document='a',kind='BOM'))
+        self.assertEqual(json.loads(noted['own_facts'])[:2],['other','unknown'])
+        after=solder.completed({('a','BOM'):[noted],('b','schematic'):[row('other','THT','',document='b',kind='schematic')]})
+        self.assertEqual(after['a','BOM'][0]['soldered'],'THT')
+        after=solder.completed({('a','BOM'):[noted],('b','schematic'):[row('other','unknown','',document='b',kind='schematic')]})
+        self.assertEqual(after['a','BOM'][0]['soldered'],'SMD')
+
+    def test_bare_boards(self):
+        c=pt.Classifier()
+        kind=lambda ref='',**row: c.identify(row,ref)[0]
+        self.assertEqual([kind(value=v) for v in ('Main PCB','Aluminium front panel','a b c d e f g h PCB','PCB holder')],
+                         ['not a component','not a component','unknown','unknown'])
+        self.assertEqual((kind(description='Faceplate.'),kind(value='x',description='Main PCB'),kind('X1',value='Main PCB')),
+                         ('not a component','unknown','unknown'))
+
+    def test_schematics_of_left_out_boards(self):
+        def used(*docs):
+            pt.select_documents(docs)
+            return [d['document'] for d in docs if d['used']=='yes']
+        main=doc(points=[('r1','f','1')])
+        self.assertEqual(used(main,doc('panel.kicad_pcb',has_parts=False),doc('panel.kicad_sch','schematic'),doc('main.kicad_sch','schematic')),
+                         ['main.kicad_pcb','main.kicad_sch'])
+        # Without another board, the maker may only have drawn the schematic so far.
+        self.assertEqual(used(doc('panel.kicad_pcb',has_parts=False),doc('panel.kicad_sch','schematic')),['panel.kicad_sch'])
+        self.assertEqual(used(doc('a.sch','schematic'),doc('A.kicad_sch','schematic'),doc('b.sch','schematic')),['A.kicad_sch','b.sch'])
+        self.assertEqual(used(doc('a.sch','schematic'),doc('a.kicad_sch','schematic',has_parts=False)),['a.sch'])
+        self.assertEqual(used(doc('a.sch','schematic'),doc('a.kicad_sch','schematic',status='missing')),['a.sch','a.kicad_sch'])
+
+    def test_schematic_of_a_smaller_board_completes(self):
+        big=doc('all.kicad_pcb',points=[('r1','f','1'),('r2','f','2')])
+        docs=[big,doc('half.kicad_pcb',points=[('r1','f','1')]),doc('half.sch','schematic'),doc('empty.kicad_pcb',has_parts=False),doc('empty.sch','schematic')]
+        pt.select_documents(docs)
+        self.assertEqual([d['used'] for d in docs],['yes','no','completes','no','no'])
+        # Its part numbers count for the grade, but it gets no BOM.
+        half=dict(docs[2],used='completes')
+        made=decide([big,half],[part(big),dict(part(half,part_number='RC0805'),used='completes')])
+        self.assertEqual(made['grade/all.kicad_pcb']['value']['grade'],'parts-identified')
+        self.assertEqual(len(made['boms']['value']['files']),1)
+
+    def test_bom_without_a_chip(self):
+        bom,sch,fab=doc('bom.csv','BOM'),doc('main.sch','schematic'),doc('fab.zip','gerbers',gerbers='no flat pads, but holes for components')
+        rows=[part(bom,'R1 R2 R3',soldered='THT'),part(bom,'J1',component_kind='panel hardware',soldered='THT')]
+        def answer(docs,*more):
+            a=decide(docs,rows+list(more))['answer']['value']
+            return a['answer'],a['source']
+        self.assertEqual(answer([bom]),('','BOM'))
+        self.assertEqual(answer([bom],part(bom,'U1',component_kind='chip',soldered='THT')),('THT','BOM'))
+        self.assertEqual(answer([bom,sch],part(sch,'R1 R2',soldered='THT')),('THT','BOM | schematic'))
+        self.assertEqual(answer([bom,sch],part(sch,'U1',component_kind='chip',soldered='unknown')),('','BOM'))
+        self.assertEqual(answer([bom,fab]),('THT','BOM | gerbers'))
+        self.assertEqual(answer([bom],part(bom,'C1')),('SMD','BOM'))            # only for THT
+        # The BOM names a chip, also if it only counts as another THT part because of the rest.
+        self.assertEqual(answer([bom],part(bom,' '.join(f'R{i}' for i in range(10,20)),soldered='THT'),
+                                part(bom,'U1',component_kind='chip',soldered='unknown',known_package='no')),('THT','BOM'))
+
+    def test_sockets_of_chips(self):
+        c=pt.Classifier()
+        def kind(value,footprint='',description='',ref='U1',**more):
+            return ' '.join(c.identify(dict(value=value,footprint=footprint,description=description,**more),ref)[:2])
+        for args,expected in ((('TL074','','with 14 pin ic sockets'),'chip THT'),(('4051','DIP-16 socket'),'chip THT'),(('DIP14','','IC Socket'),'chip socket THT'),
+                              (('8 pin DIP socket',),'chip socket THT'),(('28-pin DIL socket',),'chip socket THT'),(('','','IC socket'),'chip socket THT'),
+                              (('TL072','IC socket','','SKT1'),'chip socket THT'),(('TL072','','SMD version, not for an IC socket'),'chip SMD'),
+                              (('Mono socket',),'panel hardware unknown')):
+            self.assertEqual(kind(*args),expected,args)
+        self.assertEqual(kind('TL072','8 pin socket','','U1',flat_pads='8',drilled_pads='0'),'chip SMD')
+        self.assertEqual(kind('8 pin socket','','','J1').split()[0],'panel')
+        def saved(ref,value,footprint=''):
+            return dict(dict.fromkeys(common.SAVED,''),references=ref,value=value,footprint=footprint)
+        # The socket has a row of its own, with the reference of its chip.
+        rows=pt.group_parts('BOM',[saved('IC1','TL084'),saved('IC1, IC2','DIL socket'),saved('IC3','TL084')],c)
+        self.assertEqual([(r['references'],r['component_kind'],r['soldered'],r['count']) for r in rows],
+                         [('["IC1"]','chip','THT',1),('["IC1","IC2"]','chip socket','THT',2),('["IC3"]','chip','unknown',1)])
+        def row(doc,kind,soldered,value):
+            return dict(dict.fromkeys(pt.PARTS,''),document=doc,kind='BOM',references='["IC3"]',count='1',value=value,
+                        component_kind=kind,soldered=soldered,known_package='no',chip_reference='yes',kind_by_letters='no')
+        done=solder.completed({('a','BOM'):[row('a','chip','unknown','TL084')],('b','BOM'):[row('b','chip socket','THT','DIP14')]})
+        self.assertEqual([(r['component_kind'],r['soldered']) for r in done['a','BOM']+done['b','BOM']],[('chip','THT'),('chip socket','THT')])
+        self.assertEqual(solder.possibilities(['chip socket','THT','yes','yes','no'],set(),False,set()),{(True,False,6,True)})
+
+    def test_sizes(self):
+        tokens=patterns.word_tokens
+        for name,xs in (('3.2x2.5mm',0),('3225-4Pin_3.2x2.5mm',0),('2x05x2.54mm',1),('7x7mm',0),('Header_2x05_P2.54mm',1),('2 X 5',1),('10x2,5',0),('1x02 5.08mm',1),('6.3 x 5',0)):
+            self.assertEqual(tokens(name).count('x'),xs,name)
+        self.assertEqual(tokens('7.2x2.54mm'),['7','2','×','2','54','mm'])
 
     def test_package_names_of_proteus(self):
         c=pt.Classifier()
@@ -239,7 +423,7 @@ class Decisions(unittest.TestCase):
         return decide(docs,rows)['answer']['value']['answer']
 
     def test_missing_and_unreadable(self):
-        rows=[part(self.b),part(self.t,soldered='THT')]
+        rows=[part(self.b),part(self.t,soldered='THT'),part(self.t,'Q1',component_kind='transistor',soldered='THT')]
         self.assertEqual(self.answer([self.b,self.t,doc('bad',status='unreadable')],rows),'THT')
         self.assertEqual(self.answer([self.b,self.t,doc('bad',status='missing')],rows),'')
         self.assertEqual(self.answer([self.b,self.t,doc('bad','unknown',status='missing')],rows),'SMD')
@@ -302,7 +486,8 @@ class Decisions(unittest.TestCase):
         a=part(self.b,component_kind='unknown')
         self.assertEqual(solder.conclusions([a])[0],'SMD')
         a['known_package']='no'
-        self.assertEqual(solder.conclusions([a])[0],'')
+        self.assertEqual(solder.conclusions([a])[0],'SMD')          # what is SMD has to be soldered
+        self.assertEqual(solder.conclusions([dict(a,soldered='THT')])[0],'')
         self.assertEqual(solder.conclusions([part(self.b,marks='board only')])[0],'')
         self.assertEqual(solder.conclusions([part(self.b,marks='not in placement file')])[0],'SMD')
 
@@ -385,6 +570,35 @@ class Decisions(unittest.TestCase):
             return r['grade'],r['smd']
         self.assertEqual(grade(both),('no-smd',0))
         self.assertEqual(grade(both,part(self.b,'C1'))[1],2)
+
+    def test_numbers_under_general_names(self):
+        def identified(row,**other):
+            rows=[part(self.b,'U1',value='TL072',footprint='lib:SOIC-8'),part(row,'U1',lcsc='C7',**other)]
+            return decide([self.b,row],rows)['grade/main.kicad_pcb']['value']['identified']
+        self.assertEqual(identified(self.t,value='TL072CDT',footprint='SOIC8'),1)
+        self.assertEqual(identified(self.t,value='TL072CDT',footprint='TSSOP-8'),0)
+        self.assertEqual(identified(self.t,value='LM358',footprint='SOIC-8'),0)
+        same=lambda a,b: results.same_part(('C1',a,'C_0805'),('C1',b,'C_0805'))
+        self.assertEqual([same(*v) for v in (('220pF','220pF NP0'),('220pF','ceramic'),('10k','10k5 1%'),('4001','CD4001'),('0','10'),('D','1N4148'),('LM393','LM3930'),('','TL072'))],
+                         [True,False,False,True,False,True,False,True])
+
+    def test_grade_without_a_board(self):
+        rows=[part(self.p,'R1',soldered='unknown'),part(self.p,'C1',value='1u'),part(self.p,'J1',component_kind='panel hardware',soldered='unknown'),
+              part(self.p,'D1',value='1N4148',soldered='unknown'),part(self.t,'D1',value='1N4148',soldered='THT'),part(self.t,'R1',lcsc='C1',soldered='unknown')]
+        def grade(*docs,used=rows):
+            made=decide(list(docs),used)
+            return [(v['value'].get('grade'),v['value'].get('smd'),v['value'].get('unclear'),v['value'].get('identified'),v['value'].get('reason')) for k,v in made.items() if k.startswith('grade/')]
+        self.assertEqual(grade(self.p,self.t),[('cpl-ready',1,1,1,None)])
+        self.b['status']='unreadable'
+        self.assertEqual(grade(self.b,self.p,self.t),[('cpl-ready',1,1,1,None)])
+        self.assertEqual(grade(self.p,used=rows[2:3]),[('no-smd',0,0,0,None)])
+        self.assertEqual(grade(self.p,self.t,used=[rows[0],rows[5]]),[(None,0,1,1,'nothing says whether the components are SMD')])
+        self.assertEqual(grade(self.p,self.t,used=[rows[0],dict(rows[1],lcsc='C2'),rows[5]]),[('parts-identified',1,1,2,None)])
+        # The same reference in two files stands for two components.
+        back=doc('bottom.pos','placement file')
+        self.assertEqual(grade(self.p,back,used=[part(self.p,'R1'),part(back,'R1')]),[('cpl-ready',2,0,0,None)])
+        self.assertEqual(grade(self.b,self.t),[(None,None,None,None,'unreadable')])
+        self.assertEqual(grade(self.t),[(None,None,None,None,'not available')])
 
     def test_generated_missing_rules(self):
         self.s['status']='missing'

@@ -38,6 +38,8 @@ def family(kind,path):
         return 'table'
     if kind in ('gerbers','iBOM'):
         return kind
+    if kind=='layout drawing':
+        return 'designs'
     if kind in ('schematic','board'):
         ext = extension(path)
         if ext in ('brd','json'):
@@ -97,6 +99,8 @@ class Reader:
             designs.easyeda(load(path),kind,out)
         elif ext=='brd':
             designs.eagle(load(path),kind,out)
+        elif kind=='layout drawing':
+            designs.diylc(load(path),out)
         elif kind=='board':
             kicad.board(load(path),out)
         elif ext.startswith('sch'):

@@ -1,15 +1,17 @@
 """Adapters used by spec/components/spec_test.py."""
 
 
+import json
 import re
 
 from common import Words, pads
+from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
 from patterns import joined_rows, name_reason, quantity, references, split_quantities, valkey
-from solder import builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
+from solder import bom_is_enough, builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
 from tables import analyse
 
-from results import usable
+from results import grade_from_placement, same_part, usable
 
 classifier = Classifier()
 
@@ -36,7 +38,8 @@ def kind(footprint,value,reference,flat,drilled):
 
 def kind_by_pads(footprint,value,reference,flat,drilled,description):
     row = dict(footprint=footprint,value=value,flat_pads=flat,drilled_pads=drilled,description=description)
-    return ' '.join(classifier.identify(row,reference)[:2]).strip()
+    k,s,*_ = classifier.identify(row,reference)
+    return ' '.join(v for v in (k,s) if v and (v!='unknown' or v==k))
 
 
 def kind_from_description(description,footprint,value,reference):
@@ -96,8 +99,9 @@ def same_value(first,second):
 
 
 def document(name,fp,points=()):
-    return dict(document=name,kind='board',status='readable',fingerprint=fp,new='no',
-                points=points,has_parts=fp!='empty')
+    kind = next((k for end,k in (('.diy','layout drawing'),('.kicad_sch','schematic'),('.sch','schematic')) if name.endswith(end)),'board')
+    return dict(document=name,kind=kind,status='unreadable' if fp=='unreadable' else 'readable',fingerprint=fp,new='no',
+                points=points,has_parts=fp!='empty',drawn_on=re.sub('.diy$','',name),components=1)
 
 
 def selected(docs):
@@ -140,9 +144,9 @@ def newest(paths):
 
 def listed(components):
     rows=[]
-    for item in components.split(', '):
+    for name,item in ((name,item) for name,bom in enumerate(components.split(' / ')) for item in bom.split(', ')):
         n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD or THT|SMD|THT))?',item).groups()
-        rows.append(dict(document='example',references='[]',count=n,quantity=alt or '',
+        rows.append(dict(document=str(name),references='[]',count=n,quantity=alt or '',
                          component_kind=kind,soldered=mount or 'unknown',variants='',
                          chip_reference='yes' if kind=='chip' else 'no',
                          known_package='no',kind_by_letters='no',marks='',value=''))
@@ -154,7 +158,10 @@ def concluded(components):
 
 
 def rest(components):
-    return 'yes' if rest_is_tht(listed(components)) else ''
+    rows = listed(components)
+    for i,row in enumerate(rows):           # no component is in two of the BOMs
+        row['references'] = json.dumps([f'X{i}_{n}' for n in range(int(row['count']))])
+    return 'yes' if rest_is_tht(rows) else ''
 
 
 def answer(components):
@@ -168,9 +175,43 @@ def answer_with_gerbers(components,gerbers):
     return 'THT' if settled_by_gerbers(result,possible,layers,1) else result
 
 
+def with_socket(chips,sockets):
+    pattern = r'(\d+) (\S+)(?: with (\d+))?'
+    chips = [re.fullmatch(pattern,c).groups() for c in chips.split(', ')]
+    sockets = [re.fullmatch(r'(\d+) with (\d+)',s).groups() for s in sockets.split(', ')]
+    return ', '.join(chips_with_socket([(name,int(n),int(pins or 0)) for n,name,pins in chips],
+                                       [(int(n),int(pins)) for n,pins in sockets]))
+
+
+def learned(name,boards):
+    footprints = Footprints()
+    for board in boards.split(', '):
+        maker,footprint,shown = re.fullmatch(r'(.*?): (.*) (SMD|THT)',board).groups()
+        footprints.add(maker,footprint,shown=='SMD')
+    return footprints.learned(name)
+
+
+def enough(bom,schematic,gerbers):
+    return 'yes' if bom_is_enough(listed(bom),listed(schematic) if schematic else [],gerbers=='everything is THT') else ''
+
+
+def bare_board(value,description,notes):
+    k,s,*_ = classifier.identify(dict(value=value,description=description,maker_notes=notes),'')
+    return ' '.join(v for v in (k,s) if v)
+
+
+def from_placement(components):
+    found = [re.fullmatch(r'(\d+) (SMD|THT|unclear)( with number)?',c).groups() for c in components.split(', ')]
+    count = lambda *kinds,numbered=False: sum(int(n) for n,kind,number in found if kind in kinds and (number or not numbered))
+    return grade_from_placement(dict(smd=count('SMD'),unclear=count('unclear'),graded=count('SMD','unclear'),
+                                     identified=count('SMD','unclear',numbered=True))).get('grade','')
+
+
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
-           answer_with_gerbers=answer_with_gerbers)
+           answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement,
+           bom_is_enough=enough, bare_board=bare_board,
+           same_part=lambda first,second:'yes' if same_part(*(re.fullmatch(r'(\S+) (.*) (\S+)',p).groups() for p in (first,second))) else '')

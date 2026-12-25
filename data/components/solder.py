@@ -4,7 +4,7 @@ from itertools import combinations, product
 from math import comb
 import json
 
-from parts_table import CLASS, Matches, refkey, valkey
+from parts_table import CLASS, Matches, refkey, socketed, valkey
 from patterns import placeholder
 
 # spec-beta.md: How does the program work out the answer?
@@ -77,7 +77,8 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
         issues.add('shared document')
         options.add(EMPTY)
     if kind=='unknown':
-        if package!='yes':
+        # What is SMD has to be soldered, whatever it is.
+        if package!='yes' and solder!='SMD':
             issues.add('unknown component kind')
             options.add(EMPTY)
         kind='other'
@@ -93,7 +94,7 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
         tht = kind
         if solder=='unknown' and kind in ('chip','transistor'):
             tht='other'
-        score={'chip':6,'other':1}.get(tht,0)
+        score={'chip':6,'chip socket':6,'other':1}.get(tht,0)
         options.add((True,False,score,tht not in ('panel hardware','transistor')))
         if solder=='unknown' and chip_letter=='yes' and kind in ('chip','transistor'):
             options.add((True,False,6,True))
@@ -238,16 +239,34 @@ def gerbers_show_tht(docs,boards):
             all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers))
 
 
+# spec-beta.md: When isn't a BOM enough for `THT`?
+def names_chip(rows):
+    return any(info[0] in ('chip','chip socket','transistor') for row in rows for info,_ in facts(row))
+
+
+def bom_is_enough(bom,schematic,gerbers):
+    """`schematic`: the rows of the schematics that the program can read. `gerbers`: do they show that everything is THT?
+    Returns what the answer rests on, or nothing."""
+    if names_chip(bom):
+        return ['BOM']
+    if schematic and not names_chip(schematic):
+        return ['BOM','schematic']
+    return ['BOM','gerbers'] if gerbers else []
+
+
 # spec-beta.md: What if the documents are incomplete?
 def settled_by_gerbers(answer,possible,docs,boards):
     return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)
 
 
 # spec-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
-def filled(info,same):
+def filled(info,same,sockets=()):
     """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree.
+    `sockets`: rows elsewhere that name a chip socket with this reference.
     Returns the facts, and the rows that they come from."""
     kind,solder,package,letter,by_letters = info
+    # A chip and its socket can have the same reference, but they are two components.
+    same = [r for r in same if r['component_kind']!='chip socket']
     kinds = {r['component_kind'] for r in same}-{'unknown','mixed'}
     # The letters of a reference are only a habit, so a kind that the others name counts more.
     named = {r['component_kind'] for r in same if r['kind_by_letters']=='no'}-{'unknown','mixed'}
@@ -258,6 +277,8 @@ def filled(info,same):
         kind = next(iter(kinds))
     if solder=='unknown' and len(solders)==1:
         solder = next(iter(solders))
+    if sockets and not solders and (kind,solder)==('chip','unknown'):
+        return list(socketed((kind,solder,package,letter,by_letters))),[r for r in same if kind!=info[0] and r['component_kind']==kind]+list(sockets)
     helpers = [r for r in same if (kind!=info[0] and r['component_kind']==kind) or (solder!=info[1] and r['soldered']==solder)]
     if not helpers or kind in IGNORE:
         return [kind,solder,package,letter,by_letters],helpers
@@ -302,7 +323,8 @@ def completed(parts):
         for ref,info in zip(refs,infos):
             helpers = []
             if ('unknown' in info[:2] or info[4]=='yes') and not placeholder(ref):
-                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
+                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)],
+                                      [r for other,m in index.items() if other!=source for r in m.sockets(ref)])
             found.append(tuple(info))
             sources += [(r['document'],r['kind']) for r in helpers]
         if found==[tuple(i) for i in infos]:
@@ -324,7 +346,7 @@ def completed(parts):
     return result
 
 
-# crutch-beta.md: BOMs that only name THT parts
+# crutch-beta.md: BOMs and schematics that only name THT parts
 def facts(row):
     """(facts, number of components) in a row"""
     if row['variants']:
@@ -332,35 +354,54 @@ def facts(row):
     return [([row[k] for k in CLASS],int(row['count']))]
 
 
+def named_tht(documents):
+    """How many THT components of the kind `other` the documents name together. One that is in two of them counts once."""
+    named,loose = Counter(),[0]
+    for group in documents:
+        here,n = Counter(),0
+        for row,i,(info,count) in group:
+            if list(info[:2])==['other','THT']:
+                refs = json.loads(row['references'])
+                for ref in refs[i:i+1] if row['variants'] else refs:
+                    here[refkey(ref),valkey(row['value'])] += 1
+                n += 0 if refs else count
+        named |= here
+        loose.append(n)
+    # Without a value, the reference is enough.
+    valued = {ref for ref,value in named if value}
+    return sum(n for (ref,value),n in named.items() if value or ref not in valued)+max(loose)
+
+
 def rest_is_tht(rows):
-    """Does one BOM name at least ten THT components of the kind `other`, and nothing that is SMD?"""
-    known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
-    return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
+    """Do all BOMs of a module together, or all schematics, name at least ten THT components of the kind `other`, and nothing that is SMD?"""
+    by_doc = defaultdict(list)
+    for row in rows:
+        by_doc[row['document']] += [(row,i,f) for i,f in enumerate(facts(row)) if f[0][0] not in IGNORE]
+    known = [f for group in by_doc.values() for _,_,f in group]
+    return (named_tht(by_doc.values())>=10 and
+            # If the program recognises nothing in one of them, it can contain SMD components.
+            all(any(info[0]!='unknown' for _,_,(info,_) in group) for group in by_doc.values() if group) and
             # Without a chip or a transistor, the BOM probably leaves out what the factory has already soldered.
-            any(info[0] in ('chip','transistor') for info,_ in known) and
+            any(info[0] in ('chip','chip socket','transistor') for info,_ in known) and
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
 
 
 def rest_as_tht(rows):
-    """The rows of the BOMs, with THT for what is still open, and the names of the BOMs that this was used for"""
-    by_doc,result,used = defaultdict(list),[],[]
+    """The rows of the BOMs or schematics, with THT for what is still open, and the names of the documents that this was used for"""
+    if not rest_is_tht(rows):
+        return rows,[]
+    result,used = [],[]
     for row in rows:
-        by_doc[row['document']].append(row)
-    for name,group in by_doc.items():
-        if not rest_is_tht(group) or not any(info[1]=='unknown' and info[0] not in IGNORE for r in group for info,_ in facts(r)):
-            result += group
-            continue
-        used.append(name)
-        for row in group:
-            settled = []
-            for info,_ in facts(row):
-                if info[1]=='unknown' and info[0] not in IGNORE:
-                    # Without a typical package, it isn't a THT chip.
-                    info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
-                settled.append(info)
-            common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
-            result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
-    return result,used
+        settled = []
+        for info,_ in facts(row):
+            if info[1]=='unknown' and info[0] not in IGNORE:
+                # Without a typical package, it isn't a THT chip.
+                info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
+                used.append(row['document'])
+            settled.append(info)
+        common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
+        result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
+    return result,list(dict.fromkeys(used))
 
 
 # spec-beta.md: Which documents does the program use for the answer?
@@ -368,7 +409,7 @@ def rest_as_tht(rows):
 def choose(docs,parts):
     panels = None
     bad = []
-    for kind in ('board','iBOM','BOM','schematic'):
+    for kind in ('board','iBOM','layout drawing','BOM','schematic'):
         group = [d for d in docs if d['kind']==kind]
         missing = [d for d in group if d['status']=='missing']
         if missing and kind in ('board','schematic'):
