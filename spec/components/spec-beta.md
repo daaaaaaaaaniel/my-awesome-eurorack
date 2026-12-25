@@ -395,7 +395,7 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 |---|---|
 | `chip` | chips and their sockets |
 | `transistor` | transistors and voltage regulators |
-| `panel hardware` | jacks, pots, switches, LEDs, displays, connectors, pin headers |
+| `panel hardware` | jacks, pots and trimmers, switches, LEDs, displays, connectors, pin headers |
 | `accessory` | knobs, screws, heatsinks, ready-made boards that are plugged in |
 | `other` | everything else in the circuit, such as resistors, capacitors and diodes |
 | `not a component` | things that are only drawn like a component: holes, logos, test points, wire pads |
@@ -410,20 +410,24 @@ A real component connects at least two points of the circuit. Everything else is
 
 If none of these names a kind, the program records the kind as unknown.
 
-Two rules prevent wrong conclusions:
+Three rules prevent wrong conclusions:
 
 - **Some words don't name a kind.** For example, `SOT-23` is a package for transistors, chips and diodes. In the word list, such a word only says SMD or THT. The program then looks further: at the other words in the footprint, then at the value and the reference.
 - **A THT component is only a `chip` or a `transistor` if it has a typical THT package for one,** such as `DIP-8` or `TO-92`. The word list marks these packages with the kind and with THT. Without such a package, the letters of the reference aren't enough, because makers use the same letters for other things, such as voltage converters and crystals. The program then calls the component `other`.
+- **Some panel hardware looks like something else.** For example, many displays look like a DIP chip, and some makers name the footprint of a pot only with a number. [This pattern](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how the program recognises it.
 
 ### Is it SMD or THT?
 
 The program uses the first of these that is available:
 
-1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT.
+1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT. There are two exceptions, and [this pattern](crutch-beta.md#flat-pads-that-dont-mean-smd) says how the program recognises them:
+   - **Ordinary jacks and pots on flat pads.** Some makers draw flat pads for panel hardware that is made for holes. It stays THT, because the builder needs no tools for SMD soldering (d, 2026-12-19).
+   - **Footprints for both types.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. The program then records `SMD or THT`.
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
 4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
 5. **The title above the component,** such as 'SMT parts' or 'Resistors 0603'. [This pattern](crutch-beta.md#titles-in-a-bom) says what counts.
+6. **The name of the file or of its folders,** such as `BOM_THT.xlsx`. It comes last, because it was written for the whole module. [This pattern](crutch-beta.md#files-and-folders-whose-name-says-tht) says what counts.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
@@ -467,7 +471,7 @@ The rules for the THT/SMD answer depend on the number of components, but a row o
 - whether the program uses this document for the module. The parts table also contains the components of documents that aren't used, such as older versions
 - every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. Such a row keeps a line of its own, because two mistakes could cancel each other out. The assembly grade needs to see if two components have the same reference
 - the fields from step 2, except the position and the rotation
-- the kind of component, and whether it is SMD, THT or unknown
+- the kind of component, and whether it is `SMD`, `THT`, `SMD or THT` or unknown
 
 # Step 4: Work out the results
 
@@ -520,6 +524,7 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 
 - THT panel hardware and THT transistors don't lead to `both`, however many there are (d, 2026-09-26). Jacks and pots are THT in nearly every module, so they don't show a difference.
 - The program treats SMD panel hardware, such as an SMD LED, like any other SMD component, because the builder has to solder it too.
+- Components that are `SMD or THT` follow the others, because the answer only names soldering that the builder can't avoid. If no other component is SMD, the builder can use THT parts here, so the answer is `THT`. If another component is SMD anyway, the builder can use SMD parts here too, so these components don't count as THT. The answer is `both` only 'if a mix of SMD and THT is required' (d, 2026-12-24).
 
 ### What if the documents are incomplete?
 
@@ -558,6 +563,8 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 | `10 other THT, 2 panel hardware` | | the two could be SMD LEDs |
 | `42 other SMD, 2 other THT, 3 other` | SMD | even if the three are THT, there are only five |
 | `42 other SMD, 1 chip` | | the chip is called `U1`, so it could be a THT chip |
+| `10 other THT, 53 other SMD or THT` | THT | the builder can choose THT parts |
+| `42 other SMD, 9 other SMD or THT` | SMD | the builder can choose SMD parts |
 | `42 other SMD, 1 transistor` | SMD | |
 | `42 other SMD, 5 or 6 other THT` | | a row has five references, but the quantity 6 |
 
@@ -604,6 +611,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 - The number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). If two documents give different numbers, that doesn't change the grade, because one number is enough.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
+- Components that are `SMD or THT` count as SMD here, because the factory can solder them (proposal).
 - If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 - If a module has no board with components on our saved list, there is nothing to grade. The reason is then `not available`.
 

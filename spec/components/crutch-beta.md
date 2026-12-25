@@ -199,9 +199,12 @@ They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows
 **Pattern:**
 
 - **Tables without references:** if any of the tables in a file have a column of references, the program uses only those.
+- **Tables that only name references:** if more than half of the references in a table stand in rows that say nothing else about their components, the program leaves the table out. In most cases, it is the text of a schematic, or a list of the pins of a chip. Titles don't count, but a quantity does. If the name of the file [says that it is a BOM](#file-names-that-say-bom), the table stays, because then the program has probably lost the other columns of a real BOM.
 - **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one. Only tables of the same kind can replace each other, so a placement file never replaces a BOM.
 
-**What it gets wrong:** when a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table.
+The extraction report names every table that was left out. If no table of a file is left, the file isn't a BOM, and the document list gives this reason.
+
+**What it gets wrong:** when a file contains a table with references, its tables without references aren't used. If one of them names knobs or screws, these are missing in the parts table. And if a real BOM stands in a file with another name, such as an assembly guide, and the program loses its columns, all of its components are missing (seen in p233, p234 and p883).
 
 ## References in a row of a BOM
 
@@ -391,27 +394,31 @@ A reference that is on two of the boards has the same footprint and the same val
 - The document shows fewer than two pads for it.
 - Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
-- None of its pads is connected, and its reference isn't an ordinary one. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. If nothing on the whole board is connected, this point doesn't count.
+- Its reference begins with `PCB` or `PPCB`, and nothing else names a kind. Some makers list the bare board in their BOM.
+- None of its pads is connected, its reference isn't an ordinary one, and it isn't THT panel hardware. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. THT panel hardware is an exception, because some makers don't connect their jacks and pots in the file, although the builder needs them (seen in p508). If nothing on the whole board is connected, this point doesn't count.
 
 **What it gets wrong:**
 
-- If a maker forgot to connect a real component and also gave it an unusual reference, the program leaves it out (perhaps two switches in p251, called `>NAME`).
+- If a maker forgot to connect a real component and also gave it an unusual reference, the program leaves it out, unless it is THT panel hardware.
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
 - Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
 
-### Examples: `not_a_component(reference, description, marks, connected)`
+### Examples: `not_a_component(reference, description, marks, connected, component)`
 
-| reference | description | marks | connected | result |
-|---|---|---|---|---|
-| SOT23 | | | no | yes |
-| SOT23 | | | yes | |
-| R10 | | | no | |
-| J4 | Mounting Hole with connection | | | yes |
-| SW1 | Rotary encoder with mounting holes | | yes | |
-| `REF**` | | not in BOM | | yes |
-| `REF**` | | | | |
+| reference | description | marks | connected | component | result |
+|---|---|---|---|---|---|
+| SOT23 | | | no | other SMD | yes |
+| SOT23 | | | yes | other SMD | |
+| R10 | | | no | other SMD | |
+| STEP1 | | | no | panel hardware THT | |
+| J4 | Mounting Hole with connection | | | panel hardware | yes |
+| SW1 | Rotary encoder with mounting holes | | yes | panel hardware THT | |
+| `REF**` | | not in BOM | | | yes |
+| `REF**` | | | | | |
+| PCB:DIYVCO3C | | | | | yes |
+| PCB_CON1_2 | | | | panel hardware THT | |
 
-All of these have at least two pads, or the document doesn't show the pads.
+The column `component` contains what the names and pads say. All of these have at least two pads, or the document doesn't show the pads.
 
 ## Marks that are meant for the factory
 
@@ -448,7 +455,7 @@ All of these have at least two pads, or the document doesn't show the pads.
 **What it gets wrong:**
 
 - A known word can mean something else. A chip with the value 'LED driver' is taken for an LED when its footprint has no word that names a kind.
-- A part whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a trimmer (seen in p304).
+- A part whose name isn't in the word list stays open. If a board shows that it is THT, but not what it is, the answer can stay blank, even if it is only a pin header.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -472,6 +479,65 @@ All of these have at least two pads, or the document doesn't show the pads.
 | | LED resistor | R6 | | | other |
 | `CERDIP-14_W7.62mm` | TL074 | U4 | | | chip THT |
 | `DIL-100-2X05` | POWER | P1 | | | panel hardware THT |
+
+## Panel hardware that looks like something else
+
+**Gap:** some footprints don't show that something is [panel hardware](spec-beta.md#what-kind-of-component-is-it), or they even name another kind.
+
+**Pattern:** something is panel hardware if one of these is true, whatever the word list says about its names:
+
+- **Pots and trimmers:** its value is a resistance, such as `10k` or `B100K`, and it has three to five drilled pads and no flat ones. A resistor only has two. If the name of the footprint contains `array` or `network`, or if the letters of the reference are `RN`, it is a group of resistors instead.
+- **Displays and test sockets:** the footprint names the package of a THT chip, but the letters of the reference stand for panel hardware, such as `DISP` or `J`.
+
+**What it gets wrong:**
+
+- A display with a reference such as `U1` is taken for a chip.
+- A group of resistors with three to five pads is taken for a pot if neither its name nor its reference says what it is.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result |
+|---|---|---|---|---|---|
+| `308` | 10k | ATTEN | 0 | 5 | panel hardware THT |
+| `RTRIM64W` | 100k | R9 | 0 | 3 | panel hardware THT |
+| `SIP-3` | 20k | RV1 | 0 | 3 | panel hardware THT |
+| `R_Array_SIP5` | 100k | R4 | 0 | 5 | other THT |
+| `R_Axial_P7.62mm` | 100k | R5 | 0 | 2 | other THT |
+| `DIL12` | QDSP6064 | DISP1 | 0 | 12 | panel hardware THT |
+| `DIP-20_Socket` | | J3 | 0 | 20 | panel hardware THT |
+| `DIP-20_Socket` | | U3 | 0 | 20 | chip THT |
+
+## Flat pads that don't mean SMD
+
+**Gap:** [two kinds of footprints](spec-beta.md#is-it-smd-or-tht) have flat pads, although the builder can solder a THT part there. The files don't say so directly.
+
+**Pattern:** the name of the footprint shows it:
+
+- **Ordinary jacks and pots on flat pads:** if it is panel hardware and the name contains `no hole`, `no holes` or `pad mount`, it is THT.
+- **Footprints for both types:** if the name contains a word that says SMD outright and another one that says THT outright, it is `SMD or THT`. [These are the words](#words-in-names) that count. This doesn't hold for panel hardware, because makers call a pin header `PTH-2X5-SMD` even if it only has flat pads.
+
+**What it gets wrong:**
+
+- If the name says nothing of the kind, the component is taken for SMD.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result |
+|---|---|---|---|---|---|
+| `3.5MM-JACK-SWITCH-13MM-NOHOLES` | JACK | J1 | 8 | 0 | panel hardware THT |
+| `potentiometer_2hp_back_pad_mount` | POT | RV1 | 1 | 3 | panel hardware THT |
+| `R (hybrid SMD-THT)` | 100k | R36 | 2 | 0 | other SMD or THT |
+| `PTH-0.05-2X5-SHROUDED-SMD` | | J2 | 10 | 0 | panel hardware SMD |
+
+## Files and folders whose name says THT
+
+**Gap:** some BOMs don't say anywhere that their components are THT, but [the name of the file or of a folder](spec-beta.md#is-it-smd-or-tht) does.
+
+**Pattern:** if the name of the local repo, of a folder or of the file contains the word `tht` or `through hole`, every component is THT that the document itself leaves open. Names that say SMD don't count, because modules with SMD components usually also have THT components.
+
+**What it gets wrong:**
+
+- If such a file also names a few SMD components without saying so, the program takes them for THT.
 
 ## Words in descriptions
 

@@ -26,6 +26,7 @@ RV	panel hardware
 POT	panel hardware
 LED	panel hardware
 DS	panel hardware
+DISP	panel hardware
 JACK	panel hardware
 HS	accessory
 MP	accessory

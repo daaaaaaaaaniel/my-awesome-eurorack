@@ -31,11 +31,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *What a component is*
 
 - Displays and test sockets in the shape of a DIP chip are taken for chips.
-- Footprints that take an SMD or a THT part are taken for SMD. For the beta, [d has decided otherwise](#beta-as-good-as-today-or-better-with-less-work-for-the-computer).
+- Footprints that take an SMD or a THT part are taken for SMD.
 - Ordinary jacks drawn on flat pads are taken for SMD.
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
-- A size guide printed on a board, with one footprint of each size, counts as parts.
 - Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. The answer then becomes `both` instead of `THT` (seen in p884).
 
 *Which documents count*
@@ -80,14 +79,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *BOMs*
 
 - When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
-- A table of pins, such as `D1` and `D2` of an Arduino in a README, is taken for a BOM. The module then gets no generated BOM, and without a board its THT/SMD answer can be blank.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
-- If a BOM names the package only in the title above a group of rows, such as 'resistors 0603', the program doesn't use it (seen in p285 to p287).
-- References that only name the letter once, such as `R3,5,9,11`, aren't recognised. Such BOMs in PDFs count as `not a document` (seen in p489 to p498).
-- In some PDFs, the program mixes up the columns or loses the packages (seen in p32 to p35 and p201).
-- If a BOM or a schematic marks jacks, pots or LEDs as `not in BOM`, the answer can stay blank, although every builder needs them (seen in p282 and p528).
+- In some PDFs, the program loses most of the columns, so only the references are left (seen in p380, p417, p425, p474, p883 and p1108).
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - A row with the quantity 0 leaves the answer open (seen in p379).
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
@@ -119,13 +114,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - **Later, the single holes:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks up the same component in the module's other documents. The rule for [when two documents name the same component](spec-beta.md#when-do-two-documents-name-the-same-component) exists already.
     - **What has to be settled for the single holes:** how the program recognises that both documents belong to the same version of the board, and what holds if two documents contradict each other. Until then, the order of the documents decides, so a board counts more than a BOM.
     - **What has already been tried** for this answer, and what didn't work, is in [trials.md](trials.md).
-  - **Components that the builder can solder either way.** Some footprints take an SMD or a THT part, and the maker leaves the choice to the builder. In the ILSE (p243), this holds for 42 resistors and 11 capacitors.
-    - **What the answer is for** (d, 2026-12-24): '"THT" [...] is a sign that the build can be completed using only THT soldering (but perhaps there are exceptions).' So the answer only names soldering that the builder can't avoid.
-    - **If the builder can skip all SMD soldering,** the answer is `THT`. So the ILSE is `THT` (d, 2026-12-19, confirmed 2026-12-24).
-    - **If other components are SMD anyway,** the components with a choice don't count as THT, because the builder can solder them as SMD too. The answer is `both` only 'if a mix of SMD and THT is required (factoring all the other existing criteria)' (d, 2026-12-24).
-    - **When this holds:** only if the documents show that the footprint takes both. If they don't say how a component is soldered, the answer stays open, as [spec-beta.md](spec-beta.md#what-if-the-documents-are-incomplete) says. A description such as 'DIP-14/SOIC-14' isn't enough, because it can simply name the packages in which a chip is sold.
-    - **Not decided:** how such components count for the assembly grade.
-    - **Where it goes:** the rule goes into `spec-beta.md`, and how the program recognises such footprints goes into `crutch-beta.md` or a word list.
+  - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
+    - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
+    - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
