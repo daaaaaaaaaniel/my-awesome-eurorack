@@ -14,12 +14,13 @@ def module(i,folder,basis='',schematic='',link=''):
 
 
 class Fill(unittest.TestCase):
-    def repo(self,modules,files,skips=(),pins=None,belongs=None,links=None):
+    def repo(self,modules,files,skips=(),pins=None,belongs=None,links=None,unusable=()):
         self.report = []
         r = F.Repo('maker/repo',modules,F.Types(),self.report)
         r.files = {f:'0'*40 for f in files}
         empty = lambda: collections.defaultdict(list)
         tables = dict(observed=empty(),html=empty(),links=empty(),pins=pins or {},belongs=belongs or {},
+                      unusable={'maker/repo':[dict(path=p,reason='empty') for p in unusable]},
                       skips={'maker/repo':[dict(module_dir=p,reason=w) for p,w in skips]})
         tables['links'].update(links or {})
         r.unneeded = [p for p,w in skips if F.NOT_NEEDED.search(w)]
@@ -48,15 +49,17 @@ class Fill(unittest.TestCase):
         self.assertIn('a/parts.csv',self.named(r,'p1'))
 
     def test_same_hardware(self):
-        def m(i,name,notes=''):
-            return dict(id=i,repo='o/r',module_dir='.',module_name=name,notes=notes)
         report=[]
-        groups = F.same_hardware({'o/r':[
-            m('p12','Clock (A)','same PCB as Gate'),m('p9','Gate','same hardware as Clock (A) (other firmware)'),
-            m('p3','X','an app; same hardware as the other apps'),m('p4','Y','an app; same hardware as the other apps'),
-            m('p5','Z','hardware: https://example.org'),m('p6','Q','same hardware as Nobody')]},report)
-        self.assertEqual(groups,{'p12':'p9','p9':'p9','p3':'p3','p4':'p3'})
-        self.assertEqual([r[4] for r in report],['p6'])
+        rows=[dict(module=m,same_as=s,note='') for m,s in (('p9','p9'),('p12','p9'),('p77','p9'))]
+        self.assertEqual(F.same_hardware(rows,{'o/r':[dict(id='p9'),dict(id='p12')]},report),{'p9':'p9','p12':'p9'})
+        self.assertEqual([r[4] for r in report],['p77'])
+
+    def test_unusable_board(self):
+        basis='kicad footprints (files=1: main.kicad_pcb): smd=1'
+        r = self.repo([module('p1','a',basis)],['a/main.kicad_pcb','a/main.kicad_sch'],unusable=['a/main.kicad_pcb','gone.brd'])
+        self.assertNotIn('a/main.kicad_pcb',self.named(r,'p1'))
+        self.assertEqual(r.skips,{'a/main.kicad_pcb':'empty'})
+        self.assertIn('gone.brd',[x[2] for x in self.report])
 
     def test_skips(self):
         # Only what no module needs is a skip. The rest stays with its module.

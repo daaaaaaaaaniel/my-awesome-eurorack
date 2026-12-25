@@ -1,0 +1,3 @@
+repo	path	reason
+lennartquerter/euro-rack-synth	modules/clones/2-solina/kiCad/solina_strings.kicad_pcb	the board holds only the maker's empty template (power section and one op-amp); the circuit is not on it yet (comp_basis of p1202 in modules.tsv, 2026-12-19)
+lennartquerter/euro-rack-synth	modules/filters/3-state-variable-filter/kiCad/strain.kicad_pcb	the board holds only the maker's empty template (power section and one op-amp); the circuit is not on it yet (comp_basis of p1215 in modules.tsv, 2026-12-19)

@@ -3,8 +3,8 @@
 
   python3 data/components/fill_input.py [--input FOLDER] [--here]
 
-Runs on the Mac or in the container, before update.py. It uses our lists (data/modules.tsv, comp_pins.tsv, skips.tsv and the
-tables made from them) and the saved file lists and copies that data/repofile.py manages. It downloads nothing and changes
+Runs on the Mac or in the container, before update.py. It uses our lists (data/modules.tsv, comp_pins.tsv, skips.tsv, the
+tables made from them, same-hardware.tsv, and components-skips.tsv: files that no module can use for its components) and the saved file lists and copies that data/repofile.py manages. It downloads nothing and changes
 neither the file store nor the backup: it only looks where the copies are.
   --input FOLDER   default: data/components/input (git ignores it; it must never go to GitHub)
   --here           write the paths of the copies as they are on this computer. Without it, they are written as docker/run.sh
@@ -286,6 +286,13 @@ class Repo:
 
     def set_aside(self, tables):
         """skips.tsv: what no module needs, and what belongs to a module although it has no row of its own."""
+        for s in tables['unusable'][self.name]:
+            if s['path'] not in self.files:
+                self.say('entry of components-skips.tsv not used', s['path'], 'no such file in the repo: '+s['reason'], '')
+                continue
+            self.skips[s['path']] = s['reason']
+            for files in self.named.values():
+                files.pop(s['path'], None)
         for s in tables['skips'][self.name]:
             path, reason = folder_of(s['module_dir']), s['reason']
             content = [path] if path in self.files else [p for p in self.files if inside(p, path)]
@@ -426,30 +433,16 @@ def agent_paths():
     return sorted(rows)
 
 
-def same_hardware(modules, report):
-    """Modules that only differ in their firmware. A person has written that into the notes of modules.tsv: 'same hardware as NAME',
-    'same PCB as NAME' or 'same hardware as the other ... apps'. Returns the lowest module number of its group for each module."""
+def same_hardware(rows, modules, report):
+    """Modules that only differ in their firmware (data/same-hardware.tsv): the lowest number of its group for each of them."""
+    known = {m['id'] for ms in modules.values() for m in ms}
     groups = {}
-    for ms in modules.values():
-        said = {}
-        for m in ms:
-            found = re.search(r'\bsame (?:hardware|PCB) as (.+)', m['notes'])
-            if found:
-                said[m['id']] = found[1]
-        for m in ms:
-            text = said.get(m['id'])
-            if not text:
-                continue
-            others = ([o['id'] for o in ms if said.get(o['id']) == text] if text.startswith('the other ') else
-                      [o['id'] for o in ms if o['id'] != m['id'] and text.startswith(o['module_name'])])
-            if not others:
-                report.append((m['repo'], 'same hardware not found', m['module_dir'], text, m['id']))
-            group = set(others) | {m['id']}
-            for i in list(group):
-                group |= groups.get(i, set())
-            for i in group:
-                groups[i] = group
-    return {i: min(group, key=lambda x: int(x[1:])) for i, group in groups.items() if len(group) > 1}
+    for r in rows:
+        if r['module'] in known and r['same_as'] in known:
+            groups[r['module']] = r['same_as']
+        else:
+            report.append(('', 'same hardware not used', '', f"{r['module']} or {r['same_as']} isn't a module any more", r['module']))
+    return groups
 
 
 def main():
@@ -469,7 +462,7 @@ def main():
             d[r[key]].append(r)
         return d
     tables = dict(observed=by(table('part-observations.tsv'), 'row_id'), html=by(table('html-boms.tsv'), 'id'),
-                  skips=by(table('skips.tsv'), 'repo'), pins={r['id']: (r['file_filter'], r['basis']) for r in table('comp_pins.tsv')},
+                  skips=by(table('skips.tsv'), 'repo'), unusable=by(table('components-skips.tsv'), 'repo'), pins={r['id']: (r['file_filter'], r['basis']) for r in table('comp_pins.tsv')},
                   belongs={(r['repo'], r['skip_dir']): r['id'] for r in table('skip-panels.tsv')},
                   links=by([r for r in csv.DictReader((x for x in open(DATA/'bom-links.tsv', encoding='utf-8') if not x.startswith('#')),
                                                       delimiter='\t', quoting=csv.QUOTE_NONE)], 'id'))
@@ -480,7 +473,7 @@ def main():
         else:
             modules[m['repo']].append(m)
     move_modules(modules, report)
-    hardware = same_hardware(modules, report)
+    hardware = same_hardware(table('same-hardware.tsv'), modules, report)
     places, skips, counts, made = [], [], collections.Counter(), set()
     pool = ThreadPoolExecutor(6)     # most of the time goes into reading the copies to check them
     for name in sorted(modules):
