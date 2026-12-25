@@ -229,6 +229,8 @@ Rows without a reference don't count here. If both are true, all numbers in this
 | `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | description; value | 'Name' is unclear, and `R1` is there twice. So its usual meaning counts |
 | `#; Part` | `2x; red knob / 4x; screw` | quantity; description | 'Part' is unclear, and its cells have no typical form |
 | `Designator; Comment` | `C1; / C2; / U1; LQFP-64` | reference; - | only one of three cells is filled, so these are notes and not values |
+| `Designator; Details` | `R1; 0805 / C1; 0603` | reference; footprint | 'Details' is unclear, and the cells are packages |
+| `Designator; Notes` | `R1; matched / C1; film is better` | reference; maker notes | |
 | `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
 
 They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows).
@@ -776,7 +778,7 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 **What it gets wrong:**
 
 - If only the description says that something is a chip, for example 'Op Amp', the program doesn't know the kind.
-- The program reads the maker's notes in the same way, but they can also mean something else. For example, it takes two SMD coils of p1257 for THT because of a note.
+- The program reads [the maker's notes](spec-beta.md#is-it-smd-or-tht) in the same way, but they can also mean something else. For example, it takes two SMD coils of p1257 for THT because of a note.
 - If a description only names one of several packages in which a chip is sold, and the maker uses another one, the program takes the wrong one.
 
 ### Examples: `kind_from_description(description, footprint, value, reference)`
