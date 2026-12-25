@@ -73,6 +73,7 @@ A fix can repair one module and break another. Testing everything each time can 
 | how files are read | the modules that it can affect, and a sample of the others with files of every kind |
 | several fixes together, and before the beta is finished | everything |
 
+- **Look at the data behind the answers too.** An answer can stay right although the data that it is made from gets worse. Another result that uses the same data is then wrong, and nobody notices.
 - **Look at every answer that changes,** also at those that seem to get better.
 - **From time to time, compare a run from nothing with a repeated run.** Both have to give the same results. This shows faults that come and go. Normal tests miss them, because the next run can repair such a fault by itself.
 

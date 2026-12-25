@@ -349,8 +349,8 @@ A reference that is on two of the boards has the same footprint and the same val
 
 - **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
 - **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
-- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`.
-- **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
+- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
+- **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. But if the number belongs to an entry with several words, such as `do 201`, it stays as it is. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
 **What it gets wrong:**
 
@@ -369,6 +369,11 @@ A reference that is on two of the boards has the same footprint and the same val
 | `LED_D3.0mm` | | D2 | | | panel hardware THT |
 | `Thonkiconn_hole` | | J1 | | | panel hardware THT |
 | `SolderPads_1x03` | | J2 | 3 | 0 | not a component |
+| `PinHeader_2x02_Vertical_SMD` | | J3 | | | panel hardware SMD |
+| `QFN-44_7x7mm_EP5.2x5.2mm` | | U2 | | | chip SMD |
+| `Capacitor_THT:C_Rect_L7mm` | 100n | C4 | | | other THT |
+| `DO-201AD` | 1N5400 | D3 | | | other THT |
+| `SOT54` | BS170 | Q3 | | | transistor THT |
 
 ## Words in descriptions
 
@@ -381,7 +386,7 @@ A reference that is on two of the boards has the same footprint and the same val
 - The letters of the reference don't stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch.
 - Of all words in the description that name a kind, the one nearest to the top of the word list names panel hardware.
 
-**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses what the word list says about this panel hardware. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
+**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
 
 **What it gets wrong:**
 
@@ -401,9 +406,13 @@ A reference that is on two of the boards has the same footprint and the same val
 
 ## Names of libraries in footprints
 
-**Gap:** the program ignores [the name of the library in a footprint](spec-beta.md#how-does-the-program-find-a-word-in-a-name). It has to know which part of the footprint that is.
+**Gap:** the program only uses [the name of the library in a footprint](spec-beta.md#how-does-the-program-find-a-word-in-a-name) if it says SMD or THT outright. It has to know which part of the footprint that is, and which words count.
 
-**Pattern:** everything before the first colon, as in KiCad. In `Resistor_SMD:R_0805`, this is `Resistor_SMD`.
+**Pattern:**
+
+- **What the name of the library is:** everything before the first colon, as in KiCad. In `Resistor_SMD:R_0805`, this is `Resistor_SMD`.
+- **Which words count:** only `smd`, `smt` and `tht`. If the name contains both SMD and THT, it says nothing.
+- **What counts more:** first a word in the rest of the footprint that says SMD or THT outright, then the name of the library, and then all other words.
 
 **What it gets wrong:** if another program writes the library in another way, its name counts as a part of the footprint, and a word in it can mislead.
 

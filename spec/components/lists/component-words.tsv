@@ -1,4 +1,10 @@
 word	kind	soldered	package
+smd		SMD	
+smt		SMD	
+surface mount		SMD	
+tht		THT	
+th		THT	
+through hole		THT	
 hole m 2 5	not a component		
 m 2 5 hole	not a component		
 panel slot	not a component		
@@ -39,34 +45,6 @@ fe 08	panel hardware	THT
 ma 08	panel hardware	THT	
 ma 05	panel hardware	THT	
 ma 03	panel hardware	THT	
-1 x 01	panel hardware	THT	
-1 x 02	panel hardware	THT	
-1 x 03	panel hardware	THT	
-1 x 04	panel hardware	THT	
-1 x 05	panel hardware	THT	
-1 x 06	panel hardware	THT	
-1 x 07	panel hardware	THT	
-1 x 08	panel hardware	THT	
-1 x 10	panel hardware	THT	
-1 x 12	panel hardware	THT	
-1 x 2	panel hardware	THT	
-1 x 3	panel hardware	THT	
-1 x 5	panel hardware	THT	
-1 x 8	panel hardware	THT	
-2 x 01	panel hardware	THT	
-2 x 02	panel hardware	THT	
-2 x 03	panel hardware	THT	
-2 x 04	panel hardware	THT	
-2 x 05	panel hardware	THT	
-2 x 06	panel hardware	THT	
-2 x 07	panel hardware	THT	
-2 x 08	panel hardware	THT	
-2 x 10	panel hardware	THT	
-2 x 12	panel hardware	THT	
-2 x 2	panel hardware	THT	
-2 x 3	panel hardware	THT	
-2 x 5	panel hardware	THT	
-2 x 8	panel hardware	THT	
 display	panel hardware		
 displays	panel hardware		
 lcd	panel hardware		
@@ -189,6 +167,7 @@ testpad	not a component
 wire pad	not a component		
 wirepad	not a component		
 solder wire	not a component		
+solderwirepad	not a component		
 solderwire	not a component		
 solder pad	not a component		
 touch pad	not a component		
@@ -215,9 +194,6 @@ pcb outline	not a component
 kibuzzard	not a component		
 array	other		
 network	other		
-smd		SMD	
-smt		SMD	
-surface mount		SMD	
 0201		SMD	yes
 0402		SMD	yes
 0603		SMD	yes
@@ -246,7 +222,9 @@ lqfp	chip	SMD	yes
 tqfp	chip	SMD	yes
 plcc	chip	SMD	yes
 bga	chip	SMD	yes
+sot 54	transistor	THT	yes
 sot		SMD	yes
+do 34	other	THT	yes
 do 35	other	THT	yes
 do 41	other	THT	yes
 do 27	other	THT	yes
@@ -283,9 +261,6 @@ to 126	transistor	THT	yes
 to 247	transistor	THT	yes
 to 18	transistor	THT	yes
 to 39	transistor	THT	yes
-tht		THT	
-through hole		THT	
-th		THT	
 axial	other	THT	yes
 radial	other	THT	yes
 disc	other	THT	yes
@@ -313,3 +288,31 @@ c 5 mm		THT	yes
 rkt 6 v		THT	yes
 r 0125 w		THT	yes
 cap d		THT	yes
+1 x 01	panel hardware	THT	
+1 x 02	panel hardware	THT	
+1 x 03	panel hardware	THT	
+1 x 04	panel hardware	THT	
+1 x 05	panel hardware	THT	
+1 x 06	panel hardware	THT	
+1 x 07	panel hardware	THT	
+1 x 08	panel hardware	THT	
+1 x 10	panel hardware	THT	
+1 x 12	panel hardware	THT	
+1 x 2	panel hardware	THT	
+1 x 3	panel hardware	THT	
+1 x 5	panel hardware	THT	
+1 x 8	panel hardware	THT	
+2 x 01	panel hardware	THT	
+2 x 02	panel hardware	THT	
+2 x 03	panel hardware	THT	
+2 x 04	panel hardware	THT	
+2 x 05	panel hardware	THT	
+2 x 06	panel hardware	THT	
+2 x 07	panel hardware	THT	
+2 x 08	panel hardware	THT	
+2 x 10	panel hardware	THT	
+2 x 12	panel hardware	THT	
+2 x 2	panel hardware	THT	
+2 x 3	panel hardware	THT	
+2 x 5	panel hardware	THT	
+2 x 8	panel hardware	THT	

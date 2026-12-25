@@ -135,6 +135,8 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 
 The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
 
+Some modules have the same hardware and only differ in their firmware. No file shows that, because they share a board just like three different circuits that are drawn on one board. So a person decides it, and `places.tsv` marks the modules that have the same hardware.
+
 `places.tsv` and `skips.tsv` both name folders and files. For each document, the program uses the entry that fits it most closely: an entry for the file itself comes before one for its folder, and a folder comes before the folder that contains it. An archive counts as a folder here.
 
 | Where the closest entry is | What the program does |
@@ -166,7 +168,7 @@ If a document is no longer in the repo index, because the maker has removed it, 
 
 ## What is in the document list?
 
-The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them. If a file contains both a BOM and a placement file, for example on two sheets of a spreadsheet, it has two lines, one for each kind.
+The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether all of these modules have the same hardware, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them. If a file contains both a BOM and a placement file, for example on two sheets of a spreadsheet, it has two lines, one for each kind.
 
 Sometimes only step 2 finds out that a document is damaged. Step 2 never changes the document list. If the extraction report says that a document is unreadable, steps 3 and 4 follow the extraction report.
 
@@ -341,7 +343,7 @@ The order matters. For example, if the maker hasn't drawn the newest version of 
 The program uses all documents that are left:
 
 - **Several boards:** a module can consist of several boards, so the program uses all of them. The same holds for several schematics or BOMs.
-- **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account.
+- **Shared documents:** several modules can share a document, for example one board with three circuits. The document doesn't show which component belongs to which module. So the program lists all of its components for each of these modules, and step 4 takes this uncertainty into account. If all modules that share the document have the same hardware (see step 1), there is no uncertainty: each of them has all of the components.
 
 ### Examples: `documents_used(documents)`
 
@@ -413,14 +415,14 @@ The program uses the first of these that is available:
 
 1. **The pads.** If a component has a flat pad, it is SMD. If all of its pads are drilled, it is THT.
 2. **The field `mounting`,** if the document says SMD or THT in words.
-3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT.
+3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
 4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
 ### How does the program find a word in a name?
 
-Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. The program ignores [the name of the library](crutch-beta.md#names-of-libraries-in-footprints) in a footprint, because it says nothing about the component.
+Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. A footprint can also contain [the name of a library](crutch-beta.md#names-of-libraries-in-footprints). It says nothing about the kind of the component, so the program ignores it for this question. But if it says `SMD` or `THT` outright, as in `Capacitor_THT`, the program uses that.
 
 The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch-beta.md](crutch-beta.md#words-in-names) says how, and also where a word begins and ends.
 
@@ -513,7 +515,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 | Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
 | How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says. If the quantity is smaller, any of the references can be the ones that count |
 | Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them. With three documents, there can be up to three, and so on. If it can be the same component, but one document shows it as SMD and the other as THT, both are possible |
-| Which components belong to this module, if it shares a document with other modules | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
+| Which components belong to this module, if it shares a document with modules that have other hardware | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
 
 ### What if a document is missing or unreadable?
 
@@ -599,7 +601,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | Our other scripts have copied a new version of a BOM into the local repo | It reads this BOM again. Then it updates the parts table and the results of the modules that use it. A THT/SMD answer that comes from the board stays the same |
 | We have changed how the program reads BOMs | It reads all BOMs again, but no other documents. Then it updates the modules whose saved components have changed |
 | We have changed a rule or a word list that only step 3 or 4 uses | It doesn't read any document. It repeats step 3 or 4 |
-| We have given a module another folder in `places.tsv` | It reads the documents in that folder that it hasn't read before. Then it updates this module, and every module that shares a document with it now or did before |
+| We have changed the entry of a module in `places.tsv`, for example its folder | It reads the documents in that folder that it hasn't read before. Then it updates this module, and every module that shares a document with it now or did before |
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
 The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).

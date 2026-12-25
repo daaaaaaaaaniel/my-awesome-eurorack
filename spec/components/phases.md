@@ -74,7 +74,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Modules that share a board*
 
-- Modules with different firmware on the same board get a blank when the board has SMD and THT parts.
 - A passive module that shares a board with an SMD circuit is called SMD.
 - When modules share a board, the generated BOM of each one contains the components of all of them.
 
@@ -113,7 +112,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it doesn't replace:** our other scripts, such as those that download the makers' files and back them up.
 - **Its specification:** [spec-beta.md](spec-beta.md), with the patterns in [crutch-beta.md](crutch-beta.md) and the word lists in `spec/components/lists/`. All three began as copies of those of the alpha. [spec-alpha.md](spec-alpha.md), [crutch-alpha.md](crutch-alpha.md) and `lists-alpha/` stay as an archive and don't change any more (d, 2026-12-24).
 - **What it contains:** everything on `spec-beta.md` and `crutch-beta.md`. The first job is to correct the rules there with what the alpha showed. The old scripts are also searched for anything that the alpha forgot (d, 2026-12-23).
-- **How we work on it:** as described in [From alpha to beta](../from-alpha-to-beta.md), which holds for all programs. When a test needs a sample of modules, `data/test-rows.tsv` has 100 modules with files of every kind.
+- **How we work on it:** as described in [From alpha to beta](../from-alpha-to-beta.md), which holds for all programs. When a test needs a sample of modules, `data/test-rows.tsv` has 100 modules with files of every kind. A change in the word lists can be tested without the main table: boards show by their pads whether a component is SMD or THT, so we can compare that with what its name says.
 - **What it adds to the alpha:**
   - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
     - **First, the gerbers:** if another document leaves the answer open, they can settle it. The rule is in [spec-beta.md](spec-beta.md#when-do-gerbers-show-that-everything-is-tht).
@@ -174,7 +173,7 @@ The program gets everything in one folder, the input folder. A script of ours fi
 | File | Columns |
 |---|---|
 | `repo-index/OWNER/REPO.tsv`, one for each maker's repo | `path`, `fingerprint`, `copy` |
-| `places.tsv` | `module`, `repo`, `folder`, `files` |
+| `places.tsv` | `module`, `repo`, `folder`, `files`, `same_hardware` |
 | `skips.tsv` | `repo`, `path`, `reason` |
 | `agent-paths.tsv` | `kind`, `text` |
 
@@ -185,7 +184,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
-- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space).
+- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. The notes in `data/modules.tsv` say this about 12 modules in four groups, for example p904 to p909.
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
