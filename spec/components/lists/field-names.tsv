@@ -70,6 +70,8 @@ position x	x
 center x mm	x
 posx	x
 midx	x
+x mil	x
+x mm	x
 y	y
 mid y	y
 pos y	y
@@ -80,8 +82,11 @@ position y	y
 center y mm	y
 posy	y
 midy	y
+y mil	y
+y mm	y
 rotation	rotation
 rot	rotation
+rotate	rotation
 angle	rotation
 orientation	rotation
 manufacturer	manufacturer
@@ -223,3 +228,12 @@ catalog	other order number
 vendor part number	other order number
 lcsc part number optional	lcsc
 location	reference
+notes	maker notes
+note	maker notes
+specs	maker notes
+spec	maker notes
+specification	maker notes
+specifications	maker notes
+remarks	maker notes
+remark	maker notes
+details	maker notes
