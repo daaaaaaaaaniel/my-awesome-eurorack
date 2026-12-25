@@ -93,6 +93,7 @@ Capitals never matter in these patterns.
 
 - **Quantity:** the number in front of the `x`.
 - **References:** those at the beginning of the first brackets that begin with a reference.
+- **Notes:** what else stands in these brackets. It goes into the field `maker_notes`.
 - **Description:** the rest of the line, without these brackets.
 
 All other lines don't belong to the table. As for every table, the file only counts as a BOM if the table has references, or if [its name says so](#file-names-that-say-what-a-file-is).
@@ -104,10 +105,10 @@ All other lines don't belong to the table. As for every table, the file only cou
 | lines | result | Remark |
 |---|---|---|
 | `12x 330R 0402 (R1 - R12) / 2x 750R (R15, R16) / 3 x LED yellow / 1x pcb / 1x screw` | 12; R1 - R12; 330R 0402 / 2; R15, R16; 750R / 3; -; LED yellow / 1; -; pcb / 1; -; screw | |
-| `6x 100uF (C1-C3, C16-C18, low ESR) / 1x a / 1x b / 1x c / 1x d` | 6; C1-C3, C16-C18; 100uF / 1; -; a / 1; -; b / 1; -; c / 1; -; d | the note in the brackets is left out |
+| `6x 100uF (C1-C3, C16-C18, low ESR) / 1x a / 1x b / 1x c / 1x d` | 6; C1-C3, C16-C18; 100uF; low ESR / 1; -; a / 1; -; b / 1; -; c / 1; -; d | `low ESR` is a note |
 | `2x audio in / 1x audio out` | | fewer than five lines |
 
-In `lines`, ` / ` stands between two lines. In `result`, it stands between two rows, each with the quantity, the references and the description.
+In `lines`, ` / ` stands between two lines. In `result`, it stands between two rows, each with the quantity, the references, the description and the notes, if there are any.
 
 ## Where a table begins and ends
 
@@ -137,7 +138,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 **What it gets wrong:**
 
 - A heading with an addition, such as 'Value (metric)', isn't known.
-- A value such as `10k [optional]` or `470nF or omit` counts as fitted.
+- A value such as `470nF or omit` counts as fitted, and not as [optional](#components-that-the-maker-calls-optional).
 - If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
 
 ## Headings made of known words
@@ -668,6 +669,31 @@ These examples are for rows without a reference.
 | chip THT | not fitted | yes | yes |
 | chip THT | not fitted | no | |
 | other SMD | not fitted | yes | |
+
+## Components that the maker calls optional
+
+**Gap:** the program treats components differently [if the module works without them](spec-beta.md#what-if-the-smd-components-are-optional). Makers write this in many ways, and often they mean something else, such as a different part.
+
+**Pattern:** a component is optional if the word `optional` or `opt` stands by itself in its value, its description, its title or the maker's notes. It stands by itself if it is the whole cell, or if there is nothing else between two commas or brackets. The beginning and the end of the cell count like a comma, and so does the end of a bracket. Capitals don't matter.
+
+**What it gets wrong:**
+
+- Other words with the same meaning, such as 'or omit' or 'can be skipped', don't count. The answer then stays as if the component was needed.
+- If only the BOM calls a component optional, but the answer comes from the board, the program doesn't notice it.
+
+### Examples: `is_optional(cell)`
+
+| cell | result | Remark |
+|---|---|---|
+| `optional` | yes | |
+| `10M [optional]` | yes | |
+| `TDK_B72500 [OPT]` | yes | |
+| `optional, should improve switching noise filtering` | yes | |
+| `(optional) should be subminiature` | yes | |
+| `Optional Substitute: TL074` | | another part |
+| `Ceramic (Optional for 3.3V)` | | only in some cases |
+| `reverse power protection optional, could jumper these` | | not clear enough |
+| `10n opt` | | `opt` can also be part of a name |
 
 ## Words in names
 

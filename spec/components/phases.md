@@ -167,11 +167,11 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | Condition | Met? | What is missing |
 |---|---|---|
 | 1. The program can read more modules than the old scripts | yes | 94 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
-| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below |
+| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below. The fourth round alone gives p404 a wrong `both`, because its SMD capacitors are optional. [The rule for this](spec-beta.md#what-if-the-smd-components-are-optional) gets built right after it |
 | 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
 | 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
 | 5. The program works reliably | nearly | The same check |
-| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met |
+| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met. It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
