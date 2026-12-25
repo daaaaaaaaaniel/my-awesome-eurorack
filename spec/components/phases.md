@@ -146,6 +146,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - **Read:** a module counts as read if the program can find out from the maker's documents which components it has. This isn't about the THT/SMD answer (d, 2026-12-25).
     - **The kinds of results** are the THT/SMD answers, the parts table, the generated BOMs and the assembly grades.
     - **The data behind a result** are the components. It isn't enough that the module's THT/SMD answer is right.
+    - **Comparing with the old scripts:** their saved results in `data/` are enough. The old scripts don't run again for this. d, 2026-12-25: 'I don't want to run the old script ever again if we can avoid it.' The times are known too: their last complete run took 33 minutes for 1,016 modules, and only worked out THT/SMD answers (2026-12-22, [issue 9](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/9)). The beta took 10:48 minutes for 1,161 modules, with all its results (2026-12-24).
   - the new program has replaced the old scripts:
     - the main table, the website and the backup use its results. Everything that reads a replaced file reads the new one. Otherwise the backup misses files and nobody notices
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
