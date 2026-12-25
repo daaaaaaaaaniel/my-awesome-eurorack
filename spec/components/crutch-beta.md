@@ -656,7 +656,7 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 - **How many pins a socket has:** its value, footprint or description names exactly one of the numbers 6, 8, 14, 16, 18, 20, 22, 24, 28, 32 and 40.
 - **How many pins a chip has:** the program takes this from the THT chips on [the boards of all modules](spec-beta.md#what-can-other-modules-show). It only compares the beginning of the name, up to the last digit of the first number. So `TL072CP` counts as `TL072`. If the boards show different numbers of pins for a name, it doesn't count. A name without letters has to have at least four digits, because `74` is the beginning of many different chips.
-- **Which chips count:** those of the BOM that are THT or still open. If a BOM lists five chips with 8 pins, but only two such sockets, all of them stay open.
+- **Which chips count:** those of the BOM that are THT or still open. If a BOM lists five chips with 8 pins, but only two such sockets, all of them stay open. A chip whose number of pins nobody knows counts for every number, because the socket can be for this chip.
 
 **What it gets wrong:**
 
@@ -684,6 +684,8 @@ Both are THT, unless the pads or a word that says it outright show something els
 | `5 TL072 with 8` | `2 with 8` | | too few sockets |
 | `1 TL072 with 8, 1 LM358 with 8` | `1 with 8` | | it can belong to either of them |
 | `1 XYZ123` | `1 with 8` | | nobody knows how many pins this chip has |
+| `1 TL072 with 8, 1 XYZ123` | `1 with 8` | | the socket can also be for the `XYZ123` |
+| `1 TL072 with 8, 1 XYZ123` | `2 with 8` | TL072 | there are enough sockets for both |
 
 ## Flat pads that don't mean SMD
 
@@ -726,17 +728,18 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 **Gap:** the components that a BOM or a schematic leaves open [count as THT if its maker builds with THT parts](spec-beta.md#which-documents-does-the-program-use-for-the-answer). The document doesn't say this itself.
 
-**Pattern:** the program first lets the documents complete each other. Then it looks at all BOMs of the module together, or at all schematics. All three of these have to be true:
+**Pattern:** the program first lets the documents complete each other. Then it looks at all BOMs of the module together, or at all schematics. All four of these have to be true:
 
-- They name at least ten THT components of the kind `other`.
+- They name at least ten THT components of the kind `other`. A component that is in two BOMs only counts once, so the program compares [the reference and the value](spec-beta.md#when-do-two-documents-name-the-same-component). For rows without a reference, it can't do that, so it only counts those of the BOM that has the most of them.
 - They name no component that is SMD or `SMD or THT`, whatever its kind.
 - They name at least one chip, chip socket or transistor. If they name none, they probably leave out what the factory has already soldered.
+- Each of them names at least one component whose kind the program knows. Otherwise, one of them can list SMD components, and the program doesn't notice it. In p437 and p438, for example, a BOM with THT components stands beside a list of orders in which the program doesn't recognise a single component. The boards show that both modules are `both`.
 
 THT chips aren't enough, because many makers combine DIP chips with SMD resistors. If one BOM names an SMD component, the pattern holds for none of the module's BOMs. The parts table doesn't change, because it only shows what the documents say.
 
 **What it gets wrong:**
 
-- If a BOM contains SMD components, but doesn't say so for any of them, they count as THT.
+- If a BOM contains SMD components, but doesn't say so for any of them, they count as THT. We hid the boards of all modules to test this: the pattern was right in 107 cases and wrong in 4, in p31, p510, p648 and p884.
 - If a module has several boards, and we only have the BOM of the THT board, the module gets `THT` (would happen in p510 if its boards were missing).
 
 ### Examples: `rest_is_tht(components)`
@@ -748,20 +751,10 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 | `9 other THT, 3 other` | | too few to be sure |
 | `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD parts |
 | `4 chip THT, 20 other` | | the resistors can be SMD |
+| `53 other THT, 7 other, 1 chip / 20 unknown` | | the program recognises nothing in the second BOM |
+| `8 other THT, 1 chip / 5 other THT, 2 other` | yes | together, they name enough THT components |
 
-## Shared boards with few THT components
-
-**Gap:** if several modules share a board, nobody knows [which components belong to which module](spec-beta.md#what-if-the-documents-are-incomplete). The few THT components of the board could then be all that one of the modules has, and its answer would be `THT`. That is very unlikely if there are only a few.
-
-**Pattern:** `THT` isn't possible for a module that shares its board if all of these are true:
-
-- The document says for every component how it is soldered.
-- The whole board has at most five THT components of the kind `other`.
-- It has no THT chip and no chip socket.
-
-For example, p1065 to p1067 share a board on which nearly everything is SMD, so all three get `SMD`.
-
-**What it gets wrong:** a tiny module on a shared board that consists of a few THT resistors and jacks gets `SMD`. We haven't seen this.
+` / ` separates two BOMs. In these examples, no component is in both of them.
 
 ## Words in descriptions
 
