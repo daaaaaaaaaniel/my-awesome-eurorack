@@ -62,7 +62,10 @@ def main():
     tsv(a.output/'differences.tsv', FIELDS, rows)
     print(len(answers), 'answers;', len(old)-len(answers), 'modules of the table have none')
     same = sum(n for (x, y), n in totals.items() if x == y)
-    print(same, 'are the same as in the table,', len(answers)-same, 'are different')
+    empty = totals['blank', 'blank']
+    # A blank on both sides isn't a matching answer, so it is counted separately.
+    print(same-empty, 'have the same answer as the table;', empty, 'have no answer on both sides;', len(answers)-same, 'are different')
+    print(sum(n for (_, y), n in totals.items() if y == 'blank'), 'modules have no answer from the program')
     for (x, y), n in totals.most_common():
         print(f'  {n:5}  table {x:6} program {y}')
 
