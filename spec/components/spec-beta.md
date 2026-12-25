@@ -133,7 +133,7 @@ Some extensions are used for only one kind of document. For example, a `.kicad_p
 
 ## Which module does a document belong to?
 
-The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has one line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
+The program doesn't recognise modules by itself. We decide what a module is when we add it to our list of modules (`data/modules.tsv`), and we write into `places.tsv` where its files are. So `places.tsv` is there before the program runs for the first time. It has a line for each module: the module's number in our list of modules, the local repo, and the folder of the module, its files, or both. If the files of a module are in several local repos, it has one line for each of them. Single files are named when several modules share a folder, or when a module uses a file from outside its folder. The boards and schematics inside a module's folder are named too, once somebody has decided that they belong to the module. The next section says why.
 
 Some modules have the same hardware and only differ in their firmware. No file shows that, because they share a board just like three different circuits that are drawn on one board. So a person decides it, and `places.tsv` marks the modules that have the same hardware.
 
@@ -599,9 +599,9 @@ Panel hardware and gerbers alone say little about a module. So the program uses 
 
 ## Generated BOM
 
-Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. If a module has no BOM that the program can use, the program makes one from the maker's board or schematic. It can use a BOM if at least one row has a reference or a quantity.
+Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. And some BOMs only list a few of the components, for example only the THT parts, because a factory solders the others. If a module has no usable BOM from the maker, the program makes one from the board or schematic. The maker's BOM is usable if it names most of the components. [This pattern](crutch-beta.md#boms-that-name-only-a-few-components) says how the program checks that.
 
-- In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
+- In the beta, as in the alpha, an iBOM counts as a BOM. So a module that only has a usable iBOM gets no generated BOM (d, 2026-12-24).
 - The program makes one BOM for each board that it uses.
 - It also makes one for each schematic that names a component that none of these boards has. This happens if the module has no board, if one of its boards is unreadable, or if the schematic names another value, for example if `R11` is `470R` on the board and `470K` in the schematic.
 - Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end. But if [the builder needs a component](#what-do-the-makers-marks-mean-for-the-builder) in spite of its mark, the BOM lists it like all others.
@@ -631,7 +631,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 - The number can come from any document that the program uses for the module: the board itself, a schematic, a BOM, an iBOM, or a placement file that belongs to this board (d, 2026-12-24). It counts for the component of the board that is the same (see step 3). If two documents give different numbers, that doesn't change the grade, because one number is enough.
 - It doesn't matter which manufacturer or shop a number comes from (d, 2026-09-28).
 - It doesn't matter whether the components are on the front or the back of the board (d, 2026-09-28).
-- Components that are `SMD or THT` count as SMD here, because the factory can solder them (proposal).
+- Components that are `SMD or THT` only count here if the board also has other SMD components for the factory. Otherwise, the builder can use THT parts for all of them, as in the THT/SMD answer, and the grade is `no-smd` (proposal).
 - If a board is missing or unreadable, it has no grade, and this reason stands in its place. The other boards of the module keep their grades.
 - If a module has no board with components on our saved list, there is nothing to grade. The reason is then `not available`.
 

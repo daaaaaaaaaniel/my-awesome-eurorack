@@ -51,6 +51,7 @@ Capitals never matter in these patterns.
 2. In each line, two or more spaces separate two cells.
 3. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
 4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one. If two cells end up in the same column, they are joined with a space.
+5. Two narrow columns can run into each other, so that the number of the row or the quantity stands in front of the references, as in `7 C13` or `2 D1, D2`. If the cell for the references is empty, and exactly one other cell of the row consists of a number and then one or more references, these are the references of the row. Here, only references with letters from `reference-letters.tsv` count, because names of parts can look the same, such as `19 AS2164`. The program doesn't use the number.
 
 **What it gets wrong:**
 
@@ -168,7 +169,7 @@ A semicolon separates two columns, and ` / ` separates two rows.
 - In at least four of five cells of the column that have such a number, it is equal to the number of references in the same row.
 - At least one of these rows has two or more references. Otherwise, the column could simply contain values such as `1 uF`.
 
-Then all numbers in this place are quantities, also those that don't match. They count as the quantity of the row, unless the table has a column for it.
+Rows without a reference don't count here. If both are true, all numbers in this place are quantities, also those that don't match and those in rows without a reference. They count as the quantity of the row, unless the table has a column for it.
 
 **What it gets wrong:** if every row has only one reference, the number stays in the value.
 
@@ -180,6 +181,7 @@ Then all numbers in this place are quantities, also those that don't match. They
 | `C1, C2 / D1, D2, D3` | `100nF x2 / 1N4148 x3` | 100nF; 1N4148 | |
 | `C1 / C2 / R1` | `1 uF / 1 nF / 10k` | 1 uF; 1 nF; 10k | no row has two references |
 | `C1, C2 / C3` | `10 uF / 47 uF` | 10 uF; 47 uF | the numbers don't match |
+| `R1, R2 / - / C1, C2, C3` | `2 10k / 6 red knob / 3 100nF` | 10k; red knob; 100nF | the second row has no reference |
 
 ## Limits for the columns of a table
 
@@ -452,6 +454,7 @@ A reference that is on two of the boards has the same footprint and the same val
 - The document shows fewer than two pads for it.
 - Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
+- Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
 - Its reference begins with `PCB` or `PPCB`, and nothing else names a kind. Some makers list the bare board in their BOM.
 - None of its pads is connected, its reference isn't an ordinary one, and it isn't THT panel hardware. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. THT panel hardware is an exception, because some makers don't connect their jacks and pots in the file, although the builder needs them (seen in p508). If nothing on the whole board is connected, this point doesn't count.
 
@@ -475,6 +478,8 @@ A reference that is on two of the boards has the same footprint and the same val
 | `REF**` | | | | | |
 | PCB:DIYVCO3C | | | | | yes |
 | PCB_CON1_2 | | | | panel hardware THT | |
+| #RV1 | | | | panel hardware | yes |
+| `## End` | | | | | yes |
 
 The column `component` contains what the names and pads say. All of these have at least two pads, or the document doesn't show the pads.
 
@@ -546,12 +551,15 @@ The column `component` contains what the names and pads say. All of these have a
 
 - **Pots and trimmers with a letter in their value:** its value is a resistance with the letter A, B or C before or after it, such as `B100K` or `10kA`. The letter says how the resistance changes when somebody turns the pot. `100mA` doesn't count, because it is a current.
 - **Pots and trimmers with their pads:** its value is a resistance, such as `10k`, and it has three to five drilled pads and no flat ones. A resistor only has two. If the name of the footprint contains `array` or `network`, or if the letters of the reference are `RN`, it is a group of resistors instead.
+- **Jacks, pots, switches and LEDs that are connected with wires:** the name of the footprint says that it is for wires, so it contains `wire pad`, `solder pad` or `solder wire`, in any spelling. It has at least two pads, or the document doesn't show them. And the letters of the reference are `RV`, `VR`, `POT` or `SW`, or the value contains the word `jack`, `pot`, `switch` or `LED`. Then the footprint stands for the part at the other end of the wires, and the builder needs it. It is THT, also if the pads are flat.
 - **Displays and test sockets:** the footprint names the package of a THT chip, but the letters of the reference stand for panel hardware, such as `DISP` or `J`.
 
 **What it gets wrong:**
 
 - A display with a reference such as `U1` is taken for a chip.
 - A group of resistors with three to five pads is taken for a pot if neither its name nor its reference says what it is.
+- A jack that is connected with wires is missing if neither its value nor its letters say what it is. For example, `J1` can also be a connector for something else (seen in p340).
+- If a maker draws a single pad for each wire, as in p276, the part at the other end is missing.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -567,6 +575,9 @@ The column `component` contains what the names and pads say. All of these have a
 | `DIL12` | QDSP6064 | DISP1 | 0 | 12 | panel hardware THT |
 | `DIP-20_Socket` | | J3 | 0 | 20 | panel hardware THT |
 | `DIP-20_Socket` | | U3 | 0 | 20 | chip THT |
+| `SolderWirePad_1x03` | Rotary_switch | SW24 | 0 | 3 | panel hardware THT |
+| `Wire_Pad_1x03` | Tune | RV14 | | | panel hardware THT |
+| `SolderWirePad_1x02` | Conn_01x02 | J3 | 0 | 2 | not a component |
 
 ## Flat pads that don't mean SMD
 
@@ -640,6 +651,27 @@ The column `component` contains what the names and pads say. All of these have a
 - **What counts more:** first a word in the rest of the footprint that says SMD or THT outright, then the name of the library, and then all other words.
 
 **What it gets wrong:** if another program writes the library in another way, its name counts as a part of the footprint, and a word in it can mislead.
+
+## BOMs that name only a few components
+
+**Gap:** the program makes a BOM if [the maker's isn't usable](spec-beta.md#generated-bom). It has to notice if a maker's BOM names too few components.
+
+**Pattern:** the program compares all BOMs and iBOMs of the module together with its boards, or with its schematics if it has no board. They are usable if they name at least half of the components there. A component counts as named if its reference is in one of the BOMs. For rows without a reference, the quantity counts. Things of the kinds `accessory` and `not a component` don't count on either side.
+
+**What it gets wrong:**
+
+- A BOM with only the THT parts counts as usable if these are more than half of all components (seen in p758).
+- If the maker's BOM names most of the components, but leaves out one of several boards, the module gets no BOM for this board (seen in p369).
+
+### Examples: `usable(maker, boards)`
+
+| maker | boards | result | Remark |
+|---|---|---|---|
+| `R1-R10` | `R1-R20` | yes | |
+| `R1-R9` | `R1-R20` | | |
+| `C1-C20` | `R1-R20` | | other references |
+| `12 without a reference` | `R1-R20` | yes | the quantities count |
+| `6 without a reference, R1-R4` | `R1-R20` | yes | |
 
 ## Boards and their placement files
 
