@@ -171,7 +171,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
 | 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
 | 5. The program works reliably | nearly | The same check |
-| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met |
+| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met. It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
