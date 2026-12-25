@@ -386,12 +386,53 @@ A reference that is on two of the boards has the same footprint and the same val
 
 **Gap:** the program has to recognise [things that are only drawn like a component](spec-beta.md#what-kind-of-component-is-it), such as holes and logos.
 
-**Pattern:** if the document shows fewer than two pads for something, it is `not a component`.
+**Pattern:** something is `not a component` if one of these is true:
+
+- The document shows fewer than two pads for it.
+- Its description begins with 'Mounting hole'. In KiCad, this is the name of the symbol for holes. Makers also use it for the holes in the front panel, and then the footprint has a name such as `PanelHole_AudioJack`.
+- It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
+- None of its pads is connected, and its reference isn't an ordinary one. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. If nothing on the whole board is connected, this point doesn't count.
 
 **What it gets wrong:**
 
+- If a maker forgot to connect a real component and also gave it an unusual reference, the program leaves it out (perhaps two switches in p251, called `>NAME`).
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
 - Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
+
+### Examples: `not_a_component(reference, description, marks, connected)`
+
+| reference | description | marks | connected | result |
+|---|---|---|---|---|
+| SOT23 | | | no | yes |
+| SOT23 | | | yes | |
+| R10 | | | no | |
+| J4 | Mounting Hole with connection | | | yes |
+| SW1 | Rotary encoder with mounting holes | | yes | |
+| `REF**` | | not in BOM | | yes |
+| `REF**` | | | | |
+
+All of these have at least two pads, or the document doesn't show the pads.
+
+## Marks that are meant for the factory
+
+**Gap:** the builder needs a component if [its mark is only meant for the factory](spec-beta.md#what-do-the-makers-marks-mean-for-the-builder). The files don't say what a mark is meant for.
+
+**Pattern:** if a document marks THT panel hardware as `not fitted` or `not in BOM`, the same marks on its other THT components are also meant for the factory. The maker then used them for everything that is soldered by hand.
+
+**What it gets wrong:**
+
+- If one pin header really isn't needed, and the document also marks a THT chip that isn't needed, the program takes both for needed.
+- SMD components with a mark stay open, even if the factory only leaves them out because of their price.
+
+### Examples: `builder_needs(component, mark, THT_panel_hardware_marked)`
+
+| component | mark | THT_panel_hardware_marked | result |
+|---|---|---|---|
+| panel hardware THT | not in BOM | yes | yes |
+| panel hardware SMD | not in BOM | no | yes |
+| chip THT | not fitted | yes | yes |
+| chip THT | not fitted | no | |
+| other SMD | not fitted | yes | |
 
 ## Words in names
 
