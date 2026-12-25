@@ -32,7 +32,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
-- Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. The answer then becomes `both` instead of `THT` (seen in p884).
 
 *Which documents count*
 
@@ -92,17 +91,14 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
-- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
+- A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
+- Fritzing files aren't read (p06, p295, p296, p1105, p1106 and p1107). They name every part, but the package only stands in the name of a model, such as `generic_ic_dip_16_300mil`. This is left for the full version.
 - Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer can stay blank, as in p332.
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - A BOM in another language than English mostly leads to blanks.
 - In a few PDFs, the program still loses columns, so only the references are left: all of p380, and some rows of p1108.
-- In some rows of a PDF, the quantity gets into the column of the values. In p242, `LED1` to `LED5` have the value 5, and eight jacks without a reference are lost. These wrong values also count when the program compares its two ways of reading a PDF. Not tried out: a value that equals the number of references in its row doesn't count there.
-- The program finds small 'tables' in some schematics that are PDFs, and takes these schematics for BOMs (p159, p256, p837 and p1197). No answer changes because of it, but p159 and p837 name a wrong reason for their blank. Not tried out: a file name that ends in `.sch.pdf` stands for a schematic, and a table in a PDF needs a minimum number of rows with references, or a value or a footprint in most of its rows.
-- Some BOMs and boards only have the letters of the reference as a value, such as `R` for all resistors (p395). If the BOM then says `100`, the program takes this for another component, and the board loses part numbers. Not tried out: such a value counts as blank.
-- The PDF of p395 writes a hyphen as three characters, one of them invisible, so its part numbers don't match those in the spreadsheet. Not tried out: the program leaves out the invisible one (U+00AD), and reads U+2010 as `-`.
-- Words such as `DNP` (p74) and `eBay` (p183) count as order numbers if they are in a column for order numbers. Not tried out: an order number needs at least one digit.
+- In a few rows of PDFs, components without a reference get lost. In p242, these are eight jacks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
 - In six BOMs of one maker, a table about the pins of a chip stands beside the components, and the program takes one of its rows for the headings (p562, p563, p569, p571, p869 and p1094). It also adds the links of this table to the descriptions of the components, so a capacitor is described with '74HC HCT04'.
 - The heading `嘉立创元件编号` isn't in the word list, although it stands above the order numbers of LCSC (p72). The heading `SMT Type` is in the list, but its cells say something else, such as `Extend`.
@@ -117,7 +113,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *What nobody notices*
 
-- If the program misses a component or misreads a value in a document, it doesn't notice. The beta adds a check for that.
+- If the program misreads a value in a document, it doesn't notice. For missed components, there is [a check](spec-beta.md#how-does-the-program-notice-that-it-missed-a-component).
+- The check for missed components doesn't notice if the program loses single rows of a BOM. The extraction report quotes rows that look like it, but somebody has to read them.
 
 *Text written by others*
 
@@ -140,7 +137,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
     - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
     - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
-  - **A check that no component was missed** (not built yet, 2026-12-25). The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
+  - **[A check that no component was missed](spec-beta.md#how-does-the-program-notice-that-it-missed-a-component).** The program counts the components of each document a second time in a simpler way.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
     - **THT/SMD answers that were worked out by hand** stay in the main table, whether a person or Claude worked them out (d, 2026-12-25). Some right answers come from something that the program can't read, such as the drawings of p1267 or a name in the PDF schematic of p137. If the program has no answer there, its blank doesn't replace the one in the table.
@@ -165,25 +162,49 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**What the comparison with today's generated BOMs and assembly grades showed** (2026-12-25, with the results of the full run of that day). Both kinds of results aren't as good as today's yet. Nothing here has been corrected so far.
+**How far the seven conditions are met** (2026-12-25, after the third round of rules. The fourth round isn't built yet.)
+
+| Condition | Met? | What is missing |
+|---|---|---|
+| 1. The program can read more modules than the old scripts | yes | 94 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
+| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below |
+| 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
+| 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
+| 5. The program works reliably | nearly | The same check |
+| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met |
+| 7. The new program has replaced the old scripts | no | Another session does this |
+
+**Where the program and the main table have different answers:**
+
+| Module | Table | Program | Who is right |
+|---|---|---|---|
+| p183 | `both` | `SMD` | the program: one of the six THT parts is an Arduino Nano, and plug-in boards count like panel hardware (d, 2026-12-22) |
+| p1207 | `both` | `SMD` | the program, for the same reason: the sixth part is a plug-in noise board |
+| p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
+| p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
+| p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
+| p884 | `THT` | `both` | the table: the maker's BOM only names THT parts. The two SMD resistors on the front panel have no value, aren't in the BOM, and are only connected to each other. So the front panel gets an entry in `components-skips.tsv` |
+
+**What the comparison with today's results showed** (2026-12-25, with the results of the third round)
+
+*Parts table.* It was compared with `data/part-observations.tsv`.
+
+- **Boards, schematics and iBOMs:** no component is missing, apart from those on boards that the program leaves out on purpose, such as old versions.
+- **BOMs:** most references that are only in the old table are misreadings, such as `DIODES`. Three BOMs lost real components (p301, p562 and p563), and in about ten others, some components have no part number or value. The fourth round corrects these.
 
 *Generated BOMs.* Today, 236 modules have one.
 
-- For 195 of them, the program makes one too. In 128, the components and their values are the same. What the new BOMs lack are 172 pads for testing or for wires, solder bridges and logos, but no other components. Only two of the test points are parts that somebody can buy (p03 and p281). The pads for wires can stand for a jack or a pot, as described under 'Parts that are connected with wires'.
-- For the other 41, the program makes none, because the maker's own BOM is usable. In three of these BOMs, the program loses values or references. In p447 and p450, only one space stands between the headings `Qty` and `Value`, so it takes both columns for one. In p237, the references of the jacks end up in the description. [An earlier idea for such columns](trials.md) made other BOMs worse. Another idea: if a heading consists of two headings from the word list, it stands for two columns.
+- For 195 of them, the program makes one too. In 139, the components and their values are the same. What the new BOMs lack are pads for testing or for wires, solder bridges and logos. Only two of the test points are parts that somebody can buy (p03 and p281). The pads for wires can stand for a jack or a pot, as described under 'Parts that are connected with wires'.
+- For the other 41, the program makes none, because the maker's own BOM is usable.
 - In p630, today's BOM is wrong and the new one is right: it says `100nF`, like the text on the board, and not `220nF`.
-- **BOMs that nobody needs:** beside the BOMs from boards, the program makes 117 from schematics. At least 28 of them lead to superfluous or doubled components:
-  - 17 come from a schematic whose board the program leaves out, for example because it is only a front panel. In p108 and other modules of the same maker, the jacks are then in two BOMs, and somebody could order them twice. Idea: if a module has another board that the program uses, a schematic is left out together with the board of the same name.
-  - 8 come from an old `.sch` file, although there is a newer `.kicad_sch` with the same name. Idea: only the newer one counts.
-  - 3 come from automatic backups in p02 whose originals no longer exist.
+- In p1055, the program uses version 2 of the board, and today's BOM comes from version 3. In p921 and p1088, a few components are only on a smaller board that the program leaves out. The fourth round corrects p1055, and adds a warning for the other two.
 - In p898, the board holds six copies of the same circuit, so the parts table has each component six times. No other module has such a board.
 
 *Assembly grades.* Today, 500 modules have one.
 
-- **27 modules would lose their grade.** Their boards are missing or in a format that the program can't read, mostly DipTrace. For 25 of them, today's grade comes from the maker's placement file. Idea: if the program can't use a board, it grades the placement file and the BOM.
-- Of the boards that both grade, 494 have the same grade and 57 another one. 32 of the 57 are better, because the program also finds part numbers in BOMs and schematics.
-- 8 boards get a lower grade than today. In p394, p872 and p874, the numbers are there, but the BOM writes the value differently, for example `TL072CDT` instead of `TL072`. So the program takes them for other components. In p530, the values really differ, so the lower grade is right.
-- 63 boards have a grade today, but not in the new results. 50 of them have no SMD components, and their modules have other boards with a grade.
+- 498 of them have one in the new results too. For p1182 and p1183, the maker has only published BOMs. For p73 and p75, the grade is lower, because their files name the same part quite differently.
+- 38 boards have a better grade than today, because the program also finds part numbers in BOMs and schematics.
+- 5 boards have a lower one. In p353, p530 and p1156, that is right: some components have no number, or the BOM names another value. In p1096, the maker has written the same number into two fields, `C914913` and ` C914913` with a space in front. The program takes this for a contradiction and uses neither. That is our mistake, and the fourth round corrects it. In p394, the maker writes `33K$` for `33K`, which the fourth round corrects.
 
 **What the check of the new answers showed** (2026-12-25, with the results of the full run of that day). The program has a THT/SMD answer for 77 modules whose field in the main table is blank. No wrong answer was found among them. One can't be checked: p1153, see [Not decided yet](#not-decided-yet).
 
