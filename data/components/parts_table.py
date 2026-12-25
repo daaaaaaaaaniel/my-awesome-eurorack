@@ -174,8 +174,9 @@ class Classifier:
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
         pads_shown = flat!='' and drilled!=''
         described = self.matches(row.get('description','')) if flat=='' and drilled=='' else []
+        named = bool(words)
         kind = next((w['kind'] for w in words if w['kind']),'') or (
-            '' if words else self.described_kind(described,letter_kind))
+            '' if named else self.described_kind(described,letter_kind))
         by_letters = bool(letter_kind and not kind)
         kind = kind or letter_kind
         if kind not in ('accessory','not a component') and self.disguised_panel(row,ref,fp,letter_kind):
@@ -188,15 +189,10 @@ class Classifier:
             solder = self.described_soldering(described,kind)
             if solder:
                 words = words+described
-        if row.get('maker_notes') and not (kind and solder):
-            notes = self.matches(row['maker_notes'])
-            kind = kind or self.described_kind(notes,letter_kind)
-            if not solder:
-                solder = self.described_soldering(notes,kind)
-                if solder:
-                    words = words+notes
         if row.get('title') and not (kind and solder):
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
+        notes = self.matches(row.get('maker_notes',''))
+        kind = kind or ('' if named else self.described_kind(notes,letter_kind))
         if pads_shown:
             solder = 'SMD' if int(flat) else 'THT'
         # crutch-beta.md: Flat pads that don't mean SMD
@@ -216,6 +212,9 @@ class Classifier:
                 solder = row.get('mounting') or next((w['soldered'] for w in said if w['word'] in self.outright),'THT')
         if not solder and named_tht:
             solder = 'THT'
+        # The maker's notes come last, because they can also be about something else.
+        if not solder and (solder:=self.described_soldering(notes,kind)):
+            words = words+notes
         if self.not_a_component(row,ref,kind,solder):
             kind,by_letters = 'not a component',False
         if kind=='not a component':

@@ -211,8 +211,11 @@ class Choice(unittest.TestCase):
         self.assertEqual(kind('Q1',value='BC547',maker_notes='through hole'),'other THT')
         self.assertEqual(kind('R1',value='10k',footprint='0805',maker_notes='through hole'),'other SMD')
         self.assertEqual(kind(value='Alpha 9mm',maker_notes='potentiometer').split()[0],'panel')
-        # The notes come before the title.
-        self.assertEqual(kind('R1',value='10k',maker_notes='through hole',title='SMD parts'),'other THT')
+        # The title and the name of the file come first, and a known word in the footprint or the value keeps the kind open.
+        self.assertEqual(kind('R1',value='10k',maker_notes='through hole',title='SMD parts'),'other SMD')
+        self.assertEqual(kind(value='10k',maker_notes='for ultrabright LEDs',title='Resistors 0603'),'other SMD')
+        self.assertEqual(' '.join(c.identify(dict(value='10k',maker_notes='SMD'),'R1',True)[:2]),'other THT')
+        self.assertEqual(kind(value='180p',footprint='1206',maker_notes='if you use a Teensy'),'unknown SMD')
 
     def test_bare_boards(self):
         c=pt.Classifier()
