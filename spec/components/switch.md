@@ -16,17 +16,17 @@
 
 ## Answers that were worked out by hand
 
-**A new table, `data/components-by-hand.tsv`,** has one line for each THT/SMD answer that didn't come from a program.
+**A new table, `data/components-by-hand.tsv`,** has one line for each THT/SMD answer that a person decided or read out of a document. It exists since 2026-12-25, but the component program doesn't read it yet.
 
 | Column | Example | Meaning |
 |---|---|---|
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
-| `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it quotes d |
-| `documents` | the address of the drawing | the files or web pages that the answer rests on. It is empty only if there are none, for example because d knows the module |
-| `fingerprints` | `3f9a…` | one for each document. A script writes them, so that it can notice a change |
+| `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so |
+| `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
+| `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
 | `by` | `d` | `d`, `Claude`, or `not recorded` for old answers. Nobody guesses |
-| `date` | `2026-12-25` | when it was worked out, or empty if that isn't known |
+| `date` | `2026-12-25` | when the answer came into our table, or when d decided it |
 
 **The component program reads this table, and the entry always counts.** This is a proposal for the case that the program finds another answer ([question 4](#only-d-can-decide)). `answers.tsv` then has the final answer, and beside it what the program itself would say.
 
@@ -37,10 +37,11 @@
 | has another answer, as for p1215 (`blank` by hand, `THT` from the program) | the answer by hand | the report names the module until somebody has looked: is the entry or the program wrong? If the entry is wrong, it is deleted. If it is right, the entry says so in `reason`, and names the program's answer |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
-- **An entry without documents counts too.** p1146 and p1265 rest on web pages, and the program doesn't read those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
-- **What goes in at first:** the 60 answers whose evidence doesn't come from the old script, the 3 where a person overruled it (p243, p359 and p1085), and p1202 and p1215, whose fields were left blank on purpose. These numbers, and the 8 generated BOMs with quotation marks, are counted again after the last round of rules. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry.
+- **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
+- **What is in it now:** 47 entries. 41 are answers that somebody read out of a document or that d approved, 4 are cases in which d overruled the old script (p243, p359, p695 and p1085), and p1202 and p1215 are blank on purpose. The program has the same answer for 36 of them, none for 9, and another one for p1202 and p1215. (These numbers are counted again after the last round of rules, and so are the 8 generated BOMs with quotation marks.)
+- **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
-- **If a maker changes a document** that an entry rests on, the report names the entry, because the fingerprint no longer fits. The entry still counts until somebody has looked.
+- **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
 - **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `compare_table.py` and `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
 - **When does an entry end?** This is [an open question from d](../README.md#what-has-no-place-in-this-overview-yet). The table answers most of it: as soon as the program gives the same answer, the entry is only a test.
 
@@ -183,7 +184,7 @@ After each step, everything still works. If a step fails, the step before it sti
 
 | Step | What happens | Who does it | What has to be there first |
 |---|---|---|---|
-| 1 | `components-by-hand.tsv` is filled from today's `modules.tsv` | this session | the fork agrees to this plan |
+| 1 | `components-by-hand.tsv` is filled from today's `modules.tsv` (done, 2026-12-25) | this session | the fork agrees to this plan |
 | 2 | The component program reads this table and adds [what is missing](#which-results-are-kept-in-the-repo) | the sessions for the rules and for the code | step 1 |
 | 3 | `generate.py` reads the new results. The new table is compared with today's, row by row, and each kind of difference is explained. The old columns in `modules.tsv` stay for now, but the table no longer reads them | this session | step 2 |
 | 4 | The backup (after the comparison of the two lists), `panel_photos.py`, `commit_chunk.py` and `cards.py` read the new files. The small script for downloads is written | this session | step 2 |
