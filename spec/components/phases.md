@@ -69,6 +69,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Modules that share a board*
 
+- p1065 to p1067 share a board on which nearly everything is SMD. Their answer stays blank, because the program can't rule out that one of the modules only has the few THT parts. A pattern for this would only have helped with this one board.
 - A passive module that shares a board with an SMD circuit is called SMD.
 - When modules share a board, the generated BOM of each one contains the components of all of them.
 
@@ -86,6 +87,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The program can't read the files of Fritzing (`.fzz`), and six modules without an answer have such files. [trials.md](trials.md) names them and says what is in these files.
 - The program doesn't read files with the extension `.BOM`, which some versions of Eagle write. `ClockDelay.BOM` (p292) names a package for every component.
 - The EasyEDA files and gerbers of p640 are in `.zip` files with a password, so nobody can read them without it.
+- The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
 - BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
@@ -261,4 +263,4 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Whether logos should be counted.
 - Whether `chip` and `transistor` become one kind (d's idea, 2026-12-25). For the THT/SMD answer, the program needs a difference, because a THT transistor beside SMD components doesn't lead to `both`, but a THT chip does. But it only depends on the package, such as `TO-92` or `DIP-8`. So the kind can get one name, if the program looks at the package for the answer. It would also be more correct: a voltage regulator such as `78L05` is a chip, although the program calls it a transistor. The names only matter to people when they see them in a BOM on the website, so this can wait until then.
 - How the main table shows modules whose maker has only published a schematic that names no packages, about 125 modules. In the main table, the column `components` has no precedent for this case: it can stay blank or get a label of its own, such as `no layout`. d was asked on 2026-12-25.
-- Whether the program may use the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts). d asked first whether other documents can settle these modules (2026-12-25), and for twelve of thirteen they do. So the question only decides p1153 and modules that are added later. Until d answers, the pattern stays on the page.
+- Whether the answer `THT` of p1153 goes into the main table. It rests only on the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), and nothing else confirms it. The pattern itself stays. d decides about the answer together with all other changed answers.
