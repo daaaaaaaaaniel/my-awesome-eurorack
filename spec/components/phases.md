@@ -32,7 +32,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - Jacks, pots, switches and LEDs that are connected with wires are missing in the generated BOM, and nothing says so. On the board, they are only pads for the wires, and these count as `not a component`. [The beta or a later version](#beta-as-good-as-today-or-better-with-less-work-for-the-computer) is meant to solve this.
 - Boards in the oldest format of KiCad, which also end in `.brd`, count as unreadable.
-- Some makers put resistors on the board of a front panel, although nobody has to solder them for the module. If at least one component on this board has a value, all of them count for the answer. If none has, [none does](spec-beta.md#how-does-the-program-work-out-the-answer) (p884).
 
 *Which documents count*
 
@@ -168,7 +167,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | Condition | Met? | What is missing |
 |---|---|---|
 | 1. The program can read more modules than the old scripts | yes | 94 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
-| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. The fourth round corrects p884. See the table below |
+| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below |
 | 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
 | 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
 | 5. The program works reliably | nearly | The same check |
@@ -184,7 +183,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
 | p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
 | p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
-| p884 | `THT` | `both` | the table: the maker's BOM only names THT parts. The two SMD resistors on the front panel have no value and aren't in the BOM |
+| p884 | `THT` | `both` | the table: the maker's BOM only names THT parts. The two SMD resistors on the front panel have no value, aren't in the BOM, and are only connected to each other. So the front panel gets an entry in `components-skips.tsv` |
 
 **What the comparison with today's results showed** (2026-12-25, with the results of the third round)
 
@@ -205,7 +204,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 - 498 of them have one in the new results too. For p1182 and p1183, the maker has only published BOMs. For p73 and p75, the grade is lower, because their files name the same part quite differently.
 - 38 boards have a better grade than today, because the program also finds part numbers in BOMs and schematics.
-- 5 boards have a lower one. In p353, p530 and p1156, that is right: some components have no number, or the BOM names another value. In p1096, two fields of one component contradict each other. In p394, the maker writes `33K$` for `33K`, which the fourth round corrects.
+- 5 boards have a lower one. In p353, p530 and p1156, that is right: some components have no number, or the BOM names another value. In p1096, the maker has written the same number into two fields, `C914913` and ` C914913` with a space in front. The program takes this for a contradiction and uses neither. That is our mistake, and the fourth round corrects it. In p394, the maker writes `33K$` for `33K`, which the fourth round corrects.
 
 **What the check of the new answers showed** (2026-12-25, with the results of the full run of that day). The program has a THT/SMD answer for 77 modules whose field in the main table is blank. No wrong answer was found among them. One can't be checked: p1153, see [Not decided yet](#not-decided-yet).
 

@@ -33,7 +33,7 @@ Capitals never matter in these patterns.
 
 - A BOM without references isn't recognised if its file has another name, such as `parts.csv`.
 - If a PDF contains a schematic and a BOM, but its name only says `schematic`, the program doesn't read the BOM.
-- A short BOM in a PDF with another name isn't recognised, for example in the assembly guide of a small module.
+- A short BOM in a PDF with another name isn't recognised, for example in the assembly guide of a small module. The extraction report names each PDF that has such rows, but fewer than eight.
 
 # Step 2: Extract the components
 
@@ -149,9 +149,9 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 - **Number at a shop or from the manufacturer:** the heading consists of one name and at least one word for 'number', and nothing else.
   - **Names:** `LCSC`, `JLC` and `JLCPCB` stand for LCSC, and `Mouser`, `Digikey`, `Digi-Key` and `Tayda` for themselves. `Arrow`, `Farnell`, `Newark`, `Reichelt`, `RS`, `TME` and `Conrad` stand for `other_order_number`. `manufacturer`, `manufacturers`, `mfr`, `mfgr`, `mfg`, `manuf` and `manf` stand for `part_number`.
   - **Words for 'number':** `part`, `parts`, `number`, `numbers`, `no`, `nr`, `num`, `pn`, `p/n`, `id`, `sku`, `ref`, `reference`, `code`, `order` and `optional`, and the sign `#`.
-- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `order`, `ordered`, `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`.
+- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`. `order` isn't one of these words: 'Order Qty.' is what somebody has ordered, with spare parts, and not what one module needs. In p104, it is 100 for one part. [spec-beta.md](spec-beta.md#how-many-components-does-a-row-of-a-bom-stand-for) says what counts if a BOM has no other quantity.
 
-**What it gets wrong:** 'Order Qty.' can be the quantity for several modules (seen in p96, where a BOM from Mouser names 148 parts for a board with 42).
+**What it gets wrong:** 'Total Qty' can be the quantity for several modules.
 
 ### Examples: `heading(name)`
 
@@ -162,7 +162,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 | `Manufacturers Part Number` | part number | |
 | `manf#` | part number | |
 | `RS P/N` | other order number | |
-| `Order Qty.` | quantity | |
+| `Order Qty.` | | what somebody has ordered |
 | `Qty/Board` | quantity | |
 | `Mouser Price/Stock` | | `Price` isn't a word for 'number' |
 | `LCSC Assembly` | | |
@@ -172,7 +172,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 
 **Gap:** some makers write something else into a column or a field for [part numbers and order numbers](spec-beta.md#what-does-the-program-save), such as `Thonk`, `DNP`, `hand-soldered` or `I will supply`. If this counted as a number, the component would look as if a factory could order it.
 
-**Pattern:** a cell in one of the fields `part_number`, `lcsc`, `mouser`, `digikey`, `tayda` and `other_order_number` is a number if it contains at least one digit. It also is one if it's a single word in capitals with a hyphen, such as `TD-OCSE-B-DM`. The text of all other cells goes into the field `maker_notes`. If the cell means `not fitted`, such as `DNP`, the component also gets this mark.
+**Pattern:** a cell in one of the fields `part_number`, `lcsc`, `mouser`, `digikey`, `tayda` and `other_order_number` is a number if it contains at least one digit. It also is one if it's a single word in capitals with a hyphen, such as `TD-OCSE-B-DM`. The text of all other cells goes into the field `maker_notes`, with two exceptions: a cell that means `not fitted`, such as `DNP`, only gives the component this mark, and `undefined`, which a program has left behind, counts as empty.
 
 **What it gets wrong:** a text with a digit counts as a number, such as `see page 3`.
 
@@ -565,7 +565,7 @@ Behind each file name are the references, and their value if there is one.
 
 **Pattern:**
 
-- **Values:** the program ignores spaces, capitals, stars, `$` at the end and everything in brackets. So `100k`, `100 K`, `100k *`, `100k$` and `100k (Linear)` are the same.
+- **Values:** the program ignores spaces, capitals, stars, a `$` right behind a value and everything in brackets. So `100k`, `100 K`, `100k *`, `100k$` and `100k (Linear)` are the same. A `$` that stands alone or in front belongs to the text.
 - **Values that say nothing:** a value that is only `~`, or only the one or two letters of its reference, such as `R` for `R1`, counts as blank. KiCad writes `~` for an empty value, and it uses the letters until the maker has given the component a value.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
@@ -770,7 +770,7 @@ Both are THT, unless the pads or a word that says it outright show something els
 **Which chip a socket belongs to:** many BOMs list the sockets in rows of their own and don't say how the chips are soldered. The number of pins then shows it (d, 2026-12-25). If a BOM lists at least as many sockets with 8 pins as chips with 8 pins, all of these chips are THT. The same holds for every other number of pins.
 
 - **How many pins a socket has:** its value, footprint or description names exactly one of the numbers 6, 8, 14, 16, 18, 20, 22, 24, 28, 32 and 40.
-- **How many pins a chip has:** the program takes this from the THT chips on [the boards of all modules](spec-beta.md#what-can-other-modules-show). It only compares the first word of the name, up to its last digit. So `TL072CP` counts as `TL072`, and `SN74HC14N` as `SN74HC14`. If the boards show different numbers of pins for a name, it doesn't count. A name without letters has to have at least four digits.
+- **How many pins a chip has:** its name is the value, or else the part number. If both are empty, the description counts (seen in p310). The program takes the number of pins from the THT chips on [the boards of all modules](spec-beta.md#what-can-other-modules-show). It only compares the first word of the name, up to its last digit. So `TL072CP` counts as `TL072`, and `SN74HC14N` as `SN74HC14`. If the boards show different numbers of pins for a name, it doesn't count. A name without letters has to have at least four digits.
 - **Which chips count:** those of the BOM that are THT or still open. If a BOM lists five chips with 8 pins, but only two such sockets, all of them stay open. A chip whose number of pins nobody knows counts for every number, because the socket can be for this chip. A component of unknown kind counts as a chip here if the boards show how many pins it has.
 
 **What it gets wrong:**
@@ -1037,7 +1037,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 **Pattern:** a number from another document counts for a component of the board, although the values differ, if all of these are true:
 
 - The reference is the same, and so is the name of the footprint. The library, capital letters and punctuation marks don't matter.
-- One of the two values contains the other, or one of them has no digit, such as `D` or `Schottky`. Capital letters don't matter. `LM3930` doesn't contain `LM393`, because another digit follows.
+- One of the two values contains the other, or one of them is blank or has no digit, such as `Schottky`. Capital letters don't matter. `LM3930` doesn't contain `LM393`, because another digit follows.
 - The values aren't both amounts, such as `47R` and `100R`. If one of them is an amount and the other isn't, such as `220pF` and `220pF NP0`, the other has to begin with it.
 - The other document isn't a board, because the `U1` of another board is another component.
 
@@ -1051,6 +1051,7 @@ This only holds for the grade. Everywhere else, [two values have to be the same]
 |---|---|---|---|
 | `U1 TL072 SOIC-8` | `U1 TL072CDT SOIC-8` | yes | |
 | `D1 D D_SOD-123` | `D1 1N5819 D_SOD-123` | yes | the board only says that it is a diode |
+| `D1 - D_SOD-123` | `D1 1N5819 D_SOD-123` | yes | the board has no value |
 | `U1 4001 SOIC-14` | `U1 CD4001 SOIC-14` | yes | |
 | `U1 W25Q32FVSS SOIC-8` | `U1 GD25Q64CSIGR SOIC-8` | | two different chips |
 | `R1 47R R_0805` | `R1 100R R_0805` | | two amounts |
@@ -1059,7 +1060,7 @@ This only holds for the grade. Everywhere else, [two values have to be the same]
 | `U1 LM393 SOIC-8` | `U1 LM3930 SOIC-8` | | two different chips |
 | `U1 TL072 SOIC-8` | `U1 TL072CDT TSSOP-8` | | another package |
 
-Each entry contains the reference, the value and the footprint.
+Each entry contains the reference, the value and the footprint. `-` means that there is no value.
 
 ## Placeholders for references
 

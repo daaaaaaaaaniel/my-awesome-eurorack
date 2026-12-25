@@ -270,7 +270,7 @@ When the program looks at the cells, it follows these rules:
 - **Not every cell needs this form,** because makers also write notes or names of parts into such a column. [crutch-beta.md](crutch-beta.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
 - **If several columns could contain the same information by their cells,** for example because a table without headings has two columns with values, the program uses none of them. It also doesn't use a column whose cells have two of the forms. In both cases, the cells don't settle what the column contains.
 
-**If several known headings mean the same,** such as 'LCSC' and 'JLC', the program compares the columns row by row. If only one of them is filled, or if they say the same, it uses that. If they differ, it leaves the field blank.
+**If several known headings mean the same,** such as 'LCSC' and 'JLC', the program compares the columns row by row. If only one of them is filled, or if they say the same, it uses that. Capital letters and spaces don't matter for this, including the space that doesn't allow a line break. If they differ, it leaves the field blank. The same holds for two fields of a component on a board or in a schematic.
 
 The extraction report names every column that wasn't used for one of these reasons, and every row in which two columns differ.
 
@@ -329,7 +329,7 @@ How the program recognises which files belong together, the layers, the holes fo
 If the program overlooks a component, the result can be wrong, and nobody would notice. So it checks its own reading in a simpler way:
 
 - **Boards, schematics and layout drawings:** in these files, every component begins with the same word, for example `footprint` in a board from KiCad. The program searches the file for this word and compares the number with what it has read. Some of these places aren't components that it saves, and don't count: symbols for ground and supply voltages, and the second piece of a chip that is drawn in several pieces. If something is still missing, the document is unreadable, with the reason 'components missed', and the extraction report names up to ten of them.
-- **BOMs:** if a table has rows below its headings, but the program finds no component in any table of the file, the document is unreadable, with the reason 'no components found'. A BOM that only consists of headings is readable and empty. Many front panels have one.
+- **BOMs:** if a table has rows below its headings, but the program finds no component in any table of the file, the extraction report says 'no components found', and `answers.tsv` names the document for the module. If the module has no answer, this is the reason. The document doesn't count as unreadable, because a text about BOMs can look like an empty BOM, and then the module would lose its other BOMs (seen in p802 to p824). A BOM that only consists of headings is simply empty. Many front panels have one.
 - **Rows that are left out:** if the program skips a row of a BOM although at least two columns that it knows are filled there, the extraction report quotes the row, with up to ten rows for each document. This doesn't change any result, because such a row can also be a note.
 
 iBOMs need no such check, because the program goes through the maker's list of all components there. Gerbers don't name components.
@@ -518,6 +518,8 @@ The parts table says which fields were filled and which document they come from.
 
 The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch-beta.md](crutch-beta.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
 
+Some BOMs only say how many pieces somebody has ordered, in a column such as 'Order Qty.'. That isn't the quantity for one module, because people order spare parts too. If such a BOM has neither references nor another column for the quantity, each row with a number in this column stands for one component, and `notes` says that its quantity isn't known. For the THT/SMD answer, it can be one component or more than five.
+
 A row that only contains a quantity doesn't stand for a component, because it doesn't say what it is. In most cases, the quantity is the total of the other rows, or the row stands for the holes in a front panel. A title above the row doesn't change that. The extraction report says how many rows were left out.
 
 ## What is in the parts table?
@@ -602,7 +604,6 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 | only THT components | `THT` |
 
 - A `chip socket` counts like a THT chip, because the chip that goes into it is THT.
-- Components on the board of a front panel don't count here if the name of the file says that it is a front panel, and none of them has a value. Some makers put a resistor there for another purpose, and nobody has to solder it. In p884, the maker's BOM lists the parts of the other two boards, but not these two resistors.
 - THT panel hardware and THT transistors don't lead to `both`, however many there are (d, 2026-09-26). Jacks and pots are THT in nearly every module, so they don't show a difference.
 - The program treats SMD panel hardware, such as an SMD LED, like any other SMD component, because the builder has to solder it too.
 - Components that are `SMD or THT` follow the others, because the answer only names soldering that the builder can't avoid. If no other component is SMD, the builder can use THT parts here, so the answer is `THT`. If another component is SMD anyway, the builder can use SMD parts here too, so these components don't count as THT. The answer is `both` only 'if a mix of SMD and THT is required' (d, 2026-12-24).
