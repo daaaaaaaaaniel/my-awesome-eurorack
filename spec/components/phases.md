@@ -140,7 +140,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected. This also holds for the parts table: if the program takes a chip for a jack, that is wrong, even if the THT/SMD answer stays the same (d, 2026-12-25).
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
-  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished)
+  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished). The kinds of results that are judged separately are the THT/SMD answers, the parts table, the generated BOMs and the assembly grades (d, 2026-12-25)
   - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
   - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
   - the replaced scripts are gone, and `CLAUDE.md` describes the new program

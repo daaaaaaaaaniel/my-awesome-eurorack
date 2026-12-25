@@ -85,6 +85,11 @@ A fix can repair one module and break another. Testing everything each time can 
 
 ## When is the beta finished?
 
-- It is 'at parity or superior to the old codebase' (d, 2026-12-24).
+- It is 'at parity or superior to the old codebase' (d, 2026-12-24). That means (agreed with d, 2026-12-25):
+  - **No right result gets lost.** If the old scripts had a right answer, the new program has it too. More good answers elsewhere don't make up for a lost one.
+  - **There are no new wrong results.** If the old and the new result differ, [the maker's documents decide](#who-is-right-when-two-results-differ) which one is right.
+  - **Each kind of result is judged separately.** Better results of one kind don't make up for worse ones of another kind. The program's own page says which kinds it has.
+  - **The details count too,** not only the final answer. A right answer can be made from wrong data.
+  - **It works reliably.** It isn't slower than the old scripts, two runs with the same input give the same results, and it says so if it couldn't read something.
 - Every difference from the old results is explained, d has seen the differences, and d says yes.
 - Each program can add its own conditions on its own page.
