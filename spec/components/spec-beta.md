@@ -113,7 +113,7 @@ The program also looks at the files inside `.zip` files and other archives. If a
 | Interactive BOM (iBOM) | `.html`, made by KiCad's iBOM plug-in | all |
 | BOM | `.csv`, `.tsv`, `.xlsx`, `.xls`, `.ods`, `.txt`, `.md`, `.html`, and `.pdf` if it contains text | all |
 | Schematic | `.kicad_sch` and `.sch` (KiCad), `.sch` (Eagle), `.json` (EasyEDA) | all |
-| Layout drawing for a stripboard, a perfboard or a breadboard | `.diy` (DIY Layout Creator) | all |
+| Layout drawing | `.diy` (DIY Layout Creator), for a stripboard, a perfboard or a breadboard | all |
 | Placement file | `.csv`, `.tsv`, `.pos`, `.txt`, `.xlsx`, `.xls`, `.ods` | parts table, assembly grade |
 | Gerbers | `.gbr`, `.gtl`, `.drl` and similar | THT/SMD answer |
 | Board or schematic from another program | Altium, DipTrace, Fritzing and others | none yet. The program lists it as unreadable |
