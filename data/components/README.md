@@ -23,17 +23,21 @@ The component program needs the files below, although they aren't in `data/compo
 | File | What it is for |
 |---|---|
 | `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. **It is the only script in `data/` that the program needs,** and `docker/run.sh` needs it too |
-| `data/modules.tsv` | the modules, their repos and folders, and the files that today's answers come from (`comp_basis`). `compare_table.py` and `diagnose.py` read it too |
+| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it. `compare_table.py` and `diagnose.py` read it too |
+| `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
 | `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |
 | `data/skips.tsv` | folders and files that don't belong to a module |
-| `data/components-skips.tsv` | files that no module can use for its components |
+| `data/components-skips.tsv` | files that no module can use for its components, also the boards that a person has ruled out in `comp_pins.tsv` |
 | `data/skip-panels.tsv` | which module a folder from `skips.tsv` belongs to after all |
-| `data/comp_pins.tsv` | which of several files belong to a module, if a person has decided it |
-| `data/more-places.tsv` | further repos and files of a module that a person has named |
-| `data/same-hardware.tsv` | modules that share the same hardware |
-| `data/html-boms.tsv` | BOMs whose names don't show that they are BOMs |
-| `data/bom-links.tsv` | our links to BOMs |
-| `data/part-observations.tsv` | the old parts table. It shows which files belong to a module, for example inside archives. Only an old script writes it, and that one doesn't run any more (d, 2026-12-25). So nothing can make this file again, except from git |
+
+**When you add a module to `data/modules.tsv`,** also add a line to `data/module-files.tsv`. Otherwise, `fill_input.py` names the module and stops.
+
+- `folder` is the module's folder in the repo, and a dot stands for the whole repo. If several modules share the folder, it stays empty for all of them, and `files` has to name the files of each one.
+- `files` names all schematics, and also every file that the folder alone doesn't give to the module. A board or schematic that isn't named counts as new.
+- If you name a file from the folder of another module, that module loses it. If both use it, name it for both.
+- `fill-report.tsv` in the input folder says which lines of the list no longer fit.
+
+**`fill_input.py` no longer reads these tables** (2026-12-25): `comp_pins.tsv`, `more-places.tsv`, `same-hardware.tsv`, `html-boms.tsv`, `bom-links.tsv` and `part-observations.tsv`, all in `data/`. Other scripts and the website still use some of them.
 
 **For the program itself (`update.py`).**
 
