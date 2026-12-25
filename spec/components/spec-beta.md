@@ -683,10 +683,11 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
 
-**The results of the run before** stay in `data/components/previous/`, so that we can compare the two (d, 2026-12-25). There is never more than this one older run, and the program never reads it.
+**The results of the run before** stay in `data/components/previous/`, so that we can compare the two (d, 2026-12-25). The next run replaces them. The program keeps only this one older run by itself, to save disk space, and it never reads it.
 
 - **If a run changes no result,** the older run stays there. Otherwise, both folders would be the same.
 - **If a run is interrupted,** the last complete results are kept. They become the older run after the next complete run.
+- **If an older run is still needed,** for example to compare several runs with the same one, it is kept too (d, 2026-12-25). For this, somebody gives its folder another name that says what it is needed for. The program never changes or deletes such a folder.
 - **A trial** in another folder doesn't change either of the two folders.
 
 # How to change this page
