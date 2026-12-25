@@ -27,6 +27,10 @@ blue pill	accessory
 bluepill	accessory		
 xiao	accessory		
 seeed	accessory		
+vl 6180 x composite	accessory		
+qt py	accessory		
+qtpy	accessory		
+plpc	accessory		
 noise board	accessory		
 breakout	accessory		
 trinket	accessory		
@@ -131,6 +135,15 @@ panel mount	panel hardware	THT
 5 mm led	panel hardware	THT	
 led 3 mm	panel hardware	THT	
 led 5 mm	panel hardware	THT	
+pv 36 w	panel hardware	THT	
+t 93 yax	panel hardware	THT	
+ks 01	panel hardware	THT	
+2 msxt 1	panel hardware	THT	
+dpdt led pushbutton	panel hardware	THT	
+057 016 1	panel hardware	THT	
+61300511121	panel hardware	THT	
+61301211121	panel hardware	THT	
+7 mm resistor	other	THT	
 led	panel hardware		
 leds	panel hardware		
 neopixel	panel hardware		
@@ -282,6 +295,7 @@ cdip	chip	THT	yes
 dil 100	panel hardware	THT	
 dil	chip	THT	yes
 sip	chip	THT	yes
+pbcy	transistor	THT	yes
 to 92	transistor	THT	yes
 to 220	transistor	THT	yes
 to 3	transistor	THT	yes
@@ -290,6 +304,7 @@ to 247	transistor	THT	yes
 to 18	transistor	THT	yes
 to 39	transistor	THT	yes
 axial	other	THT	yes
+c rm 5	other	THT	
 radial	other	THT	yes
 disc	other	THT	yes
 0204	other	THT	yes
@@ -308,6 +323,7 @@ hdr	panel hardware
 crystal	other		
 xtal	other		
 resonator	other		
+hc 49 s	other	THT	
 hc 49	other		
 fa 238	other	SMD	yes
 vtl 5 c	other	THT	
