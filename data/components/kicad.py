@@ -80,9 +80,6 @@ def board(data,out):
             sides[entry[1]] = side
             if len(entry)>3 and entry[3]!='hide':
                 sides[entry[3]] = side
-    origin = get(get(root,'setup'),'aux_axis_origin')
-    if origin:
-        out.info.update(origin_x=origin[1],origin_y=origin[2],origin_unit='mm')
     for f in children(root,'footprint','module'):
         p = props(f)
         for t in children(f,'fp_text'):
@@ -92,9 +89,6 @@ def board(data,out):
                    side=sides.get(val(f,'layer'),''))
         if val(f,'descr'):
             row['description'] = val(f,'descr')
-        at = get(f,'at')
-        if at:
-            row.update(x=at[1],y=at[2],rotation=at[3] if len(at)>3 else '0',unit='mm')
         attrs = set(get(f,'attr'))
         if 'smd' in attrs or 'through_hole' in attrs:
             row['mounting'] = 'SMD' if 'smd' in attrs else 'THT'

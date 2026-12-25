@@ -109,7 +109,7 @@ class Reader:
             kicad.schematic(path,load,out)
         else:
             raise Problem("unrecognised document")
-        return out.finish()
+        return out.finish(kind!='BOM')
 
     def attempt(self,doc,last):
         # spec-beta.md: What if a document that was read before is now missing or unreadable?
@@ -147,7 +147,7 @@ def output(repo,results):
             saved = entry['saved']
             reading = saved['reading']
             rep.update({k:v for k,v in reading.items() if k!='rows'})
-            rep.update(components=len(reading['rows']),saved_fingerprint=saved['fingerprint'])
+            rep.update(components=sum(r['quantity'] if entry['kind']!='BOM' else 1 for r in reading['rows']),saved_fingerprint=saved['fingerprint'])
             rows.extend(dict(d,**r) for r in reading['rows'])
         elif entry['kind']=='gerbers':
             rep['gerbers']='unknown'

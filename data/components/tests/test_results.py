@@ -7,6 +7,7 @@ import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from common import encode
+import part_numbers
 import parts_table as pt
 import patterns
 import results
@@ -73,6 +74,7 @@ class Choice(unittest.TestCase):
             return dict(document=name,references='[]',count=str(n),component_kind=kind,soldered=solder,known_package='no',
                         chip_reference='no',kind_by_letters='no',variants=variants)
         rows=[row('a',10,'other','THT'),row('a',2,'chip','unknown'),row('a',1,'accessory','unknown'),row('b',3,'other','unknown')]
+        self.assertFalse(solder.rest_is_tht([rows[0],row('a',2,'other','unknown')]))        # no chip and no transistor
         after,used=solder.rest_as_tht(rows)
         self.assertEqual(used,['a'])                    # each BOM by itself
         self.assertEqual([(r['component_kind'],r['soldered']) for r in after],
@@ -87,6 +89,46 @@ class Choice(unittest.TestCase):
         by=lambda ref,**row: c.identify(row,ref)[-1]
         self.assertEqual((by('R5'),by('R5',value='pot'),by('R5',description='linear pot'),by('X?'),by('R5',value='B100K')),
                          ('yes','no','no','no','no'))
+
+    def test_part_numbers_of_other_modules(self):
+        def row(module,doc,kind='BOM',**facts):
+            return dict(dict.fromkeys(pt.PARTS,''),module=module,local_repo='o/'+module,document=doc,kind=kind,used='yes',references='["U1"]',
+                        count='1',**dict(dict(component_kind='unknown',soldered='unknown',known_package='no',chip_reference='no',kind_by_letters='no'),**facts))
+        def fill(target,*others):
+            return part_numbers.Known([target,*others]).fill(target,pt.CLASS)
+        mine=row('p1','a.csv',lcsc='C123')
+        board=row('p2','b.brd','board',component_kind='other',soldered='SMD',flat_pads='2',drilled_pads='0',lcsc='c123',manufacturer='TI')
+        r=fill(mine,board)
+        self.assertEqual((r['component_kind'],r['soldered'],r['manufacturer']),('other','SMD','TI'))
+        self.assertEqual(r['from_other_modules'],'component_kind: p2 b.brd | soldered: p2 b.brd | manufacturer: p2 b.brd')
+        # SMD only comes from pads. A contradiction leaves the field blank. The own facts always count more.
+        self.assertEqual(fill(mine,dict(board,kind='BOM',flat_pads=''))['soldered'],'unknown')
+        r=fill(mine,board,dict(board,module='p3',local_repo='o/p3',soldered='THT'))
+        self.assertEqual((r['component_kind'],r['soldered']),('other','unknown'))
+        self.assertEqual(fill(dict(mine,manufacturer='ST'),board)['manufacturer'],'ST')
+        # A document that belongs to both modules isn't another one, and a short part number doesn't count.
+        self.assertEqual(fill(mine,dict(board,module='p1'))['from_other_modules'],'')
+        self.assertEqual(fill(row('p1','a.csv',part_number='TL072'),dict(board,part_number='TL072',lcsc=''))['soldered'],'unknown')
+        self.assertEqual(fill(row('p1','a.csv',part_number='tl072 cdr'),dict(board,part_number='TL072CDR',lcsc=''))['soldered'],'SMD')
+        # A THT chip needs a typical package, as everywhere.
+        chip=dict(mine,component_kind='chip')
+        self.assertEqual(fill(chip,dict(board,soldered='THT'))['component_kind'],'other')
+        self.assertEqual(fill(chip,dict(board,soldered='THT',component_kind='chip'))['component_kind'],'chip')
+        # The other documents of the module come first. What they leave open comes from the other module.
+        filled=fill(mine,board)
+        after=lambda *own: [(r['component_kind'],r['soldered']) for r in solder.completed(
+            {('a.csv','BOM'):[filled],**{(o['document'],o['kind']):[o] for o in own}})['a.csv','BOM']]
+        self.assertEqual(after(),[('other','SMD')])
+        self.assertEqual(after(row('p1','c.sch','schematic',component_kind='panel hardware',soldered='THT')),[('panel hardware','THT')])
+        self.assertEqual(after(row('p1','c.sch','schematic',component_kind='panel hardware')),[('panel hardware','SMD')])
+        table=list(part_numbers.Known([mine,board,dict(board,module='p3',local_repo='o/p3',soldered='THT')]).table())
+        self.assertEqual([(t['number_in'],t['number'],t['manufacturer'],t['modules'],t['contradictions']) for t in table],
+                         [('lcsc','c123','TI','p1 p2 p3','soldered: SMD / THT')])
+
+    def test_package_names_of_proteus(self):
+        c=pt.Classifier()
+        self.assertEqual(c.identify(dict(footprint='RES40'),'X1')[:2],('other','THT'))
+        self.assertEqual(c.identify(dict(footprint='CAP-10N'),'C1')[:2],('other','unknown'))
 
     def test_front_panel_drawn_again(self):
         c=pt.Classifier()

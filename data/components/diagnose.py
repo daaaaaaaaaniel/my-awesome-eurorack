@@ -42,7 +42,8 @@ OPEN = 'module unclear repo document kind references count component_kind solder
 
 HERE = Path(__file__).resolve().parent
 found = []
-plain_analyse = tables.analyse
+ways = []                       # where the tables of each way to read a PDF begin in `found`
+plain_analyse, plain_read = tables.analyse, tables.read_tables
 
 
 def recorded(headings,rows,words):
@@ -50,6 +51,11 @@ def recorded(headings,rows,words):
     plan = plain_analyse(headings,rows,words)
     found.append((headings,rows,plan))
     return dict(plan,number=len(found)-1)
+
+
+def read_in_one_way(*args,**more):
+    ways.append(len(found))
+    return plain_read(*args,**more)
 
 
 def reasons(plan):
@@ -67,16 +73,21 @@ def sample(cells,n=3):
 
 def of_table(data,path,words,rules):
     found.clear()
-    tables.analyse = recorded
+    ways.clear()
+    tables.analyse,tables.read_tables = recorded,read_in_one_way
     try:
         plans,reason = tables.inspect_tables(data,path,extension(path),words,rules)
     finally:
-        tables.analyse = plain_analyse
+        tables.analyse,tables.read_tables = plain_analyse,plain_read
     if 'iBOM' in plans:
         return None,''
     used = {t['number']:kind for kind,plan in plans.items() for t in plan['tables']}
+    # The program reads a PDF in two ways and uses the better one. Only that one counts here.
+    second = len(ways)>1 and (any(n>=ways[1] for n in used) or not used and ways[1]==0)
     result = []
     for number,(heads,rows,plan) in enumerate(found):
+        if len(ways)>1 and (number>=ways[1])!=second:
+            continue
         why = reasons(plan)
         for i,name in enumerate(plan['names']):
             cells = [r[i] if i<len(r) else '' for r in rows]

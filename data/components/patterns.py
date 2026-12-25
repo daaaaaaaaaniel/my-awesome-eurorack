@@ -7,6 +7,7 @@ import tempfile
 from collections import Counter
 from decimal import Decimal
 from functools import lru_cache
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
 
@@ -154,6 +155,11 @@ def layout(text, notices=None):
         cells = [(m.start(),m.end(),m[0]) for m in re.finditer(r'[^ ]+(?: [^ ]+)*', line)]
         if cells:
             lines.append(cells)
+    return into_columns(lines,notices)
+
+
+def into_columns(lines, notices=None):
+    """`lines`: the cells of each line, as (left end, right end, text)"""
     template = max(lines, key=len, default=[])
     if len(template)>1024 or len(template)*len(lines)>2_000_000:
         raise Problem('layout size limit')
@@ -171,6 +177,63 @@ def layout(text, notices=None):
             row[i] = (row[i]+' '+val).strip()
         rows.append(row)
     return rows
+
+
+# crutch-beta.md: Columns in a PDF or a text file (Second way, with the positions of the words)
+SAME_LINE = .45                     # of the height of the smaller word
+SPACES = .08, 1                     # all distances between two words that count as a space, in heights of the text
+NARROWEST = .12                     # a narrower space never separates two cells
+SAME_PLACE = 1                      # points between two words that begin at the same place
+
+
+def text_lines(words):
+    """Words (left, top, right, bottom, text) of a page whose middle is at about the same height"""
+    line,middle = [],0
+    for w in sorted(words,key=lambda w:((w[1]+w[3])/2,w[0])):
+        here,height = (w[1]+w[3])/2,w[3]-w[1]
+        if line and abs(here-middle)>SAME_LINE*min(height,line[0][3]-line[0][1]):
+            yield sorted(line)
+            line = []
+        line.append(w)
+        middle += (here-middle)/len(line)
+    if line:
+        yield sorted(line)
+
+
+def usual_space(lines):
+    widths = Counter()
+    for line in lines:
+        for a,b in zip(line,line[1:]):
+            width = (b[0]-a[2])/(b[3]-b[1])
+            if SPACES[0]<width<SPACES[1]:
+                widths[round(width*100)] += 1
+    if widths.total()<20:
+        return .25
+    near = {w:sum(widths[w+d] for d in range(-2,3)) for w in widths}
+    often = [w for w,n in near.items() if n*100>=8*widths.total()]
+    return min(often or [max(near,key=lambda w:(near[w],-w))])/100
+
+
+def placed_words(pages, notices=None):
+    """The rows of a PDF. `pages`: the words of each page, with their positions in points."""
+    lines = [line for words in pages for line in text_lines([w for w in words if w[4].strip() and w[3]-w[1]>1])]
+    limit = max(.22,min(1,1.7*usual_space(lines)))
+    def cells(line,columns=()):
+        result = []
+        for left,top,right,bottom,text in line:
+            height = bottom-top
+            space = (left-result[-1][1])/height if result else 0
+            if result and space<limit and not (space>NARROWEST and any(abs(left-c)<SAME_PLACE for c in columns)):
+                last = result[-1]
+                result[-1] = (last[0],max(last[1],right),last[2]+(' ' if space>.05 else '')+text)
+            else:
+                result.append((left,right,text))
+        return result
+    wide = [row for row in map(cells,lines) if len(row)>=3]
+    begins = Counter(place for row in wide for place in {round(c[0]) for c in row})
+    enough = max(3,len(wide)*12/100)
+    columns = [p for p in begins if begins[p]+max(begins[p-1],begins[p+1])>=enough]
+    return into_columns([cells(line,columns) for line in lines],notices)
 
 
 # crutch-beta.md: Gerbers: layers and holes
@@ -436,13 +499,13 @@ def text_tables(text, ext, notices=None):
     yield layout(text,notices)
 
 
-def pdf_text(data):
+def poppler(data, how):
     # crutch-beta.md: Columns in a PDF or a text file. Give Poppler no path or URL.
     # phases.md, 'Runs that differ': the file must be in the computer's own temporary folder. In an output folder
     # that the Mac shares with the container, a file that is already deleted can't always be read back.
     with tempfile.TemporaryFile() as stream:
         try:
-            proc = subprocess.run(['pdftotext','-layout','-','-'], input=data, stdout=stream,
+            proc = subprocess.run(['pdftotext',how,'-','-'], input=data, stdout=stream,
                                   stderr=subprocess.DEVNULL, timeout=40, cwd=tempfile.gettempdir())
         except FileNotFoundError as e:
             raise Problem("pdftotext is unavailable") from e
@@ -450,6 +513,36 @@ def pdf_text(data):
             raise Problem("pdftotext could not read PDF")
         stream.seek(0)
         return bounded(stream, 32*1024*1024).decode('utf8')
+
+
+def pdf_text(data):
+    return poppler(data,'-layout')
+
+
+WORD = re.compile(r'<word xMin="([-\d.]+)" yMin="([-\d.]+)" xMax="([-\d.]+)" yMax="([-\d.]+)">(.*?)</word>',re.S)
+
+
+def pdf_words(data):
+    """The words of each page, as (left, top, right, bottom, text)"""
+    for page in poppler(data,'-bbox').split('<page ')[1:]:
+        yield [(*map(float,m.groups()[:4]),unescape(m[5])) for m in WORD.finditer(page)]
+
+
+# crutch-beta.md: Words in links
+LINK = re.compile(r'https?://[^/\s]+/([^\s)>\]"]*)',re.I)
+
+
+def link_words(row):
+    """The words in the links of a row, if it contains anything else than numbers"""
+    text = ' '.join(row)
+    if not re.search(r'[^\W\d_]',re.sub(r'https?://\S+','',text,flags=re.I)):
+        return ''
+    return ' '.join(w for m in LINK.finditer(text) for w in re.split(r'[/_\-+%=&?.]+',m[1]) if w)
+
+
+# crutch-beta.md: Package names of Proteus
+def proteus_package(footprint):
+    return bool(re.fullmatch(r'(?:RES|CAP|DIODE)\d0|ELEC-RAD\d+',footprint.strip(),re.I))
 
 
 # Step 3 patterns

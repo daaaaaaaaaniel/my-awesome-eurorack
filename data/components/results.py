@@ -247,7 +247,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
                             documents=join(d['document'] for d in selected_too+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
-            'known_package','chip_reference','kind_by_letters','variants']
+            'known_package','chip_reference','kind_by_letters','variants','own_facts']
     reuse('answer',[stamps['answer'],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
                     [[p[k] for k in needed] for p in rows]],answer)

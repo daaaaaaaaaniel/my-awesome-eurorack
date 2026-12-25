@@ -109,12 +109,5 @@ def read(data,out):
             row.update(flat_pads=types.count('smd'),drilled_pads=types.count('th'))
             if any('net' in p for p in f['pads']):
                 row['connected'] = 'yes' if any(p.get('net') for p in f['pads']) else 'no'
-        bbox = f.get('bbox', {})
-        if bbox.get('pos'):
-            row.update(x=bbox['pos'][0],y=bbox['pos'][1],rotation=bbox.get('angle',''),unit='mm')
-        elif f.get('center'):
-            row.update(x=f['center'][0],y=f['center'][1],unit='mm')
-        if 'angle' in f:
-            row['rotation'] = f['angle']
         marks = ['not in BOM'] if i in skipped or str(i) in skipped else []
         out.add(row, out.custom((k,str(v)) for k,v in values if v is not None),marks)

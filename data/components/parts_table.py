@@ -6,17 +6,18 @@ from collections import Counter, defaultdict
 import json
 import re
 
+import part_numbers
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
-                    message, options, outright_words, parallel, read_json, read_table, saved_name, state_dir, tsv)
+                    message, options, outright_words, parallel, read_json, read_table, saved_name, split_references, state_dir, tsv)
 from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
+                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware').split()
 DETAIL = [k for k in SAVED if k not in
-          ('local_repo','document','kind','references','quantity','x','y','unit','rotation')]
+          ('local_repo','document','kind','references','quantity')]
 PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
-         'known_package chip_reference kind_by_letters variants').split()+DETAIL
+         'known_package chip_reference kind_by_letters variants').split()+DETAIL+['from_other_modules','own_facts']
 
 
 # crutch-beta.md: Names of libraries in footprints
@@ -47,7 +48,7 @@ class Classifier:
         for d,rows in evidence:
             for r in rows:
                 refs=(references(r['references'],quantity(r['quantity'])) if d['kind']=='BOM'
-                      else [r['references']])
+                      else split_references(r['references']))
                 for ref in refs:
                     prefix=ref_letters(ref)
                     if prefix:
@@ -173,6 +174,9 @@ class Classifier:
         if kind not in ('accessory','not a component') and self.disguised_panel(row,ref,fp,letter_kind):
             kind,by_letters = 'panel hardware',False
         solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
+        proteus = proteus_package(footprint)
+        if proteus:
+            kind,solder = kind or 'other',solder or 'THT'
         if not solder:
             solder = self.described_soldering(described,kind)
             if solder:
@@ -199,7 +203,7 @@ class Classifier:
                 w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in words):
             kind='other'
         return (kind or 'unknown',solder or ('unknown' if kind!='not a component' else ''),
-                'yes' if any(w['package']=='yes' for w in words) else 'no',
+                'yes' if proteus or any(w['package']=='yes' for w in words) else 'no',
                 'yes' if letter_kind=='chip' else 'no','yes' if by_letters else 'no')
 
 
@@ -347,7 +351,7 @@ def group_parts(kind,rows,classifier,named_tht=False):
     groups = {}
     for i,row in enumerate(rows):
         qty = quantity(row['quantity']) if kind=='BOM' else None
-        refs = references(row['references'],qty) if kind=='BOM' else [row['references']]
+        refs = references(row['references'],qty) if kind=='BOM' else split_references(row['references'])
         mismatch = bool(refs and qty is not None and qty!=len(refs))
         details = tuple(row[k] for k in DETAIL)
         variants = [classifier.identify(row,r,named_tht) for r in refs or ['']]
@@ -519,7 +523,10 @@ def run(root,out):
             issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))
     # Write full tables from per-repo checkpoints without keeping all parts in memory.
     tsv(out/'module-documents.tsv',MD,(r for s in snapshots(out,assignments,'parts') for r in s['docs']))
-    tsv(out/'parts-table.tsv',PARTS,(r for s in snapshots(out,assignments,'parts') for r in s['parts']))
+    # spec-beta.md: What can a part number from another module show? The saved parts of each repo stay without these facts.
+    known = part_numbers.Known(r for s in snapshots(out,assignments,'parts') for r in s['parts'])
+    tsv(out/'part-numbers.tsv',part_numbers.TABLE,known.table())
+    tsv(out/'parts-table.tsv',PARTS,(known.fill(r,CLASS) for s in snapshots(out,assignments,'parts') for r in s['parts']))
     issues = [i for i in issues if i['issue']!='new drawing']
     new = defaultdict(set)
     for s in snapshots(out,assignments,'parts'):

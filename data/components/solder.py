@@ -267,13 +267,33 @@ def filled(info,same):
     return [kind,solder,package,letter,by_letters],helpers
 
 
+def own(row):
+    """The row without the kind and the soldering that come from another module"""
+    return dict(row,**dict(zip(CLASS,json.loads(row['own_facts'])))) if row.get('own_facts') else row
+
+
+def refilled(row,was):
+    """Take them back, as far as the module's own documents have left something open."""
+    if not was.get('own_facts') or 'unknown' not in (row['component_kind'],row['soldered']):
+        return row
+    if [row[k] for k in CLASS]==json.loads(was['own_facts']):
+        return dict(row,**{k:was[k] for k in CLASS})
+    kind = was['component_kind'] if row['component_kind']=='unknown' else row['component_kind']
+    solder = was['soldered'] if row['soldered']=='unknown' else row['soldered']
+    if solder=='THT' and row['soldered']=='unknown' and kind in ('chip','transistor') and kind!=was['component_kind']:
+        kind = 'other'
+    return dict(row,component_kind=kind,soldered=solder)
+
+
 def completed(parts):
     """The parts of each document, with the gaps that other documents of the module fill. The parts table stays as it is.
     `filled_by`: the documents that filled a gap in a row."""
     def gap(row):
         return ('unknown' in (row['component_kind'],row['soldered']) or row['kind_by_letters']=='yes' or row['variants']) and row['references']!='[]'
+    # What the module's own documents say counts more than a part number from another module.
+    before,parts = parts,{source:[own(r) for r in rows] for source,rows in parts.items()}
     if len(parts)<2 or not any(gap(r) for rows in parts.values() for r in rows):
-        return parts
+        return before
     index = {source:Matches(rows) for source,rows in parts.items()}
     def of(source,row):
         refs = json.loads(row['references'])
@@ -299,7 +319,8 @@ def completed(parts):
                      quantity=row['quantity'] and str(len(names))) for info,names in groups.items()]
     result = defaultdict(list)
     for source,rows in parts.items():
-        result[source] = [r for row in rows for r in (of(source,row) if gap(row) else [row])]
+        result[source] = [refilled(r,was) for row,was in zip(rows,before[source])
+                          for r in (of(source,row) if gap(row) else [row])]
     return result
 
 
@@ -315,6 +336,8 @@ def rest_is_tht(rows):
     """Does one BOM name at least ten THT components of the kind `other`, and nothing that is SMD?"""
     known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
     return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
+            # Without a chip or a transistor, the BOM probably leaves out what the factory has already soldered.
+            any(info[0] in ('chip','transistor') for info,_ in known) and
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
 
 

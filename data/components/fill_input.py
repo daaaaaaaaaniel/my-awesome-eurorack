@@ -236,6 +236,15 @@ class Repo:
         return result
 
     # ---------- which files does a module have? ----------
+    def files_named_by_hand(self, more):
+        """A file in the repo of the module, which a person has named in data/more-places.tsv"""
+        for r in more:
+            if r['repo'] == self.name and any(m['id'] == r['module'] and folder_of(m['module_dir']) != folder_of(r['folder']) for m in self.modules):
+                if r['folder'] in self.files:
+                    self.name_file(r['module'], r['folder'], 'more-places.tsv')
+                else:
+                    self.say('entry of more-places.tsv not used', r['folder'], 'no such file in the repo', r['module'])
+
     def evidence(self, tables):
         for m in self.modules:
             i, folder = m['id'], folder_of(m['module_dir'])
@@ -415,8 +424,9 @@ def move_modules(modules, more, report):
     with open(DATA/'inventory.tsv', encoding='utf-8') as f:
         rows = [line.rstrip('\r\n').split('\t') for line in f][1:]
     pins = {r[1]: r[5] for r in rows if len(r) > 5 and r[5] and os.path.isfile(os.path.join(repofile.STORE, 'trees', f'{r[1]}@{r[5]}'))}
-    several = {r['module'] for r in more}
     known = {m['id']: m for ms in modules.values() for m in ms}
+    more = [r for r in more if not (r['module'] in known and r['repo'] == known[r['module']]['repo'])]     # a file of the own repo
+    several = {r['module'] for r in more}
     for r in more:
         if r['module'] not in known or r['repo'] not in pins:
             report.append((r['repo'], 'entry of more-places.tsv not used', r['folder'], 'no such module, or no saved list of the repo', r['module']))
@@ -510,6 +520,7 @@ def main():
             continue
         repo.unneeded = [folder_of(s['module_dir']) for s in tables['skips'][name] if NOT_NEEDED.search(s['reason']) and folder_of(s['module_dir']) != '.']
         repo.evidence(tables)
+        repo.files_named_by_hand(more)
         repo.set_aside(tables)
         repo.schematics_of_other_boards()
         repo.schematics()

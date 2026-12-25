@@ -6,6 +6,31 @@ An external agent wrote the first version, the alpha, from `spec-alpha.md` and `
 
 `compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
 
+The program now runs on the rules of the beta up to 25 December 2026. Two things have changed in its files since the alpha:
+
+- Equal components of a document share one line in `saved/`, and positions on the board aren't saved any more.
+- `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where.
+
+## Find patterns that the program doesn't know yet
+
+`diagnose.py` is a separate tool that we only use during development. It lists what the program couldn't use, such as headings and words that aren't in the word lists, so that somebody can look for patterns. It changes no result, and the program doesn't need it.
+
+Run it after `update.py`, in the same container and with the same two folders. It takes about four minutes.
+
+```sh
+python3 data/components/diagnose.py --input data/components/input --output data/components
+```
+
+It writes five files into the folder `diagnosis/` in the output folder:
+
+- `bom-headings.tsv`: every different heading in the BOMs, what the program takes it for, and samples of the cells below it
+- `bom-columns.tsv`: every column of every BOM, with three of its cells
+- `boms-not-read.tsv`: files that are called a BOM, but in which the program found no table
+- `unknown-words.tsv`: words that the word list doesn't contain, only from components whose kind or soldering is open
+- `open-components.tsv`: these components themselves, only from modules without an answer
+
+A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In the last two files, these modules come first.
+
 ## Run the program
 
 It needs Linux with Python 3.12 or later, openpyxl, xlrd and Poppler's `pdftotext`. The project's container has all of these. The program uses no network and no office application.
@@ -32,11 +57,11 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 ## Start with these results
 
-- `answers.tsv` gives the soldering answer and its sources. A blank has a reason.
+- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs whose unclear components counted as THT, because all others are THT.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv` gives a grade for each selected board. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.
-- `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag and chip reference flag in that order.
+- `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
 ## Check the source readings
 

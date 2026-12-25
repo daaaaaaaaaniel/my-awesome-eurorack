@@ -20,12 +20,12 @@ MAX_ENTRIES = 10000
 MAX_CELLS = 2_000_000
 DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads connected "
-         "mounting marks side x y unit rotation manufacturer part_number lcsc mouser digikey "
+         "mounting marks side manufacturer part_number lcsc mouser digikey "
          "tayda other_order_number title description tolerance voltage power notes").split()
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
-           "gerbers origin_x origin_y origin_unit previous out_of_date saved_fingerprint tables").split()
+           "gerbers previous out_of_date saved_fingerprint tables").split()
 
 
 class Problem(ValueError):
@@ -285,6 +285,21 @@ def xml(data):
     return ET.fromstring(data)
 
 
+def join_references(names):
+    """`R1, R2`. A comma that belongs to a name gets a backslash."""
+    return ', '.join(n.replace('\\','\\\\').replace(',','\\,') for n in names)
+
+
+def split_references(text):
+    names = ['']
+    for piece in re.findall(r', |\\.|[^\\,]+',text,re.S):
+        if piece==', ':
+            names.append('')
+        else:
+            names[-1] += piece[1:] if piece[0]=='\\' else piece
+    return names
+
+
 class Reading:
     """spec-beta.md: What does the program save? One reading per document."""
     def __init__(self, words):
@@ -294,11 +309,18 @@ class Reading:
         self.skipped = 0
         self.info = {}
 
-    def finish(self):
+    def finish(self, together=False):
+        """`together`: components that are equal in everything except their references share one row."""
         # crutch-beta.md: Things that aren't components. If nothing on the board is connected, the board doesn't show it.
         if not any(row.get('connected')=='yes' for row in self.rows):
             for row in self.rows:
                 row.pop('connected',None)
+        if together:
+            groups = {}
+            for row in self.rows:
+                facts = {k:v for k,v in row.items() if k!='references'}
+                groups.setdefault(tuple(sorted((k,str(v)) for k,v in facts.items())),(facts,[]))[1].append(row.get('references',''))
+            self.rows = [dict(facts,references=join_references(refs),quantity=len(refs)) for facts,refs in groups.values()]
         reading = dict(rows=self.rows, skipped_rows=self.skipped, omitted=' | '.join(sorted(self.omitted)),
                        warnings=' | '.join(sorted(self.warnings)), **self.info)
         # Bad Unicode from one JSON file must not break the repo's final write.
@@ -331,7 +353,7 @@ class Reading:
             elif key == 'other_order_number':
                 if val:
                     extra.append((name,val))
-            elif key == 'ignore':
+            elif key in ('ignore','x','y','rotation'):
                 continue
             elif not key:
                 self.omitted.add(name)

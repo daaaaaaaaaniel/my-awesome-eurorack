@@ -51,8 +51,7 @@ def eagle(data,kind,out):
                         attrs.update({a.get('name'):a.get('value','') for a in tech.findall('attribute')})
         else:
             rot = item.get('rot','R0')
-            row.update(x=item.get('x',''),y=item.get('y',''),unit='mm',
-                       rotation=rot.split('R')[-1],side='bottom' if 'M' in rot else 'top',
+            row.update(side='bottom' if 'M' in rot else 'top',
                        connected='yes' if row['references'] in connected else 'no')
         row['footprint'] = pkg
         if (lib,pkg) in packages:
@@ -90,9 +89,6 @@ def easyeda(data, kind, out):
     units = {}
     for sheet in doc.get('schematics',[doc]):
         sh = unpack(sheet)
-        head = sh.get('head',{})
-        if kind=='board' and 'x' in head and 'y' in head:
-            out.info.update(origin_x=head['x'],origin_y=head['y'],origin_unit='10mil')
         for entry in sh['shape']:
             if not isinstance(entry,str):
                 raise Problem('unsupported EasyEDA shape')
@@ -120,8 +116,7 @@ def easyeda(data, kind, out):
                     connected |= bool(fields[7])
             if kind=='board':
                 row.update(pads(flat,drill))
-                row.update(x=header[1],y=header[2],unit='10mil',rotation=header[4] or '0',
-                           side={'1':'top','2':'bottom'}.get(header[7],''),connected='yes' if connected else 'no')
+                row.update(side={'1':'top','2':'bottom'}.get(header[7],''),connected='yes' if connected else 'no')
             elif 'frame_lib' in header[6] or attrs.get('spicePre')=='.':
                 row.update(pads([],[]))
             unit = re.fullmatch(r'(.+\d)\.(\d+)',row.get('references',''))

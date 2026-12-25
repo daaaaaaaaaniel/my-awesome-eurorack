@@ -262,7 +262,66 @@ class Readers(unittest.TestCase):
                          [['A','B','C'],['x','','z'],['u y','','']])
         p = self.read('## Unit = mm\n# Ref  Val    PosX  PosY   Rot  Side\nC12    100n   9.0   -4.2   0    top',
                       'top.pos','placement file')
-        self.assertEqual((p[0]['unit'],p[0]['y']),('mm','-4.2'))
+        self.assertEqual((p[0]['references'],p[0]['value'],p[0]['side']),('C12','100n','top'))
+        self.assertFalse({'x','y','unit','rotation'} & set(p[0]))
+        # A row without a position is left out, and the report says so.
+        self.out=common.Reading(self.words)
+        self.assertEqual(len(self.read('Ref,Val,PosX,PosY,Side\nC1,1u,1,2,top\nC2,1u,,,top\n','pos.csv','placement file')),1)
+        self.assertEqual((self.out.skipped,sorted(self.out.warnings)[-1]),(1,'left out, no position: C2'))
+
+    def test_references_in_one_line(self):
+        for names in (['R1'],[''],['',''],['R1','','R2'],['A,B','R1'],['a\\','b, c',''],['a\\,','\\'],['x\\\\,y'],['',',','']):
+            self.assertEqual(common.split_references(common.join_references(names)),names)
+        for r in (dict(references='R1',value='10k'),dict(references='R2',value='1k'),dict(references='R1',value='10k')):
+            self.out.add(r)
+        self.assertEqual([(r['references'],r['quantity'],r['value']) for r in self.out.finish(True)['rows']],
+                         [('R1, R1',2,'10k'),('R2',1,'1k')])
+
+    def test_positions_of_words(self):
+        def page(*lines,height=10):
+            # Each line: pairs of (left end, text). Each letter is 5 points wide.
+            return [(x,12*n+(1 if i%2 else 0),x+5*len(t),12*n+height,t) for n,line in enumerate(lines) for i,(x,t) in enumerate(line)]
+        # `Film Cap` belongs together. The columns at 100 and 128 almost touch each other.
+        rows=[[(0,'Ref'),(100,'Value'),(128,'Package'),(200,'Description')]]
+        rows+=[[(0,f'R{i}'),(100,'10000' if i%2 else '10k'),(127.5,'RES40'),(200,'Film'),(222.5,'Cap')] for i in range(1,30)]
+        read=patterns.placed_words([page(*rows)])
+        self.assertEqual(read[0],['Ref','Value','Package','Description'])
+        self.assertEqual(read[5],['R5','10000','RES40','Film Cap'])
+        self.assertEqual(patterns.placed_words([]),[])
+        xhtml='<page width="1" height="1">\n<word xMin="1.5" yMin="2" xMax="3" yMax="4">A&amp;B</word>\n</page><page a="b"><word xMin="-1" yMin="2" xMax="3" yMax="4">C</word>'
+        with patch.object(patterns,'poppler',lambda data,how:xhtml):
+            self.assertEqual(list(patterns.pdf_words(b'')),[[(1.5,2.0,3.0,4.0,'A&B')],[(-1.0,2.0,3.0,4.0,'C')]])
+
+    def test_better_of_two_tables(self):
+        def read(text,*lines):
+            words=[[(x,12*n,x+5*len(t),12*n+10,t) for n,line in enumerate(lines) for x,t in line]]
+            with patch.object(tables,'pdf_text',lambda data:text), patch.object(tables,'pdf_words',lambda data:words):
+                plans,_=tables.inspect_tables(b'','x/BOM.pdf','pdf',self.words,[])
+            out=common.Reading(self.words)
+            tables.extract_tables(plans['BOM'],'BOM',out)
+            return [(r['references'],r.get('value',''),r.get('footprint','')) for r in out.rows]
+        lines=[[(0,'Ref'),(60,'Value'),(120,'Package')],[(0,'R1'),(60,'10k'),(120,'0805')],[(0,'R2'),(60,'1k'),(120,'0805')]]
+        self.assertEqual(read('Ref   Value Package\nR1   10k 0805\nR2   1k 0805\n',*lines),[('R1','10k','0805'),('R2','1k','0805')])
+        same='Ref   Value   Package\nR7   10k   0805\n'
+        self.assertEqual(read(same,*lines[:2]),[('R7','10k','0805')])       # both are equally good, so the first one counts
+
+    def test_tables_that_share_their_columns(self):
+        # The second table has only one row, which doesn't show what the column without a heading contains.
+        text='Ref,,Notes\nR1,10k,a\nR2,22k,b\nC1,10n,c\nRef,,Notes\nU1,TL072,d\n'
+        rows=self.read(text)
+        self.assertEqual([(r['references'],r.get('value')) for r in rows],[('R1','10k'),('R2','22k'),('C1','10n'),('U1','TL072')])
+
+    def test_words_in_links(self):
+        rows=self.read('Ref,Value,Qty,Link\nR1,10k,1,https://shop.com/axial-resistor_0+6-W?q=1\n,,3,https://shop.com/smd\n')
+        self.assertEqual([r.get('description') for r in rows],['axial resistor 0 6 W q 1'])
+        self.assertEqual(patterns.link_words(['0.20','3','https://shop.com/smd-resistor']),'')
+        self.assertEqual(patterns.link_words(['[TL072](http://shop.com/a/b)']),'a b')
+
+    def test_columns_that_are_mostly_empty(self):
+        keys=lambda *rows: tables.analyse(['Ref','Comment'],[list(r) for r in rows],self.words)['keys'][1]
+        self.assertEqual(keys(('R1','ten k'),('R2','see text')),'value')
+        self.assertIsNone(keys(('R1',''),('R2',''),('R3','see text')))
+        self.assertIsNone(keys(('C1',''),('C2',''),('U1','LQFP-64')))
 
     def test_html_and_markdown(self):
         self.assertIn('BOM',self.plan('|Ref|Value|\n|---|---|\n|R2|10K|','README.md')[0])
@@ -292,7 +351,6 @@ class Readers(unittest.TestCase):
 
     def test_kicad_pad_numbers_and_side(self):
         kicad.board(b'''(kicad_pcb (layers (0 "Above" signal) (31 "Below" signal))
-            (setup (aux_axis_origin 5 6))
             (footprint "Stuff" (layer "Below") (property "Reference" "J1")
             (attr through_hole exclude_from_bom exclude_from_pos_files board_only dnp)
             (pad "A" thru_hole circle (layers "*.Cu")) (pad "A" smd rect (layers "Above"))
@@ -301,7 +359,6 @@ class Readers(unittest.TestCase):
         self.assertEqual((r['flat_pads'],r['drilled_pads'],r['side']),(1,1,'bottom'))
         self.assertEqual(r['mounting'],'THT')
         self.assertEqual(len(r['marks'].split(' | ')),4)
-        self.assertEqual(self.out.info['origin_y'],'6')
 
     def test_reused_sheet_units_and_power(self):
         data = {'r.kicad_sch':b'''(kicad_sch (uuid a)

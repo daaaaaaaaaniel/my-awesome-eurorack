@@ -6,7 +6,7 @@ import zipfile
 from collections import Counter
 from itertools import zip_longest
 
-from patterns import decode_text, joined_rows, running_titles, text_tables, pdf_text, word_tokens
+from patterns import decode_text, joined_rows, layout, link_words, pdf_text, pdf_words, placed_words, running_titles, text_tables, word_tokens
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
 from patterns import numbered_references, schematic_name, split_quantities, valkey
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
@@ -125,21 +125,41 @@ def inspect_tables(data, path, ext, words, rules):
     """Read a table once. Pass the column plan and raw cells to step 2."""
     if schematic_name(path):
         return {}, 'the name says that it is a schematic'
-    warning, unit = '', ''
     notices = set()
+    if ext=='pdf':
+        # crutch-beta.md: Columns in a PDF or a text file. The better of the two tables counts.
+        first = read_tables([('1',layout(pdf_text(data),notices))],path,ext,words,notices)
+        notices = set()
+        try:
+            second = read_tables([('1',placed_words(pdf_words(data),notices))],path,ext,words,notices)
+        except Problem:
+            return first                # its text with all positions is too long
+        return second if described(second[0],words)>described(first[0],words) else first
+    warning = ''
     if ext in ('xls','xlsx','ods'):
         tables = spreadsheet(data, ext, rules, notices)
     else:
-        if ext=='pdf':
-            text = pdf_text(data)
-        else:
-            text, warning = decode_text(data)
+        text, warning = decode_text(data)
         if ext in ('html','htm') and re.search(r'\bpcbdata\b', text, re.I):
             return {'iBOM': None}, warning
-        if ext in ('txt','pos'):
-            m = re.search(r'(?im)^[# ]*units?\s*[=:]\s*(mm|mil[s]?|inch(?:es)?)\b',text)
-            unit = m[1] if m else ''
         tables = ((str(i), rows) for i,rows in enumerate(text_tables(text,ext,notices),1))
+    return read_tables(tables,path,ext,words,notices,warning)
+
+
+def described(plans,words):
+    """How many components have a value, plus those with a footprint, plus those with a description"""
+    total = 0
+    for kind,plan in plans.items():
+        for table in plan['tables']:
+            for row in table['rows']:
+                cells,_ = resolve(table['names'],table['keys'],row,words)
+                qty = quantity(cells.get('quantity',''))
+                n = len(references(cells.get('reference',''),qty)) or (qty or 0 if kind=='BOM' else 0)
+                total += n*sum(bool(cells.get(k)) for k in ('value','footprint','description'))
+    return total
+
+
+def read_tables(tables, path, ext, words, notices, warning=''):
     plans = []
     with warnings.catch_warnings(record=True) as diagnostics:
         warnings.simplefilter("always", UserWarning)
@@ -149,12 +169,19 @@ def inspect_tables(data, path, ext, words, rules):
             above = getattr(rows,'title','')
             rows = joined_rows(rows)
             titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
-            for n,(heads,start,end) in enumerate(boundaries(rows,words),1):
-                plan = analyse(heads,rows[start:end],words)
-                if ext in ('pdf','txt','pos'):
-                    plan = with_references(plan,words)
-                plan = with_quantities(plan,words)
-                plans.append(dict(plan,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
+            # crutch-beta.md: Where a table begins and ends. Tables with the same headings share their columns.
+            parts = list(boundaries(rows,words))
+            if not parts:
+                continue
+            plan = analyse(parts[0][0],[r for _,start,end in parts for r in rows[start:end]],words)
+            if ext in ('pdf','txt','pos'):
+                plan = with_references(plan,words)
+            plan = with_quantities(plan,words)
+            begin = 0
+            for n,(_,start,end) in enumerate(parts,1):
+                own = plan['rows'][begin:begin+end-start]
+                begin += end-start
+                plans.append(dict(plan,rows=own,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
     notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
     warning = ' | '.join(filter(None,[warning]+sorted(notices)))
     bare = [] if bom_name(path) else [p['label'] for p in plans if only_names_references(p,words)]
@@ -177,7 +204,7 @@ def inspect_tables(data, path, ext, words, rules):
             kind = 'BOM'
         else:
             continue
-        result.setdefault(kind,dict(tables=[],unit=unit,excluded=excluded,repeated=[],bare=bare))['tables'].append(p)
+        result.setdefault(kind,dict(tables=[],excluded=excluded,repeated=[],bare=bare))['tables'].append(p)
     if ext=='pos' and not result:
         raise Problem("no placement table")
     for plan in result.values():
@@ -230,12 +257,15 @@ def extract_tables(plan, kind, out):
                 row['notes'] = f'the quantity is {qty}, but there are {len(refs)} references'
             if kind=='placement file':
                 if not cells.get('x') or not cells.get('y'):
-                    out.warnings.add('missing position for '+ref)
-                units = {m[1] for h,k,v in fields if k in ('x','y')
-                         for m in re.finditer(r'(mm|mils?|inches?)\b',h+' '+v,re.I)}
-                row['unit'] = next(iter(units)) if len(units)==1 else plan['unit']
+                    out.skipped += 1
+                    out.warnings.add('left out, no position: '+ref)
+                    continue
                 fields = [f for f in fields if f[1]!='quantity']
             out.add(row, [(h,k if k else 'ignore',v) for h,k,v in fields])
+            # crutch-beta.md: Words in links
+            words = link_words(original) if kind=='BOM' else ''
+            if words:
+                out.rows[-1]['description'] = ' '.join(filter(None,[out.rows[-1].get('description',''),words]))
     if not out.rows:
         out.warnings.add("no rows with usable references or quantities")
 
@@ -326,8 +356,18 @@ def analyse(headings,rows,words):
         if not heads[i]:
             keys[i]=k
     # An unclear heading only counts if the cells don't show what the column contains.
+    def mostly_filled(i):
+        """Every component has a value, so a column that is mostly empty contains notes."""
+        if 'reference' not in keys:
+            return True
+        column = keys.index('reference')
+        filled = [bool(i<len(r) and words.clean(r[i])) for r in rows if column<len(r) and references(words.clean(r[column]))]
+        return sum(filled)*2>=len(filled)
     for i,name in enumerate(names):
         meaning = words.unclear.get(norm(name))
+        if meaning=='value' and not mostly_filled(i):
+            keys[i]=None                # notes, whatever single cells look like
+            continue
         if meaning and not heads[i] and keys[i] is None and meaning not in keys and any(cols[i]):
             keys[i]=meaning
     for i in range(len(keys)):
