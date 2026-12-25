@@ -138,11 +138,34 @@ class Classifier:
             return True
         if not kind and ref.strip().upper().startswith(('PCB','PPCB')):
             return True
-        text = row.get('value','').strip() or row.get('description','').strip()
-        if not kind and not ref.strip() and BARE_BOARD.search(text) and len(text.split())<=8:
+        if not kind and self.bare_board(row,ref):
             return True
         ordinary = re.fullmatch(r'\d+',ref.strip()[len(ref_letters(ref)):]) and ref_letters(ref) in self.letters
         return row.get('connected')=='no' and not ordinary and (kind,solder)!=('panel hardware','THT')
+
+    def bare_board(self,row,ref):
+        text = row.get('value','').strip() or row.get('description','').strip()
+        return bool(not ref.strip() and BARE_BOARD.search(text) and len(text.split())<=8)
+
+    # crutch-beta.md: Things that aren't components (A bare board can have SMD parts that are already soldered)
+    def soldered_by_factory(self,row):
+        beside = [row.get('maker_notes','')]+([row.get('description','')] if row.get('value','').strip() else [])
+        return any({'smd','smt'} & set(word_tokens(text)) for text in beside)
+
+    # spec-beta.md: Is it SMD or THT? (The maker's notes)
+    def with_notes(self,row):
+        """The row, with what the notes say if nothing else shows how the component is soldered. They never show its kind."""
+        if row['soldered']!='unknown' or not row['maker_notes'] or row['variants'] or row['component_kind']=='not a component':
+            return row
+        notes,kind = self.matches(row['maker_notes']),row['component_kind']
+        solder = self.described_soldering(notes,kind)
+        if not solder:
+            return row
+        if solder=='THT' and kind in ('chip','transistor') and not any(
+                w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in notes):
+            kind = 'other'
+        # What another document of the module says still counts more.
+        return dict(row,component_kind=kind,soldered=solder,own_facts=row['own_facts'] or json.dumps([row[k] for k in CLASS]))
 
     # crutch-beta.md: Panel hardware that looks like something else
     def disguised_panel(self,row,ref,fp,letter_kind):
@@ -174,9 +197,8 @@ class Classifier:
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
         pads_shown = flat!='' and drilled!=''
         described = self.matches(row.get('description','')) if flat=='' and drilled=='' else []
-        named = bool(words)
         kind = next((w['kind'] for w in words if w['kind']),'') or (
-            '' if named else self.described_kind(described,letter_kind))
+            '' if words else self.described_kind(described,letter_kind))
         by_letters = bool(letter_kind and not kind)
         kind = kind or letter_kind
         if kind not in ('accessory','not a component') and self.disguised_panel(row,ref,fp,letter_kind):
@@ -191,8 +213,6 @@ class Classifier:
                 words = words+described
         if row.get('title') and not (kind and solder):
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
-        notes = self.matches(row.get('maker_notes',''))
-        kind = kind or ('' if named else self.described_kind(notes,letter_kind))
         if pads_shown:
             solder = 'SMD' if int(flat) else 'THT'
         # crutch-beta.md: Flat pads that don't mean SMD
@@ -212,10 +232,9 @@ class Classifier:
                 solder = row.get('mounting') or next((w['soldered'] for w in said if w['word'] in self.outright),'THT')
         if not solder and named_tht:
             solder = 'THT'
-        # The maker's notes come last, because they can also be about something else.
-        if not solder and (solder:=self.described_soldering(notes,kind)):
-            words = words+notes
-        if self.not_a_component(row,ref,kind,solder):
+        if not kind and self.bare_board(row,ref) and self.soldered_by_factory(row):
+            solder = 'SMD'
+        elif self.not_a_component(row,ref,kind,solder):
             kind,by_letters = 'not a component',False
         if kind=='not a component':
             solder = ''
@@ -289,6 +308,10 @@ def placement_matches(board,placement):
     return n
 
 
+# crutch-beta.md: The same board in two files
+DRAWN_TWICE = ('same board as ','front panel drawn a second time')
+
+
 # spec-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
 def leave_out_schematics(docs,another_board):
     """`another_board`: the program can read a board of the module that has components, and uses it."""
@@ -302,13 +325,15 @@ def leave_out_schematics(docs,another_board):
     boards = drawings('board')
     for stem,schematics in drawings('schematic').items():
         same = [d for _,d in boards[stem]]
+        schematics = [(ext,d) for ext,d in schematics if not d['why']]
+        newer = next((d for ext,d in schematics if ext=='kicad_sch' and d['status']=='readable'),None)
         for ext,d in schematics:
-            if d['why']:
-                continue
-            if another_board and same and all(b['why'] for b in same):
-                d['why']='its board is left out: '+same[0]['why']
-            elif ext=='sch' and (newer:=next((n for e,n in schematics if e=='kicad_sch' and not n['why'] and n['status']=='readable'),None)):
+            if ext=='sch' and newer:
                 d['why']='older format of '+newer['document']
+            elif another_board and same and all(b['why'] for b in same):
+                d['why']='its board is left out: '+same[0]['why']
+                # Its components are on a larger board, but it can name part numbers that this one lacks.
+                d['completes']=any(b['why'].startswith(DRAWN_TWICE) for b in same)
 
 
 # spec-beta.md: Which documents does the program use for a module?
@@ -359,7 +384,7 @@ def select_documents(docs):
         sig = board_signature(d['points'])
         for other,bigger in kept:
             if contained(sig,bigger):
-                d['why']='same board as '+other['document']
+                d['why']=DRAWN_TWICE[0]+other['document']
                 break
         else:
             kept.append((d,sig))
@@ -367,7 +392,7 @@ def select_documents(docs):
     for d,sig in kept[::-1]:
         others = {ref for b,_ in kept if b is not d for ref,_,_ in b['points']}
         if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
-            d['why']='front panel drawn a second time'
+            d['why']=DRAWN_TWICE[1]
             kept.remove((d,sig))
     leave_out_schematics(docs,bool(kept))
     # spec-beta.md: Which documents does the program use for a module? (Layout drawings beside a board, or beside each other)
@@ -383,18 +408,18 @@ def select_documents(docs):
             d['why']='another layout drawing counts: '+drawings[0]['document']
     # crutch-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
-    larger,completing = [],[]
+    larger = []
     for d,values in sorted(boms,key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document'])):
         same = next((other for other,v in larger if same_bom(values,v)),None)
         if same:
             d['why']='same BOM as '+same['document']
-            completing.append(d['document'])
+            d['completes']=True
         else:
             larger.append((d,values))
     # spec-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
-        if d['kind']=='BOM' and d['document'] in completing:
+        if d.get('completes'):
             d['used']='completes'
         if d['kind']!='placement file':
             continue
@@ -600,7 +625,8 @@ def run(root,out):
     # spec-beta.md: What can other modules show? The saved parts of each repo stay without these facts.
     known = part_numbers.Known(r for s in snapshots(out,assignments,'parts') for r in s['parts'])
     tsv(out/'part-numbers.tsv',part_numbers.TABLE,known.table())
-    tsv(out/'parts-table.tsv',PARTS,(r for s in snapshots(out,assignments,'parts') for r in known.completed(s['parts'],CLASS)))
+    classifier = Classifier()
+    tsv(out/'parts-table.tsv',PARTS,(classifier.with_notes(r) for s in snapshots(out,assignments,'parts') for r in known.completed(s['parts'],CLASS)))
     issues = [i for i in issues if i['issue']!='new drawing']
     new = defaultdict(set)
     for s in snapshots(out,assignments,'parts'):

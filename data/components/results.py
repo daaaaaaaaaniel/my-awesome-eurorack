@@ -12,7 +12,7 @@ from common import (Problem, atomic, code_stamp, digest, encode, message, option
 from parts_table import (DETAIL, MD, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
-from solder import builder_needs, choose, completed, conclusions, factory_marks, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
+from solder import bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents rest_tht'.split()+REPORTING
@@ -24,10 +24,6 @@ GRADES = ('module board grade reason smd unclear not_in_placement graded identif
 BOM = ('module document kind count references value footprint component_kind soldered '
        'missing_on_boards missing_in_schematics').split()+[k for k in DETAIL if k not in
        ('value','footprint')]+REPORTING
-
-
-# spec-beta.md: Generated BOM. A layout drawing counts like a board here.
-BOARDS = ('board','layout drawing')
 
 
 def join(items):
@@ -87,7 +83,7 @@ def maker_supplied(docs,parts):
     if not any_bom(docs,parts):
         return False
     bom=rows('BOM','iBOM')
-    drawn=rows(*BOARDS if any(d['kind'] in BOARDS for d in docs) else ['schematic'])
+    drawn=rows('board' if any(d['kind']=='board' for d in docs) else 'schematic')
     return usable({refkey(ref) for ref,_ in individuals(bom) if ref},
                   sum(int(r['count']) for r in bom if r['references']=='[]'),
                   [refkey(ref) for ref,_ in individuals(drawn)])
@@ -99,8 +95,8 @@ def any_bom(docs,parts):
 
 
 def generate(module,docs,parts,excluded):
-    sources=[d for d in docs if d['kind'] in (*BOARDS,'schematic') and d['status']=='readable']
-    boards=[d for d in sources if d['kind'] in BOARDS]
+    sources=[d for d in docs if d['kind'] in ('board','schematic') and d['status']=='readable']
+    boards=[d for d in sources if d['kind']=='board']
     schematics=[d for d in sources if d['kind']=='schematic']
     index=dict(module=module,**evidence(docs,sources,excluded))
     made={}
@@ -130,7 +126,7 @@ def generate(module,docs,parts,excluded):
         selected.append(d)
         path=d['document']
         slug=re.sub('[^A-Za-z0-9_-]+','-',path.split('/')[-1]).strip('-')[:48]
-        filename='generated-'+d['kind'].replace(' ','-')+'-'+slug+'-'+digest(key(d))[:12]+'.tsv'
+        filename='generated-'+d['kind']+'-'+slug+'-'+digest(key(d))[:12]+'.tsv'
         info=evidence(docs,sources,excluded)
         info['new']='yes' if d['new']=='yes' else 'no'
         made[filename]=[]
@@ -140,7 +136,7 @@ def generate(module,docs,parts,excluded):
             item['references']=', '.join(json.loads(row['references']))
             made[filename].append({k:re.sub(r'[\t\r\n]',' ',str(item.get(k,''))) for k in BOM})
     if not made:
-        return stop('unreadable drawings' if any(d['kind'] in (*BOARDS,'schematic') and
+        return stop('unreadable drawings' if any(d['kind'] in ('board','schematic') and
                     d['status']=='unreadable' for d in docs) else 'not available · no eligible drawing parts')
     index.update(generated_by_program=join('generated-boms/'+module+'/'+name for name in made),
                  documents=join(d['document'] for d in selected))
@@ -172,10 +168,18 @@ def same_part(first,second):
     def bare(text):
         return re.sub(r'[\W_]','',text.casefold())
     names=[bare(footprint_name(part[2])) for part in (first,second)]
-    a,b=(bare(part[1]) for part in (first,second))
-    return (refkey(first[0])==refkey(second[0])!='' and names[0]==names[1]!='' and
-            not all(valkey(part[1]).startswith('#') for part in (first,second)) and
-            (a in b or b in a or not all(re.search(r'\d',v) for v in (a,b))))
+    if refkey(first[0])!=refkey(second[0]) or '' in (first[0].strip(),*names) or names[0]!=names[1]:
+        return False
+    a,b=(part[1].casefold().strip() for part in (first,second))
+    if valkey(a)[:1]==valkey(b)[:1]=='#':
+        return False
+    def contains(text,part,where=''):
+        return bool(re.search(where+re.escape(part)+(r'(?!\d)' if part[-1:].isdigit() else ''),text))
+    # A number alone, such as `4001`, can also be the name of a part.
+    for amount,other in ((a,b),(b,a)):
+        if valkey(amount).startswith('#') and not amount.isdigit():
+            return contains(other,amount,'^')
+    return contains(a,b) or contains(b,a) or not all(re.search(r'\d',v) for v in (a,b))
 
 
 class Numbers(Matches):
@@ -214,14 +218,11 @@ def set_grade(result,fixes=()):
 def grade_placement(module,docs,parts,placed,excluded,helping=()):
     """The program can't read any board of the module. `placed`: the rows of its placement files, completed by the other documents"""
     sources=supplier_sources(None,[*docs,*helping])
-    found={}
-    for ref,r in individuals(placed):
-        if eligible(r):
-            found.setdefault((refkey(ref),valkey(r['value'])),(ref,r))
-    smd=[p for p in found.values() if eligible_smd(p[1])]
+    found=[(ref,r) for ref,r in individuals(placed) if eligible(r)]
+    smd=[p for p in found if eligible_smd(p[1])]
     if not any(r['soldered']=='SMD' for _,r in smd):
         smd=[]
-    unclear=[p for p in found.values() if is_unclear(p[1])]
+    unclear=[p for p in found if is_unclear(p[1])]
     result=dict(module=module,smd=len(smd),unclear=len(unclear),not_in_placement=0,graded=len(smd+unclear),
                 placement_files=join(d['document'] for d in sources if d['kind']=='placement file'),
                 **evidence(docs,sources,excluded))
@@ -288,7 +289,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
 
     full=completed(parts)
     kind,selected,rows,reason=choose(docs,full)
-    rest=[]
+    named,rest=rows,[]
     if kind in ('BOM','schematic'):
         rows,rest=rest_as_tht(rows)
     chosen={key(d) for d in selected}
@@ -306,17 +307,27 @@ def calculate(module,all_docs,all_parts,old,stamps):
             value,why='THT',''
         else:
             value,why,possible=conclusions(rows,shared)
+            if kind=='BOM' and value=='THT':
+                enough=bom_is_enough(named,schematics,gerbers_show_tht(docs,len(selected)))
+                if not enough:
+                    value,why='','incomplete · the BOM names no chip and no transistor, so it can leave out SMD components'
+                elif len(enough)>1:
+                    more=[d for d in docs+helping if d['kind']==enough[1] and d['status']=='readable']
+                    return dict(module=module,answer=value,reason='',source=join(enough),
+                                documents=join(d['document'] for d in selected_too+more),
+                                **dict(evidence(docs,selected_too+more,excluded),rest_tht=join(rest)))
             if settled_by_gerbers(value,possible,docs,len(selected)):
                 return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
                             documents=join(d['document'] for d in selected_too+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','kind_by_letters','variants','own_facts']
-    reuse('answer',[stamps['answer'],kind,names,shared,details,reason,settled,
+    schematics=[r for d in docs+helping if d['kind']=='schematic' and d['status']=='readable' for r in full.get(key(d),())] if kind=='BOM' else []
+    reuse('answer',[stamps['answer'],[[r[k] for k in ('component_kind','variants')] for r in schematics],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
-                    [[p[k] for k in needed] for p in rows]],answer)
+                    [[p[k] for k in needed] for p in rows],[p['component_kind'] for p in named]],answer)
     supplied=maker_supplied(docs,parts)
-    drawings=[d for d in docs if d['kind'] in (*BOARDS,'schematic')]
+    drawings=[d for d in docs if d['kind'] in ('board','schematic')]
     reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,
                   [] if supplied else parts_of(drawings,parts)],lambda:generate(module,docs,parts,excluded))
     boards=[d for d in docs if d['kind']=='board']

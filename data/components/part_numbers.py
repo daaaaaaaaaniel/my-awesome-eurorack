@@ -84,9 +84,9 @@ def socket_pins(row):
 
 
 def chip_name(text):
-    """The beginning of the name, up to the last digit of the first number"""
-    begin = re.match(r'\D*\d+',text)
-    name = re.sub(r'[\W_]','',begin[0]).upper() if begin else ''
+    """The first word of the name, up to its last digit"""
+    word = re.search(r'[^\W_]+',text)
+    name = re.sub(r'\D+$','',word[0]).upper() if word else ''
     return name if not name.isdigit() or len(name)>=4 else ''
 
 
@@ -136,7 +136,7 @@ class Known:
             self.pins[chip_name(row['value'])].add(int(row['drilled_pads']))
 
     def pins_of(self,row):
-        pins = self.pins.get(chip_name(row['value'] or row['part_number']),())
+        pins = self.pins.get(chip_name(row['value'] or row['part_number'] or row['description']),())
         return min(pins) if len(pins)==1 else 0
 
     def elsewhere(self,number,field,module):
@@ -183,7 +183,8 @@ class Known:
                 boms[row['document']].append(row)
         for rows in boms.values():
             sockets = [(min(numbers_in(r)),socket_pins(r)) for r in rows if r['component_kind']=='chip socket']
-            chips = [r for r in rows if r['component_kind']=='chip' and r['soldered'] in ('THT','unknown')] if sockets else []
+            chips = [r for r in rows if r['soldered'] in ('THT','unknown') and (r['component_kind']=='chip' or
+                     r['component_kind']=='unknown' and self.pins_of(r))] if sockets else []
             fitting = {id(r) for r in chips_with_socket([(r,max(numbers_in(r)),self.pins_of(r)) for r in chips],sockets)}
             for row in chips:
                 if id(row) in fitting and row['soldered']=='unknown':

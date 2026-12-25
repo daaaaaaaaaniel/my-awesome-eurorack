@@ -239,6 +239,21 @@ def gerbers_show_tht(docs,boards):
             all(d['status']=='readable' and d['gerbers'].startswith('no flat pads') for d in layers))
 
 
+# spec-beta.md: When isn't a BOM enough for `THT`?
+def names_chip(rows):
+    return any(info[0] in ('chip','chip socket','transistor') for row in rows for info,_ in facts(row))
+
+
+def bom_is_enough(bom,schematic,gerbers):
+    """`schematic`: the rows of the schematics that the program can read. `gerbers`: do they show that everything is THT?
+    Returns what the answer rests on, or nothing."""
+    if names_chip(bom):
+        return ['BOM']
+    if schematic and not names_chip(schematic):
+        return ['BOM','schematic']
+    return ['BOM','gerbers'] if gerbers else []
+
+
 # spec-beta.md: What if the documents are incomplete?
 def settled_by_gerbers(answer,possible,docs,boards):
     return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)

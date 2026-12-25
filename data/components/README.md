@@ -10,7 +10,7 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 
 - Equal components of a document share one line in `saved/`, and positions on the board aren't saved any more.
 - `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where. The names of footprints and the numbers of pins on the boards of all modules fill gaps too. The column then says `boards of other modules`.
-- The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The field `notes` is something else: there, the program says what it noticed in a row.
+- The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The program only uses it for SMD or THT, and only if nothing else shows this. The column `own_facts` then says what the row looked like before. The field `notes` is something else: there, the program says what it noticed in a row.
 - Files of DIY Layout Creator (`.diy`) are read as `layout drawing`, a kind of document of their own. The program only uses one if it can read no board and no iBOM of the module. The column `drawn_on` in `extraction-report.tsv` says whether it is for a stripboard, a perfboard or a breadboard.
 - `grades.tsv` can have a line without a board. The grade then comes from the placement files, because the program can't read any board of the module. The column `unclear` counts the components for which no document says whether they are SMD.
 

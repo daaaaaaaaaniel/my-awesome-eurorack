@@ -8,7 +8,7 @@ from common import Words, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
 from patterns import joined_rows, name_reason, quantity, references, split_quantities, valkey
-from solder import builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
+from solder import bom_is_enough, builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
 from tables import analyse
 
 from results import grade_from_placement, same_part, usable
@@ -191,6 +191,15 @@ def learned(name,boards):
     return footprints.learned(name)
 
 
+def enough(bom,schematic,gerbers):
+    return 'yes' if bom_is_enough(listed(bom),listed(schematic) if schematic else [],gerbers=='everything is THT') else ''
+
+
+def bare_board(value,description,notes):
+    k,s,*_ = classifier.identify(dict(value=value,description=description,maker_notes=notes),'')
+    return ' '.join(v for v in (k,s) if v)
+
+
 def from_placement(components):
     found = [re.fullmatch(r'(\d+) (SMD|THT|unclear)( with number)?',c).groups() for c in components.split(', ')]
     count = lambda *kinds,numbered=False: sum(int(n) for n,kind,number in found if kind in kinds and (number or not numbered))
@@ -204,4 +213,5 @@ RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement,
-           same_part=lambda first,second:'yes' if same_part(first.split(),second.split()) else '')
+           bom_is_enough=enough, bare_board=bare_board,
+           same_part=lambda first,second:'yes' if same_part(*(re.fullmatch(r'(\S+) (.*) (\S+)',p).groups() for p in (first,second))) else '')

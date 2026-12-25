@@ -616,7 +616,7 @@ def name_reason(path,kind,files=()):
 
 
 # crutch-beta.md: Versions
-VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+|_\d{1,2}(?!\d|[a-z]{2}))*)([a-z]?)',re.I)
+VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+|_\d{1,2}(?![^\W_]))*)([a-z]?)',re.I)
 BACKUP = re.compile(r'backup|autosave|-bak',re.I)
 
 
