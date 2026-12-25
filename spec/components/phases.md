@@ -42,6 +42,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - When one of a module's boards is unreadable, the program ignores the module's other boards and uses the next kind of document. This can replace a good source by a worse one.
 - When modules share a board, the answer is often blank, even if each module has a BOM of its own.
 - When a maker publishes only one of several boards, the answer describes that board alone, and nothing warns us.
+- When a maker writes a version number with an underscore, such as `Rev 1_0` and `Rev 1_1`, the program doesn't notice that one is newer. In p417 and p421, it takes the two BOMs for copies of each other and uses the older one, because that one has more references. An underscore can't simply count like the point in `1.1`, because in other names the number behind it means something else, as in `v2_170`, where `170` is the name of the board.
 - When a module needs the same board twice, its parts are counted once.
 - When a maker renames a module's folder, the module looks deleted. The script that fills the input folder keeps the files of deleted modules in the repo index, so the old results stay until `places.tsv` is corrected.
 - When a placement file fits two boards equally well, it is given to neither, and the grade can be too low.
@@ -87,7 +88,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
-- When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
 - In a few PDFs, the program still loses columns, so only the references are left: all of p380, and some rows of p1108.
 - In some rows of a PDF, the quantity gets into the column of the values. In p242, `LED1` to `LED5` have the value 5, and eight jacks without a reference are lost. These wrong values also count when the program compares its two ways of reading a PDF. Not tried out: a value that equals the number of references in its row doesn't count there.
@@ -102,7 +102,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - Two BOMs count for a module although it isn't clear that they belong to it: the one for the other power supply in `modules/01-psu/supplementary/` (p535), and the experimental board of p540. The latter belongs in `data/components-skips.tsv`.
 - The program can read the BOMs of three modules by the same maker now, but two of their answers are still open, because `S-V` isn't known as a package (p417 and p419).
 - A row with the quantity 0 leaves the answer open (seen in p379).
-- A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
 - A useful column that the program doesn't recognise is only noticed when somebody reads the extraction report.
 - In a BOM without headings, description, manufacturer, part number and order numbers aren't recognised.
