@@ -77,7 +77,8 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
         issues.add('shared document')
         options.add(EMPTY)
     if kind=='unknown':
-        if package!='yes':
+        # What is SMD has to be soldered, whatever it is.
+        if package!='yes' and solder!='SMD':
             issues.add('unknown component kind')
             options.add(EMPTY)
         kind='other'
@@ -132,6 +133,13 @@ def subset(options,n):
             if i<n:
                 table[i+1]=table.get(i+1,set()) | combine(table[i],opts)
     return table[n]
+
+
+# crutch-beta.md: Shared boards with few THT components
+def few_tht(rows):
+    known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
+    return (not any(info[1]=='unknown' or info[0]=='chip socket' or list(info[:2])==['chip','THT'] for info,_ in known) and
+            sum(n for info,n in known if list(info[:2])==['other','THT'])<=5)
 
 
 def conclusions(rows,shared_docs=()):
@@ -215,6 +223,8 @@ def conclusions(rows,shared_docs=()):
                 current=combine(current,overlap(group,issues))
         states.update(current)
     answers={verdict(s) for s in states if not shared or s[3]}
+    if shared and len(answers)>1 and few_tht(rows):
+        answers.discard('THT')
     if len(answers)==1 and '' not in answers:
         return next(iter(answers)),'',answers
     if not answers:
@@ -330,7 +340,7 @@ def completed(parts):
     return result
 
 
-# crutch-beta.md: BOMs that only name THT parts
+# crutch-beta.md: BOMs and schematics that only name THT parts
 def facts(row):
     """(facts, number of components) in a row"""
     if row['variants']:
@@ -339,7 +349,7 @@ def facts(row):
 
 
 def rest_is_tht(rows):
-    """Does one BOM name at least ten THT components of the kind `other`, and nothing that is SMD?"""
+    """Do all BOMs of a module together, or all schematics, name at least ten THT components of the kind `other`, and nothing that is SMD?"""
     known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
     return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
             # Without a chip or a transistor, the BOM probably leaves out what the factory has already soldered.
@@ -348,25 +358,21 @@ def rest_is_tht(rows):
 
 
 def rest_as_tht(rows):
-    """The rows of the BOMs, with THT for what is still open, and the names of the BOMs that this was used for"""
-    by_doc,result,used = defaultdict(list),[],[]
+    """The rows of the BOMs or schematics, with THT for what is still open, and the names of the documents that this was used for"""
+    if not rest_is_tht(rows):
+        return rows,[]
+    result,used = [],[]
     for row in rows:
-        by_doc[row['document']].append(row)
-    for name,group in by_doc.items():
-        if not rest_is_tht(group) or not any(info[1]=='unknown' and info[0] not in IGNORE for r in group for info,_ in facts(r)):
-            result += group
-            continue
-        used.append(name)
-        for row in group:
-            settled = []
-            for info,_ in facts(row):
-                if info[1]=='unknown' and info[0] not in IGNORE:
-                    # Without a typical package, it isn't a THT chip.
-                    info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
-                settled.append(info)
-            common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
-            result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
-    return result,used
+        settled = []
+        for info,_ in facts(row):
+            if info[1]=='unknown' and info[0] not in IGNORE:
+                # Without a typical package, it isn't a THT chip.
+                info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
+                used.append(row['document'])
+            settled.append(info)
+        common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
+        result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
+    return result,list(dict.fromkeys(used))
 
 
 # spec-beta.md: Which documents does the program use for the answer?

@@ -149,13 +149,35 @@ def reference_column(cells, named=False):
 
 
 # crutch-beta.md: Columns in a PDF or a text file
-def layout(text, notices=None):
+def layout(text, notices=None, single_spaces=False):
+    """`single_spaces`: in a text file, one space also separates two cells if the next word begins where a column begins."""
     lines = []
     for line in text.splitlines():
         cells = [(m.start(),m.end(),m[0]) for m in re.finditer(r'[^ ]+(?: [^ ]+)*', line)]
         if cells:
             lines.append(cells)
+    if single_spaces:
+        begins = column_starts([[start for start,_,_ in cells] for cells in lines if len(cells)>=3])
+        columns = {place for place,n in begins.items() if n>=begins.enough}
+        lines = [[part for cell in cells for part in split_at(cell,columns)] for cells in lines]
     return into_columns(lines,notices)
+
+
+class Starts(Counter):
+    enough = 0
+
+
+def column_starts(lines):
+    """How many lines have the beginning of a cell at each place, and how many make a column. `lines`: with three or more cells"""
+    begins = Starts(place for starts in lines for place in set(starts))
+    begins.enough = max(3,len(lines)*12/100)
+    return begins
+
+
+def split_at(cell,columns):
+    start,end,text = cell
+    places = [start,*(start+m.end() for m in re.finditer(' ',text) if start+m.end() in columns),end+1]
+    return [(a,b-1,text[a-start:b-1-start]) for a,b in zip(places,places[1:])]
 
 
 def into_columns(lines, notices=None):
@@ -229,10 +251,8 @@ def placed_words(pages, notices=None):
             else:
                 result.append((left,right,text))
         return result
-    wide = [row for row in map(cells,lines) if len(row)>=3]
-    begins = Counter(place for row in wide for place in {round(c[0]) for c in row})
-    enough = max(3,len(wide)*12/100)
-    columns = [p for p in begins if begins[p]+max(begins[p-1],begins[p+1])>=enough]
+    begins = column_starts([[round(c[0]) for c in row] for row in map(cells,lines) if len(row)>=3])
+    columns = [p for p in begins if begins[p]+max(begins[p-1],begins[p+1])>=begins.enough]
     return into_columns([cells(line,columns) for line in lines],notices)
 
 
@@ -521,7 +541,7 @@ def text_tables(text, ext, notices=None):
         return
     if ext=='pos':
         text = re.sub(r'(?m)^# (?=\S)', '  ',text)
-    yield layout(text,notices)
+    yield layout(text,notices,single_spaces=True)
 
 
 def poppler(data, how):
@@ -596,7 +616,7 @@ def name_reason(path,kind,files=()):
 
 
 # crutch-beta.md: Versions
-VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+)*)([a-z]?)',re.I)
+VERSION = re.compile(r'(?<![^\W_])(?:rev|v)[\W_]*(\d+(?:\.\d+|_\d{1,2}(?!\d|[a-z]{2}))*)([a-z]?)',re.I)
 BACKUP = re.compile(r'backup|autosave|-bak',re.I)
 
 
@@ -616,7 +636,7 @@ def version(path):
         if not part or part=='/':
             continue
         for match in VERSION.finditer(part):
-            fields = list(map(int,match[1].split('.')))
+            fields = list(map(int,re.split('[._]',match[1])))
             while len(fields)>1 and fields[-1]==0:
                 fields.pop()
             numbers.append((tuple(fields),match[2]))

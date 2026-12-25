@@ -260,7 +260,7 @@ def extract_tables(plan, kind, out):
                     out.skipped += 1
                     out.warnings.add('left out, no position: '+ref)
                     continue
-                fields = [f for f in fields if f[1]!='quantity']
+                fields = [f for f in fields if f[1] not in ('quantity','maker_notes')]
             out.add(row, [(h,k if k else 'ignore',v) for h,k,v in fields])
             # crutch-beta.md: Words in links
             words = link_words(original) if kind=='BOM' else ''

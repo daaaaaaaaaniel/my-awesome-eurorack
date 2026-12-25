@@ -1,5 +1,5 @@
-"""Step 3, last part. What the documents of all modules say about each part number and order number.
-spec-beta.md: What can a part number from another module show?"""
+"""Step 3, last part. What the documents of all modules show about part numbers, footprints and chips.
+spec-beta.md: What can other modules show?"""
 import sys
 sys.dont_write_bytecode = True
 
@@ -8,6 +8,7 @@ import json
 import re
 
 from common import norm
+from patterns import footprint_name
 
 NUMBERS = ['part_number','lcsc','mouser','digikey','tayda']
 FILLED = ['component_kind','soldered','manufacturer',*NUMBERS,'voltage','power','tolerance']
@@ -30,6 +31,11 @@ def numbers_of(row):
             yield field,number
 
 
+def numbers_in(row):
+    """How many components a row stands for: its references, and its quantity"""
+    return int(row['count']),int(row['quantity'] or row['count'])
+
+
 def same(field,value):
     return norm(value) if field=='manufacturer' else plain(value)
 
@@ -47,9 +53,61 @@ def said(row):
             yield field,row[field]
 
 
+# crutch-beta.md: Names of footprints on other boards
+class Footprints:
+    def __init__(self):
+        self.flat = defaultdict(set)            # name -> do the pads of a component have a flat one?
+        self.makers = defaultdict(set)
+
+    @staticmethod
+    def key(name):
+        return re.sub(r'[^\w.]|_','',footprint_name(name).casefold())
+
+    def add(self,maker,name,flat):
+        self.flat[self.key(name)].add(flat)
+        self.makers[self.key(name)].add(maker)
+
+    def learned(self,name):
+        name = self.key(name)
+        if not re.search(r'\d',name) or len(self.makers.get(name,()))<2 or len(self.flat[name])!=1:
+            return ''
+        return 'SMD' if True in self.flat[name] else 'THT'
+
+
+# crutch-beta.md: Sockets of chips (Which chip a socket belongs to)
+SOCKET_PINS = re.compile(r'(?<![\d.])(?:6|8|14|16|18|20|22|24|28|32|40)(?![\d.])')
+
+
+def socket_pins(row):
+    found = set(SOCKET_PINS.findall(' '.join(row[k] for k in ('value','footprint','description'))))
+    return int(found.pop()) if len(found)==1 else 0
+
+
+def chip_name(text):
+    """The beginning of the name, up to the last digit of the first number"""
+    begin = re.match(r'\D*\d+',text)
+    name = re.sub(r'[\W_]','',begin[0]).upper() if begin else ''
+    return name if not name.isdigit() or len(name)>=4 else ''
+
+
+def chips_with_socket(chips,sockets):
+    """`chips`: (name, how many, pins or 0). `sockets`: (how many, pins). The names of the chips that have a socket"""
+    needed,there = Counter(),Counter()
+    for _,n,pins in chips:
+        needed[pins] += n
+    for n,pins in sockets:
+        there[pins] += n
+    return [name for name,_,pins in chips if pins and there[pins]>=needed[pins]]
+
+
+BOARDS = 'boards of other modules'
+
+
 class Known:
     """Number -> field -> value -> the documents that say it"""
     def __init__(self,rows):
+        self.footprints = Footprints()
+        self.pins = defaultdict(set)            # name of a chip -> its numbers of pins on all boards
         self.facts = defaultdict(lambda:defaultdict(lambda:defaultdict(list)))
         self.modules = defaultdict(set)         # document -> its modules
         self.users = defaultdict(set)           # number -> modules
@@ -58,6 +116,8 @@ class Known:
             source = row['local_repo'],row['document'].removeprefix(row['local_repo']+'/')
             if row['component_kind']=='not a component':
                 continue
+            if row['kind'] in ('board','iBOM') and row['flat_pads']!='':
+                self.learn(row)
             for number in numbers_of(row):
                 self.modules[source].add(row['module'])
                 self.users[number].add(row['module'])
@@ -67,6 +127,16 @@ class Known:
                         entry = self.facts[number][field][same(field,value)]
                         if (source,value) not in entry:
                             entry.append((source,value))
+
+    def learn(self,row):
+        if row['component_kind'] not in ('panel hardware','accessory'):
+            self.footprints.add(row['local_repo'].split('/')[0].casefold(),row['footprint'],int(row['flat_pads'])>0)
+        if row['component_kind']=='chip' and row['soldered']=='THT' and chip_name(row['value']):
+            self.pins[chip_name(row['value'])].add(int(row['drilled_pads']))
+
+    def pins_of(self,row):
+        pins = self.pins.get(chip_name(row['value'] or row['part_number']),())
+        return min(pins) if len(pins)==1 else 0
 
     def elsewhere(self,number,field,module):
         """(value, module, document) if all documents agree, and one of them doesn't belong to this module"""
@@ -81,7 +151,7 @@ class Known:
         """`facts`: the columns that describe the kind and the soldering, in the order of the parts table"""
         row = dict(row,from_other_modules='',own_facts='')
         numbers = list(numbers_of(row))
-        if not numbers or row['component_kind']=='not a component':
+        if row['component_kind']=='not a component':
             return row
         own,sources,new = [row[k] for k in facts],[],{}
         for field in FILLED:
@@ -90,6 +160,10 @@ class Known:
             if len({same(field,f[0]) for f in found})==1:
                 new[field],module,document = min(found,key=lambda f:(order(f[1]),f[2]))
                 sources.append(f'{field}: {module} {document}')
+        if (row['soldered']=='unknown' and 'soldered' not in new and not row['variants'] and row['flat_pads']=='' and
+                new.get('component_kind',row['component_kind'])!='panel hardware' and (shown:=self.footprints.learned(row['footprint']))):
+            new['soldered'] = shown
+            sources.append('soldered: '+BOARDS)
         row.update(new,from_other_modules=' | '.join(sources))
         if new.get('soldered')=='THT' and row['component_kind'] in ('chip','transistor') and not any(
                 (f:=self.elsewhere(n,'component_kind',row['module'])) and f[0]==row['component_kind'] for n in numbers):
@@ -99,6 +173,23 @@ class Known:
         if [row[k] for k in facts]!=own:
             row['own_facts'] = json.dumps(own)
         return row
+
+    def completed(self,parts,facts):
+        """The parts of one module, with what other modules show"""
+        parts,boms = [self.fill(r,facts) for r in parts],defaultdict(list)
+        for row in parts:
+            if row['kind']=='BOM':
+                boms[row['document']].append(row)
+        for rows in boms.values():
+            sockets = [(min(numbers_in(r)),socket_pins(r)) for r in rows if r['component_kind']=='chip socket']
+            chips = [r for r in rows if r['component_kind']=='chip' and r['soldered'] in ('THT','unknown')] if sockets else []
+            fitting = {id(r) for r in chips_with_socket([(r,max(numbers_in(r)),self.pins_of(r)) for r in chips],sockets)}
+            for row in chips:
+                if id(row) in fitting and row['soldered']=='unknown':
+                    row['own_facts'] = row['own_facts'] or json.dumps([row[k] for k in facts])
+                    row['soldered'] = 'THT'
+                    row['from_other_modules'] = ' | '.join(filter(None,[row['from_other_modules'],'soldered: '+BOARDS]))
+        return parts
 
     def table(self):
         for number in sorted(self.users):

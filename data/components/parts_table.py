@@ -27,6 +27,10 @@ THT_ON_FLAT_PADS = re.compile(r'(?<![a-z])(?:no[\W_]*holes?|pad[\W_]*mount)(?![a
 LEGS = {'pot','potentiometer','encoder'}
 
 
+# crutch-beta.md: Things that aren't components
+BARE_BOARD = re.compile(r'(?:pcb|panel|faceplate)[\W_]*$',re.I)
+
+
 # crutch-beta.md: Panel hardware that looks like something else
 FOR_WIRES = re.compile(r'(?:wire|solder)[\W_]*pad|solder[\W_]*wire',re.I)
 
@@ -134,6 +138,9 @@ class Classifier:
             return True
         if not kind and ref.strip().upper().startswith(('PCB','PPCB')):
             return True
+        text = row.get('value','').strip() or row.get('description','').strip()
+        if not kind and not ref.strip() and BARE_BOARD.search(text) and len(text.split())<=8:
+            return True
         ordinary = re.fullmatch(r'\d+',ref.strip()[len(ref_letters(ref)):]) and ref_letters(ref) in self.letters
         return row.get('connected')=='no' and not ordinary and (kind,solder)!=('panel hardware','THT')
 
@@ -181,6 +188,13 @@ class Classifier:
             solder = self.described_soldering(described,kind)
             if solder:
                 words = words+described
+        if row.get('maker_notes') and not (kind and solder):
+            notes = self.matches(row['maker_notes'])
+            kind = kind or self.described_kind(notes,letter_kind)
+            if not solder:
+                solder = self.described_soldering(notes,kind)
+                if solder:
+                    words = words+notes
         if row.get('title') and not (kind and solder):
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
         if pads_shown:
@@ -276,6 +290,28 @@ def placement_matches(board,placement):
     return n
 
 
+# spec-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
+def leave_out_schematics(docs,another_board):
+    """`another_board`: the program can read a board of the module that has components, and uses it."""
+    def drawings(kind):
+        found = defaultdict(list)
+        for d in docs:
+            if d['kind']==kind:
+                stem,_,ext = d['document'].casefold().rpartition('.')
+                found[stem].append((ext,d))
+        return found
+    boards = drawings('board')
+    for stem,schematics in drawings('schematic').items():
+        same = [d for _,d in boards[stem]]
+        for ext,d in schematics:
+            if d['why']:
+                continue
+            if another_board and same and all(b['why'] for b in same):
+                d['why']='its board is left out: '+same[0]['why']
+            elif ext=='sch' and (newer:=next((n for e,n in schematics if e=='kicad_sch' and not n['why']),None)):
+                d['why']='older format of '+newer['document']
+
+
 # spec-beta.md: Which documents does the program use for a module?
 def select_documents(docs):
     def active():
@@ -334,6 +370,7 @@ def select_documents(docs):
         if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
             d['why']='front panel drawn a second time'
             kept.remove((d,sig))
+    leave_out_schematics(docs,bool(kept))
     # crutch-beta.md: The same BOM in two files
     boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
     larger,completing = [],[]
@@ -549,10 +586,10 @@ def run(root,out):
             issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))
     # Write full tables from per-repo checkpoints without keeping all parts in memory.
     tsv(out/'module-documents.tsv',MD,(r for s in snapshots(out,assignments,'parts') for r in s['docs']))
-    # spec-beta.md: What can a part number from another module show? The saved parts of each repo stay without these facts.
+    # spec-beta.md: What can other modules show? The saved parts of each repo stay without these facts.
     known = part_numbers.Known(r for s in snapshots(out,assignments,'parts') for r in s['parts'])
     tsv(out/'part-numbers.tsv',part_numbers.TABLE,known.table())
-    tsv(out/'parts-table.tsv',PARTS,(known.fill(r,CLASS) for s in snapshots(out,assignments,'parts') for r in s['parts']))
+    tsv(out/'parts-table.tsv',PARTS,(r for s in snapshots(out,assignments,'parts') for r in known.completed(s['parts'],CLASS)))
     issues = [i for i in issues if i['issue']!='new drawing']
     new = defaultdict(set)
     for s in snapshots(out,assignments,'parts'):

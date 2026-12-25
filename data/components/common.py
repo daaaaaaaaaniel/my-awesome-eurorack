@@ -21,7 +21,7 @@ MAX_CELLS = 2_000_000
 DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads connected "
          "mounting marks side manufacturer part_number lcsc mouser digikey "
-         "tayda other_order_number title description tolerance voltage power notes").split()
+         "tayda other_order_number title description maker_notes tolerance voltage power notes").split()
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
@@ -400,7 +400,9 @@ class Reading:
         self.rows.append(row)
 
     def custom(self, items):
-        return [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+        # spec-beta.md: What does the program save? The maker's notes only come from BOMs.
+        meanings = [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+        return [(k,None if key=='maker_notes' else key,v) for k,key,v in meanings]
 
 
 # spec-beta.md: How does the program read boards, schematics and iBOMs?

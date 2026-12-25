@@ -6,10 +6,13 @@ An external agent wrote the first version, the alpha, from `spec-alpha.md` and `
 
 `compare_table.py` compares the answers with `components` in `data/modules.tsv` and writes every difference to `differences.tsv`. It changes nothing in the table.
 
-The program now runs on the rules of the beta up to 25 December 2026. Two things have changed in its files since the alpha:
+The program now runs on the rules of the beta up to 25 December 2026. These things have changed in its files since the alpha:
 
 - Equal components of a document share one line in `saved/`, and positions on the board aren't saved any more.
-- `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where.
+- `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where. The names of footprints and the numbers of pins on the boards of all modules fill gaps too. The column then says `boards of other modules`.
+- The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The field `notes` is something else: there, the program says what it noticed in a row.
+- Files of DIY Layout Creator (`.diy`) count as boards.
+- `grades.tsv` can have a line without a board. The grade then comes from the placement files, because the program can't read any board of the module.
 
 ## Files outside this folder that must stay
 
@@ -105,9 +108,9 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 All of these are in `data/components/current/`.
 
-- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs whose unclear components counted as THT, because all others are THT.
+- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
-- `grades.tsv` gives a grade for each selected board. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
+- `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.
 - `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
@@ -130,7 +133,7 @@ docker/run.sh python3 -B spec/components/spec_test.py
 docker/run.sh python3 -B -m unittest discover -s data/components/tests
 ```
 
-The checker runs all nine example groups on the two pages. The separate tests use invented files.
+The checker runs all examples on the two pages. The separate tests use invented files.
 
 ## Limits
 
