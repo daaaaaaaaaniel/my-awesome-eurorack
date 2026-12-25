@@ -59,6 +59,19 @@ class Readers(unittest.TestCase):
     def test_rows_with_only_a_quantity(self):
         self.assertEqual(self.bom('Reference,Value,Qty\nR1,10k,1\nKnobs,,\n,,24\n,screw,4\n','csv'),[('R1','1',''),('','4','Knobs')])
 
+    def test_words_in_cells(self):
+        w=self.words
+        self.assertEqual([w.left_out(v) for v in ('10k DNP','2u2 [D.N.P.]','DNP','10k','DNP1','470nF or omit','(do not fit) 1k')],
+                         [True,True,True,False,False,False,True])
+        self.assertEqual((w.cell('D.N.P.'),w.cell('(dnf)'),w.cell('10k DNP'),w.cell('(1)')),('not fitted','not fitted','',''))
+        self.assertEqual([w.mounting(v) for v in ('SMT','Thru-hole','SMD (1608)','through hole','SMD parts','','10k')],
+                         ['SMD','THT','SMD','THT','','',''])
+
+    def test_cells_that_only_say_smd(self):
+        # In an unknown column, such a cell counts for its row. Under a known heading, it doesn't.
+        self.read('Reference,Value,,Manufacturer\nR1,10k,SMD,THT\nR2,22k,see the text,THT\nR3,1k,Thru-hole,x\n')
+        self.assertEqual([r.get('mounting','') for r in self.out.rows],['SMD','','THT'])
+
     def test_kicad_expressions(self):
         tree = lambda text: kicad.tree(text,'kicad_pcb')
         self.assertEqual(tree('(kicad_pcb (at 1 2) (a "b (c) \\" d" e) (zone (pts (xy 1 2)\n (xy 3 4)) (x 1)))'),
@@ -229,7 +242,7 @@ class Readers(unittest.TestCase):
                          'R3,10k,,,maybe,,do not fit\nR4,20k,,,,no,')
         self.assertEqual(rows[0]['lcsc'],'C23456')
         self.assertEqual(rows[1]['tayda'],'A-77')
-        self.assertEqual([r.get('marks','') for r in rows],['not fitted','','not fitted','not fitted'])
+        self.assertEqual([r.get('marks','') for r in rows],['not fitted']*4)      # `10k DNP` too
         self.assertTrue(any('maybe' in s for s in self.out.warnings))
 
     def test_packages(self):

@@ -246,6 +246,9 @@ def resolve(names, keys, row, words, conflicts=None):
     fields = []
     for name,key,raw in zip(names,keys,row):
         value = words.clean(raw)
+        # A cell that only says SMD or THT counts for its row in every column that isn't known.
+        if not key and words.mounting(value) and norm(name) not in words.fields:
+            key = 'mounting'
         fields.append((name,key or 'ignore',value))
         if key and value and key not in ('ignore','other_order_number'):
             by_key.setdefault(key,set()).add(value)

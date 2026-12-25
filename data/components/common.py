@@ -128,6 +128,11 @@ def outright_words(rows):
     return [r['word'] for r in takewhile(lambda r:r['soldered'] and not r['kind'] and not r['package'],rows)]
 
 
+def loose(text):
+    """Points and brackets don't matter."""
+    return ' '.join(re.findall(r'[^\W_]+',text.replace('.','')))
+
+
 class Words:
     def __init__(self, folder=LISTS):
         def rows(name):
@@ -140,6 +145,8 @@ class Words:
         self.packages = {r['word'] for r in rows('component-words') if r['package'] == 'yes'}
 
         self.plain = outright_words(rows('component-words'))
+        self.says = {norm(r['word']): r['soldered'] for r in rows('component-words') if r['word'] in self.plain}
+        self.says['thruhole'] = 'THT'
         self.letters = {r['letters'].upper() for r in rows('reference-letters')}
 
     def outright(self, s):
@@ -148,7 +155,19 @@ class Words:
         return any(' '+w+' ' in text for w in self.plain)
 
     def cell(self, s):
-        return self.cells.get(s.strip().casefold(), '')
+        text = s.strip().casefold()
+        return self.cells.get(text, '') or ('not fitted' if self.cells.get(loose(text))=='not fitted' else '')
+
+    # crutch-beta.md: Spelling of headings and cells
+    def left_out(self, value):
+        """Does a word in the value mean `not fitted`, also beside something else?"""
+        text = ' '+loose(value.casefold())+' '
+        return any(' '+cell+' ' in text for cell,meaning in self.cells.items() if meaning=='not fitted')
+
+    # crutch-beta.md: Forms of the cells in a column
+    def mounting(self, s):
+        """SMD or THT, if the cell says nothing else. An addition in brackets doesn't matter."""
+        return self.says.get(norm(re.sub(r'\([^()]*\)|\[[^\[\]]*\]','',s)), '')
 
     def clean(self, s):
         return '' if not s.strip() or self.cell(s) == 'empty' else s
@@ -343,13 +362,13 @@ class Reading:
         if unknown:
             row['other_order_number'] = ' | '.join(unknown)
         if 'mounting' in row:
-            mt = norm(row['mounting'])
-            if mt in ('smd','smt','surfacemount'):
-                row['mounting'] = 'SMD'
-            elif mt in ('tht','throughhole','thruhole'):
-                row['mounting'] = 'THT'
-            elif mt:
+            said = w.mounting(row['mounting'])
+            if said or not row['mounting'].strip():
+                row['mounting'] = said
+            else:
                 self.warnings.add('unknown mounting ' + row.pop('mounting'))
+        if w.left_out(row.get('value') or ''):
+            marks.add('not fitted')
         if marks:
             row['marks'] = ' | '.join(sorted(marks))
             if included and 'not fitted' in marks:

@@ -20,7 +20,7 @@ from sources import exclusion, extension, load_member
 # spec-beta.md: When the program runs again
 def dependencies(words):
     base = code_stamp('extract','common','sources')
-    fields = digest([base,words.cells,words.fields])
+    fields = digest([base,words.cells,words.fields,words.plain])
     unclear = sorted(words.unclear.items())
     return {
         'table': digest([fields,unclear,sorted(words.packages),words.plain,sorted(words.letters),code_stamp('tables','patterns')]),

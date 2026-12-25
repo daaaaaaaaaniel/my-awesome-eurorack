@@ -12,10 +12,10 @@ from common import (Problem, atomic, code_stamp, digest, encode, message, option
 from parts_table import (DETAIL, MD, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import placeholder
-from solder import builder_needs, choose, completed, conclusions, factory_marks, marks_of, settled_by_gerbers, IGNORE
+from solder import builder_needs, choose, completed, conclusions, factory_marks, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
-ANSWERS = 'module answer reason source documents'.split()+REPORTING
+ANSWERS = 'module answer reason source documents rest_tht'.split()+REPORTING
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
@@ -224,14 +224,17 @@ def calculate(module,all_docs,all_parts,old,stamps):
 
     full=completed(parts)
     kind,selected,rows,reason=choose(docs,full)
+    rest=[]
+    if kind=='BOM':
+        rows,rest=rest_as_tht(rows)
     chosen={key(d) for d in selected}
     fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
     selected_too=selected+[d for d in docs+helping if key(d) in fillers]
-    details=evidence(docs,selected_too,excluded)
+    details=dict(evidence(docs,selected_too,excluded),rest_tht=join(rest))
     shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
     names=join(d['document'] for d in selected_too)
     layers=[d for d in docs if d['kind']=='gerbers']
-    settled=evidence(docs,selected_too+layers,excluded)
+    settled=dict(evidence(docs,selected_too+layers,excluded),rest_tht=join(rest))
     def answer():
         if reason:
             value,why='',reason
@@ -244,7 +247,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
                             documents=join(d['document'] for d in selected_too+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
-            'known_package','chip_reference','variants']
+            'known_package','chip_reference','kind_by_letters','variants']
     reuse('answer',[stamps['answer'],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
                     [[p[k] for k in needed] for p in rows]],answer)

@@ -27,7 +27,7 @@ def part(source,refs='R1',**changes):
     record.update({k:source[k] for k in pt.PARTS[:5]})
     names=refs.split() or ([''] if source['kind']=='board' else [])
     record.update(references=encode(names),component_kind='other',soldered='SMD',
-                  mounting='SMD',known_package='yes',chip_reference='no',
+                  mounting='SMD',known_package='yes',chip_reference='no',kind_by_letters='no',
                   count=str(len(names) or 1),value='10k',footprint='R_0805')
     record.update(changes)
     return record
@@ -41,7 +41,7 @@ class Choice(unittest.TestCase):
     def test_documents_complete_each_other(self):
         def row(document,refs,value,kind,solder,**more):
             return dict(dict(document=document,kind='BOM',references=json.dumps(refs),value=value,component_kind=kind,soldered=solder,
-                             known_package='no',chip_reference='no',variants='',count=str(len(refs)),quantity='',marks=''),**more)
+                             known_package='no',chip_reference='no',kind_by_letters='no',variants='',count=str(len(refs)),quantity='',marks=''),**more)
         def after(a,*others):
             parts={('a','BOM'):[a]}
             parts.update({(str(i),'schematic'):[o] for i,o in enumerate(others)})
@@ -58,8 +58,35 @@ class Choice(unittest.TestCase):
         u=row('a',['U1'],'','chip','unknown')
         self.assertEqual(after(u,row('b',['U1'],'','other','THT')),[(['U1'],'other','THT')])
         self.assertEqual(after(u,row('b',['U1'],'','chip','THT')),[(['U1'],'chip','THT')])
+        # The letters of a reference give way to a kind that others name, but not to other letters.
+        r=row('a',['R5'],'','other','unknown',kind_by_letters='yes')
+        pot=row('b',['R5'],'','panel hardware','THT')
+        self.assertEqual(after(r,pot),[(['R5'],'panel hardware','THT')])
+        self.assertEqual(after(r,dict(pot,kind_by_letters='yes')),[(['R5'],'other','THT')])
+        self.assertEqual(after(dict(r,kind_by_letters='no'),pot),[(['R5'],'other','THT')])
+        self.assertEqual(after(r,pot,row('c',['R5'],'','accessory','THT')),[(['R5'],'other','THT')])
         # Two numbers that disagree stay on one line.
         self.assertEqual(after(dict(a,quantity='5'),b),[(['C1','C2','C?'],'other','mixed')])
+
+    def test_rest_of_a_bom(self):
+        def row(name,n,kind,solder,variants=''):
+            return dict(document=name,references='[]',count=str(n),component_kind=kind,soldered=solder,known_package='no',
+                        chip_reference='no',kind_by_letters='no',variants=variants)
+        rows=[row('a',10,'other','THT'),row('a',2,'chip','unknown'),row('a',1,'accessory','unknown'),row('b',3,'other','unknown')]
+        after,used=solder.rest_as_tht(rows)
+        self.assertEqual(used,['a'])                    # each BOM by itself
+        self.assertEqual([(r['component_kind'],r['soldered']) for r in after],
+                         [('other','THT'),('other','THT'),('accessory','unknown'),('other','unknown')])
+        self.assertEqual(solder.rest_as_tht(rows[:1]),(rows[:1],[]))        # nothing was open
+        # SMD in a row whose references say different things counts too.
+        mixed=row('a',2,'mixed','mixed',json.dumps([['other','SMD','no','no','no'],['other','unknown','no','no','no']]))
+        self.assertEqual(solder.rest_as_tht(rows+[mixed])[1],[])
+
+    def test_kind_by_letters(self):
+        c=pt.Classifier()
+        by=lambda ref,**row: c.identify(row,ref)[-1]
+        self.assertEqual((by('R5'),by('R5',value='pot'),by('R5',description='linear pot'),by('X?'),by('R5',value='B100K')),
+                         ('yes','no','no','no','no'))
 
     def test_front_panel_drawn_again(self):
         c=pt.Classifier()

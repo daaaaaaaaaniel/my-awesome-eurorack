@@ -16,13 +16,14 @@ MD = ('module local_repo document kind used why new modules status reason previo
 DETAIL = [k for k in SAVED if k not in
           ('local_repo','document','kind','references','quantity','x','y','unit','rotation')]
 PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
-         'known_package chip_reference variants').split()+DETAIL
+         'known_package chip_reference kind_by_letters variants').split()+DETAIL
 
 
 # crutch-beta.md: Names of libraries in footprints
 LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
 # crutch-beta.md: Flat pads that don't mean SMD
 THT_ON_FLAT_PADS = re.compile(r'(?<![a-z])(?:no[\W_]*holes?|pad[\W_]*mount)(?![a-z])',re.I)
+LEGS = {'pot','potentiometer','encoder'}
 
 
 # crutch-beta.md: Panel hardware that looks like something else
@@ -37,6 +38,7 @@ class Classifier:
         self.rank = {r['word']:i for i,r in enumerate(self.rows)}
         self.outright = set(outright_words(self.rows))
         self.lengths = sorted({len(k.split()) for k in self.rank})
+        self.found = {}
         self.restore = {s.lstrip('0'):s for s in self.rank if s.startswith('0') and s.isdigit()}
         self.stamp = digest([self.rows,code_stamp('parts_table','patterns','patterns/3')])
 
@@ -53,6 +55,12 @@ class Classifier:
         return {s:self.letters.get(s) for s in used}
 
     def matches(self,name,footprint=False):
+        """The entries of the word list in a name, in the order of the list"""
+        if (name,footprint) not in self.found:
+            self.found[name,footprint] = self.search(name,footprint)
+        return self.found[name,footprint]
+
+    def search(self,name,footprint):
         tokens = word_tokens(name)
         def entries(sizes):
             for size in sizes:
@@ -74,14 +82,35 @@ class Classifier:
         return plain or (said.pop() if len(said)==1 else '')
 
     # crutch-beta.md: Words in descriptions
-    def panel_description(self,text):
-        """The words that say how it is soldered, if the text describes panel hardware."""
-        words = self.matches(text)
-        kinds = [w for w in words if w['kind']]
-        if not kinds or kinds[0]['kind']!='panel hardware':
-            return []
-        plain = [w for w in words if w['word'] in self.outright]
-        return plain + [w for w in kinds if w['kind']=='panel hardware']
+    def described_kind(self,words,letter_kind):
+        """The kind that the words of a description name, if it counts beside the letters of the reference"""
+        first = next((w for w in words if w['kind']),None)
+        if not first:
+            return ''
+        if first['kind']=='accessory' or first['kind']=='panel hardware' and (
+                letter_kind not in ('chip','transistor') or 'header' in first['word']):
+            return first['kind']
+        return 'other' if first['kind']=='other' and not letter_kind else ''
+
+    def described_soldering(self,words,kind):
+        if kind=='panel hardware':
+            plain = [w for w in words if w['word'] in self.outright]
+            return next((w['soldered'] for w in plain+[w for w in words if w['kind']==kind] if w['soldered']),'')
+        said = {w['soldered'] for w in words if w['soldered']}
+        return said.pop() if len(said)==1 else ''
+
+    # crutch-beta.md: Flat pads that don't mean SMD
+    def panel_with_holes(self,row):
+        """Panel hardware whose flat pads don't mean SMD"""
+        name,text = row.get('footprint',''),row.get('description','')
+        if THT_ON_FLAT_PADS.search(footprint_name(name)):
+            return True
+        if row.get('drilled_pads','')=='' or row.get('flat_pads','')=='':
+            return False
+        if int(row['drilled_pads'])>=3 and LEGS & set(word_tokens(footprint_name(name))):
+            return True
+        plain = {w['soldered'] for w in self.matches(name)+self.matches(text) if w['word'] in self.outright}
+        return 'SMD' not in plain and any(w['word']=='through hole' for w in self.matches(text))
 
     # crutch-beta.md: Titles in a BOM
     def from_title(self,title):
@@ -134,32 +163,36 @@ class Classifier:
         fp = self.matches(footprint_name(footprint),True)
         words = fp + self.matches(row.get('value',''))
         letter_kind = self.letters.get(ref_letters(ref),'')
-        kind = next((w['kind'] for w in words if w['kind']),letter_kind)
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
         pads_shown = flat!='' and drilled!=''
-        if not words and flat=='' and drilled=='' and letter_kind not in ('chip','transistor'):
-            described = self.panel_description(row.get('description',''))
-            if described:
-                kind,words = 'panel hardware',described
+        described = self.matches(row.get('description','')) if flat=='' and drilled=='' else []
+        kind = next((w['kind'] for w in words if w['kind']),'') or (
+            '' if words else self.described_kind(described,letter_kind))
+        by_letters = bool(letter_kind and not kind)
+        kind = kind or letter_kind
         if kind not in ('accessory','not a component') and self.disguised_panel(row,ref,fp,letter_kind):
-            kind = 'panel hardware'
+            kind,by_letters = 'panel hardware',False
         solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
+        if not solder:
+            solder = self.described_soldering(described,kind)
+            if solder:
+                words = words+described
         if row.get('title') and not (kind and solder):
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
         if pads_shown:
             solder = 'SMD' if int(flat) else 'THT'
         # crutch-beta.md: Flat pads that don't mean SMD
-        if kind=='panel hardware' and THT_ON_FLAT_PADS.search(footprint_name(footprint)):
+        if kind=='panel hardware' and self.panel_with_holes(row):
             solder = 'THT'
         elif kind!='panel hardware' and not (pads_shown and solder=='THT') and len(
                 {w['soldered'] for w in fp if w['word'] in self.outright})==2:
             solder = 'SMD or THT'
         if self.wired_panel(row,ref):
-            kind,solder = 'panel hardware','THT'
+            kind,solder,by_letters = 'panel hardware','THT',False
         if not solder and named_tht:
             solder = 'THT'
         if self.not_a_component(row,ref,kind,solder):
-            kind = 'not a component'
+            kind,by_letters = 'not a component',False
         if kind=='not a component':
             solder = ''
         if solder=='THT' and kind in ('chip','transistor') and not any(
@@ -167,7 +200,7 @@ class Classifier:
             kind='other'
         return (kind or 'unknown',solder or ('unknown' if kind!='not a component' else ''),
                 'yes' if any(w['package']=='yes' for w in words) else 'no',
-                'yes' if letter_kind=='chip' else 'no')
+                'yes' if letter_kind=='chip' else 'no','yes' if by_letters else 'no')
 
 
 # crutch-beta.md: Files and folders whose name says THT
@@ -307,7 +340,7 @@ def select_documents(docs):
 
 # spec-beta.md: How many components does a row of a BOM stand for?
 # spec-beta.md: What is in the parts table?
-CLASS = ['component_kind','soldered','known_package','chip_reference']
+CLASS = ['component_kind','soldered','known_package','chip_reference','kind_by_letters']
 
 
 def group_parts(kind,rows,classifier,named_tht=False):

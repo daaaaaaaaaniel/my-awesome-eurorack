@@ -66,7 +66,7 @@ def builder_needs(kind,solder,marks,factory):
 
 # spec-beta.md: What if the documents are incomplete?
 def possibilities(info,marks,shared,issues,factory=frozenset()):
-    kind,solder,package,chip_letter = info
+    kind,solder,package,chip_letter,_ = info
     if kind in IGNORE:
         return ZERO
     options = set()
@@ -247,8 +247,12 @@ def settled_by_gerbers(answer,possible,docs,boards):
 def filled(info,same):
     """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree.
     Returns the facts, and the rows that they come from."""
-    kind,solder,package,letter = info
+    kind,solder,package,letter,by_letters = info
     kinds = {r['component_kind'] for r in same}-{'unknown','mixed'}
+    # The letters of a reference are only a habit, so a kind that the others name counts more.
+    named = {r['component_kind'] for r in same if r['kind_by_letters']=='no'}-{'unknown','mixed'}
+    if by_letters=='yes' and len(named)==1 and kind not in named:
+        kind,by_letters = next(iter(named)),'no'
     solders = {r['soldered'] for r in same}-{'unknown','mixed',''}
     if kind=='unknown' and len(kinds)==1:
         kind = next(iter(kinds))
@@ -256,18 +260,18 @@ def filled(info,same):
         solder = next(iter(solders))
     helpers = [r for r in same if (kind!=info[0] and r['component_kind']==kind) or (solder!=info[1] and r['soldered']==solder)]
     if not helpers or kind in IGNORE:
-        return [kind,solder,package,letter],helpers
+        return [kind,solder,package,letter,by_letters],helpers
     if solder=='THT' and kind in ('chip','transistor') and not any(
             r['component_kind']==kind and r['soldered']=='THT' for r in same):
         kind = 'other'
-    return [kind,solder,package,letter],helpers
+    return [kind,solder,package,letter,by_letters],helpers
 
 
 def completed(parts):
     """The parts of each document, with the gaps that other documents of the module fill. The parts table stays as it is.
     `filled_by`: the documents that filled a gap in a row."""
     def gap(row):
-        return ('unknown' in (row['component_kind'],row['soldered']) or row['variants']) and row['references']!='[]'
+        return ('unknown' in (row['component_kind'],row['soldered']) or row['kind_by_letters']=='yes' or row['variants']) and row['references']!='[]'
     if len(parts)<2 or not any(gap(r) for rows in parts.values() for r in rows):
         return parts
     index = {source:Matches(rows) for source,rows in parts.items()}
@@ -277,7 +281,7 @@ def completed(parts):
         found,sources = [],[]
         for ref,info in zip(refs,infos):
             helpers = []
-            if 'unknown' in info[:2] and not placeholder(ref):
+            if ('unknown' in info[:2] or info[4]=='yes') and not placeholder(ref):
                 info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
             found.append(tuple(info))
             sources += [(r['document'],r['kind']) for r in helpers]
@@ -297,6 +301,43 @@ def completed(parts):
     for source,rows in parts.items():
         result[source] = [r for row in rows for r in (of(source,row) if gap(row) else [row])]
     return result
+
+
+# crutch-beta.md: BOMs that only name THT parts
+def facts(row):
+    """(facts, number of components) in a row"""
+    if row['variants']:
+        return [(v,1) for v in json.loads(row['variants'])]
+    return [([row[k] for k in CLASS],int(row['count']))]
+
+
+def rest_is_tht(rows):
+    """Does one BOM name at least ten THT components of the kind `other`, and nothing that is SMD?"""
+    known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
+    return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
+            not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
+
+
+def rest_as_tht(rows):
+    """The rows of the BOMs, with THT for what is still open, and the names of the BOMs that this was used for"""
+    by_doc,result,used = defaultdict(list),[],[]
+    for row in rows:
+        by_doc[row['document']].append(row)
+    for name,group in by_doc.items():
+        if not rest_is_tht(group) or not any(info[1]=='unknown' and info[0] not in IGNORE for r in group for info,_ in facts(r)):
+            result += group
+            continue
+        used.append(name)
+        for row in group:
+            settled = []
+            for info,_ in facts(row):
+                if info[1]=='unknown' and info[0] not in IGNORE:
+                    # Without a typical package, it isn't a THT chip.
+                    info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
+                settled.append(info)
+            common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
+            result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
+    return result,used
 
 
 # spec-beta.md: Which documents does the program use for the answer?

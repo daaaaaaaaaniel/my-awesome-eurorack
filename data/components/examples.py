@@ -4,9 +4,9 @@
 import re
 
 from common import Words, pads
-from parts_table import Classifier, select_documents
+from parts_table import Classifier, ref_letters, select_documents
 from patterns import joined_rows, name_reason, quantity, references, split_quantities, valkey
-from solder import builder_needs, completed, conclusions, settled_by_gerbers
+from solder import builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
 from tables import analyse
 
 from results import usable
@@ -32,6 +32,11 @@ def kind(footprint,value,reference,flat,drilled):
     row = dict(footprint=footprint,value=value,flat_pads=flat,drilled_pads=drilled)
     k,s,*_ = classifier.identify(row,reference)
     return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
+def kind_by_pads(footprint,value,reference,flat,drilled,description):
+    row = dict(footprint=footprint,value=value,flat_pads=flat,drilled_pads=drilled,description=description)
+    return ' '.join(classifier.identify(row,reference)[:2]).strip()
 
 
 def kind_from_description(description,footprint,value,reference):
@@ -64,7 +69,9 @@ def complete(component,elsewhere):
     def rows(n,text):
         ref,value,kind,solder = re.fullmatch(r'(\S+)(?: (.*?))?: (.*?)(?: (SMD or THT|SMD|THT))?',text).groups()
         return [dict(document=str(n),kind='BOM',references=f'["{ref}"]',value=value or '',count='1',quantity='',variants='',
-                     component_kind=kind,soldered=solder or 'unknown',known_package='no',chip_reference='no')]
+                     component_kind=kind,soldered=solder or 'unknown',known_package='no',chip_reference='no',
+                     # The first component only has its reference. The others name their kind.
+                     kind_by_letters='yes' if n==0 and kind==classifier.letters.get(ref_letters(ref)) else 'no')]
     parts = {(str(n),'BOM'):rows(n,t) for n,t in enumerate([component]+elsewhere.split(' / '))}
     row = completed(parts)['0','BOM'][0]
     return ' '.join(v for v in (row['component_kind'],row['soldered']) if v!='unknown')
@@ -131,15 +138,23 @@ def newest(paths):
     return selected([document(p,p) for p in paths.split(', ')])
 
 
-def concluded(components):
+def listed(components):
     rows=[]
     for item in components.split(', '):
         n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD or THT|SMD|THT))?',item).groups()
         rows.append(dict(document='example',references='[]',count=n,quantity=alt or '',
                          component_kind=kind,soldered=mount or 'unknown',variants='',
                          chip_reference='yes' if kind=='chip' else 'no',
-                         known_package='no',marks='',value=''))
-    return conclusions(rows)
+                         known_package='no',kind_by_letters='no',marks='',value=''))
+    return rows
+
+
+def concluded(components):
+    return conclusions(rest_as_tht(listed(components))[0])
+
+
+def rest(components):
+    return 'yes' if rest_is_tht(listed(components)) else ''
 
 
 def answer(components):
@@ -154,7 +169,7 @@ def answer_with_gerbers(components,gerbers):
 
 
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
-           columns=columns, kind=kind,
+           columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
