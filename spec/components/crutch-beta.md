@@ -987,7 +987,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **Gap:** the program makes a BOM if [the maker's isn't usable](spec-beta.md#generated-bom). It has to notice if a maker's BOM names too few components.
 
-**Pattern:** the program compares all BOMs and iBOMs of the module together with its boards, or with its schematics if it has no board. They are usable if they name at least half of the components there. A component counts as named if its reference is in one of the BOMs. For rows without a reference, the quantity counts. Things of the kinds `accessory`, `chip socket` and `not a component` don't count on either side.
+**Pattern:** the program compares all BOMs and iBOMs of the module together with its boards, or with its schematics if it has no board. They are usable if they name at least half of the components there. A component counts as named if its reference is in one of the BOMs. For rows without a reference, the quantity counts. If the quantity [isn't known](spec-beta.md#how-many-components-does-a-row-of-a-bom-stand-for), the row doesn't count, because a list of what somebody has ordered doesn't replace a BOM. Things of the kinds `accessory`, `chip socket` and `not a component` don't count on either side.
 
 **What it gets wrong:**
 
@@ -1003,6 +1003,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 | `C1-C20` | `R1-R20` | | other references |
 | `12 without a reference` | `R1-R20` | yes | the quantities count |
 | `6 without a reference, R1-R4` | `R1-R20` | yes | |
+| `12 without a reference or a known quantity` | `R1-R20` | | only a list of what somebody has ordered |
 
 ## Boards and their placement files
 
