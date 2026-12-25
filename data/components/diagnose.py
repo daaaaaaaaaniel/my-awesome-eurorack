@@ -221,7 +221,7 @@ def unknown_words(out,blank,unclear):
                         inside.update(range(i,i+size))
             result = set()
             for i,t in enumerate(tokens):
-                if i in inside or classifier.restore.get(t) and footprint:
+                if i in inside or t=='×' or classifier.restore.get(t) and footprint:
                     continue
                 if t.isdigit():
                     if footprint and len(t)>2:

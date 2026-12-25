@@ -173,7 +173,7 @@ class Readers(unittest.TestCase):
 
     def test_outright_words(self):
         c=pt.Classifier()
-        self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole'})
+        self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole','thru hole'})
         # '2 54 mm' only suggests THT, so the name of the library counts more.
         self.assertEqual(c.identify(dict(footprint='Strip_SMD:Strip_P2.54mm'),'J1')[1],'SMD')
 

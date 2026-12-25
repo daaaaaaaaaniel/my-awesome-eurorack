@@ -406,7 +406,32 @@ def library_name(text):
 
 # spec-beta.md: How does the program find a word in a name?
 def word_tokens(name):
-    return re.findall(r'[^\W\d_]+|\d+',name.casefold())
+    return re.findall(r'[^\W\d_]+|\d+|×',without_sizes(name.casefold()))
+
+
+# crutch-beta.md: Words in names (Sizes aren't pin headers)
+def without_sizes(name):
+    """`×` instead of an `x` that belongs to a size. No entry of the word list has this sign."""
+    def sign(m):
+        left = re.search(r'(?:\d[.,])?\d+$',name[:m.start()])[0]
+        right = re.match(r'(\d+(?:[.,]\d+)?)\s*(mm)?',name[m.end():])
+        return '×' if re.search('[.,]',left+right[1]) or right[2] else m[0]
+    return re.sub(r'(?<=\d)[\W_]*x[\W_]*(?=\d)',sign,name) if 'x' in name else name
+
+
+# crutch-beta.md: Sockets of chips
+CHIP_SOCKET = re.compile(r'\b(?:(?:ic|dip|dil)(?: \d+)?(?: pins?)?|\d+ pins?(?: \d+)?) sockets?\b')
+SOCKET_SIZE = re.compile(r'(?:(?:ic|dip|dil|pins?|sockets?|\d{1,2}) )+')
+
+
+def chip_or_socket(value,footprint,description,letters):
+    """`chip` or `chip socket`, if one of the texts names the socket of a chip. `letters`: those of the reference"""
+    value,*others = (' '.join(word_tokens(t)) for t in (value,footprint_name(footprint),description))
+    if not any(map(CHIP_SOCKET.search,(value,*others))):
+        return ''
+    size = SOCKET_SIZE.fullmatch(value+' ') and re.search(r'\d|socket',value)
+    only = letters in ('SK','SKT','SOCKET') or CHIP_SOCKET.search(value) or size or not value and CHIP_SOCKET.search(others[1])
+    return 'chip socket' if only else 'chip'
 
 
 # crutch-beta.md: Where a table begins and ends

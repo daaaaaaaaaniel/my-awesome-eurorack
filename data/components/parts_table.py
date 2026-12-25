@@ -9,7 +9,7 @@ import re
 import part_numbers
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, split_references, state_dir, tsv)
-from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
+from patterns import (BACKUP, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
@@ -111,7 +111,7 @@ class Classifier:
         if int(row['drilled_pads'])>=3 and LEGS & set(word_tokens(footprint_name(name))):
             return True
         plain = {w['soldered'] for w in self.matches(name)+self.matches(text) if w['word'] in self.outright}
-        return 'SMD' not in plain and any(w['word']=='through hole' for w in self.matches(text))
+        return 'SMD' not in plain and any(w['word'] in ('through hole','thru hole') for w in self.matches(text))
 
     # crutch-beta.md: Titles in a BOM
     def from_title(self,title):
@@ -193,23 +193,36 @@ class Classifier:
             solder = 'SMD or THT'
         if self.wired_panel(row,ref):
             kind,solder,by_letters = 'panel hardware','THT',False
+        socket = '' if letter_kind=='panel hardware' else chip_or_socket(
+            row.get('value',''),footprint,row.get('description',''),ref_letters(ref))
+        if socket:
+            kind,by_letters = socket,False
+            if not pads_shown:
+                said = fp+self.matches(row.get('value',''))+self.matches(row.get('description',''))
+                solder = row.get('mounting') or next((w['soldered'] for w in said if w['word'] in self.outright),'THT')
         if not solder and named_tht:
             solder = 'THT'
         if self.not_a_component(row,ref,kind,solder):
             kind,by_letters = 'not a component',False
         if kind=='not a component':
             solder = ''
-        if solder=='THT' and kind in ('chip','transistor') and not any(
+        if not socket and solder=='THT' and kind in ('chip','transistor') and not any(
                 w['kind']==kind and w['soldered']=='THT' and w['package']=='yes' for w in words):
             kind='other'
         return (kind or 'unknown',solder or ('unknown' if kind!='not a component' else ''),
-                'yes' if proteus or any(w['package']=='yes' for w in words) else 'no',
+                'yes' if proteus or socket or any(w['package']=='yes' for w in words) else 'no',
                 'yes' if letter_kind=='chip' else 'no','yes' if by_letters else 'no')
 
 
 # crutch-beta.md: Files and folders whose name says THT
 def name_says_tht(path):
     return bool(re.search(r' (?:tht|through hole) ',' '+' '.join(word_tokens(path))+' '))
+
+
+# crutch-beta.md: Sockets of chips
+def socketed(info):
+    """The facts about a component whose reference also belongs to a chip socket"""
+    return (info[0],'THT',*info[2:]) if tuple(info[:2])==('chip','unknown') else tuple(info)
 
 
 def ref_letters(ref):
@@ -239,6 +252,9 @@ class Matches:
         value=valkey(row['value'])
         return [r for r in self.index.get(refkey(ref),()) if not value or not valkey(r['value'])
                 or valkey(r['value'])==value]
+
+    def sockets(self,ref):
+        return [r for r in self.index.get(refkey(ref),()) if r['component_kind']=='chip socket']
 
 
 def placement_matches(board,placement):
@@ -349,12 +365,22 @@ CLASS = ['component_kind','soldered','known_package','chip_reference','kind_by_l
 
 def group_parts(kind,rows,classifier,named_tht=False):
     groups = {}
+    # crutch-beta.md: Sockets of chips. The socket can have a row of its own, with the reference of its chip.
+    sockets = set()
+    if kind=='BOM':
+        for row in rows:
+            for ref in references(row['references'],quantity(row['quantity'])):
+                if classifier.identify(row,ref,named_tht)[0]=='chip socket':
+                    sockets.add(refkey(ref))
+    def identify(row,ref):
+        info = classifier.identify(row,ref,named_tht)
+        return socketed(info) if ref and refkey(ref) in sockets else info
     for i,row in enumerate(rows):
         qty = quantity(row['quantity']) if kind=='BOM' else None
         refs = references(row['references'],qty) if kind=='BOM' else split_references(row['references'])
         mismatch = bool(refs and qty is not None and qty!=len(refs))
         details = tuple(row[k] for k in DETAIL)
-        variants = [classifier.identify(row,r,named_tht) for r in refs or ['']]
+        variants = [identify(row,r) for r in refs or ['']]
         def store(labels,info,count,extra=''):
             key = details,info,i if mismatch else None
             if key not in groups:
@@ -393,7 +419,7 @@ def build_module(module,repo,evidence,classifier):
         if d['kind']=='BOM':
             d['bom'],d['known'] = defaultdict(set),0
             for g in real:
-                if g['component_kind']!='accessory':
+                if g['component_kind'] not in ('accessory','chip socket'):
                     d['known']+=g['count'] if g['soldered']!='unknown' else 0
                     for ref in filter(None,map(refkey,json.loads(g['references']))):
                         d['bom'][ref] |= {valkey(g['value'])}-{''}

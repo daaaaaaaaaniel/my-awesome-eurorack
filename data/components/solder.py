@@ -4,7 +4,7 @@ from itertools import combinations, product
 from math import comb
 import json
 
-from parts_table import CLASS, Matches, refkey, valkey
+from parts_table import CLASS, Matches, refkey, socketed, valkey
 from patterns import placeholder
 
 # spec-beta.md: How does the program work out the answer?
@@ -93,7 +93,7 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
         tht = kind
         if solder=='unknown' and kind in ('chip','transistor'):
             tht='other'
-        score={'chip':6,'other':1}.get(tht,0)
+        score={'chip':6,'chip socket':6,'other':1}.get(tht,0)
         options.add((True,False,score,tht not in ('panel hardware','transistor')))
         if solder=='unknown' and chip_letter=='yes' and kind in ('chip','transistor'):
             options.add((True,False,6,True))
@@ -244,10 +244,13 @@ def settled_by_gerbers(answer,possible,docs,boards):
 
 
 # spec-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
-def filled(info,same):
+def filled(info,same,sockets=()):
     """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree.
+    `sockets`: rows elsewhere that name a chip socket with this reference.
     Returns the facts, and the rows that they come from."""
     kind,solder,package,letter,by_letters = info
+    # A chip and its socket can have the same reference, but they are two components.
+    same = [r for r in same if r['component_kind']!='chip socket']
     kinds = {r['component_kind'] for r in same}-{'unknown','mixed'}
     # The letters of a reference are only a habit, so a kind that the others name counts more.
     named = {r['component_kind'] for r in same if r['kind_by_letters']=='no'}-{'unknown','mixed'}
@@ -258,6 +261,8 @@ def filled(info,same):
         kind = next(iter(kinds))
     if solder=='unknown' and len(solders)==1:
         solder = next(iter(solders))
+    if sockets and not solders and (kind,solder)==('chip','unknown'):
+        return list(socketed((kind,solder,package,letter,by_letters))),[r for r in same if kind!=info[0] and r['component_kind']==kind]+list(sockets)
     helpers = [r for r in same if (kind!=info[0] and r['component_kind']==kind) or (solder!=info[1] and r['soldered']==solder)]
     if not helpers or kind in IGNORE:
         return [kind,solder,package,letter,by_letters],helpers
@@ -302,7 +307,8 @@ def completed(parts):
         for ref,info in zip(refs,infos):
             helpers = []
             if ('unknown' in info[:2] or info[4]=='yes') and not placeholder(ref):
-                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
+                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)],
+                                      [r for other,m in index.items() if other!=source for r in m.sockets(ref)])
             found.append(tuple(info))
             sources += [(r['document'],r['kind']) for r in helpers]
         if found==[tuple(i) for i in infos]:
@@ -337,7 +343,7 @@ def rest_is_tht(rows):
     known = [f for row in rows for f in facts(row) if f[0][0] not in IGNORE]
     return (sum(n for info,n in known if info[:2]==['other','THT'])>=10 and
             # Without a chip or a transistor, the BOM probably leaves out what the factory has already soldered.
-            any(info[0] in ('chip','transistor') for info,_ in known) and
+            any(info[0] in ('chip','chip socket','transistor') for info,_ in known) and
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
 
 

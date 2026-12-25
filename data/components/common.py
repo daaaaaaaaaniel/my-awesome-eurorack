@@ -146,7 +146,6 @@ class Words:
 
         self.plain = outright_words(rows('component-words'))
         self.says = {norm(r['word']): r['soldered'] for r in rows('component-words') if r['word'] in self.plain}
-        self.says['thruhole'] = 'THT'
         self.letters = {r['letters'].upper() for r in rows('reference-letters')}
 
     def outright(self, s):

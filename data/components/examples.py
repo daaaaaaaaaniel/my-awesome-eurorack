@@ -36,7 +36,8 @@ def kind(footprint,value,reference,flat,drilled):
 
 def kind_by_pads(footprint,value,reference,flat,drilled,description):
     row = dict(footprint=footprint,value=value,flat_pads=flat,drilled_pads=drilled,description=description)
-    return ' '.join(classifier.identify(row,reference)[:2]).strip()
+    k,s,*_ = classifier.identify(row,reference)
+    return ' '.join(v for v in (k,s) if v and (v!='unknown' or v==k))
 
 
 def kind_from_description(description,footprint,value,reference):

@@ -79,7 +79,7 @@ def usable(named,unnamed,drawn):
 def maker_supplied(docs,parts):
     def rows(*kinds):
         return [r for d in docs if d['kind'] in kinds and d['status']=='readable'
-                for r in parts[key(d)] if r['component_kind'] not in IGNORE]
+                for r in parts[key(d)] if r['component_kind'] not in (*IGNORE,'chip socket')]
     if not any_bom(docs,parts):
         return False
     bom=rows('BOM','iBOM')

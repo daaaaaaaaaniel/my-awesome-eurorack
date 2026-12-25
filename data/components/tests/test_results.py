@@ -6,6 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import common
 from common import encode
 import part_numbers
 import parts_table as pt
@@ -124,6 +125,36 @@ class Choice(unittest.TestCase):
         table=list(part_numbers.Known([mine,board,dict(board,module='p3',local_repo='o/p3',soldered='THT')]).table())
         self.assertEqual([(t['number_in'],t['number'],t['manufacturer'],t['modules'],t['contradictions']) for t in table],
                          [('lcsc','c123','TI','p1 p2 p3','soldered: SMD / THT')])
+
+    def test_sockets_of_chips(self):
+        c=pt.Classifier()
+        def kind(value,footprint='',description='',ref='U1',**more):
+            return ' '.join(c.identify(dict(value=value,footprint=footprint,description=description,**more),ref)[:2])
+        for args,expected in ((('TL074','','with 14 pin ic sockets'),'chip THT'),(('4051','DIP-16 socket'),'chip THT'),(('DIP14','','IC Socket'),'chip socket THT'),
+                              (('8 pin DIP socket',),'chip socket THT'),(('28-pin DIL socket',),'chip socket THT'),(('','','IC socket'),'chip socket THT'),
+                              (('TL072','IC socket','','SKT1'),'chip socket THT'),(('TL072','','SMD version, not for an IC socket'),'chip SMD'),
+                              (('Mono socket',),'panel hardware unknown')):
+            self.assertEqual(kind(*args),expected,args)
+        self.assertEqual(kind('TL072','8 pin socket','','U1',flat_pads='8',drilled_pads='0'),'chip SMD')
+        self.assertEqual(kind('8 pin socket','','','J1').split()[0],'panel')
+        def saved(ref,value,footprint=''):
+            return dict(dict.fromkeys(common.SAVED,''),references=ref,value=value,footprint=footprint)
+        # The socket has a row of its own, with the reference of its chip.
+        rows=pt.group_parts('BOM',[saved('IC1','TL084'),saved('IC1, IC2','DIL socket'),saved('IC3','TL084')],c)
+        self.assertEqual([(r['references'],r['component_kind'],r['soldered'],r['count']) for r in rows],
+                         [('["IC1"]','chip','THT',1),('["IC1","IC2"]','chip socket','THT',2),('["IC3"]','chip','unknown',1)])
+        def row(doc,kind,soldered,value):
+            return dict(dict.fromkeys(pt.PARTS,''),document=doc,kind='BOM',references='["IC3"]',count='1',value=value,
+                        component_kind=kind,soldered=soldered,known_package='no',chip_reference='yes',kind_by_letters='no')
+        done=solder.completed({('a','BOM'):[row('a','chip','unknown','TL084')],('b','BOM'):[row('b','chip socket','THT','DIP14')]})
+        self.assertEqual([(r['component_kind'],r['soldered']) for r in done['a','BOM']+done['b','BOM']],[('chip','THT'),('chip socket','THT')])
+        self.assertEqual(solder.possibilities(['chip socket','THT','yes','yes','no'],set(),False,set()),{(True,False,6,True)})
+
+    def test_sizes(self):
+        tokens=patterns.word_tokens
+        for name,xs in (('3.2x2.5mm',0),('3225-4Pin_3.2x2.5mm',0),('2x05x2.54mm',1),('7x7mm',0),('Header_2x05_P2.54mm',1),('2 X 5',1),('10x2,5',0),('1x02 5.08mm',1),('6.3 x 5',0)):
+            self.assertEqual(tokens(name).count('x'),xs,name)
+        self.assertEqual(tokens('7.2x2.54mm'),['7','2','×','2','54','mm'])
 
     def test_package_names_of_proteus(self):
         c=pt.Classifier()
