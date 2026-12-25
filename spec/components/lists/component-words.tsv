@@ -119,6 +119,7 @@ led d 1 8	panel hardware	THT
 led d 2 0	panel hardware	THT	
 led d 3 0	panel hardware	THT	
 led d 5 0	panel hardware	THT	
+trimm resistor	panel hardware		
 resistor	other		
 resistors	other		
 capacitor	other		
@@ -190,6 +191,7 @@ rd 901	panel hardware	THT
 rk 09	panel hardware	THT	
 rk 097	panel hardware	THT	
 rv 09	panel hardware	THT	
+9 mm alpha	panel hardware	THT	
 alpha 9 mm	panel hardware	THT	
 3296	panel hardware	THT	
 3362	panel hardware	THT	
@@ -289,6 +291,11 @@ panasonic a	other	SMD	yes
 panasonic b	other	SMD	yes
 panasonic c	other	SMD	yes
 panasonic d	other	SMD	yes
+capc	other	SMD	yes
+capmp	other	SMD	yes
+resc	other	SMD	yes
+indc	other	SMD	yes
+diom	other	SMD	yes
 capae	other	SMD	yes
 153 clv	other	SMD	
 sod	other	SMD	yes
@@ -399,3 +406,8 @@ lead spacing		THT
 2 x 3	panel hardware	THT	
 2 x 5	panel hardware	THT	
 2 x 8	panel hardware	THT	
+metal film	other	THT	
+1 4 w	other	THT	
+1 4 watt	other	THT	
+0 25 w	other	THT	
+0 25 watt	other	THT	

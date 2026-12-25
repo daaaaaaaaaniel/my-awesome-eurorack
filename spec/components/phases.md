@@ -52,6 +52,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *What our saved list can't show*
 
+- Boards and schematics from Fritzing, DipTrace and other programs that the program can't read. If a module has nothing else, its answer stays blank (p06 and p76).
 - The components in a schematic that only exists as a PDF. If a module has nothing else, its answer stays blank (p134, p135 and p137).
 - Documents that a maker published somewhere else, for example on a website, or in another repo that the maker's repo only links to. The program calls them 'not available'.
 - What a maker has changed since our other scripts saved the list.
@@ -65,10 +66,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A new module whose board replaces an old one under the same file name.
 - A module whose schematic is already in the folder of another module today. When the script fills `places.tsv`, it names all schematics that exist, so the program doesn't report them, even if nobody has decided about them.
 
-*Modules with boards in several repos*
-
-- One module (p29) has its boards in two repos, and `places.tsv` only names one of them yet. So the program finds only a part of them.
-
 *Modules that share a board*
 
 - A passive module that shares a board with an SMD circuit is called SMD.
@@ -76,6 +73,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
+- The answers `THT` of twelve modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p883 and p1153). No board confirms them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
@@ -117,7 +115,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
   - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
 - **What it perhaps adds, or else a later version:**
-  - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24).
+  - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24). The program already counts such a part if its footprint says that it is for wires, and [crutch-beta.md](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how it recognises it. All others are still missing.
     - **What makes it difficult:** one pad isn't one part. A pot has two or three pads, a pad for ground has no part of its own, and some wires only lead to another board of the module. Pads for testing look the same, but aren't parts. Often the file doesn't say which part a pad belongs to.
     - **Not decided:** how the BOM shows these parts. Today's BOMs from Eagle boards list the pads separately, after the parts of each board. Without a solution, the new BOMs would show less than today's.
 - **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected.
