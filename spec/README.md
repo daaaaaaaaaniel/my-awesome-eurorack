@@ -7,6 +7,8 @@ Two pages help with the work on all of these functions:
 - [How to evaluate a spec](evaluating-a-spec.md) helps to decide whether a page in this folder is good enough to build from.
 - [From alpha to beta](from-alpha-to-beta.md) describes how a working alpha becomes a finished beta.
 
+[How the new programs replace the old scripts](old-scripts.md) says for each old file in `data/` whether something still needs it.
+
 **Still missing:** a page about how to begin a spec, and how to get from there to an alpha (d, 2026-12-24).
 
 ## One rule for all functions
