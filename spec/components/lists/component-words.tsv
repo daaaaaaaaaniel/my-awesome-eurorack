@@ -3,6 +3,7 @@ smd		SMD
 smt		SMD	
 surface mount		SMD	
 tht		THT	
+pth		THT	
 th		THT	
 through hole		THT	
 hole m 2 5	not a component		
@@ -10,6 +11,11 @@ m 2 5 hole	not a component
 panel slot	not a component		
 solder blob	not a component		
 solderpads	not a component		
+prototyping pcb	not a component		
+printed circuit board	not a component		
+blank panel	not a component		
+board to panel	not a component		
+mounting hardware	accessory		
 arduino	accessory		
 teensy	accessory		
 daisy	accessory		
@@ -108,6 +114,22 @@ led d 1 8	panel hardware	THT
 led d 2 0	panel hardware	THT	
 led d 3 0	panel hardware	THT	
 led d 5 0	panel hardware	THT	
+resistor	other		
+resistors	other		
+capacitor	other		
+capacitors	other		
+inductor	other		
+inductors	other		
+inductance	other		
+smd caps	other	SMD	
+caps 0603	other	SMD	
+electrolytic caps	other		
+panel mounted	panel hardware	THT	
+panel mount	panel hardware	THT	
+3 mm led	panel hardware	THT	
+5 mm led	panel hardware	THT	
+led 3 mm	panel hardware	THT	
+led 5 mm	panel hardware	THT	
 led	panel hardware		
 leds	panel hardware		
 neopixel	panel hardware		
@@ -222,6 +244,8 @@ lqfp	chip	SMD	yes
 tqfp	chip	SMD	yes
 plcc	chip	SMD	yes
 bga	chip	SMD	yes
+pdso		SMD	
+tsot		SMD	
 sot 54	transistor	THT	yes
 sot		SMD	yes
 do 34	other	THT	yes
@@ -234,6 +258,7 @@ panasonic b	other	SMD	yes
 panasonic c	other	SMD	yes
 panasonic d	other	SMD	yes
 capae	other	SMD	yes
+153 clv	other	SMD	
 sod	other	SMD	yes
 sma	other	SMD	yes
 smb	other	SMD	yes
@@ -251,6 +276,7 @@ do 214	other	SMD	yes
 sip 3	transistor	THT	yes
 dip	chip	THT	yes
 pdip	chip	THT	yes
+cerdip	chip	THT	yes
 cdip	chip	THT	yes
 dil	chip	THT	yes
 sip	chip	THT	yes
@@ -288,6 +314,16 @@ c 5 mm		THT	yes
 rkt 6 v		THT	yes
 r 0125 w		THT	yes
 cap d		THT	yes
+diode	other		
+diodes	other		
+dc dc	other		
+recom	other		
+caps	accessory		
+stm 32	chip	SMD	
+lead spacing		THT	
+2 54 mm		THT	
+5 08 mm		THT	
+7 62 mm		THT	
 1 x 01	panel hardware	THT	
 1 x 02	panel hardware	THT	
 1 x 03	panel hardware	THT	

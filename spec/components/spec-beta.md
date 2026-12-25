@@ -203,6 +203,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
 | `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number at each shop. `other_order_number` can hold several, each with the heading of its column |
+| `title` | `Resistors 0603` | the title above the component. Only from BOMs |
 | `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 | `notes` | `the quantity is 4, but there are 3 references` | something that the program noticed about this component while reading |
 
@@ -258,7 +259,7 @@ There are three exceptions. Everything is counted with references and quantities
 
 When the program looks at the cells, it follows these rules:
 
-- **Titles and other text don't belong to the table,** so the program doesn't take them into account.
+- **Titles and other text don't belong to the table,** so they don't show what a column contains.
 - **Not every cell needs this form,** because makers also write notes or names of parts into such a column. [crutch-beta.md](crutch-beta.md#limits-for-the-columns-of-a-table) says how many cells need it, and which cells the program looks at. Once the program knows what a column contains, it saves all cells of the column.
 - **If several columns could contain the same information by their cells,** for example because a table without headings has two columns with values, the program uses none of them. It also doesn't use a column whose cells have two of the forms. In both cases, the cells don't settle what the column contains.
 
@@ -282,7 +283,9 @@ A semicolon separates two columns, and ` / ` separates two rows. A `-` in the re
 
 The program also has to find the row with the headings, and the end of the table. [crutch-beta.md](crutch-beta.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
 
-If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors'. If this is true of every row, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
+If a row has neither a reference nor a quantity, the program skips it. Such a row is usually a title, for example 'Resistors 0603'. A title is true of all components below it, up to the next title, so the program saves it with each of them. [crutch-beta.md](crutch-beta.md#titles-in-a-bom) says how it recognises titles. If every row is like this, the BOM doesn't show which components there are. The extraction report then says so, so that nobody takes it for a module without components.
+
+A long list of references can go over several rows, most often in a PDF. The program puts these rows together again, because they are one row of the BOM. [crutch-beta.md](crutch-beta.md#lists-of-references-over-several-rows) says how it notices this.
 
 If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. But not every table adds something. Some are shopping lists, which name the same components again. Some programs write all components into a file twice, once one by one and once in groups. And some tables have nothing to do with components. The program leaves out all of these. Otherwise, components would count twice, or things would count that aren't components. [crutch-beta.md](crutch-beta.md#tables-that-add-nothing) says how it recognises them.
 
@@ -401,6 +404,7 @@ A real component connects at least two points of the circuit. Everything else is
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
 3. **In the description,** if neither the footprint nor the value says anything about the kind. In some BOMs, only the description says what something is, for example '10k linear pot'. But descriptions also mention other things, such as all packages in which a chip is sold. So the program uses them carefully. [This pattern](crutch-beta.md#words-in-descriptions) says how.
 4. **In the letters of the reference.** The word list `reference-letters.tsv` says what they mean. For example, `U` stands for a chip.
+5. **In the title above the component.** In a BOM without references, only the title 'Resistors' can show that `51R` is a resistor. The title comes last, because it was written for a whole group and not for this component. [This pattern](crutch-beta.md#titles-in-a-bom) says what counts.
 
 If none of these names a kind, the program records the kind as unknown.
 
@@ -417,6 +421,7 @@ The program uses the first of these that is available:
 2. **The field `mounting`,** if the document says SMD or THT in words.
 3. **A word in the footprint, or else in the value.** The word list `component-words.tsv` says which words mean SMD or THT. For example, `0805` means SMD, and `axial` means THT. If a name says `SMD` or `THT` outright, that counts more than a word that only suggests it. For example, most pin headers are THT, but `PinHeader_1x02_SMD` is SMD.
 4. **The description,** if it has already shown the kind. [The same pattern](crutch-beta.md#words-in-descriptions) says how.
+5. **The title above the component,** such as 'SMT parts' or 'Resistors 0603'. [This pattern](crutch-beta.md#titles-in-a-bom) says what counts.
 
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
