@@ -624,6 +624,32 @@ The column `component` contains what the names and pads say. All of these have a
 | `Wire_Pad_1x03` | Tune | RV14 | | | panel hardware THT |
 | `SolderWirePad_1x02` | Conn_01x02 | J3 | 0 | 2 | not a component |
 
+## Sockets of chips
+
+**Gap:** [a chip with a socket is THT](spec-beta.md#what-kind-of-component-is-it), but the word 'socket' also stands for jacks, for the counterparts of pin headers, and for a kind of screw.
+
+**Pattern:** this only holds for BOMs. A row names the socket of a chip if the value, the footprint or the description contains one of these, in any spelling:
+
+- `ic socket`, `dip socket` or `dil socket`
+- a number of pins and then `socket`, such as `14 pin socket`
+
+A number may also stand between these words, as in `DIP-14 socket` or `28 pin DIL socket`, and `sockets` counts like `socket`. The component is then a THT `chip`, also if the row only names the socket. There are two exceptions. If something else already shows whether the component is SMD or THT, that counts. And if the letters of the reference stand for panel hardware, such as `J`, the row doesn't mean a chip.
+
+A socket in a row of its own only shows that the module has at least one THT chip. The other chips can still be SMD.
+
+**What it gets wrong:**
+
+- Chips in the package PLCC are made for flat pads, but some makers put them into sockets. We haven't seen this in any module.
+- Some makers use the socket of a chip for something else, for example as a connector between two boards (seen in p623).
+
+### Examples: `kind_by_pads(footprint, value, reference, flat_pads, drilled_pads, description)`
+
+| footprint | value | reference | flat_pads | drilled_pads | description | result |
+|---|---|---|---|---|---|---|
+| `TL074 Quad Opamp (and 14 pin ic socket)` | TL074 | U4 | | | | chip THT |
+| | SOCKET | | | | 14 PIN MACHINE TOOLED IC SOCKET | chip THT |
+| | Mono socket | J1 | | | | panel hardware |
+
 ## Flat pads that don't mean SMD
 
 **Gap:** [two kinds of footprints](spec-beta.md#is-it-smd-or-tht) have flat pads, although the builder can solder a THT part there. The files don't say so directly.
