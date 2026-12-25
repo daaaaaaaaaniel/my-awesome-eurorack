@@ -384,13 +384,22 @@ The name of the library in a footprint doesn't matter, and each component on the
 
 If two boards have equally many components, one that isn't new counts as the larger one. If that doesn't settle it, the one whose path comes first in the alphabet does. Things of the kind `not a component` don't count.
 
-The limits come from a comparison of 198 modules with several boards. Boards that were drawn twice shared more than nine in ten components, and different boards fewer.
+**Drawings of the front panel:** the program also leaves out a board if all of these are true:
+
+- It has only panel hardware.
+- More than half of it isn't connected to anything.
+- Each of its references is also on another board that counts for the module. The values and footprints can differ.
+
+The references alone aren't enough. `J1`, `J2` and so on begin again on every board, so an expander with jacks of its own often has the same references as the main board (seen in p11).
+
+**Where the limits come from:** those for the same board in two files come from a comparison of 198 modules with several boards. Boards that were drawn twice shared more than nine in ten components, and different boards fewer.
 
 **What it gets wrong:**
 
 - If the two files name the references, values or footprints differently, both boards count. That is usually the case if they come from two programs, such as KiCad and Eagle.
 - The larger board stays, also if it is an experiment or an old version, and the smaller one is the real board. If the smaller one is new, nothing reports it.
 - A board with very few components can have the same ones as a larger board by chance. Then it is left out, although the builder needs it.
+- If the maker has connected the jacks and pots in a drawing of the front panel, they count twice.
 
 ### Examples: `boards_used(boards)`
 
@@ -655,7 +664,7 @@ The column `component` contains what the names and pads say. All of these have a
 
 - One BOM can describe two boards. If only one of them has gerbers, the answer can be wrongly `THT`.
 - If a maker publishes the same gerbers twice, for example in a folder and in an archive (seen in p460), they count as two boards.
-- If a module has more BOMs than boards, for example another one for the whole module, the answer stays blank, although the gerbers cover all boards (seen in p15 and p19).
+- If a module has more BOMs than boards, for example another one for the whole module, the answer stays blank, although the gerbers cover all boards (seen in p15).
 - The gerbers can belong to another version of the board. In p31, the folder of an SMD board contains the gerbers of a THT version. The answer is right there, because the board file decides. With only a BOM, it could be wrongly `THT`.
 
 ## Placeholders for references
