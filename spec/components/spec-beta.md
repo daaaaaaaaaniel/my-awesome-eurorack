@@ -62,7 +62,7 @@ If something changes, the program makes only those things again that are made fr
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `part-numbers.tsv`, `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
 
-The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/`.
+The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/current/`. Every run uses this folder and brings it up to date.
 
 Everything else comes from the input folder, except for the word lists. The input folder contains the repo index of each maker's repo and three tables. `places.tsv` says which folder or files each module has. `skips.tsv` names folders and files that don't belong to any module. `agent-paths.tsv` has patterns for files that the program never opens. Our other scripts fill the input folder, but we decide ourselves what stands in `places.tsv`, `skips.tsv` and the word lists. [phases.md](phases.md#the-form-of-the-input) describes the exact form of the input.
 
@@ -422,8 +422,8 @@ Three rules prevent wrong conclusions:
 
 - **Some words don't name a kind.** For example, `SOT-23` is a package for transistors, chips and diodes. In the word list, such a word only says SMD or THT. The program then looks further: at the other words in the footprint, then at the value and the reference.
 - **A THT component is only a `chip` or a `transistor` if it has a typical THT package for one,** such as `DIP-8` or `TO-92`. The word list marks these packages with the kind and with THT. Without such a package, the letters of the reference aren't enough, because makers use the same letters for other things, such as voltage converters and crystals. The program then calls the component `other`.
-- **A chip with a socket is a THT `chip`.** Many BOMs name the socket beside the chip, and only THT chips are put into such sockets (d, 2026-12-25). So the program also knows then that the chip is THT. This also holds if the socket has a row of its own with the same reference, for example if a BOM lists `IC1` once as `TL084` and once as 'DIL socket'.
-- **A socket isn't a chip.** d, 2026-12-25: 'an IC socket is not a chip: it's a socket for a chip.' If a row only names the socket, its kind is `chip socket`, and it is THT. It is a component of its own, even if the row has the reference of the chip. [This pattern](crutch-beta.md#sockets-of-chips) says how the program recognises these sockets and tells them from chips, because other parts are called sockets too, such as jacks.
+- **A chip with a socket is a THT `chip`.** Many BOMs name the socket beside the chip, and only THT chips are put into such sockets (d, 2026-12-25). So the program also knows then that the chip is THT. This also holds if the socket has a row of its own with the same reference, for example if a BOM lists `IC1` once as `TL084` and once as 'DIL socket'. The two rows can be in different documents of the module, unless another document shows how the chip is soldered.
+- **A socket isn't a chip.** d, 2026-12-25: 'an IC socket is not a chip: it's a socket for a chip.' If a row only names the socket, its kind is `chip socket`, and it is THT. It is a component of its own, even if the row has the reference of the chip. So a chip never takes over the kind `chip socket` from another document. [This pattern](crutch-beta.md#sockets-of-chips) says how the program recognises these sockets and tells them from chips, because other parts are called sockets too, such as jacks.
 - **Some panel hardware looks like something else.** For example, many displays look like a DIP chip, and some makers name the footprint of a pot only with a number. [This pattern](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how the program recognises it.
 
 ### Is it SMD or THT?
@@ -671,7 +671,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 # When the program runs again
 
-`python3 data/components/update.py --input FOLDER --output FOLDER` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
+`python3 data/components/update.py` runs all four steps. Without other instructions, it reads the input from `data/components/input/` and writes the results into `data/components/current/`. For a trial, `--input` and `--output` name other folders. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
 
 | What has changed | What the program does |
 |---|---|
@@ -682,6 +682,13 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
 The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
+
+**The results of the run before** stay in `data/components/previous/`, so that we can compare the two (d, 2026-12-25). The next run replaces them. The program keeps only this one older run by itself, to save disk space, and it never reads it.
+
+- **If a run changes no result,** the older run stays there. Otherwise, both folders would be the same.
+- **If a run is interrupted,** the last complete results are kept. They become the older run after the next complete run.
+- **If an older run is still needed,** for example to compare several runs with the same one, it is kept too (d, 2026-12-25). For this, somebody gives its folder another name that says what it is needed for. The program never changes or deletes such a folder.
+- **A trial** in another folder doesn't change either of the two folders.
 
 # How to change this page
 

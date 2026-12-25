@@ -641,8 +641,7 @@ A number may also stand between these words, as in `DIP-14 socket` or `28 pin DI
 The row means **only the socket**, so its kind is `chip socket`, if one of these is true:
 
 - The letters of the reference are `SK`, `SKT` or `SOCKET`.
-- The value names the socket.
-- The value only says how large the socket is, such as `DIP14` or `8 pin`. A number with more than two digits, such as `4051`, is the name of a chip.
+- The value names the socket or its size and nothing else, such as `SOCKET`, `DIP14`, `8 pin` or `8-pin DIP socket`. A number with more than two digits, such as `4051`, is the name of a chip, and `IC` alone isn't enough.
 - The value is empty, and the description names the socket.
 
 In all other cases, the row means **the chip**, for example if the value is `TL074`. This is also the usual case on boards, because KiCad has footprints such as `DIP-14_W7.62mm_Socket` for chips with a socket.
@@ -651,6 +650,8 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 **What it gets wrong:**
 
+- Some rows that only mean a socket are taken for the chip, because their value has other words too: `IC Header, 2x7` (p623, p632, p640 and p644), `2.54mm, 14 pins` (p751) and `8 pin, 2.54mm pitch` (p756). Not tried out: sizes, `header` and `pitch` count as words for a socket as well.
+- A cable with the value `3 pin, socket-socket` is taken for a socket (p758). Not tried out: only spaces and hyphens may stand between the number of pins and `socket`.
 - Chips in the package PLCC are made for flat pads, but some makers put them into sockets. We haven't seen this in any module.
 - Some makers use the socket of a chip for something else, for example as a connector between two boards (seen in p623).
 
