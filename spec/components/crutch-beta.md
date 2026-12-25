@@ -207,7 +207,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
-- **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes.
+- **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes. Its few filled cells don't give it another meaning either.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
 - **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth point. It contains a reference if at least one word is.
@@ -772,7 +772,7 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 
 **Gap:** the address of a link can [say something about a component](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but its words don't stand there as in a sentence.
 
-**Pattern:** the program takes everything after the name of the website. The characters `/`, `_`, `-`, `+`, `%`, `=`, `&`, `?` and `.` separate the words. It adds the words to the description of the component, and [the rules for descriptions](#words-in-descriptions) hold for them too. If a row contains nothing except numbers and a link, the program doesn't use the link. Otherwise, a row that only contains a price would count as a component.
+**Pattern:** the program takes everything after the name of the website. The characters `/`, `_`, `-`, `+`, `%`, `=`, `&`, `?` and `.` separate the words. It adds the words to the description of the component when it reads the document, so the saved components and the parts table contain them. [The rules for descriptions](#words-in-descriptions) hold for them too. If a row contains nothing except numbers and a link, the program doesn't use the link. Otherwise, a row that only contains a price would count as a component.
 
 **What it gets wrong:** if a link leads to another version of the part, its words can be wrong. In most cases, the value or the footprint counts before that.
 

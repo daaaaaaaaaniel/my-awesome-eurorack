@@ -85,6 +85,12 @@ A fix can repair one module and break another. Testing everything each time can 
 
 ## When is the beta finished?
 
-- It is 'at parity or superior to the old codebase' (d, 2026-12-24).
-- Every difference from the old results is explained, d has seen the differences, and d says yes.
-- Each program can add its own conditions on its own page.
+The beta should be 'at parity or superior to the old codebase' (d, 2026-12-24). It is finished when all of this is true (d went through these points on 2026-12-25):
+
+1. **The new program can read more modules than the old scripts on `main`.** The program's own page says when a module counts as read.
+2. **No new wrong results have come in.** Where the old and the new result differ, [the maker's documents decide](#who-is-right-when-two-results-differ) which one is right, not the old table.
+3. **All kinds of results are as good as today or better.** Better results of one kind don't make up for worse ones of another. The program's own page names the kinds.
+4. **The data behind a result is right too.** It isn't enough that the final answer is right.
+5. **The program works reliably.** It isn't slower than the old scripts, two runs give the same results, and it says so if it couldn't read something.
+6. **d has approved the change.** Before that, an agent finds out for each changed result whether it is a correction or a mistake. d gets a short summary of the reasons with a few examples, not a long list.
+7. **The new program has replaced the old scripts.** The program's own page says what that includes.

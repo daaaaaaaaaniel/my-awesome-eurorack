@@ -478,10 +478,10 @@ The number of a manufacturer or a shop stands for exactly one product. So if two
 When the parts tables of all modules are ready, the program collects everything that the documents say about each number. With this, it fills the blank fields of other components that have the same number:
 
 - **Only full numbers count.** A full number also names the package, so that nothing about the part is left open. `TL072CDR` is full, but `TL072` isn't, because this chip is sold in several packages. Order numbers from shops are always full. [crutch-beta.md](crutch-beta.md#full-part-numbers) says how the program recognises the full numbers of manufacturers.
-- **Which fields it fills:** SMD or THT, the kind, the manufacturer, the part number, the order numbers, the voltage, the power and the tolerance. It doesn't fill references, quantities or anything else that belongs to a single module.
+- **Which fields it fills:** SMD or THT, the kind, the manufacturer, the part number, the order numbers, the voltage, the power and the tolerance. It doesn't fill references, quantities or anything else that belongs to a single module. [The rules for kinds](#what-kind-of-component-is-it) hold here too: if the pads only show that a chip or a transistor is THT, and nothing names a typical THT package, its kind becomes `other`.
 - **SMD or THT only comes from pads,** on a board or in an iBOM. Otherwise, the program would confirm its own guesses.
 - **If the documents contradict each other, the field stays blank.**
-- **What the module's own documents say always counts more.** The program only fills blank fields.
+- **What the module's own documents say always counts more.** The program only fills blank fields. If another document of the same module fills a field, this counts, and not what comes from another module.
 - **A filled field is no evidence.** The program doesn't use it to fill fields of other modules, because a mistake could then spread.
 
 The parts table says which fields were filled and which document they come from. `part-numbers.tsv` contains all numbers, with everything that is known about them.
