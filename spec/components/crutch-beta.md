@@ -750,7 +750,9 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 
 **Pattern:** if the whole footprint is `RES`, `CAP` or `DIODE` with a two-digit number that ends in 0, or `ELEC-RAD` with a number, the component is THT. The kind is `other`, unless something else shows it. This only holds for footprints, and only for the whole name, because `CAP 10uF` in a value says nothing.
 
-**What it gets wrong:** nothing is known yet. But we have only seen these names from one maker, and no board to compare them with.
+The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5mm Lead Spacing)' stands beside `CAP20`, and '2.5mm Lead Spacing' beside `CAP10`.
+
+**What it gets wrong:** `CAP-10N` stays open, because its number is no distance (seen in p805). We have only seen all of these names from one maker.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 

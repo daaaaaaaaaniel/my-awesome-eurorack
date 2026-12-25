@@ -74,7 +74,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *BOMs*
 
 - The answers `THT` of thirteen modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p640, p883 and p1153). No board confirms them.
-- The answers `both` of eighteen modules of one maker (p802 to p824) rest on the pattern [package names of Proteus](crutch-beta.md#package-names-of-proteus). No board confirms them.
+- The BOM of p805 belongs to no module in `places.tsv`, so the answer stays blank. The file is called 'Dual Power', but the schematic 'DualPower'. The BOM only names THT parts.
 - BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
 - Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
