@@ -501,7 +501,7 @@ The documents of a module can disagree. For example, a BOM can be older than the
 
 **The documents of a module complete each other** (d, 2026-12-24). If one document leaves something open, another one can settle it, but it never overrules what the first one says:
 
-- **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes it over. If they contradict each other, it stays open.
+- **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes over what is missing. If they contradict each other, it stays open. For example, if a BOM only says that `U1` is a chip, and the schematic shows it in the package `DIP-8`, it counts as a THT `chip`.
 - **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
 
 The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
@@ -509,6 +509,21 @@ The program ignores everything of the kinds `accessory` and `not a component`. T
 1. **Board, iBOM, BOM, schematic.** The program stops at the first kind that names something other than panel hardware, also if this is a component of unknown kind. Boards and iBOMs come first, because they show the pads of each component. If the other documents and the gerbers can't settle what this kind leaves open, the answer stays blank.
 2. **Gerbers,** if none of these kinds names anything but panel hardware. They can only lead to the answer `THT`. For this, they have to [show that everything is THT](#when-do-gerbers-show-that-everything-is-tht).
 3. **Panel hardware,** if the gerbers don't lead to an answer either. The program uses the first kind of document that names any. For example, a module with only THT jacks and pots gets `THT` (d, 2026-09-26).
+
+### Examples: `completed(component, elsewhere)`
+
+| component | elsewhere | result | Remark |
+|---|---|---|---|
+| `R1 10k: other` | `R1 10k: other SMD` | other SMD | |
+| `R1 10k: other THT` | `R1 10k: other SMD` | other THT | the first document is never overruled |
+| `R1 10k: other` | `R1 10k: other SMD / R1 10k: other THT` | other | the others contradict each other |
+| `R1 10k: other` | `R1 22k: other SMD` | other | another value, so another component |
+| `R1 10k: other` | `R1: other SMD` | other SMD | this document names no value |
+| `X1: unknown` | `X1: panel hardware / X1: panel hardware THT` | panel hardware THT | one of them only says the kind |
+| `U1 TL072: chip` | `U1 TL072: chip THT` | chip THT | the other document names a package such as `DIP-8` |
+| `U1 TL072: chip` | `U1 TL072: other THT` | other THT | nothing names a typical THT package for a chip (see step 3) |
+
+Each entry contains the reference, the value if there is one, and what the document says about the component. ` / ` separates two documents.
 
 ### When do gerbers show that everything is THT?
 
@@ -552,7 +567,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable. For gerbers, this also holds if they settle something that another document leaves open, because the missing document could show a further board.
 
-`answers.tsv` contains the answer for each module, the documents that it comes from, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
+`answers.tsv` contains the answer for each module, the documents that it comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
 
 ### Examples: `answer(components)`
 
