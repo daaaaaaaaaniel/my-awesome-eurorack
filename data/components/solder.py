@@ -80,6 +80,10 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
             issues.add('unknown component kind')
             options.add(EMPTY)
         kind='other'
+    if solder=='SMD or THT':
+        # The builder follows the other components here, so this one never adds SMD, nor to the number of THT parts.
+        options.add((True,False,0,kind!='panel hardware'))
+        return options
     if solder=='unknown':
         issues.add('unknown mounting')
     if solder!='THT':

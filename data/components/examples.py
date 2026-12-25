@@ -42,9 +42,10 @@ def kind_from_title(title,footprint,value,reference):
     return ' '.join(v for v in (k,s) if v and v!='unknown')
 
 
-def not_a_component(reference,description,marks,connected):
+def not_a_component(reference,description,marks,connected,component):
+    k,s = re.fullmatch(r'(.*?)(?: (SMD or THT|SMD|THT))?',component).groups()
     row = dict(description=description,marks=marks,connected=connected)
-    return 'yes' if classifier.not_a_component(row,reference) else ''
+    return 'yes' if classifier.not_a_component(row,reference,k,s or '') else ''
 
 
 def needs(component,mark,panel_marked):
@@ -91,7 +92,7 @@ def newest(paths):
 def concluded(components):
     rows=[]
     for item in components.split(', '):
-        n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD|THT))?',item).groups()
+        n,alt,kind,mount=re.fullmatch(r'(\d+)(?: or (\d+))? (.*?)(?: (SMD or THT|SMD|THT))?',item).groups()
         rows.append(dict(document='example',references='[]',count=n,quantity=alt or '',
                          component_kind=kind,soldered=mount or 'unknown',variants='',
                          chip_reference='yes' if kind=='chip' else 'no',

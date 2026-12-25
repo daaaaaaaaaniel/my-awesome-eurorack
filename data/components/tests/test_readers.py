@@ -100,6 +100,28 @@ class Readers(unittest.TestCase):
         text='SMT parts\nRef    Qty    Value\nR1     1      10k\n              thick film 0805\nR2     1      22k\n'
         self.assertEqual([r[2] for r in self.bom(text,'pdf',True)],['SMT parts',''])
 
+    def test_tables_of_pins(self):
+        words=common.Words()
+        pins='Ref,Text\nPB0,\nPB1,\nPC4,clock\n'
+        bom='Ref,Value\nR1,10k\nR2,22k\n'
+        def kinds(text,name,ext='csv'):
+            return tables.inspect_tables(text.encode(),name,ext,words,[])
+        found,reason=kinds(pins,'pins.csv')
+        self.assertEqual(found,{})
+        self.assertIn('only references: 1',reason)
+        self.assertIn('BOM',kinds(pins,'x BOM.csv')[0])
+        md=''.join('|'+'|\n|'.join(s.replace(',','|') for s in x.strip().split('\n'))+'|\n\n' for x in (pins,bom))
+        plan=kinds(md,'README.md','md')[0]['BOM']
+        self.assertEqual((len(plan['tables']),plan['bare']),(1,['1']))
+
+    def test_name_says_tht(self):
+        self.assertTrue(pt.name_says_tht('o/r/hardware/through-hole/list.md'))
+        self.assertTrue(pt.name_says_tht('o/r/BOM_THT.xlsx'))
+        self.assertFalse(pt.name_says_tht('o/rtht/through/hole.csv'.replace('through/','')))
+        c=pt.Classifier()
+        self.assertEqual(c.identify(dict(value='10k'),'R1',True)[:2],('other','THT'))
+        self.assertEqual(c.identify(dict(value='10k',footprint='R_0805'),'R1',True)[:2],('other','SMD'))
+
     def test_outright_words(self):
         c=pt.Classifier()
         self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole'})

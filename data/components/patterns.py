@@ -494,6 +494,14 @@ def placement_choice(scores,n):
     return winners[0],''
 
 
+# crutch-beta.md: Panel hardware that looks like something else
+RESISTANCE = re.compile(r'[abcw]?'+NUMBER+r'(?:[km]\d*(?:ohms?|[ωΩ])?|r\d*|ohms?|[ωΩ])(?:[abcw]|lin(?:ear)?|log(?:arithmic)?)?',re.I)
+
+
+def resistance(value):
+    return bool(RESISTANCE.fullmatch(''.join(value.split())))
+
+
 # crutch-beta.md: Placeholders for references
 def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref

@@ -151,6 +151,10 @@ def inspect_tables(data, path, ext, words, rules):
                 plans.append(dict(plan,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
     notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
     warning = ' | '.join(filter(None,[warning]+sorted(notices)))
+    bare = [] if bom_name(path) else [p['label'] for p in plans if only_names_references(p,words)]
+    plans = [p for p in plans if p['label'] not in bare]
+    if bare and not plans:
+        return {}, ' | '.join(filter(None,[warning,'only references: '+', '.join(bare)]))
     have_ref = any('reference' in p['keys'] for p in plans)
     result, excluded = {}, []
     for p in plans:
@@ -167,7 +171,7 @@ def inspect_tables(data, path, ext, words, rules):
             kind = 'BOM'
         else:
             continue
-        result.setdefault(kind,dict(tables=[],unit=unit,excluded=excluded,repeated=[]))['tables'].append(p)
+        result.setdefault(kind,dict(tables=[],unit=unit,excluded=excluded,repeated=[],bare=bare))['tables'].append(p)
     if ext=='pos' and not result:
         raise Problem("no placement table")
     for plan in result.values():
@@ -175,10 +179,26 @@ def inspect_tables(data, path, ext, words, rules):
     return result, warning
 
 
+# crutch-beta.md: Tables that add nothing
+def only_names_references(table, words):
+    """Do more than half of the references stand in rows that say nothing else?"""
+    alone = total = 0
+    if 'reference' not in table['keys']:
+        return False
+    for row in table['rows']:
+        cells,_ = resolve(table['names'],table['keys'],row,words)
+        n = len(references(cells.pop('reference',''),quantity(cells.get('quantity',''))))
+        total += n
+        alone += 0 if cells else n
+    return most(alone,total)
+
+
 def extract_tables(plan, kind, out):
     out.info['tables'] = ' | '.join(t['label'] for t in plan['tables'])
     for label in plan['repeated']:
         out.warnings.add('left out repeated table: '+label)
+    for label in plan['bare']:
+        out.warnings.add('left out table that only names references: '+label)
     for label in plan['excluded']:
         out.warnings.add('left out table without references: '+label)
     for table in plan['tables']:

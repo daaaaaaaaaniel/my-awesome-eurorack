@@ -146,7 +146,7 @@ def generate(module,docs,parts,excluded):
 
 # spec-beta.md: Assembly grade
 def eligible_smd(row):
-    return (row['soldered']=='SMD' and row['component_kind'] not in IGNORE and
+    return (row['soldered'] in ('SMD','SMD or THT') and row['component_kind'] not in IGNORE and
             not set(row['marks'].split(' | ')) & {'not fitted','not in BOM','not in placement file'})
 
 
