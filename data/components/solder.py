@@ -42,13 +42,34 @@ def verdict(state):
     return 'both' if tht==6 else 'SMD'
 
 
+# spec-beta.md: What do the maker's marks mean for the builder?
+# crutch-beta.md: Marks that are meant for the factory
+FACTORY = {'not fitted','not in BOM'}
+
+
+def marks_of(row):
+    return set(row['marks'].split(' | '))
+
+
+def factory_marks(rows):
+    """The marks that one document uses for THT panel hardware."""
+    return {m for r in rows if r['component_kind']=='panel hardware' and r['soldered']=='THT'
+            for m in marks_of(r) & FACTORY}
+
+
+def builder_needs(kind,solder,marks,factory):
+    """Does the builder need a component in spite of its marks? False if the document doesn't say it."""
+    optional = marks & OPTIONAL
+    return not optional or kind=='panel hardware' or (solder=='THT' and optional <= factory)
+
+
 # spec-beta.md: What if the documents are incomplete?
-def possibilities(info,marks,shared,issues):
+def possibilities(info,marks,shared,issues,factory=frozenset()):
     kind,solder,package,chip_letter = info
     if kind in IGNORE:
         return ZERO
     options = set()
-    if marks & OPTIONAL:
+    if not builder_needs(kind,solder,marks,factory):
         issues.add('optional components')
         options.add(EMPTY)
     if shared:
@@ -116,6 +137,10 @@ def conclusions(rows,shared_docs=()):
     named = defaultdict(list)
     shorter = []
     shared=False
+    by_doc = defaultdict(list)
+    for row in rows:
+        by_doc[row['document']].append(row)
+    factory = {doc:factory_marks(group) for doc,group in by_doc.items()}
     for row in rows:
         doc = row['document']
         shared |= doc in shared_docs
@@ -125,8 +150,7 @@ def conclusions(rows,shared_docs=()):
         if q!=n:
             issues.add('quantity and references disagree')
         variants=json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]
-        marks = set(row['marks'].split(' | '))
-        choices = [possibilities(v,marks,doc in shared_docs,issues) for v in variants]
+        choices = [possibilities(v,marks_of(row),doc in shared_docs,issues,factory[doc]) for v in variants]
         if not refs:
             counts = repeated(choices[0],n)
             if q!=n:

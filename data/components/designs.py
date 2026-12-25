@@ -29,6 +29,7 @@ def eagle(data,kind,out):
                     dev.get('package',''),bool(gates) and gates <= supplies,dev)
     if root.find('modules/module') is not None:
         raise Problem('Eagle hierarchical module instances are unsupported')
+    connected = {c.get('element') for c in root.findall('signals/signal/contactref')}
     path = 'elements/element' if kind=='board' else 'parts/part'
     if root.find(path.split('/')[0]) is None:
         raise Problem('incomplete Eagle '+kind)
@@ -51,7 +52,8 @@ def eagle(data,kind,out):
         else:
             rot = item.get('rot','R0')
             row.update(x=item.get('x',''),y=item.get('y',''),unit='mm',
-                       rotation=rot.split('R')[-1],side='bottom' if 'M' in rot else 'top')
+                       rotation=rot.split('R')[-1],side='bottom' if 'M' in rot else 'top',
+                       connected='yes' if row['references'] in connected else 'no')
         row['footprint'] = pkg
         if (lib,pkg) in packages:
             row.update(packages[lib,pkg])
@@ -103,6 +105,7 @@ def easyeda(data, kind, out):
             pkg = attrs.pop('package','')
             row = dict(footprint=pkg)
             drill, flat = [], []
+            connected = False
             for item in items:
                 fields = item.split('~')
                 if fields[0] in ('TEXT','T') and fields[1] in ('P','N'):
@@ -114,10 +117,11 @@ def easyeda(data, kind, out):
                             drill.append(fields[8])
                     else:
                         flat.append(fields[8])
+                    connected |= bool(fields[7])
             if kind=='board':
                 row.update(pads(flat,drill))
                 row.update(x=header[1],y=header[2],unit='10mil',rotation=header[4] or '0',
-                           side={'1':'top','2':'bottom'}.get(header[7],''))
+                           side={'1':'top','2':'bottom'}.get(header[7],''),connected='yes' if connected else 'no')
             elif 'frame_lib' in header[6] or attrs.get('spicePre')=='.':
                 row.update(pads([],[]))
             unit = re.fullmatch(r'(.+\d)\.(\d+)',row.get('references',''))

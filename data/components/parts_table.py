@@ -9,7 +9,7 @@ import re
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, state_dir, tsv)
 from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
-                      name_reason, placement_choice, quantity, references, version, word_tokens)
+                      name_reason, placeholder, placement_choice, quantity, references, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware').split()
@@ -84,6 +84,18 @@ class Classifier:
         said = {w['soldered'] for w in words if w['soldered']}
         return kind if kind=='other' else '', said.pop() if len(said)==1 else ''
 
+    # crutch-beta.md: Things that aren't components
+    def not_a_component(self,row,ref):
+        flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
+        if flat!='' and drilled!='' and int(flat)+int(drilled)<2:
+            return True
+        if row.get('description','').strip().casefold().startswith('mounting hole'):
+            return True
+        if placeholder(ref) and 'not in BOM' in row.get('marks','').split(' | '):
+            return True
+        ordinary = re.fullmatch(r'\d+',ref.strip()[len(ref_letters(ref)):]) and ref_letters(ref) in self.letters
+        return row.get('connected')=='no' and not ordinary
+
     # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref):
         footprint = row.get('footprint','')
@@ -99,10 +111,10 @@ class Classifier:
         solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
         if row.get('title') and not (kind and solder):
             kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
-        if flat!='' and drilled!='':
-            if int(flat)+int(drilled)<2:
-                kind = 'not a component'
-            elif int(flat):
+        if self.not_a_component(row,ref):
+            kind = 'not a component'
+        elif flat!='' and drilled!='':
+            if int(flat):
                 solder = 'SMD'
             else:
                 solder = 'THT'

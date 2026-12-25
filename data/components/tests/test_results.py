@@ -143,6 +143,20 @@ class Decisions(unittest.TestCase):
             self.assertEqual(self.answer([self.t,self.layer,other],rows),'')
         self.assertEqual(self.answer([self.t,self.layer],[part(self.t),part(self.t,'C9',soldered='unknown')]),'SMD')
 
+    def test_marks_meant_for_the_factory(self):
+        jack=part(self.b,'J1',component_kind='panel hardware',soldered='THT',marks='not in BOM')
+        smd=part(self.b)
+        chip=part(self.b,'U1',component_kind='chip',soldered='THT',marks='not in BOM')
+        self.assertEqual(self.answer([self.b],[smd,jack]),'SMD')
+        self.assertEqual(self.answer([self.b],[smd,chip]),'')
+        self.assertEqual(self.answer([self.b],[smd,jack,chip]),'both')
+        # Another mark, or a mark in another document, says nothing.
+        self.assertEqual(self.answer([self.b],[smd,jack,dict(chip,marks='not fitted')]),'')
+        other=doc('second.kicad_pcb')
+        self.assertEqual(self.answer([self.b,other],[smd,chip,dict(jack,document=other['document'])]),'')
+        listed=[(r['references'],r['last']) for r in results.listed([smd,jack,chip,dict(smd,marks='not in BOM'),dict(smd,marks='not fitted')])]
+        self.assertEqual(listed,[('["R1"]',False),('["J1"]',False),('["U1"]',False),('["R1"]',True)])
+
     def test_unknown_and_optional(self):
         a=part(self.b,component_kind='unknown')
         self.assertEqual(solder.conclusions([a])[0],'SMD')

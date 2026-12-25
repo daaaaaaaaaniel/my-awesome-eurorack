@@ -110,12 +110,12 @@ def title_of(row):
 
 
 def running_titles(rows, first, counts):
-    """The closest title above each row."""
+    """The closest title above each row, or nothing if that one doesn't count."""
     titles, title = [], first
     for row in rows:
         new = title_of(row)
-        if new and counts(new):
-            title = new
+        if new:
+            title = new if counts(new) else ''
         titles.append(title)
     return titles
 
@@ -494,9 +494,6 @@ def placement_choice(scores,n):
     return winners[0],''
 
 
-# Step 4 patterns
 # crutch-beta.md: Placeholders for references
 def placeholder(ref):
     return not ref.strip() or '*' in ref or '?' in ref
-
-

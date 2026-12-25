@@ -12,7 +12,7 @@ from common import (Problem, atomic, code_stamp, digest, encode, message, option
 from parts_table import (DETAIL, MD, PARTS, finish_report, refkey, snapshots,
                          stage_info, valkey)
 from patterns import placeholder
-from solder import choose, conclusions, settled_by_gerbers, IGNORE
+from solder import builder_needs, choose, conclusions, factory_marks, marks_of, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents'.split()+REPORTING
@@ -69,8 +69,15 @@ class Matches:
 
 
 # spec-beta.md: Generated BOM
-def allowed(row):
-    return row['component_kind']!='not a component' and 'not in BOM' not in row['marks']
+def listed(rows):
+    """The rows of one document that a generated BOM lists. `last`: the builder may not need them."""
+    factory=factory_marks(rows)
+    result=[]
+    for row in rows:
+        needed=builder_needs(row['component_kind'],row['soldered'],marks_of(row),factory)
+        if row['component_kind']!='not a component' and (needed or 'not in BOM' not in row['marks']):
+            result.append(dict(row,last=not needed and 'not fitted' in row['marks']))
+    return result
 
 
 def differences(rows,other):
@@ -102,7 +109,7 @@ def generate(module,docs,parts,excluded):
     for kind in ('board','schematic'):
         if (kind=='board' or not boards) and any(d['kind']==kind and d['status']=='missing' for d in docs):
             return stop('missing '+kind)
-    eligible={key(d):[r for r in parts[key(d)] if allowed(r)] for d in sources}
+    eligible={key(d):listed(parts[key(d)]) for d in sources}
     def comparable(group):
         return [r for r in parts_of(group,eligible) if 'board only' not in r['marks']]
     left,right=comparable(boards),comparable(schematics)
@@ -124,7 +131,7 @@ def generate(module,docs,parts,excluded):
         info=evidence(docs,sources,excluded)
         info['new']='yes' if d['new']=='yes' else 'no'
         made[filename]=[]
-        for row in sorted(rows,key=lambda r:'not fitted' in r['marks']):
+        for row in sorted(rows,key=lambda r:r['last']):
             item=dict(row,**info,missing_on_boards=missing_on_boards,
                       missing_in_schematics=missing_in_schematics)
             item['references']=', '.join(json.loads(row['references']))
@@ -258,7 +265,7 @@ def make_repo(repo,out,modules,docs,parts):
         by_module[p['module']].append(p)
     current={}
     base=code_stamp('results','parts_table')
-    stamps=dict(answer=[base,code_stamp('solder')],grade=[base,code_stamp('patterns/4')],boms=base)
+    stamps=dict(answer=[base,code_stamp('solder')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
     for module in modules:
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
                                   previous.get(module,{}),stamps)

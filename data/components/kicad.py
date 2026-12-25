@@ -102,6 +102,7 @@ def board(data,out):
                  'exclude_from_pos_files':'not in placement file','board_only':'board only'}
         marks = [v for k,v in flags.items() if k in attrs or val(f,k)=='yes']
         flat,drilled = [],[]
+        connected = False
         for pad in children(f,'pad'):
             layers_used = get(pad,'layers')[1:]
             if pad[2]=='np_thru_hole':
@@ -114,6 +115,10 @@ def board(data,out):
                 drilled.append(pad[1])
             else:
                 raise Problem('unsupported KiCad pad')
+            # `(net 0 "")` is a pad without a connection. Newer files have only the name, or no net at all.
+            net = get(pad,'net')[1:]
+            connected |= bool(net) and net[-1] not in ('','0')
+        row['connected'] = 'yes' if connected else 'no'
         row.update(pads(flat,drilled))
         out.add(row, out.custom(p.items()), marks)
 

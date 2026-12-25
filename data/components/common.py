@@ -19,7 +19,7 @@ MAX_TOTAL = 512 * MIB
 MAX_ENTRIES = 10000
 MAX_CELLS = 2_000_000
 DRAWINGS = ("board", "schematic")
-SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads "
+SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads connected "
          "mounting marks side x y unit rotation manufacturer part_number lcsc mouser digikey "
          "tayda other_order_number title description tolerance voltage power notes").split()
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
@@ -274,6 +274,10 @@ class Reading:
         self.info = {}
 
     def finish(self):
+        # crutch-beta.md: Things that aren't components. If nothing on the board is connected, the board doesn't show it.
+        if not any(row.get('connected')=='yes' for row in self.rows):
+            for row in self.rows:
+                row.pop('connected',None)
         reading = dict(rows=self.rows, skipped_rows=self.skipped, omitted=' | '.join(sorted(self.omitted)),
                        warnings=' | '.join(sorted(self.warnings)), **self.info)
         # Bad Unicode from one JSON file must not break the repo's final write.
@@ -377,9 +381,8 @@ def code_stamp(*files):
         name,_,section = file.partition('/')
         source = (HERE/(name+'.py')).read_bytes()
         if name=='patterns':
-            early,_,later = source.partition(b'# Step 3 patterns')
-            third,_,fourth = later.partition(b'# Step 4 patterns')
-            source = {'':early, '3':third, '4':fourth}[section]
+            early,_,third = source.partition(b'# Step 3 patterns')
+            source = {'':early, '3':third}[section]
         return hashlib.sha256(source).hexdigest()
     return digest([(file,stamp(file)) for file in files])
 

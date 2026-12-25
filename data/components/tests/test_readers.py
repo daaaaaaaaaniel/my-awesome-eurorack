@@ -67,14 +67,38 @@ class Readers(unittest.TestCase):
         tables.extract_tables(plan,'BOM',out)
         return [(r.get('references',''),r.get('quantity',''),r.get('title','')) for r in out.rows]
 
+    def connected(self,read):
+        out=common.Reading(self.words)
+        read(out)
+        return [r.get('connected') for r in out.finish()['rows']]
+
+    def test_connected(self):
+        def board(*nets):
+            return ('(kicad_pcb '+' '.join('(footprint "A" (property "Reference" "R%d") (pad "1" smd rect (layers "F.Cu") %s)'
+                    ' (pad "2" smd rect (layers "F.Cu")))'%(i,n) for i,n in enumerate(nets))+')').encode()
+        self.assertEqual(self.connected(lambda o:kicad.board(board('(net 3 "GND")','(net 0 "")','','(net "GND")'),o)),
+                         ['yes','no','no','yes'])
+        self.assertEqual(self.connected(lambda o:kicad.board(board('(net 0 "")',''),o)),[None,None])
+        eagle=b'''<eagle><drawing><board><libraries/><elements><element name="R1" library="l" package="P"/>
+            <element name="R2" library="l" package="P"/></elements><signals><signal name="GND">
+            <contactref element="R1" pad="1"/></signal></signals></board></drawing></eagle>'''
+        self.assertEqual(self.connected(lambda o:designs.eagle(eagle,'board',o)),['yes','no'])
+        def lib(ref,net):
+            pads=['~'.join(['PAD','RECT','0','0','1','1','1',n,str(i),'0']) for i,n in enumerate((net,''))]
+            return '#@$'.join(['~'.join(['LIB','0','0','package'+chr(96)+'R','0','','','1']),'~'.join(['TEXT','P']+['']*8+[ref])]+pads)
+        data=json.dumps(dict(head={'docType':'3'},shape=[lib('R1','GND'),lib('R2','')])).encode()
+        self.assertEqual(self.connected(lambda o:designs.easyeda(data,'board',o)),['yes','no'])
+        data=dict(footprints=[dict(ref=r,layer='F',pads=[dict({'type':'smd'},**n)]) for r,n in (('R1',{'net':'GND'}),('R2',{}))],bom={})
+        self.assertEqual(self.connected(lambda o:ibom.read(('var pcbdata = '+json.dumps(data)+';').encode(),o)),['yes',None])
+
     def test_titles(self):
         text='SMT parts,,\nRef,Qty,Value\nR1,1,10k\nResistors THT,,\nR2,1,22k\nR3,1,33k\n'
         self.assertEqual(self.bom(text,'csv'),[('R1','1','SMT parts'),('R2','1','Resistors THT'),('R3','1','Resistors THT')])
         text='# Kit\n## Resistors 0603\n\nSome text\n| Ref | Value |\n|---|---|\n| R1 | 10k |\n\n**SMT caps:**\n\n| Ref | Value |\n|---|---|\n| C1 | 1u |\n'
         self.assertEqual([r[2] for r in self.bom(text,'md')],['Resistors 0603','SMT caps'])
-        # In a PDF, the rest of a long cell looks like a title. Only outright words count there.
+        # In a PDF, the rest of a long cell looks like a title. It ends the title above it, but says nothing.
         text='SMT parts\nRef    Qty    Value\nR1     1      10k\n              thick film 0805\nR2     1      22k\n'
-        self.assertEqual([r[2] for r in self.bom(text,'pdf',True)],['SMT parts','SMT parts'])
+        self.assertEqual([r[2] for r in self.bom(text,'pdf',True)],['SMT parts',''])
 
     def test_outright_words(self):
         c=pt.Classifier()

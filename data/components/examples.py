@@ -6,7 +6,7 @@ import re
 from common import Words, pads
 from parts_table import Classifier, select_documents
 from patterns import joined_rows, name_reason, quantity, references
-from solder import conclusions, settled_by_gerbers
+from solder import builder_needs, conclusions, settled_by_gerbers
 from tables import analyse
 
 classifier = Classifier()
@@ -40,6 +40,16 @@ def kind_from_description(description,footprint,value,reference):
 def kind_from_title(title,footprint,value,reference):
     k,s,*_ = classifier.identify(dict(title=title,footprint=footprint,value=value),reference)
     return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
+def not_a_component(reference,description,marks,connected):
+    row = dict(description=description,marks=marks,connected=connected)
+    return 'yes' if classifier.not_a_component(row,reference) else ''
+
+
+def needs(component,mark,panel_marked):
+    kind,solder = component.rsplit(' ',1)
+    return 'yes' if builder_needs(kind,solder,{mark},{mark} if panel_marked=='yes' else set()) else ''
 
 
 def joined(rows):
@@ -103,6 +113,6 @@ def answer_with_gerbers(components,gerbers):
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
-           joined_rows=joined, documents_used=documents_used, boards_used=boards_used,
+           joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)

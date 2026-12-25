@@ -107,6 +107,8 @@ def read(data,out):
             if set(types)-{'smd','th'}:
                 raise Problem('unknown iBOM pad type')
             row.update(flat_pads=types.count('smd'),drilled_pads=types.count('th'))
+            if any('net' in p for p in f['pads']):
+                row['connected'] = 'yes' if any(p.get('net') for p in f['pads']) else 'no'
         bbox = f.get('bbox', {})
         if bbox.get('pos'):
             row.update(x=bbox['pos'][0],y=bbox['pos'][1],rotation=bbox.get('angle',''),unit='mm')
