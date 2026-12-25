@@ -13,6 +13,7 @@ import designs
 import ibom
 import gerbers
 import kicad
+import parts_table as pt
 import patterns
 import tables
 
@@ -52,6 +53,42 @@ class Readers(unittest.TestCase):
         for bad in ('(kicad_pcb "a)','(kicad_pcb ())','(kicad_pcb (a)','(kicad_pcb) x','(other)'):
             with self.assertRaises(common.Problem):
                 tree(bad)
+
+    def bom(self,text,ext,pdf=False):
+        """(reference, quantity, title) of each saved row."""
+        words=common.Words()
+        data=text.encode()
+        if pdf:
+            with patch.object(tables,'pdf_text',lambda data:data.decode()):
+                plan=tables.inspect_tables(data,'x/BOM.pdf','pdf',words,[])[0]['BOM']
+        else:
+            plan=tables.inspect_tables(data,'x/BOM.'+ext,ext,words,[])[0]['BOM']
+        out=common.Reading(words)
+        tables.extract_tables(plan,'BOM',out)
+        return [(r.get('references',''),r.get('quantity',''),r.get('title','')) for r in out.rows]
+
+    def test_titles(self):
+        text='SMT parts,,\nRef,Qty,Value\nR1,1,10k\nResistors THT,,\nR2,1,22k\nR3,1,33k\n'
+        self.assertEqual(self.bom(text,'csv'),[('R1','1','SMT parts'),('R2','1','Resistors THT'),('R3','1','Resistors THT')])
+        text='# Kit\n## Resistors 0603\n\nSome text\n| Ref | Value |\n|---|---|\n| R1 | 10k |\n\n**SMT caps:**\n\n| Ref | Value |\n|---|---|\n| C1 | 1u |\n'
+        self.assertEqual([r[2] for r in self.bom(text,'md')],['Resistors 0603','SMT caps'])
+        # In a PDF, the rest of a long cell looks like a title. Only outright words count there.
+        text='SMT parts\nRef    Qty    Value\nR1     1      10k\n              thick film 0805\nR2     1      22k\n'
+        self.assertEqual([r[2] for r in self.bom(text,'pdf',True)],['SMT parts','SMT parts'])
+
+    def test_outright_words(self):
+        c=pt.Classifier()
+        self.assertEqual(c.outright,{'smd','smt','surface mount','tht','pth','th','through hole'})
+        # '2 54 mm' only suggests THT, so the name of the library counts more.
+        self.assertEqual(c.identify(dict(footprint='Strip_SMD:Strip_P2.54mm'),'J1')[1],'SMD')
+
+    def test_references_over_several_rows(self):
+        text='Parts,Qty,Value\n"R3,5,",,\n"7,9",4,10k\n"C1,C2",2,1u\n"R1,",1,1k\nR2,1,2k\n'
+        self.assertEqual([r[:2] for r in self.bom(text,'csv')],[('R3,5, 7,9','4'),('C1,C2','2'),('R1,','1'),('R2','1')])
+        self.assertEqual(patterns.references('R3,5,9',3),['R3','R5','R9'])
+        self.assertEqual(patterns.references('R3,5,9',4),['R3'])
+        self.assertEqual(patterns.references('R3,5,9',searching=True),['R3','R5','R9'])
+        self.assertEqual(pt.ref_letters('A:R8'),'R')
 
     def test_pdf_text_stays_out_of_the_output_folder(self):
         # A deleted file in a folder that the Mac shares can't always be read back.

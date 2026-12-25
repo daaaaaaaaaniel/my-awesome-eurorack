@@ -1,6 +1,7 @@
 """Shared input rules, output format and document diagnostics."""
 import argparse
 from functools import cache
+from itertools import takewhile
 import hashlib
 import json
 import os
@@ -20,7 +21,7 @@ MAX_CELLS = 2_000_000
 DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads "
          "mounting marks side x y unit rotation manufacturer part_number lcsc mouser digikey "
-         "tayda other_order_number description tolerance voltage power notes").split()
+         "tayda other_order_number title description tolerance voltage power notes").split()
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
@@ -121,6 +122,12 @@ def norm(s):
     return ''.join(c for c in s.replace('#','number').casefold() if c.isalnum())
 
 
+# crutch-beta.md: Words in names
+def outright_words(rows):
+    """The words that say SMD or THT outright. They are at the top of the word list."""
+    return [r['word'] for r in takewhile(lambda r:r['soldered'] and not r['kind'] and not r['package'],rows)]
+
+
 class Words:
     def __init__(self, folder=LISTS):
         def rows(name):
@@ -130,6 +137,13 @@ class Words:
         self.fields = {norm(r['name']): r['meaning'].replace(' ', '_') for r in rows('field-names')}
         self.cells = {r['cell'].casefold(): r['meaning'] for r in rows('cell-words')}
         self.packages = {r['word'] for r in rows('component-words') if r['package'] == 'yes'}
+
+        self.plain = outright_words(rows('component-words'))
+
+    def outright(self, s):
+        """Does the text say SMD or THT in words?"""
+        text = ' '+' '.join(re.findall(r'[^\W\d_]+|\d+',s.casefold()))+' '
+        return any(' '+w+' ' in text for w in self.plain)
 
     def cell(self, s):
         return self.cells.get(s.strip().casefold(), '')

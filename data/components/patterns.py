@@ -12,7 +12,8 @@ from common import Problem, bounded, archive_parts, archive_tail, norm
 
 
 # crutch-beta.md: References in a row of a BOM
-REF = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)(?:_[a-z0-9]+|[a-z]+)?', re.I)
+CHANNEL = r'(?:[a-z0-9]{1,3}:)?'      # Eagle writes `A:R8` for the R8 of channel A
+REF = re.compile('('+CHANNEL+r'[a-z]+(?:_[a-z]+)*)(\d+)(?:_[a-z0-9]+|[a-z]+)?', re.I)
 RANGE = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)-\1(\d+)', re.I)
 
 
@@ -49,12 +50,74 @@ def reference_words(cell):
     return words
 
 
-def references(cell, qty=None, *, recognizing=False):
+def full_references(words):
+    """`R3 5 9` as `R3 R5 R9`. Nothing if a word is neither a reference nor a short number behind one."""
+    result, letters = [], ''
+    for word in words:
+        m = REF.fullmatch(word)
+        if m:
+            letters = m[1]
+        elif not letters or not re.fullmatch(r'\d{1,4}',word):
+            return []
+        result.append(word if m else letters+word)
+    return result
+
+
+def references(cell, qty=None, *, searching=False, recognizing=False):
+    """`searching`: the program still looks for the columns. `recognizing`: it asks if this is a reference."""
     words = reference_words(cell)
+    if ',' in cell and (searching or recognizing or len(words) == qty):
+        words = full_references(words) or words
     if not recognizing and len(words) == qty:
         return words
     return [word for word in words if (m := REF.fullmatch(word))
             and (not recognizing or len(m[2]) <= 3)]
+
+
+# crutch-beta.md: Lists of references over several rows
+def only_references(cell, first=True):
+    words = reference_words(cell) if len(cell)<=2000 else []
+    return bool(words) and bool(full_references(words if first else ['R1']+words))
+
+
+def joined_rows(rows):
+    result = []
+    for row in rows:
+        if result:
+            before = result[-1]
+            width = max(len(before),len(row))
+            a,b = (list(r)+['']*(width-len(r)) for r in (before,row))
+            both = [i for i in range(width) if a[i].strip() and b[i].strip()]
+            if (len(both)==1 and a[both[0]].rstrip().endswith((',',';')) and
+                    only_references(a[both[0]]) and only_references(b[both[0]],False)):
+                result[-1] = [(x+' '+y).strip() for x,y in zip(a,b)]
+                continue
+        result.append(row)
+    return result
+
+
+# crutch-beta.md: Titles in a BOM
+class Table(list):
+    """Rows of a table, with the heading that stands above it in a Markdown file."""
+    title = ''
+
+
+def title_of(row):
+    filled = [v.strip() for v in row if v.strip()]
+    if len(filled)==1 and not references(filled[0]) and quantity(filled[0]) is None:
+        return filled[0]
+    return ''
+
+
+def running_titles(rows, first, counts):
+    """The closest title above each row."""
+    titles, title = [], first
+    for row in rows:
+        new = title_of(row)
+        if new and counts(new):
+            title = new
+        titles.append(title)
+    return titles
 
 
 # crutch-beta.md: Limits for the columns of a table
@@ -180,21 +243,22 @@ def decode_text(data):
 
 # crutch-beta.md: Where a table begins and ends
 def boundaries(rows, words):
+    """The headings of each table, and where its rows begin and end."""
     if not rows:
         return
     def score(row):
         return sum(norm(c) in words.fields for c in row)
     best = max(rows,key=score)
     if not score(best):
-        yield [],rows
+        yield [],0,len(rows)
         return
     start = rows.index(best)+1
     key = list(map(norm,best))
     for n in range(start,len(rows)):
         if list(map(norm,rows[n]))==key:
-            yield best,rows[start:n]
+            yield best,start,n
             start=n+1
-    yield best,rows[start:]
+    yield best,start,len(rows)
 
 
 # crutch-beta.md: Forms of values and quantities
@@ -206,7 +270,7 @@ SHAPES = {'tolerance':re.compile(NUMBER+'%'), 'voltage':re.compile(NUMBER+'v', r
 
 
 def passive(group):
-    return bool(group) and all(re.fullmatch(r'[rcl]\d+(?:_\d+)?',v,re.I) for v in group)
+    return bool(group) and all(re.fullmatch(CHANNEL+r'[rcl]\d+(?:_\d+)?',v,re.I) for v in group)
 
 
 def multiple(cell):
@@ -269,7 +333,7 @@ def text_tables(text, ext, notices=None):
         if ext in ('html','htm'):
             return
         # GAP: For Markdown use pipe tables and HTML tables.
-        table = []
+        table, title = Table(), ''
         for line in text.splitlines()+['']:
             if '|' in line:
                 row = [s.strip() for s in line.strip().strip('|').split('|')]
@@ -277,8 +341,11 @@ def text_tables(text, ext, notices=None):
                     table.append(row)
             else:
                 if len(table)>=2:
+                    table.title = title
                     yield table
-                table = []
+                table = Table()
+                if re.match(r' *#+ ',line) or re.fullmatch(r'\s*(\*\*|__).+\1:?\s*',line):
+                    title = line.strip(' #*_:')
         return
     if ext in ('csv','tsv','txt','pos'):
         # Detect the actual separator, including tab-delimited .csv exports.

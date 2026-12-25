@@ -175,7 +175,7 @@ class Scan:
         # index. Look for copies on every run, even when the hashes did not change.
         common = code_stamp('common','find','sources')
         table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.cells,
-                        sorted(self.words.packages)])
+                        sorted(self.words.packages), self.words.plain])
         stamps = {'json':code_stamp('designs'),'schematic':code_stamp('kicad'),
                   'gerbers':code_stamp('patterns')}
         skips = self.owners.skips

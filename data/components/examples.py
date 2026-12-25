@@ -5,7 +5,7 @@ import re
 
 from common import Words, pads
 from parts_table import Classifier, select_documents
-from patterns import name_reason, quantity, references
+from patterns import joined_rows, name_reason, quantity, references
 from solder import conclusions, settled_by_gerbers
 from tables import analyse
 
@@ -35,6 +35,16 @@ def kind(footprint,value,reference,flat,drilled):
 def kind_from_description(description,footprint,value,reference):
     k,s,*_ = classifier.identify(dict(description=description,footprint=footprint,value=value),reference)
     return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
+def kind_from_title(title,footprint,value,reference):
+    k,s,*_ = classifier.identify(dict(title=title,footprint=footprint,value=value),reference)
+    return ' '.join(v for v in (k,s) if v and v!='unknown')
+
+
+def joined(rows):
+    result = joined_rows([[v.strip() for v in r.split(';')] for r in rows.split(' / ')])
+    return ' / '.join('; '.join(r) for r in result)
 
 
 def document(name,fp,points=()):
@@ -92,6 +102,7 @@ def answer_with_gerbers(components,gerbers):
 
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind,
-           kind_from_description=kind_from_description, documents_used=documents_used, boards_used=boards_used,
+           kind_from_description=kind_from_description, kind_from_title=kind_from_title,
+           joined_rows=joined, documents_used=documents_used, boards_used=boards_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)

@@ -7,7 +7,7 @@ import json
 import re
 
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
-                    message, options, parallel, read_json, read_table, saved_name, state_dir, tsv)
+                    message, options, outright_words, parallel, read_json, read_table, saved_name, state_dir, tsv)
 from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
                       name_reason, placement_choice, quantity, references, version, word_tokens)
 
@@ -23,17 +23,13 @@ PARTS = ('module local_repo document kind used references count quantity compone
 LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
 
 
-def outright(word):
-    """A word such as `smd` or `through hole`, which says how something is soldered and nothing else."""
-    return word['soldered'] and not word['kind'] and not word['package']
-
-
 # spec-beta.md: How does the program find a word in a name?
 class Classifier:
     def __init__(self):
         self.rows = list(read_table(LISTS/'component-words.tsv'))
         self.letters = {r['letters'].upper():r['kind'] for r in read_table(LISTS/'reference-letters.tsv')}
         self.rank = {r['word']:i for i,r in enumerate(self.rows)}
+        self.outright = set(outright_words(self.rows))
         self.lengths = sorted({len(k.split()) for k in self.rank})
         self.restore = {s.lstrip('0'):s for s in self.rank if s.startswith('0') and s.isdigit()}
         self.stamp = digest([self.rows,code_stamp('parts_table','patterns','patterns/3')])
@@ -67,7 +63,7 @@ class Classifier:
     # crutch-beta.md: Names of libraries in footprints
     def footprint_soldering(self,footprint,words):
         """What the footprint says outright, or else the name of its library."""
-        plain = next((w['soldered'] for w in words if outright(w)),'')
+        plain = next((w['soldered'] for w in words if w['word'] in self.outright),'')
         said = {LIBRARY[t] for t in word_tokens(library_name(footprint)) if t in LIBRARY}
         return plain or (said.pop() if len(said)==1 else '')
 
@@ -78,8 +74,15 @@ class Classifier:
         kinds = [w for w in words if w['kind']]
         if not kinds or kinds[0]['kind']!='panel hardware':
             return []
-        plain = [w for w in words if outright(w)]
+        plain = [w for w in words if w['word'] in self.outright]
         return plain + [w for w in kinds if w['kind']=='panel hardware']
+
+    # crutch-beta.md: Titles in a BOM
+    def from_title(self,title):
+        words = self.matches(title)
+        kind = next((w['kind'] for w in words if w['kind']),'')
+        said = {w['soldered'] for w in words if w['soldered']}
+        return kind if kind=='other' else '', said.pop() if len(said)==1 else ''
 
     # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref):
@@ -94,6 +97,8 @@ class Classifier:
             if described:
                 kind,words = 'panel hardware',described
         solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
+        if row.get('title') and not (kind and solder):
+            kind,solder = (a or b for a,b in zip((kind,solder),self.from_title(row['title'])))
         if flat!='' and drilled!='':
             if int(flat)+int(drilled)<2:
                 kind = 'not a component'
@@ -112,7 +117,7 @@ class Classifier:
 
 
 def ref_letters(ref):
-    match=re.match(r'[A-Z]+',ref.strip().upper())
+    match=re.match(r'[A-Z]+',ref.rsplit(':',1)[-1].strip().upper())
     return match[0] if match else ''
 
 

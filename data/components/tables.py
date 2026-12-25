@@ -6,7 +6,7 @@ import zipfile
 from collections import Counter
 from itertools import zip_longest
 
-from patterns import decode_text, text_tables, pdf_text, word_tokens
+from patterns import decode_text, joined_rows, running_titles, text_tables, pdf_text, word_tokens
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
                     check_xml, norm, xml)
@@ -143,9 +143,12 @@ def inspect_tables(data, path, ext, words, rules):
         for label, rows in tables:
             if sum(bool(v) for row in rows for v in row)>MAX_CELLS:
                 raise Problem('filled cell limit')
-            for n,(heads,body) in enumerate(boundaries(rows,words),1):
-                plan = analyse(heads,body,words)
-                plans.append(dict(plan,label=label if n==1 else f'{label} #{n}'))
+            above = getattr(rows,'title','')
+            rows = joined_rows(rows)
+            titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
+            for n,(heads,start,end) in enumerate(boundaries(rows,words),1):
+                plan = analyse(heads,rows[start:end],words)
+                plans.append(dict(plan,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
     notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
     warning = ' | '.join(filter(None,[warning]+sorted(notices)))
     have_ref = any('reference' in p['keys'] for p in plans)
@@ -194,6 +197,8 @@ def extract_tables(plan, kind, out):
                 out.skipped += 1
                 continue
             row = {}
+            if kind=='BOM':
+                row['title'] = table['titles'][n-1]
             if qty is not None and refs and qty!=len(refs):
                 row['notes'] = f'the quantity is {qty}, but there are {len(refs)} references'
             if kind=='placement file':
@@ -260,7 +265,7 @@ def analyse(headings,rows,words):
         return [next(iter(f)) if len(f)==1 and counts[next(iter(f))]==1 else None for f in options]
 
     provisional = [k or x for k,x in zip(keys,inferred())]
-    refs = [references(resolve(names,provisional,r,words)[0].get('reference','')) for r in valid]
+    refs = [references(resolve(names,provisional,r,words)[0].get('reference',''),searching=True) for r in valid]
     use = {i for i,group in enumerate(refs) if passive(group)}
     shaped = set()
     for i,col in enumerate(cols):
