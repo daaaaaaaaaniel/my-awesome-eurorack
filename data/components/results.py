@@ -9,10 +9,10 @@ import re
 
 from common import (Problem, atomic, code_stamp, digest, encode, message, options,
                     parallel, read_json, read_table, state_dir, tsv)
-from parts_table import (DETAIL, MD, PARTS, finish_report, refkey, snapshots,
-                         stage_info, valkey)
+from parts_table import (DETAIL, MD, PARTS, Matches, finish_report, individuals, refkey,
+                         snapshots, stage_info)
 from patterns import placeholder
-from solder import builder_needs, choose, conclusions, factory_marks, marks_of, settled_by_gerbers, IGNORE
+from solder import builder_needs, choose, completed, conclusions, factory_marks, marks_of, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents'.split()+REPORTING
@@ -46,26 +46,6 @@ def key(doc):
 
 def parts_of(group,parts):
     return [row for d in group for row in parts[key(d)]]
-
-
-def individuals(rows):
-    for row in rows:
-        for ref in json.loads(row['references']):
-            yield ref,row
-
-
-# spec-beta.md: When do two documents name the same component?
-class Matches:
-    def __init__(self,rows):
-        self.index=defaultdict(list)
-        for ref,row in individuals(rows):
-            if refkey(ref):
-                self.index[refkey(ref)].append(row)
-
-    def matches(self,ref,row):
-        value=valkey(row['value'])
-        return [r for r in self.index.get(refkey(ref),()) if not value or not valkey(r['value'])
-                or valkey(r['value'])==value]
 
 
 # spec-beta.md: Generated BOM
@@ -219,7 +199,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
         cache[label]=last if last.get('key')==stamp else dict(key=stamp,value=compute())
         return cache[label]['value']
 
-    kind,selected,rows,reason=choose(docs,parts)
+    kind,selected,rows,reason=choose(docs,completed(parts))
     details=evidence(docs,selected,excluded)
     shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
     names=join(d['document'] for d in selected)
@@ -264,7 +244,7 @@ def make_repo(repo,out,modules,docs,parts):
     for p in parts:
         by_module[p['module']].append(p)
     current={}
-    base=code_stamp('results','parts_table')
+    base=code_stamp('results','parts_table','patterns')
     stamps=dict(answer=[base,code_stamp('solder')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
     for module in modules:
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],

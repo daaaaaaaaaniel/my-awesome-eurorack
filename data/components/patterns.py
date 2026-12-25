@@ -5,6 +5,8 @@ import re
 import subprocess
 import tempfile
 from collections import Counter
+from decimal import Decimal
+from functools import lru_cache
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
 
@@ -228,6 +230,12 @@ def bom_name(path):
     return 'bom' in archive_tail(path)[2].rsplit('/',1)[-1].casefold()
 
 
+def schematic_name(path):
+    """A PDF with such a name isn't a BOM."""
+    name = archive_tail(path)[2].rsplit('/',1)[-1].casefold()
+    return name.endswith('.pdf') and 'schem' in name and 'bom' not in name
+
+
 # crutch-beta.md: Encoding of a text file
 def decode_text(data):
     if data.startswith((b'\xff\xfe', b'\xfe\xff')):
@@ -267,6 +275,43 @@ UNIT = r'(?:ω|r|ohm|f|h|hz)'
 VALUE = re.compile(NUMBER + r'(?:[pnuµμmkg]\d*'+UNIT+'?|'+UNIT+r'\d*)',re.I)
 SHAPES = {'tolerance':re.compile(NUMBER+'%'), 'voltage':re.compile(NUMBER+'v', re.I),
           'power':re.compile(NUMBER+r'(?:/\d+)?w',re.I)}
+
+
+# crutch-beta.md: Spelling of values and references
+ADDITION = r'(?:(?:\s|[/,;])+(?:±|\+/-)?'+NUMBER+r'(?:%|(?:/\d+)?w|v(?:ac|dc)?))*'
+AMOUNT = re.compile(r'(?!\d+/\d+\s*w)([0-9]*)([.,][0-9]+)?\s*(?:([pnuμmkg])(\d{0,2})\s*(?:[ωrfh]|ohms?|hz)?|(?:[ωr]|ohms?|[fh]|hz)(\d{0,2}))?'
+                    + ADDITION, re.I)
+POWERS = dict(p=-12,n=-9,u=-6,μ=-6,k=3,m=6,g=9)
+
+
+@lru_cache(maxsize=65536)
+def valkey(value):
+    """The same text for every spelling of a value."""
+    text = value.casefold().strip()
+    plain = re.sub(r'\([^)]*\)|\[[^]]*\]|\*',' ',text).strip()
+    m = AMOUNT.fullmatch(plain)
+    if m and (m[1] or m[2]):
+        whole,decimals,prefix,after,after_unit = m.groups()
+        after = after or after_unit or ''
+        if not (decimals and after):
+            power = POWERS.get(prefix,0)
+            if prefix=='m' and re.match(r'[\d.,]+\s*m\d*\s*[fh](?!z)',plain):
+                power = -3
+            number = Decimal((whole or '0')+(decimals or '.'+(after or '0')).replace(',','.'))
+            return '#'+str(number.scaleb(power).normalize())
+    return ''.join(plain.split()) or ''.join(text.split())
+
+
+# crutch-beta.md: Quantities in the column with the values
+def split_quantities(groups, cells):
+    """`groups` has the number of references of each row. Returns a pair (quantity, value) for each cell."""
+    for pattern in (r'(?P<n>\d+)\s+(?P<v>\S.*)', r'(?P<v>.*\S)\s+x\s*(?P<n>\d+)'):
+        found = [re.fullmatch(pattern,c.strip(),re.I|re.S) for c in cells]
+        pairs = [(int(m['n']),n) for m,n in zip(found,groups) if m and n]     # without references, nothing to compare
+        same = [n for q,n in pairs if q==n]
+        if pairs and len(same)*5>=len(pairs)*4 and max(same)>1:
+            return [(m['n'],m['v']) if m else ('',c) for m,c in zip(found,cells)]
+    return [('',c) for c in cells]
 
 
 def passive(group):
@@ -498,8 +543,18 @@ def placement_choice(scores,n):
 RESISTANCE = re.compile(r'[abcw]?'+NUMBER+r'(?:[km]\d*(?:ohms?|[ωΩ])?|r\d*|ohms?|[ωΩ])(?:[abcw]|lin(?:ear)?|log(?:arithmic)?)?',re.I)
 
 
+CURRENT = re.compile(NUMBER+'ma',re.I)
+
+
 def resistance(value):
-    return bool(RESISTANCE.fullmatch(''.join(value.split())))
+    text = ''.join(value.split())
+    return bool(RESISTANCE.fullmatch(text)) and not CURRENT.fullmatch(text)
+
+
+def pot_letter(value):
+    """A resistance with the letter A, B or C, such as `B100K`."""
+    text = ''.join(value.split())
+    return resistance(text) and bool(re.match('[abc]',text,re.I) or re.search('[abc]$',text,re.I))
 
 
 # crutch-beta.md: Placeholders for references

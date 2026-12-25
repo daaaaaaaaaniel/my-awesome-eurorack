@@ -4,7 +4,8 @@ from itertools import combinations, product
 from math import comb
 import json
 
-from parts_table import CLASS, refkey, valkey
+from parts_table import CLASS, Matches, refkey, valkey
+from patterns import placeholder
 
 # spec-beta.md: How does the program work out the answer?
 # Only these facts can affect the decision. Six THT others already pass
@@ -240,6 +241,58 @@ def gerbers_show_tht(docs,boards):
 # spec-beta.md: What if the documents are incomplete?
 def settled_by_gerbers(answer,possible,docs,boards):
     return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)
+
+
+# spec-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
+def filled(info,same):
+    """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree."""
+    kind,solder,package,letter = info
+    kinds = {r['component_kind'] for r in same}-{'unknown','mixed'}
+    solders = {r['soldered'] for r in same}-{'unknown','mixed',''}
+    if kind=='unknown' and len(kinds)==1:
+        kind = next(iter(kinds))
+    if solder=='unknown' and len(solders)==1:
+        solder = next(iter(solders))
+    if (kind,solder)==tuple(info[:2]):
+        return info
+    if kind in IGNORE:
+        return [kind,solder,package,letter]
+    if solder=='THT' and kind in ('chip','transistor') and not any(
+            r['component_kind']==kind and r['soldered']=='THT' for r in same):
+        kind = 'other'
+    return [kind,solder,package,letter]
+
+
+def completed(parts):
+    """The parts of each document, with the gaps that other documents of the module fill. The parts table stays as it is."""
+    def gap(row):
+        return ('unknown' in (row['component_kind'],row['soldered']) or row['variants']) and row['references']!='[]'
+    if len(parts)<2 or not any(gap(r) for rows in parts.values() for r in rows):
+        return parts
+    index = {source:Matches(rows) for source,rows in parts.items()}
+    def of(source,row):
+        refs = json.loads(row['references'])
+        infos = json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]*len(refs)
+        found = []
+        for ref,info in zip(refs,infos):
+            if 'unknown' in info[:2] and not placeholder(ref):
+                info = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
+            found.append(tuple(info))
+        if found==[tuple(i) for i in infos]:
+            return [row]
+        if row['quantity'] not in ('',row['count']):
+            # Both numbers stay on one line.
+            common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*found)]
+            return [dict(row,**dict(zip(CLASS,common)),variants=json.dumps(found) if 'mixed' in common else '')]
+        groups = defaultdict(list)
+        for ref,info in zip(refs,found):
+            groups[info].append(ref)
+        return [dict(row,**dict(zip(CLASS,info)),references=json.dumps(names),count=str(len(names)),variants='',
+                     quantity=row['quantity'] and str(len(names))) for info,names in groups.items()]
+    result = defaultdict(list)
+    for source,rows in parts.items():
+        result[source] = [r for row in rows for r in (of(source,row) if gap(row) else [row])]
+    return result
 
 
 # spec-beta.md: Which documents does the program use for the answer?

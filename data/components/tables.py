@@ -8,6 +8,7 @@ from itertools import zip_longest
 
 from patterns import decode_text, joined_rows, running_titles, text_tables, pdf_text, word_tokens
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
+from patterns import schematic_name, split_quantities, valkey
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
                     check_xml, norm, xml)
 from patterns import most, quantity, reference_column, references
@@ -122,6 +123,8 @@ def package(cell, words):
 
 def inspect_tables(data, path, ext, words, rules):
     """Read a table once. Pass the column plan and raw cells to step 2."""
+    if schematic_name(path):
+        return {}, 'the name says that it is a schematic'
     warning, unit = '', ''
     notices = set()
     if ext in ('xls','xlsx','ods'):
@@ -147,7 +150,7 @@ def inspect_tables(data, path, ext, words, rules):
             rows = joined_rows(rows)
             titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
             for n,(heads,start,end) in enumerate(boundaries(rows,words),1):
-                plan = analyse(heads,rows[start:end],words)
+                plan = with_quantities(analyse(heads,rows[start:end],words),words)
                 plans.append(dict(plan,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
     notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
     warning = ' | '.join(filter(None,[warning]+sorted(notices)))
@@ -322,13 +325,31 @@ def analyse(headings,rows,words):
     return dict(names=names,keys=keys,rows=rows,omitted=omitted)
 
 
+# crutch-beta.md: Quantities in the column with the values
+def with_quantities(table,words):
+    names,keys = table['names'],table['keys']
+    if keys.count('value')!=1 or 'reference' not in keys:
+        return table
+    column = keys.index('value')
+    rows = [r+['']*(len(keys)-len(r)) for r in table['rows']]
+    groups = [len(references(resolve(names,keys,r,words)[0].get('reference',''))) for r in rows]
+    pairs = split_quantities(groups,[words.clean(r[column]) for r in rows])
+    if not any(q for q,_ in pairs):
+        return table
+    known = 'quantity' in keys
+    rows = [r[:column]+[v]+r[column+1:]+([] if known else [q]) for r,(q,v) in zip(rows,pairs)]
+    if known:
+        return dict(table,rows=rows)
+    return dict(table,names=names+['quantity in '+names[column]],keys=keys+['quantity'],rows=rows)
+
+
 def signature(table,words):
     result = Counter()
     for row in table['rows']:
         cells,_ = resolve(table['names'],table['keys'],row,words)
         qty = quantity(cells.get('quantity',''))
         refs = references(cells.get('reference',''),qty)
-        val = ''.join(cells.get('value','').casefold().split())
+        val = valkey(cells.get('value',''))
         for ref in refs:
             result[ref.casefold(),val]+=1
         if not refs and qty:

@@ -9,7 +9,7 @@ import re
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, state_dir, tsv)
 from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, quantity, references, resistance, version, word_tokens)
+                      name_reason, placeholder, placement_choice, quantity, pot_letter, references, resistance, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware').split()
@@ -104,6 +104,8 @@ class Classifier:
     # crutch-beta.md: Panel hardware that looks like something else
     def disguised_panel(self,row,ref,fp,letter_kind):
         flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
+        if flat=='' and drilled=='' and pot_letter(row.get('value','')):
+            return True
         if flat!='' and drilled!='' and int(flat)==0 and 3<=int(drilled)<=5 and resistance(row.get('value','')):
             group = {'array','network'} & set(word_tokens(footprint_name(row.get('footprint',''))))
             if not group and ref_letters(ref)!='RN':
@@ -125,7 +127,7 @@ class Classifier:
             described = self.panel_description(row.get('description',''))
             if described:
                 kind,words = 'panel hardware',described
-        if self.disguised_panel(row,ref,fp,letter_kind):
+        if kind not in ('accessory','not a component') and self.disguised_panel(row,ref,fp,letter_kind):
             kind = 'panel hardware'
         solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
         if row.get('title') and not (kind and solder):
@@ -167,8 +169,23 @@ def refkey(s):
     return s.strip().casefold()
 
 
-def valkey(s):
-    return ''.join(s.casefold().split())
+def individuals(rows):
+    for row in rows:
+        for ref in json.loads(row['references']):
+            yield ref,row
+
+
+class Matches:
+    def __init__(self,rows):
+        self.index=defaultdict(list)
+        for ref,row in individuals(rows):
+            if refkey(ref):
+                self.index[refkey(ref)].append(row)
+
+    def matches(self,ref,row):
+        value=valkey(row['value'])
+        return [r for r in self.index.get(refkey(ref),()) if not value or not valkey(r['value'])
+                or valkey(r['value'])==value]
 
 
 def placement_matches(board,placement):

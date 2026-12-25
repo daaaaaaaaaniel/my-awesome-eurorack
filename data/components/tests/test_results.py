@@ -38,6 +38,29 @@ def decide(docs,rows,cache=None):
 
 
 class Choice(unittest.TestCase):
+    def test_documents_complete_each_other(self):
+        def row(document,refs,value,kind,solder,**more):
+            return dict(dict(document=document,references=json.dumps(refs),value=value,component_kind=kind,soldered=solder,
+                             known_package='no',chip_reference='no',variants='',count=str(len(refs)),quantity='',marks=''),**more)
+        def after(a,*others):
+            parts={('a','BOM'):[a]}
+            parts.update({(str(i),'schematic'):[o] for i,o in enumerate(others)})
+            return [(json.loads(r['references']),r['component_kind'],r['soldered']) for r in solder.completed(parts)['a','BOM']]
+        a=row('a',['C1','C2','C?'],'100n','other','unknown',quantity='3')
+        b=row('b',['C1'],'0.1uF','other','SMD')
+        self.assertEqual(after(a,b),[(['C1'],'other','SMD'),(['C2','C?'],'other','unknown')])
+        # A contradiction leaves it open, and another value is another component.
+        self.assertEqual(after(a,b,row('c',['C1'],'100n','other','THT')),[(['C1','C2','C?'],'other','unknown')])
+        self.assertEqual(after(a,row('b',['C1'],'10u','other','SMD')),[(['C1','C2','C?'],'other','unknown')])
+        # Known facts never change.
+        self.assertEqual(after(row('a',['C1'],'','other','THT'),b),[(['C1'],'other','THT')])
+        # THT without a typical package makes a chip `other`.
+        u=row('a',['U1'],'','chip','unknown')
+        self.assertEqual(after(u,row('b',['U1'],'','other','THT')),[(['U1'],'other','THT')])
+        self.assertEqual(after(u,row('b',['U1'],'','chip','THT')),[(['U1'],'chip','THT')])
+        # Two numbers that disagree stay on one line.
+        self.assertEqual(after(dict(a,quantity='5'),b),[(['C1','C2','C?'],'other','mixed')])
+
     def test_version_comparison(self):
         first=patterns.version('A/REV 2.0/main-v1b.kicad_pcb')
         second=patterns.version('a/rev2/main_v1a.kicad_pcb')
@@ -117,7 +140,8 @@ class Decisions(unittest.TestCase):
         self.assertEqual(self.answer([self.b,self.t,doc('bad',status='missing')],rows),'')
         self.assertEqual(self.answer([self.b,self.t,doc('bad','unknown',status='missing')],rows),'SMD')
         self.assertEqual(self.answer([self.b,doc('bad','schematic',status='missing')],rows),'SMD')
-        self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s)]),'')
+        self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s)]),'SMD')
+        self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s,value='22k')]),'')
 
     def test_gerber_before_panels(self):
         rows=[part(self.b,component_kind='panel hardware')]

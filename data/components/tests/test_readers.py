@@ -114,6 +114,20 @@ class Readers(unittest.TestCase):
         plan=kinds(md,'README.md','md')[0]['BOM']
         self.assertEqual((len(plan['tables']),plan['bare']),(1,['1']))
 
+    def test_quantities_beside_values(self):
+        plan=tables.inspect_tables(b'Ref,Value\n"C1, C5, C7",3 100nf\n"R1, R2",2 10k\nU1,1 TL072\n','x.csv','csv',common.Words(),[])[0]['BOM']
+        table=plan['tables'][0]
+        self.assertEqual(table['keys'],['reference','value','quantity'])
+        self.assertEqual([r[1:] for r in table['rows']],[['100nf','3'],['10k','2'],['TL072','1']])
+
+        # A row whose reference is in another column says nothing against it.
+        self.assertEqual(patterns.split_quantities([3,2,0,0],['3 100n','2 10k','1 2u2','x']),[('3','100n'),('2','10k'),('1','2u2'),('','x')])
+
+    def test_schematic_pdf_is_no_bom(self):
+        self.assertEqual(tables.inspect_tables(b'','a/My Schematic.pdf','pdf',None,[])[0],{})
+        self.assertFalse(patterns.schematic_name('schematics/list.pdf'))
+        self.assertFalse(patterns.schematic_name('Schematic and BOM.pdf'))
+
     def test_name_says_tht(self):
         self.assertTrue(pt.name_says_tht('o/r/hardware/through-hole/list.md'))
         self.assertTrue(pt.name_says_tht('o/r/BOM_THT.xlsx'))
