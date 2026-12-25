@@ -181,6 +181,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - 8 boards get a lower grade than today. In p394, p872 and p874, the numbers are there, but the BOM writes the value differently, for example `TL072CDT` instead of `TL072`. So the program takes them for other components. In p530, the values really differ, so the lower grade is right.
 - 63 boards have a grade today, but not in the new results. 50 of them have no SMD components, and their modules have other boards with a grade.
 
+**What the check of the new answers showed** (2026-12-25, with the results of the full run of that day). The program has a THT/SMD answer for 77 modules whose field in the main table is blank. No wrong answer was found among them. One can't be checked: p1153, see [Not decided yet](#not-decided-yet).
+
+- **21 answers rest on gerbers,** 12 of them together with a BOM. All of them are `THT`. A second reader, written only for this check, found no flat pad on any of these boards. No text of these makers mentions SMD. For 11 modules, the README even says that everything is through-hole, for example 'Only through-hole parts' (p464).
+- **The other 56 answers** rest on what the BOM, the schematic or the board says about the components. In most of them, it names packages such as `SO14`, `0805` or `DIL14`. Three more answers than [listed above](#alpha-the-whole-shape-but-rough) rest on the pattern for BOMs that only name THT parts. In p467 and p644, the gerbers show no flat pads, and in p805, the names are those of THT parts.
+- **Two answers are right by our rules, but weak.** The schematic of p476 has three SMD switches, and nothing says how its five resistors and capacitors are soldered. Even if all of them are THT, the answer stays `SMD`. The design of p1202 isn't finished: its board doesn't contain the circuit yet, so `both` only comes from the schematic.
+
 ## Full version: what doesn't exist today
 
 - **What it is for:** connecting the parts of all modules with the distributors that sell them.
