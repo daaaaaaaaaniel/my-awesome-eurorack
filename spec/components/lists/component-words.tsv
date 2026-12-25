@@ -144,6 +144,8 @@ dpdt led pushbutton	panel hardware	THT
 61300511121	panel hardware	THT	
 61301211121	panel hardware	THT	
 7 mm resistor	other	THT	
+pld	panel hardware	THT	
+r w 4	other	THT	
 led	panel hardware		
 leds	panel hardware		
 neopixel	panel hardware		
@@ -294,10 +296,12 @@ cerdip	chip	THT	yes
 cdip	chip	THT	yes
 dil 100	panel hardware	THT	
 dil	chip	THT	yes
+301 8 2	chip	THT	yes
 sip	chip	THT	yes
 pbcy	transistor	THT	yes
 to 92	transistor	THT	yes
 to 220	transistor	THT	yes
+to 5	transistor	THT	yes
 to 3	transistor	THT	yes
 to 126	transistor	THT	yes
 to 247	transistor	THT	yes
