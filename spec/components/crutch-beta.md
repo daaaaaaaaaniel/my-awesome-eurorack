@@ -33,7 +33,7 @@ Capitals never matter in these patterns.
 
 - A BOM without references isn't recognised if its file has another name, such as `parts.csv`.
 - If a PDF contains a schematic and a BOM, but its name only says `schematic`, the program doesn't read the BOM.
-- A short BOM in a PDF with another name isn't recognised, for example in the assembly guide of a small module. The extraction report names each PDF that has such rows, but fewer than eight.
+- A short BOM in a PDF with another name isn't recognised, for example in the assembly guide of a small module. For each PDF that has such rows, but fewer than eight, the document list (`documents.tsv`) says so.
 
 # Step 2: Extract the components
 
@@ -294,7 +294,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
-- **If no column has the references,** but a column with the unclear heading 'Part', 'Parts' or 'Name' has references in at least half of its filled cells and in at least three of them, it contains the references. Here too, it doesn't matter how often one occurs. In this column, only words that look like references count. A cell without any, such as `WASHER M3*1`, is a description (seen in p387).
+- **If no column has the references,** but a column has the unclear heading 'Part', 'Parts' or 'Name', it contains the references if at least half of its filled cells, and at least three, consist only of references. For this count, the letters of each reference have to be in `reference-letters.tsv`, because such a column often contains names of parts, such as `TL072`. Here too, it doesn't matter how often a reference occurs. In this column, only words that look like references count. A cell without any, such as `WASHER M3*1`, is a description (seen in p387).
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes. Its few filled cells don't give it another meaning either.
 - **'Most cells'** means more than half of them.
@@ -315,7 +315,8 @@ Rows without a reference don't count here. If both are true, all numbers in this
 |---|---|---|---|
 | `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
 | `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
-| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | description; value | 'Name' is unclear, and `R1` is there twice. So its usual meaning counts |
+| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | 'Name' is unclear, but all its cells are references |
+| `Name; Qty` | `TL072 op amp; 2 / BC547 transistor; 4 / LM358 op amp; 1` | description; quantity | names of parts that look like references |
 | `#; Part` | `2x; red knob / 4x; screw` | quantity; description | 'Part' is unclear, and its cells have no typical form |
 | `Designator; Comment` | `C1; / C2; / U1; LQFP-64` | reference; - | only one of three cells is filled, so these are notes and not values |
 | `Designator; Details` | `R1; 0805 / C1; 0603` | reference; footprint | 'Details' is unclear, and the cells are packages |
@@ -374,7 +375,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 | `R3,5,9,11` | 4 | R3 R5 R9 R11 | |
 | `R1, R2, R4-12` | 11 | R1 R2 R4 R5 R6 R7 R8 R9 R10 R11 R12 | |
 | `J1-3` | 3 | J1 J2 J3 | |
-| `LED3-10` | 2 | LED3-10 | the quantity doesn't match a range |
+| `LED3-10` | 2 | | the quantity doesn't match a range, so only the quantity counts |
 | `C_LED, R_LED` | | C_LED R_LED | |
 | `A:R8, B:R8` | | A:R8 B:R8 | |
 | `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
