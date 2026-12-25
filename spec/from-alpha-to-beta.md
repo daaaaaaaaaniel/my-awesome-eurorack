@@ -85,13 +85,12 @@ A fix can repair one module and break another. Testing everything each time can 
 
 ## When is the beta finished?
 
-- It is 'at parity or superior to the old codebase' (d, 2026-12-24). That means (agreed with d, 2026-12-25):
-  - **No right result gets lost.** If the old scripts had a right answer, the new program has it too. More good answers elsewhere don't make up for a lost one.
-    - **An answer that a person worked out stays** (d, 2026-12-25), with a note that a person decided it and what it is based on. Some right answers come from something that the program can't read, such as a drawing. If the program has no answer there, its blank doesn't replace the person's answer, so nothing is lost.
-    - **This doesn't excuse a fault** (the coordinator's reading, not d's words). If the program can read the document but gets it wrong, that is still a fault. And if it finds another answer than the person, that is a difference like any other: somebody explains it, and the maker's documents decide.
-  - **There are no new wrong results.** If the old and the new result differ, [the maker's documents decide](#who-is-right-when-two-results-differ) which one is right.
-  - **Each kind of result is judged separately.** Better results of one kind don't make up for worse ones of another kind. The program's own page says which kinds it has.
-  - **The details count too,** not only the final answer. A right answer can be made from wrong data.
-  - **It works reliably.** It isn't slower than the old scripts, two runs with the same input give the same results, and it says so if it couldn't read something.
-- Every difference from the old results is explained, d has seen the differences, and d says yes.
-- Each program can add its own conditions on its own page.
+The beta should be 'at parity or superior to the old codebase' (d, 2026-12-24). It is finished when all of this is true (d went through these points on 2026-12-25):
+
+1. **The new program can read more modules than the old scripts on `main`.** The program's own page says when a module counts as read.
+2. **No new wrong results have come in.** Where the old and the new result differ, [the maker's documents decide](#who-is-right-when-two-results-differ) which one is right, not the old table.
+3. **All kinds of results are as good as today or better.** Better results of one kind don't make up for worse ones of another. The program's own page names the kinds.
+4. **The data behind a result is right too.** It isn't enough that the final answer is right.
+5. **The program works reliably.** It isn't slower than the old scripts, two runs give the same results, and it says so if it couldn't read something.
+6. **d has approved the change.** Before that, an agent finds out for each changed result whether it is a correction or a mistake. d gets a short summary of the reasons with a few examples, not a long list.
+7. **The new program has replaced the old scripts.** The program's own page says what that includes.

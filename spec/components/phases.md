@@ -132,21 +132,24 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A check that no component was missed.** The program counts the components of each document a second time in a simpler way. In a board, a schematic or an iBOM, it searches for the word that every component begins with. In a table, it counts the filled rows. If the second count is higher than the number of components or rows that the program has read or knowingly skipped, it has missed something. It then treats the document as unreadable.
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
-    - **Answers that a person worked out** [stay in the main table](../from-alpha-to-beta.md#when-is-the-beta-finished) if the program has none, for example for p1267, whose only documents are drawings.
+    - **Answers that a person worked out** stay in the main table (d, 2026-12-25), with a note that a person decided it and what the answer is based on. Some right answers come from something that the program can't read, such as the drawings of p1267. If the program has no answer there, its blank doesn't replace the person's answer.
     - **Not decided:** how the script recognises such an answer. The table has no field for it. Today, only the wording of the evidence (`comp_basis`) shows that an answer doesn't come from the program. Often it also doesn't say whether a person or an agent worked it out (for example p134, p135 and p137), and d's decision is about a person.
   - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
 - **What it perhaps adds, or else a later version:**
   - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24). The program already counts such a part if its footprint says that it is for wires, and [crutch-beta.md](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how it recognises it. All others are still missing.
     - **What makes it difficult:** one pad isn't one part. A pot has two or three pads, a pad for ground has no part of its own, and some wires only lead to another board of the module. Pads for testing look the same, but aren't parts. Often the file doesn't say which part a pad belongs to.
     - **Not decided:** how the BOM shows these parts. Today's BOMs from Eagle boards list the pads separately, after the parts of each board. Without a solution, the new BOMs would show less than today's.
-- **Acceptable faults:** a single blank with its reason. But the number of blanks counts too (see 'Finished when'). A wrong result is a fault that gets corrected. This also holds for the parts table: if the program takes a chip for a jack, that is wrong, even if the THT/SMD answer stays the same (d, 2026-12-25).
+- **Acceptable faults:** a blank with its reason. A wrong result is a fault that gets corrected. This also holds for the parts table: if the program takes a chip for a jack, that is wrong, even if the THT/SMD answer stays the same (d, 2026-12-25).
 - **Where its results go:** into the main table and onto the website.
 - **Finished when:**
-  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished). The kinds of results that are judged separately are the THT/SMD answers, the parts table, the generated BOMs and the assembly grades (d, 2026-12-25)
-  - more modules have a THT/SMD answer than with the old scripts on `main`, so fewer are blank. d, 2026-12-25: 'fewer blanks/more readable modules than the old `main` scripts'. An answer only counts if the maker's documents support it, because a guess is worse than a blank. More answers also don't make up for a right one that gets lost, or for a new wrong one
-  - everything that reads a replaced file reads the new one, also the website and the script for the backup. Otherwise the backup misses files and nobody notices
-  - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
-  - the replaced scripts are gone, and `CLAUDE.md` describes the new program
+  - it meets [the conditions for every beta](../from-alpha-to-beta.md#when-is-the-beta-finished). For this program, they mean:
+    - **Read:** a module counts as read if the program can find out from the maker's documents which components it has. This isn't about the THT/SMD answer (d, 2026-12-25).
+    - **The kinds of results** are the THT/SMD answers, the parts table, the generated BOMs and the assembly grades.
+    - **The data behind a result** are the components. It isn't enough that the module's THT/SMD answer is right.
+  - the new program has replaced the old scripts:
+    - the main table, the website and the backup use its results. Everything that reads a replaced file reads the new one. Otherwise the backup misses files and nobody notices
+    - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
+    - the old scripts are gone, and `CLAUDE.md` describes the new program
 
 ## Full version: what doesn't exist today
 
