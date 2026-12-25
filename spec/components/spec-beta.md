@@ -252,6 +252,7 @@ The program then has to find out what each column contains:
 
 1. **If the heading is known,** the column contains what the heading says, because the maker has written it there for this purpose. The word list `field-names.tsv` says what the known headings mean. Makers spell the same heading in different ways, such as `Part-No.` and `part no`. [crutch-beta.md](crutch-beta.md#spelling-of-headings-and-cells) says which spellings count as the same.
 2. **If the heading isn't known, or if there is none,** the program looks at the cells. References, values, footprints, quantities, tolerances, voltages and powers have a typical form, such as `R1`, `10k` or `0805`. [crutch-beta.md](crutch-beta.md#forms-of-the-cells-in-a-column) describes these forms. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
+3. **If the heading is unclear,** the cells count first, and then what the heading usually means. For example, some makers write 'Part' above the references, and others above a description such as 'pin header'. The word list `unclear-field-names.tsv` says which headings are unclear, and what they usually mean. First, the program treats such a heading as if it weren't known. If the cells don't show what the column contains, the usual meaning counts, but only if no other column already contains this information. If two unclear headings mean the same, the left one counts.
 
 There are three exceptions. Everything is counted with references and quantities, so for these two, a heading alone isn't enough. And the form of a value is so clear that it counts more than a heading:
 
@@ -344,8 +345,9 @@ The document list from step 1 says which documents belong to the module. Often t
 4. **Old versions:** if a maker has published several versions of a document, such as `v1/main` and `v2/main`, it leaves out all but the newest version (d, 2026-09-26), because that is the one that somebody would build today. [This pattern](crutch-beta.md#versions) recognises them. If an old version has other contents than the newest one, the program also leaves out all identical copies of the old version, whatever their paths are, because they are just as old.
 5. **Identical copies:** if several documents have exactly the same contents, it leaves out all but one. It keeps one whose saved information is up to date, if there is one (see step 2). If there are several, it keeps one that isn't new, because somebody has already decided that it belongs to the module (see step 1). If there are still several, it keeps the one whose path comes first in the alphabet.
 6. **The same board in two files:** some makers publish a board a second time with small changes, or publish the whole board and also its two halves. Components that are drawn in two files should count only once (d, 2026-12-23). Otherwise, somebody could order them twice. So if the components of a board are already on a larger board of the module, the program leaves out the smaller one. Some makers also draw the front panel as a board, and put the jacks and pots of the main board on it a second time to show where they sit. The program leaves out such a drawing too. [This pattern](crutch-beta.md#the-same-board-in-two-files) recognises both.
+7. **The same BOM in two files:** many makers publish a BOM in several file formats, or a complete one and another one for the factory. Here too, components that are listed in two files should count only once. So if the components of a BOM are already in a larger BOM of the module, the program doesn't count the smaller one. But the smaller one still [completes the larger one](#which-documents-does-the-program-use-for-the-answer), and its part numbers and order numbers count too. For example, a BOM for the factory often names order numbers that the other one lacks. [This pattern](crutch-beta.md#the-same-bom-in-two-files) recognises such BOMs.
 
-The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable.
+The order matters. For example, if the maker hasn't drawn the newest version of a board yet, the program uses the version before it. A document that was left out has no effect on the results in step 4, also if it is missing or unreadable. The only exception is a smaller BOM that completes a larger one.
 
 The program uses all documents that are left:
 
@@ -465,12 +467,14 @@ The same package can also be spelled in different ways. For example, spreadsheet
 
 The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch-beta.md](crutch-beta.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
 
+A row that only contains a quantity doesn't stand for a component, because it doesn't say what it is. In most cases, the quantity is the total of the other rows, or the row stands for the holes in a front panel. A title above the row doesn't change that. The extraction report says how many rows were left out.
+
 ## What is in the parts table?
 
 `parts-table.tsv` looks like a BOM: components of a document that are equal in everything except their references share one line. Each line contains:
 
 - the module, the document and the kind of document
-- whether the program uses this document for the module. The parts table also contains the components of documents that aren't used, such as older versions
+- whether the program uses this document for the module, doesn't use it, or only uses it to complete a larger BOM. The parts table also contains the components of documents that aren't used, such as older versions
 - every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. Such a row keeps a line of its own, because two mistakes could cancel each other out. The assembly grade needs to see if two components have the same reference
 - the fields from step 2, except the position and the rotation
 - the kind of component, and whether it is `SMD`, `THT`, `SMD or THT` or unknown
