@@ -52,6 +52,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *What our saved list can't show*
 
+- The components in a schematic that only exists as a PDF. If a module has nothing else, its answer stays blank (p134, p135 and p137).
 - Documents that a maker published somewhere else, for example on a website, or in another repo that the maker's repo only links to. The program calls them 'not available'.
 - What a maker has changed since our other scripts saved the list.
 - Some files of a deleted repo, if our saved list of that repo is only partial.
@@ -66,7 +67,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *Modules with boards in several repos*
 
-- `places.tsv` has only one local repo for each module. One module (p29) has its boards in two repos, so the program finds only a part of them.
+- One module (p29) has its boards in two repos, and `places.tsv` only names one of them yet. So the program finds only a part of them.
 
 *Modules that share a board*
 
@@ -75,7 +76,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
-- When the maker's BOM covers only one of several boards, the program makes no BOM for the others.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
@@ -170,7 +170,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
-- **`places.tsv`** has one line for each module. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. In our repo, `data/same-hardware.tsv` says which modules these are. At the moment, there are 12 in four groups, for example p904 to p909.
+- **`places.tsv`** has one line for each module, or several if its files are in several local repos. `data/more-places.tsv` in our repo names these other repos. At the moment, this only concerns p29, whose two boards are in repos of their own. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. In our repo, `data/same-hardware.tsv` says which modules these are. At the moment, there are 12 in four groups, for example p904 to p909.
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo. It is filled from two tables in our repo: `data/skips.tsv`, and `data/components-skips.tsv` for files that only the component program should leave out.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:

@@ -198,6 +198,7 @@ slide potentiometer	panel hardware	THT
 slide pot	panel hardware	THT	
 potentiometers	panel hardware	THT	
 heatsink	accessory		
+elast pad	accessory		
 heat sink	accessory		
 screw	accessory		
 standoff	accessory		
@@ -240,6 +241,8 @@ board outline	not a component
 solder jumper	not a component		
 solder bridge	not a component		
 solderjumper	not a component		
+gs 3	not a component		
+gs 2	not a component		
 pcb outline	not a component		
 kibuzzard	not a component		
 array	other		
