@@ -154,10 +154,10 @@ def supplier_sources(board,docs):
             or (d['kind']=='placement file' and d['placement_board']==board['document']))]
 
 
-def grade(module,board,docs,parts,excluded):
+def grade(module,board,docs,parts,excluded,helping=()):
     if board is None:
         return dict(module=module,reason='not available',**evidence(docs,[],excluded))
-    sources=supplier_sources(board,docs)
+    sources=supplier_sources(board,[*docs,*helping])
     info=evidence(docs,[board]+sources,excluded)
     info['new']=board['new']
     result=dict(module=module,board=board['document'],**info)
@@ -208,10 +208,12 @@ def grade(module,board,docs,parts,excluded):
 # spec-beta.md: When the program runs again
 def calculate(module,all_docs,all_parts,old,stamps):
     docs=[d for d in all_docs if d['used']=='yes']
+    # A smaller BOM isn't counted, but it completes the larger one, and its order numbers count.
+    helping=[d for d in all_docs if d['used']=='completes']
     excluded=join(d['document'] for d in all_docs if d['why'].startswith(('solder stencil','front panel')))
     parts=defaultdict(list)
     for row in all_parts:
-        if row['used']=='yes':
+        if row['used'] in ('yes','completes'):
             parts[key(row)].append(row)
     cache={}
     def reuse(label,inputs,compute):
@@ -224,7 +226,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
     kind,selected,rows,reason=choose(docs,full)
     chosen={key(d) for d in selected}
     fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
-    selected_too=selected+[d for d in docs if key(d) in fillers]
+    selected_too=selected+[d for d in docs+helping if key(d) in fillers]
     details=evidence(docs,selected_too,excluded)
     shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
     names=join(d['document'] for d in selected_too)
@@ -253,12 +255,12 @@ def calculate(module,all_docs,all_parts,old,stamps):
     boards=[d for d in docs if d['kind']=='board']
     for d in boards or [None]:
         label='grade/'+d['document'] if d else 'grade/'
-        sources=supplier_sources(d,docs) if d else []
+        sources=supplier_sources(d,docs+helping) if d else []
         fields=['document','kind','references','value']+NUMBERS
         reused=[ [p[k] for k in fields] for p in parts_of(sources,parts)
                 if p['kind']=='placement file' or any(p[k] for k in NUMBERS)]
         reuse(label,[stamps['grade'],d,parts[key(d)] if d else [],sources,
-                     evidence(docs,[],excluded),reused],lambda:grade(module,d,docs,parts,excluded))
+                     evidence(docs,[],excluded),reused],lambda:grade(module,d,docs,parts,excluded,helping))
     return cache
 
 

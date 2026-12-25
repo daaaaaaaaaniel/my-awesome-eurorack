@@ -174,7 +174,7 @@ class Scan:
         # spec-beta.md: When the program runs again. Fingerprints are supplied by the
         # index. Look for copies on every run, even when the hashes did not change.
         common = code_stamp('common','find','sources')
-        table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.cells,
+        table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.unclear, self.words.cells,
                         sorted(self.words.packages), self.words.plain, sorted(self.words.letters)])
         stamps = {'json':code_stamp('designs'),'schematic':code_stamp('kicad'),
                   'gerbers':code_stamp('patterns')}

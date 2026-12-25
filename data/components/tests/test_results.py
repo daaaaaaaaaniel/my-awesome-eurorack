@@ -77,6 +77,25 @@ class Choice(unittest.TestCase):
         self.assertEqual(left(panel+[('J9','','S_JACK','no')]),{})                       # a jack that no other board has
         self.assertEqual(left(panel+[('R1','22k','R_Axial','no')]),{})                   # not only panel hardware
 
+    def test_same_bom_in_two_files(self):
+        c=pt.Classifier()
+        def bom(name,rows):
+            base=dict.fromkeys(pt.DETAIL+['references','quantity'],'')
+            return (dict(document=name,kind='BOM',status='readable',fingerprint=name,new='no',files=[]),
+                    [dict(base,references=r,value=v,footprint=f,quantity=q) for r,v,f,q in rows])
+        def used(*boms):
+            return {d['document']:d['used'] for d in pt.build_module('p1','o/r',boms,c)['docs']}
+        full=[(f'R{i}','10k','','') for i in range(1,21)]+[('C1','100n','','')]
+        self.assertEqual(used(bom('all.csv',full),bom('factory.csv',[('R1','10K','0603',''),('R2','10k','0603','')])),
+                         {'all.csv':'yes','factory.csv':'completes'})
+        self.assertEqual(used(bom('all.csv',full),bom('b.csv',[('R1','22k','','')])),{'all.csv':'yes','b.csv':'yes'})
+        # Without references, a BOM is never a copy. Equally many: not a PDF, then the one that says more about soldering.
+        self.assertEqual(used(bom('all.csv',full),bom('b.csv',[('','10k','','20')])),{'all.csv':'yes','b.csv':'yes'})
+        self.assertEqual(used(bom('a.pdf',full),bom('b.csv',full)),{'a.pdf':'completes','b.csv':'yes'})
+        self.assertEqual(used(bom('a.csv',full),bom('b.csv',[(r,v,'0603',q) for r,v,_,q in full])),{'a.csv':'completes','b.csv':'yes'})
+        # A copy of a copy doesn't count as larger; it is compared with the BOMs that were kept.
+        self.assertEqual(set(used(bom('a.csv',full),bom('b.csv',full[:10]),bom('c.csv',full[:3])).values()),{'yes','completes'})
+
     def test_version_comparison(self):
         first=patterns.version('A/REV 2.0/main-v1b.kicad_pcb')
         second=patterns.version('a/rev2/main_v1a.kicad_pcb')

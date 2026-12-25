@@ -219,7 +219,8 @@ def extract_tables(plan, kind, out):
             if raw and qty is None:
                 out.warnings.add('invalid quantity '+raw)
             refs = references(ref,qty) if kind=='BOM' else ([ref] if ref else [])
-            if not refs and (qty is None or kind!='BOM'):
+            # spec-beta.md: How many components does a row of a BOM stand for? (A quantity alone doesn't say what it is.)
+            if not refs and (qty is None or kind!='BOM' or not any(v and k not in ('ignore','quantity') for _,k,v in fields)):
                 out.skipped += 1
                 continue
             row = {}
@@ -321,6 +322,12 @@ def analyse(headings,rows,words):
     for i,k in enumerate(inferred()):
         if not heads[i]:
             keys[i]=k
+    # An unclear heading only counts if the cells don't show what the column contains.
+    for i,name in enumerate(names):
+        meaning = words.unclear.get(norm(name))
+        if meaning and not heads[i] and keys[i] is None and meaning not in keys and any(cols[i]):
+            keys[i]=meaning
+    for i in range(len(keys)):
         if keys[i] is None and (names[i] or any(cols[i])):
             issues.setdefault(i,'ambiguous or already named' if forms[i] else 'unrecognised')
     names = [n or f'column {i+1}' for i,n in enumerate(names)]

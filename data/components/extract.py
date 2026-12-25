@@ -21,8 +21,9 @@ from sources import exclusion, extension, load_member
 def dependencies(words):
     base = code_stamp('extract','common','sources')
     fields = digest([base,words.cells,words.fields])
+    unclear = sorted(words.unclear.items())
     return {
-        'table': digest([fields,sorted(words.packages),words.plain,sorted(words.letters),code_stamp('tables','patterns')]),
+        'table': digest([fields,unclear,sorted(words.packages),words.plain,sorted(words.letters),code_stamp('tables','patterns')]),
         'gerbers':digest([base,code_stamp('patterns','gerbers')]),
         'iBOM':digest([fields,code_stamp('ibom')]),
         'kicad':digest([fields,code_stamp('kicad')]),

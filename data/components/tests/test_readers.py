@@ -46,6 +46,19 @@ class Readers(unittest.TestCase):
         with self.assertRaises(common.Problem):
             patterns.references("A1-A999999999")
 
+    def test_unclear_headings(self):
+        keys=lambda *table: tables.analyse(list(table[0]),[list(r) for r in table[1:]],self.words)['keys']
+        # The cells count first, then the usual meaning, but only if no other column has it. The left one counts.
+        self.assertEqual(keys(('Part','Value'),('R1','10k'),('C1','10n')),['reference','value'])
+        self.assertEqual(keys(('Qty','Part'),('2','red knob'),('4','screw')),['quantity','description'])
+        self.assertEqual(keys(('Reference','Description','Part'),('U1','an op amp','see text'),('D1','a diode','see text')),
+                         ['reference','description',None])
+        self.assertEqual(keys(('Reference','Component','Type'),('U1','op amp','quad'),('D1','diode','fast one')),
+                         ['reference','description',None])
+
+    def test_rows_with_only_a_quantity(self):
+        self.assertEqual(self.bom('Reference,Value,Qty\nR1,10k,1\nKnobs,,\n,,24\n,screw,4\n','csv'),[('R1','1',''),('','4','Knobs')])
+
     def test_kicad_expressions(self):
         tree = lambda text: kicad.tree(text,'kicad_pcb')
         self.assertEqual(tree('(kicad_pcb (at 1 2) (a "b (c) \\" d" e) (zone (pts (xy 1 2)\n (xy 3 4)) (x 1)))'),

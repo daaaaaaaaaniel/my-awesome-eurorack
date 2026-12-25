@@ -135,6 +135,7 @@ class Words:
         self.files = {r['extension']: (r['what to do'], r['can be'].split(', '))
                       for r in rows('file-types')}
         self.fields = {norm(r['name']): r['meaning'].replace(' ', '_') for r in rows('field-names')}
+        self.unclear = {norm(r['name']): r['meaning'].replace(' ', '_') for r in rows('unclear-field-names')}
         self.cells = {r['cell'].casefold(): r['meaning'] for r in rows('cell-words')}
         self.packages = {r['word'] for r in rows('component-words') if r['package'] == 'yes'}
 

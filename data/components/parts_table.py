@@ -9,7 +9,7 @@ import re
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, state_dir, tsv)
 from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, quantity, pot_letter, references, resistance, valkey, version, word_tokens)
+                      name_reason, placeholder, placement_choice, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware').split()
@@ -281,9 +281,21 @@ def select_documents(docs):
         if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
             d['why']='front panel drawn a second time'
             kept.remove((d,sig))
+    # crutch-beta.md: The same BOM in two files
+    boms = [(d,d['bom']) for d in active() if d['kind']=='BOM' and d['status']=='readable' and d.get('bom')]
+    larger,completing = [],[]
+    for d,values in sorted(boms,key=lambda b:(-len(b[1]),b[0]['document'].lower().endswith('.pdf'),-b[0]['known'],b[0]['document'])):
+        same = next((other for other,v in larger if same_bom(values,v)),None)
+        if same:
+            d['why']='same BOM as '+same['document']
+            completing.append(d['document'])
+        else:
+            larger.append((d,values))
     # spec-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
+        if d['kind']=='BOM' and d['document'] in completing:
+            d['used']='completes'
         if d['kind']!='placement file':
             continue
         if d['why'] or d['status']!='readable':
@@ -341,6 +353,13 @@ def build_module(module,repo,evidence,classifier):
         real = [g for g in groups if g['component_kind']!='not a component']
         d['panel_only']=(all(g['component_kind']=='panel hardware' for g in real) and
                          sum(g['count'] for g in real if g['connected']=='no')*2>sum(g['count'] for g in real))
+        if d['kind']=='BOM':
+            d['bom'],d['known'] = defaultdict(set),0
+            for g in real:
+                if g['component_kind']!='accessory':
+                    d['known']+=g['count'] if g['soldered']!='unknown' else 0
+                    for ref in filter(None,map(refkey,json.loads(g['references']))):
+                        d['bom'][ref] |= {valkey(g['value'])}-{''}
         d['points']=[]
         if d['kind'] in ('board','placement file'):
             for g in groups:

@@ -538,6 +538,16 @@ def contained(small,large):
             and (values & large[2]).total()*2>=n)
 
 
+# crutch-beta.md: The same BOM in two files
+def same_bom(small,large):
+    """Two dictionaries: reference -> its values."""
+    both = small.keys() & large.keys()
+    valued = [ref for ref in both if small[ref] and large[ref]]
+    return (len(small)>0 and len(both)*10>=9*len(small)
+            and sum(bool(small[ref] & large[ref]) for ref in valued)*4>=3*len(valued)
+            and (len(valued)*2>=len(small) or len(both)*10>=9*len(large)))
+
+
 # crutch-beta.md: Boards and their placement files
 def placement_choice(scores,n):
     top = max(scores.values(),default=0)

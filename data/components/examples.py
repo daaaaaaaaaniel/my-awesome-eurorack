@@ -98,6 +98,18 @@ def selected(docs):
     return ', '.join(sorted(d['document'] for d in docs if d['used']=='yes'))
 
 
+def boms_used(boms):
+    docs = []
+    for text in boms.split('; '):
+        name,content = text.split(': ')
+        values = {}
+        for group in content.split(', '):
+            refs,_,value = group.partition(' ')
+            values.update({r:{valkey(value)}-{''} for r in references(refs)})
+        docs.append(dict(document(name,name),kind='BOM',bom=values,known=0))
+    return selected(docs)
+
+
 def documents_used(documents):
     return selected([document(*p.split(': ')) for p in documents.split(', ')])
 
@@ -144,6 +156,6 @@ def answer_with_gerbers(components,gerbers):
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
-           completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
+           completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)
