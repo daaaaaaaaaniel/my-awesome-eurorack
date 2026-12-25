@@ -73,12 +73,28 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
-- The answers `THT` of twelve modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p883 and p1153). No board confirms them.
+- The answers `THT` of thirteen modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). For twelve of them, somebody has looked at other evidence that the program can't read, and it shows THT too (2026-12-25). For p1153, there is none: its BOM names no package for 17 capacitors, and there is no photo and no board.
+  - **Photos of all parts, or of the finished board:** p597, p604, p605, p609, p611, p613, p614 and p640. In p616, the photo shows the empty board, and all of its pads are drilled.
+  - **Other documents:** drawings of the board (p268), a second BOM that names the packages (p292), and an assembly guide with photos of each step (p883).
+- The program doesn't look at photos or at drawings of a stripboard, although they can settle an answer that the BOM leaves open. A person has to check whether the picture shows the same circuit: in the folder of p597, the stripboard drawing `PT2399+DIY+DELAY.jpg` belongs to a simpler delay (d found it, 2026-12-25).
+- A BOM can say that a chip gets a socket, for example 'TL074 Quad Opamp (and 14 pin ic socket)' (p597). Then the chip is THT, but the program doesn't use this.
+- A shop's page says how a part is soldered, but the program doesn't open any pages. d settled the TL074 of p597 in this way (2026-12-25): the BOM links to a search at the shop Rapid, which sells the `TL074CN` with the package `DIL-14`, so it is THT. In 18 modules without an answer, the BOM has links to shops, or part numbers or order numbers for parts that are still open: p245, p379, p417, p419, p497, p562 to p565, p567 to p571, p869, p1094, p1105 and p1112. Somebody could look these up by hand. The full version is meant to connect the parts with the shops anyway.
+- The program doesn't read files with the extension `.BOM`, which some versions of Eagle write. `ClockDelay.BOM` (p292) names a package for every component.
+- The EasyEDA files and gerbers of p640 are in `.zip` files with a password, so nobody can read them without it.
+- The BOM of p805 belongs to no module in `places.tsv`, so the answer stays blank. The file is called 'Dual Power', but the schematic 'DualPower'. The BOM only names THT parts.
+- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
+- Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
+- About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
 - In some PDFs, the program loses most of the columns, so only the references are left (seen in p380, p417, p425, p474, p883 and p1108).
 - A BOM that lists an SMD and a THT option in one table is read as one build.
+- In six BOMs of one maker, a table about the pins of a chip stands beside the components, and the program takes one of its rows for the headings (p562, p563, p569, p571, p869 and p1094).
+- Some headings aren't in the word list, although their cells are useful: `Tech` and `SMD, BGA, LCC, OR TH` stand above cells such as `SMD`, and `嘉立创元件编号` stands above the order numbers of LCSC (p72). The heading `SMT Type` is in the list, but its cells say something else, such as `Extend`.
+- In p72, the BOM and the board write the value of the same connector differently, `2X8PIN` and `CONN_2X8_SMD_HW`. So the program doesn't recognise the component, and the board loses its order number and gets a lower grade.
+- Two BOMs count for a module although it isn't clear that they belong to it: the one for the other power supply in `modules/01-psu/supplementary/` (p535), and the experimental board of p540. The latter belongs in `data/components-skips.tsv`.
+- A better way to read the BOMs of three modules by the same maker is written down, but two of their answers are still open, because `S-V` isn't known as a package (p417 and p419).
 - A row with the quantity 0 leaves the answer open (seen in p379).
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
@@ -107,6 +123,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
     - **How they do this** is in [spec-beta.md](spec-beta.md#which-documents-does-the-program-use-for-the-answer). What has already been tried, and what didn't work, is in [trials.md](trials.md).
     - **Not solved:** how the program recognises that two documents belong to different versions of a board. Until then, the same reference and value have to be enough.
+  - **Knowledge about parts that passes from one module to another.** [A part number or an order number](spec-beta.md#what-can-a-part-number-from-another-module-show) that is in documents of several modules fills the blank fields. This was planned for the full version, but d has moved it into the beta (2026-12-25). In a trial, it filled SMD or THT for 223 lines in 59 modules, but no blank answer.
   - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
     - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
     - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
@@ -132,7 +149,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it contains** (d, 2026-12-23; the list isn't complete):
   - one consolidated list of all parts, each matched to distributors such as Tayda, Digi-Key and LCSC
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
-  - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
 - **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
 - **When the work on it begins:** when the beta is finished, also if the beta still uses the crutch. The beta stays in use while the full version is being developed (d, 2026-12-24).
@@ -199,3 +215,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - Whether logos should be counted.
+- How the main table shows modules whose maker has only published a schematic that names no packages, about 125 modules. In the main table, the column `components` has no precedent for this case: it can stay blank or get a label of its own, such as `no layout`. d was asked on 2026-12-25.
+- Whether the program may use the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). d asked first whether other documents can settle these modules (2026-12-25), and for twelve of thirteen they do. So the question only decides p1153 and modules that are added later. Until d answers, the pattern stays on the page.

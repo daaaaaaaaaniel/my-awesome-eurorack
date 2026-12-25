@@ -45,13 +45,23 @@ Capitals never matter in these patterns.
 
 **Gap:** the program [reads BOMs in PDFs](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but a PDF only contains text at certain places on a page. It doesn't say where a column begins. The same is true of text files that separate their columns only with spaces, such as KiCad's `.pos` files.
 
-**Pattern:**
+**Pattern:** the program reads a text file in the first way. It reads a PDF in both ways and uses the table in which more components have a value, a footprint or a description. Each of the three counts once for each component. If both tables have equally many, the first one counts.
+
+**First way, with spaces:**
 
 1. The program turns a PDF into text with `pdftotext -layout`, which keeps the distances between the words. It uses a text file as it is.
 2. In each line, two or more spaces separate two cells.
 3. The line with the most cells shows where the columns are. If several lines have equally many, the first of them counts.
 4. If another line has the same number of cells, they fill the columns in order. If it has fewer, each cell goes into the column that is nearest to it. If a cell touches several columns, it goes into the one with which it shares the most space, and if that is equal, into the left one. If two cells end up in the same column, they are joined with a space.
 5. Two narrow columns can run into each other, so that the number of the row or the quantity stands in front of the references, as in `7 C13` or `2 D1, D2`. If the cell for the references is empty, and exactly one other cell of the row consists of a number and then one or more references, these are the references of the row. Here, only references with letters from `reference-letters.tsv` count, because names of parts can look the same, such as `19 AS2164`. The program doesn't use the number.
+
+**Second way, with the positions of the words:**
+
+1. `pdftotext -bbox` says where each word stands on the page. Words whose middle is at about the same height form a line. The difference may be up to 45% of the height of the smaller word.
+2. The program finds out how wide the usual space between two words is in this document. It is the smallest width that at least 8% of all spaces have. Widths count as equal if they differ by at most 2% of the height of the text. If the document has fewer than 20 spaces between words, a quarter of the height of the text counts.
+3. A space that is wider than 1.7 times the usual one separates two cells. This limit is at least 22% of the height of the text, and at most 100%.
+4. A narrower space also separates two cells if the next word begins exactly where a column begins. A column begins where at least 12% of all lines with three or more cells have the beginning of a cell, and at least three lines. This is how the program separates columns that almost touch each other.
+5. Points 3 and 4 of the first way then say which column each cell belongs to.
 
 **What it gets wrong:**
 
@@ -66,7 +76,7 @@ Capitals never matter in these patterns.
 **Pattern:**
 
 - **Headings:** the row that contains the most known headings. If several rows contain equally many, the first of them counts. If no row contains any, the table has no headings.
-- **Beginning:** the row below the headings, or the first row if there are none. If the same headings are there again further down, a new table begins there.
+- **Beginning:** the row below the headings, or the first row if there are none. If the same headings are there again further down, a new table begins there. The program then looks at the rows of all these tables together to find out what each column contains, because a table with only two or three rows often doesn't show it.
 - **End:** an `.html` or `.md` file shows by itself where each table ends. Every other file, and each sheet of a spreadsheet, counts as one table, even with empty rows in between.
 
 **What it gets wrong:**
@@ -197,6 +207,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
+- **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
 - **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth point. It contains a reference if at least one word is.
@@ -215,8 +226,9 @@ Rows without a reference don't count here. If both are true, all numbers in this
 |---|---|---|---|
 | `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
 | `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
-| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | -; value | the heading isn't known, and `R1` is there twice |
-| `#; Part` | `2x; red knob / 4x; screw` | quantity; - | |
+| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | description; value | 'Name' is unclear, and `R1` is there twice. So its usual meaning counts |
+| `#; Part` | `2x; red knob / 4x; screw` | quantity; description | 'Part' is unclear, and its cells have no typical form |
+| `Designator; Comment` | `C1; / C2; / U1; LQFP-64` | reference; - | only one of three cells is filled, so these are notes and not values |
 | `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
 
 They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows).
@@ -653,17 +665,25 @@ The column `component` contains what the names and pads say. All of these have a
 
 **Gap:** the components that a BOM leaves open [count as THT if its maker builds with THT parts](spec-beta.md#which-documents-does-the-program-use-for-the-answer). The BOM doesn't say this itself.
 
-**Pattern:** the program first lets the documents complete each other. Then the BOM names at least ten THT components of the kind `other`, and no component that is SMD or `SMD or THT`, whatever its kind. THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
+**Pattern:** the program first lets the documents complete each other. Then all three of these have to be true:
+
+- The BOM names at least ten THT components of the kind `other`.
+- It names no component that is SMD or `SMD or THT`, whatever its kind.
+- It names at least one chip or transistor. If it names none, it probably leaves out what the factory has already soldered.
+
+THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
 
 **What it gets wrong:**
 
 - If a BOM contains SMD components, but doesn't say so for any of them, they count as THT.
+- If a module has several boards, and we only have the BOM of the THT board, the module gets `THT` (would happen in p510 if its boards were missing).
 
 ### Examples: `rest_is_tht(components)`
 
 | components | result | Remark |
 |---|---|---|
 | `53 other THT, 7 other, 1 chip` | yes | |
+| `53 other THT, 7 other` | | no chip and no transistor, so the BOM is probably incomplete |
 | `9 other THT, 3 other` | | too few to be sure |
 | `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD parts |
 | `4 chip THT, 20 other` | | the resistors can be SMD |
@@ -707,6 +727,41 @@ The column `component` contains what the names and pads say. All of these have a
 | `LED current limiting resistor` | | 1k | R3 | other |
 | `Trimm resistor` | | 10k | R4 | panel hardware |
 | `Capacitor SMD 0805, square end terminal` | `C_0805` | 100n | C1 | other SMD |
+
+## Words in links
+
+**Gap:** the address of a link can [say something about a component](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but its words don't stand there as in a sentence.
+
+**Pattern:** the program takes everything after the name of the website. The characters `/`, `_`, `-`, `+`, `%`, `=`, `&`, `?` and `.` separate the words. It adds the words to the description of the component, and [the rules for descriptions](#words-in-descriptions) hold for them too. If a row contains nothing except numbers and a link, the program doesn't use the link. Otherwise, a row that only contains a price would count as a component.
+
+**What it gets wrong:** if a link leads to another version of the part, its words can be wrong. In most cases, the value or the footprint counts before that.
+
+## Full part numbers
+
+**Gap:** only [a full part number](spec-beta.md#what-can-a-part-number-from-another-module-show) stands for exactly one product, but it doesn't look different from a short one.
+
+**Pattern:** a number in the field `part_number` counts as full if it has at least six characters and contains both a letter and a digit. Spaces and capital letters make no difference. The fields `lcsc`, `mouser`, `digikey` and `tayda` always contain full numbers.
+
+**What it gets wrong:** `1N4148` and `TL074CN` both count as full, but the first one is sold in several packages. If the boards of several makers show different packages, the field stays blank. But if only one board shows the part, the program takes its package.
+
+## Package names of Proteus
+
+**Gap:** the program recognises packages by [words in the footprint](spec-beta.md#how-does-the-program-find-a-word-in-a-name), but the program Proteus has names of its own, in which a number shows the distance between the legs. For example, `RES40` is a resistor with 0.4 inches between its holes.
+
+**Pattern:** if the whole footprint is `RES`, `CAP` or `DIODE` with a two-digit number that ends in 0, or `ELEC-RAD` with a number, the component is THT. The kind is `other`, unless something else shows it. This only holds for footprints, and only for the whole name, because `CAP 10uF` in a value says nothing.
+
+The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5mm Lead Spacing)' stands beside `CAP20`, and '2.5mm Lead Spacing' beside `CAP10`.
+
+**What it gets wrong:** `CAP-10N` stays open, because its number is no distance (seen in p805). We have only seen all of these names from one maker.
+
+### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
+
+| footprint | value | reference | flat_pads | drilled_pads | result |
+|---|---|---|---|---|---|
+| `RES40` | 100K | R1 | | | other THT |
+| `CAP10` | 100pF | C1 | | | other THT |
+| `ELEC-RAD13` | 10uF | C4 | | | other THT |
+| | CAP 10uF | C5 | | | other |
 
 ## Names of libraries in footprints
 

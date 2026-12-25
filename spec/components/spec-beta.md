@@ -47,11 +47,11 @@ Each step reads only what earlier steps saved, never a later result.
 
 | What the program saves | Made from | Not affected by |
 |---|---|---|
-| **Saved components:** the relevant information about the components in each document | the documents and the word lists | which module a document belongs to |
-| **Parts table:** the components of each module, and what each one is | the saved components, the document list, and the word lists | components that were only moved on the board |
+| **Saved components:** the relevant information about the components in each document | the documents and the word lists | which module a document belongs to, and components that were only moved on the board |
+| **Parts table:** the components of each module, and what each one is | the saved components, the document list, the word lists, and [the part numbers of all modules](#what-can-a-part-number-from-another-module-show) | what the gerbers show |
 | **THT/SMD answer, generated BOMs, assembly grade** | the parts table and `module-documents.tsv`, which says what the gerbers show and which documents are missing or unreadable | each other |
 
-If something changes, the program makes only those things again that are made from it. For example, a new rule for the THT/SMD answer changes neither the saved components nor the parts table. One local repo never affects another.
+If something changes, the program makes only those things again that are made from it. For example, a new rule for the THT/SMD answer changes neither the saved components nor the parts table. One local repo only affects another through [the part numbers](#what-can-a-part-number-from-another-module-show) that both of them contain.
 
 ## The four steps
 
@@ -59,7 +59,7 @@ If something changes, the program makes only those things again that are made fr
 |---|---|---|---|---|
 | 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `skips.tsv`, `agent-paths.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
-| 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `module-documents.tsv` |
+| 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `part-numbers.tsv`, `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
 
 The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/`.
@@ -186,14 +186,16 @@ This section covers what the program saves, how it reads the different kinds of 
 
 The saved components of a local repo are in `saved/<owner>_<repo>.tsv`. Its lines record the document and the local repo where a component was found, but not the module that it belongs to.
 
-From a board, a schematic, an iBOM or a placement file, the program saves one line for each component. From a BOM, it saves one line for each row, because a row of a BOM can stand for several equal components. For example, a row with the references `R1-R4` and the quantity 4 becomes one line.
+From a BOM, the program saves one line for each row, because a row can already stand for several equal components, such as `R1-R4` with the quantity 4. If a row of a placement file names no position, the program leaves it out, and the extraction report says so. From all other documents, it saves one line for all components that are equal in everything except their references (d, 2026-12-25). For example, 40 equal resistors on a board become one line with 40 references.
+
+The program only saves what one of its results needs. It doesn't save the position of a component, for example. If we need something else later, the program can read the documents again, because we keep a copy of them (d, 2026-12-25).
 
 | Field | Example | Meaning |
 |---|---|---|
 | `local_repo` | `maker/synth-modules` | the local repo where the document is |
 | `document` | `vca/main.kicad_pcb` | the path of the document. For a schematic with several sheets, the path of the main sheet |
-| `references` | `R11`, or `R1-R4` from a BOM | |
-| `quantity` | `4` | how many components the row stands for. Only from BOMs |
+| `references` | `R11, R12, R15`, or `R1-R4` from a BOM | every reference that the document names, also one that occurs twice |
+| `quantity` | `4` | how many components the line stands for. In a BOM, this is the number that the maker wrote into the row |
 | `value` | `470R` | |
 | `footprint` | `Resistor_SMD:R_0805` | |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
@@ -201,18 +203,15 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
 | `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
 | `side` | `top` | the side of the board |
-| `x`, `y`, `unit`, `rotation` | `101.6`, `55.2`, `mm`, `90` | the position on the board, measured from the document's own zero point |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
 | `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number at each shop. `other_order_number` can hold several, each with the heading of its column |
 | `title` | `Resistors 0603` | the title above the component. Only from BOMs |
 | `description`, `tolerance`, `voltage`, `power` | `film resistor`, `1%`, `50V`, `1/4W` | |
 | `notes` | `the quantity is 4, but there are 3 references` | something that the program noticed about this component while reading |
 
-The beta doesn't use `x`, `y`, `unit`, `rotation`, `tolerance`, `voltage` and `power`. The program saves them because the full version will need them.
-
 Many BOMs have other columns too, such as prices or storage places, and some makers add fields of their own to the components in a board or a schematic. The program doesn't save these. It writes their names into the extraction report, except for names that the word list `field-names.tsv` marks with `ignore`, because these never say anything about a component. If a column that was left out turns out to be useful, we add its name to the word list `field-names.tsv`, and the program reads the documents again.
 
-The extraction report has one line for each document. It says whether the program could read the document and, if not, why. It also says which columns and fields it left out, how many rows it skipped, and what the gerbers show. For a board, it also records the zero point that the maker chose for placement files.
+The extraction report has one line for each document. It says whether the program could read the document and, if not, why. It also says which columns and fields it left out, how many rows it skipped, and what the gerbers show.
 
 ## How does the program read boards, schematics and iBOMs?
 
@@ -252,7 +251,7 @@ The program then has to find out what each column contains:
 
 1. **If the heading is known,** the column contains what the heading says, because the maker has written it there for this purpose. The word list `field-names.tsv` says what the known headings mean. Makers spell the same heading in different ways, such as `Part-No.` and `part no`. [crutch-beta.md](crutch-beta.md#spelling-of-headings-and-cells) says which spellings count as the same.
 2. **If the heading isn't known, or if there is none,** the program looks at the cells. References, values, footprints, quantities, tolerances, voltages and powers have a typical form, such as `R1`, `10k` or `0805`. [crutch-beta.md](crutch-beta.md#forms-of-the-cells-in-a-column) describes these forms. Everything else, such as descriptions, manufacturers, part numbers, order numbers and positions, has no typical form. The program only finds it with a known heading. If a known heading has already shown where an information is, the program doesn't look for it in other columns.
-3. **If the heading is unclear,** the cells count first, and then what the heading usually means. For example, some makers write 'Part' above the references, and others above a description such as 'pin header'. The word list `unclear-field-names.tsv` says which headings are unclear, and what they usually mean. First, the program treats such a heading as if it weren't known. If the cells don't show what the column contains, the usual meaning counts, but only if no other column already contains this information. If two unclear headings mean the same, the left one counts.
+3. **If the heading is unclear,** the cells count first, and then what the heading usually means. For example, some makers write 'Part' above the references, and others above a description such as 'pin header'. The word list `unclear-field-names.tsv` says which headings are unclear, and what they usually mean. First, the program treats such a heading as if it weren't known. If the cells don't show what the column contains, the usual meaning counts, but only if no other column already contains this information, and only if [enough cells are filled](crutch-beta.md#limits-for-the-columns-of-a-table). If two unclear headings mean the same, the left one counts.
 
 Some makers write `SMD` beside single components, in a column without a heading (seen in p209). A cell that only says `SMD` or `THT` can't mean anything else. So the program uses it for its row, whatever the rest of the column contains, unless a known heading says that the column contains something else. [crutch-beta.md](crutch-beta.md#forms-of-the-cells-in-a-column) says which spellings count.
 
@@ -285,6 +284,8 @@ The extraction report names every column that wasn't used for one of these reaso
 | | `R1; 10k; 22k / C1; 10n; 22n` | reference; -; - | two columns with values |
 
 A semicolon separates two columns, and ` / ` separates two rows. A `-` in the result means that the column isn't used. [crutch-beta.md](crutch-beta.md#examples-columnsheadings-rows) has more examples, for the patterns.
+
+The address of a link can also say something about a component, for example `thin-film-resistor-axial-0-6-w` in a link to a shop. The program adds these words to the description. [crutch-beta.md](crutch-beta.md#words-in-links) says how.
 
 The program also has to find the row with the headings, and the end of the table. [crutch-beta.md](crutch-beta.md#where-a-table-begins-and-ends) says how. If a table has no headings, the program treats every row as a row with components.
 
@@ -435,13 +436,15 @@ The program uses the first of these that is available:
 5. **The title above the component,** such as 'SMT parts' or 'Resistors 0603'. [This pattern](crutch-beta.md#titles-in-a-bom) says what counts.
 6. **The name of the file or of its folders,** such as `BOM_THT.xlsx`. It comes last, because it was written for the whole module. [This pattern](crutch-beta.md#files-and-folders-whose-name-says-tht) says what counts.
 
+7. **The part number or order number,** if [a board of another module](#what-can-a-part-number-from-another-module-show) shows how this part is soldered.
+
 If none of these is available, the program records that it is unknown whether the component is SMD or THT. This depends on the document: a board shows the pads of an LED, so there the answer is known. A BOM that only says `LED red` doesn't show it.
 
 ### How does the program find a word in a name?
 
 Names of footprints are often put together from several words, such as `LED_0805_red` or `R0805`. So the program looks at each word of a name by itself and compares it with the word list. Different words can say different things: in `LED_0805`, the word `LED` shows the kind, and `0805` shows that the component is SMD. A footprint can also contain [the name of a library](crutch-beta.md#names-of-libraries-in-footprints). It says nothing about the kind of the component, so the program ignores it for this question. But if it says `SMD` or `THT` outright, as in `Capacitor_THT`, the program uses that.
 
-The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch-beta.md](crutch-beta.md#words-in-names) says how, and also where a word begins and ends.
+The same package can also be spelled in different ways. For example, spreadsheets often remove a zero at the beginning of a number, so `0805` turns into `805`. The word list contains only the full names, and the program recognises the others. [crutch-beta.md](crutch-beta.md#words-in-names) says how, and also where a word begins and ends. The program Proteus, with which some makers draw their boards, has [names of its own](crutch-beta.md#package-names-of-proteus) for the packages.
 
 ### Examples: `kind(footprint, value, reference, flat_pads, drilled_pads)`
 
@@ -465,6 +468,21 @@ The same package can also be spelled in different ways. For example, spreadsheet
 | | 10k | R4 | | | other |
 | | TL072 | U5 | | | chip |
 
+## What can a part number from another module show?
+
+The number of a manufacturer or a shop stands for exactly one product. So if two modules contain a part with the same number, both of them contain the same product. What one document leaves out can then stand in a document of another module (d, 2026-12-25). For example, a BOM only names the order number `C17710`, and a board of another maker shows that this part is SMD.
+
+When the parts tables of all modules are ready, the program collects everything that the documents say about each number. With this, it fills the blank fields of other components that have the same number:
+
+- **Only full numbers count.** A full number also names the package, so that nothing about the part is left open. `TL072CDR` is full, but `TL072` isn't, because this chip is sold in several packages. Order numbers from shops are always full. [crutch-beta.md](crutch-beta.md#full-part-numbers) says how the program recognises the full numbers of manufacturers.
+- **Which fields it fills:** SMD or THT, the kind, the manufacturer, the part number, the order numbers, the voltage, the power and the tolerance. It doesn't fill references, quantities or anything else that belongs to a single module.
+- **SMD or THT only comes from pads,** on a board or in an iBOM. Otherwise, the program would confirm its own guesses.
+- **If the documents contradict each other, the field stays blank.**
+- **What the module's own documents say always counts more.** The program only fills blank fields.
+- **A filled field is no evidence.** The program doesn't use it to fill fields of other modules, because a mistake could then spread.
+
+The parts table says which fields were filled and which document they come from. `part-numbers.tsv` contains all numbers, with everything that is known about them.
+
 ## How many components does a row of a BOM stand for?
 
 The rules for the THT/SMD answer depend on the number of components, but a row of a BOM can stand for several of them. If the row has references, the program counts them. [crutch-beta.md](crutch-beta.md#references-in-a-row-of-a-bom) says what counts as a reference there. If the row has none, the program uses the quantity. If it has both and they don't match, nobody knows which number is right, because makers forget references and miscount quantities. The program then records both numbers, and step 4 takes this uncertainty into account. Step 2 has already written the difference into `notes`.
@@ -478,7 +496,8 @@ A row that only contains a quantity doesn't stand for a component, because it do
 - the module, the document and the kind of document
 - whether the program uses this document for the module, doesn't use it, or only uses it to complete a larger BOM. The parts table also contains the components of documents that aren't used, such as older versions
 - every reference by itself, also one that occurs twice, and the number of components, or both numbers if the references and the quantity of a row don't match. Such a row keeps a line of its own, because two mistakes could cancel each other out. The assembly grade needs to see if two components have the same reference
-- the fields from step 2, except the position and the rotation
+- the fields from step 2
+- which fields [come from another module](#what-can-a-part-number-from-another-module-show), and from which one
 - the kind of component, and whether it is `SMD`, `THT`, `SMD or THT` or unknown
 
 # Step 4: Work out the results
@@ -509,7 +528,7 @@ The documents of a module can disagree. For example, a BOM can be older than the
 
 - **Single components:** if a document doesn't say what kind of component something is, or whether it is SMD or THT, the program looks for [the same component](#when-do-two-documents-name-the-same-component) in all other documents that it uses for the module, also in a second BOM or a placement file. If those that say something agree, the program takes over what is missing. If they contradict each other, it stays open. For example, if a BOM only says that `U1` is a chip, and the schematic shows it in the package `DIP-8`, it counts as a THT `chip`.
 - **Kinds that only the letters of a reference show:** these letters are a habit and not a statement. For example, `R5` can be a resistor or a pot. So if other documents name the kind of the same component and agree, that counts more than the letters.
-- **The rest of a BOM:** if a BOM names many THT components and not a single SMD one, its maker builds with THT parts, even if some rows don't say so. If components of this BOM are still open after that, they count as THT too. [This pattern](crutch-beta.md#boms-that-only-name-tht-parts) says when this holds.
+- **The rest of a BOM:** if a BOM names many THT components and not a single SMD one, and doesn't look incomplete, its maker builds with THT parts, even if some rows don't say so. If components of this BOM are still open after that, they count as THT too. [This pattern](crutch-beta.md#boms-that-only-name-tht-parts) says when this holds.
 - **The whole answer:** if it is still open after that, [the gerbers](#what-if-the-documents-are-incomplete) can settle it.
 
 The program ignores everything of the kinds `accessory` and `not a component`. Then it goes through the kinds of documents in this order:
