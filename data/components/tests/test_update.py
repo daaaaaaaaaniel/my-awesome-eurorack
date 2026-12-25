@@ -70,6 +70,46 @@ class Update(unittest.TestCase):
         self.assertEqual(snapshot(self.out),snapshot(self.root/'new'))
         shutil.rmtree(self.root/'new')
 
+    def test_one_archived_run(self):
+        home=self.root/'data/components'
+        def update(code=0):
+            done=subprocess.run([sys.executable,'-B','data/components/update.py','--input','input'],cwd=self.root,
+                                stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            self.assertEqual(done.returncode,code)
+        def text(folder):
+            return (home/folder/'parts-table.tsv').read_text()
+        def folders():
+            return sorted(p.name for p in home.iterdir() if p.is_dir())
+        def value(new):
+            self.files['unit/BOM.csv']=f'Ref,Value,MPN\nR1,{new},abc\n'
+            self.refresh()
+        update()
+        self.assertEqual(folders(),['current'])                 # nothing to archive yet
+        first=text('current')
+        value('5k6')
+        update()
+        self.assertEqual(folders(),['current','previous'])
+        self.assertEqual(text('previous'),first)
+        self.assertFalse((home/'previous/.state').exists())
+        second=text('current')
+        update()                                                # nothing changed, so the archive stays
+        self.assertEqual((text('previous'),text('current')),(first,second))
+        value('8k2')
+        update()
+        self.assertEqual((folders(),text('previous')),(['current','previous'],second))
+        # An interrupted run leaves the last complete results in the archive.
+        third,places=text('current'),self.places.read_text()
+        self.places.write_text('wrong\n')
+        update(1)
+        self.assertEqual(text('previous'),second)
+        (home/'current/parts-table.tsv').write_text('half\n')
+        self.places.write_text(places)
+        value('9k1')
+        update()
+        self.assertEqual((folders(),text('previous')),(['current','previous'],third))
+        self.update('trial')                                    # a trial has no archive and touches neither of them
+        self.assertEqual((folders(),text('previous')),(['current','previous'],third))
+
     def test_a_long_repo_does_not_hold_up_the_others(self):
         start = time.monotonic()
         done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))

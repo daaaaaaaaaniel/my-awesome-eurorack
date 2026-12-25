@@ -58,13 +58,13 @@ The program doesn't need the file lists in `data/trees/`. Only the old scripts u
 
 `diagnose.py` is a separate tool that we only use during development. It lists what the program couldn't use, such as headings and words that aren't in the word lists, so that somebody can look for patterns. It changes no result, and the program doesn't need it.
 
-Run it after `update.py`, in the same container and with the same two folders. It takes about four minutes.
+Run it after `update.py`, in the same container. It takes about four minutes.
 
 ```sh
-python3 data/components/diagnose.py --input data/components/input --output data/components
+python3 data/components/diagnose.py
 ```
 
-It writes five files into the folder `diagnosis/` in the output folder:
+It writes five files into `data/components/current/diagnosis/`:
 
 - `bom-headings.tsv`: every different heading in the BOMs, what the program takes it for, and samples of the cells below it
 - `bom-columns.tsv`: every column of every BOM, with three of its cells
@@ -87,18 +87,22 @@ It needs Linux with Python 3.12 or later, openpyxl, xlrd and Poppler's `pdftotex
 2. Run the program, with the copies connected read-only and without internet:
 
    ```sh
-   docker run --rm --network none -v "$PWD":/repo -v STORE:/file-store:ro -v BACKUP:/backup:ro -w /repo eurorack-linux python3 data/components/update.py --input data/components/input --output data/components
+   docker run --rm --network none -v "$PWD":/repo -v STORE:/file-store:ro -v BACKUP:/backup:ro -w /repo eurorack-linux python3 data/components/update.py
    ```
 
    `python3 data/repofile.py --stats` shows the two folders `STORE` and `BACKUP`. `docker/run.sh` works too, but it connects the store so that it can be changed, and it has internet.
 
 - **Input folder:** `data/components/input/`. [phases.md](../../spec/components/phases.md#the-form-of-the-input) describes what has to be in it. `fill-report.tsv` in the same folder names everything that `fill_input.py` left out or had to decide. The program doesn't read it. The folder must never go to GitHub, because it shows where our copies of the makers' files are.
-- **Output folder:** `data/components/`, beside the code. d decides first which results may be pushed.
+- **Results:** `data/components/current/`. Every run uses this folder and brings it up to date, so nobody has to name one. d decides first which results may be pushed.
+- **The run before that:** `data/components/previous/`. `update.py` keeps exactly one older run there and replaces it, so there is never a third one (d, 2026-12-25). The program never reads it; it is only there to compare with. If a run changes no result, the archive stays as it is. It doesn't have `.state/`, which only saves time in the next run. While a run is going on, or after one that was interrupted, there is also a folder `previous.copy/`. The next complete run tidies it up.
+- **Trials:** `--output FOLDER` writes into another folder, without an archive. Delete that folder when the trial is over. Don't make further copies of the results by hand.
 - **Git ignores everything in `data/components/` except the code** (see `.gitignore` there), so neither the input nor a result gets committed by accident.
 
-To run one step at a time, use the same command with `find.py`, `extract.py`, `parts_table.py` and `results.py`, in that order. Keep the same private output folder. Run the full command again after a change. The index must give the current fingerprint for each copy. At most two repositories run at once.
+To run one step at a time, use the same command with `find.py`, `extract.py`, `parts_table.py` and `results.py`, in that order. They use `current/` too, but only `update.py` keeps the older run. Run the full command again after a change. The index must give the current fingerprint for each copy. At most two repositories run at once.
 
 ## Start with these results
+
+All of these are in `data/components/current/`.
 
 - `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs whose unclear components counted as THT, because all others are THT.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
@@ -112,7 +116,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 - `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
 - `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
 - `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
-- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, choose a new empty output folder.
+- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.
 

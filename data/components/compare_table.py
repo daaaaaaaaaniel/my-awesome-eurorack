@@ -3,7 +3,7 @@
 
   python3 data/components/compare_table.py [--output FOLDER] [--ids p1,p2]
 
-Reads the results in the output folder (default: data/components) and writes differences.tsv there: one line for each module
+Reads the results in the output folder (default: data/components/current) and writes differences.tsv there: one line for each module
 whose answer is different, with both sources and the components that decide. It changes nothing else. It can't say who is
 right: the maker's document decides that, not the table."""
 import argparse
@@ -16,7 +16,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import read_table, tsv
+from common import CURRENT, read_table, tsv
 from solder import IGNORE
 
 FIELDS = 'module repo folder table program source reason documents counts examples other_documents missing unreadable new table_basis'.split()
@@ -24,7 +24,7 @@ FIELDS = 'module repo folder table program source reason documents counts exampl
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('--output', type=Path, default=HERE)
+    p.add_argument('--output', type=Path, default=CURRENT)
     p.add_argument('--ids', default='')
     a = p.parse_args()
     ids = set(a.ids.split(',')) - {''}

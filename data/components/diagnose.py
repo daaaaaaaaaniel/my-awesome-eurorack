@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Tables for finding patterns that the program doesn't know yet. They change no result, and the program doesn't use them.
 
-  python3 data/components/diagnose.py --input FOLDER --output FOLDER
+  python3 data/components/diagnose.py
 
-Run it after update.py, with the same two folders. It writes these files to the folder 'diagnosis' in the output folder:
+Run it after update.py. It uses the results in data/components/current, or --input and --output as update.py does. It writes these files to the folder 'diagnosis' in the output folder:
 
 - bom-headings.tsv: one line for each different heading in the BOMs, with samples
 - bom-columns.tsv: the same, but with one line for each column of each BOM

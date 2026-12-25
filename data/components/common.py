@@ -239,10 +239,13 @@ def inputs(root, repos=None):
     raise Problem("no copy found in the indexed repos")
 
 
+CURRENT = HERE/'current'         # the results of the newest run
+
+
 def options():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--input', type=Path, required=True)
-    p.add_argument('--output', type=Path, required=True)
+    p = argparse.ArgumentParser(description='README.md in this folder describes how to run the program.')
+    p.add_argument('--input', type=Path, default=HERE/'input', help='default: input/ beside the code')
+    p.add_argument('--output', type=Path, default=CURRENT, help='default: current/ beside the code. Another folder is only for trials')
     args = p.parse_args()
     if args.output.resolve().is_relative_to(args.input.resolve()):
         p.error('please use an output folder outside the input')
