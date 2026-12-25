@@ -97,7 +97,6 @@ Capitals never matter in these patterns.
 **What it gets wrong:**
 
 - A heading with an addition, such as 'Value (metric)', isn't known.
-- A heading such as 'Notes' or 'Specs' isn't in the word lists, because the cells below it contain all sorts of things. If one of them is the only place that says what a component is, the program doesn't know it.
 - A value such as `10k [optional]` or `470nF or omit` counts as fitted.
 - If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
 
