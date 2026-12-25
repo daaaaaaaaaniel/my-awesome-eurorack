@@ -157,6 +157,12 @@ class Decisions(unittest.TestCase):
         listed=[(r['references'],r['last']) for r in results.listed([smd,jack,chip,dict(smd,marks='not in BOM'),dict(smd,marks='not fitted')])]
         self.assertEqual(listed,[('["R1"]',False),('["J1"]',False),('["U1"]',False),('["R1"]',True)])
 
+    def test_connector_with_the_letter_of_a_chip(self):
+        smd=part(self.b)
+        unknown=dict(soldered='unknown',chip_reference='yes')
+        self.assertEqual(self.answer([self.b],[smd,part(self.b,'U2',component_kind='panel hardware',**unknown)]),'SMD')
+        self.assertEqual(self.answer([self.b],[smd,part(self.b,'U2',component_kind='chip',**unknown)]),'')
+
     def test_unknown_and_optional(self):
         a=part(self.b,component_kind='unknown')
         self.assertEqual(solder.conclusions([a])[0],'SMD')

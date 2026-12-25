@@ -90,7 +90,7 @@ def possibilities(info,marks,shared,issues,factory=frozenset()):
             tht='other'
         score={'chip':6,'other':1}.get(tht,0)
         options.add((True,False,score,tht not in ('panel hardware','transistor')))
-        if solder=='unknown' and chip_letter=='yes':
+        if solder=='unknown' and chip_letter=='yes' and kind in ('chip','transistor'):
             options.add((True,False,6,True))
     return options
 
