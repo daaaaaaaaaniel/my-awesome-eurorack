@@ -197,6 +197,7 @@ From a board, a schematic, an iBOM or a placement file, the program saves one li
 | `value` | `470R` | |
 | `footprint` | `Resistor_SMD:R_0805` | |
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
+| `connected` | `yes` | `yes` if at least one pad is connected to something on the board, otherwise `no`. Blank if the document doesn't show it |
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
 | `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
 | `side` | `top` | the side of the board |
@@ -215,13 +216,14 @@ The extraction report has one line for each document. It says whether the progra
 
 ## How does the program read boards, schematics and iBOMs?
 
-Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Six things need care:
+Boards, schematics and iBOMs have a fixed format, so the program can find each component directly. An iBOM is a web page that contains a copy of the board's data, including the pads of each component. So the program gets the same information from it as from a board. Seven things need care:
 
 - **Copper layers in KiCad:** a maker can rename them. The program takes their names from the layer table of the board.
 - **Schematics with several sheets:** each sheet is a file of its own, and the main sheet names the others. A maker can use one sheet several times. Then its components exist several times too, each time with other references.
 - **Chips that are drawn in several pieces,** such as `U1A` and `U1B`: together they are one component, `U1`. The file says which pieces belong together. The name alone doesn't show it, because a component can also be called `U14R`.
 - **Symbols for ground and supply voltages** look like components in the file, but aren't. The program doesn't save them. It recognises them by the type of the symbol and not by the name, because a connector can also be called `GND`.
 - **Pads:** all pads with the same number count as one, because they are one point of the circuit. All pads without a number count as one too. If one of them is flat, they count as a flat pad. Otherwise, a front panel with two mounting holes would look like a component. Holes without copper don't count. An iBOM doesn't show the numbers, so there every pad counts. An Eagle schematic contains the footprints of its components, so it shows the pads too.
+- **Connections:** a board also shows what each pad is connected to. If this is empty for all pads of a component, the component isn't connected to anything.
 - **Instructions from the maker** go into the field `marks`. They only count if they are switched on, so `dnp no` isn't a mark:
 
   | In the file | Mark |
@@ -398,7 +400,7 @@ Documents rarely say directly that something is a resistor or a chip, or that it
 | `other` | everything else in the circuit, such as resistors, capacitors and diodes |
 | `not a component` | things that are only drawn like a component: holes, logos, test points, wire pads |
 
-A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. The program sorts this out first, and [crutch-beta.md](crutch-beta.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
+A real component connects at least two points of the circuit. Everything else is only drawn like one, so it is `not a component`. This is also true of footprints that aren't connected to anything, such as a printed guide that shows the sizes of packages. The program sorts this out first, and [crutch-beta.md](crutch-beta.md#things-that-arent-components) says how it recognises such things. For each real component, it then looks for the kind in this order, and stops as soon as it finds one:
 
 1. **In the footprint.** The word list `component-words.tsv` says which words name a kind. For example, `DIP` names a chip.
 2. **In the value,** with the same word list. For example, `LED red` contains the word `LED`, which names panel hardware.
@@ -473,6 +475,16 @@ The parts table says which components a module has, but not what that means for 
 
 This section covers the rules for each of the three results.
 
+## What do the maker's marks mean for the builder?
+
+If a maker marks a component as `not fitted` or `not in BOM`, there can be two reasons. The module works without the component, or the factory shouldn't solder it. In the second case, the builder still needs it.
+
+- **Panel hardware:** the builder always needs it, because a module is no use without its jacks and pots. Factories often don't solder them, so many makers leave them out of the factory's BOM.
+- **Other components that the factory doesn't solder:** the builder needs them too. [crutch-beta.md](crutch-beta.md#marks-that-are-meant-for-the-factory) says how the program recognises them.
+- **All others:** the document doesn't say whether the builder needs them.
+
+The THT/SMD answer and the generated BOMs follow these rules. The assembly grade doesn't, because it is about the work of the factory.
+
 ## THT/SMD answer
 
 This answer tells a builder which soldering to expect. `THT` means that no SMD soldering is needed. `SMD` means that there is SMD soldering and very little THT soldering. `both` means that there is SMD soldering and a real amount of THT soldering.
@@ -517,7 +529,7 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 |---|---|
 | Whether a component is SMD or THT | It is SMD, or it is THT. If a chip or a transistor is THT, it is then of the kind `other`, because the document names no typical THT package (see step 3). If the letters of its reference stand for a chip in the word list `reference-letters.tsv`, it can also be a THT `chip` |
 | What kind of component something is | It is of the kind `other`, or it doesn't matter for the answer. If its package is in the word list `component-words.tsv`, as `0805` is, it is of the kind `other` |
-| Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only` | The builder solders it, or doesn't |
+| Whether the builder needs a component that is marked `not fitted`, `not in BOM` or `board only`, if [the rules for marks](#what-do-the-makers-marks-mean-for-the-builder) don't say it | The builder solders it, or doesn't |
 | How many components a row of a BOM stands for, if its references and its quantity don't match | As many as it has references, or as many as the quantity says. If the quantity is smaller, any of the references can be the ones that count |
 | Whether two documents of the same kind mean the same component, if both name one with the same reference and value | It is the same component in both, or there are two of them. With three documents, there can be up to three, and so on. If it can be the same component, but one document shows it as SMD and the other as THT, both are possible |
 | Which components belong to this module, if it shares a document with modules that have other hardware | Each component belongs to this module, or to another one. The program assumes that this module has at least one component that is neither panel hardware, nor an accessory, nor a THT transistor. That is wrong for a passive module, which only has jacks and pots (see the known shortcomings in [phases.md](phases.md)) |
@@ -565,7 +577,7 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 - In the alpha, an iBOM counts as a BOM. So a module that only has an iBOM gets no generated BOM (d, 2026-12-24).
 - The program makes one BOM for each board that it uses.
 - It also makes one for each schematic that names a component that none of these boards has. This happens if the module has no board, if one of its boards is unreadable, or if the schematic names another value, for example if `R11` is `470R` on the board and `470K` in the schematic.
-- Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end.
+- Each generated BOM is a table with the lines that the parts table has for this document. It leaves out everything that is `not a component` or marked `not in BOM`. Components that are marked `not fitted` are at the end. But if [the builder needs a component](#what-do-the-makers-marks-mean-for-the-builder) in spite of its mark, the BOM lists it like all others.
 - If the module has boards and schematics, every generated BOM contains a warning about the components that are only on a board or only in a schematic, in a field of its own (d, 2026-09-28). For this, the program compares all boards together with all schematics together. The warning says where the component is missing, but not that something is wrong. For example, a maker can publish two boards, but the schematic of only one.
 - These two comparisons only cover what a generated BOM lists. They leave out components that are marked `board only`, because a schematic can't name them.
 - If a board is missing, the program makes no BOM for the module until we have a copy of the board. The same holds for a missing schematic if the module has no board that the program can use. If a board is unreadable, or a schematic is missing or unreadable, the program uses the other documents, and each BOM names the document that it couldn't use.
