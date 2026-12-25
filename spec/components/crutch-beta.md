@@ -363,7 +363,7 @@ The program never leaves out the board file of a front panel because of its name
 
 **Pattern:**
 
-- **What a version number is:** a number behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. Spaces and punctuation marks can stand in between, as in `Rev 2` or `rev_2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. A dot joins two numbers. An underscore does too, as in `Rev 1_1`, but only if the second number has one or two digits, and neither a digit nor two letters follow. So `v2_170` is version 2 of something called `170`, and `v21_4hp` is version 21 of something with 4 HP.
+- **What a version number is:** a number behind `v` or `rev`, such as `v2`, `rev3` or `v1.2`. Spaces and punctuation marks can stand in between, as in `Rev 2` or `rev_2`. A letter behind the number belongs to it, as in `v1b`. The `v` or `rev` stands at the beginning of a name, or behind a space or a punctuation mark. A dot joins two numbers. An underscore does too, as in `Rev 1_1`, but only if the second number has one or two digits, and neither a digit nor a letter follows. So `v2_170` is version 2 of something called `170`, `v21_4hp` is version 21 of something with 4 HP, and `v2_1U` is version 2 of something with the height 1U.
 - **Which documents are versions of each other:** those whose paths are the same if we take out the version numbers with their `v` or `rev`, and the spaces and punctuation marks next to them.
 - **Which version is the newest:** the one with the highest number. `v1.10` is newer than `v1.9`, `v1a` is newer than `v1`, and `v1.0` is the same as `v1`. If two documents have the same newest version, both stay. If a path has several version numbers, the first one that differs decides. A path without a version number is the oldest version, because makers usually start to number with the second one.
 
@@ -388,6 +388,8 @@ The program never leaves out the board file of a front panel because of its name
 | `Rev 2 BOM, Rev 2.02 BOM, Rev 2.023 BOM` | Rev 2.023 BOM | |
 | `psu_v2_170, psu_v2_250` | psu_v2_170, psu_v2_250 | two different documents |
 | `Rev 1_0 BOM, Rev 1_1 BOM` | Rev 1_1 BOM | |
+| `mixer_v2.kicad_pcb, mixer_v2_1U.kicad_pcb` | mixer_v2.kicad_pcb, mixer_v2_1U.kicad_pcb | a 3U board and a 1U board |
+| `psu_v1_5V, psu_v1_12V` | psu_v1_12V, psu_v1_5V | two different voltages |
 | `vca_v21_4hp, vca_v20_6hp` | vca_v20_6hp, vca_v21_4hp | two different widths |
 | `mav1, mav2` | mav1, mav2 | no version numbers |
 
@@ -657,8 +659,8 @@ Both are THT, unless the pads or a word that says it outright show something els
 **Which chip a socket belongs to:** many BOMs list the sockets in rows of their own and don't say how the chips are soldered. The number of pins then shows it (d, 2026-12-25). If a BOM lists at least as many sockets with 8 pins as chips with 8 pins, all of these chips are THT. The same holds for every other number of pins.
 
 - **How many pins a socket has:** its value, footprint or description names exactly one of the numbers 6, 8, 14, 16, 18, 20, 22, 24, 28, 32 and 40.
-- **How many pins a chip has:** the program takes this from the THT chips on [the boards of all modules](spec-beta.md#what-can-other-modules-show). It only compares the beginning of the name, up to the last digit of the first number. So `TL072CP` counts as `TL072`. If the boards show different numbers of pins for a name, it doesn't count. A name without letters has to have at least four digits, because `74` is the beginning of many different chips.
-- **Which chips count:** those of the BOM that are THT or still open. If a BOM lists five chips with 8 pins, but only two such sockets, all of them stay open. A chip whose number of pins nobody knows counts for every number, because the socket can be for this chip.
+- **How many pins a chip has:** the program takes this from the THT chips on [the boards of all modules](spec-beta.md#what-can-other-modules-show). It only compares the first word of the name, up to its last digit. So `TL072CP` counts as `TL072`, and `SN74HC14N` as `SN74HC14`. If the boards show different numbers of pins for a name, it doesn't count. A name without letters has to have at least four digits.
+- **Which chips count:** those of the BOM that are THT or still open. If a BOM lists five chips with 8 pins, but only two such sockets, all of them stay open. A chip whose number of pins nobody knows counts for every number, because the socket can be for this chip. A component of unknown kind counts as a chip here if the boards show how many pins it has.
 
 **What it gets wrong:**
 
@@ -687,6 +689,7 @@ Both are THT, unless the pads or a word that says it outright show something els
 | `1 TL072 with 8, 1 LM358 with 8` | `1 with 8` | | it can belong to either of them |
 | `1 XYZ123` | `1 with 8` | | nobody knows how many pins this chip has |
 | `1 TL072 with 8, 1 XYZ123` | `1 with 8` | | the socket can also be for the `XYZ123` |
+| `1 SN74HC14 with 14, 1 SN74HC595 with 16` | `1 with 16` | SN74HC595 | both begin with `SN74`, but they are different chips |
 | `1 TL072 with 8, 1 XYZ123` | `2 with 8` | TL072 | there are enough sockets for both |
 
 ## Flat pads that don't mean SMD
@@ -778,7 +781,7 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 **What it gets wrong:**
 
 - If only the description says that something is a chip, for example 'Op Amp', the program doesn't know the kind.
-- The program reads [the maker's notes](spec-beta.md#is-it-smd-or-tht) in the same way, but they can also mean something else. For example, it takes two SMD coils of p1257 for THT because of a note.
+- The program reads [the maker's notes](spec-beta.md#is-it-smd-or-tht) in the same way, but they can also mean something else. In p808 and p820, for example, notes such as 'SIL HEADER ON PCB - No Component' make a row THT, although nothing has to be soldered there.
 - If a description only names one of several packages in which a chip is sold, and the maker uses another one, the program takes the wrong one.
 
 ### Examples: `kind_from_description(description, footprint, value, reference)`
@@ -925,13 +928,13 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 **Pattern:** a number from another document counts for a component of the board, although the values differ, if all of these are true:
 
 - The reference is the same, and so is the name of the footprint. The library, capital letters and punctuation marks don't matter.
-- One of the two values contains the other, or one of them has no digit, such as `D` or `Schottky`. Here too, capital letters and punctuation marks don't matter.
-- The values aren't both amounts, such as `47R` and `100R`.
+- One of the two values contains the other, or one of them has no digit, such as `D` or `Schottky`. Capital letters don't matter. `LM3930` doesn't contain `LM393`, because another digit follows.
+- The values aren't both amounts, such as `47R` and `100R`. If one of them is an amount and the other isn't, such as `220pF` and `220pF NP0`, the other has to begin with it.
 - The other document isn't a board, because the `U1` of another board is another component.
 
 This only holds for the grade. Everywhere else, [two values have to be the same](#spelling-of-values-and-references).
 
-**What it gets wrong:** if the BOM belongs to an older version of the board, a general name such as `D` can stand for another diode there. Its number then counts wrongly.
+**What it gets wrong:** a general name can contradict the exact one. In p188, the board says `D_Schottky`, and the BOM says `1N4148`, which isn't a Schottky diode. The number counts, although one of the two must be wrong.
 
 ### Examples: `same_part(first, second)`
 
@@ -942,6 +945,9 @@ This only holds for the grade. Everywhere else, [two values have to be the same]
 | `U1 4001 SOIC-14` | `U1 CD4001 SOIC-14` | yes | |
 | `U1 W25Q32FVSS SOIC-8` | `U1 GD25Q64CSIGR SOIC-8` | | two different chips |
 | `R1 47R R_0805` | `R1 100R R_0805` | | two amounts |
+| `C1 220pF C_0603` | `C1 220pF NP0 C_0603` | yes | |
+| `C1 5n1F C0805` | `C1 4n7F or 5n1F C0805` | | the number can belong to the other capacitor (seen in p120) |
+| `U1 LM393 SOIC-8` | `U1 LM3930 SOIC-8` | | two different chips |
 | `U1 TL072 SOIC-8` | `U1 TL072CDT TSSOP-8` | | another package |
 
 Each entry contains the reference, the value and the footprint.
