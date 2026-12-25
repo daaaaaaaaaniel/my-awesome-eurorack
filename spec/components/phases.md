@@ -73,9 +73,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
-- The answers `THT` of twelve modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p883 and p1153). No board confirms them.
+- The answers `THT` of thirteen modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p640, p883 and p1153). No board confirms them.
 - The answers `both` of eighteen modules of one maker (p802 to p824) rest on the pattern [package names of Proteus](crutch-beta.md#package-names-of-proteus). No board confirms them.
-- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127). The same is true of BOMs in the format of Apple Numbers (p636 and p886), and of an iBOM that is only on a website (p257).
+- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127), and neither are such lists in a text file (p398 to p401). The same is true of BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and of an iBOM that is only on a website (p257).
 - Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
@@ -83,6 +83,11 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A BOM in another language than English mostly leads to blanks.
 - In some PDFs, the program loses most of the columns, so only the references are left (seen in p380, p417, p425, p474, p883 and p1108).
 - A BOM that lists an SMD and a THT option in one table is read as one build.
+- In six BOMs of one maker, a table about the pins of a chip stands beside the components, and the program takes one of its rows for the headings (p562, p563, p569, p571, p869 and p1094).
+- Some headings aren't in the word list, although their cells are useful: `Tech` and `SMD, BGA, LCC, OR TH` stand above cells such as `SMD`, and `嘉立创元件编号` stands above the order numbers of LCSC (p72). The heading `SMT Type` is in the list, but its cells say something else, such as `Extend`.
+- In p72, the BOM and the board write the value of the same connector differently, `2X8PIN` and `CONN_2X8_SMD_HW`. So the program doesn't recognise the component, and the board loses its order number and gets a lower grade.
+- Two BOMs count for a module although it isn't clear that they belong to it: the one for the other power supply in `modules/01-psu/supplementary/` (p535), and the experimental board of p540. The latter belongs in `data/components-skips.tsv`.
+- A better way to read the BOMs of three modules by the same maker is written down, but two of their answers are still open, because `S-V` isn't known as a package (p417 and p419).
 - A row with the quantity 0 leaves the answer open (seen in p379).
 - A row with a total, such as 'total parts: 65', counts as 65 components. Then the answer can stay blank.
 - When the BOM is newer than the board, the THT/SMD answer still follows the board.
@@ -203,3 +208,5 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Whether a new board that is on our saved list, but not on this computer yet, leaves the module's THT/SMD answer blank. By the present rule, it does. The alternative is to work out the answer from the other documents and to name the new board.
 - Whether a module that only has an iBOM gets a generated BOM in a later version. In the alpha, it doesn't (d, 2026-12-24).
 - Whether logos should be counted.
+- How the main table shows modules whose maker has only published a schematic that names no packages, about 125 modules. They can stay blank or get a label of their own, such as `no layout`. d was asked on 2026-12-25.
+- Whether the program may use the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). Thirteen answers depend on it. d was asked on 2026-12-25. Until d answers, the pattern stays on the page.

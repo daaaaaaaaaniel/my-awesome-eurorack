@@ -16,7 +16,7 @@ page, crutches = (open(os.path.join(HERE, f), encoding="utf-8").read() for f in 
 wrong, tried = [], [*examples(page), *examples(crutches)]
 for f in sorted(os.listdir(os.path.join(HERE, "lists"))):
     rows = [l.split("\t") for l in open(os.path.join(HERE, "lists", f), encoding="utf-8").read().splitlines()]
-    if any(len(r) != len(rows[0]) for r in rows) or len({r[0] for r in rows}) != len(rows): wrong.append(f"lists/{f}: a word is there twice, or a field is missing")
+    if any(len(r) != len(rows[0]) for r in rows) or len({r[0] for r in rows[1:]}) != len(rows)-1: wrong.append(f"lists/{f}: a word is there twice, or a field is missing")
 names = {"Interactive BOM (iBOM)": "iBOM"}
 can = {r[0]: r[2].split(", ") for r in (l.split("\t") for l in open(os.path.join(HERE, "lists", "file-types.tsv"), encoding="utf-8").read().splitlines())}
 for kind, ends in re.findall(r"^\| ([^|]+) \| ([^|]*`\.\w+`[^|]*) \| [^|]+ \|$", page, re.M):

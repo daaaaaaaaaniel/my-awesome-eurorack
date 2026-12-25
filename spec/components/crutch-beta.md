@@ -207,6 +207,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
+- **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
 - **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth point. It contains a reference if at least one word is.
@@ -225,8 +226,9 @@ Rows without a reference don't count here. If both are true, all numbers in this
 |---|---|---|---|
 | `Mfr.; Mfr. #` | `Yageo; RC0805FR-07 / TI; TL072` | manufacturer; part number | |
 | `Designator; Value` | `R1; 10k / R1; 22k / C1; 10n` | reference; value | a BOM for two boards |
-| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | -; value | the heading isn't known, and `R1` is there twice |
-| `#; Part` | `2x; red knob / 4x; screw` | quantity; - | |
+| `Name; Value` | `R1; 10k / R1; 22k / C1; 10n` | description; value | 'Name' is unclear, and `R1` is there twice. So its usual meaning counts |
+| `#; Part` | `2x; red knob / 4x; screw` | quantity; description | 'Part' is unclear, and its cells have no typical form |
+| `Designator; Comment` | `C1; / C2; / U1; LQFP-64` | reference; - | only one of three cells is filled, so these are notes and not values |
 | `Name; Text` | `J1; turns RV8 up / J2; see R11 / J3; the output` | reference; - | a text isn't a reference |
 
 They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows).
@@ -663,17 +665,25 @@ The column `component` contains what the names and pads say. All of these have a
 
 **Gap:** the components that a BOM leaves open [count as THT if its maker builds with THT parts](spec-beta.md#which-documents-does-the-program-use-for-the-answer). The BOM doesn't say this itself.
 
-**Pattern:** the program first lets the documents complete each other. Then the BOM names at least ten THT components of the kind `other`, and no component that is SMD or `SMD or THT`, whatever its kind. THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
+**Pattern:** the program first lets the documents complete each other. Then all three of these have to be true:
+
+- The BOM names at least ten THT components of the kind `other`.
+- It names no component that is SMD or `SMD or THT`, whatever its kind.
+- It names at least one chip or transistor. If it names none, it probably leaves out what the factory has already soldered.
+
+THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
 
 **What it gets wrong:**
 
 - If a BOM contains SMD components, but doesn't say so for any of them, they count as THT.
+- If a module has several boards, and we only have the BOM of the THT board, the module gets `THT` (would happen in p510 if its boards were missing).
 
 ### Examples: `rest_is_tht(components)`
 
 | components | result | Remark |
 |---|---|---|
 | `53 other THT, 7 other, 1 chip` | yes | |
+| `53 other THT, 7 other` | | no chip and no transistor, so the BOM is probably incomplete |
 | `9 other THT, 3 other` | | too few to be sure |
 | `53 other THT, 7 other, 1 panel hardware SMD` | | the maker also uses SMD parts |
 | `4 chip THT, 20 other` | | the resistors can be SMD |
