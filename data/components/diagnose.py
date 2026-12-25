@@ -8,12 +8,18 @@ Run it after update.py, with the same two folders. It writes these files to the 
 - bom-headings.tsv: one line for each different heading in the BOMs, with samples
 - bom-columns.tsv: the same, but with one line for each column of each BOM
 - boms-not-read.tsv: files that look like a BOM, but in which the program found no table, or which it couldn't read
-- unknown-words.tsv: words that the word list doesn't contain, in the names of components whose kind or soldering is open"""
+- unknown-words.tsv: words that the word list doesn't contain, in the names of components whose kind or soldering is open
+- open-components.tsv: these components themselves, only for modules without an answer
+
+A module is 'unclear' here if the program reads its components, but has no answer, and the main table has none either. In the
+last two files, these modules come first."""
 import sys
 sys.dont_write_bytecode = True
 
 from collections import Counter, defaultdict
+import csv
 import json
+from pathlib import Path
 import re
 
 import ibom
@@ -30,9 +36,11 @@ COLUMNS = 'modules modules_without_answer repo document table table_used column 
 HEADINGS = ('heading spellings columns boms modules modules_without_answer taken_for not_used_because in_list '
             'without_answer sample_1 bom_1 sample_2 bom_2 sample_3 bom_3').split()
 NOT_READ = 'modules modules_without_answer repo document reason sample'.split()
-UNKNOWN = ('word components modules modules_without_answer found_in kind_open soldering_open letters without_answer '
+UNKNOWN = ('word unclear_modules repos components modules modules_without_answer found_in kind_open soldering_open letters without_answer '
            'example_1 example_2 example_3').split()
+OPEN = 'module unclear repo document kind references count component_kind soldered value footprint title description marks notes'.split()
 
+HERE = Path(__file__).resolve().parent
 found = []
 plain_analyse = tables.analyse
 
@@ -173,7 +181,21 @@ def shorter(modules,n=12):
     return ' '.join(names[:n])+(f' (+{len(names)-n})' if len(names)>n else '')
 
 
-def unknown_words(out,blank):
+def is_open(row):
+    """A component that the program uses, but whose kind or soldering it doesn't know"""
+    return (row['used']=='yes' and row['component_kind'] not in IGNORE and
+            (row['component_kind']=='unknown' or row['soldered'] not in ('SMD','THT','SMD or THT')))
+
+
+def open_components(out,blank,unclear):
+    """Only from the documents that the answer comes from"""
+    sources = {r['module']:r['source'].split(' | ') for r in read_table(out/'answers.tsv',output=True)}
+    for r in read_table(out/'parts-table.tsv',output=True):
+        if r['module'] in blank and r['kind'] in sources[r['module']] and is_open(r):
+            yield dict(r,repo=r['local_repo'],unclear='yes' if r['module'] in unclear else 'no',references=' '.join(json.loads(r['references'])))
+
+
+def unknown_words(out,blank,unclear):
     """Words, and words with the number after them, because the word list also has entries such as `sot 23`."""
     classifier = Classifier()
     known = {t for r in classifier.rows for t in r['word'].split()}
@@ -200,11 +222,13 @@ def unknown_words(out,blank):
                     result.add(t+' '+tokens[i+1])
             cache[text,footprint] = result
         return cache[text,footprint]
+    repo_of = {}
     words = defaultdict(lambda:dict(parts={},where=Counter(),kind=set(),solder=set(),letters=Counter(),examples={}))
     for r in read_table(out/'parts-table.tsv',output=True):
-        kind,solder = r['component_kind']=='unknown',r['soldered'] not in ('SMD','THT')
-        if r['used']!='yes' or r['component_kind'] in IGNORE or not (kind or solder):
+        if not is_open(r):
             continue
+        repo_of[r['module']] = r['local_repo']
+        kind,solder = r['component_kind']=='unknown',r['soldered'] not in ('SMD','THT')
         refs = json.loads(r['references'])
         # A component that is in two documents of a module counts once.
         ids = {(r['module'],ref):1 for ref in refs if ref} or {(r['module'],r['document'],r['value'],r['footprint'],r['description']):int(r['count'])}
@@ -221,17 +245,23 @@ def unknown_words(out,blank):
                     w['examples'].setdefault(r['module'],f"{r['module']} {r['document'].split('/')[-1]}: {' '.join(refs[:3])} | {r['value'][:40]} | {r['footprint'][:60]} | {r['description'][:80]}")
     for word,w in words.items():
         modules = {i[0] for i in w['parts']}
-        examples = [w['examples'][m] for m in sorted(w['examples'],key=lambda m:(m not in blank,m))][:3]
-        yield dict(word=word,components=sum(w['parts'].values()),modules=len(modules),modules_without_answer=len(modules & blank),
+        examples = [w['examples'][m] for m in sorted(w['examples'],key=lambda m:(m not in unclear,m not in blank,m))][:3]
+        # The repos of the unclear modules, or else of all modules, with the number of modules
+        repos = Counter(repo_of[m] for m in modules & unclear or modules)
+        yield dict(word=word,unclear_modules=len(modules & unclear),repos=' '.join(f'{k}:{n}' for k,n in repos.most_common(8)),components=sum(w['parts'].values()),modules=len(modules),modules_without_answer=len(modules & blank),
             found_in=' '.join(f'{k}:{n}' for k,n in w['where'].most_common()),
             kind_open=sum(w['parts'][i] for i in w['kind']),soldering_open=sum(w['parts'][i] for i in w['solder']),
-            letters=' '.join(k for k,_ in w['letters'].most_common(5)),without_answer=shorter(modules & blank),
+            letters=' '.join(k for k,_ in w['letters'].most_common(5)),without_answer=shorter(modules & unclear) or shorter(modules & blank),
             **{f'example_{i}':e for i,e in enumerate(examples,1)})
 
 
 def run(root,out):
     places,skips,rules,_ = inputs(root)
     blank = {r['module'] for r in read_table(out/'answers.tsv',output=True) if not r['answer']}
+    csv.field_size_limit(10**9)
+    with (HERE.parent/'modules.tsv').open(encoding='utf-8',newline='') as f:
+        no_table = {r['id'] for r in csv.DictReader(f,delimiter='\t') if not r['components']}
+    unclear = {r['module'] for r in read_table(out/'answers.tsv',output=True) if r['source'] and not r['answer']} & no_table
     docs,by_place,by_skip = defaultdict(list),defaultdict(list),defaultdict(list)
     for r in read_table(out/'documents.tsv',DOCS,output=True):
         docs[r['local_repo']].append(r)
@@ -250,13 +280,14 @@ def run(root,out):
     folder = out/'diagnosis'
     most = lambda r:(-r['modules'],-r['modules_without_answer'],r.get('heading') or r.get('word'))
     headings = sorted(collate(columns,blank,Words()),key=most)
-    unknown = sorted(unknown_words(out,blank),key=lambda r:(-r['modules_without_answer'],-r['modules'],r['word']))
+    unknown = sorted(unknown_words(out,blank,unclear),key=lambda r:(-r['unclear_modules'],-r['modules_without_answer'],-r['modules'],r['word']))
     tsv(folder/'bom-columns.tsv',COLUMNS,columns)
     tsv(folder/'bom-headings.tsv',HEADINGS,headings)
     tsv(folder/'boms-not-read.tsv',NOT_READ,missed)
     tsv(folder/'unknown-words.tsv',UNKNOWN,unknown)
+    tsv(folder/'open-components.tsv',OPEN,sorted(open_components(out,blank,unclear),key=lambda r:(r['unclear']=='no',r['repo'])))
     print(f"{len({(c['repo'],c['document']) for c in columns})} BOMs, {len(columns)} columns, {len(headings)} different headings, "
-          f'{len(missed)} files not read, {len(unknown)} unknown words, {len(blank)} modules without an answer')
+          f'{len(missed)} files not read, {len(unknown)} unknown words, {len(blank)} modules without an answer, {len(unclear)} of them unclear')
 
 
 if __name__=='__main__':
