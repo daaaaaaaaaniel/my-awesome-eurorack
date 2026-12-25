@@ -278,6 +278,7 @@ dip	chip	THT	yes
 pdip	chip	THT	yes
 cerdip	chip	THT	yes
 cdip	chip	THT	yes
+dil 100	panel hardware	THT	
 dil	chip	THT	yes
 sip	chip	THT	yes
 to 92	transistor	THT	yes

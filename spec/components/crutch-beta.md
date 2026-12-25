@@ -116,12 +116,15 @@ Capitals never matter in these patterns.
 - **What a title is:** a row with a single filled cell that contains neither a reference nor a quantity. It can also stand above the row with the headings. In a Markdown file, the title is the last heading above the table, or the last line above it that is completely bold.
 - **SMD or THT:** all words in the title that say SMD or THT have to say the same. Otherwise, the title says nothing. Packages count too, such as `0603`.
 - **The kind:** a title can only say that something is `other`, for example 'Resistors' or 'Capacitors'. Panel hardware and chips mostly say themselves what they are.
-- **In a PDF,** a title only counts if it says SMD or THT outright. There, a long cell often goes on in the next line and then looks like a title.
+- **In a PDF,** a title only counts if it contains one of the words that [say SMD or THT outright](#words-in-names). There, a long cell often goes on in the next line and then looks like a title.
+- **Where a title ends:** at the next title, also if the program can't take anything from that one. This holds in PDFs too. Otherwise, 'Resistors THT' would also be true of the capacitors and chips further down (seen in the BOM of BitMap).
 
 **What it gets wrong:**
 
 - A title counts up to the next one. If a maker begins a new group without a title, the old one still counts (seen in the BOM of Blinds, where the jacks stand below 'SMT parts'). This only matters if the row itself doesn't say what it is.
 - In a PDF, a title such as 'All parts 0805 unless stated' doesn't count (seen in p381).
+- If a broken cell in a PDF contains the name of a footprint with SMD or THT, such as `Diode_THT:D_DO-41_SOD81`, it counts as a title for the rows up to the next one (seen in the BOM of Crimps).
+- A table that is written in HTML inside a Markdown file doesn't get a title from the headings of the file.
 
 ### Examples: `kind_from_title(title, footprint, value, reference)`
 
@@ -398,7 +401,7 @@ A reference that is on two of the boards has the same footprint and the same val
 
 - **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
 - **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
-- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
+- **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. These are `smd`, `smt`, `surface mount`, `tht`, `th`, `pth` and `through hole`. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
 - **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. But if the number belongs to an entry with several words, such as `do 201`, it stays as it is. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
 **What it gets wrong:**
@@ -427,6 +430,7 @@ A reference that is on two of the boards has the same footprint and the same val
 | `R_Axial_P7.62mm` | 10k | R5 | | | other THT |
 | | LED resistor | R6 | | | other |
 | `CERDIP-14_W7.62mm` | TL074 | U4 | | | chip THT |
+| `DIL-100-2X05` | POWER | P1 | | | panel hardware THT |
 
 ## Words in descriptions
 
@@ -439,7 +443,7 @@ A reference that is on two of the boards has the same footprint and the same val
 - The letters of the reference don't stand for a chip or a transistor. Otherwise, a chip that is described as 'quad analog switch' would be taken for a switch.
 - Of all words in the description that name a kind, the one nearest to the top of the word list names panel hardware.
 
-**Whether it is SMD or THT:** a word such as `SMT` or `through hole` in the description decides. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
+**Whether it is SMD or THT:** a word in the description that [says it outright](#words-in-names) decides, such as `SMT` or `through hole`. If there is none, the program uses the first word for panel hardware that says SMD or THT in the word list. For example, `connector` says neither, but in 'IDC 16-pin connector', the word `IDC` says THT. Packages don't count, because descriptions often name several, such as 'DIP-14/SOIC-14'.
 
 **What it gets wrong:**
 
