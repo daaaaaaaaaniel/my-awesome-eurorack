@@ -15,8 +15,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import repofile
 TABLE = os.path.join(HERE, "components-by-hand.tsv")
-COLS = "module answer reason documents fingerprints by date".split()
+COLS = "module answer rejected reason documents fingerprints by date".split()
 ANSWERS = ("THT", "SMD", "both", "blank")   # blank: somebody left the field empty on purpose
+# rejected: the answer of the component program that somebody has checked and found wrong. The report doesn't name it again
 BY = ("d", "Claude", "not recorded")
 SEP = " | "
 
@@ -59,6 +60,7 @@ def problems(rows, mods):
         seen.add(i)
         if i not in mods: say("isn't in modules.tsv")
         if e["answer"] not in ANSWERS: say(f"answer '{e['answer']}' isn't one of {', '.join(ANSWERS)}")
+        if e["rejected"] and (e["rejected"] not in ANSWERS or e["rejected"] == e["answer"]): say(f"rejected '{e['rejected']}' has to be another answer than '{e['answer']}'")
         if e["by"] not in BY: say(f"by '{e['by']}' isn't one of {', '.join(BY)}")
         if not e["reason"].strip(): say("has no reason")
         if not e["documents"] and e["by"] != "d": say("names no document")

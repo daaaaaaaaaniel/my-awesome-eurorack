@@ -15,12 +15,13 @@ check("a changed document", says(one(fingerprints="0" * 12)), ["has changed sinc
 check("no fingerprint yet", says(one(fingerprints="")), ["has no fingerprint yet: --write"])
 check("a document that isn't there", says(one(documents="nothing.pdf")), ["isn't there any more, or never was"])
 check("a web page that nobody saved", says(one(documents="https://example.org/x")), ["isn't there any more, or never was"])
-for name, kw, want in (("answer", {"answer": "tht"}, "answer 'tht'"), ("empty answer", {"answer": ""}, "answer ''"), ("by", {"by": "me"}, "by 'me'"),
+for name, kw, want in (("answer", {"answer": "tht"}, "answer 'tht'"), ("empty answer", {"answer": ""}, "answer ''"), ("rejected", {"rejected": "THT"}, "rejected 'THT'"), ("by", {"by": "me"}, "by 'me'"),
         ("reason", {"reason": " "}, "has no reason"), ("document", {"documents": "", "fingerprints": ""}, "names no document"), ("date", {"date": "Dec 25"}, "date 'Dec 25'"),
         ("quotation mark", {"reason": 'a "b"'}, "has a straight"), ("two documents, one fingerprint", {"documents": "a | b"}, "needs one fingerprint"),
         ("module", {"module": "p99999"}, "isn't in modules.tsv")):
     got = b.problems([one(**kw)], mods); check("mistake in " + name, len(got) == 1 and want in got[0], True)
 check("two entries", b.problems([one(), one()], mods), ["p28: has two entries"])
+check("a rejected answer", b.problems([one(rejected="SMD")], mods), [])
 check("d needs no document", b.problems([one(by="d", documents="", fingerprints="")], mods), [])
 with tempfile.TemporaryDirectory() as t:
     p = os.path.join(t, "x.tsv"); b.write(rows, p); check("written and read again", b.read(p), rows)

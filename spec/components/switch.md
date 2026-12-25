@@ -1,6 +1,6 @@
 # The switch to the component program
 
-**This page is a plan. d hasn't approved it yet** (2026-12-25). Nothing on it is built. It says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
+**This page is a plan** (2026-12-25). d has decided some points, and they are marked. Only step 1 is built. It says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
 
 **The aim:** after a change, one command brings the table up to date, and the website and the backup read the same results. No result gets lost, and nobody has to keep the same fact in two places.
 
@@ -22,19 +22,26 @@
 |---|---|---|
 | `module` | `p1267` | the module's number |
 | `answer` | `THT` | `THT`, `SMD`, `both`, or the word `blank` if somebody left the field empty on purpose |
+| `rejected` | `SMD` | the program's answer, if somebody has checked it and found it wrong. Otherwise empty |
 | `reason` | `the stripboard drawing shows only THT parts` | what the answer is based on. If d decided it, it says so |
 | `documents` | `DELAY/…/PT2399+DIY+DELAY.jpg` | the files or web pages that the answer rests on, separated by ` \| `: paths in the module's repo, or web addresses. It is empty only if there are none, for example because d knows the module |
 | `fingerprints` | `d3e7725341f6` | one for each document, from the version that the answer rests on. `data/by_hand.py` writes them |
 | `by` | `d` | `d`, `Claude`, or `not recorded` for old answers. Nobody guesses |
 | `date` | `2026-12-25` | when the answer came into our table, or when d decided it |
 
-**The component program reads this table, and the entry always counts.** This is a proposal for the case that the program finds another answer ([question 4](#only-d-can-decide)). `answers.tsv` then has the final answer, and beside it what the program itself would say.
+**The component program reads this table.** `answers.tsv` then has the final answer, and beside it what the program itself would say.
+
+**If the two disagree, the right answer counts.** d, 2026-12-25: 'if the program disagrees with the hand results, then the table should record the correct answer, but the program doesn't necessarily need to be updated.' So neither side wins automatically. The maker's documents show who is right.
+
+- **If the answer by hand is right,** the entry stays, and nobody has to change the program for it.
+- **If the program is right,** the entry is deleted.
+- **How we do this** (our reading, not d's words): an agent looks at each of these modules before the table goes to `main`, so that no disagreement is left open. Until then, the entry counts, and the report names the module.
 
 | The program itself | What `answers.tsv` says | What happens |
 |---|---|---|
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
 | has the same answer, as for p1262 | this answer | nothing. The entry is a free test: if a later rule breaks the answer, we notice |
-| has another answer, as for p1215 (`blank` by hand, `THT` from the program) | the answer by hand | the report names the module until somebody has looked: is the entry or the program wrong? If the entry is wrong, it is deleted. If it is right, the entry says so in `reason`, and names the program's answer |
+| has another answer, as for p1215 (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
@@ -86,7 +93,7 @@ Everything else in this folder stays out, and so does the input.
 
 `generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
 
-**Two new columns.** d has decided that they come with the beta (2026-12-24). The names and places are proposals:
+**Two new columns.** d has decided that they come with the beta (2026-12-24), and has agreed to these names and places (2026-12-25, 'ok'):
 
 | Column | Example | Place |
 |---|---|---|
@@ -173,7 +180,7 @@ Until now, it meant running every module again with `rerun_rows.py`. After the s
 1. The component program runs from nothing, into an empty folder. The results are the same as those in the repo.
 2. All tests pass: those of the component program, `spec_test.py`, and those of the old scripts that are still in use.
 3. `generate.py` builds the table without an error.
-4. Every changed answer, grade and generated BOM since the last check has an explanation.
+4. Every changed answer, grade and generated BOM since the last check has an explanation, and no answer by hand still disagrees with the program without somebody having looked.
 5. The website builds and has a page for each module.
 
 For small changes, the table in [From alpha to beta](../from-alpha-to-beta.md#how-much-to-test) says how much to test. Until the switch is finished, a full check for the branch means the same five points, because the old script shouldn't run any more (d, 2026-12-25).
@@ -205,9 +212,7 @@ After each step, everything still works. If a step fails, the step before it sti
 
 ## Only d can decide
 
-1. **The names and places of the two new columns.** Recommendation: `assembly grade` and `generated BOM`, at the end of the table.
-2. **Whether the results may become public,** after the check for personal details in step 5.
-3. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules.
-4. **Which answer counts if the program finds another one than the entry by hand,** as for p1215. d has only decided that an entry stays as long as the program has no answer (2026-12-25). Recommendation: the entry counts until somebody has looked, and the report names the module. That is safer than an answer that changes silently.
+1. **Whether the results may become public.** d is asked after the check for personal details in step 5.
+2. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules. p1202 and p1215 are in it too.
 
 Later, d's yes is also needed for the new text of `CLAUDE.md` (step 8) and for everything that is deleted (step 9).
