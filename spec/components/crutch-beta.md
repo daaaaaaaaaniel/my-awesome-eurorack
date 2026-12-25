@@ -24,12 +24,16 @@ Capitals never matter in these patterns.
 
 **Gap:** a table without references only counts as a BOM if [the name of the file says so](spec-beta.md#how-does-the-program-recognise-a-document). And the text of a schematic in a PDF can look like a table with references, although it isn't a BOM.
 
-**Pattern:** the file is a BOM if its name contains the letters `BOM`. A PDF isn't a BOM if its name contains `schem`, but not `BOM`. Capitals don't matter.
+**Pattern:** the file is a BOM if its name contains the letters `BOM`. Capitals don't matter. If the name of a PDF doesn't contain them, the PDF isn't a BOM if one of these is true:
+
+- Its name contains `schem`.
+- Fewer than eight of its rows have a reference and also a value, a footprint, a description or a part number. The four schematics that the program took for BOMs have at most four such rows, and the real BOMs with such names at least twelve (run of 2026-12-25).
 
 **What it gets wrong:**
 
 - A BOM without references isn't recognised if its file has another name, such as `parts.csv`.
 - If a PDF contains a schematic and a BOM, but its name only says `schematic`, the program doesn't read the BOM.
+- A short BOM in a PDF with another name isn't recognised, for example in the assembly guide of a small module.
 
 # Step 2: Extract the components
 
@@ -70,6 +74,41 @@ Capitals never matter in these patterns.
 - If a long cell goes over several lines, each line becomes a row of its own. Some components are then there without their value or package, or are counted twice.
 - If a PDF contains several different tables, their columns get mixed up.
 
+## Text files from Eagle
+
+**Gap:** Eagle can write a BOM and a placement file as plain text. The program has to separate [their columns](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but in a BOM, a single space can stand between two cells, and the placement file has no headings.
+
+**Pattern:**
+
+- **BOM:** a line with headings begins with `Part` or `Qty` and also contains `Value`, `Device` and `Package`. Between the headings, there are only spaces. In the lines below, each column begins where its heading begins. `Part` and `Parts` stand above the references. If a file contains several such lines, each of them begins a new table.
+- **Placement file:** the table has no headings, and at least five columns. The first contains a name, and the next three contain numbers in every row: the position from the left, the position from below, and the angle. The fifth is the value and the sixth the package.
+
+**What it gets wrong:** if the maker has written notes between the lines of such a BOM, they are cut into columns too. The program then takes some of their words for a value or a package (seen in p884).
+
+## BOMs written as lines
+
+**Gap:** some makers write [their BOM](spec-beta.md#how-does-the-program-read-boms-and-placement-files) as a list and not as a table, with lines such as `12x 330R 0402 (R1 - R12)`.
+
+**Pattern:** a `.txt` or `.md` file contains such a list if at least five lines begin with a number of up to three digits, then an `x` or `×`, and then a space. A hyphen, a star or a dot can stand in front of them. The program makes a table from these lines:
+
+- **Quantity:** the number in front of the `x`.
+- **References:** those at the beginning of the first brackets that begin with a reference.
+- **Description:** the rest of the line, without these brackets.
+
+All other lines don't belong to the table. As for every table, the file only counts as a BOM if the table has references, or if [its name says so](#file-names-that-say-what-a-file-is).
+
+**What it gets wrong:** a list without references in a README isn't used. That is on purpose, because such lists are often incomplete, or only name what the module can do, such as `2x audio inputs`.
+
+### Examples: `list_rows(lines)`
+
+| lines | result | Remark |
+|---|---|---|
+| `12x 330R 0402 (R1 - R12) / 2x 750R (R15, R16) / 3 x LED yellow / 1x pcb / 1x screw` | 12; R1 - R12; 330R 0402 / 2; R15, R16; 750R / 3; -; LED yellow / 1; -; pcb / 1; -; screw | |
+| `6x 100uF (C1-C3, C16-C18, low ESR) / 1x a / 1x b / 1x c / 1x d` | 6; C1-C3, C16-C18; 100uF / 1; -; a / 1; -; b / 1; -; c / 1; -; d | the note in the brackets is left out |
+| `2x audio in / 1x audio out` | | fewer than five lines |
+
+In `lines`, ` / ` stands between two lines. In `result`, it stands between two rows, each with the quantity, the references and the description.
+
 ## Where a table begins and ends
 
 **Gap:** the program has to find [the row with the headings, and the end of a table](spec-beta.md#how-does-the-program-read-boms-and-placement-files).
@@ -92,6 +131,7 @@ Capitals never matter in these patterns.
 **Pattern:**
 
 - **Headings:** a heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. Only `#` counts as the word 'number', so `Mfr. #` is the same as `mfr number`.
+- **Marks of Markdown and invisible characters:** the program leaves out the mark `` ` `` in `.md` files, and in all files the soft hyphen (U+00AD) and characters without a width. It reads the hyphens U+2010 and U+2011 as `-`.
 - **Cells that say that a component isn't fitted, or that count as empty:** they have to be the whole cell. Only in the value, a word that means `not fitted` can also stand beside something else, as in `10k DNP`. Points and brackets don't matter, so `D.N.P.` is the same as `DNP`.
 
 **What it gets wrong:**
@@ -99,6 +139,52 @@ Capitals never matter in these patterns.
 - A heading with an addition, such as 'Value (metric)', isn't known.
 - A value such as `10k [optional]` or `470nF or omit` counts as fitted.
 - If the word list doesn't have the headings of the positions, a placement file is taken for a BOM (seen in p07).
+
+## Headings made of known words
+
+**Gap:** the word list [knows many headings](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but makers combine the same few words again and again, such as 'Ref. Mouser', 'Mouser No.' and 'Mouser part #'.
+
+**Pattern:** if a heading isn't in the word list, its words count. This also holds for the names of fields that makers add to a board or a schematic.
+
+- **Number at a shop or from the manufacturer:** the heading consists of one name and at least one word for 'number', and nothing else.
+  - **Names:** `LCSC`, `JLC` and `JLCPCB` stand for LCSC, and `Mouser`, `Digikey`, `Digi-Key` and `Tayda` for themselves. `Arrow`, `Farnell`, `Newark`, `Reichelt`, `RS`, `TME` and `Conrad` stand for `other_order_number`. `manufacturer`, `manufacturers`, `mfr`, `mfgr`, `mfg`, `manuf` and `manf` stand for `part_number`.
+  - **Words for 'number':** `part`, `parts`, `number`, `numbers`, `no`, `nr`, `num`, `pn`, `p/n`, `id`, `sku`, `ref`, `reference`, `code`, `order` and `optional`, and the sign `#`.
+- **Quantity:** the heading consists of `qty` or `quantity` and one or more of the words `order`, `ordered`, `total`, `per`, `board`, `pcb`, `unit`, `kit` and `module`.
+
+**What it gets wrong:** 'Order Qty.' can be the quantity for several modules (seen in p96, where a BOM from Mouser names 148 parts for a board with 42).
+
+### Examples: `heading(name)`
+
+| name | result | Remark |
+|---|---|---|
+| `Ref. Mouser` | mouser | |
+| `JLCPCB ID` | lcsc | |
+| `Manufacturers Part Number` | part number | |
+| `manf#` | part number | |
+| `RS P/N` | other order number | |
+| `Order Qty.` | quantity | |
+| `Qty/Board` | quantity | |
+| `Mouser Price/Stock` | | `Price` isn't a word for 'number' |
+| `LCSC Assembly` | | |
+| `JLCPCB Part Class` | | |
+
+## Cells that aren't part numbers
+
+**Gap:** some makers write something else into a column or a field for [part numbers and order numbers](spec-beta.md#what-does-the-program-save), such as `Thonk`, `DNP`, `hand-soldered` or `I will supply`. If this counted as a number, the component would look as if a factory could order it.
+
+**Pattern:** a cell in one of the fields `part_number`, `lcsc`, `mouser`, `digikey`, `tayda` and `other_order_number` is a number if it contains at least one digit. It also is one if it's a single word in capitals with a hyphen, such as `TD-OCSE-B-DM`. The text of all other cells goes into the field `maker_notes`. If the cell means `not fitted`, such as `DNP`, the component also gets this mark.
+
+**What it gets wrong:** a text with a digit counts as a number, such as `see page 3`.
+
+### Examples: `is_number(cell)`
+
+| cell | result |
+|---|---|
+| `C17710` | yes |
+| `TD-OCSE-B-DM` | yes |
+| `Thonk` | |
+| `DNP` | |
+| `hand-soldered` | |
 
 ## Forms of the cells in a column
 
@@ -183,7 +269,9 @@ A semicolon separates two columns, and ` / ` separates two rows.
 
 Rows without a reference don't count here. If both are true, all numbers in this place are quantities, also those that don't match and those in rows without a reference. They count as the quantity of the row, unless the table has a column for it.
 
-**What it gets wrong:** if every row has only one reference, the number stays in the value.
+**Rows in which the column for the quantity is empty:** a table can have a column for the quantity, and only in some rows of a PDF, the number has slipped into the next column, as in `6 B10K` or `2 D1, D2`. If this column is empty in a row, and the value or the reference begins with a number and a space, the number is the quantity of this row, if it is equal to the number of references. In the value, this only counts if the rest isn't just a unit, such as `uF`.
+
+**What it gets wrong:** if every row has only one reference, and the table has no column for the quantity, the number stays in the value.
 
 ### Examples: `values(references, cells)`
 
@@ -206,11 +294,12 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
+- **If no column has the references,** but a column with the unclear heading 'Part', 'Parts' or 'Name' has references in at least half of its filled cells and in at least three of them, it contains the references. Here too, it doesn't matter how often one occurs. In this column, only words that look like references count. A cell without any, such as `WASHER M3*1`, is a description (seen in p387).
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes. Its few filled cells don't give it another meaning either.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
-- **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth point. It contains a reference if at least one word is.
+- **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth and sixth points. It contains a reference if at least one word is.
 - **The number in a reference** has at most three digits. This only matters for recognising the column.
 
 **What it gets wrong:**
@@ -259,8 +348,9 @@ The extraction report names every table that was left out. If no table of a file
 2. It splits the rest into words, at commas, semicolons and spaces.
 3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
 4. If a number stands behind a reference without letters of its own, as in `R3,5,9,11`, it gets the letters of the reference before it. This only holds if the cell contains a comma, if every word is a reference or a number with at most four digits, and if the result matches the quantity. As long as the program is still looking for the columns, the last condition doesn't count.
-5. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
-6. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit.
+5. A range can leave out the letters of its end, as in `R4-12`. It only counts as a range if the row then has exactly as many references as the quantity says. For example, `R1, R2, R4-12` with the quantity 11 stands for `R1`, `R2` and `R4` to `R12`.
+6. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
+7. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. A name such as `C_LED` or `R_INS_PROT` is one too, if the letters before the first underscore are in `reference-letters.tsv`. This doesn't count as long as the program is still looking for the columns. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit.
 
 In boards, schematics, iBOMs and placement files, every reference stays as it is.
 
@@ -268,7 +358,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 
 - In a BOM without quantities, names such as `DOWN-TRIG` don't count.
 - If a note in this column names a part, such as `TL072`, it counts as a reference.
-- `R1-4` isn't a range, because names of parts look the same, such as `LED3-10`. The program then uses the quantity.
+- `R1-4` isn't a range if the row has no quantity, or another one, because names of parts look the same, such as `LED3-10`. The program then uses the quantity.
 
 ### Examples: `references(cell, quantity)`
 
@@ -282,6 +372,10 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 | `DOWN-TRIG, OUT, U14R` | | U14R | nothing confirms the other two |
 | `M_R38, C_FB_A1` | | M_R38 C_FB_A1 | |
 | `R3,5,9,11` | 4 | R3 R5 R9 R11 | |
+| `R1, R2, R4-12` | 11 | R1 R2 R4 R5 R6 R7 R8 R9 R10 R11 R12 | |
+| `J1-3` | 3 | J1 J2 J3 | |
+| `LED3-10` | 2 | LED3-10 | the quantity doesn't match a range |
+| `C_LED, R_LED` | | C_LED R_LED | |
 | `A:R8, B:R8` | | A:R8 B:R8 | |
 | `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
 | `red knob` | 1 | | |
@@ -404,6 +498,8 @@ The program never leaves out the board file of a front panel because of its name
 
 The name of the library in a footprint doesn't matter, and each component on the larger board counts only once.
 
+If both file names contain [a version number](#versions), the program keeps the board with the higher number, also if it is the smaller one. Only the numbers in the names of the files count here, and the last one in each name. For example, `adsr_v3` replaces `adsr2_v2` (p1055).
+
 If two boards have equally many components, one that isn't new counts as the larger one. If that doesn't settle it, the one whose path comes first in the alphabet does. Things of the kind `not a component` don't count.
 
 **Drawings of the front panel:** the program also leaves out a board if all of these are true:
@@ -469,7 +565,8 @@ Behind each file name are the references, and their value if there is one.
 
 **Pattern:**
 
-- **Values:** the program ignores spaces, capitals, stars and everything in brackets. So `100k`, `100 K`, `100k *` and `100k (Linear)` are the same.
+- **Values:** the program ignores spaces, capitals, stars, `$` at the end and everything in brackets. So `100k`, `100 K`, `100k *`, `100k$` and `100k (Linear)` are the same.
+- **Values that say nothing:** a value that is only `~`, or only the one or two letters of its reference, such as `R` for `R1`, counts as blank. KiCad writes `~` for an empty value, and it uses the letters until the maker has given the component a value.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
@@ -489,6 +586,7 @@ Behind each file name are the references, and their value if there is one.
 | 2,2µF | 2.2uF | yes |
 | `10k *` | 10k | yes |
 | `100k (Linear)` | 100k | yes |
+| `33K$` | `33K (0.1%)` | yes |
 | `100k 0.1%` | 100k | yes |
 | `10u/25V` | 10uF | yes |
 | `10u bipolar` | 10u | |
@@ -657,13 +755,13 @@ These examples are for rows without a reference.
 - `ic socket`, `dip socket` or `dil socket`
 - a number of pins and then `socket`, such as `14 pin socket`
 
-A number may also stand between these words, as in `DIP-14 socket` or `28 pin DIL socket`, and `sockets` counts like `socket`. If the letters of the reference stand for panel hardware, such as `J`, the row means something else.
+A number may also stand between these words, as in `DIP-14 socket` or `28 pin DIL socket`, and `sockets` counts like `socket`. If the letters of the reference stand for panel hardware, such as `J`, the row means something else. `socket-socket` names a cable with a socket at each end, so it doesn't count either (seen in p758).
 
 The row means **only the socket**, so its kind is `chip socket`, if one of these is true:
 
 - The letters of the reference are `SK`, `SKT` or `SOCKET`.
 - The value names the socket or its size and nothing else, such as `SOCKET`, `DIP14`, `8 pin` or `8-pin DIP socket`. A number with more than two digits, such as `4051`, is the name of a chip, and `IC` alone isn't enough.
-- The value is empty, and the description names the socket.
+- The value is empty, and the description names the socket. A value that only names sizes and a number of pins counts as empty here, such as `2.54mm, 14 pins`, `8 pin, 2.54mm pitch` or `IC Header, 2x7`, because it doesn't say what the part is.
 
 In all other cases, the row means **the chip**, for example if the value is `TL074`. This is also the usual case on boards, because KiCad has footprints such as `DIP-14_W7.62mm_Socket` for chips with a socket.
 
@@ -677,8 +775,6 @@ Both are THT, unless the pads or a word that says it outright show something els
 
 **What it gets wrong:**
 
-- Some rows that only mean a socket are taken for the chip, because their value has other words too: `IC Header, 2x7` (p623, p632, p640 and p644), `2.54mm, 14 pins` (p751) and `8 pin, 2.54mm pitch` (p756). Not tried out: sizes, `header` and `pitch` count as words for a socket as well.
-- A cable with the value `3 pin, socket-socket` is taken for a socket (p758). Not tried out: only spaces and hyphens may stand between the number of pins and `socket`.
 - Chips in the package PLCC are made for flat pads, but some makers put them into sockets. We haven't seen this in any module.
 - Some makers use the socket of a chip for something else, for example as a connector between two boards (seen in p623).
 
