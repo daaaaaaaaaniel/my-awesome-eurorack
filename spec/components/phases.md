@@ -277,7 +277,15 @@ The input folder never goes to GitHub, because the full paths show where our cop
 | `same-hardware.tsv` | modules that only differ in their firmware | the new list takes it over, with its notes |
 | `comp_pins.tsv` | which of several files is the module | the new list takes over which files count. The files that don't count go into `components-skips.tsv`, with the same reason |
 | `bom-links.tsv`, `html-boms.tsv` | links to the makers' BOMs | they stay, because the website needs them, but this script no longer reads them. The new list has the files. If somebody finds a BOM outside of the module's folder later, it has to be added to both |
-| `skips.tsv`, `components-skips.tsv` | files that no module needs | they stay an input. If `skips.tsv` names a folder and the list gives one of its files to a module, the folder isn't skipped |
+| `skips.tsv`, `components-skips.tsv` | files that no module needs | they stay an input, see below |
+| `skip-panels.tsv` | the module that a folder in `skips.tsv` belongs to | it stays an input |
+
+**Folders in `skips.tsv` that belong to a module:** this table also names folders that only have no module of their own, for example 'control sub-board, pooled in the X row'. The program must not skip them. So the script leaves an entry of `skips.tsv` out of the input if one of these is true:
+
+1. `skip-panels.tsv` says which module the folder belongs to.
+2. The reason doesn't say that nobody needs the folder, with words such as 'superseded', 'backup' or 'experiment', and the folder is inside the folder of a module, or our list gives one of its files to a module.
+
+All other entries are skipped. If our list names a single file in such a folder, this file still counts for its module, because [an entry for the file itself](spec-beta.md#which-module-does-a-document-belong-to) comes before one for its folder. An example is the BOM in an old version's folder that we link to.
 
 None of these tables is deleted yet, because old scripts still read some of them. The change of the main table to the new program also removes what nobody reads any more.
 
