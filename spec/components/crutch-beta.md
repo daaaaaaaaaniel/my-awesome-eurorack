@@ -294,7 +294,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - **If the heading isn't known,** the program knows what a column contains if most cells have one of the forms.
 - **If most cells have the form of a value,** the column contains the values, whatever its heading says.
 - **If the heading says references,** most cells have to contain at least one reference. It doesn't matter how often a reference occurs.
-- **If no column has the references,** but a column has the unclear heading 'Part', 'Parts' or 'Name', it contains the references if at least half of its filled cells, and at least three, consist only of references. For this count, the letters of each reference have to be in `reference-letters.tsv`, because such a column often contains names of parts, such as `TL072`. Here too, it doesn't matter how often a reference occurs. In this column, only words that look like references count. A cell without any, such as `WASHER M3*1`, is a description (seen in p387).
+- **If no column has the references,** but a column has the unclear heading 'Part', 'Parts' or 'Name', it contains the references if at least half of its filled cells, and at least three, consist only of references. For this count, the letters of each reference have to be in `reference-letters.tsv`, because such a column often contains names of parts, such as `TL072`. Here too, it doesn't matter how often a reference occurs. In this column, a cell only has references if more than half of its words look like references. Otherwise, the whole cell is a description, such as `HEX NUT M3` (seen in p387).
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **If an unclear heading usually means the value,** such as 'Comment', this meaning only counts if at least half of the rows with a reference have something in this column. Every component has a value, so a column that is mostly empty contains notes. Its few filled cells don't give it another meaning either.
 - **'Most cells'** means more than half of them.
@@ -307,6 +307,7 @@ Rows without a reference don't count here. If both are true, all numbers in this
 - A short BOM without a known heading for the references isn't recognised if one reference is there twice, because that is already more than one in ten. The same happens if a BOM names many chips a second time for their sockets.
 - A BOM whose references mostly have four digits, such as `R1001`, isn't recognised.
 - Names of parts such as `TL072` or `BC547` look like references. A column with mostly such names can be taken for the references if its heading isn't known, or if it says 'References'.
+- If the references are in a column with the heading 'Part', 'Parts' or 'Name', and a cell has as many other words as references, such as `R1 matched`, the program takes the cell for a description. The row then only counts if it has a quantity.
 - If nearly half of the cells in a column have another form, the program still uses the column, and nothing points to the other cells.
 
 ### Examples: `columns(headings, rows)`
