@@ -102,8 +102,12 @@ class Fill(unittest.TestCase):
         import common
         rules = F.agent_paths()
         for path in ['CLAUDE.md','a/.claude/x.py','docs/agents/a.md','docs/x/agents/a.md','.github/prompts/a.txt','my.mdc',
-                     '.aider.conf','a/.aiderstuff/b.csv','skills/x.csv','skills','board.kicad_pcb','.github/workflows/a.md']:
+                     '.aider.conf','a/.aiderstuff/b.csv','skills/x.csv','skills','board.kicad_pcb','.github/workflows/a.md',
+                     'x_AI_DIRECTIVE.md','a/AI/README.md','ai/notes.txt','AI/v1/README.md','panel/AI/front.ai','AI/BOM.csv','AI.md','MIDI/a.txt']:
             self.assertEqual(common.blocked(path,rules),F.repofile.for_agents(path),path)
+        # The same inside archives, before anything is opened
+        self.assertTrue(common.blocked('pcb.zip!AI/README.md',rules))
+        self.assertFalse(common.blocked('pcb.zip!AI/front.ai',rules))
 
 
 if __name__=='__main__':

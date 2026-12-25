@@ -201,6 +201,7 @@ def blocked(name, rules):
     for kind, word in rules:
         if ((kind == 'file' and parts[-1] == word)
             or (kind == 'end of file name' and parts[-1].endswith(word))
+            or (kind == 'end of file name in folder' and parts[-2:-1] == [word.split('/')[0]] and parts[-1].endswith(word.split('/')[1]))
             or (kind == 'folder' and word in parts[:-1])
             or (kind == 'folders' and ('/' + word + '/') in ('/' + '/'.join(parts[:-1]) + '/'))
             or (kind == 'begin of name' and any(p.startswith(word) for p in parts))):
@@ -218,7 +219,8 @@ def inputs(root, repos=None):
             raise Problem("missing " + name + ".tsv")
     rules = [(r['kind'], r['text'].casefold()) for r in
              read_table(root/'agent-paths.tsv', ('kind','text'))]
-    if not rules or any(not s or k not in {'file','end of file name','folder','folders','begin of name'}
+    if not rules or any(not s or k not in {'file','end of file name','end of file name in folder','folder','folders','begin of name'}
+                        or k == 'end of file name in folder' and s.count('/') != 1
                         for k,s in rules):
         raise Problem("empty or invalid agent-paths.tsv")
     places, skips = [], []

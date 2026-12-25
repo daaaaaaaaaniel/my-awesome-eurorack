@@ -461,9 +461,10 @@ def lines(head, rows):
 
 
 def agent_paths():
-    # The one list for all our programs is in repofile.py. for_agents() has three rules in its code; they are written out here.
+    # The one list for all our programs is in repofile.py. for_agents() has four rules in its code; they are written out here.
     rows = [('file', x) for x in repofile.NAMES] + [('end of file name', x) for x in repofile.SUFFIX] + [('folder', x) for x in repofile.DIRS]
     rows += [('begin of name', '.aider'), ('folders', 'docs/agents')]
+    rows += [('end of file name in folder', folder+'/'+end) for folder in repofile.TEXTS_IN for end in repofile.TEXTS]
     rows += [('folders', '.github/'+x) for x in ('prompts', 'instructions', 'agents', 'skills', 'chatmodes')]
     return sorted(rows)
 
