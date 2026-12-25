@@ -202,7 +202,7 @@ The program only saves what one of its results needs. It doesn't save the positi
 | `flat_pads`, `drilled_pads` | `2`, `0` | the number of pads of each type. Blank if the document doesn't show pads |
 | `connected` | `yes` | `yes` if at least one pad is connected to something on the board, otherwise `no`. Blank if the document doesn't show it |
 | `mounting` | `SMD` | `SMD` or `THT`, if the document says so in words |
-| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file` or `board only`. Below stands how the program recognises them |
+| `marks` | `not fitted` | instructions from the maker: `not fitted`, `not in BOM`, `not in placement file`, `board only` or `optional`. Below stands how the program recognises them |
 | `side` | `top` | the side of the board |
 | `manufacturer`, `part_number` | `Yageo`, `RC0805FR-07470RL` | |
 | `lcsc`, `mouser`, `digikey`, `tayda`, `other_order_number` | `C17710` | the order number at each shop. `other_order_number` can hold several, each with the heading of its column |
@@ -235,6 +235,7 @@ Boards, schematics, iBOMs and layout drawings have a fixed format, so the progra
   | on the list `skipped` in an iBOM | `not in BOM` |
   | `exclude_from_pos_files` in KiCad | `not in placement file` |
   | `board_only` in KiCad | `board only` |
+  | the word `optional`, if [it stands by itself](crutch-beta.md#components-that-the-maker-calls-optional) | `optional` |
 
 ### Examples: `pads(flat, drilled)`
 
@@ -547,6 +548,8 @@ If a maker marks a component as `not fitted` or `not in BOM`, there can be two r
 - **Other components that the factory doesn't solder:** the builder needs them too. [crutch-beta.md](crutch-beta.md#marks-that-are-meant-for-the-factory) says how the program recognises them.
 - **All others:** the document doesn't say whether the builder needs them.
 
+**`optional` is different:** the module works without the component, but it's on the maker's list all the same. So the generated BOMs list it like all others, and the assembly grade counts it. Only the THT/SMD answer [treats it differently](#what-if-the-smd-components-are-optional).
+
 The THT/SMD answer and the generated BOMs follow these rules. The assembly grade doesn't, because it is about the work of the factory.
 
 ## THT/SMD answer
@@ -607,6 +610,29 @@ If the gerbers show a flat pad, they don't settle anything. They don't rule out 
 - THT panel hardware and THT transistors don't lead to `both`, however many there are (d, 2026-09-26). Jacks and pots are THT in nearly every module, so they don't show a difference.
 - The program treats SMD panel hardware, such as an SMD LED, like any other SMD component, because the builder has to solder it too.
 - Components that are `SMD or THT` follow the others, because the answer only names soldering that the builder can't avoid. If no other component is SMD, the builder can use THT parts here, so the answer is `THT`. If another component is SMD anyway, the builder can use SMD parts here too, so these components don't count as THT. The answer is `both` only 'if a mix of SMD and THT is required' (d, 2026-12-24).
+
+### What if the SMD components are optional?
+
+`THT` tells a builder that the module can be built without any SMD soldering. d said about this: 'in cases where there is an option to skip all SMD soldering, then "THT "is the correct answer' (2026-12-24). So if a component of the module is marked `optional`, the program works out the answer a second time, as if the optional components weren't there. All other rules stay the same.
+
+| The answer without the optional components | What counts |
+|---|---|
+| `THT` | `THT` |
+| It stays open, and it can be `THT` | no answer, because nobody knows whether all SMD components are optional |
+| anything else | the answer with all components |
+
+For example, the BOM of p404 names nine SMD capacitors, which are optional, and otherwise only components that count as THT. So p404 gets `THT`. In p1208, two SMD components are optional, but others aren't, so the answer stays `both`.
+
+### Examples: `answer_with_optional(all, without_optional)`
+
+| all | without_optional | result | Remark |
+|---|---|---|---|
+| both | THT | THT | all SMD components are optional |
+| SMD | THT | THT | |
+| both | THT or both | | |
+| both | SMD | both | some SMD components aren't optional |
+| both | SMD or both | both | |
+| THT | THT | THT | |
 
 ### What if the documents are incomplete?
 
