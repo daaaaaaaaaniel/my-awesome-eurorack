@@ -76,7 +76,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - The answers `THT` of thirteen modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts). For twelve of them, somebody has looked at other evidence that the program can't read, and it shows THT too (2026-12-25). For p1153, there is none: its BOM names no package for 17 capacitors, and there is no photo and no board.
   - **Photos of all parts, or of the finished board:** p597, p604, p605, p609, p611, p613, p614 and p640. In p616, the photo shows the empty board, and all of its pads are drilled.
   - **Other documents:** drawings of the board (p268), a second BOM that names the packages (p292), and an assembly guide with photos of each step (p883).
-- The program doesn't look at photos, although they can settle an answer that the BOM leaves open.
+- The program doesn't look at photos or at drawings of a stripboard, although they can settle an answer that the BOM leaves open. A person has to check whether the picture shows the same circuit: in the folder of p597, the stripboard drawing `PT2399+DIY+DELAY.jpg` belongs to a simpler delay (d found it, 2026-12-25).
+- A BOM can say that a chip gets a socket, for example 'TL074 Quad Opamp (and 14 pin ic socket)' (p597). Then the chip is THT, but the program doesn't use this.
 - The program doesn't read files with the extension `.BOM`, which some versions of Eagle write. `ClockDelay.BOM` (p292) names a package for every component.
 - The EasyEDA files and gerbers of p640 are in `.zip` files with a password, so nobody can read them without it.
 - The BOM of p805 belongs to no module in `places.tsv`, so the answer stays blank. The file is called 'Dual Power', but the schematic 'DualPower'. The BOM only names THT parts.
