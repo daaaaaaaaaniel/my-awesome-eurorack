@@ -92,11 +92,14 @@ class Update(unittest.TestCase):
         self.assertEqual(text('previous'),first)
         self.assertFalse((home/'previous/.state').exists())
         second=text('current')
+        # A folder with another name is left alone.
+        shutil.copytree(home/'previous',home/'checkpoint')
         update()                                                # nothing changed, so the archive stays
         self.assertEqual((text('previous'),text('current')),(first,second))
         value('8k2')
         update()
-        self.assertEqual((folders(),text('previous')),(['current','previous'],second))
+        self.assertEqual((folders(),text('previous'),text('checkpoint')),(['checkpoint','current','previous'],second,first))
+        shutil.rmtree(home/'checkpoint')
         # An interrupted run leaves the last complete results in the archive.
         third,places=text('current'),self.places.read_text()
         self.places.write_text('wrong\n')
@@ -107,6 +110,15 @@ class Update(unittest.TestCase):
         value('9k1')
         update()
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
+        # A change in a single file of a subfolder counts too.
+        file=next((home/'current/saved').glob('*.tsv'))
+        good=bom.read_text()
+        bom.write_text('older\n')
+        shutil.rmtree(home/'current/.state')
+        update()
+        self.assertEqual(bom.read_text(),good)
+        self.assertEqual((home/'previous'/bom.relative_to(home/'current')).read_text(),'older\n')
+        third=text('previous')
         self.update('trial')                                    # a trial has no archive and touches neither of them
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
 

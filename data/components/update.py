@@ -15,7 +15,7 @@ import results
 
 @contextmanager
 def archived(out,previous):
-    """Keep the results of the run before this one in `previous`, and never more than that.
+    """Keep the results of the run before this one in `previous`. Folders with other names are left alone.
     If this run changes nothing, the older archive stays. The program never reads it."""
     unfinished,copy = (previous.with_name(previous.name+end) for end in ('.unfinished','.copy'))
     if unfinished.exists():
@@ -28,9 +28,10 @@ def archived(out,previous):
     yield
     if not copy.exists():
         return
-    tables = {f.name for folder in (out,copy) for f in folder.glob('*.tsv')}
-    same,_,_ = filecmp.cmpfiles(out,copy,tables,shallow=False)
-    if len(same)<len(tables):
+    names = {str(f.relative_to(folder)) for folder in (out,copy) for f in folder.rglob('*') if f.is_file()}
+    names = {n for n in names if not n.startswith('.state') and not n.endswith('.DS_Store')}
+    same,_,_ = filecmp.cmpfiles(out,copy,names,shallow=False)
+    if len(same)<len(names):
         if previous.exists():
             shutil.rmtree(previous)
         copy.rename(previous)
