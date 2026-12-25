@@ -437,7 +437,7 @@ A reference that is on two of the boards has the same footprint and the same val
 - Of the references that have a value in both BOMs, at least three in four have the same value.
 - At least half of its references have a value in both BOMs. If not, at least nine in ten references of the larger BOM also have to be in the smaller one.
 
-The name and the format of the files don't matter. If two BOMs have equally many references, one that isn't a PDF counts as the larger one, because the program can misread the columns of a PDF. After that, the one counts that says for more components whether they are SMD or THT. If that doesn't settle it, the one whose path comes first in the alphabet counts. Things of the kinds `accessory` and `not a component` don't count here.
+The name and the format of the files don't matter. If two BOMs have equally many references, one that isn't a PDF counts as the larger one, because the program can misread the columns of a PDF. After that, the one counts that says for more components whether they are SMD or THT. If that doesn't settle it, the one whose path comes first in the alphabet counts. Things of the kinds `accessory`, `chip socket` and `not a component` don't count here.
 
 **What it gets wrong:**
 
@@ -557,6 +557,7 @@ The column `component` contains what the names and pads say. All of these have a
 - **Where a word begins and ends:** the program splits a name at spaces and punctuation marks, and wherever a letter meets a digit. So `R0805` becomes `R` and `0805`, and the program finds the package `0805`. The number in `C120641` stays whole, so the program doesn't mistake it for the package `1206`.
 - **Entries with several words:** if an entry in the word list has several words, such as `pin header`, they have to follow each other in the name.
 - **Names with several words from the word list:** the program uses the one that is nearest to the top of the word list and answers the question, for example which kind the component is. So the order of the word list matters. For example, KiCad calls ordinary THT diodes `D_DO-35_SOD27`, although `SOD` usually means SMD. That's why `do 35` stands above `sod`. The words that say SMD or THT outright are at the top. These are `smd`, `smt`, `surface mount`, `tht`, `th`, `pth` and `through hole`. In the word list, `metal film` and `1/4 W` stand for THT too, because nearly all makers write this only about resistors with wires. They are at the end, so any package counts more. Pairs of numbers such as `2 x 5` are at the end, because they can also be the size of a chip, as in `QFN-44_EP5.2x5.2mm`. And an entry such as `sot 54` has to stand above `sot`, or it never counts.
+- **Sizes aren't pin headers:** entries such as `2 x 2` stand for pin headers, here with two rows of two pins. But a size can contain the same characters: `2x2` is in the middle of `3.2x2.5mm`. So an `x` between two numbers only counts for such an entry if neither number has a decimal point or a comma, and if `mm` follows neither of them. In `2x05x2.54mm`, the first `x` still shows a pin header, and the second one doesn't.
 - **Packages without their zero:** if the program finds `805` in a footprint, it takes it for the package `0805`. It does the same for every package in the word list that begins with a zero, for example `207` for `0207`. But if the number belongs to an entry with several words, such as `do 201`, it stays as it is. This rule only holds for footprints. In a value, a number with three digits is an ordinary number and says nothing about the package.
 
 **What it gets wrong:**
@@ -579,6 +580,8 @@ The column `component` contains what the names and pads say. All of these have a
 | `SolderPads_1x03` | | J2 | 3 | 0 | not a component |
 | `PinHeader_2x02_Vertical_SMD` | | J3 | | | panel hardware SMD |
 | `QFN-44_7x7mm_EP5.2x5.2mm` | | U2 | | | chip SMD |
+| `7.2x2.5mm P5mm(TH)` | 47n | C7 | | | other THT |
+| `Header_2x05x2.54mm` | | J6 | | | panel hardware THT |
 | `Capacitor_THT:C_Rect_L7mm` | 100n | C4 | | | other THT |
 | `DO-201AD` | 1N5400 | D3 | | | other THT |
 | `SOT54` | BS170 | Q3 | | | transistor THT |
@@ -626,16 +629,25 @@ The column `component` contains what the names and pads say. All of these have a
 
 ## Sockets of chips
 
-**Gap:** [a chip with a socket is THT](spec-beta.md#what-kind-of-component-is-it), but the word 'socket' also stands for jacks, for the counterparts of pin headers, and for a kind of screw.
+**Gap:** [a chip with a socket is THT](spec-beta.md#what-kind-of-component-is-it), but the word 'socket' also stands for jacks, for the counterparts of pin headers, and for a kind of screw. The program also has to notice whether a row means the chip or only its socket.
 
-**Pattern:** this only holds for BOMs. A row names the socket of a chip if the value, the footprint or the description contains one of these, in any spelling:
+**Pattern:** a row names the socket of a chip if the value, the footprint or the description contains one of these, in any spelling:
 
 - `ic socket`, `dip socket` or `dil socket`
 - a number of pins and then `socket`, such as `14 pin socket`
 
-A number may also stand between these words, as in `DIP-14 socket` or `28 pin DIL socket`, and `sockets` counts like `socket`. The component is then a THT `chip`, also if the row only names the socket. There are two exceptions. If something else already shows whether the component is SMD or THT, that counts. And if the letters of the reference stand for panel hardware, such as `J`, the row doesn't mean a chip.
+A number may also stand between these words, as in `DIP-14 socket` or `28 pin DIL socket`, and `sockets` counts like `socket`. If the letters of the reference stand for panel hardware, such as `J`, the row means something else.
 
-A socket in a row of its own only shows that the module has at least one THT chip. The other chips can still be SMD.
+The row means **only the socket**, so its kind is `chip socket`, if one of these is true:
+
+- The letters of the reference are `SK`, `SKT` or `SOCKET`.
+- The value names the socket.
+- The value only says how large the socket is, such as `DIP14` or `8 pin`. A number with more than two digits, such as `4051`, is the name of a chip.
+- The value is empty, and the description names the socket.
+
+In all other cases, the row means **the chip**, for example if the value is `TL074`. This is also the usual case on boards, because KiCad has footprints such as `DIP-14_W7.62mm_Socket` for chips with a socket.
+
+Both are THT, unless the pads or a word that says it outright show something else.
 
 **What it gets wrong:**
 
@@ -647,7 +659,9 @@ A socket in a row of its own only shows that the module has at least one THT chi
 | footprint | value | reference | flat_pads | drilled_pads | description | result |
 |---|---|---|---|---|---|---|
 | `TL074 Quad Opamp (and 14 pin ic socket)` | TL074 | U4 | | | | chip THT |
-| | SOCKET | | | | 14 PIN MACHINE TOOLED IC SOCKET | chip THT |
+| `DIP-16_W7.62mm_Socket` | 4051 | U3 | 0 | 16 | | chip THT |
+| | SOCKET | | | | 14 PIN MACHINE TOOLED IC SOCKET | chip socket THT |
+| `DIL Socket` | 28 pin | IC2 | | | | chip socket THT |
 | | Mono socket | J1 | | | | panel hardware |
 
 ## Flat pads that don't mean SMD
@@ -695,7 +709,7 @@ A socket in a row of its own only shows that the module has at least one THT chi
 
 - The BOM names at least ten THT components of the kind `other`.
 - It names no component that is SMD or `SMD or THT`, whatever its kind.
-- It names at least one chip or transistor. If it names none, it probably leaves out what the factory has already soldered.
+- It names at least one chip, chip socket or transistor. If it names none, it probably leaves out what the factory has already soldered.
 
 THT chips aren't enough, because many makers combine DIP chips with SMD resistors. This holds for each BOM by itself. The parts table doesn't change, because it only shows what the documents say.
 
@@ -805,7 +819,7 @@ The remarks of a maker who uses these names confirm this: 'Polypropylene Film (5
 
 **Gap:** the program makes a BOM if [the maker's isn't usable](spec-beta.md#generated-bom). It has to notice if a maker's BOM names too few components.
 
-**Pattern:** the program compares all BOMs and iBOMs of the module together with its boards, or with its schematics if it has no board. They are usable if they name at least half of the components there. A component counts as named if its reference is in one of the BOMs. For rows without a reference, the quantity counts. Things of the kinds `accessory` and `not a component` don't count on either side.
+**Pattern:** the program compares all BOMs and iBOMs of the module together with its boards, or with its schematics if it has no board. They are usable if they name at least half of the components there. A component counts as named if its reference is in one of the BOMs. For rows without a reference, the quantity counts. Things of the kinds `accessory`, `chip socket` and `not a component` don't count on either side.
 
 **What it gets wrong:**
 
