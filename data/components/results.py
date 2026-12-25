@@ -199,12 +199,16 @@ def calculate(module,all_docs,all_parts,old,stamps):
         cache[label]=last if last.get('key')==stamp else dict(key=stamp,value=compute())
         return cache[label]['value']
 
-    kind,selected,rows,reason=choose(docs,completed(parts))
-    details=evidence(docs,selected,excluded)
+    full=completed(parts)
+    kind,selected,rows,reason=choose(docs,full)
+    chosen={key(d) for d in selected}
+    fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
+    selected_too=selected+[d for d in docs if key(d) in fillers]
+    details=evidence(docs,selected_too,excluded)
     shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
-    names=join(d['document'] for d in selected)
+    names=join(d['document'] for d in selected_too)
     layers=[d for d in docs if d['kind']=='gerbers']
-    settled=evidence(docs,selected+layers,excluded)
+    settled=evidence(docs,selected_too+layers,excluded)
     def answer():
         if reason:
             value,why='',reason
@@ -214,7 +218,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
             value,why,possible=conclusions(rows,shared)
             if settled_by_gerbers(value,possible,docs,len(selected)):
                 return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
-                            documents=join(d['document'] for d in selected+layers),**settled)
+                            documents=join(d['document'] for d in selected_too+layers),**settled)
         return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','variants']

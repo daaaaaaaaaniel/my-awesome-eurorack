@@ -6,7 +6,7 @@ import re
 from common import Words, pads
 from parts_table import Classifier, select_documents
 from patterns import joined_rows, name_reason, quantity, references, split_quantities, valkey
-from solder import builder_needs, conclusions, settled_by_gerbers
+from solder import builder_needs, completed, conclusions, settled_by_gerbers
 from tables import analyse
 
 classifier = Classifier()
@@ -56,6 +56,16 @@ def needs(component,mark,panel_marked):
 def joined(rows):
     result = joined_rows([[v.strip() for v in r.split(';')] for r in rows.split(' / ')])
     return ' / '.join('; '.join(r) for r in result)
+
+
+def complete(component,elsewhere):
+    def rows(n,text):
+        ref,value,kind,solder = re.fullmatch(r'(\S+)(?: (.*?))?: (.*?)(?: (SMD or THT|SMD|THT))?',text).groups()
+        return [dict(document=str(n),kind='BOM',references=f'["{ref}"]',value=value or '',count='1',quantity='',variants='',
+                     component_kind=kind,soldered=solder or 'unknown',known_package='no',chip_reference='no')]
+    parts = {(str(n),'BOM'):rows(n,t) for n,t in enumerate([component]+elsewhere.split(' / '))}
+    row = completed(parts)['0','BOM'][0]
+    return ' '.join(v for v in (row['component_kind'],row['soldered']) if v!='unknown')
 
 
 def values(refs,cells):
@@ -123,6 +133,6 @@ def answer_with_gerbers(components,gerbers):
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
-           values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
+           completed=complete, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)

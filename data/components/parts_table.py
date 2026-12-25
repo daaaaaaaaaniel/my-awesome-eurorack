@@ -259,6 +259,12 @@ def select_documents(docs):
                 break
         else:
             kept.append((d,sig))
+    # crutch-beta.md: The same board in two files (Drawings of the front panel)
+    for d,sig in kept[::-1]:
+        others = {ref for b,_ in kept if b is not d for ref,_,_ in b['points']}
+        if d.get('panel_only') and all(ref and ref in others for ref,_,_ in d['points']):
+            d['why']='front panel drawn a second time'
+            kept.remove((d,sig))
     # spec-beta.md: Which board does a placement file belong to?
     for d in docs:
         d['used']='no' if d['why'] else 'yes'
@@ -316,6 +322,9 @@ def build_module(module,repo,evidence,classifier):
         d = dict(doc,module=module,local_repo=repo)
         groups = group_parts(d['kind'],rows,classifier,name_says_tht(repo+'/'+d['document']))
         d['has_parts']=any(g['component_kind']!='not a component' for g in groups)
+        real = [g for g in groups if g['component_kind']!='not a component']
+        d['panel_only']=(all(g['component_kind']=='panel hardware' for g in real) and
+                         sum(g['count'] for g in real if g['connected']=='no')*2>sum(g['count'] for g in real))
         d['points']=[]
         if d['kind'] in ('board','placement file'):
             for g in groups:

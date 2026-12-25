@@ -40,7 +40,7 @@ def decide(docs,rows,cache=None):
 class Choice(unittest.TestCase):
     def test_documents_complete_each_other(self):
         def row(document,refs,value,kind,solder,**more):
-            return dict(dict(document=document,references=json.dumps(refs),value=value,component_kind=kind,soldered=solder,
+            return dict(dict(document=document,kind='BOM',references=json.dumps(refs),value=value,component_kind=kind,soldered=solder,
                              known_package='no',chip_reference='no',variants='',count=str(len(refs)),quantity='',marks=''),**more)
         def after(a,*others):
             parts={('a','BOM'):[a]}
@@ -60,6 +60,22 @@ class Choice(unittest.TestCase):
         self.assertEqual(after(u,row('b',['U1'],'','chip','THT')),[(['U1'],'chip','THT')])
         # Two numbers that disagree stay on one line.
         self.assertEqual(after(dict(a,quantity='5'),b),[(['C1','C2','C?'],'other','mixed')])
+
+    def test_front_panel_drawn_again(self):
+        c=pt.Classifier()
+        def board(name,rows):
+            base=dict.fromkeys(pt.DETAIL+['references','quantity'],'')
+            rows=[dict(base,references=r,value=v,footprint=f,flat_pads='0',drilled_pads='2',connected=n) for r,v,f,n in rows]
+            return dict(document=name,kind='board',status='readable',fingerprint=name,new='no',files=[]),rows
+        main=board('main.brd',[('J1','','PJ301M','yes'),('J2','','PJ301M','yes'),('SW1','','SPDT','yes'),('R1','10k','R_Axial','yes')])
+        def left(jacks):
+            docs=pt.build_module('p1','o/r',[main,board('top.brd',jacks)],c)['docs']
+            return {d['document']:d['why'] for d in docs if d['used']=='no'}
+        panel=[('J1','','S_JACK','no'),('J2','','S_JACK','no'),('SW1','x','S_SW','yes')]
+        self.assertEqual(left(panel),{'top.brd':'front panel drawn a second time'})
+        self.assertEqual(left([(r,v,f,'yes') for r,v,f,_ in panel]),{})                 # an expander with jacks of its own
+        self.assertEqual(left(panel+[('J9','','S_JACK','no')]),{})                       # a jack that no other board has
+        self.assertEqual(left(panel+[('R1','22k','R_Axial','no')]),{})                   # not only panel hardware
 
     def test_version_comparison(self):
         first=patterns.version('A/REV 2.0/main-v1b.kicad_pcb')
@@ -142,6 +158,13 @@ class Decisions(unittest.TestCase):
         self.assertEqual(self.answer([self.b,doc('bad','schematic',status='missing')],rows),'SMD')
         self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s)]),'SMD')
         self.assertEqual(self.answer([self.b,self.s],[part(self.b,soldered='unknown'),part(self.s,value='22k')]),'')
+
+    def test_documents_that_filled_a_gap(self):
+        rows=[part(self.t,soldered='unknown'),part(self.s)]
+        value=decide([self.t,self.s],rows)['answer']['value']
+        self.assertEqual((value['answer'],value['source'],value['documents']),('SMD','BOM','list.csv | main.sch'))
+        value=decide([self.t,self.s],[part(self.t),part(self.s)])['answer']['value']
+        self.assertEqual(value['documents'],'list.csv')
 
     def test_gerber_before_panels(self):
         rows=[part(self.b,component_kind='panel hardware')]

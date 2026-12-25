@@ -245,7 +245,8 @@ def settled_by_gerbers(answer,possible,docs,boards):
 
 # spec-beta.md: Which documents does the program use for the answer? (The documents of a module complete each other.)
 def filled(info,same):
-    """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree."""
+    """Take over an unknown kind or soldering from the same component elsewhere, if all that say something agree.
+    Returns the facts, and the rows that they come from."""
     kind,solder,package,letter = info
     kinds = {r['component_kind'] for r in same}-{'unknown','mixed'}
     solders = {r['soldered'] for r in same}-{'unknown','mixed',''}
@@ -253,18 +254,18 @@ def filled(info,same):
         kind = next(iter(kinds))
     if solder=='unknown' and len(solders)==1:
         solder = next(iter(solders))
-    if (kind,solder)==tuple(info[:2]):
-        return info
-    if kind in IGNORE:
-        return [kind,solder,package,letter]
+    helpers = [r for r in same if (kind!=info[0] and r['component_kind']==kind) or (solder!=info[1] and r['soldered']==solder)]
+    if not helpers or kind in IGNORE:
+        return [kind,solder,package,letter],helpers
     if solder=='THT' and kind in ('chip','transistor') and not any(
             r['component_kind']==kind and r['soldered']=='THT' for r in same):
         kind = 'other'
-    return [kind,solder,package,letter]
+    return [kind,solder,package,letter],helpers
 
 
 def completed(parts):
-    """The parts of each document, with the gaps that other documents of the module fill. The parts table stays as it is."""
+    """The parts of each document, with the gaps that other documents of the module fill. The parts table stays as it is.
+    `filled_by`: the documents that filled a gap in a row."""
     def gap(row):
         return ('unknown' in (row['component_kind'],row['soldered']) or row['variants']) and row['references']!='[]'
     if len(parts)<2 or not any(gap(r) for rows in parts.values() for r in rows):
@@ -273,13 +274,16 @@ def completed(parts):
     def of(source,row):
         refs = json.loads(row['references'])
         infos = json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]*len(refs)
-        found = []
+        found,sources = [],[]
         for ref,info in zip(refs,infos):
+            helpers = []
             if 'unknown' in info[:2] and not placeholder(ref):
-                info = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
+                info,helpers = filled(info,[r for other,m in index.items() if other!=source for r in m.matches(ref,row)])
             found.append(tuple(info))
+            sources += [(r['document'],r['kind']) for r in helpers]
         if found==[tuple(i) for i in infos]:
             return [row]
+        row = dict(row,filled_by=sorted(set(sources)))
         if row['quantity'] not in ('',row['count']):
             # Both numbers stay on one line.
             common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*found)]
