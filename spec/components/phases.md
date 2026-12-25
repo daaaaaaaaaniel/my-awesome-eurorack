@@ -217,7 +217,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
 
 If `places.tsv`, `skips.tsv` or `agent-paths.tsv` isn't there, if `agent-paths.tsv` is empty, or if not a single copy can be found, the program stops and says why. Otherwise, it could open files that it must not open, or every module would get a blank.
 
-The program only reads the input folder, and writes only into the output folder. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
+The program only reads the input folder. It writes only into the output folder, and keeps [the results of the run before](spec-beta.md#when-the-program-runs-again) beside it. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
 
 The input folder never goes to GitHub, because the full paths show where our copies are, also those in the private backup.
 

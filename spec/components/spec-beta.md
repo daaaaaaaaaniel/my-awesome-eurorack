@@ -62,7 +62,7 @@ If something changes, the program makes only those things again that are made fr
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `part-numbers.tsv`, `module-documents.tsv` |
 | 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
 
-The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/`.
+The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/current/`. Every run uses this folder and brings it up to date.
 
 Everything else comes from the input folder, except for the word lists. The input folder contains the repo index of each maker's repo and three tables. `places.tsv` says which folder or files each module has. `skips.tsv` names folders and files that don't belong to any module. `agent-paths.tsv` has patterns for files that the program never opens. Our other scripts fill the input folder, but we decide ourselves what stands in `places.tsv`, `skips.tsv` and the word lists. [phases.md](phases.md#the-form-of-the-input) describes the exact form of the input.
 
@@ -671,7 +671,7 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 # When the program runs again
 
-`python3 data/components/update.py --input FOLDER --output FOLDER` runs all four steps. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
+`python3 data/components/update.py` runs all four steps. Without other instructions, it reads the input from `data/components/input/` and writes the results into `data/components/current/`. For a trial, `--input` and `--output` name other folders. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
 
 | What has changed | What the program does |
 |---|---|
@@ -682,6 +682,12 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
 The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
+
+**The results of the run before** stay in `data/components/previous/`, so that we can compare the two (d, 2026-12-25). There is never more than this one older run, and the program never reads it.
+
+- **If a run changes no result,** the older run stays there. Otherwise, both folders would be the same.
+- **If a run is interrupted,** the last complete results are kept. They become the older run after the next complete run.
+- **A trial** in another folder doesn't change either of the two folders.
 
 # How to change this page
 
