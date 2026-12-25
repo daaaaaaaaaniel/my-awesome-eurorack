@@ -87,6 +87,8 @@ A fix can repair one module and break another. Testing everything each time can 
 
 - It is 'at parity or superior to the old codebase' (d, 2026-12-24). That means (agreed with d, 2026-12-25):
   - **No right result gets lost.** If the old scripts had a right answer, the new program has it too. More good answers elsewhere don't make up for a lost one.
+    - **An answer that a person worked out stays** (d, 2026-12-25), with a note that a person decided it and what it is based on. Some right answers come from something that the program can't read, such as a drawing. If the program has no answer there, its blank doesn't replace the person's answer, so nothing is lost.
+    - **This doesn't excuse a fault** (the coordinator's reading, not d's words). If the program can read the document but gets it wrong, that is still a fault. And if it finds another answer than the person, that is a difference like any other: somebody explains it, and the maker's documents decide.
   - **There are no new wrong results.** If the old and the new result differ, [the maker's documents decide](#who-is-right-when-two-results-differ) which one is right.
   - **Each kind of result is judged separately.** Better results of one kind don't make up for worse ones of another kind. The program's own page says which kinds it has.
   - **The details count too,** not only the final answer. A right answer can be made from wrong data.
