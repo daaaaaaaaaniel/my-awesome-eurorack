@@ -506,13 +506,14 @@ Behind each file name are the references, and their value if there is one.
 - It only has [a placeholder](#placeholders-for-references) as its reference, and it is marked `not in BOM`.
 - Its reference begins with `#`. In KiCad, such symbols are only drawn in the schematic and are neither on the board nor in the BOM. Most of them stand for the power supply. Some makers also use them to show the parts of another board (seen in p536). The last line of KiCad's placement files, `## End`, looks the same.
 - Its reference begins with `PCB` or `PPCB`, and nothing else names a kind. Some makers list the bare board in their BOM.
-- It has no reference, nothing names its kind, and its value ends with `PCB`, `panel` or `faceplate`, such as 'Main PCB' or 'Aluminium front panel'. If it has no value, its description counts. It may have at most eight words, because a longer text says something else.
+- It has no reference, nothing names its kind, and its value ends with `PCB`, `panel` or `faceplate`, such as 'Main PCB' or 'Aluminium front panel'. If it has no value, its description counts. It may have at most eight words, because a longer text says something else. But if the maker's notes, or a description beside a value, contain `SMD` or `SMT`, the row counts as SMD of unknown kind. Some boards come with SMD parts that are already soldered, and often only such a note says so. Without it, the module could wrongly become `THT`.
 - None of its pads is connected, its reference isn't an ordinary one, and it isn't THT panel hardware. An ordinary reference consists of letters from `reference-letters.tsv` and a number. For example, the size guide of p1262 has references such as `SOT23` and `0805`. THT panel hardware is an exception, because some makers don't connect their jacks and pots in the file, although the builder needs them (seen in p508). If nothing on the whole board is connected, this point doesn't count.
 
 **What it gets wrong:**
 
 - If a maker forgot to connect a real component and also gave it an unusual reference, the program leaves it out, unless it is THT panel hardware.
 - Something that has to be soldered, but is only called 'LED panel', for example, counts as `not a component`. We haven't seen this in any module.
+- If a note beside the bare board only says 'pre-soldered' or 'pre-assembled', nobody knows what is on the board. The program then leaves out the row, and the answer can be wrongly `THT`.
 - Connectors with a single contact, such as blade terminals, count as `not a component`.
 - Pads for soldering wires and solder jumpers with two or more pads count as components if the word list doesn't have their name in this spelling. If the pads are flat, they even count as SMD.
 
@@ -534,6 +535,18 @@ Behind each file name are the references, and their value if there is one.
 | `## End` | | | | | yes |
 
 The column `component` contains what the names and pads say. All of these have at least two pads, or the document doesn't show the pads.
+
+### Examples: `bare_board(value, description, maker_notes)`
+
+| value | description | maker_notes | result | Remark |
+|---|---|---|---|---|
+| Main PCB | | | not a component | |
+| | Aluminium front panel | | not a component | |
+| Main PCB | | BC847 SMD transistor pre-soldered | unknown SMD | the factory has soldered something to it |
+| Main PCB | with SMD parts | | unknown SMD | |
+| Main PCB | | pre-assembled | not a component | the note doesn't say what is on it |
+
+These examples are for rows without a reference.
 
 ## Marks that are meant for the factory
 
