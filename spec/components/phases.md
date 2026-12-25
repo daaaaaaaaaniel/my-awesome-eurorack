@@ -74,6 +74,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 *BOMs*
 
 - The answers `THT` of twelve modules rest on the pattern [BOMs that only name THT parts](crutch-beta.md#boms-that-only-name-tht-parts) (p268, p292, p597, p604, p605, p609, p611, p613, p614, p616, p883 and p1153). No board confirms them.
+- The answers `both` of eighteen modules of one maker (p802 to p824) rest on the pattern [package names of Proteus](crutch-beta.md#package-names-of-proteus). No board confirms them.
+- BOMs that stand in a README as a list and not as a table, such as `- 11x 0.1uF MLCC ceramic (C4-C6)`, aren't read (p402, p403, p404, p1103 and p1127). The same is true of BOMs in the format of Apple Numbers (p636 and p886), and of an iBOM that is only on a website (p257).
+- Some kits come with SMD parts that are already soldered, and only the build guide says so, in a sentence. The program doesn't read sentences, so the answer stays blank (p331, p332, p333 and p335).
+- About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - When a maker published a BOM twice with small differences, for example a corrected copy, its components are in the parts table twice, and the answer can stay blank.
 - A BOM in another language than English mostly leads to blanks.
@@ -107,6 +111,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A more thorough THT/SMD answer.** The documents of a module complete each other. d, 2026-12-24: '"holes" where the relevant data is absent in one document could be supplemented by the data available in another document for that module.'
     - **How they do this** is in [spec-beta.md](spec-beta.md#which-documents-does-the-program-use-for-the-answer). What has already been tried, and what didn't work, is in [trials.md](trials.md).
     - **Not solved:** how the program recognises that two documents belong to different versions of a board. Until then, the same reference and value have to be enough.
+  - **Knowledge about parts that passes from one module to another.** [A part number or an order number](spec-beta.md#what-can-a-part-number-from-another-module-show) that is in documents of several modules fills the blank fields. This was planned for the full version, but d has moved it into the beta (2026-12-25). In a trial, it filled SMD or THT for 223 lines in 59 modules, but no blank answer.
   - **Components that the builder can solder either way,** such as 42 resistors and 11 capacitors of the ILSE (p243). [spec-beta.md](spec-beta.md#how-does-the-program-work-out-the-answer) says how they count for the THT/SMD answer.
     - **Not decided:** how they count for the assembly grade. Until then, they count as SMD.
     - **A description such as 'DIP-14/SOIC-14' isn't enough** to show that there is a choice, because it can simply name the packages in which a chip is sold.
@@ -132,7 +137,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - **What it contains** (d, 2026-12-23; the list isn't complete):
   - one consolidated list of all parts, each matched to distributors such as Tayda, Digi-Key and LCSC
   - the data and structures for connecting to the APIs of JLCPCB and Digi-Key
-  - knowledge about parts that passes from one module to another. For example, when a board shows that a certain part number is SMD, that can settle the same part in another module's BOM. This knowledge comes only from boards. Otherwise the program would confirm its own guesses. It is kept in the consolidated list
   - a generated BOM also for modules whose maker has published one ([issue 20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20); d, 2026-12-24), so that both can be compared. In each of four modules that were compared, both BOMs had something that the other one lacked. Until then, only modules without a usable BOM from the maker get one
 - **It no longer needs the crutch.** 'By the time the final version is complete, there should be no more crutch in use' (d, 2026-12-24). Until then, better rules replace the patterns in [crutch-beta.md](crutch-beta.md) one after another.
 - **When the work on it begins:** when the beta is finished, also if the beta still uses the crutch. The beta stays in use while the full version is being developed (d, 2026-12-24).
