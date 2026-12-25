@@ -112,12 +112,12 @@ class Update(unittest.TestCase):
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
         # A change in a single file of a subfolder counts too.
         file=next((home/'current/saved').glob('*.tsv'))
-        good=bom.read_text()
-        bom.write_text('older\n')
+        good=file.read_text()
+        file.write_text('older\n')
         shutil.rmtree(home/'current/.state')
         update()
-        self.assertEqual(bom.read_text(),good)
-        self.assertEqual((home/'previous'/bom.relative_to(home/'current')).read_text(),'older\n')
+        self.assertEqual(file.read_text(),good)
+        self.assertEqual((home/'previous'/file.relative_to(home/'current')).read_text(),'older\n')
         third=text('previous')
         self.update('trial')                                    # a trial has no archive and touches neither of them
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
