@@ -17,7 +17,7 @@ def doc(path='main.kicad_pcb',kind='board',**extra):
     row=dict(module='p1',local_repo='maker/synth',document=path,kind=kind,modules='p1',
              status='readable',used='yes',new='no',why='',reason='',previous='no',
              out_of_date='no',placement_board='',gerbers='',has_parts=True,
-             fingerprint=path,files=[],points=[])
+             fingerprint=path,files=[],points=[],same_hardware='no')
     row.update(extra)
     return row
 
@@ -156,6 +156,13 @@ class Decisions(unittest.TestCase):
         self.assertEqual(self.answer([self.b],[part(self.b),part(self.b,'J1',soldered='THT',
                          component_kind='panel hardware')]),'SMD')
         self.assertEqual(self.answer([self.b],[part(self.b),part(self.b,'R2',soldered='THT')]),'')
+
+    def test_same_hardware_leaves_nothing_open(self):
+        self.b['modules']='p1 | p2'
+        rows=[part(self.b),part(self.b,'U1',soldered='THT',component_kind='chip')]
+        self.assertEqual(self.answer([self.b],rows),'')
+        self.b['same_hardware']='yes'
+        self.assertEqual(self.answer([self.b],rows),'both')
 
     def test_repeated_names(self):
         one=part(self.t,'R1 R2 R3 R4 R5',soldered='THT')

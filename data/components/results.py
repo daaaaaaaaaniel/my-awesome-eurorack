@@ -214,7 +214,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
 
     kind,selected,rows,reason=choose(docs,parts)
     details=evidence(docs,selected,excluded)
-    shared=[d['document'] for d in selected if ' | ' in d['modules']]
+    shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
     names=join(d['document'] for d in selected)
     layers=[d for d in docs if d['kind']=='gerbers']
     settled=evidence(docs,selected+layers,excluded)

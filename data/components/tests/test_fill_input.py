@@ -47,6 +47,17 @@ class Fill(unittest.TestCase):
         self.assertEqual(self.named(r,'p1'),self.named(r,'p2'))
         self.assertIn('a/parts.csv',self.named(r,'p1'))
 
+    def test_same_hardware(self):
+        def m(i,name,notes=''):
+            return dict(id=i,repo='o/r',module_dir='.',module_name=name,notes=notes)
+        report=[]
+        groups = F.same_hardware({'o/r':[
+            m('p12','Clock (A)','same PCB as Gate'),m('p9','Gate','same hardware as Clock (A) (other firmware)'),
+            m('p3','X','an app; same hardware as the other apps'),m('p4','Y','an app; same hardware as the other apps'),
+            m('p5','Z','hardware: https://example.org'),m('p6','Q','same hardware as Nobody')]},report)
+        self.assertEqual(groups,{'p12':'p9','p9':'p9','p3':'p3','p4':'p3'})
+        self.assertEqual([r[4] for r in report],['p6'])
+
     def test_skips(self):
         # Only what no module needs is a skip. The rest stays with its module.
         r = self.repo([module('p1','main')],['main/a.kicad_pcb','main/old/a.kicad_pcb','main/jlc/bom.csv','ctrl/c.kicad_pcb','x/y.brd'],

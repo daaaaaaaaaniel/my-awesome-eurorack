@@ -22,6 +22,7 @@ class Ownership:
         self.entries = defaultdict(set)
         self.skips = {s['path']:s['reason'] for s in skips}
         self.named = set()
+        self.hardware = {p['module']:p['same_hardware'] for p in places}
         for p in places:
             if p['folder']:
                 self.entries[p['folder'].rstrip('/')].add(p['module'])
@@ -29,6 +30,10 @@ class Ownership:
                 if file:
                     self.entries[file].add(p['module'])
                     self.named.add(file)
+
+    def same_hardware(self, modules):
+        groups = {self.hardware[m] for m in modules}
+        return len(modules)>1 and len(groups)==1 and '' not in groups
 
     def lookup(self, path):
         while path:
@@ -224,7 +229,8 @@ class Scan:
             fp = group[0]['fp'] if len(group)==1 else digest([m['fp'] for m in group])
             docs.append(dict(local_repo=self.repo, document=path,kind=kind,fingerprint=fp,
                              files=encode(files), status=status,reason=reason,
-                             modules=' | '.join(modules),new='yes' if is_new else 'no'))
+                             modules=' | '.join(modules),
+                             same_hardware='yes' if self.owners.same_hardware(modules) else 'no',new='yes' if is_new else 'no'))
             if kind in DRAWINGS and not modules:
                 unassigned[parent(path)].append(path)
             if is_new:

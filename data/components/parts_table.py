@@ -8,15 +8,24 @@ import re
 
 from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, parallel, read_json, read_table, saved_name, state_dir, tsv)
-from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name,
+from patterns import (BACKUP, backup_key, board_signature, contained, footprint_name, library_name,
                       name_reason, placement_choice, quantity, references, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
-      'placement_board placement_reason gerbers').split()
+      'placement_board placement_reason gerbers same_hardware').split()
 DETAIL = [k for k in SAVED if k not in
           ('local_repo','document','kind','references','quantity','x','y','unit','rotation')]
 PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
          'known_package chip_reference variants').split()+DETAIL
+
+
+# crutch-beta.md: Names of libraries in footprints
+LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
+
+
+def outright(word):
+    """A word such as `smd` or `through hole`, which says how something is soldered and nothing else."""
+    return word['soldered'] and not word['kind'] and not word['package']
 
 
 # spec-beta.md: How does the program find a word in a name?
@@ -43,15 +52,24 @@ class Classifier:
 
     def matches(self,name,footprint=False):
         tokens = word_tokens(name)
+        def entries(sizes):
+            for size in sizes:
+                for i in range(len(tokens)-size+1):
+                    word = ' '.join(tokens[i:i+size])
+                    if word in self.rank:
+                        yield self.rank[word],range(i,i+size)
         if footprint:
-            tokens = [self.restore.get(t,t) for t in tokens]
-        found = set()
-        for size in self.lengths:
-            for i in range(len(tokens)-size+1):
-                word = ' '.join(tokens[i:i+size])
-                if word in self.rank:
-                    found.add(self.rank[word])
-        return [self.rows[i] for i in sorted(found)]
+            # A number that belongs to a longer entry, such as `do 201`, stays as it is.
+            keep = {i for _,places in entries([n for n in self.lengths if n>1]) for i in places}
+            tokens = [t if i in keep else self.restore.get(t,t) for i,t in enumerate(tokens)]
+        return [self.rows[i] for i in sorted({rank for rank,_ in entries(self.lengths)})]
+
+    # crutch-beta.md: Names of libraries in footprints
+    def footprint_soldering(self,footprint,words):
+        """What the footprint says outright, or else the name of its library."""
+        plain = next((w['soldered'] for w in words if outright(w)),'')
+        said = {LIBRARY[t] for t in word_tokens(library_name(footprint)) if t in LIBRARY}
+        return plain or (said.pop() if len(said)==1 else '')
 
     # crutch-beta.md: Words in descriptions
     def panel_description(self,text):
@@ -60,12 +78,13 @@ class Classifier:
         kinds = [w for w in words if w['kind']]
         if not kinds or kinds[0]['kind']!='panel hardware':
             return []
-        plain = [w for w in words if w['soldered'] and not w['kind'] and not w['package']]
+        plain = [w for w in words if outright(w)]
         return plain + [w for w in kinds if w['kind']=='panel hardware']
 
     # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref):
-        fp = self.matches(footprint_name(row.get('footprint','')),True)
+        footprint = row.get('footprint','')
+        fp = self.matches(footprint_name(footprint),True)
         words = fp + self.matches(row.get('value',''))
         letter_kind = self.letters.get(ref_letters(ref),'')
         kind = next((w['kind'] for w in words if w['kind']),letter_kind)
@@ -74,7 +93,7 @@ class Classifier:
             described = self.panel_description(row.get('description',''))
             if described:
                 kind,words = 'panel hardware',described
-        solder = row.get('mounting') or next((w['soldered'] for w in words if w['soldered']),'')
+        solder = row.get('mounting') or self.footprint_soldering(footprint,fp) or next((w['soldered'] for w in words if w['soldered']),'')
         if flat!='' and drilled!='':
             if int(flat)+int(drilled)<2:
                 kind = 'not a component'
@@ -270,7 +289,7 @@ def make_repo(repo,out,modules,documents,extracted):
     for report in extracted:
         path,kind=report['document'],report['kind']
         d = meta.get((path,kind)) or meta[path,'unknown']
-        info = {k:d[k] for k in ('document','fingerprint','new','modules')}
+        info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
         for k in ('status','reason','previous','out_of_date','gerbers'):

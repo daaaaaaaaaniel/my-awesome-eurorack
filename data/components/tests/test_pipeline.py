@@ -46,7 +46,9 @@ class Pipeline(unittest.TestCase):
         self.entries = {'logo.png':('0','keep')}
 
     def controls(self,places='p1\tmaker/synth\t.\t\n',skips=''):
-        (self.root/'places.tsv').write_text('module\trepo\tfolder\tfiles\n'+places)
+        # The last column, same_hardware, is empty unless a test names a module there.
+        places=''.join(r+'\t'*(4-r.count('\t'))+'\n' for r in places.splitlines())
+        (self.root/'places.tsv').write_text('module\trepo\tfolder\tfiles\tsame_hardware\n'+places)
         (self.root/'skips.tsv').write_text('repo\tpath\treason\n'+skips)
 
     def add(self,name,data,fp=None):
@@ -237,12 +239,19 @@ class ArchiveTests(unittest.TestCase):
         plain = list(sources.members('x.md.gz',gzip.compress(b'text'),sources.Budget(),RULES,lambda n:True))
         self.assertEqual(plain[0][1],b'text')
 
+    def test_same_hardware(self):
+        owner = find.Ownership([dict(folder='.',module=m,files='',same_hardware=h) for m,h in
+                                (('p1','p1'),('p2','p1'),('p3',''),('p4','p4'))],[])
+        self.assertTrue(owner.same_hardware(['p1','p2']))
+        for modules in (['p1'],['p1','p2','p3'],['p1','p4'],['p3'],[]):
+            self.assertFalse(owner.same_hardware(modules))
+
     def test_missing_archive_unchanged(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             row = dict(path='files.zip',fingerprint='a',copy='file')
             (root/'file').write_bytes(packed({'a.kicad_pcb':BOARD}))
-            owner = find.Ownership([dict(folder='.',module='p1',files='')],[])
+            owner = find.Ownership([dict(folder='.',module='p1',files='',same_hardware='')],[])
             present = find.Scan('maker/synth',root,root,owner,RULES)
             previous = present.files([row],{})
             (root/'file').unlink()

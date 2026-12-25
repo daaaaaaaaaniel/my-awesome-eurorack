@@ -426,6 +426,32 @@ def agent_paths():
     return sorted(rows)
 
 
+def same_hardware(modules, report):
+    """Modules that only differ in their firmware. A person has written that into the notes of modules.tsv: 'same hardware as NAME',
+    'same PCB as NAME' or 'same hardware as the other ... apps'. Returns the lowest module number of its group for each module."""
+    groups = {}
+    for ms in modules.values():
+        said = {}
+        for m in ms:
+            found = re.search(r'\bsame (?:hardware|PCB) as (.+)', m['notes'])
+            if found:
+                said[m['id']] = found[1]
+        for m in ms:
+            text = said.get(m['id'])
+            if not text:
+                continue
+            others = ([o['id'] for o in ms if said.get(o['id']) == text] if text.startswith('the other ') else
+                      [o['id'] for o in ms if o['id'] != m['id'] and text.startswith(o['module_name'])])
+            if not others:
+                report.append((m['repo'], 'same hardware not found', m['module_dir'], text, m['id']))
+            group = set(others) | {m['id']}
+            for i in list(group):
+                group |= groups.get(i, set())
+            for i in group:
+                groups[i] = group
+    return {i: min(group, key=lambda x: int(x[1:])) for i, group in groups.items() if len(group) > 1}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--input', type=Path, default=HERE/'input')
@@ -454,6 +480,7 @@ def main():
         else:
             modules[m['repo']].append(m)
     move_modules(modules, report)
+    hardware = same_hardware(modules, report)
     places, skips, counts, made = [], [], collections.Counter(), set()
     pool = ThreadPoolExecutor(6)     # most of the time goes into reading the copies to check them
     for name in sorted(modules):
@@ -493,11 +520,11 @@ def main():
                 folder = ''
                 if not files:
                     report.append((name, 'module without files', m['module_dir'], 'nothing shows which files of the shared folder it has', m['id']))
-            places.append((m['id'], name, folder, SEPARATOR.join(files)))
+            places.append((m['id'], name, folder, SEPARATOR.join(files), hardware.get(m['id'], '')))
         skips += [(name, path, BAD_NAME.sub(' ', reason)) for path, reason in sorted(repo.skips.items())]
     if not places:
         sys.exit('fill_input.py: STOPPED, no module has a saved list. Nothing was written to places.tsv')
-    write(a.input/'places.tsv', lines(('module', 'repo', 'folder', 'files'), places))
+    write(a.input/'places.tsv', lines(('module', 'repo', 'folder', 'files', 'same_hardware'), places))
     write(a.input/'skips.tsv', lines(('repo', 'path', 'reason'), skips))
     write(a.input/'agent-paths.tsv', lines(('kind', 'text'), agent_paths()))
     stale = [p for p in (a.input/'repo-index').glob('*/*.tsv') if p.relative_to(a.input/'repo-index').as_posix()[:-4] not in made]

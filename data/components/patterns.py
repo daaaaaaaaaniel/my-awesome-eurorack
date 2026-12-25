@@ -218,6 +218,10 @@ def footprint_name(text):
     return text.split(':',1)[-1]
 
 
+def library_name(text):
+    return text.split(':',1)[0] if ':' in text else ''
+
+
 # spec-beta.md: How does the program find a word in a name?
 def word_tokens(name):
     return re.findall(r'[^\W\d_]+|\d+',name.casefold())

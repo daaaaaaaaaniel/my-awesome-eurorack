@@ -21,7 +21,7 @@ DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads "
          "mounting marks side x y unit rotation manufacturer part_number lcsc mouser digikey "
          "tayda other_order_number description tolerance voltage power notes").split()
-DOCS = "local_repo document kind fingerprint modules new status files reason".split()
+DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
            "gerbers origin_x origin_y origin_unit previous out_of_date saved_fingerprint tables").split()
@@ -189,7 +189,7 @@ def inputs(root, repos=None):
         raise Problem("empty or invalid agent-paths.tsv")
     places, skips = [], []
     if repos is None:
-        places = list(read_table(root/'places.tsv', ('module','repo','folder','files')))
+        places = list(read_table(root/'places.tsv', ('module','repo','folder','files','same_hardware')))
         skips = list(read_table(root/'skips.tsv', ('repo','path','reason')))
         repos = sorted({r['repo'] for r in places if r['repo']})
     if any(not re.fullmatch(r'[^/\\]+/[^/\\]+', r) or set(r.split('/')) & {'.','..'} for r in repos):

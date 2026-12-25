@@ -31,9 +31,9 @@ class Update(unittest.TestCase):
         self.out=self.root/'out'
         self.index=self.input/'repo-index/owner/dev.tsv'
         self.places=self.input/'places.tsv'
-        self.places.write_text('module\trepo\tfolder\tfiles\n'
-                               'p1\towner/dev\tunit\tunit/a.kicad_pcb\n'
-                               'p2\towner/dev\tother\t\n')
+        self.places.write_text('module\trepo\tfolder\tfiles\tsame_hardware\n'
+                               'p1\towner/dev\tunit\tunit/a.kicad_pcb\t\n'
+                               'p2\towner/dev\tother\t\t\n')
         (self.input/'agent-paths.tsv').write_text('kind\ttext\nfile\tagents.md\n')
         (self.input/'skips.tsv').write_text('repo\tpath\treason\n')
         self.files={'unit/a.kicad_pcb':BOARD,'unit/BOM.csv':'Ref,Value,MPN\nR1,4k7,abc\n',
@@ -95,7 +95,7 @@ class Update(unittest.TestCase):
         self.compare()
         self.assertEqual(self.rows('answers')[0]['answer'],'')
         self.assertEqual(previous,checkpoint.stat().st_mtime_ns)
-        self.places.write_text(self.places.read_text().replace('other\t\n','other\tunit/a.kicad_pcb\n'))
+        self.places.write_text(self.places.read_text().replace('other\t\t\n','other\tunit/a.kicad_pcb\t\n'))
         self.compare()
         self.assertEqual(previous,checkpoint.stat().st_mtime_ns)
         self.assertTrue(list((self.out/'generated-boms/p2').glob('*.tsv')))
