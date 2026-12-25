@@ -23,9 +23,11 @@ qty per board	quantity
 value	value
 values	value
 val	value
+what	value
 footprint	footprint
 package	footprint
 footprint name	footprint
+physical detail	footprint
 pcb footprint	footprint
 case	footprint
 case package	footprint

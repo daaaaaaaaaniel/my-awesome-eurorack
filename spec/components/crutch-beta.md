@@ -107,6 +107,52 @@ Capitals never matter in these patterns.
 
 **What it gets wrong:** a cell that contains more than the value, such as `10k 1%`, doesn't have this form. If most cells are like this, the program can only recognise the column by its heading.
 
+## Titles in a BOM
+
+**Gap:** the program uses [the title above a component](spec-beta.md#how-does-the-program-read-boms-and-placement-files). It has to know what a title is, and what it can take from it.
+
+**Pattern:**
+
+- **What a title is:** a row with a single filled cell that contains neither a reference nor a quantity. It can also stand above the row with the headings. In a Markdown file, the title is the last heading above the table, or the last line above it that is completely bold.
+- **SMD or THT:** all words in the title that say SMD or THT have to say the same. Otherwise, the title says nothing. Packages count too, such as `0603`.
+- **The kind:** a title can only say that something is `other`, for example 'Resistors' or 'Capacitors'. Panel hardware and chips mostly say themselves what they are.
+- **In a PDF,** a title only counts if it says SMD or THT outright. There, a long cell often goes on in the next line and then looks like a title.
+
+**What it gets wrong:**
+
+- A title counts up to the next one. If a maker begins a new group without a title, the old one still counts (seen in the BOM of Blinds, where the jacks stand below 'SMT parts'). This only matters if the row itself doesn't say what it is.
+- In a PDF, a title such as 'All parts 0805 unless stated' doesn't count (seen in p381).
+
+### Examples: `kind_from_title(title, footprint, value, reference)`
+
+| title | footprint | value | reference | result |
+|---|---|---|---|---|
+| `Resistors 0603 (1%)` | | 51R | | other SMD |
+| `SMT parts` | | | IC2 | chip SMD |
+| `PTH parts, top side` | | | IC1 | other THT |
+| `SMT parts` | | Jack | J1 | panel hardware THT |
+| `SMD and THT parts` | | 10k | R1 | other |
+
+## Lists of references over several rows
+
+**Gap:** [a long list of references](spec-beta.md#how-does-the-program-read-boms-and-placement-files) can go over several rows. The value and the quantity can stand in the first of these rows, in the last one, or in between.
+
+**Pattern:** if a cell contains only references and ends with a comma or a semicolon, the list goes on in the next row. The next cell in this column also has to contain only references, or numbers in the short form `R3, 5, 9`. The program puts both rows together. But if any other column is filled in both rows, they stay separate.
+
+The program does this before it works out what each column contains.
+
+**What it gets wrong:** if a list goes on without a comma at the end of the row, the program doesn't notice it. The second row then has references, but no value.
+
+### Examples: `joined_rows(rows)`
+
+| rows | result |
+|---|---|
+| `R1, R2,; ; / R3; 10k; 3` | `R1, R2, R3; 10k; 3` |
+| `R1,4,5,; ; / 28,31; 33K; 5` | `R1,4,5, 28,31; 33K; 5` |
+| `R1,; 10k; 1 / R2; 22k; 1` | `R1,; 10k; 1 / R2; 22k; 1` |
+
+A semicolon separates two columns, and ` / ` separates two rows.
+
 ## Limits for the columns of a table
 
 **Gap:** the program recognises a column [by the form of its cells](spec-beta.md#how-does-the-program-read-boms-and-placement-files), but not every cell has this form. A reference is letters and a number, but the names of many parts look the same. Nobody knows yet which limits are right.
@@ -121,7 +167,7 @@ Capitals never matter in these patterns.
 - **If the heading says quantities,** and the table has references, most quantities have to match them.
 - **'Most cells'** means more than half of them.
 - **'Hardly any'** means at most one in ten references of the column. If `R1` is there twice, that is one repeat.
-- **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fourth point. It contains a reference if at least one word is.
+- **A cell has the form of references** if every word in it is a reference by [the pattern below](#references-in-a-row-of-a-bom), without its fifth point. It contains a reference if at least one word is.
 - **The number in a reference** has at most three digits. This only matters for recognising the column.
 
 **What it gets wrong:**
@@ -163,8 +209,9 @@ They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows
 1. The program removes stars, and everything in brackets.
 2. It splits the rest into words, at commas, semicolons and spaces.
 3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
-4. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
-5. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. An underscore behind the first letter counts as a letter, as in `C_FB_A1`.
+4. If a number stands behind a reference without letters of its own, as in `R3,5,9,11`, it gets the letters of the reference before it. This only holds if the cell contains a comma, if every word is a reference or a number with at most four digits, and if the result matches the quantity. As long as the program is still looking for the columns, the last condition doesn't count.
+5. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
+6. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit.
 
 In boards, schematics, iBOMs and placement files, every reference stays as it is.
 
@@ -185,6 +232,8 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 | `DOWN-TRIG, OUT, U14R` | 3 | DOWN-TRIG OUT U14R | |
 | `DOWN-TRIG, OUT, U14R` | | U14R | nothing confirms the other two |
 | `M_R38, C_FB_A1` | | M_R38 C_FB_A1 | |
+| `R3,5,9,11` | 4 | R3 R5 R9 R11 | |
+| `A:R8, B:R8` | | A:R8 B:R8 | |
 | `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
 | `red knob` | 1 | | |
 | `Resistors` | | | a title |
@@ -374,6 +423,10 @@ A reference that is on two of the boards has the same footprint and the same val
 | `Capacitor_THT:C_Rect_L7mm` | 100n | C4 | | | other THT |
 | `DO-201AD` | 1N5400 | D3 | | | other THT |
 | `SOT54` | BS170 | Q3 | | | transistor THT |
+| `0.400" lead spacing` | 1K resistor | R4 | | | other THT |
+| `R_Axial_P7.62mm` | 10k | R5 | | | other THT |
+| | LED resistor | R6 | | | other |
+| `CERDIP-14_W7.62mm` | TL074 | U4 | | | chip THT |
 
 ## Words in descriptions
 
@@ -390,7 +443,6 @@ A reference that is on two of the boards has the same footprint and the same val
 
 **What it gets wrong:**
 
-- A resistor that is described as 'LED current limiting resistor' is taken for an LED (seen in p1048 and p1049).
 - If only the description says that something is a chip or a resistor, or in which package it is, the program doesn't use that.
 
 ### Examples: `kind_from_description(description, footprint, value, reference)`
@@ -401,6 +453,7 @@ A reference that is on two of the boards has the same footprint and the same val
 | `Vertical jack connector` | | | J1 | panel hardware THT |
 | `Switch, 6mm, SMT` | | | SW1 | panel hardware SMD |
 | `Resistor, US symbol` | | 10k | R2 | other |
+| `LED current limiting resistor` | | 1k | R3 | other |
 | `Capacitor SMD 0805, square end terminal` | `C_0805` | 100n | C1 | other SMD |
 | `Quad analog switch, DIP-14/SOIC-14` | | CD4066 | U1 | chip |
 
