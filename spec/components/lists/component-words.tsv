@@ -146,6 +146,18 @@ dpdt led pushbutton	panel hardware	THT
 7 mm resistor	other	THT	
 pld	panel hardware	THT	
 r w 4	other	THT	
+sk 6812	panel hardware	SMD	
+3314	panel hardware	SMD	
+10 mm resistor	other	THT	
+resistor vertical	other	THT	
+tl 1105	panel hardware	THT	
+pb 6149 l	panel hardware	THT	
+led 5 0 mm	panel hardware	THT	
+led 3 0 mm	panel hardware	THT	
+led rectangular	panel hardware	THT	
+newcombojack	panel hardware		
+euroheader	panel hardware	THT	
+ws 2812	panel hardware		
 led	panel hardware		
 leds	panel hardware		
 neopixel	panel hardware		
@@ -245,6 +257,7 @@ so	chip	SMD	yes
 soic	chip	SMD	yes
 sop	chip	SMD	yes
 ssop	chip	SMD	yes
+htssop	chip	SMD	yes
 tssop	chip	SMD	yes
 msop	chip	SMD	yes
 vssop	chip	SMD	yes
@@ -309,6 +322,15 @@ to 18	transistor	THT	yes
 to 39	transistor	THT	yes
 axial	other	THT	yes
 c rm 5	other	THT	
+case a	other	SMD	yes
+case b	other	SMD	yes
+smadiode	other	SMD	yes
+c 050	other	THT	yes
+c 025	other	THT	yes
+c 075	other	THT	yes
+rad 0	other	THT	yes
+c rect	other	THT	yes
+e 2 5	other	THT	yes
 radial	other	THT	yes
 disc	other	THT	yes
 0204	other	THT	yes
