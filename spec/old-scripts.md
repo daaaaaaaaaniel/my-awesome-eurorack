@@ -10,6 +10,8 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 
 **Checked against:** commit 88e54d33b, on 2026-12-25, with the newest pages of two other branches: `spec/components/phases.md` on `claude/read-components-once-063313` (79f98a2a9), and `spec/modules/` on `claude/modules-spec-b52236` (11a24e433). The website is the branch `website` (fd3cd8a4c).
 
+**Changed since then:** the component program takes the files of each module from `module-files.tsv` and reads no old results for it any more (c46651d46, 2026-12-25). Its input and all its results stayed the same. The lines of seven tables below are corrected for this.
+
 ## How to read the table
 
 - **Where the files are:** in `data/`, unless another folder is named.
@@ -52,16 +54,16 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 | `board_copies.py`, `board_copies_test.py` | counts a board that is there twice only once | `components` | `components.sh` | not yet |
 | `kicad_stubs.sh`, `kicad-stubs.tsv` | finds empty KiCad boards and takes them out of `trees/` | `components`, which leaves out empty boards itself | `clone_all.sh`, `components.sh` | not yet |
 | `known_parts.tsv` | part numbers that people have identified. So far one, a heatsink | probably `components`. Its word lists don't have this number yet | `part_class.py`, `components.sh` | not yet |
-| `comp_pins.tsv` | which of several files belong to a module | `modules`, when its beta is finished | component program, `rerun_rows.py`, `part_observations.py`, `cpl_audit.py` | not yet |
-| `html-boms.tsv` | BOMs whose names don't show that they are BOMs | probably `modules` | component program, website, `components.sh`, 3 more old scripts | not yet |
+| `comp_pins.tsv` | which of several files belong to a module | `modules`, when its beta is finished | `rerun_rows.py`, `part_observations.py`, `cpl_audit.py` | not yet |
+| `html-boms.tsv` | BOMs whose names don't show that they are BOMs | probably `modules` | website, `components.sh`, 3 more old scripts | not yet |
 | **Parts table, BOMs and assembly grades** | | | | |
 | `part_observations.py` | makes the old parts table | `components` | `derive_board_bom.py`. Nobody runs the script itself any more (d, 2026-12-25) | not yet |
-| `part-observations.tsv` | the old parts table | `components`, but `fill_input.py` needs it until `modules` says which files a module has | component program, `backup_files.py`, `part_mounts.py`, the new search of the website | not yet |
+| `part-observations.tsv` | the old parts table | `components` | `backup_files.py`, `part_mounts.py`, the new search of the website | not yet |
 | `part_mounts.py`, `part-mounts.tsv` | lists for each part number whether it is SMD or THT | `components`, with `part-numbers.tsv` | nobody | ask d |
 | `derive_bom.py` | generates BOMs from KiCad files | `components` | `kicad_parts.py`, `derive_board_bom.py`, `part_observations.py` | not yet |
 | `derive_board_bom.py` | generates BOMs from Eagle and EasyEDA files | `components` | by hand | not yet |
 | `derived-boms/` | the generated BOMs | `components` | website | not yet |
-| `bom-links.tsv` | links to BOMs, also to shopping carts and generated BOMs | `details` for carts and online sheets, `components` for generated BOMs | component program, website, 6 old scripts | not yet |
+| `bom-links.tsv` | links to BOMs, also to shopping carts and generated BOMs | `details` for carts and online sheets, `components` for generated BOMs | website, 6 old scripts | not yet |
 | `cpl_audit.py`, `cpl_check.py`, `cpl_shipped.py` | work out the assembly grades | `components` | by hand | not yet |
 | `cpl-audit.tsv`, `cpl-rows.tsv`, `cpl-shipped.tsv` | the assembly grades | `components` | website, `generate.py`, `backup_files.py` | not yet |
 | **What is a module?** | | | | |
@@ -71,7 +73,9 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 | `skips.tsv` | folders without a row of their own, and why | `modules`, when its beta is finished | component program, 6 old scripts | not yet |
 | `needs-ruling.tsv` | questions for d | `modules`, for the questions about modules | `cards.py`, `commit_chunk.py`, people | not yet |
 | `skip_panels.py`, `skip-panels.tsv` | work out which module a folder from `skips.tsv` belongs to | probably `modules` | table: component program, `panel_photos.py`, `backup_files.py`. Script: by hand | not yet |
-| `components-skips.tsv`, `more-places.tsv`, `same-hardware.tsv` | corrections for the input of the component program. They aren't old, but new since December | probably `modules` | component program | not yet |
+| `module-files.tsv` | which files belong to which module. It isn't old, but new since 2026-12-25. People keep it for now | `modules`, when its beta is finished | component program | not yet |
+| `components-skips.tsv` | files that the component program leaves out. It isn't old, but new since December | probably `modules` | component program | not yet |
+| `more-places.tsv`, `same-hardware.tsv` | corrections for the input of the component program, from December | `module-files.tsv`, which has their content and their notes | nobody | ask d |
 | `flat_boards.py` | lists folders with several boards | probably `modules`, with its report | by hand, for example for [issue 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) | not yet |
 | **Adding new modules** | | | | |
 | `runlist.py`, `runlist.tsv` | list the folders that nobody has looked at yet | probably `modules`, with its report | `commit_chunk.py`, `prefetch.sh`, `cards.py` | not yet |
@@ -135,6 +139,7 @@ Nothing uses these files any more. On 2026-12-25, we searched the scripts on all
 | `peek.py` | it was a helper for the big run in September, and no page tells anybody to use it | it still works, so somebody could start it by hand |
 | `part_mounts.py`, `part-mounts.tsv` | nothing reads the table, and the component program makes a better one | `CLAUDE.md` describes them, and issues [3](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/3) and [30](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/30) mention them. It would be safer to wait until the beta is finished |
 | `passb-trial.tsv`, `pilot-sample.tsv`, `curated-panel-photos.tsv` | they are only records of finished work | `STATE.md` names all three, and `CLAUDE.md` the last one. On some old branches, an older `generate.py` still reads the last one |
+| `more-places.tsv`, `same-hardware.tsv` | `module-files.tsv` has taken over their content and their notes, and no script reads them | they exist only on branches that aren't merged yet |
 | `drafts/`, except `current.json` | the decisions are already in the main table | |
 
 ## What the new specs don't cover yet
