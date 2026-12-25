@@ -28,7 +28,7 @@
 | `by` | `d` | `d`, `Claude`, or `not recorded` for old answers. Nobody guesses |
 | `date` | `2026-12-25` | when it was worked out, or empty if that isn't known |
 
-**The component program reads this table, and the entry always counts.** `answers.tsv` then has the final answer, and beside it what the program itself would say.
+**The component program reads this table, and the entry always counts.** This is a proposal for the case that the program finds another answer ([question 4](#only-d-can-decide)). `answers.tsv` then has the final answer, and beside it what the program itself would say.
 
 | The program itself | What `answers.tsv` says | What happens |
 |---|---|---|
@@ -38,7 +38,7 @@
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry without documents counts too.** p1146 and p1265 rest on web pages, and the program doesn't read those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
-- **What goes in at first:** the 60 answers whose evidence doesn't come from the old script, the 3 where a person overruled it (p243, p359 and p1085), and p1202 and p1215, whose fields were left blank on purpose. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry.
+- **What goes in at first:** the 60 answers whose evidence doesn't come from the old script, the 3 where a person overruled it (p243, p359 and p1085), and p1202 and p1215, whose fields were left blank on purpose. These numbers, and the 8 generated BOMs with quotation marks, are counted again after the last round of rules. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
 - **If a maker changes a document** that an entry rests on, the report names the entry, because the fingerprint no longer fits. The entry still counts until somebody has looked.
 - **The tests of the program look at `program_answer`, never at `answer`.** The same is true for `compare_table.py` and `diagnose.py`. Otherwise, an answer by hand would count as a success of the program.
@@ -207,5 +207,6 @@ After each step, everything still works. If a step fails, the step before it sti
 1. **The names and places of the two new columns.** Recommendation: `assembly grade` and `generated BOM`, at the end of the table.
 2. **Whether the results may become public,** after the check for personal details in step 5.
 3. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules.
+4. **Which answer counts if the program finds another one than the entry by hand,** as for p1215. d has only decided that an entry stays as long as the program has no answer (2026-12-25). Recommendation: the entry counts until somebody has looked, and the report names the module. That is safer than an answer that changes silently.
 
 Later, d's yes is also needed for the new text of `CLAUDE.md` (step 8) and for everything that is deleted (step 9).
