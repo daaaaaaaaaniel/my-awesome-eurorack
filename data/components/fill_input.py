@@ -320,6 +320,23 @@ class Repo:
             else:
                 self.skips[path] = reason
 
+    def schematics_of_other_boards(self):
+        """A pin sets a board aside, because it is another version or another design. The same holds for its own schematic,
+        if the boards that count have schematics of their own."""
+        stem = lambda p: p.rsplit('.', 1)[0]
+        drawn = {stem(p) for p in self.files if self.types.only(p, 'schematic')}
+        for board, reason in list(self.skips.items()):
+            if reason.startswith('comp_pins.tsv: ') and self.types.only(board, 'board'):
+                counted_boards = [p for i in self.owners(board) for p in self.named[i] if self.types.only(p, 'board')]
+                if not counted_boards or not all(stem(p) in drawn for p in counted_boards):
+                    continue
+                for p in self.files:
+                    if self.types.only(p, 'schematic') and stem(p) == stem(board):
+                        if any(p in files for files in self.named.values()):
+                            self.say('schematic of a board that a pin sets aside stays', p, 'another table names it', '')
+                        else:
+                            self.skips[p] = reason
+
     def skipped(self, path):
         entry = max((s for s in self.skips if path == s or inside(path, s)), key=lambda s: 0 if s == '.' else len(s)+1, default=None)
         if entry is None:
@@ -391,18 +408,26 @@ class Repo:
                 self.say('file used from the folder of another module', p, self.named[i][p], i+' '+others[0])
 
 
-def move_modules(modules, report):
+def move_modules(modules, more, report):
     """Some modules have their boards in another repo of the same maker, and their own repo holds only the firmware. comp_basis
-    then names the other repo. places.tsv has one repo for each module, so it names the one with the boards."""
+    then names the other repo, so places.tsv names the one with the boards. If the boards are in several repos, a person has named
+    them in data/more-places.tsv, and the module gets a line for each."""
     with open(DATA/'inventory.tsv', encoding='utf-8') as f:
         rows = [line.rstrip('\r\n').split('\t') for line in f][1:]
     pins = {r[1]: r[5] for r in rows if len(r) > 5 and r[5] and os.path.isfile(os.path.join(repofile.STORE, 'trees', f'{r[1]}@{r[5]}'))}
+    several = {r['module'] for r in more}
+    known = {m['id']: m for ms in modules.values() for m in ms}
+    for r in more:
+        if r['module'] not in known or r['repo'] not in pins:
+            report.append((r['repo'], 'entry of more-places.tsv not used', r['folder'], 'no such module, or no saved list of the repo', r['module']))
+        else:
+            modules[r['repo']].append(dict(known[r['module']], repo=r['repo'], sha=pins[r['repo']], module_dir=r['folder']))
     for name in list(modules):
         others = [r for r in pins if r not in modules and r.split('/')[0] == name.split('/')[0]]
-        for m in list(modules[name]):
+        for m in [m for m in modules[name] if m['id'] not in several]:
             named = [r for r in others if mentioned(r.split('/')[1], m['comp_basis'])]
             if len(named) > 1:
-                report.append((name, 'module with boards in several repos', '', 'places.tsv has only one repo for each module: '+', '.join(named), m['id']))
+                report.append((name, 'module with boards in several repos', '', 'not in data/more-places.tsv: '+', '.join(named), m['id']))
             elif named:
                 report.append((name, 'module moved to the repo with its boards', '', named[0], m['id']))
                 modules[name].remove(m)
@@ -472,7 +497,8 @@ def main():
             report.append((m['repo'], 'module left out', m['module_dir'], 'its documents are on a web page, not in a repo', m['id']))
         else:
             modules[m['repo']].append(m)
-    move_modules(modules, report)
+    more = table('more-places.tsv')
+    move_modules(modules, more, report)
     hardware = same_hardware(table('same-hardware.tsv'), modules, report)
     places, skips, counts, made = [], [], collections.Counter(), set()
     pool = ThreadPoolExecutor(6)     # most of the time goes into reading the copies to check them
@@ -485,6 +511,7 @@ def main():
         repo.unneeded = [folder_of(s['module_dir']) for s in tables['skips'][name] if NOT_NEEDED.search(s['reason']) and folder_of(s['module_dir']) != '.']
         repo.evidence(tables)
         repo.set_aside(tables)
+        repo.schematics_of_other_boards()
         repo.schematics()
         repo.divide()
         repo.neighbours()
@@ -515,6 +542,8 @@ def main():
                     report.append((name, 'module without files', m['module_dir'], 'nothing shows which files of the shared folder it has', m['id']))
             places.append((m['id'], name, folder, SEPARATOR.join(files), hardware.get(m['id'], '')))
         skips += [(name, path, BAD_NAME.sub(' ', reason)) for path, reason in sorted(repo.skips.items())]
+    further = {(r['module'], r['repo']) for r in more}
+    places.sort(key=lambda p: p[:2] in further)     # the module's own repo comes first
     if not places:
         sys.exit('fill_input.py: STOPPED, no module has a saved list. Nothing was written to places.tsv')
     write(a.input/'places.tsv', lines(('module', 'repo', 'folder', 'files', 'same_hardware'), places))

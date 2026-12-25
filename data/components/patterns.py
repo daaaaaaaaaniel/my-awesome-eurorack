@@ -82,6 +82,16 @@ def only_references(cell, first=True):
     return bool(words) and bool(full_references(words if first else ['R1']+words))
 
 
+# crutch-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
+def numbered_references(cell, letters):
+    """The references in a cell such as `7 C13` or `2 D1, D2`."""
+    m = re.fullmatch(r'\s*\d+\s+(\D.*)',cell,re.S)
+    if not m or not only_references(m[1]):
+        return ''
+    known = all(re.match('[A-Z]+',r.rsplit(':',1)[-1].upper())[0] in letters for r in full_references(reference_words(m[1])))
+    return m[1] if known else ''
+
+
 def joined_rows(rows):
     result = []
     for row in rows:

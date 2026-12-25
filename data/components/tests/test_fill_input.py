@@ -26,6 +26,7 @@ class Fill(unittest.TestCase):
         r.unneeded = [p for p,w in skips if F.NOT_NEEDED.search(w)]
         r.evidence(tables)
         r.set_aside(tables)
+        r.schematics_of_other_boards()
         r.schematics()
         r.divide()
         r.neighbours()
@@ -75,6 +76,10 @@ class Fill(unittest.TestCase):
         r = self.repo([module('p1','.')],['a.brd','b.brd','b.sch'],pins={'p1':(r'(^|/)a\.brd$','d chose it')})
         self.assertEqual(self.named(r,'p1'),['a.brd','b.sch'])
         self.assertEqual(r.skips,{'b.brd':'comp_pins.tsv: d chose it'})
+        # If the board that counts has a schematic of its own, the one of the other board goes with it.
+        r = self.repo([module('p1','.')],['a.brd','a.sch','b.brd','b.sch'],pins={'p1':(r'(^|/)a\.brd$','d chose it')})
+        self.assertEqual(self.named(r,'p1'),['a.brd','a.sch'])
+        self.assertEqual(sorted(r.skips),['b.brd','b.sch'])
 
     def test_same_file_name_twice(self):
         r = self.repo([module('p1','m','kicad footprints (files=2: cpu.kicad_pcb, main.kicad_pcb): smd=1')],

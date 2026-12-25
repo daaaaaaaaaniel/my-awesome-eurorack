@@ -9,6 +9,8 @@ from patterns import joined_rows, name_reason, quantity, references, split_quant
 from solder import builder_needs, completed, conclusions, settled_by_gerbers
 from tables import analyse
 
+from results import usable
+
 classifier = Classifier()
 
 
@@ -66,6 +68,15 @@ def complete(component,elsewhere):
     parts = {(str(n),'BOM'):rows(n,t) for n,t in enumerate([component]+elsewhere.split(' / '))}
     row = completed(parts)['0','BOM'][0]
     return ' '.join(v for v in (row['component_kind'],row['soldered']) if v!='unknown')
+
+
+def usable_bom(maker,boards):
+    unnamed,named = 0,[]
+    for item in maker.split(', '):
+        m = re.fullmatch(r'(\d+) without a reference',item)
+        unnamed += int(m[1]) if m else 0
+        named += [] if m else references(item)
+    return 'yes' if usable(set(named),unnamed,references(boards)) else ''
 
 
 def values(refs,cells):
@@ -133,6 +144,6 @@ def answer_with_gerbers(components,gerbers):
 RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
-           completed=complete, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
+           completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers)

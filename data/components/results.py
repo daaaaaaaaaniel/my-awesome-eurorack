@@ -70,7 +70,26 @@ def warning(items):
                 for ref,row in items)
 
 
+# crutch-beta.md: BOMs that name only a few components
+def usable(named,unnamed,drawn):
+    """`named`: references in the maker's BOMs. `unnamed`: components without one. `drawn`: references on the boards."""
+    return 2*(unnamed+sum(ref in named for ref in drawn))>=len(drawn)
+
+
 def maker_supplied(docs,parts):
+    def rows(*kinds):
+        return [r for d in docs if d['kind'] in kinds and d['status']=='readable'
+                for r in parts[key(d)] if r['component_kind'] not in IGNORE]
+    if not any_bom(docs,parts):
+        return False
+    bom=rows('BOM','iBOM')
+    drawn=rows('board' if any(d['kind']=='board' for d in docs) else 'schematic')
+    return usable({refkey(ref) for ref,_ in individuals(bom) if ref},
+                  sum(int(r['count']) for r in bom if r['references']=='[]'),
+                  [refkey(ref) for ref,_ in individuals(drawn)])
+
+
+def any_bom(docs,parts):
     return any(d['kind'] in ('BOM','iBOM') and d['status']=='readable' and any(
         int(p['count'])>0 or json.loads(p['references']) for p in parts[key(d)]) for d in docs)
 
@@ -148,6 +167,8 @@ def grade(module,board,docs,parts,excluded):
     placement=[d for d in sources if d['kind']=='placement file']
     smd=[(ref,r) for ref,r in individuals(parts[key(board)]) if eligible_smd(r)]
     cpl=Matches(parts_of(placement,parts))
+    if not any(r['soldered']=='SMD' for _,r in smd):
+        smd=[]          # the builder can use THT parts for all of them
     covered=[(ref,r) for ref,r in smd if cpl.matches(ref,r)]
     target=covered or smd
     result.update(smd=len(smd),not_in_placement=len(smd)-len(covered),graded=len(target),

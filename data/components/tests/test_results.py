@@ -284,7 +284,19 @@ class Decisions(unittest.TestCase):
         self.assertIn('C2',board[0]['missing_in_schematics'])
         self.assertNotIn('C1',board[0]['missing_in_schematics'])
         self.assertIn('C4',board[0]['missing_on_boards'])
-        self.assertFalse(decide([self.b,self.t],rows+[part(self.t)])['boms']['value']['files'])
+        # A maker's BOM only replaces it if it names at least half of the components.
+        self.assertFalse(decide([self.b,self.t],rows+[part(self.t,'C1 C2')])['boms']['value']['files'])
+        self.assertFalse(decide([self.b,self.t],rows+[part(self.t,'',count='2',quantity='2')])['boms']['value']['files'])
+        self.assertTrue(decide([self.b,self.t],rows+[part(self.t,'C1')])['boms']['value']['files'])
+        self.assertTrue(decide([self.b,self.t],rows+[part(self.t,'C1 C2',component_kind='accessory')])['boms']['value']['files'])
+
+    def test_grade_of_footprints_for_both_types(self):
+        both=part(self.b,'R1',soldered='SMD or THT')
+        def grade(*rows):
+            r=decide([self.b],list(rows))['grade/'+self.b['document']]['value']
+            return r['grade'],r['smd']
+        self.assertEqual(grade(both),('no-smd',0))
+        self.assertEqual(grade(both,part(self.b,'C1'))[1],2)
 
     def test_generated_missing_rules(self):
         self.s['status']='missing'

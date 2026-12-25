@@ -101,6 +101,21 @@ class Update(unittest.TestCase):
         self.assertTrue(list((self.out/'generated-boms/p2').glob('*.tsv')))
         self.assertEqual(len([r for r in self.rows('module-documents') if r['modules']=='p1 | p2']),2)
 
+    def test_module_in_several_repos(self):
+        # Both repos have a file with the same name.
+        self.places.write_text(self.places.read_text()+'p1\towner/second\t.\t\t\n')
+        fp=hashlib.sha1(b'second').hexdigest()
+        (self.input/fp).write_text(BOARD.replace('R1','R7'))
+        second=self.input/'repo-index/owner/second.tsv'
+        second.write_text(f'path\tfingerprint\tcopy\nunit/a.kicad_pcb\t{fp}\t{fp}\n')
+        self.update()
+        boards={r['document']:r['references'] for r in self.rows('parts-table') if r['module']=='p1' and r['kind']=='board'}
+        self.assertEqual(sorted(boards),['owner/second/unit/a.kicad_pcb','unit/a.kicad_pcb'])
+        self.assertIn('R7',boards['owner/second/unit/a.kicad_pcb'])
+        self.assertEqual(sorted(r['board'] for r in self.rows('grades') if r['module']=='p1'),sorted(boards))
+        self.assertEqual(sorted(r['module'] for r in self.rows('answers')),['p1','p2'])
+        self.compare()
+
     def test_replacement_and_obsolete_boms(self):
         del self.files['unit/BOM.csv']
         self.refresh()

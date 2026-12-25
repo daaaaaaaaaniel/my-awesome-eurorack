@@ -25,6 +25,10 @@ LIBRARY = {'smd':'SMD','smt':'SMD','tht':'THT'}
 THT_ON_FLAT_PADS = re.compile(r'(?<![a-z])(?:no[\W_]*holes?|pad[\W_]*mount)(?![a-z])',re.I)
 
 
+# crutch-beta.md: Panel hardware that looks like something else
+FOR_WIRES = re.compile(r'(?:wire|solder)[\W_]*pad|solder[\W_]*wire',re.I)
+
+
 # spec-beta.md: How does the program find a word in a name?
 class Classifier:
     def __init__(self):
@@ -94,6 +98,8 @@ class Classifier:
             return True
         if row.get('description','').strip().casefold().startswith('mounting hole'):
             return True
+        if ref.strip().startswith('#'):
+            return True
         if placeholder(ref) and 'not in BOM' in row.get('marks','').split(' | '):
             return True
         if not kind and ref.strip().upper().startswith(('PCB','PPCB')):
@@ -112,6 +118,14 @@ class Classifier:
                 return True
         return letter_kind=='panel hardware' and any(
             w['kind']=='chip' and w['soldered']=='THT' and w['package']=='yes' for w in fp)
+
+    def wired_panel(self,row,ref):
+        """A footprint for wires stands for the jack, pot, switch or LED at their other end."""
+        flat,drilled = row.get('flat_pads',''),row.get('drilled_pads','')
+        return bool(FOR_WIRES.search(footprint_name(row.get('footprint',''))) and
+                    (flat=='' or drilled=='' or int(flat)+int(drilled)>=2) and
+                    (ref_letters(ref) in ('RV','VR','POT','SW') or
+                     {'jack','pot','switch','led'} & set(word_tokens(row.get('value','')))))
 
     # spec-beta.md: What kind of component is it? / Is it SMD or THT?
     def identify(self,row,ref,named_tht=False):
@@ -140,6 +154,8 @@ class Classifier:
         elif kind!='panel hardware' and not (pads_shown and solder=='THT') and len(
                 {w['soldered'] for w in fp if w['word'] in self.outright})==2:
             solder = 'SMD or THT'
+        if self.wired_panel(row,ref):
+            kind,solder = 'panel hardware','THT'
         if not solder and named_tht:
             solder = 'THT'
         if self.not_a_component(row,ref,kind,solder):
@@ -349,15 +365,11 @@ def split_repos(path):
     return result
 
 
-def make_repo(repo,out,modules,documents,extracted):
-    classifier = Classifier()
-    directory = state_dir(out,repo)
-    previous = read_json(directory/'parts.json',{})
+def collect(by_module,repo,out,documents,extracted):
     by_doc = defaultdict(list)
     for r in read_table(out/'saved'/saved_name(repo),SAVED,output=True):
         by_doc[r['document'],r['kind']].append({k:r[k] for k in DETAIL+['references','quantity']})
     meta = {(r['document'],r['kind']):r for r in documents if r['modules']}
-    by_module = defaultdict(list)
     for report in extracted:
         path,kind=report['document'],report['kind']
         d = meta.get((path,kind)) or meta[path,'unknown']
@@ -371,6 +383,21 @@ def make_repo(repo,out,modules,documents,extracted):
             info['status']='readable'
         for module in info['modules'].split(' | '):
             by_module[module].append((info,by_doc[path,kind]))
+
+
+def make_repo(repo,out,modules,documents,extracted,others=()):
+    """`others`: (repo, its modules here, documents, extracted) for modules with files in several local repos."""
+    classifier = Classifier()
+    directory = state_dir(out,repo)
+    previous = read_json(directory/'parts.json',{})
+    by_module = defaultdict(list)
+    collect(by_module,repo,out,documents,extracted)
+    for other,mine,*tables in others:
+        found = defaultdict(list)
+        collect(found,other,out,*tables)
+        for module in mine:
+            # Two repos can have files with the same name, so the name of the other repo stands in front.
+            by_module[module] += [(dict(i,document=other+'/'+i['document']),rows) for i,rows in found[module]]
     current = {}
     for module in modules:
         evidence = by_module[module]
@@ -399,13 +426,24 @@ def stage_info(out,stage):
         if not re.fullmatch(r'[\w.-]+',name) or name in ('.','..'):
             raise Problem('invalid module name')
     assignments = defaultdict(list)
-    for module,repo in modules.items():
-        assignments[repo].append(module)
+    for module,repos in modules.items():
+        assignments[repos[0]].append(module)
     skip = ('parts','results') if stage=='parts' else ('results',)
     issues = [r for r in read_table(out/'report.tsv',REPORT,output=True)
               if not (r['issue']=='repo failed' and r['path'] in skip)]
     failed = {r['local_repo'] for r in issues if r['issue']=='repo failed'}
+    # Without one of its repos, a module keeps its earlier results.
+    failed |= {repos[0] for repos in modules.values() if failed & set(repos)}
     return assignments,issues,failed
+
+
+def other_repos(out):
+    """For each repo: the other repos that its modules have files in, with these modules."""
+    result = defaultdict(lambda:defaultdict(list))
+    for module,repos in read_json(out/'.state'/'modules.json',{}).items():
+        for other in repos[1:]:
+            result[repos[0]][other].append(module)
+    return result
 
 
 def finish_report(out,issues):
@@ -421,7 +459,9 @@ def run(root,out):
     assignments,issues,failed = stage_info(out,'parts')
     docs = split_repos(out/'documents.tsv')
     reports = split_repos(out/'extraction-report.tsv')
-    jobs = [(r,out,assignments[r],docs[r],reports[r]) for r in sorted(assignments) if r not in failed]
+    more = other_repos(out)
+    jobs = [(r,out,assignments[r],docs[r],reports[r],[(o,m,docs[o],reports[o]) for o,m in more[r].items()] if r in more else [])
+            for r in sorted(assignments) if r not in failed]
     for repo,_,error in parallel(make_repo,jobs):
         if error:
             issues.append(dict(local_repo=repo,issue='repo failed',path='parts',detail=error))

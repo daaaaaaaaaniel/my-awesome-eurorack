@@ -175,7 +175,7 @@ class Scan:
         # index. Look for copies on every run, even when the hashes did not change.
         common = code_stamp('common','find','sources')
         table = digest([code_stamp('patterns','tables'), self.words.fields, self.words.cells,
-                        sorted(self.words.packages), self.words.plain])
+                        sorted(self.words.packages), self.words.plain, sorted(self.words.letters)])
         stamps = {'json':code_stamp('designs'),'schematic':code_stamp('kicad'),
                   'gerbers':code_stamp('patterns')}
         skips = self.owners.skips
@@ -314,7 +314,11 @@ def run(root,out):
     tsv(out/'documents.tsv',DOCS,documents)
     # Carry even repos with no documents forward. Only find reads places.tsv.
     atomic(out/'.state'/'repos.json', encode(repos))
-    atomic(out/'.state'/'modules.json', encode({p['module']:p['repo'] for p in places if p['repo']}))
+    homes = defaultdict(list)
+    for p in places:
+        if p['repo'] and p['repo'] not in homes[p['module']]:
+            homes[p['module']].append(p['repo'])
+    atomic(out/'.state'/'modules.json', encode({m:r for m,r in homes.items() if r}))
     tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
     print(f'{len(repos)} repos, {len(documents)} document list entries, {len(issues)} report entries')
 

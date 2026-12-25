@@ -123,6 +123,15 @@ class Readers(unittest.TestCase):
         # A row whose reference is in another column says nothing against it.
         self.assertEqual(patterns.split_quantities([3,2,0,0],['3 100n','2 10k','1 2u2','x']),[('3','100n'),('2','10k'),('1','2u2'),('','x')])
 
+    def test_references_behind_the_number_of_the_row(self):
+        words=common.Words()
+        def refs(*rows):
+            table=dict(names=['Id','Designator','Part'],keys=[None,'reference','value'],rows=[list(r) for r in rows])
+            return [r[:2] for r in tables.with_references(table,words)['rows']]
+        self.assertEqual(refs(('7 C13','','2u2'),('2 D1, D2','','1N4148'),('8','R1','10k')),[['','C13'],['','D1, D2'],['8','R1']])
+        self.assertEqual(refs(('19 AS2164','','')),[['19 AS2164','']])          # the name of a part
+        self.assertEqual(refs(('7 C13','','8 C14')),[['7 C13','']])              # two cells look like it
+
     def test_schematic_pdf_is_no_bom(self):
         self.assertEqual(tables.inspect_tables(b'','a/My Schematic.pdf','pdf',None,[])[0],{})
         self.assertFalse(patterns.schematic_name('schematics/list.pdf'))

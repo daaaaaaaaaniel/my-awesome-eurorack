@@ -1,0 +1,3 @@
+module	repo	folder	note
+p29	samjkent/mixer-master-channel	.	submodule of samjkent/modular-mixer; its boards are in the submodules (comp_basis of p29 in modules.tsv, d 2026-09-25)
+p29	samjkent/mixer-isolator-channel	.	submodule of samjkent/modular-mixer; its boards are in the submodules (comp_basis of p29 in modules.tsv, d 2026-09-25)

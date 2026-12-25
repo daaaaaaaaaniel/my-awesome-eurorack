@@ -139,6 +139,7 @@ class Words:
         self.packages = {r['word'] for r in rows('component-words') if r['package'] == 'yes'}
 
         self.plain = outright_words(rows('component-words'))
+        self.letters = {r['letters'].upper() for r in rows('reference-letters')}
 
     def outright(self, s):
         """Does the text say SMD or THT in words?"""

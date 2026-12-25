@@ -8,7 +8,7 @@ from itertools import zip_longest
 
 from patterns import decode_text, joined_rows, running_titles, text_tables, pdf_text, word_tokens
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
-from patterns import schematic_name, split_quantities, valkey
+from patterns import numbered_references, schematic_name, split_quantities, valkey
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
                     check_xml, norm, xml)
 from patterns import most, quantity, reference_column, references
@@ -150,7 +150,10 @@ def inspect_tables(data, path, ext, words, rules):
             rows = joined_rows(rows)
             titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
             for n,(heads,start,end) in enumerate(boundaries(rows,words),1):
-                plan = with_quantities(analyse(heads,rows[start:end],words),words)
+                plan = analyse(heads,rows[start:end],words)
+                if ext in ('pdf','txt','pos'):
+                    plan = with_references(plan,words)
+                plan = with_quantities(plan,words)
                 plans.append(dict(plan,label=label if n==1 else f'{label} #{n}',titles=titles[start:end]))
     notices.update(str(d.message) for d in diagnostics if d.category==UserWarning)
     warning = ' | '.join(filter(None,[warning]+sorted(notices)))
@@ -323,6 +326,23 @@ def analyse(headings,rows,words):
     names = [n or f'column {i+1}' for i,n in enumerate(names)]
     omitted = [names[i]+' ('+why+')' for i,why in sorted(issues.items())]
     return dict(names=names,keys=keys,rows=rows,omitted=omitted)
+
+
+# crutch-beta.md: Columns in a PDF or a text file (Two narrow columns can run into each other)
+def with_references(table,words):
+    keys = table['keys']
+    if keys.count('reference')!=1:
+        return table
+    column,rows = keys.index('reference'),[]
+    for row in table['rows']:
+        row = row+['']*(len(keys)-len(row))
+        if not words.clean(row[column]):
+            found = [(i,refs) for i,c in enumerate(row) if (refs:=numbered_references(c,words.letters))]
+            if len(found)==1:
+                i,refs = found[0]
+                row = [refs if k==column else '' if k==i else c for k,c in enumerate(row)]
+        rows.append(row)
+    return dict(table,rows=rows)
 
 
 # crutch-beta.md: Quantities in the column with the values
