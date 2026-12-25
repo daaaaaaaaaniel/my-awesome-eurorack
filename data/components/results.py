@@ -7,15 +7,15 @@ from itertools import groupby
 import json
 import re
 
-from common import (Problem, atomic, code_stamp, digest, encode, message, options,
+from common import (NOT_KNOWN, NOTHING_FOUND, Problem, atomic, code_stamp, digest, encode, message, options,
                     parallel, read_json, read_table, state_dir, tsv)
-from parts_table import (DETAIL, MD, PARTS, Matches, finish_report, individuals, refkey,
+from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
 from solder import bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
-ANSWERS = 'module answer reason source documents rest_tht'.split()+REPORTING
+ANSWERS = 'module answer reason source documents rest_tht nothing_found'.split()+REPORTING
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
@@ -85,7 +85,7 @@ def maker_supplied(docs,parts):
     bom=rows('BOM','iBOM')
     drawn=rows('board' if any(d['kind']=='board' for d in docs) else 'schematic')
     return usable({refkey(ref) for ref,_ in individuals(bom) if ref},
-                  sum(int(r['count']) for r in bom if r['references']=='[]'),
+                  sum(int(r['count']) for r in bom if r['references']=='[]' and r['quantity']!=NOT_KNOWN),
                   [refkey(ref) for ref,_ in individuals(drawn)])
 
 
@@ -94,7 +94,8 @@ def any_bom(docs,parts):
         int(p['count'])>0 or json.loads(p['references']) for p in parts[key(d)]) for d in docs)
 
 
-def generate(module,docs,parts,excluded):
+def generate(module,docs,parts,excluded,smaller=()):
+    """`smaller`: the components of boards that are left out because most of them are on a larger one"""
     sources=[d for d in docs if d['kind'] in ('board','schematic') and d['status']=='readable']
     boards=[d for d in sources if d['kind']=='board']
     schematics=[d for d in sources if d['kind']=='schematic']
@@ -115,6 +116,10 @@ def generate(module,docs,parts,excluded):
     only_sch=differences(right,Matches(left))
     only_board=differences(left,Matches(right))
     missing_on_boards = warning(only_sch) if boards and schematics else ''
+    if boards:
+        listed_too = Matches(left+right)
+        extra = differences(listed(smaller),listed_too)
+        missing_on_boards = join(filter(None,[missing_on_boards,warning(extra)]))
     missing_in_schematics = warning(only_board) if boards and schematics else ''
     selected = []
     for d in sources:
@@ -171,6 +176,8 @@ def same_part(first,second):
     if refkey(first[0])!=refkey(second[0]) or '' in (first[0].strip(),*names) or names[0]!=names[1]:
         return False
     a,b=(part[1].casefold().strip() for part in (first,second))
+    if not a or not b:
+        return True
     if valkey(a)[:1]==valkey(b)[:1]=='#':
         return False
     def contains(text,part,where=''):
@@ -276,6 +283,9 @@ def calculate(module,all_docs,all_parts,old,stamps):
     # A smaller BOM isn't counted, but it completes the larger one, and its order numbers count.
     helping=[d for d in all_docs if d['used']=='completes']
     excluded=join(d['document'] for d in all_docs if d['why'].startswith(('solder stencil','front panel')))
+    empty=join(d['document'] for d in all_docs if d['why']==NOTHING_FOUND)
+    halves={key(d) for d in all_docs if d['kind']=='board' and d['why'].startswith(DRAWN_TWICE[0]) and not d['why'].endswith(OLDER)}
+    smaller=[row for row in all_parts if key(row) in halves]
     parts=defaultdict(list)
     for row in all_parts:
         if row['used'] in ('yes','completes'):
@@ -301,6 +311,12 @@ def calculate(module,all_docs,all_parts,old,stamps):
     layers=[d for d in docs if d['kind']=='gerbers']
     settled=dict(evidence(docs,selected_too+layers,excluded),rest_tht=join(rest))
     def answer():
+        result=dict(decided(),nothing_found=empty)
+        if empty and not result['answer']:
+            nothing=result['reason'].startswith('not available')
+            result['reason']=NOTHING_FOUND+' in a BOM' if nothing else result['reason']+' · '+NOTHING_FOUND+' in a BOM'
+        return result
+    def decided():
         if reason:
             value,why='',reason
         elif kind=='gerbers':
@@ -323,13 +339,13 @@ def calculate(module,all_docs,all_parts,old,stamps):
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','kind_by_letters','variants','own_facts']
     schematics=[r for d in docs+helping if d['kind']=='schematic' and d['status']=='readable' for r in full.get(key(d),())] if kind=='BOM' else []
-    reuse('answer',[stamps['answer'],[[r[k] for k in ('component_kind','variants')] for r in schematics],kind,names,shared,details,reason,settled,
+    reuse('answer',[stamps['answer'],empty,[[r[k] for k in ('component_kind','variants')] for r in schematics],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
                     [[p[k] for k in needed] for p in rows],[p['component_kind'] for p in named]],answer)
     supplied=maker_supplied(docs,parts)
     drawings=[d for d in docs if d['kind'] in ('board','schematic')]
     reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,
-                  [] if supplied else parts_of(drawings,parts)],lambda:generate(module,docs,parts,excluded))
+                  [] if supplied else parts_of(drawings,parts),[] if supplied else smaller],lambda:generate(module,docs,parts,excluded,smaller))
     boards=[d for d in docs if d['kind']=='board']
     placement=[d for d in docs if d['kind']=='placement file' and d['status']=='readable']
     if placement and not any(d['status']=='readable' for d in boards):
@@ -356,7 +372,7 @@ def make_repo(repo,out,modules,docs,parts):
         by_module[p['module']].append(p)
     current={}
     base=code_stamp('results','parts_table','patterns')
-    stamps=dict(answer=[base,code_stamp('solder')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
+    stamps=dict(answer=[base,code_stamp('solder','part_numbers')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
     for module in modules:
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
                                   previous.get(module,{}),stamps)

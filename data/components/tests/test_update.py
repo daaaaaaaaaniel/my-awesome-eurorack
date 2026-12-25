@@ -36,7 +36,7 @@ class Update(unittest.TestCase):
                                'p2\towner/dev\tother\t\t\n')
         (self.input/'agent-paths.tsv').write_text('kind\ttext\nfile\tagents.md\n')
         (self.input/'skips.tsv').write_text('repo\tpath\treason\n')
-        self.files={'unit/a.kicad_pcb':BOARD,'unit/BOM.csv':'Ref,Value,MPN\nR1,4k7,abc\n',
+        self.files={'unit/a.kicad_pcb':BOARD,'unit/BOM.csv':'Ref,Value,MPN\nR1,4k7,abc1\n',
                     'other/empty.kicad_pcb':'(kicad_pcb)'}
         self.refresh()
         self.lists=self.root/'spec/components/lists'
@@ -81,7 +81,7 @@ class Update(unittest.TestCase):
         def folders():
             return sorted(p.name for p in home.iterdir() if p.is_dir())
         def value(new):
-            self.files['unit/BOM.csv']=f'Ref,Value,MPN\nR1,{new},abc\n'
+            self.files['unit/BOM.csv']=f'Ref,Value,MPN\nR1,{new},abc1\n'
             self.refresh()
         update()
         self.assertEqual(folders(),['current'])                 # nothing to archive yet

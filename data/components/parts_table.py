@@ -7,9 +7,9 @@ import json
 import re
 
 import part_numbers
-from common import (LISTS, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
+from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, saved_name, split_references, state_dir, tsv)
-from patterns import (BACKUP, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
+from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
@@ -310,6 +310,7 @@ def placement_matches(board,placement):
 
 # crutch-beta.md: The same board in two files
 DRAWN_TWICE = ('same board as ','front panel drawn a second time')
+OLDER = ', which has a higher version'
 
 
 # spec-beta.md: Which documents does the program use for a module? (Schematics that belong to something left out)
@@ -336,6 +337,34 @@ def leave_out_schematics(docs,another_board):
                 d['completes']=any(b['why'].startswith(DRAWN_TWICE) for b in same)
 
 
+def version_in_name(path):
+    """The last version number in the name of the file"""
+    found = VERSION.findall(re.split(r'[/!]',path)[-1])
+    return ([int(n) for n in re.split('[._]',found[-1][0])],found[-1][1].casefold()) if found else None
+
+
+def one_of_each(boards):
+    """The boards whose components aren't on another one, with their signatures"""
+    kept,replaced = [],[]
+    for d in boards:
+        d['why']=''
+    for d in sorted(boards,key=lambda d:(-len(d['points']),d['new']=='yes',d['document'])):
+        sig = board_signature(d['points'])
+        for other,bigger in kept:
+            if contained(sig,bigger):
+                numbers = [version_in_name(b['document']) for b in (d,other)]
+                if all(numbers) and numbers[0]>numbers[1]:
+                    # The newer version stays, also if it is smaller. Without the old one, everything is compared again.
+                    kept = one_of_each([b for b in boards if b is not other])
+                    other['why']=DRAWN_TWICE[0]+d['document']+OLDER
+                    return kept
+                d['why']=DRAWN_TWICE[0]+other['document']
+                break
+        else:
+            kept.append((d,sig))
+    return kept
+
+
 # spec-beta.md: Which documents does the program use for a module?
 def select_documents(docs):
     def active():
@@ -343,7 +372,7 @@ def select_documents(docs):
     for d in docs:
         d['why']=name_reason(d['document'],d['kind'],d.get('files',[]))
         if not d['why'] and d['status']=='readable' and d['kind']!='gerbers' and not d['has_parts']:
-            d['why']='no components'
+            d['why']=NOTHING_FOUND if d.get('nothing_found') else 'no components'
     originals = {(d['kind'],backup_key(d['document'])) for d in active()
                  if not BACKUP.search(d['document'])}
     families = defaultdict(list)
@@ -379,15 +408,7 @@ def select_documents(docs):
         for d in sorted(same,key=priority)[1:]:
             d['why']='identical copy'
     boards = [d for d in active() if d['kind']=='board' and d['status']=='readable']
-    kept = []
-    for d in sorted(boards,key=lambda d:(-len(d['points']),d['new']=='yes',d['document'])):
-        sig = board_signature(d['points'])
-        for other,bigger in kept:
-            if contained(sig,bigger):
-                d['why']=DRAWN_TWICE[0]+other['document']
-                break
-        else:
-            kept.append((d,sig))
+    kept = one_of_each(boards)
     # crutch-beta.md: The same board in two files (Drawings of the front panel)
     for d,sig in kept[::-1]:
         others = {ref for b,_ in kept if b is not d for ref,_,_ in b['points']}
@@ -463,7 +484,7 @@ def group_parts(kind,rows,classifier,named_tht=False):
             g['count']+=count
             if mismatch:
                 g['quantity']=str(qty)
-            elif kind=='BOM' and (qty is not None or g['quantity']!=''):
+            elif kind=='BOM' and g['quantity']!=NOT_KNOWN and (qty is not None or g['quantity']!=''):
                 g['quantity']=str(g['count'])
         if mismatch:
             # Keep both counts on one line, even when the reference letters differ.
@@ -474,6 +495,9 @@ def group_parts(kind,rows,classifier,named_tht=False):
                 store([ref],info,1)
         elif qty is not None:
             store([],variants[0],qty)
+        elif row['quantity']==NOT_KNOWN:
+            store([],variants[0],1)
+            groups[details,variants[0],None]['quantity']=NOT_KNOWN
     for g in groups.values():
         g['references']=encode(g['references'])
     return list(groups.values())
@@ -531,6 +555,7 @@ def collect(by_module,repo,out,documents,extracted):
         info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
+        info['nothing_found']=NOTHING_FOUND in report['warnings'].split(' | ')
         for k in ('status','reason','previous','out_of_date','gerbers','drawn_on'):
             info[k]=report[k]
         if info['previous']=='yes':

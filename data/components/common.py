@@ -22,10 +22,13 @@ DRAWINGS = ("board", "schematic")
 SAVED = ("local_repo document kind references quantity value footprint flat_pads drilled_pads connected "
          "mounting marks side manufacturer part_number lcsc mouser digikey "
          "tayda other_order_number title description maker_notes tolerance voltage power notes").split()
+NOT_KNOWN = '?'                  # the quantity of a row that only says how many pieces somebody has ordered
+MISSED = 'components missed'
+NOTHING_FOUND = 'no components found'
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
 EXTRACT = ("local_repo document kind status reason components skipped_rows omitted warnings "
-           "gerbers drawn_on previous out_of_date saved_fingerprint tables").split()
+           "gerbers drawn_on previous out_of_date saved_fingerprint tables left_out_rows").split()
 
 
 class Problem(ValueError):
@@ -133,6 +136,55 @@ def loose(text):
     return ' '.join(re.findall(r'[^\W_]+',text.replace('.','')))
 
 
+def tidy(text):
+    """Without invisible characters, and with the usual hyphen"""
+    return re.sub('[\u00ad\u200b-\u200d\u2060\ufeff]','',text).replace('\u2010','-').replace('\u2011','-')
+
+
+def folded(text):
+    """Two cells of a component say the same if these are equal."""
+    return ''.join(text.split()).casefold()
+
+
+# crutch-beta.md: Headings made of known words
+SHOP_NAMES = {'lcsc':'lcsc','jlc':'lcsc','jlcpcb':'lcsc','mouser':'mouser','digikey':'digikey','tayda':'tayda',
+              **dict.fromkeys(('arrow','farnell','newark','reichelt','rs','tme','conrad'),'other_order_number'),
+              **dict.fromkeys(('manufacturer','manufacturers','mfr','mfgr','mfg','manuf','manf'),'part_number')}
+FOR_NUMBER = '(?:parts?|numbers?|no|nr|num|pn|id|sku|ref|reference|code|order|optional)*'
+NUMBER_HEADING = re.compile(FOR_NUMBER+'('+'|'.join(SHOP_NAMES)+')'+FOR_NUMBER)
+FOR_ONE_MODULE = '(?:total|per|board|pcb|unit|kit|module)*'
+QUANTITY_HEADING = re.compile(FOR_ONE_MODULE+'(qty|quantity)'+FOR_ONE_MODULE)
+
+
+def known_words(name):
+    for pattern,meaning in ((NUMBER_HEADING,SHOP_NAMES.get),(QUANTITY_HEADING,lambda _:'quantity')):
+        m = pattern.fullmatch(name)
+        if m and m[1]!=name:
+            return meaning(m[1])
+    return None
+
+
+# crutch-beta.md: Cells that aren't part numbers
+NUMBER_FIELDS = ('part_number','lcsc','mouser','digikey','tayda','other_order_number')
+
+
+def is_number(cell):
+    return bool(re.search(r'\d',cell) or re.fullmatch('[A-Z]+(?:-[A-Z]+)+',cell.strip()))
+
+
+# crutch-beta.md: Spelling of values and references (Values that say nothing)
+def says_nothing(value,references):
+    value = value.strip().casefold()
+    names = [n.rsplit(':',1)[-1] for n in re.split(r'[\s,;]+',references.casefold()) if n]
+    return value=='~' or bool(re.fullmatch('[a-z]{1,2}',value) and names and all(
+        re.match('[a-z]*',n)[0]==value for n in names))
+
+
+@cache
+def reference_letters():
+    return {r['letters'].upper() for r in read_table(LISTS/'reference-letters.tsv')}
+
+
 class Words:
     def __init__(self, folder=LISTS):
         def rows(name):
@@ -147,6 +199,11 @@ class Words:
         self.plain = outright_words(rows('component-words'))
         self.says = {norm(r['word']): r['soldered'] for r in rows('component-words') if r['word'] in self.plain}
         self.letters = {r['letters'].upper() for r in rows('reference-letters')}
+
+    def heading(self, name):
+        """What a heading or the name of a field means"""
+        name = norm(name)
+        return self.fields.get(name) or (None if name in self.unclear else known_words(name))
 
     def outright(self, s):
         """Does the text say SMD or THT in words?"""
@@ -169,6 +226,7 @@ class Words:
         return self.says.get(norm(re.sub(r'\([^()]*\)|\[[^\[\]]*\]','',s)), '')
 
     def clean(self, s):
+        s = tidy(s)
         return '' if not s.strip() or self.cell(s) == 'empty' else s
 
 
@@ -341,12 +399,17 @@ class Reading:
         marks = set(marks)
         included = False
         extra = []
-        values = {}
+        values = {}         # field -> the different things that it says, in the order of the columns
+        notes = []
         for name, key, raw in fields:
             val = w.clean(raw)
             cell = w.cell(val)
             if cell == 'not fitted':
                 marks.add('not fitted')
+            if key in NUMBER_FIELDS and val and not is_number(val):
+                if cell!='not fitted' and folded(val)!='undefined':
+                    notes.append(val)
+                continue
             if key in ('fitted','not_fitted'):
                 if cell == ('yes' if key == 'not_fitted' else 'no'):
                     marks.add('not fitted')
@@ -362,21 +425,25 @@ class Reading:
             elif not key:
                 self.omitted.add(name)
             elif val:
-                values.setdefault(key, set()).add(val)
+                values.setdefault(key, {}).setdefault(folded(val), val)
         for k, choices in values.items():
             if k == 'reference':
                 k = 'references'
             if row.get(k):
                 # GAP: Preserve the native design field when a custom field
                 # maps to the same destination with a different value.
-                if choices!={row[k]}:
+                if set(choices)!={folded(row[k])}:
                     self.warnings.add('kept native '+k+' for '+row.get('references',''))
                 continue
             if len(choices) > 1:
                 self.warnings.add('conflicting ' + k)
                 row[k] = ''
             else:
-                row[k] = next(iter(choices))
+                row[k] = next(iter(choices.values()))
+        if notes:
+            row['maker_notes'] = ' | '.join(dict.fromkeys(filter(None,[row.get('maker_notes','')]+notes)))
+        if says_nothing(row.get('value') or '',row.get('references') or ''):
+            row['value'] = ''
         shop = row.pop('shop','')
         unknown = []
         for heading, number in extra:
@@ -402,8 +469,8 @@ class Reading:
         self.rows.append(row)
 
     def custom(self, items):
-        # spec-beta.md: What does the program save? The maker's notes only come from BOMs.
-        meanings = [(k,self.words.fields.get(norm(k)),v) for k,v in items]
+        # A column for notes only counts in BOMs.
+        meanings = [(k,self.words.heading(k),v) for k,v in items]
         return [(k,None if key=='maker_notes' else key,v) for k,key,v in meanings]
 
 

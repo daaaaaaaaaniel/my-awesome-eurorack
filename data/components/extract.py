@@ -5,13 +5,14 @@ sys.dont_write_bytecode = True
 from collections import defaultdict
 import json
 
+import check
 import designs
 import gerbers
 import ibom
 import kicad
 import tables
 from common import archive_parts
-from common import (DOCS, EXTRACT, REPORT, SAVED, Problem, Reading, Words, atomic,
+from common import (DOCS, EXTRACT, MISSED, REPORT, SAVED, Problem, Reading, Words, atomic,
                     code_stamp, digest, encode, index, inputs, message, options, parallel,
                     pending, read_json, read_table, saved_name, state_dir, tsv)
 from sources import exclusion, extension, load_member
@@ -19,7 +20,7 @@ from sources import exclusion, extension, load_member
 
 # spec-beta.md: When the program runs again
 def dependencies(words):
-    base = code_stamp('extract','common','sources')
+    base = code_stamp('extract','common','sources','check')
     fields = digest([base,words.cells,words.fields,words.plain])
     unclear = sorted(words.unclear.items())
     return {
@@ -75,6 +76,10 @@ class Reader:
                 return staged.read_bytes()
             entry = self.index[archive_parts(name)[0]]
             return load_member(self.root,entry,name,self.rules,archive)
+        seen = {}
+        def opened(name):
+            seen[name] = load(name)
+            return seen[name]
         out = Reading(self.words)
         if doc['reason']:
             out.warnings.add(doc['reason'])
@@ -96,23 +101,27 @@ class Reader:
             if warning:
                 out.warnings.add(warning)
         elif ext=='json':
-            designs.easyeda(load(path),kind,out)
+            designs.easyeda(opened(path),kind,out)
         elif ext=='brd':
-            designs.eagle(load(path),kind,out)
+            designs.eagle(opened(path),kind,out)
         elif kind=='layout drawing':
-            designs.diylc(load(path),out)
+            designs.diylc(opened(path),out)
         elif kind=='board':
-            kicad.board(load(path),out)
+            kicad.board(opened(path),out)
         elif ext.startswith('sch'):
-            data = load(path)
+            data = opened(path)
             if data.startswith(b'EESchema'):
-                kicad.schematic(path,lambda p:data if path==p else load(p),out)
+                kicad.schematic(path,lambda p:data if path==p else opened(p),out)
             else:
                 designs.eagle(data,kind,out)
         elif kind=='schematic':
-            kicad.schematic(path,load,out)
+            kicad.schematic(path,opened,out)
         else:
             raise Problem("unrecognised document")
+        # spec-beta.md: How does the program notice that it missed a component?
+        lost = check.missed([(extension(p),data) for p,data in seen.items()],kind,[r.get('references') or '' for r in out.rows])
+        if lost:
+            raise Problem(MISSED+': '+', '.join(lost[:10]))
         return out.finish(kind!='BOM')
 
     def attempt(self,doc,last):

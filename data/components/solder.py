@@ -4,6 +4,7 @@ from itertools import combinations, product
 from math import comb
 import json
 
+from part_numbers import highest
 from parts_table import CLASS, Matches, refkey, socketed, valkey
 from patterns import placeholder
 
@@ -152,7 +153,7 @@ def conclusions(rows,shared_docs=()):
         shared |= doc in shared_docs
         refs=json.loads(row['references'])
         n=int(row['count'])
-        q=int(row['quantity']) if row['quantity'] else n
+        q=highest(row)
         if q!=n:
             issues.add('quantity and references disagree')
         variants=json.loads(row['variants']) if row['variants'] else [[row[k] for k in CLASS]]

@@ -8,6 +8,7 @@ from unittest.mock import patch
 import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import check
 import common
 import designs
 import ibom
@@ -45,6 +46,118 @@ class Readers(unittest.TestCase):
         self.assertEqual(patterns.references('OUT UP-DN',2),['OUT','UP-DN'])
         with self.assertRaises(common.Problem):
             patterns.references("A1-A999999999")
+
+    def test_text_files_from_eagle(self):
+        bom=('Partlist exported from x.sch\n\n'
+             'Part     Value          Device        Package  Description\n'
+             'C1       100n long name CAP           0805     a capacitor\n'
+             'C_LED                   CAP           0805\n'
+             'C2       1u             CAP           0805\n'
+             '\n'
+             'Qty Value Device Package Parts  DESCRIPTION\n'
+             '2   10k   RES    0603    R1, R2 resistor\n')
+        rows=self.read(bom,'list.txt')
+        self.assertEqual([(r['references'],r.get('value',''),r['footprint'],r.get('quantity','')) for r in rows],
+                         [('C1','100n long name','0805',''),('C_LED','','0805',''),('C2','1u','0805',''),('R1, R2','10k','0603','2')])
+        # A file with tabs or other marks between the headings is an ordinary table.
+        self.assertEqual(patterns.eagle_bom('Part\tValue\tDevice\tPackage\nC1\t1n\tC\t0805\n'),[])
+        place='C1    1.5  20.0  90  100n  0805\nIC1  10.0  -3.0   0  TL072  SO08\nJ1   10.0   3.0   0  JACK\n'
+        self.out=common.Reading(self.words)
+        rows=self.read(place,'PnP_front.txt','placement file')
+        self.assertEqual([(r['references'],r.get('value',''),r.get('footprint','')) for r in rows],[('C1','100n','0805'),('IC1','TL072','SO08'),('J1','JACK','')])
+        self.assertNotIn('placement file',self.plan(place+'J2  left  3.0  0  JACK\n','PnP_front.txt')[0])
+
+    def test_list_of_lines(self):
+        text='My synth\n- 12x 330R 0402 (R1 - R12)\n- 2x 750R (R15, R16, 1%)\n* 3 x LED yellow\n1x pcb\n1x `screw` (black)\nas 5x something\n'
+        rows=self.read(text,'README.md')
+        self.assertEqual([(r.get('quantity'),r.get('references',''),r.get('value')) for r in rows],
+                         [('12','R1 - R12','330R 0402'),('2','R15, R16','750R'),('3','','LED yellow'),('1','','pcb'),('1','','screw (black)')])
+        # Without references, only the name of the file makes it a BOM.
+        text='\n'.join(f'{n}x input {n}' for n in range(1,7))
+        self.assertFalse(self.plan(text,'README.md')[0])
+        self.assertIn('BOM',self.plan(text,'my bom.txt')[0])
+        # A table beside it stays.
+        self.assertEqual(len(self.plan('|Ref|Value|\n|---|---|\n|C1|1n|\n\n'+text.replace('input 1','10k (R1)'),'README.md')[0]['BOM']['tables']),2)
+
+    def test_headings_and_fields_of_numbers(self):
+        rows=self.read('Ref,Value,Mouser No.,Manufacturer PN,JLCPCB ID,Qty/Board\nR1,10k,Thonk,DNP,C 123,1\nR2,\u00ad22k,71-X\u20115,undefined,c123,1\n')
+        self.assertEqual([(r.get('mouser'),r.get('part_number'),r.get('lcsc'),r.get('maker_notes'),r.get('marks'),r['quantity']) for r in rows],
+                         [(None,None,'C 123','Thonk','not fitted','1'),('71-X-5',None,'c123',None,None,'1')])
+        self.assertEqual(rows[1]['value'],'22k')
+        # Two fields say the same if only spaces and capitals differ.
+        out=common.Reading(self.words)
+        out.add(dict(references='C1',value='C'),out.custom([('LCSC','C1 23'),('JLC #','c123'),('Mouser','hand-soldered'),('Notes','x')]))
+        self.assertEqual((out.rows[0]['lcsc'],out.rows[0]['maker_notes'],out.rows[0]['value']),('C1 23','hand-soldered',''))
+        self.assertFalse(out.warnings)
+        self.assertEqual([common.says_nothing(*v) for v in (('~','J1'),('r','R1, R2'),('R','R1, C1'),('LED','LED1'),('C','A:C1'))],[True,True,False,False,True])
+
+    def test_quantity_in_the_next_column(self):
+        rows=self.read('Qty,Ref,Value\n3,"R1, R2, R3",10k\n,"2 D1, D2",1N4148\n,RV1,1 B10K\n,C1,1 uF\n,"C2, C3",4 100n\n')
+        self.assertEqual([(r['references'],r.get('quantity',''),r['value']) for r in rows],
+                         [('R1, R2, R3','3','10k'),('D1, D2','2','1N4148'),('RV1','1','B10K'),('C1','','1 uF'),('C2, C3','','4 100n')])
+
+        # `1R12` has the form of a value, but below this heading, it is a quantity and a reference.
+        self.out=common.Reading(self.words)
+        rows=self.read('Qty,RefDes,Value\n,1 R12,19K1\n,1 R9,1K\n,"2 R4, R5",100R\n')
+        self.assertEqual([(r['references'],r['quantity'],r['value']) for r in rows],[('R12','1','19K1'),('R9','1','1K'),('R4, R5','2','100R')])
+
+    def test_part_above_references(self):
+        rows=self.read('Part,Value\nJ1,jack\nJ1,jack\n"C1, C2",10n\nHEX NUT M3,steel\nWASHER M3*1,\n')
+        self.assertEqual([(r.get('references',''),r.get('description','')) for r in rows],[('J1',''),('J1',''),('C1, C2','')])
+        # Without a quantity, a row without a reference doesn't count, but the report quotes it.
+        self.assertIn('steel; HEX NUT M3',self.out.info['left_out_rows'])
+        self.out=common.Reading(self.words)
+        rows=self.read('Qty,Part\n1,J1\n1,J1\n2,"C1, C2"\n4,HEX NUT M3\n')
+        self.assertEqual((rows[-1]['description'],rows[-1]['quantity']),('HEX NUT M3','4'))
+
+        # Names of parts are no references.
+        self.assertEqual(tables.analyse(['Name','Qty'],[['TL072','2'],['TL072','4'],['BC547','1']],self.words)['keys'],['description','quantity'])
+
+    def test_ordered_quantity(self):
+        rows=self.read('Description,Order Qty.,Mouser\nresistor,100,71-1\nchip,,71-2\n')
+        self.assertEqual([(r['quantity'],r['mouser']) for r in rows],[('?','71-1')])
+        self.assertIn("isn't known",rows[0]['notes'])
+        # If there are references, they decide.
+        self.out=common.Reading(self.words)
+        rows=self.read('Ref,Order Qty.,Value\n"R1, R2",100,10k\nC1,50,1n\n')
+        self.assertEqual([r.get('quantity') for r in rows],[None,None])
+
+    def test_nothing_found(self):
+        self.read('Ref,Value\n_2,jack\n_3,jack\n')
+        self.assertIn(common.NOTHING_FOUND,self.out.warnings)
+        self.assertEqual(self.out.info['left_out_rows'],'')
+        self.out=common.Reading(self.words)
+        self.read('Ref,Value\n')
+        self.assertFalse(self.out.warnings)
+
+    def test_pdf_with_few_rows(self):
+        def kinds(n,name):
+            text='Ref    Value\n'+''.join(f'R{i}     {i}k\n' for i in range(1,n+1))
+            with patch.object(tables,'pdf_text',lambda data:text), patch.object(tables,'pdf_words',lambda data:[]):
+                return tables.inspect_tables(b'',name,'pdf',self.words,[])
+        self.assertEqual([list(kinds(n,name)[0]) for n,name in ((7,'guide.pdf'),(8,'guide.pdf'),(2,'my BOM.pdf'))],[[],['BOM'],['BOM']])
+        self.assertIn('only 7 rows',kinds(7,'guide.pdf')[1])
+
+    def test_missed_components(self):
+        missed=lambda text,ext,kind,*there: check.missed([(ext,text.encode())],kind,there)
+        board='(kicad_pcb (footprint "A" (property "Reference" "R1")) (module B (fp_text reference "R 2" smd)) (module C (fp_text reference R3 smd)))'
+        self.assertEqual(missed(board,'kicad_pcb','board','R1'),['R 2','R3'])
+        sheet=('(kicad_sch (lib_symbols (symbol "my:GND" (power) (pin 1)) (symbol "R" (pin 1))) (symbol (lib_id "my:GND") (property "Reference" "X1"))\n'
+               '(symbol (lib_id "R") (uuid "u1") (property "Reference" "R?") (instances (project "x" (path "/1" (reference "R1")))))\n'
+               '(symbol (lib_id "R") (uuid u2) (property "Reference" "C1")) (symbol (lib_id "R") (property "Reference" "#FLG1"))\n'
+               '(symbol_instances (path "/s/u2" (reference "C7"))))')
+        self.assertEqual(missed(sheet,'kicad_sch','schematic','C7'),['R1'])
+        self.assertEqual(missed(sheet,'kicad_sch','schematic','C7','R1'),[])
+        old='EESchema\n$Comp\nL power:GND #PWR1\n$EndComp\n$Comp\nL R R1\nAR Path="/1" Ref="R5" Part="1"\n$EndComp\n$Comp\nL C C1\n$EndComp\n'
+        self.assertEqual(missed(old,'sch','schematic','R5'),['C1'])
+        eagle=('<?xml version="1.0"?><eagle><symbol name="GND"><pin name="GND" direction="sup"/></symbol><deviceset name="GND"><gate name="1" symbol="GND"/></deviceset>'
+               '<parts><part name="GND1" library="s" deviceset="GND" device=""/><part name="R&amp;1" library="r" deviceset="R" device=""/></parts></eagle>')
+        self.assertEqual(missed(eagle,'sch','schematic'),['R&1'])
+        self.assertEqual(missed('<eagle><element name="R1" library="r"/><element library="r" name="R2"/></eagle>','brd','board','R1'),['R2'])
+        self.assertEqual(missed('<p><diylc.passive.Resistor><name>R1</name></diylc.passive.Resistor><diylc.connectivity.Line><name>L1</name></diylc.connectivity.Line></p>',
+                                'diy','layout drawing'),['R1'])
+        lib='LIB~0~0~package`R~0~~~1#@$'+'~'.join(['TEXT','P']+['']*8+['U1.2'])
+        self.assertEqual([missed(json.dumps(dict(shape=[lib])),'json','schematic',*r) for r in ((),('U1',))],[['U1'],[]])
 
     def test_unclear_headings(self):
         keys=lambda *table: tables.analyse(list(table[0]),[list(r) for r in table[1:]],self.words)['keys']

@@ -11,13 +11,14 @@ from html import unescape
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
 
-from common import Problem, bounded, archive_parts, archive_tail, norm
+from common import Problem, bounded, archive_parts, archive_tail, norm, reference_letters
 
 
 # crutch-beta.md: References in a row of a BOM
 CHANNEL = r'(?:[a-z0-9]{1,3}:)?'      # Eagle writes `A:R8` for the R8 of channel A
 REF = re.compile('('+CHANNEL+r'[a-z]+(?:_[a-z]+)*)(\d+)(?:_[a-z0-9]+|[a-z]+)?', re.I)
 RANGE = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)-\1(\d+)', re.I)
+SHORT_RANGE = re.compile(r'([a-z]+(?:_[a-z]+)*)(\d+)-(\d+)', re.I)
 
 
 def quantity(s):
@@ -66,15 +67,36 @@ def full_references(words):
     return result
 
 
+def with_short_ranges(words, qty):
+    """`J1-3` as `J1 J2 J3`, if there are as many references then as the quantity says"""
+    result = []
+    for word in words:
+        m = SHORT_RANGE.fullmatch(word)
+        if m and int(m[2])<int(m[3])<=int(m[2])+qty:
+            result.extend(m[1]+str(i) for i in range(int(m[2]),int(m[3])+1))
+        else:
+            result.append(word)
+    return result if len(result)==qty else words
+
+
+def named_reference(word):
+    """A name such as `C_LED`"""
+    m = re.fullmatch(r'([a-z]+)_[\w+-]+',word,re.I)
+    return bool(m) and m[1].upper() in reference_letters()
+
+
 def references(cell, qty=None, *, searching=False, recognizing=False):
     """`searching`: the program still looks for the columns. `recognizing`: it asks if this is a reference."""
     words = reference_words(cell)
     if ',' in cell and (searching or recognizing or len(words) == qty):
         words = full_references(words) or words
+    looking = searching or recognizing
+    if qty and not looking and len(words) != qty:
+        words = with_short_ranges(words, qty)
     if not recognizing and len(words) == qty:
         return words
-    return [word for word in words if (m := REF.fullmatch(word))
-            and (not recognizing or len(m[2]) <= 3)]
+    return [word for word in words if (m := REF.fullmatch(word)) and (not recognizing or len(m[2]) <= 3)
+            or not looking and named_reference(word)]
 
 
 # crutch-beta.md: Lists of references over several rows
@@ -87,10 +109,15 @@ def only_references(cell, first=True):
 def numbered_references(cell, letters):
     """The references in a cell such as `7 C13` or `2 D1, D2`."""
     m = re.fullmatch(r'\s*\d+\s+(\D.*)',cell,re.S)
-    if not m or not only_references(m[1]):
+    if not m:
         return ''
-    known = all(re.match('[A-Z]+',r.rsplit(':',1)[-1].upper())[0] in letters for r in full_references(reference_words(m[1])))
-    return m[1] if known else ''
+    return m[1] if known_references(m[1],letters) else ''
+
+
+def known_references(cell, letters):
+    """Does the cell consist only of references with letters from the word list?"""
+    return only_references(cell) and all(re.match('[A-Z]+',r.rsplit(':',1)[-1].upper())[0] in letters
+                                         for r in full_references(reference_words(cell)))
 
 
 def joined_rows(rows):
@@ -117,7 +144,7 @@ class Table(list):
 
 def title_of(row):
     filled = [v.strip() for v in row if v.strip()]
-    if len(filled)==1 and not references(filled[0]) and quantity(filled[0]) is None:
+    if len(filled)==1 and not references(filled[0],searching=True) and quantity(filled[0]) is None:
         return filled[0]
     return ''
 
@@ -348,7 +375,7 @@ def boundaries(rows, words):
     if not rows:
         return
     def score(row):
-        return sum(norm(c) in words.fields for c in row)
+        return sum(bool(words.heading(c)) for c in row)
     best = max(rows,key=score)
     if not score(best):
         yield [],0,len(rows)
@@ -381,7 +408,7 @@ POWERS = dict(p=-12,n=-9,u=-6,μ=-6,k=3,m=6,g=9)
 def valkey(value):
     """The same text for every spelling of a value."""
     text = value.casefold().strip()
-    plain = re.sub(r'\([^)]*\)|\[[^]]*\]|\*',' ',text).strip()
+    plain = re.sub(r'(?<=\w)\$(?!\S)','',re.sub(r'\([^)]*\)|\[[^]]*\]|\*',' ',text)).strip()
     m = AMOUNT.fullmatch(plain)
     if m and (m[1] or m[2]):
         whole,decimals,prefix,after,after_unit = m.groups()
@@ -405,6 +432,10 @@ def split_quantities(groups, cells):
         if pairs and len(same)*5>=len(pairs)*4 and max(same)>1:
             return [(m['n'],m['v']) if m else ('',c) for m,c in zip(found,cells)]
     return [('',c) for c in cells]
+
+
+def only_unit(text):
+    return bool(re.fullmatch(r'[pnuµμmkg]?'+UNIT+'?',''.join(text.split()),re.I))
 
 
 def passive(group):
@@ -441,16 +472,21 @@ def without_sizes(name):
 
 # crutch-beta.md: Sockets of chips
 CHIP_SOCKET = re.compile(r'\b(?:(?:ic|dip|dil)(?: \d+)?(?: pins?)?|\d+ pins?(?: \d+)?) sockets?\b')
+SOCKET_CABLE = re.compile(r'socket\s*-\s*socket',re.I)
+ONLY_SIZES = re.compile(r'(?=.*(?:mm|pins?|pitch|header))(?:(?:\d{1,2}(?:[.,]\d+)?(?:\s*x\s*\d{1,2})?|mm|pins?|pitch|headers?|ic)[\s,;()/-]*)+',re.I)
 SOCKET_SIZE = re.compile(r'(?:(?:ic|dip|dil|pins?|sockets?|\d{1,2}) )+')
 
 
 def chip_or_socket(value,footprint,description,letters):
     """`chip` or `chip socket`, if one of the texts names the socket of a chip. `letters`: those of the reference"""
+    if any(map(SOCKET_CABLE.search,(value,footprint,description))):
+        return ''
+    sizes = not value.strip() or ONLY_SIZES.fullmatch(value.strip())     # it doesn't say what the part is
     value,*others = (' '.join(word_tokens(t)) for t in (value,footprint_name(footprint),description))
     if not any(map(CHIP_SOCKET.search,(value,*others))):
         return ''
     size = SOCKET_SIZE.fullmatch(value+' ') and re.search(r'\d|socket',value)
-    only = letters in ('SK','SKT','SOCKET') or CHIP_SOCKET.search(value) or size or not value and CHIP_SOCKET.search(others[1])
+    only = letters in ('SK','SKT','SOCKET') or CHIP_SOCKET.search(value) or size or sizes and CHIP_SOCKET.search(others[1])
     return 'chip socket' if only else 'chip'
 
 
@@ -487,7 +523,64 @@ class HtmlTables(HTMLParser):
             self.tables.append(self.stack.pop())
 
 
+# crutch-beta.md: Text files from Eagle
+EAGLE_HEADINGS = re.compile(r'(?m)^ *(?:Part|Qty) (?=[^\t;|\n]*$)(?=.*\bValue\b)(?=.*\bDevice\b)(?=.*\bPackage\b).*$')
+
+
+def eagle_bom(text):
+    """The tables of a BOM from Eagle: the headings, and the rows below. Tables with the same headings stay together."""
+    tables,begins = [],[]
+    for line in text.splitlines():
+        if EAGLE_HEADINGS.match(line):
+            begins = [m.start() for m in re.finditer(r'\S+',line)]
+            headings = [{'Part':'Parts'}.get(w,w) for w in line.split()]       # they stand above the references
+            if tables and tables[-1][0]==headings:
+                tables[-1].append(headings)
+            else:
+                tables.append([headings])
+        elif begins and line.strip():
+            tables[-1].append([line[a:b].strip() for a,b in zip(begins,begins[1:]+[None])])
+    return tables
+
+
+PLAIN_NUMBER = re.compile(r'[-+]?\d+(?:\.\d+)?')
+EAGLE_PLACEMENT = ['reference','x','y','rotation','value','footprint']
+
+
+def eagle_placement(rows):
+    """Is this a placement file without headings?"""
+    filled = [r for r in rows if any(c.strip() for c in r)]
+    return bool(filled) and all(len(r)>=5 and re.match(r'\s*[^\W\d]',r[0]) and
+                                all(PLAIN_NUMBER.fullmatch(c.strip()) for c in r[1:4]) for r in filled)
+
+
+# crutch-beta.md: BOMs written as lines
+LIST_LINE = re.compile(r'\s*(?:[-*.•·]\s*)?(\d{1,3}) ?[x×] +(\S.*)',re.I)
+ONE = r'(?:'+REF.pattern+r')(?:\s*-\s*(?:'+REF.pattern+r'|\d+))?(?!\w)'
+IN_BRACKETS = re.compile(r'\(\s*('+ONE+r'(?:[\s,;&]+'+ONE+r')*)[^)]*\)',re.I)
+
+
+def list_rows(lines):
+    """Quantity, references and description of each line, or nothing if this isn't a BOM"""
+    rows = []
+    for line in lines:
+        m = LIST_LINE.fullmatch(line) if '|' not in line else None
+        if m:
+            refs = IN_BRACKETS.search(m[2])
+            rest = m[2][:refs.start()]+' '+m[2][refs.end():] if refs else m[2]
+            rows.append([m[1],refs[1].strip() if refs else '',' '.join(rest.split())])
+    return rows if len(rows)>=5 else []
+
+
 def text_tables(text, ext, notices=None):
+    if ext in ('md','markdown'):
+        text = text.replace('`','')
+    tables = eagle_bom(text) if ext=='txt' else []
+    if ext in ('txt','md','markdown') and not tables and (rows:=list_rows(text.splitlines())):
+        tables = [[['Quantity','References','Description'],*rows]]
+    yield from tables
+    if tables and ext=='txt':
+        return              # all other lines don't belong to the table
     if ext in ('md','markdown','html','htm'):
         parser = HtmlTables()
         parser.feed(text)

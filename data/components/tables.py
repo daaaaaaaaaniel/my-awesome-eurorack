@@ -8,10 +8,10 @@ from itertools import zip_longest
 
 from patterns import decode_text, joined_rows, layout, link_words, pdf_text, pdf_words, placed_words, running_titles, text_tables, word_tokens
 from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_name, bom_name
-from patterns import numbered_references, schematic_name, split_quantities, valkey
-from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, Problem, blocked,
-                    check_xml, norm, xml)
-from patterns import most, quantity, reference_column, references
+from patterns import EAGLE_PLACEMENT, eagle_placement, known_references, numbered_references, only_unit, schematic_name, split_quantities, valkey
+from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, NOTHING_FOUND, NOT_KNOWN, Problem, blocked,
+                    check_xml, folded, norm, tidy, xml)
+from patterns import most, quantity, reference_column, reference_words, references
 
 
 # spec-beta.md: How does the program read BOMs and placement files?
@@ -134,7 +134,8 @@ def inspect_tables(data, path, ext, words, rules):
             second = read_tables([('1',placed_words(pdf_words(data),notices))],path,ext,words,notices)
         except Problem:
             return first                # its text with all positions is too long
-        return second if described(second[0],words)>described(first[0],words) else first
+        best = second if described(second[0],words)>described(first[0],words) else first
+        return best if bom_name(path) else enough_rows(*best,words)
     warning = ''
     if ext in ('xls','xlsx','ods'):
         tables = spreadsheet(data, ext, rules, notices)
@@ -159,6 +160,22 @@ def described(plans,words):
     return total
 
 
+# crutch-beta.md: File names that say what a file is
+def enough_rows(plans,warning,words):
+    """A PDF whose name doesn't say BOM needs eight rows with a reference and something else about the component."""
+    if 'BOM' not in plans:
+        return plans,warning
+    n = 0
+    for table in plans['BOM']['tables']:
+        for row in table['rows']:
+            cells,_ = resolve(table['names'],table['keys'],row,words)
+            n += bool(references(cells.get('reference',''),quantity(cells.get('quantity','')))) and any(
+                cells.get(k) for k in ('value','footprint','description','part_number'))
+    if n>=8:
+        return plans,warning
+    return {k:p for k,p in plans.items() if k!='BOM'},f'only {n} rows name a component'+' and say something about it'
+
+
 def read_tables(tables, path, ext, words, notices, warning=''):
     plans = []
     with warnings.catch_warnings(record=True) as diagnostics:
@@ -166,7 +183,13 @@ def read_tables(tables, path, ext, words, notices, warning=''):
         for label, rows in tables:
             if sum(bool(v) for row in rows for v in row)>MAX_CELLS:
                 raise Problem('filled cell limit')
-            above = getattr(rows,'title','')
+            above = tidy(getattr(rows,'title',''))
+            rows = [[tidy(v) for v in row] for row in rows]
+            if ext not in ('pdf','html','htm','md','markdown','xls','xlsx','ods') and eagle_placement(rows):
+                width = max(map(len,rows))
+                plans.append(dict(names=[f'column {i+1}' for i in range(width)],keys=(EAGLE_PLACEMENT+[None]*width)[:width],
+                                  rows=rows,omitted=[],label=label,titles=['']*len(rows)))
+                continue
             rows = joined_rows(rows)
             titles = running_titles(rows,above,lambda t:ext!='pdf' or words.outright(t))
             # crutch-beta.md: Where a table begins and ends. Tables with the same headings share their columns.
@@ -176,7 +199,8 @@ def read_tables(tables, path, ext, words, notices, warning=''):
             plan = analyse(parts[0][0],[r for _,start,end in parts for r in rows[start:end]],words)
             if ext in ('pdf','txt','pos'):
                 plan = with_references(plan,words)
-            plan = with_quantities(plan,words)
+            plan = with_own_quantities(with_quantities(with_part_names(plan,words),words),words)
+            plan = with_ordered(plan)
             begin = 0
             for n,(_,start,end) in enumerate(parts,1):
                 own = plan['rows'][begin:begin+end-start]
@@ -228,6 +252,7 @@ def only_names_references(table, words):
 
 def extract_tables(plan, kind, out):
     out.info['tables'] = ' | '.join(t['label'] for t in plan['tables'])
+    left_out = []
     for label in plan['repeated']:
         out.warnings.add('left out repeated table: '+label)
     for label in plan['bare']:
@@ -243,16 +268,25 @@ def extract_tables(plan, kind, out):
             out.warnings.update(f'{label}, data row {n}: '+c for c in conflicts)
             ref, raw = cells.get('reference',''), cells.get('quantity','')
             qty = quantity(raw)
+            ordered = table['names'][table['keys'].index('ordered')] if 'ordered' in table['keys'] else ''
+            if ordered:
+                qty = 1 if (quantity(cells.get('ordered','').removesuffix('.0')) or 0)>0 else None
+                fields = [f for f in fields if f[1]!='ordered']
             if raw and qty is None:
                 out.warnings.add('invalid quantity '+raw)
             refs = references(ref,qty) if kind=='BOM' else ([ref] if ref else [])
             # spec-beta.md: How many components does a row of a BOM stand for? (A quantity alone doesn't say what it is.)
             if not refs and (qty is None or kind!='BOM' or not any(v and k not in ('ignore','quantity') for _,k,v in fields)):
                 out.skipped += 1
+                if kind=='BOM' and len({k for _,k,v in fields if v and k!='ignore'})>=2:
+                    # spec-beta.md: How does the program notice that it missed a component?
+                    left_out.append(f'{label}, data row {n}: '+'; '.join(c.strip() for c in original if c.strip())[:300])
                 continue
             row = {}
             if kind=='BOM':
                 row['title'] = table['titles'][n-1]
+            if ordered:
+                row.update(quantity=NOT_KNOWN,notes=f"the quantity isn't known, only '{ordered}'")
             if qty is not None and refs and qty!=len(refs):
                 row['notes'] = f'the quantity is {qty}, but there are {len(refs)} references'
             if kind=='placement file':
@@ -266,8 +300,9 @@ def extract_tables(plan, kind, out):
             words = link_words(original) if kind=='BOM' else ''
             if words:
                 out.rows[-1]['description'] = ' '.join(filter(None,[out.rows[-1].get('description',''),words]))
-    if not out.rows:
-        out.warnings.add("no rows with usable references or quantities")
+    out.info['left_out_rows'] = ' | '.join(left_out[:10])
+    if not out.rows and any(c.strip() for t in plan['tables'] for row in t['rows'] for c in row):
+        out.warnings.add(NOTHING_FOUND)
 
 
 # spec-beta.md: How does the program read BOMs and placement files?
@@ -277,15 +312,15 @@ def resolve(names, keys, row, words, conflicts=None):
     for name,key,raw in zip(names,keys,row):
         value = words.clean(raw)
         # A cell that only says SMD or THT counts for its row in every column that isn't known.
-        if not key and words.mounting(value) and norm(name) not in words.fields:
+        if not key and words.mounting(value) and not words.heading(name):
             key = 'mounting'
         fields.append((name,key or 'ignore',value))
         if key and value and key not in ('ignore','other_order_number'):
-            by_key.setdefault(key,set()).add(value)
+            by_key.setdefault(key,{}).setdefault(folded(value),value)
     cells = {}
     for k,values in by_key.items():
         if len(values)==1:
-            cells[k]=next(iter(values))
+            cells[k]=next(iter(values.values()))
         elif conflicts is not None:
             labels = [n for n,key in zip(names,keys) if key==k]
             conflicts.append('conflicting '+k+' in '+' / '.join(labels))
@@ -295,7 +330,7 @@ def resolve(names, keys, row, words, conflicts=None):
 def analyse(headings,rows,words):
     width = max([len(headings)]+[len(r) for r in rows])
     names = headings+['']*(width-len(headings))
-    heads = [words.fields.get(norm(c)) for c in names]
+    heads = [words.heading(c) for c in names]
     keys = heads.copy()
     valid = [[words.clean(v) for v in r] for r in rows]
     valid = [r for r in valid if sum(bool(v) for v in r)>=2]
@@ -330,6 +365,8 @@ def analyse(headings,rows,words):
     shaped = set()
     for i,col in enumerate(cols):
         values = [v for j,v in enumerate(col) if v and (not use or j in use)]
+        if heads[i]=='reference':       # `1 R12` is a quantity and a reference here, although `1R12` is a value
+            values = ['' if re.match(r'\s*\d+\s',v) and numbered_references(v,words.letters) else v for v in values]
         if most(sum(bool(VALUE.fullmatch(''.join(v.split()))) for v in values),len(values)):
             shaped.add(i)
         matches = [(quantity(v),len(group)) for v,group in zip(col,refs) if v and group]
@@ -361,7 +398,7 @@ def analyse(headings,rows,words):
         if 'reference' not in keys:
             return True
         column = keys.index('reference')
-        filled = [bool(i<len(r) and words.clean(r[i])) for r in rows if column<len(r) and references(words.clean(r[column]))]
+        filled = [bool(i<len(r) and words.clean(r[i])) for r in rows if column<len(r) and references(words.clean(r[column]),searching=True)]
         return sum(filled)*2>=len(filled)
     for i,name in enumerate(names):
         meaning = words.unclear.get(norm(name))
@@ -370,6 +407,15 @@ def analyse(headings,rows,words):
             continue
         if meaning and not heads[i] and keys[i] is None and meaning not in keys and any(cols[i]):
             keys[i]=meaning
+    # crutch-beta.md: Limits for the columns of a table ('Part' above references)
+    if 'reference' not in keys:
+        for i,name in enumerate(names):
+            filled = [v for v in cols[i] if v]
+            found = sum(known_references(v,words.letters) for v in filled)
+            if norm(name) in ('part','parts','name') and found>=3 and found*2>=len(filled):
+                keys[i] = 'part name'
+                issues.pop(i,None)
+                break
     for i in range(len(keys)):
         if keys[i] is None and (names[i] or any(cols[i])):
             issues.setdefault(i,'ambiguous or already named' if forms[i] else 'unrecognised')
@@ -395,6 +441,66 @@ def with_references(table,words):
     return dict(table,rows=rows)
 
 
+def mostly_references(cell):
+    """The words that look like references, if most of them do. `HEX NUT M3` contains none."""
+    refs = references(cell)
+    return refs if most(len(refs),len(reference_words(cell))) else []
+
+
+def with_part_names(table,words):
+    """Only the words that look like references count in such a column. A cell without any is a description."""
+    names,keys = table['names'],table['keys'].copy()
+    if 'part name' not in keys:
+        return table
+    column,rows = keys.index('part name'),[]
+    keys[column] = 'reference'
+    known = keys.index('description') if keys.count('description')==1 else len(keys)
+    for row in table['rows']:
+        row = row+['']*(len(keys)+1-len(row))
+        text = words.clean(row[column])
+        refs = mostly_references(text)
+        row[column] = ', '.join(refs)
+        if not refs:
+            row[known] = ' '.join(filter(None,[text,words.clean(row[known])]))
+        rows.append(row)
+    return dict(table,names=names+['description in '+names[column]],keys=keys+['description' if known==len(keys) else None],rows=rows)
+
+
+# crutch-beta.md: Quantities in the column with the values (Rows in which the column for the quantity is empty)
+def with_own_quantities(table,words):
+    names,keys = table['names'],table['keys'].copy()
+    own = [i for i,n in enumerate(names) if words.heading(n)=='quantity']
+    if len(own)!=1 or keys.count('reference')!=1 or 'quantity' in keys and keys[own[0]]!='quantity':
+        return table
+    amount,ref = own[0],keys.index('reference')
+    value = keys.index('value') if keys.count('value')==1 else None
+    rows,filled,found = [],False,False
+    for row in table['rows']:
+        row = row+['']*(len(keys)-len(row))
+        if words.clean(row[amount]):
+            filled = True
+        elif m := re.fullmatch(r'\s*(\d+)\s+(\D.*)',row[ref],re.S):
+            if len(references(m[2]))==int(m[1]):
+                row[amount],row[ref],found = m[1],m[2],True
+        elif value is not None and (m := re.fullmatch(r'\s*(\d+)\s+(\S.*)',row[value],re.S)):
+            if len(references(words.clean(row[ref])))==int(m[1]) and not only_unit(m[2]):
+                row[amount],row[value],found = m[1],m[2],True
+        rows.append(row)
+    if not found or keys[amount]!='quantity' and filled:
+        return table
+    keys[amount] = 'quantity'
+    return dict(table,keys=keys,rows=rows,omitted=[o for o in table['omitted'] if not o.startswith(names[amount]+' (')])
+
+
+# spec-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
+def with_ordered(table):
+    keys = table['keys']
+    if 'reference' in keys or 'quantity' in keys:
+        return table
+    found = [i for i,n in enumerate(table['names']) if keys[i] is None and re.fullmatch('order(?:ed)?(?:qty|quantity)|(?:qty|quantity)order(?:ed)?',norm(n))]
+    return dict(table,keys=[k if i not in found[:1] else 'ordered' for i,k in enumerate(keys)]) if found else table
+
+
 # crutch-beta.md: Quantities in the column with the values
 def with_quantities(table,words):
     names,keys = table['names'],table['keys']
@@ -406,10 +512,10 @@ def with_quantities(table,words):
     pairs = split_quantities(groups,[words.clean(r[column]) for r in rows])
     if not any(q for q,_ in pairs):
         return table
-    known = 'quantity' in keys
-    rows = [r[:column]+[v]+r[column+1:]+([] if known else [q]) for r,(q,v) in zip(rows,pairs)]
-    if known:
-        return dict(table,rows=rows)
+    rows = [r[:column]+[v]+r[column+1:]+[q] for r,(q,v) in zip(rows,pairs)]
+    if keys.count('quantity')==1:
+        own = keys.index('quantity')
+        return dict(table,rows=[[r[-1] if i==own and not words.clean(c) else c for i,c in enumerate(r[:-1])] for r in rows])
     return dict(table,names=names+['quantity in '+names[column]],keys=keys+['quantity'],rows=rows)
 
 

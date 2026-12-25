@@ -50,6 +50,14 @@ class Fill(unittest.TestCase):
         with self.assertRaises(SystemExit) as stop:
             F.compare_lists(modules,[line('p1','.')],{},[])
         self.assertIn('p2, p10.',str(stop.exception))       # not p3, whose documents are on a web page
+        # A module with a folder of its own needs no line. If another module has a file there, somebody has to decide.
+        modules = [module('p1','a'),module('p2','b')]
+        listed,report = [line('p1','a','a/x.brd')],[]
+        _,repos = F.compare_lists(modules,listed,{},report)
+        self.assertEqual([m['id'] for m in repos['maker/repo']],['p1','p2'])
+        self.assertEqual((listed[1]['module'],listed[1]['folder'],listed[1]['files'],report[0][1]),('p2','b','','module not in module-files.tsv'))
+        with self.assertRaises(SystemExit):
+            F.compare_lists(modules,[line('p1','a','a/x.brd | b/y.brd')],{},[])
 
     def test_files_in_another_repo(self):
         report = []

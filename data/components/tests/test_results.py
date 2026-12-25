@@ -231,6 +231,54 @@ class Choice(unittest.TestCase):
         after=solder.completed({('a','BOM'):[noted],('b','schematic'):[row('other','unknown','',document='b',kind='schematic')]})
         self.assertEqual(after['a','BOM'][0]['soldered'],'SMD')
 
+    def test_higher_version_of_the_same_board_stays(self):
+        def used(*boards):
+            docs=[doc(name+'.brd',points=[(f'r{i}','f','1') for i in range(n)]) for name,n in boards]
+            pt.select_documents(docs)
+            return [d['document'][:-4] for d in docs if d['used']=='yes'],docs
+        self.assertEqual(used(('adsr2_v2',12),('adsr_v3',10))[0],['adsr_v3'])
+        self.assertEqual(used(('old/adsr2_v2',12),('v9/adsr',10))[0],['old/adsr2_v2'])       # only the names of the files count
+        self.assertEqual(used(('a_v3',12),('b_v2',10))[0],['a_v3'])
+        # What was only on the old one is compared again.
+        names,docs=used(('a_v2',12),('b_v3',10),('c',4),('d',11))
+        self.assertEqual(names,['d'])
+        self.assertTrue(docs[0]['why'].endswith(pt.OLDER))
+
+    def test_components_of_a_smaller_board(self):
+        big,half=doc('big.kicad_pcb'),doc('half.kicad_pcb',used='no',why='same board as big.kicad_pcb')
+        rows=[part(big,'R1 R2'),dict(part(half,'R1'),used='no'),dict(part(half,'R9'),used='no')]
+        made=lambda half: next(iter(decide([big,half],rows)['boms']['value']['files'].values()))[0]['missing_on_boards']
+        self.assertEqual(made(half),'R9 10k [half.kicad_pcb]')
+        self.assertEqual(made(dict(half,why=half['why']+pt.OLDER)),'')
+
+    def test_unknown_quantity(self):
+        bom=doc('bom.csv','BOM')
+        def open_row(**more):
+            return part(bom,'',**dict(dict(count='1',quantity='?',soldered='THT'),**more))
+        smd=part(bom,'R1')
+        # One THT part or more than five: both answers are possible.
+        self.assertEqual(solder.conclusions([smd,open_row()])[2],{'SMD','both'})
+        self.assertEqual(solder.conclusions([open_row()])[0],'THT')
+        saved=dict(dict.fromkeys(common.SAVED,''),description='resistor',quantity='?')
+        group,=pt.group_parts('BOM',[saved],pt.Classifier())
+        self.assertEqual((group['count'],group['quantity'],group['references']),(1,'?','[]'))
+        # A list of what somebody has ordered doesn't replace a BOM.
+        board=doc()
+        self.assertEqual(len(decide([board,bom],[part(board,'R1 R2'),open_row(),open_row(value='x')])['boms']['value']['files']),1)
+        self.assertFalse(decide([board,bom],[part(board,'R1 R2'),open_row(quantity='2',count='2')])['boms']['value']['files'])
+
+    def test_bom_without_components(self):
+        info=dict(doc('bom.csv','BOM'),has_parts=False,nothing_found=True)
+        pt.select_documents([info])
+        self.assertEqual((info['used'],info['why']),('no',common.NOTHING_FOUND))
+        def answer(docs,rows=()):
+            a=decide(docs,list(rows))['answer']['value']
+            return a['answer'],a['reason'],a['nothing_found']
+        self.assertEqual(answer([info]),('',common.NOTHING_FOUND+' in a BOM','bom.csv'))
+        board=doc()
+        self.assertEqual(answer([board,info],[part(board)]),('SMD','','bom.csv'))
+        self.assertTrue(answer([board,info],[part(board,soldered='unknown')])[1].endswith('· '+common.NOTHING_FOUND+' in a BOM'))
+
     def test_bare_boards(self):
         c=pt.Classifier()
         kind=lambda ref='',**row: c.identify(row,ref)[0]
@@ -290,6 +338,8 @@ class Choice(unittest.TestCase):
             self.assertEqual(kind(*args),expected,args)
         self.assertEqual(kind('TL072','8 pin socket','','U1',flat_pads='8',drilled_pads='0'),'chip SMD')
         self.assertEqual(kind('8 pin socket','','','J1').split()[0],'panel')
+        self.assertEqual([kind(v,'','DIP IC socket') for v in ('2.54mm, 14 pins','8 pin, 2.54mm pitch','IC Header, 2x7','4051')],['chip socket THT']*3+['chip THT'])
+        self.assertNotIn('socket',kind('3 pin, socket-socket','','cable, 3 pin socket'))
         def saved(ref,value,footprint=''):
             return dict(dict.fromkeys(common.SAVED,''),references=ref,value=value,footprint=footprint)
         # The socket has a row of its own, with the reference of its chip.

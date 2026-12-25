@@ -112,7 +112,7 @@ def of_ibom(data,words):
     result = []
     for i,name in enumerate(config.get('fields',[])):
         cells = [str(r[i]) for r in rows if isinstance(r,list) and i<len(r) and r[i] is not None]
-        key = words.fields.get(norm(name))
+        key = words.heading(name)
         result.append(dict(table=1,table_used='iBOM',column=i+1,heading=name,why='' if key else 'unrecognised',
             taken_for='left out by the word list' if key=='ignore' else (key or 'nothing').replace('_',' '),
             filled=sum(bool(c.strip()) for c in cells),rows=len(cells),sample=sample(cells)))
@@ -175,7 +175,8 @@ def collate(columns,blank,words):
             boms=len({(c['repo'],c['document']) for c in cs}),modules=len(modules),modules_without_answer=len(modules & blank),
             taken_for=' ¦ '.join(f'{k}: {n}' for k,n in Counter(c['taken_for'] for c in cs).most_common()),
             not_used_because=' ¦ '.join(f'{k}: {n}' for k,n in Counter(c['why'] for c in cs if c['why']).most_common()),
-            in_list='field-names' if name in words.fields else 'unclear-field-names' if name in words.unclear else '',
+            in_list='field-names' if name in words.fields else 'unclear-field-names' if name in words.unclear
+                    else 'known words' if words.heading(name) else '',
             without_answer=shorter(modules & blank))
         # Samples from different modules, and modules without an answer first
         seen,n = set(),0

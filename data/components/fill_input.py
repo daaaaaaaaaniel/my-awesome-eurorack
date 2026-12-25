@@ -180,11 +180,15 @@ class Repo:
                    key=lambda f: 0 if f == '.' else len(f)+1, default=None)
         return [m['id'] for m in self.modules if folder_of(m['module_dir']) == best] if best else []
 
+    def file_of(self, path):
+        """The file itself, or the archive that it is in. A plain name can have a '!' too."""
+        return path if path in self.files else path.split('!')[0]
+
     # ---------- does the list still fit? ----------
     def check(self):
         for i, r in self.listed.items():
             for f in [f for f in r['files'].split(SEPARATOR) if f]:
-                base = f if f in self.files else f.split('!')[0]      # a plain name can have a '!' too
+                base = self.file_of(f)
                 if base in self.files:
                     self.named[i].add(base)
                 else:
@@ -204,7 +208,7 @@ class Repo:
     def set_aside(self, skips, unusable, belongs):
         """skips.tsv: what no module needs, and what belongs to a module although it has no row of its own."""
         for s in unusable:
-            if s['path'] in self.files:
+            if self.file_of(s['path']) in self.files:
                 self.skips[s['path']] = s['reason']
             else:
                 self.say('entry of components-skips.tsv not used', s['path'], 'no such file in the repo: '+s['reason'], '')
@@ -243,7 +247,8 @@ class Repo:
 
 # phases.md: Our list of the files of each module
 def compare_lists(modules, listed, pins, report):
-    """The modules of each repo, {repo: [module, ...]}. Stops if module-files.tsv lacks one."""
+    """The modules of each repo, {repo: [module, ...]}. A module that `listed` lacks gets a line there, if it has its folder to itself.
+    Otherwise, somebody has to decide which files it has, and the script stops."""
     known = {}
     for m in modules:
         if m['sha'].startswith('sha256:'):
@@ -251,9 +256,24 @@ def compare_lists(modules, listed, pins, report):
         else:
             known[m['id']] = m
     missing = sorted(known.keys() - {r['module'] for r in listed}, key=lambda i: (len(i), i))
-    if missing:
-        sys.exit("fill_input.py: STOPPED, nothing was changed. data/module-files.tsv has no line for these modules of data/modules.tsv: "
-                 +', '.join(missing)+". Add a line for each, with its repo, its folder and its files.")
+    folders = collections.Counter((m['repo'], folder_of(m['module_dir'])) for m in known.values())
+    folders.update({(r['repo'], folder_of(r['folder'])) for r in listed
+                    if r['folder'] and r['module'] in known and known[r['module']]['repo'] != r['repo']})
+    given = collections.defaultdict(list)
+    for r in listed:
+        given[r['repo']] += [f for f in r['files'].split(SEPARATOR) if f]
+    unclear = []
+    for i in missing:
+        repo, folder = known[i]['repo'], folder_of(known[i]['module_dir'])
+        if folders[repo, folder] > 1 or any(inside(f, folder) for f in given[repo]):
+            unclear.append(i)
+        else:
+            listed.append(dict(module=i, repo=repo, folder=folder, files='', same_hardware='', note=''))
+            report.append((repo, 'module not in module-files.tsv', folder, 'it has this folder to itself, so its boards and schematics count as new', i))
+    if unclear:
+        sys.exit("fill_input.py: STOPPED, nothing was changed. These modules of data/modules.tsv share their folder with other modules, or "
+                 "data/module-files.tsv gives files in it to another module, so nobody knows which files are theirs: "
+                 +', '.join(unclear)+". Add a line for each to data/module-files.tsv, with its repo, its folder and its files.")
     repos = collections.defaultdict(list)
     for r in listed:
         m = known.get(r['module'])

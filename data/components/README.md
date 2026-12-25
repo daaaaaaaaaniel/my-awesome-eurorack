@@ -13,6 +13,10 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - The field `maker_notes` in `saved/` and `parts-table.tsv` is new. It has what makers wrote into columns such as 'Notes'. The program only uses it for SMD or THT, and only if nothing else shows this. The column `own_facts` then says what the row looked like before. The field `notes` is something else: there, the program says what it noticed in a row.
 - Files of DIY Layout Creator (`.diy`) are read as `layout drawing`, a kind of document of their own. The program only uses one if it can read no board and no iBOM of the module. It makes no BOM from it. The column `drawn_on` in `extraction-report.tsv` says whether it is for a stripboard, a perfboard or a breadboard.
 - `grades.tsv` can have a line without a board. The grade then comes from the placement files, because the program can't read any board of the module. The column `unclear` counts the components for which no document says whether they are SMD.
+- `check.py` is a second, simple count of the components in boards, schematics and layout drawings. It shares no code with the readers. If it finds a component that the reader missed, the document counts as unreadable, with the reason `components missed` and up to ten names. In the run of 25 December 2026, this happened to no document.
+- `quantity` can be `?`: the maker's table only says how many somebody has ordered. The program then assumes that it can be one component or more than five, so the answer stays blank if this matters.
+- If a BOM has rows, but the program finds no component in them, `extraction-report.tsv` says `no components found`, and `nothing_found` in `answers.tsv` names the BOM. The BOM stays readable. The column `left_out_rows` quotes up to ten rows that the program left out although they say something.
+- If a smaller board with a higher version number has most of the components of a larger one, the smaller one counts now. The reason of the older one then ends in `which has a higher version`.
 
 ## Files outside this folder that must stay
 
@@ -27,10 +31,10 @@ The component program needs the files below, although they aren't in `data/compo
 | `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
 | `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |
 | `data/skips.tsv` | folders and files that don't belong to a module |
-| `data/components-skips.tsv` | files that no module can use for its components, also the boards that a person has ruled out in `comp_pins.tsv` |
+| `data/components-skips.tsv` | files that no module can use for its components (for a file in an archive: `archive.zip!file`), also the boards that a person has ruled out in `comp_pins.tsv` |
 | `data/skip-panels.tsv` | which module a folder from `skips.tsv` belongs to after all |
 
-**When you add a module to `data/modules.tsv`,** also add a line to `data/module-files.tsv`. Otherwise, `fill_input.py` names the module and stops.
+**When you add a module to `data/modules.tsv`,** it only needs a line in `data/module-files.tsv` if it shares its folder with other modules, or if the list gives a file in its folder to another module. Without this line, `fill_input.py` then names the module and stops. In all other cases, it takes the folder from `data/modules.tsv`, and `fill-report.tsv` names the module.
 
 - `folder` is the module's folder in the repo, and a dot stands for the whole repo. If several modules share the folder, it stays empty for all of them, and `files` has to name the files of each one.
 - `files` names all schematics, and also every file that the folder alone doesn't give to the module. A board or schematic that isn't named counts as new.
@@ -112,7 +116,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 All of these are in `data/components/current/`.
 
-- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT.
+- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT. `nothing_found` names the BOMs in which the program found no component.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.

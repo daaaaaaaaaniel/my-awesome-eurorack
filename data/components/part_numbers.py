@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 import json
 import re
 
-from common import norm
+from common import NOT_KNOWN, norm
 from patterns import footprint_name
 
 NUMBERS = ['part_number','lcsc','mouser','digikey','tayda']
@@ -31,9 +31,15 @@ def numbers_of(row):
             yield field,number
 
 
+# spec-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
+def highest(row):
+    """The quantity. If nobody knows it, it can be more than five, and six then stands for all of these numbers."""
+    return 6 if row['quantity']==NOT_KNOWN else int(row['quantity'] or row['count'])
+
+
 def numbers_in(row):
     """How many components a row stands for: its references, and its quantity"""
-    return int(row['count']),int(row['quantity'] or row['count'])
+    return int(row['count']),highest(row)
 
 
 def same(field,value):
