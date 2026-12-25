@@ -11,6 +11,49 @@ The program now runs on the rules of the beta up to 25 December 2026. Two things
 - Equal components of a document share one line in `saved/`, and positions on the board aren't saved any more.
 - `part-numbers.tsv` is new. It contains everything that the documents say about each part number and order number. If a document leaves something open, the program fills it from another module. The columns `from_other_modules` and `own_facts` in `parts-table.tsv` show where.
 
+## Files outside this folder that must stay
+
+The component program needs the files below, although they aren't in `data/components/`. With only these files, `fill_input.py` gives exactly the same input (tested on 2026-12-25). Most of them lie among the old scripts in `data/`. **Don't delete, move or rename them when the old scripts are cleaned up,** unless the program is changed in the same step. (d on this list, 2026-12-25: 'yes this is urgent.')
+
+**For filling the input (`fill_input.py`).** If one of these is missing, `fill_input.py` stops with an error. `update.py` can still work with an input folder that is already filled, but nothing new gets into it.
+
+| File | What it is for |
+|---|---|
+| `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. **It is the only script in `data/` that the program needs,** and `docker/run.sh` needs it too |
+| `data/modules.tsv` | the modules, their repos and folders, and the files that today's answers come from (`comp_basis`). `compare_table.py` and `diagnose.py` read it too |
+| `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |
+| `data/skips.tsv` | folders and files that don't belong to a module |
+| `data/components-skips.tsv` | files that no module can use for its components |
+| `data/skip-panels.tsv` | which module a folder from `skips.tsv` belongs to after all |
+| `data/comp_pins.tsv` | which of several files belong to a module, if a person has decided it |
+| `data/more-places.tsv` | further repos and files of a module that a person has named |
+| `data/same-hardware.tsv` | modules that share the same hardware |
+| `data/html-boms.tsv` | BOMs whose names don't show that they are BOMs |
+| `data/bom-links.tsv` | our links to BOMs |
+| `data/part-observations.tsv` | the old parts table. It shows which files belong to a module, for example inside archives. Only an old script writes it, and that one doesn't run any more (d, 2026-12-25). So nothing can make this file again, except from git |
+
+**For the program itself (`update.py`).**
+
+| File | What it is for | Without it |
+|---|---|---|
+| `spec/components/lists/`, all six files | the word lists: headings, words, packages, letters of references and file types | the program stops with an error. `fill_input.py` needs `file-types.tsv` too |
+| `docker/linux.Dockerfile` | builds the container `eurorack-linux`, with Python, openpyxl, xlrd and `pdftotext` | a container that is already built goes on working, but nobody can build it again |
+| `docker/run.sh` | starts the container and connects the file store and the backup | the longer command under [Run the program](#run-the-program) still works |
+
+**For the tests and helpers only.** The program runs without these.
+
+| File | What needs it |
+|---|---|
+| `spec/components/spec-beta.md` and `spec/components/crutch-beta.md` | `spec_test.py` takes its examples from them. They are also the rules that the program follows |
+| `spec/components/spec_test.py` | tries these examples on the program |
+
+**Not in git:**
+
+- **The file store** has the file list of each repo at its pinned commit, and copies of the makers' files. Without it, `fill_input.py` stops. The lists could be fetched again, but only as long as the makers' repos are online.
+- **The private backup** has further copies of the makers' files. Without it, `fill_input.py` counts the files that are only there as missing, and the program can't read them. A maker can delete a repo at any time, so the backup can't always be replaced.
+
+The program doesn't need the file lists in `data/trees/`. Only the old scripts use them.
+
 ## Find patterns that the program doesn't know yet
 
 `diagnose.py` is a separate tool that we only use during development. It lists what the program couldn't use, such as headings and words that aren't in the word lists, so that somebody can look for patterns. It changes no result, and the program doesn't need it.

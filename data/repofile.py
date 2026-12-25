@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# KEEP THIS FILE: the component program needs it (data/components/fill_input.py imports it), and so does docker/run.sh.
 """The one place scripts get a file of a maker's repo from (d, 2026-12-22; GitHub issue #1 part 2).
 
   python3 data/repofile.py REPO REF PATH          the file's bytes on stdout
