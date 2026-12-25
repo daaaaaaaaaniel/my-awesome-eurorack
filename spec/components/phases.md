@@ -232,7 +232,7 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - `copy` says where our copy of exactly this version is, either as a full path in the container, or as seen from the input folder. Usually, it is outside of the input folder. The program opens exactly these copies, wherever they are. If `copy` is empty, or if there is no file at this place, the file is missing.
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
-- **`places.tsv`** has one line for each module, or several if its files are in several local repos. `data/more-places.tsv` in our repo names these other repos. At the moment, this only concerns p29, whose two boards are in repos of their own. In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. In our repo, `data/same-hardware.tsv` says which modules these are. At the moment, there are 12 in four groups, for example p904 to p909.
+- **`places.tsv`** has one line for each module, or several if its files are in several local repos. At the moment, this only concerns p29, whose two boards are in repos of their own. The script fills this table from [our list of the files of each module](#our-list-of-the-files-of-each-module). In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. At the moment, there are 12 in four groups, for example p904 to p909.
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo. It is filled from two tables in our repo: `data/skips.tsv`, and `data/components-skips.tsv` for files that only the component program should leave out.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
@@ -244,12 +244,42 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   | `folder` | the whole name of any folder in the path |
   | `folders` | two folders in the path, one directly inside the other, such as `docs/agents` |
   | `begin of name` | the beginning of the name of the file, or of any folder in the path |
+  | `end of file name in folder` | the folder and the end of the file's name, such as `ai/.md`. It fits if the file lies directly in a folder with this name |
 
 If `places.tsv`, `skips.tsv` or `agent-paths.tsv` isn't there, if `agent-paths.tsv` is empty, or if not a single copy can be found, the program stops and says why. Otherwise, it could open files that it must not open, or every module would get a blank.
 
 The program only reads the input folder. It writes only into the output folder, and keeps [the results of the run before](spec-beta.md#when-the-program-runs-again) beside it. The word lists aren't in the input folder. The program reads them from `spec/components/lists/` in our repo.
 
 The input folder never goes to GitHub, because the full paths show where our copies are, also those in the private backup.
+
+### Our list of the files of each module
+
+`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it.
+
+**Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis` in `data/modules.tsv`. When the main table takes its answers from the component program, this column will contain the program's own results. Then the program would read them as input, and a wrong assignment would confirm itself in every run.
+
+**Its columns:** those of `places.tsv`, and also `note`. `note` says why a module has an entry of its own kind, for example because its board is in another repo. `places.tsv` is a copy of this list without the notes.
+
+**How the list was made:** once, from the last `places.tsv` that came from the old results (2026-12-25). It contains only paths inside the makers' repos, and never the places of our copies.
+
+**What the script does with it:**
+
+- **It reads neither `comp_basis` nor `data/part-observations.tsv`.** From `data/modules.tsv`, it only takes the module's number, repo, folder and pinned commit.
+- **A module that isn't in the list:** the script names it and stops before it changes the input folder. Otherwise, a new module would get a blank, and nobody would know why. So whoever adds a module to `data/modules.tsv` also adds it here, until the program `modules` does this.
+- **Entries that no longer fit:** the script names modules that are only in the list, modules whose repo is different in both tables, and files that no longer exist in the maker's repo.
+- **New boards and schematics are still reported.** The list says what somebody has decided, or what we used before. A board in a module's folder that isn't in the list is [new](spec-beta.md#what-if-nobody-has-decided-yet-where-a-document-belongs). Boards that were new when the list was made aren't in it, so they stay new until somebody decides.
+
+**What happens to the other tables:**
+
+| Table in `data/` | What it says | What happens to it |
+|---|---|---|
+| `more-places.tsv` | files of a module in another repo, or under an unusual name | the new list takes it over, with its notes |
+| `same-hardware.tsv` | modules that only differ in their firmware | the new list takes it over, with its notes |
+| `comp_pins.tsv` | which of several files is the module | the new list takes over which files count. The files that don't count go into `components-skips.tsv`, with the same reason |
+| `bom-links.tsv`, `html-boms.tsv` | links to the makers' BOMs | they stay, because the website needs them, but this script no longer reads them. The new list has the files. If somebody finds a BOM outside of the module's folder later, it has to be added to both |
+| `skips.tsv`, `components-skips.tsv` | files that no module needs | they stay an input. If `skips.tsv` names a folder and the list gives one of its files to a module, the folder isn't skipped |
+
+None of these tables is deleted yet, because old scripts still read some of them. The change of the main table to the new program also removes what nobody reads any more.
 
 **Where the alpha gets the input from:** everything except `places.tsv` existed already, in or through `data/repofile.py` and in `data/skips.tsv`. The script that fills the input folder must use only the copies that are here, because `data/repofile.py` downloads a file or a list by itself when there is no copy. On 2026-12-24, there was a copy of all 1,497 boards and of 1,790 of 1,800 schematics in the folders of our modules.
 
