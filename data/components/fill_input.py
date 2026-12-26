@@ -51,6 +51,10 @@ def inside(path, folder):
     return folder == '.' or path.startswith((folder+'/', folder+'!')) or path == folder and path.endswith('.zip')
 
 
+def closest_folder(path, folders):
+    return max((f for f in folders if inside(path, f)), key=lambda f: 0 if f == '.' else len(f)+1, default=None)
+
+
 def extension(path):
     name = path.rsplit('/', 1)[-1]
     return name.rpartition('.')[2].casefold() if '.' in name else ''
@@ -176,8 +180,7 @@ class Repo:
         return self.closest[path]
 
     def find_owners(self, path):
-        best = max((folder_of(m['module_dir']) for m in self.modules if inside(path, folder_of(m['module_dir']))),
-                   key=lambda f: 0 if f == '.' else len(f)+1, default=None)
+        best = closest_folder(path, [folder_of(m['module_dir']) for m in self.modules])
         return [m['id'] for m in self.modules if folder_of(m['module_dir']) == best] if best else []
 
     def file_of(self, path):
@@ -230,8 +233,7 @@ class Repo:
         entry = max((s for s in self.skips if path == s or inside(path, s)), key=lambda s: 0 if s == '.' else len(s)+1, default=None)
         if entry is None:
             return False
-        folders = [folder_of(m['module_dir']) for m in self.modules if inside(path, folder_of(m['module_dir']))]
-        closest = max(folders, key=lambda f: 0 if f == '.' else len(f)+1, default=None)
+        closest = closest_folder(path, [folder_of(m['module_dir']) for m in self.modules])
         return closest is None or path == entry or (0 if entry == '.' else len(entry)+1) > (0 if closest == '.' else len(closest)+1)
 
     def undecided(self):
@@ -265,7 +267,7 @@ def compare_lists(modules, listed, pins, report):
     unclear = []
     for i in missing:
         repo, folder = known[i]['repo'], folder_of(known[i]['module_dir'])
-        if folders[repo, folder] > 1 or any(inside(f, folder) for f in given[repo]):
+        if folders[repo, folder] > 1 or any(closest_folder(f, [d for r, d in folders if r == repo]) == folder for f in given[repo]):
             unclear.append(i)
         else:
             listed.append(dict(module=i, repo=repo, folder=folder, files='', same_hardware='', note=''))

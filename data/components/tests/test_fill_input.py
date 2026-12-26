@@ -58,6 +58,11 @@ class Fill(unittest.TestCase):
         self.assertEqual((listed[1]['module'],listed[1]['folder'],listed[1]['files'],report[0][1]),('p2','b','','module not in module-files.tsv'))
         with self.assertRaises(SystemExit):
             F.compare_lists(modules,[line('p1','a','a/x.brd | b/y.brd')],{},[])
+        # A file in the folder of a third module, which lies inside, isn't in the way.
+        modules = [module('p1','a'),module('p2','a/new'),module('p3','a/new/old')]
+        listed = [line('p1','a'),line('p3','a/new/old','a/new/old/x.brd')]
+        F.compare_lists(modules,listed,{},[])
+        self.assertEqual(listed[-1]['module'],'p2')
 
     def test_files_in_another_repo(self):
         report = []
