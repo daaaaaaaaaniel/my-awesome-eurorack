@@ -212,7 +212,7 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 
 ### Who has looked at the changed answers?
 
-Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). d was answering a sentence about the 17 least certain ones, so the fork has asked whether d meant these. They are the answers that rest on a BOM without any part that is called SMD. For these, the BOM alone doesn't count as a check. Another document has to show how the open components are soldered, such as a photo of the board or the gerbers. d: 'Why not look at the other available documents to provide clearer verification?' (2026-12-26)
+Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). The fork asked whether d meant the 17 least certain ones, and d answered: 'least certain' (2026-12-26). They are the answers that rest on a BOM without any part that is called SMD. For these, the BOM alone doesn't count as a check. Another document has to show how the open components are soldered, such as a photo of the board or the gerbers. d: 'Why not look at the other available documents to provide clearer verification?' (2026-12-26)
 
 | Modules | Who has looked, and at what |
 |---|---|
