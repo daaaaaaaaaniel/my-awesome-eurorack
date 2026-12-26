@@ -754,7 +754,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `look` | why somebody has to look at the entry: the program's other answer, or the document that has changed |
 | `smd`, `smd_chips`, `tht`, `tht_chips`, `panel_hardware`, `unclear` | how many components the program's own answer rests on, see below |
 | `grade`, `grade_reason` | [one grade for the whole module](#which-grade-does-the-whole-module-get), or why there is none |
-| `commit` | the commit of the maker's repo that the results come from. If the module has files in several repos, ` \| ` stands between the commits |
+| `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |
 | the other fields | the documents that the program's answer comes from, also those that only filled a gap, the BOMs and schematics whose open components counted as THT because of the rest, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels |
 
 **The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.

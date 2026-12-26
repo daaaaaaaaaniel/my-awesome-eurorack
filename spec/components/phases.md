@@ -168,7 +168,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
-| 6. d has approved the change | no | d has got the short summary (2026-12-26). It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
+| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. Before the answers reach `main`, [an agent has to look at each of them](#who-has-looked-at-the-changed-answers) |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
@@ -209,6 +209,19 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 - **21 answers rest on gerbers,** 12 of them together with a BOM. All of them are `THT`. A second reader, written only for this check, found no flat pad on any of these boards. No text of these makers mentions SMD. For 11 modules, the README even says that everything is through-hole, for example 'Only through-hole parts' (p464).
 - **The other 56 answers** rest on what the BOM, the schematic or the board says about the components. In most of them, it names packages such as `SO14`, `0805` or `DIL14`. Three more answers than [listed above](#alpha-the-whole-shape-but-rough) rest on the pattern for BOMs that only name THT parts. In p467 and p644, the gerbers show no flat pads, and in p805, the names are those of THT parts.
 - **Two answers are right by our rules, but weak.** The schematic of p476 has three SMD switches, and nothing says how its five resistors and capacitors are soldered. Even if all of them are THT, the answer stays `SMD`. The design of p1202 isn't finished: its board doesn't contain the circuit yet, so `both` only comes from the schematic.
+
+### Who has looked at the changed answers?
+
+Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. An agent has to have looked at each of them in the maker's documents before they reach `main`.
+
+| Modules | Who has looked, and at what |
+|---|---|
+| the 22 new answers that rest on gerbers | the check of 2026-12-25 above: a second reader found no flat pads |
+| p200, p207, p319, p331, p333, p335, p419, p608, p617, p620, p622, p624, p626, p628, p634 and p637 | the review of the third round, by somebody who hadn't written the rules (2026-12-25). All are right |
+| p404 | the fork, with the README and the gerbers (2026-12-25) |
+| the other 54 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. A new helper checks them now (begun 2026-12-26), and first of all those that rest on a BOM without any part that is called SMD. p200 and p207 are such cases too, so it looks at them again |
+
+p1202 and p1215 aren't in this table, because they stay blank.
 
 ## Full version: what doesn't exist today
 
@@ -256,8 +269,8 @@ All of them are text files in UTF-8. Tabs separate the columns, the first line n
   - A copy can have any name, for example its fingerprint. So the program takes the name and the extension of a file from `path`, never from `copy`.
   - The script that fills the input folder leaves out files whose names contain a tab or a line break, and names them in a message, because such a name would break the table. The only two known ones are empty files that macOS made.
 - **`places.tsv`** has one line for each module, or several if its files are in several local repos. At the moment, this only concerns p29, whose two boards are in repos of their own. The script fills this table from [our list of the files of each module](#our-list-of-the-files-of-each-module). In `folder`, a dot means the whole repo, and an empty field means that only the files belong to the module. If `files` names several files, ` | ` stands between them (space, vertical line, space). `same_hardware` is usually empty. If several modules only differ in their firmware, it contains the same module number for all of them, the lowest one of the group. At the moment, there are 12 in four groups, for example p904 to p909.
-  `commit` is the commit of the repo that the repo index comes from. The program only copies it into `answers.tsv`. If the documents of a module are only on a web page, it has a line too, in which `repo` and all fields behind it are empty.
-- **`by-hand.tsv`** has one line for each entry in `data/components-by-hand.tsv`. The script that fills the input folder checks this table with `data/by_hand.py` and stops if it contains a mistake. `changed` names the documents of the entry that have changed or aren't there any more. If the file isn't there, the program stops, because the answers by hand would otherwise be missing without anybody noticing.
+  `commit` is the commit of the repo that the repo index comes from. The program only copies it into `answers.tsv`, together with `repo`. If the documents of a module are only on a web page, it has a line too, in which `repo` and all fields behind it are empty.
+- **`by-hand.tsv`** has one line for each entry in `data/components-by-hand.tsv`. The script that fills the input folder checks this table with `data/by_hand.py` and stops if it contains a mistake, or if a document has no fingerprint yet. `changed` names the documents of the entry that have changed or aren't there any more. If the file isn't there, the program stops, because the answers by hand would otherwise be missing without anybody noticing.
 - **`skips.tsv`** has one line for each folder or file that no module needs. Here too, a dot means the whole repo. It is filled from two tables in our repo: `data/skips.tsv`, and `data/components-skips.tsv` for files that only the component program should leave out.
 - **`places.tsv` and `skips.tsv` can also name a file inside an archive,** written as on [spec-beta.md](spec-beta.md#which-files-does-the-program-look-at), for example `pcb.zip!main.json`.
 - **`agent-paths.tsv`** has the patterns for files that are addressed to AI agents. Capitals don't matter. The program never opens a file if one of the patterns fits its path:
