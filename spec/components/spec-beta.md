@@ -782,7 +782,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `1 SMD panel hardware, 8 THT panel hardware` | SMD | smd 1, smd_chips 0, tht 0, tht_chips 0, panel_hardware 8, unclear 0 | an SMD LED |
 | `20 THT other, 3 THT chip, 3 THT chip socket, 2 THT transistor` | THT | smd 0, smd_chips 0, tht 25, tht_chips 3, panel_hardware 0, unclear 0 | each chip has its socket |
 | `10 SMD other, 2 THT chip, 3 THT chip socket` | both | smd 10, smd_chips 0, tht 3, tht_chips 2, panel_hardware 0, unclear 0 | one socket more than chips |
-| `6 THT chip, 20 unknown other` | THT | smd 0, smd_chips 0, tht 6, tht_chips 6, panel_hardware 0, unclear 20 | the BOM only names THT parts |
+| `14 THT other, 1 THT chip, 11 unknown other` | THT | smd 0, smd_chips 0, tht 15, tht_chips 1, panel_hardware 0, unclear 11 | the BOM only names THT parts |
 | `3 SMD or THT other, 4 unknown other` | | smd 0, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 7 | no answer |
 | `10 THT other, 5 SMD or THT other` | THT | smd 0, smd_chips 0, tht 15, tht_chips 0, panel_hardware 0, unclear 0 | |
 | `10 SMD other, 5 SMD or THT other` | SMD | smd 15, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 0 | |

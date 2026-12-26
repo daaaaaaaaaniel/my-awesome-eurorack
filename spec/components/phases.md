@@ -212,7 +212,7 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 
 ### Who has looked at the changed answers?
 
-Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). d was answering a sentence about the 17 least certain ones, so the fork has asked whether d meant these. They are the answers that rest on a BOM without any part that is called SMD.
+Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). d was answering a sentence about the 17 least certain ones, so the fork has asked whether d meant these. They are the answers that rest on a BOM without any part that is called SMD. For these, the BOM alone doesn't count as a check. Another document has to show how the open components are soldered, such as a photo of the board or the gerbers. d: 'Why not look at the other available documents to provide clearer verification?' (2026-12-26)
 
 | Modules | Who has looked, and at what |
 |---|---|
@@ -340,6 +340,7 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 
 ## Not decided yet
 
+- **BOMs that only name THT parts:** the program may say `THT` although nothing shows how some of the components are soldered. Is [this pattern](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts) enough by itself, or does the module stay blank until another document confirms the answer? The fork decides when the 17 answers have been checked (2026-12-26).
 - What a full check consists of until the new program takes over. `CLAUDE.md` says that finished work only goes to `main` after a full check, and that every module is run again with `data/rerun_rows.py` for it. But that is the old script, and d doesn't want to run it again: 'I don't want to run the old script ever again if we can avoid it' (2026-12-25). The rule about how much to check after a change to the scripts also uses it. This has to be decided before the next work goes to `main`, also before the branch with this page is merged.
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
