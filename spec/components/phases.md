@@ -162,15 +162,15 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-25, after the third round of rules. The fourth round isn't built yet.)
+**How far the seven conditions are met** (2026-12-26, after the fourth round of rules. The corrections from its review aren't built yet. They change no answer and no grade.)
 
 | Condition | Met? | What is missing |
 |---|---|---|
-| 1. The program can read more modules than the old scripts | yes | 94 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
-| 2. No new wrong results | nearly | In 7 of the 8 modules with another answer than in the main table, the program is right. p884 gets an entry in `components-skips.tsv`. See the table below. The fourth round alone gives p404 a wrong `both`, because its SMD capacitors are optional. [The rule for this](spec-beta.md#what-if-the-smd-components-are-optional) gets built right after it |
-| 3. All kinds of results are as good as today or better | nearly | The fourth round corrects what is left. See the comparison below |
-| 4. The data behind a result is right too | nearly | The check for missed components isn't built yet. A trial has shown that boards and schematics are complete, but that 33 BOMs gave no components |
-| 5. The program works reliably | nearly | The same check |
+| 1. The program can read more modules than the old scripts | yes | 95 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
+| 2. No new wrong results | yes | In the 7 modules with another answer than in the main table, the program is right. See the table below. The review of the fourth round found no wrong answer |
+| 3. All kinds of results are as good as today or better | nearly | The corrections from the review of the fourth round |
+| 4. The data behind a result is right too | nearly | The same corrections. The check for missed components is built and finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component. `answers.tsv` names them |
+| 5. The program works reliably | nearly | A last complete run. On a very busy computer, some long PDFs weren't read. Since db9c15aa8, the program gives them more time and tries again |
 | 6. d has approved the change | no | d gets one short summary when 1 to 5 are met. It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
@@ -183,7 +183,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
 | p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
 | p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
-| p884 | `THT` | `both` | the table: the maker's BOM only names THT parts. The two SMD resistors on the front panel have no value, aren't in the BOM, and are only connected to each other. So the front panel gets an entry in `components-skips.tsv` |
+
+p884 was in this table until the fourth round. Now its front panel has an entry in `components-skips.tsv`, because the maker's BOM only names THT parts, and the two SMD resistors on the front panel aren't in it.
 
 **What the comparison with today's results showed** (2026-12-25, with the results of the third round)
 

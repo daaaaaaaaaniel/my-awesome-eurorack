@@ -83,7 +83,9 @@ Capitals never matter in these patterns.
 - **BOM:** a line with headings begins with `Part` or `Qty` and also contains `Value`, `Device` and `Package`. Between the headings, there are only spaces. In the lines below, each column begins where its heading begins. `Part` and `Parts` stand above the references. If a file contains several such lines, each of them begins a new table.
 - **Placement file:** the table has no headings, and at least five columns. The first contains a name, and the next three contain numbers in every row: the position from the left, the position from below, and the angle. The fifth is the value and the sixth the package.
 
-**What it gets wrong:** if the maker has written notes between the lines of such a BOM, they are cut into columns too. The program then takes some of their words for a value or a package (seen in p884).
+Some makers change such a file by hand, and a column then begins one or two characters too early. The program notices this when a word crosses the beginning of a column. In such a line, two or more spaces separate the cells, if that gives as many cells as there are headings. Otherwise, the whole line goes into the first column. Without this, the `10uF` in p884 became `0uF`.
+
+**What it gets wrong:** if the maker has written notes between the lines of such a BOM, the program takes some of their words for a reference (seen in p884).
 
 ## BOMs written as lines
 
@@ -92,7 +94,7 @@ Capitals never matter in these patterns.
 **Pattern:** a `.txt` or `.md` file contains such a list if at least five lines begin with a number of up to three digits, then an `x` or `×`, and then a space. A hyphen, a star or a dot can stand in front of them. The program makes a table from these lines:
 
 - **Quantity:** the number in front of the `x`.
-- **References:** those at the beginning of the first brackets that begin with a reference.
+- **References:** those at the beginning of the first brackets that begin with a reference. Names of parts look the same, as in `2x op amp (TL074)` or `2x screw (M3)`. So the letters of all references have to be in `reference-letters.tsv`. Other letters only count if there are at least two references, as many as the quantity says, all with the same letters and a number with at most two digits, as in `2x trimmer (TR1, TR2)`.
 - **Notes:** what else stands in these brackets. It goes into the field `maker_notes`.
 - **Description:** the rest of the line, without these brackets.
 
@@ -106,6 +108,7 @@ All other lines don't belong to the table. As for every table, the file only cou
 |---|---|---|
 | `12x 330R 0402 (R1 - R12) / 2x 750R (R15, R16) / 3 x LED yellow / 1x pcb / 1x screw` | 12; R1 - R12; 330R 0402 / 2; R15, R16; 750R / 3; -; LED yellow / 1; -; pcb / 1; -; screw | |
 | `6x 100uF (C1-C3, C16-C18, low ESR) / 1x a / 1x b / 1x c / 1x d` | 6; C1-C3, C16-C18; 100uF; low ESR / 1; -; a / 1; -; b / 1; -; c / 1; -; d | `low ESR` is a note |
+| `2x op amp (TL074) / 2x screw (M3) / 2x trimmer (TR1, TR2) / 1x a / 1x b` | 2; -; op amp (TL074) / 2; -; screw (M3) / 2; TR1, TR2; trimmer / 1; -; a / 1; -; b | |
 | `2x audio in / 1x audio out` | | fewer than five lines |
 
 In `lines`, ` / ` stands between two lines. In `result`, it stands between two rows, each with the quantity, the references, the description and the notes, if there are any.
@@ -133,6 +136,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 
 - **Headings:** a heading is only known if the whole heading is in the word list. Capitals, spaces and punctuation marks don't matter, so `Part-No.` is the same as `part no`. Only `#` counts as the word 'number', so `Mfr. #` is the same as `mfr number`.
 - **Marks of Markdown and invisible characters:** the program leaves out the mark `` ` `` in `.md` files, and in all files the soft hyphen (U+00AD) and characters without a width. It reads the hyphens U+2010 and U+2011 as `-`.
+- **Links in Markdown:** a link such as `[A-7896](https://…)` counts as its text, so here as `A-7896`, and not the whole link. [The words of its address](#words-in-links) go into the description.
 - **Cells that say that a component isn't fitted, or that count as empty:** they have to be the whole cell. Only in the value, a word that means `not fitted` can also stand beside something else, as in `10k DNP`. Points and brackets don't matter, so `D.N.P.` is the same as `DNP`.
 
 **What it gets wrong:**
@@ -173,7 +177,7 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 
 **Gap:** some makers write something else into a column or a field for [part numbers and order numbers](spec-beta.md#what-does-the-program-save), such as `Thonk`, `DNP`, `hand-soldered` or `I will supply`. If this counted as a number, the component would look as if a factory could order it.
 
-**Pattern:** a cell in one of the fields `part_number`, `lcsc`, `mouser`, `digikey`, `tayda` and `other_order_number` is a number if it contains at least one digit. It also is one if it's a single word in capitals with a hyphen, such as `TD-OCSE-B-DM`. The text of all other cells goes into the field `maker_notes`, with two exceptions: a cell that means `not fitted`, such as `DNP`, only gives the component this mark, and `undefined`, which a program has left behind, counts as empty.
+**Pattern:** a cell in one of the fields `part_number`, `lcsc`, `mouser`, `digikey`, `tayda` and `other_order_number` is a number if it contains at least one digit. It also is one if it's a single word in capitals with a hyphen, such as `TD-OCSE-B-DM`. These aren't numbers, although they look like it: a value such as `10k`, `4k7`, `1/4W` or `5%`, a package size such as `0805`, a price such as `$0.10`, and words such as `ON-ON`, `NON-POLAR` or `DO-NOT-FIT`. The text of all other cells goes into the field `maker_notes`, with two exceptions: a cell that means `not fitted`, such as `DNP`, only gives the component this mark, and `undefined`, which a program has left behind, counts as empty.
 
 **What it gets wrong:** a text with a digit counts as a number, such as `see page 3`.
 
@@ -183,6 +187,12 @@ In `lines`, ` / ` stands between two lines. In `result`, it stands between two r
 |---|---|
 | `C17710` | yes |
 | `TD-OCSE-B-DM` | yes |
+| `603-MFR-25FRF52-47K` | yes |
+| `0805` | |
+| `10k` | |
+| `1N4148` | yes |
+| `$0.10` | |
+| `ON-ON` | |
 | `Thonk` | |
 | `DNP` | |
 | `hand-soldered` | |
@@ -270,7 +280,7 @@ A semicolon separates two columns, and ` / ` separates two rows.
 
 Rows without a reference don't count here. If both are true, all numbers in this place are quantities, also those that don't match and those in rows without a reference. They count as the quantity of the row, unless the table has a column for it.
 
-**Rows in which the column for the quantity is empty:** a table can have a column for the quantity, and only in some rows of a PDF, the number has slipped into the next column, as in `6 B10K` or `2 D1, D2`. If this column is empty in a row, and the value or the reference begins with a number and a space, the number is the quantity of this row, if it is equal to the number of references. In the value, this only counts if the rest isn't just a unit, such as `uF`.
+**Rows in which the column for the quantity is empty:** a table can have a column for the quantity, and only in some rows of a PDF, the number has slipped into the next column, as in `6 B10K` or `2 D1, D2`. If this column is empty in a row, and the value or the reference begins with a number and a space, the number is the quantity of this row, if it is equal to the number of references. In the value, this only counts if the rest doesn't begin with a unit, as in `1 uF` or `1 uF 50V`. In the reference, names count too, as in `2 CV_LEVEL, OFFSET`, if they contain no small letters or have a number. `0 Transistors` and `1 Transistors` are titles.
 
 **What it gets wrong:** if every row has only one reference, and the table has no column for the quantity, the number stays in the value.
 
@@ -336,6 +346,7 @@ They are written as on [spec-beta.md](spec-beta.md#examples-columnsheadings-rows
 - **Tables without references:** if any of the tables in a file have a column of references, the program uses only those.
 - **Tables that only name references:** if more than half of the references in a table stand in rows that say nothing else about their components, the program leaves the table out. In most cases, it is the text of a schematic, or a list of the pins of a chip. Titles don't count, but a quantity does. If the name of the file [says that it is a BOM](#file-names-that-say-what-a-file-is), the table stays, because then the program has probably lost the other columns of a real BOM.
 - **Components that are there twice:** if all components of a table are also in another table of the same file, with the same references and values, the program leaves this table out. If both tables contain the same components, it keeps the first one. Only tables of the same kind can replace each other, so a placement file never replaces a BOM.
+- **Several versions in one spreadsheet:** if the names of the sheets differ only in [the version number](#versions), such as `Ripples v4.0` and `Ripples v9.0`, the program uses only the newest (seen in p705, p706 and p712).
 
 The extraction report names every table that was left out. If no table of a file is left, the file isn't a BOM, and the document list gives this reason.
 
@@ -348,12 +359,12 @@ The extraction report names every table that was left out. If no table of a file
 **Pattern:**
 
 1. The program removes stars, and everything in brackets.
-2. It splits the rest into words, at commas, semicolons and spaces.
+2. It splits the rest into words, at commas, semicolons and spaces. The long dashes `–` and `—` count as hyphens.
 3. If a word is a range, such as `R1-R4` or `P_ATN1-P_ATN4`, it stands for all references in this range. Both ends need the same letters, and spaces around the hyphen don't matter.
-4. If a number stands behind a reference without letters of its own, as in `R3,5,9,11`, it gets the letters of the reference before it. This only holds if the cell contains a comma, if every word is a reference or a number with at most four digits, and if the result matches the quantity. As long as the program is still looking for the columns, the last condition doesn't count.
+4. If a number stands behind a reference without letters of its own, as in `R3,5,9,11`, it gets the letters of the reference before it. This only holds if the cell contains a comma, if every word is a reference or a number with at most four digits, and if the result matches the quantity. If the row has no quantity, the numbers have to go up instead, as in `R11,25,26`. As long as the program is still looking for the columns, neither of these two conditions counts.
 5. A range can leave out the letters of its end, as in `R4-12`. It only counts as a range if the row then has exactly as many references as the quantity says. For example, `R1, R2, R4-12` with the quantity 11 stands for `R1`, `R2` and `R4` to `R12`.
-6. If the quantity says that there are exactly as many components as words, all words are references. As long as the program is still looking for the column with the quantities, it leaves out this point.
-7. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. A name such as `C_LED` or `R_INS_PROT` is one too, if the letters before the first underscore are in `reference-letters.tsv`. This doesn't count as long as the program is still looking for the columns. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit.
+6. If the quantity says that there are exactly as many components as words, all words are references. But `IC SOCKET` with the quantity 2 isn't two components. So if only spaces separate the words, all of them have to look like references. A name in capitals with an underscore does too, such as `M_IN`. Or there are at least three words without small letters, and one of them begins with letters and a number, as in `ATT DECAY F1 F2`. As long as the program is still looking for the column with the quantities, it leaves out this point.
+7. Otherwise, only those words are references that have letters, then a number, and sometimes an addition, such as `R1001`, `C7_1` or `U14R`. A name such as `C_LED` or `R_INS_PROT` is one too, if the letters before the first underscore are in `reference-letters.tsv`. So is a name that Eagle has made up, such as `U$3`. This doesn't count as long as the program is still looking for the columns. An underscore behind the first letter counts as a letter, as in `C_FB_A1`. A short name with a colon in front of the reference belongs to it, as in `A:R8`. This is how Eagle writes the channels of a circuit. If a word without a number stands in front of a reference, its letters have to be in `reference-letters.tsv`. So `HEX NUT M3` and `SOCKET TL084` contain no reference, but `DA1 1` does. Other letters only count if at least two references in the cell have them, each with a number of at most two digits, as in `USB A USB1, USB2`. This last condition doesn't count while the program is still looking for the columns.
 
 In boards, schematics, iBOMs and placement files, every reference stays as it is.
 
@@ -379,6 +390,15 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 | `J1-3` | 3 | J1 J2 J3 | |
 | `LED3-10` | 2 | | the quantity doesn't match a range, so only the quantity counts |
 | `C_LED, R_LED` | | C_LED R_LED | |
+| `R1–R4` | 4 | R1 R2 R3 R4 | a long dash |
+| `R11,25,26` | | R11 R25 R26 | |
+| `U$3, U$4` | | U$3 U$4 | |
+| `ATT DECAY F1 F2` | 4 | ATT DECAY F1 F2 | |
+| `IC SOCKET` | 2 | | |
+| `HEX NUT M3` | 1 | | |
+| `DA1 1` | 1 | DA1 | |
+| `USB A USB1, USB2` | | USB1 USB2 | |
+| `M_IN M_OUT` | 2 | M_IN M_OUT | |
 | `A:R8, B:R8` | | A:R8 B:R8 | |
 | `R1, R2, R3` | 4 | R1 R2 R3 | both numbers are possible |
 | `red knob` | 1 | | |
@@ -501,7 +521,7 @@ The program never leaves out the board file of a front panel because of its name
 
 The name of the library in a footprint doesn't matter, and each component on the larger board counts only once.
 
-If both file names contain [a version number](#versions), the program keeps the board with the higher number, also if it is the smaller one. Only the numbers in the names of the files count here, and the last one in each name. For example, `adsr_v3` replaces `adsr2_v2` (p1055).
+If both file names contain [a version number](#versions), the program keeps the board with the higher number, also if it is the smaller one. But it needs at least three quarters as many components as the other one. Otherwise, it could be a different board, for example a small control board with its own version numbers. Only the numbers in the names of the files count here, and the last one in each name. For example, `adsr_v3` replaces `adsr2_v2` (p1055).
 
 If two boards have equally many components, one that isn't new counts as the larger one. If that doesn't settle it, the one whose path comes first in the alphabet does. Things of the kind `not a component` don't count.
 
@@ -573,6 +593,7 @@ Behind each file name are the references, and their value if there is one.
 - **Values that are numbers:** if a value consists of a number with [a prefix or a unit](#forms-of-the-cells-in-a-column), the program compares the numbers. So `4k7` is the same as `4.7k`, and `100n` is the same as `0.1uF`. A number alone means ohms, so `470` is the same as `470R`. After a letter in the place of the decimal point, there can be two digits at most, because `1N4001` is the name of a diode.
 - **Additions:** a tolerance, a voltage or a power behind the number doesn't matter, so `10u/25V` is the same as `10u`. But any other word does: `10u bipolar` is another capacitor than `10u`.
 - **References:** only capitals don't matter. `R1` and `R01` are different.
+- **Letters of a reference:** those at the beginning, so `C` in `C_FB_A1`. Some makers write the part of the circuit in front, as in `S_R20`. So if letters and a number stand behind the first underscore, and these letters are in `reference-letters.tsv`, they count instead: here, `R`.
 
 **What it gets wrong:**
 
