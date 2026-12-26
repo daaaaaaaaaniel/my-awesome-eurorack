@@ -74,9 +74,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
-- The answers `THT` of thirteen modules rest on the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts). For twelve of them, somebody has looked at other evidence that the program can't read, and it shows THT too (2026-12-25). For p1153, there is none: its BOM names no package for 17 capacitors, and there is no photo and no board.
-  - **Photos of all parts, or of the finished board:** p597, p604, p605, p609, p611, p613, p614 and p640. In p616, the photo shows the empty board, and all of its pads are drilled.
-  - **Other documents:** drawings of the board (p268), a second BOM that names the packages (p292), and an assembly guide with photos of each step (p883).
+- Some modules are blank although they are probably THT, because [their BOM or schematic only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), but doesn't say it for all, and the program can't read a proof. Fourteen such modules have an answer by hand, because somebody has seen the proof (2026-12-26). Only p805 stays blank: for ten of its capacitors, the BOM only names sizes and invented names.
+  - **Photos of all parts, or of the finished board:** p200, p597, p604, p605, p611, p613, p614 and p883.
+  - **Drawings of the board:** p268 and p640.
+  - **Packages in a file that the program can't read, or that it doesn't use for this:** p292 and p616.
+  - **Gerbers:** p207, whose second board the program takes for a front panel.
+  - **The way it is built:** p1153 is built on breadboards, so all parts need leads.
 - The program doesn't look at photos or at drawings of a stripboard, although they can settle an answer that the BOM leaves open. A person has to check whether the picture shows the same circuit: in the folder of p597, the stripboard drawing `PT2399+DIY+DELAY.jpg` belongs to a simpler delay (d found it, 2026-12-25).
 - In 118 of 27,388 components that a BOM and a board of the same module both name, the program gives them different kinds, so at least one of the two is wrong (run of 2026-12-25). The two largest groups:
   - 55 pots in 7 modules. The board only has pads for their wires, such as `1X01`, and the program calls these `not a component` (for example p552).
@@ -207,7 +210,7 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 **What the check of the new answers showed** (2026-12-25, with the results of the full run of that day). The program has a THT/SMD answer for 77 modules whose field in the main table is blank. No wrong answer was found among them. One can't be checked: p1153, see [Not decided yet](#not-decided-yet).
 
 - **21 answers rest on gerbers,** 12 of them together with a BOM. All of them are `THT`. A second reader, written only for this check, found no flat pad on any of these boards. No text of these makers mentions SMD. For 11 modules, the README even says that everything is through-hole, for example 'Only through-hole parts' (p464).
-- **The other 56 answers** rest on what the BOM, the schematic or the board says about the components. In most of them, it names packages such as `SO14`, `0805` or `DIL14`. Three more answers than [listed above](#alpha-the-whole-shape-but-rough) rest on the pattern for BOMs that only name THT parts. In p467 and p644, the gerbers show no flat pads, and in p805, the names are those of THT parts.
+- **The other 56 answers** rest on what the BOM, the schematic or the board says about the components. In most of them, it names packages such as `SO14`, `0805` or `DIL14`. Three others rested on the pattern for BOMs that only name THT parts, which no longer leads to an answer (2026-12-26). In p467 and p644, the gerbers show no flat pads, so they keep their answer. p805 is blank again.
 - **Two answers are right by our rules, but weak.** The schematic of p476 has three SMD switches, and nothing says how its five resistors and capacitors are soldered. Even if all of them are THT, the answer stays `SMD`. The design of p1202 isn't finished: its board doesn't contain the circuit yet, so `both` only comes from the schematic.
 
 ### Who has looked at the changed answers?
@@ -219,8 +222,9 @@ Of the 100 answers that d has approved provisionally, 93 are new and 7 are diffe
 | the 22 new answers that rest on gerbers | the check of 2026-12-25 above: a second reader found no flat pads |
 | p200, p207, p319, p331, p333, p335, p419, p608, p617, p620, p622, p624, p626, p628, p634 and p637 | the review of the third round, by somebody who hadn't written the rules (2026-12-25). All are right |
 | p404 | the fork, with the README and the gerbers (2026-12-25) |
-| p268, p467, p616, p640, p644, p883 and p1153, and again p200 and p207 | a new helper (2026-12-26). Another document confirms `THT`, such as photos, gerbers or a drawing of the board. For p1153, it's only the text of the README |
-| p292, p597, p604, p605, p611, p613, p614 and p805 | the same helper. Nothing in our copies confirms `THT`, and nothing contradicts it. For the six from p597 to p614, the maker's repo has photos that we don't have |
+| p268, p467, p616, p640, p644, p883 and p1153, and again p200 and p207 | a new helper (2026-12-26). Another document confirms `THT`, such as photos, gerbers or a drawing of the board. For p1153, it's the README, which describes a module built on breadboards |
+| p597, p604, p605, p611, p613, p614 and p292 | the session that writes these rules (2026-12-26). Photos show the parts and the finished boards of the first six, and all are THT. For p292, `ClockDelay.BOM` names a THT package for every part |
+| p805 | the helper. Nothing confirms `THT`, so it stays blank |
 | the other 39 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. They aren't checked again if the 17 are all good |
 
 p1202 and p1215 aren't in this table, because they stay blank.
@@ -341,7 +345,6 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 
 ## Not decided yet
 
-- **BOMs that only name THT parts:** the program may say `THT` although nothing shows how some of the components are soldered. Is [this pattern](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts) enough by itself, or does the module stay blank until another document confirms the answer? The fork decides when the 17 answers have been checked (2026-12-26).
 - What a full check consists of until the new program takes over. `CLAUDE.md` says that finished work only goes to `main` after a full check, and that every module is run again with `data/rerun_rows.py` for it. But that is the old script, and d doesn't want to run it again: 'I don't want to run the old script ever again if we can avoid it' (2026-12-25). The rule about how much to check after a change to the scripts also uses it. This has to be decided before the next work goes to `main`, also before the branch with this page is merged.
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
@@ -351,4 +354,3 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 - Whether logos should be counted.
 - Whether `chip` and `transistor` become one kind (d's idea, 2026-12-25). For the THT/SMD answer, the program needs a difference, because a THT transistor beside SMD components doesn't lead to `both`, but a THT chip does. But it only depends on the package, such as `TO-92` or `DIP-8`. So the kind can get one name, if the program looks at the package for the answer. It would also be more correct: a voltage regulator such as `78L05` is a chip, although the program calls it a transistor. The names only matter to people when they see them in a BOM on the website, so this can wait until then.
 - How the main table shows modules whose maker has only published a schematic that names no packages, about 125 modules. In the main table, the column `components` has no precedent for this case: it can stay blank or get a label of its own, such as `no layout`. d was asked on 2026-12-25.
-- Whether the answer `THT` of p1153 goes into the main table. It rests only on the pattern [BOMs and schematics that only name THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), and nothing else confirms it. The pattern itself stays. d decides about the answer together with all other changed answers.
