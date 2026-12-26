@@ -372,6 +372,7 @@ In boards, schematics, iBOMs and placement files, every reference stays as it is
 
 - In a BOM without quantities, names such as `DOWN-TRIG` don't count.
 - If a note in this column names a part, such as `TL072`, it counts as a reference.
+- A name can still get lost, such as `RL3` in p404, `VCA1IN` in p808, and `Q` in the row with the knobs of p124.
 - `R1-4` isn't a range if the row has no quantity, or another one, because names of parts look the same, such as `LED3-10`. The program then uses the quantity.
 
 ### Examples: `references(cell, quantity)`
