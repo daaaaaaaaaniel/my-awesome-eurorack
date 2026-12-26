@@ -4,6 +4,7 @@
 import json
 import re
 
+import part_numbers
 from common import Words, is_number, is_optional, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
@@ -214,7 +215,19 @@ def from_placement(components):
                                      identified=count('SMD','unclear',numbered=True))).get('grade','')
 
 
-RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
+def number_fits(value,reference,others):
+    """`others`: one value for each of the other makers"""
+    known = part_numbers.Known([])
+    def row(maker,value):
+        return dict(local_repo=maker+'/x',references=[reference],value=value)
+    for i,other in enumerate(others.split(', ')):
+        r = row(f'maker{i}',other)
+        if amount := part_numbers.own_value(r):
+            known.values['number'][amount].setdefault(part_numbers.maker(r['local_repo']),other)
+    return '' if known.misfit('number',row('own',value)) else 'yes'
+
+
+RUN = dict(number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,

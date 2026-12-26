@@ -67,6 +67,25 @@ class Readers(unittest.TestCase):
         self.assertEqual([(r['references'],r.get('value',''),r.get('footprint','')) for r in rows],[('C1','100n','0805'),('IC1','TL072','SO08'),('J1','JACK','')])
         self.assertNotIn('placement file',self.plan(place+'J2  left  3.0  0  JACK\n','PnP_front.txt')[0])
 
+    def test_eagle_columns_that_begin_too_early(self):
+        head='Part     Value          Device        Package\n'
+        rows=lambda *lines:patterns.eagle_bom(head+''.join(l+'\n' for l in lines))[0][1:]
+        self.assertEqual(rows('C1      10uF           CAP           0805','C2       1n             CAP           0805'),
+                         [['C1','10uF','CAP','0805'],['C2','1n','CAP','0805']])
+        self.assertEqual(rows('solder the sockets first'),[['solder the sockets first']])
+
+    def test_links_and_versions(self):
+        rows=self.read('Ref,Value,Tayda\nR1,10k,[A-7896](https://www.shop.com/metal-film)\nR2,22k,[note]\n')
+        self.assertEqual(rows[0]['tayda'],'A-7896')
+        self.assertIn('metal',rows[0]['description'])
+        sheets=lambda *names:[n for n,_ in tables.newest_sheets([(n,[]) for n in names])]
+        self.assertEqual(sheets('Ripples v4.0','Ripples v9.0','Panel v2','Notes'),['Ripples v9.0','Panel v2','Notes'])
+
+    def test_quantity_in_front_of_names(self):
+        rows=self.read('Qty,Name of kit,Qty,Ref,Value\n5,a,3,"R1, R2, R3",10k\n5,a,1,R4,22k\n5,a,1,R5,33k\n5,a,,"2 CV_LEVEL, OFFSET",B100K\n5,a,,1 C1,1 uF 50V\n5,a,,1 Transistors,\n')
+        self.assertEqual([(r.get('references'),r.get('quantity'),r.get('value')) for r in rows if r.get('references','')[:2] not in ('R4','R5')],
+                         [('R1, R2, R3','3','10k'),('CV_LEVEL, OFFSET','2','B100K'),('C1','1','1 uF 50V')])
+
     def test_list_of_lines(self):
         text='My synth\n- 12x 330R 0402 (R1 - R12)\n- 2x 750R (R15, R16, 1%)\n* 3 x LED yellow\n1x pcb\n1x `screw` (black)\nas 5x something\n'
         rows=self.read(text,'README.md')

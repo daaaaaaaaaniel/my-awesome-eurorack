@@ -145,8 +145,11 @@ class Choice(unittest.TestCase):
         mine=row('p1','a.csv',lcsc='C123')
         board=row('p2','b.brd','board',component_kind='other',soldered='SMD',flat_pads='2',drilled_pads='0',lcsc='c123',manufacturer='TI')
         r=fill(mine,board)
-        self.assertEqual((r['component_kind'],r['soldered'],r['manufacturer']),('other','SMD','TI'))
-        self.assertEqual(r['from_other_modules'],'component_kind: p2 b.brd | soldered: p2 b.brd | manufacturer: p2 b.brd')
+        # One maker is enough for the kind and SMD, but everything else needs two.
+        self.assertEqual((r['component_kind'],r['soldered'],r['manufacturer']),('other','SMD',''))
+        self.assertEqual(r['from_other_modules'],'component_kind: p2 b.brd | soldered: p2 b.brd')
+        self.assertEqual(fill(mine,board,dict(board,module='p3',document='c.brd'))['manufacturer'],'')       # the same maker again
+        self.assertEqual(fill(mine,board,dict(board,module='p3',local_repo='o2/p3'))['manufacturer'],'TI')
         # SMD only comes from pads. A contradiction leaves the field blank. The own facts always count more.
         self.assertEqual(fill(mine,dict(board,kind='BOM',flat_pads=''))['soldered'],'unknown')
         r=fill(mine,board,dict(board,module='p3',local_repo='o/p3',soldered='THT'))
@@ -239,6 +242,8 @@ class Choice(unittest.TestCase):
         self.assertEqual(used(('adsr2_v2',12),('adsr_v3',10))[0],['adsr_v3'])
         self.assertEqual(used(('old/adsr2_v2',12),('v9/adsr',10))[0],['old/adsr2_v2'])       # only the names of the files count
         self.assertEqual(used(('a_v3',12),('b_v2',10))[0],['a_v3'])
+        # A much smaller board can be another one with its own version numbers.
+        self.assertEqual([used(('main_v1',12),('control_v3',n))[0] for n in (9,8)],[['control_v3'],['main_v1']])
         # What was only on the old one is compared again.
         names,docs=used(('a_v2',12),('b_v3',10),('c',4),('d',11))
         self.assertEqual(names,['d'])
@@ -293,6 +298,26 @@ class Choice(unittest.TestCase):
         board=doc()
         self.assertEqual(answer([board,info],[part(board)]),('SMD','','bom.csv'))
         self.assertTrue(answer([board,info],[part(board,soldered='unknown')])[1].endswith('· '+common.NOTHING_FOUND+' in a BOM'))
+
+    def test_numbers_that_do_not_fit(self):
+        def row(maker,value,**more):
+            return dict(dict.fromkeys(pt.PARTS,''),module=maker,local_repo=maker+'/x',document='a.csv',kind='BOM',used='yes',references='["R1"]',count='1',
+                        component_kind='other',soldered='unknown',known_package='no',chip_reference='no',kind_by_letters='no',value=value,lcsc='C5',**more)
+        others=[row(m,'100k',mouser='71-1',manufacturer='TI') for m in ('m1','m2')]
+        def fill(value,*rows):
+            target=row('own',value)
+            r=part_numbers.Known([target,*rows]).fill(target,pt.CLASS)
+            return r['mouser'],r['manufacturer'],r['notes']
+        self.assertEqual(fill('0.1M_0603',*others),('71-1','TI',''))
+        got=fill('47k',*others)
+        self.assertEqual(got[:2],('',''))
+        self.assertIn("C5 doesn't fit the value",got[2])
+        self.assertIn('100k',got[2])
+        self.assertEqual(fill('47k',*others,row('m3','47k'),row('m4','47k'))[2],'')      # equally many makers
+        self.assertEqual(fill('see text',*others)[2],'')
+
+    def test_letters_behind_the_part_of_the_circuit(self):
+        self.assertEqual([pt.ref_letters(r) for r in ('S_R20','C_FB_A1','S_XY20','A:R8','R_LED')],['R','C','S','R','R'])
 
     def test_bare_boards(self):
         c=pt.Classifier()

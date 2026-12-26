@@ -8,7 +8,7 @@ import json
 import re
 
 from common import NOT_KNOWN, norm
-from patterns import footprint_name
+from patterns import footprint_name, measure
 
 NUMBERS = ['part_number','lcsc','mouser','digikey','tayda']
 FILLED = ['component_kind','soldered','manufacturer',*NUMBERS,'voltage','power','tolerance']
@@ -110,6 +110,16 @@ def chips_with_socket(chips,sockets):
 BOARDS = 'boards of other modules'
 
 
+def maker(repo):
+    return repo.split('/')[0].casefold()
+
+
+# crutch-beta.md: Numbers that don't fit the value
+def own_value(row):
+    refs = json.loads(row['references']) if isinstance(row['references'],str) else row['references']
+    return measure(row['value'],refs[0] if refs else '')
+
+
 class Known:
     """Number -> field -> value -> the documents that say it"""
     def __init__(self,rows):
@@ -119,6 +129,7 @@ class Known:
         self.modules = defaultdict(set)         # document -> its modules
         self.users = defaultdict(set)           # number -> modules
         self.spelling = defaultdict(Counter)
+        self.values = defaultdict(lambda:defaultdict(dict))         # number -> value -> maker -> as it was written
         for row in rows:
             source = row['local_repo'],row['document'].removeprefix(row['local_repo']+'/')
             if row['component_kind']=='not a component':
@@ -129,6 +140,8 @@ class Known:
                 self.modules[source].add(row['module'])
                 self.users[number].add(row['module'])
                 self.spelling[number][row[number[0]].strip()] += 1
+                if value := own_value(row):
+                    self.values[number][value].setdefault(maker(row['local_repo']),row['value'].strip())
                 for field,value in said(row):
                     if field!=number[0]:
                         entry = self.facts[number][field][same(field,value)]
@@ -145,10 +158,25 @@ class Known:
         pins = self.pins.get(chip_name(row['value'] or row['part_number'] or row['description']),())
         return min(pins) if len(pins)==1 else 0
 
+    def misfit(self,number,row):
+        """The value that this number has for most other makers, if this component has another one"""
+        value = own_value(row)
+        if not value or number not in self.values:
+            return ''
+        own = maker(row['local_repo'])
+        others = {v:[text for m,text in sorted(said.items()) if m!=own] for v,said in self.values[number].items()}
+        most = max(map(len,others.values()))
+        if len(others.get(value,()))==most:
+            return ''               # also if nobody else gives any value
+        return others[min(v for v in others if len(others[v])==most)][0]
+
     def elsewhere(self,number,field,module):
         """(value, module, document) if all documents agree, and one of them doesn't belong to this module"""
         values = self.facts[number][field] if number in self.facts and field in self.facts[number] else {}
         if len(values)!=1:
+            return None
+        # Two makers have to say it: one can have written down a wrong number, or a similar part from another shop.
+        if field not in ('component_kind','soldered') and len({maker(source[0]) for source,_ in next(iter(values.values()))})<2:
             return None
         found = [(order(m),m,source[1],value) for source,value in next(iter(values.values()))
                  for m in self.modules[source] if module not in self.modules[source]]
@@ -160,6 +188,12 @@ class Known:
         numbers = list(numbers_of(row))
         if row['component_kind']=='not a component':
             return row
+        for number in numbers:
+            if other := self.misfit(number,row):
+                note = f"the number {row[number[0]].strip()} doesn't fit the value: in other modules, it stands for {other}"
+                row['notes'] = ' | '.join(filter(None,[row['notes'],note]))
+                numbers = []
+                break
         own,sources,new = [row[k] for k in facts],[],{}
         for field in FILLED:
             blank = row[field] in ('','unknown') and not (row['variants'] and field in facts)

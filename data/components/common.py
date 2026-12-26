@@ -142,6 +142,10 @@ def tidy(text):
     return re.sub('[\u00ad\u200b-\u200d\u2060\ufeff]','',text).replace('\u2010','-').replace('\u2011','-')
 
 
+# crutch-beta.md: Spelling of headings and cells (Links in Markdown)
+LINKED = re.compile(r'!?\[([^\]\n]*)\]\((?:https?:)?[^)\s]*[/#.][^)\s]*(?:\s+"[^"\n]*")?\)',re.I)
+
+
 def folded(text):
     """Two cells of a component say the same if these are equal."""
     return ''.join(text.split()).casefold()
@@ -170,7 +174,11 @@ NUMBER_FIELDS = ('part_number','lcsc','mouser','digikey','tayda','other_order_nu
 
 
 def is_number(cell):
-    return bool(re.search(r'\d',cell) or re.fullmatch('[A-Z]+(?:-[A-Z]+)+',cell.strip()))
+    from patterns import NO_NUMBER          # patterns.py needs this file first
+    cell = cell.strip()
+    if re.search(r'\d',cell):
+        return not NO_NUMBER.fullmatch(cell)
+    return bool(re.fullmatch('[A-Z]+(?:-[A-Z]+)+',cell)) and not re.search('(?:^|-)(?:DO-NOT|NON|ON-ON|ON-OFF)(?:-|$)',cell)
 
 
 # crutch-beta.md: Spelling of values and references (Values that say nothing)
@@ -233,7 +241,7 @@ class Words:
         return self.says.get(norm(re.sub(r'\([^()]*\)|\[[^\[\]]*\]','',s)), '')
 
     def clean(self, s):
-        s = tidy(s)
+        s = LINKED.sub(r'\1',tidy(s))
         return '' if not s.strip() or self.cell(s) == 'empty' else s
 
 

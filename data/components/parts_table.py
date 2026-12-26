@@ -8,7 +8,7 @@ import re
 
 import part_numbers
 from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
-                    message, options, outright_words, parallel, read_json, read_table, saved_name, split_references, state_dir, tsv)
+                    message, options, outright_words, parallel, read_json, read_table, reference_letters, saved_name, split_references, state_dir, tsv)
 from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
 
@@ -258,7 +258,11 @@ def socketed(info):
 
 
 def ref_letters(ref):
-    match=re.match(r'[A-Z]+',ref.rsplit(':',1)[-1].strip().upper())
+    ref = ref.rsplit(':',1)[-1].strip().upper()
+    # `S_R20`: the maker has written the part of the circuit in front.
+    if (inner := re.match(r'[A-Z]+_([A-Z]+)\d',ref)) and inner[1] in reference_letters():
+        return inner[1]
+    match=re.match(r'[A-Z]+',ref)
     return match[0] if match else ''
 
 
@@ -353,7 +357,7 @@ def one_of_each(boards):
         for other,bigger in kept:
             if contained(sig,bigger):
                 numbers = [version_in_name(b['document']) for b in (d,other)]
-                if all(numbers) and numbers[0]>numbers[1]:
+                if all(numbers) and numbers[0]>numbers[1] and len(d['points'])*4>=3*len(other['points']):
                     # The newer version stays, also if it is smaller. Without the old one, everything is compared again.
                     kept = one_of_each([b for b in boards if b is not other])
                     other['why']=DRAWN_TWICE[0]+d['document']+OLDER

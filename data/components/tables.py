@@ -11,7 +11,7 @@ from patterns import boundaries, VALUE, SHAPES, passive, multiple, footprint_nam
 from patterns import EAGLE_PLACEMENT, eagle_placement, known_references, numbered_references, only_unit, schematic_name, split_quantities, valkey
 from common import (MAX_CELLS, MAX_ENTRIES, MAX_FILE, MAX_TOTAL, NOTHING_FOUND, NOT_KNOWN, Problem, blocked,
                     check_xml, folded, norm, tidy, xml)
-from patterns import most, quantity, reference_column, reference_words, references
+from patterns import most, quantity, reference_column, reference_words, references, version
 
 
 # spec-beta.md: How does the program read BOMs and placement files?
@@ -121,6 +121,16 @@ def package(cell, words):
                for i in range(len(tokens)) for size in (1,2,3) if i+size<=len(tokens))
 
 
+# crutch-beta.md: Tables that the program leaves out (Several versions in one spreadsheet)
+def newest_sheets(tables):
+    named = [(*version(name),name,rows) for name,rows in tables]
+    newest = {}
+    for base,number,_,_ in named:
+        if number:
+            newest[base] = max(number,newest.get(base,number))
+    return [(name,rows) for base,number,name,rows in named if not number or number==newest[base]]
+
+
 def inspect_tables(data, path, ext, words, rules):
     """Read a table once. Pass the column plan and raw cells to step 2."""
     if schematic_name(path):
@@ -138,7 +148,7 @@ def inspect_tables(data, path, ext, words, rules):
         return best if bom_name(path) else enough_rows(*best,words)
     warning = ''
     if ext in ('xls','xlsx','ods'):
-        tables = spreadsheet(data, ext, rules, notices)
+        tables = newest_sheets(list(spreadsheet(data, ext, rules, notices)))
     else:
         text, warning = decode_text(data)
         if ext in ('html','htm') and re.search(r'\bpcbdata\b', text, re.I):
@@ -472,6 +482,8 @@ def with_part_names(table,words):
 def with_own_quantities(table,words):
     names,keys = table['names'],table['keys'].copy()
     own = [i for i,n in enumerate(names) if words.heading(n)=='quantity']
+    if len(own)>1:          # the one directly in front of the references
+        own = [i for i in own if i+1<len(keys) and keys[i+1]=='reference']
     if len(own)!=1 or keys.count('reference')!=1 or 'quantity' in keys and keys[own[0]]!='quantity':
         return table
     amount,ref = own[0],keys.index('reference')
@@ -481,8 +493,8 @@ def with_own_quantities(table,words):
         row = row+['']*(len(keys)-len(row))
         if words.clean(row[amount]):
             filled = True
-        elif m := re.fullmatch(r'\s*(\d+)\s+(\D.*)',row[ref],re.S):
-            if len(references(m[2]))==int(m[1]):
+        elif m := re.fullmatch(r'\s*(\d+)\s+(\D.*|\d+[A-Z]\w*,.*)',row[ref],re.S):
+            if int(m[1]) and len(refs := references(m[2],int(m[1])))==int(m[1]) and all(w==w.upper() or re.search(r'\d',w) for w in refs):
                 row[amount],row[ref],found = m[1],m[2],True
         elif value is not None and (m := re.fullmatch(r'\s*(\d+)\s+(\S.*)',row[value],re.S)):
             if len(references(words.clean(row[ref])))==int(m[1]) and not only_unit(m[2]):

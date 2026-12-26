@@ -26,7 +26,17 @@ def quantity(s):
     return int(m[1] or m[2]) if m else None
 
 
+def short_dashes(text):
+    return re.sub('[\u2013\u2014]','-',text)
+
+
+def letters_of(word):
+    """The letters at the beginning of a reference, without the name of a channel, as in `A:R8`"""
+    return re.match('[A-Z]*',word.rsplit(':',1)[-1].upper())[0]
+
+
 def reference_words(cell):
+    cell = short_dashes(cell)
     text = []
     depth = 0
     for c in cell:
@@ -67,6 +77,11 @@ def full_references(words):
     return result
 
 
+def ascending(words):
+    numbers = [int(m[0]) for w in words if (m := re.search(r'\d+$',w))]
+    return len(numbers)==len(words) and all(a<b for a,b in zip(numbers,numbers[1:]))
+
+
 def with_short_ranges(words, qty):
     """`J1-3` as `J1 J2 J3`, if there are as many references then as the quantity says"""
     result = []
@@ -80,23 +95,36 @@ def with_short_ranges(words, qty):
 
 
 def named_reference(word):
-    """A name such as `C_LED`"""
+    """A name such as `C_LED`, or one that Eagle has made up, such as `U$3`"""
     m = re.fullmatch(r'([a-z]+)_[\w+-]+',word,re.I)
-    return bool(m) and m[1].upper() in reference_letters()
+    return bool(m) and m[1].upper() in reference_letters() or bool(re.fullmatch(r'[a-z]{1,3}\$\d+',word,re.I))
+
+
+def names(words):
+    """Are these references, although only spaces separate them? `IC SOCKET` and `Red LED` aren't."""
+    if all(REF.fullmatch(w) or named_reference(w) or re.fullmatch(r'[A-Z]+_[A-Z\d_]+',w) for w in words):
+        return True
+    return len(words)>2 and all(w==w.upper() for w in words) and any(re.match(r'[A-Z]+\d',w) for w in words)
 
 
 def references(cell, qty=None, *, searching=False, recognizing=False):
     """`searching`: the program still looks for the columns. `recognizing`: it asks if this is a reference."""
     words = reference_words(cell)
-    if ',' in cell and (searching or recognizing or len(words) == qty):
+    if ',' in cell and (searching or recognizing or len(words) == qty or not qty and ascending(words)):
         words = full_references(words) or words
     looking = searching or recognizing
     if qty and not looking and len(words) != qty:
         words = with_short_ranges(words, qty)
-    if not recognizing and len(words) == qty:
+    if not recognizing and len(words) == qty and (qty == 1 or re.search('[,;-]',short_dashes(cell)) or names(words)):
         return words
-    return [word for word in words if (m := REF.fullmatch(word)) and (not recognizing or len(m[2]) <= 3)
-            or not looking and named_reference(word)]
+    found = [word for word in words if (m := REF.fullmatch(word)) and (not recognizing or len(m[2]) <= 3)
+             or not looking and named_reference(word)]
+    if looking:
+        return found
+    # `HEX NUT M3` contains no reference: a word stands in front of it, and nobody uses these letters for references.
+    front = next((i for i,w in enumerate(words) if re.fullmatch(r'[^\W\d_]{2,}',w)),len(words))
+    group = Counter(letters_of(w) for w in found if REF.fullmatch(w) and re.fullmatch(r'\D*\d{1,2}(?:\D.*)?',w))
+    return [w for w in found if words.index(w)<front or named_reference(w) or letters_of(w) in reference_letters() or group[letters_of(w)]>1]
 
 
 # crutch-beta.md: Lists of references over several rows
@@ -116,8 +144,7 @@ def numbered_references(cell, letters):
 
 def known_references(cell, letters):
     """Does the cell consist only of references with letters from the word list?"""
-    return only_references(cell) and all(re.match('[A-Z]+',r.rsplit(':',1)[-1].upper())[0] in letters
-                                         for r in full_references(reference_words(cell)))
+    return only_references(cell) and all(letters_of(r) in letters for r in full_references(reference_words(cell)))
 
 
 def joined_rows(rows):
@@ -397,6 +424,10 @@ SHAPES = {'tolerance':re.compile(NUMBER+'%'), 'voltage':re.compile(NUMBER+'v', r
           'power':re.compile(NUMBER+r'(?:/\d+)?w',re.I)}
 
 
+# crutch-beta.md: Cells that aren't part numbers
+NO_NUMBER = re.compile(r'(?!\d+[a-z]\d{3})(?:'+VALUE.pattern+r'|(?:\d+(?:\.\d+)?|\d+/\d+)\s*(?:ohms?|[kmr]?Ω|w|v|%|mm)|0?(?:201|402|603|805)|1206|1210|1812|2010|2512|[$€£]\s*\d+(?:[.,]\d+)?)',re.I)
+
+
 # crutch-beta.md: Spelling of values and references
 ADDITION = r'(?:(?:\s|[/,;])+(?:±|\+/-)?'+NUMBER+r'(?:%|(?:/\d+)?w|v(?:ac|dc)?))*'
 AMOUNT = re.compile(r'(?!\d+/\d+\s*w)([0-9]*)([.,][0-9]+)?\s*(?:([pnuμmkg])(\d{0,2})\s*(?:[ωrfh]|ohms?|hz)?|(?:[ωr]|ohms?|[fh]|hz)(\d{0,2}))?'
@@ -422,6 +453,17 @@ def valkey(value):
     return ''.join(plain.split()) or ''.join(text.split())
 
 
+# crutch-beta.md: Numbers that don't fit the value
+MEASURE = re.compile(r'('+NUMBER+r'\s*(?:[pnuµμmkg]\d*\s*(?:[ωrfh]|ohms?|hz)?|(?:[ωrfh]|ohms?|hz)\d*))(?=[\s_/,;(]|$)',re.I)
+
+
+def measure(value,reference):
+    """The number of a value such as `4.7k_0603`, or nothing if it can't be compared. A number alone only counts for a resistor."""
+    m = MEASURE.match(value.strip())
+    key = valkey(m[1] if m else value) if m or re.match(r'R[A-Z]?\d',reference,re.I) else ''
+    return key if key.startswith('#') else ''
+
+
 # crutch-beta.md: Quantities in the column with the values
 def split_quantities(groups, cells):
     """`groups` has the number of references of each row. Returns a pair (quantity, value) for each cell."""
@@ -435,7 +477,7 @@ def split_quantities(groups, cells):
 
 
 def only_unit(text):
-    return bool(re.fullmatch(r'[pnuµμmkg]?'+UNIT+'?',''.join(text.split()),re.I))
+    return bool(re.fullmatch(r'[pnuµμmkg]?'+UNIT+'?',''.join(text.split()),re.I) or re.match(r'[pnuµμmkg]?'+UNIT+r'?(?=\s)',text.strip(),re.I))
 
 
 def passive(group):
@@ -539,7 +581,11 @@ def eagle_bom(text):
             else:
                 tables.append([headings])
         elif begins and line.strip():
-            tables[-1].append([line[a:b].strip() for a,b in zip(begins,begins[1:]+[None])])
+            cells = [line[a:b].strip() for a,b in zip(begins,begins[1:]+[None])]
+            if any(line[b-1:b].strip() and line[b:b+1].strip() for b in begins[1:]):      # a word crosses the beginning of a column
+                apart = re.split(r'\s{2,}',line.strip())
+                cells = apart if len(apart)==len(begins) else [line.strip()]
+            tables[-1].append(cells)
     return tables
 
 
@@ -560,13 +606,24 @@ ONE = r'(?:'+REF.pattern+r')(?:\s*-\s*(?:'+REF.pattern+r'|\d+))?(?!\w)'
 IN_BRACKETS = re.compile(r'\(\s*('+ONE+r'(?:[\s,;&]+'+ONE+r')*)(?P<notes>[^)]*)\)',re.I)
 
 
+def real_brackets(words,qty):
+    """`(R1, R2)`, but not `(TL074)` or `(M3)`"""
+    letters = [letters_of(w) for w in words if REF.fullmatch(w)]
+    if all(l in reference_letters() for l in letters):
+        return True
+    return len(words)==len(letters)==qty>1 and len(set(letters))==1 and all(re.search(r'\D\d{1,2}$',w) for w in words)
+
+
 def list_rows(lines):
     """Quantity, references, description and notes of each line, or nothing if this isn't a BOM"""
     rows = []
     for line in lines:
         m = LIST_LINE.fullmatch(line) if '|' not in line else None
         if m:
+            m = LIST_LINE.fullmatch(short_dashes(line))
             refs = IN_BRACKETS.search(m[2])
+            if refs and not real_brackets(reference_words(refs[1].replace('&',' ')),int(m[1])):
+                refs = None
             rest = m[2][:refs.start()]+' '+m[2][refs.end():] if refs else m[2]
             rows.append([m[1],refs[1].strip() if refs else '',' '.join(rest.split()),refs['notes'].strip(' ,;&') if refs else ''])
     return rows if len(rows)>=5 else []
