@@ -219,7 +219,8 @@ Of the 100 answers that d has approved provisionally, 93 are new and 7 are diffe
 | the 22 new answers that rest on gerbers | the check of 2026-12-25 above: a second reader found no flat pads |
 | p200, p207, p319, p331, p333, p335, p419, p608, p617, p620, p622, p624, p626, p628, p634 and p637 | the review of the third round, by somebody who hadn't written the rules (2026-12-25). All are right |
 | p404 | the fork, with the README and the gerbers (2026-12-25) |
-| 15 of the 17 least certain answers | a new helper checks them now (begun 2026-12-26). The other two are p200 and p207, so it looks at these again |
+| p268, p467, p616, p640, p644, p883 and p1153, and again p200 and p207 | a new helper (2026-12-26). Another document confirms `THT`, such as photos, gerbers or a drawing of the board. For p1153, it's only the text of the README |
+| p292, p597, p604, p605, p611, p613, p614 and p805 | the same helper. Nothing in our copies confirms `THT`, and nothing contradicts it. For the six from p597 to p614, the maker's repo has photos that we don't have |
 | the other 39 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. They aren't checked again if the 17 are all good |
 
 p1202 and p1215 aren't in this table, because they stay blank.
