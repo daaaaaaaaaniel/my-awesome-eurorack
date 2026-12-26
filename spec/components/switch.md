@@ -45,7 +45,7 @@
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
-- **What is in it now:** 47 entries. 41 are answers that somebody read out of a document or that d approved, 4 are cases in which d overruled the old script (p243, p359, p695 and p1085), and p1202 and p1215 are blank on purpose. The program has the same answer for 36 of them, none for 9, and another one for p1202 and p1215. (These numbers are counted again after the last round of rules, and so are the 8 generated BOMs with quotation marks.)
+- **What is in it now:** 47 entries. 41 are answers that somebody read out of a document or that d approved, 4 are cases in which d overruled the old script (p243, p359, p695 and p1085), and p1202 and p1215 are blank on purpose. The program has the same answer for 36 of them, none for 9, and another one for p1202 and p1215. (Counted on 2026-12-26, after the last round of rules.)
 - **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
@@ -76,7 +76,7 @@ Everything else in this folder stays out, and so does the input.
 | `answers.tsv` | `by`, `program_answer` and `reason_by_hand`, as described above | main table, website |
 | `answers.tsv` | how many components the answer rests on: SMD, SMD chips, THT, THT chips, panel hardware, and those that are still unclear. Only the program knows which rows of the parts table it has counted | website. It shows these numbers today |
 | `answers.tsv` | one grade for the whole module: the lowest one of its boards that have SMD components. It is `no-smd` only if no board has any. If a board that counts has no grade, for example because its file is missing, the module has none either, and the reason says so | website. Its visitors can filter by it today. The table shows the grades of all boards |
-| `answers.tsv` | the commit of the maker's repo that the results come from | main table. It has to notice results that are out of date |
+| `answers.tsv` | the repo and the commit that the results come from, such as `VoltageFoundryMod/ForgeSeries-Hardware@751f79b`. The repo has to be there too, because the files of 8 modules are in another repo than the one in `modules.tsv` (p29 and p904 to p910) | main table. It has to notice results that are out of date |
 | `generated-boms/` | GitHub can't show a table if a cell has a bare straight quotation mark, as in `1/4"`. 8 of the 475 files have one. The maker's value doesn't change, but the cell is written as in a CSV file: `"1/4"""`. GitHub shows that correctly (checked with the old BOM of p224). Every script that reads these files then has to read them in the same way | everybody who follows the link |
 
 ## Who reads what
@@ -91,7 +91,7 @@ Everything else in this folder stays out, and so does the input.
 | `enrichment-audit.md` shows `comp_basis` | it shows the answer, where it comes from, and the reason for a blank or an answer by hand |
 | requests to look at a module, such as '2 board files pooled' | only what `answers.tsv` names: new, missing and unreadable documents, and entries by hand that differ |
 
-`generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
+`generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`, or in `inventory.tsv` for files in another repo. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
 
 **Two new columns.** d has decided that they come with the beta (2026-12-24), and has agreed to these names and places (2026-12-25, 'ok'):
 
