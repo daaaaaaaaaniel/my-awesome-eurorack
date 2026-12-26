@@ -41,7 +41,7 @@
 |---|---|---|
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
 | has the same answer, as for p1262 | this answer | nothing. The entry is a free test: if a later rule breaks the answer, we notice |
-| has another answer, as for p1215 (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
+| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
@@ -213,6 +213,6 @@ After each step, everything still works. If a step fails, the step before it sti
 ## Only d can decide
 
 1. **Whether the results may become public.** d is asked after the check for personal details in step 5.
-2. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules. p1202 and p1215 are in it too.
+2. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules. d has approved the 93 new and 7 changed answers of the last run provisionally, and p1202 and p1215 stay blank (2026-12-26: 'yes i provisionally approve them blindly'). So we can build and compare the new table with them. d hasn't looked at single modules. That is why none of these answers counts as decided by d, and why an agent checks each changed answer in the maker's document before step 7. The new table still needs d's yes then.
 
 Later, d's yes is also needed for the new text of `CLAUDE.md` (step 8) and for everything that is deleted (step 9).
