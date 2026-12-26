@@ -146,7 +146,7 @@ The checker runs all examples on the two pages. The separate tests use invented 
 
 ## Limits
 
-Copies and archive members are limited to 128 MiB each. The archive budget is 512 MiB and 10,000 entries across two levels. No member is written to its own path. XML is limited to 64 MiB, 128 levels and 1.5 million elements. Entity declarations are rejected. A table is limited to two million filled cells. PDF text is limited to 32 MiB and conversion to 40 seconds per file. Linux workers have a 1.5 GiB address space limit each.
+Copies and archive members are limited to 128 MiB each. The archive budget is 512 MiB and 10,000 entries across two levels. No member is written to its own path. XML is limited to 64 MiB, 128 levels and 1.5 million elements. Entity declarations are rejected. A table is limited to two million filled cells. PDF text is limited to 32 MiB. If a PDF takes more than ten minutes, the program tries it once more at the end of step 1, when nothing else of it is running. If that takes too long too, `documents.tsv` and `report.tsv` say `the time ran out`, and the next run tries again. Our longest PDF needs about 23 seconds of computing time. Linux workers have a 1.5 GiB address space limit each.
 
 The soldering calculation keeps the possible outcomes at the five-part threshold. It allows up to 50,000 combinations where conflicting quantities also overlap across documents. Above that limit the answer stays blank with a reason.
 

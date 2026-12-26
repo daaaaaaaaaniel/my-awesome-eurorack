@@ -637,6 +637,12 @@ def text_tables(text, ext, notices=None):
     yield layout(text,notices,single_spaces=True)
 
 
+# This only stops a PDF that never ends: our longest one needs less than half a minute. The time on the clock also passes while the
+# computer is busy with something else, and the container can't tell how much of it that was. So the limit is far away, and find.py
+# tries such a file again at the end, when nothing else of this program is running.
+PDF_TIME = 600
+
+
 def poppler(data, how):
     # crutch-beta.md: Columns in a PDF or a text file. Give Poppler no path or URL.
     # phases.md, 'Runs that differ': the file must be in the computer's own temporary folder. In an output folder
@@ -644,7 +650,7 @@ def poppler(data, how):
     with tempfile.TemporaryFile() as stream:
         try:
             proc = subprocess.run(['pdftotext',how,'-','-'], input=data, stdout=stream,
-                                  stderr=subprocess.DEVNULL, timeout=40, cwd=tempfile.gettempdir())
+                                  stderr=subprocess.DEVNULL, timeout=PDF_TIME, cwd=tempfile.gettempdir())
         except FileNotFoundError as e:
             raise Problem("pdftotext is unavailable") from e
         if proc.returncode:

@@ -1,5 +1,6 @@
 """An invented project. Every edit is made in a disposable folder."""
 import hashlib
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -7,6 +8,7 @@ import sys
 import time
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import common
@@ -130,6 +132,32 @@ class Update(unittest.TestCase):
         self.assertEqual([d[0] for d in done],['long']+[f'short {i}' for i in range(5)]+['bad'])
         self.assertEqual([d[1][0] for d in done[:-1]],[1]+[.2]*5)
         self.assertTrue(done[-1][2])
+
+    def test_pdf_on_a_busy_computer(self):
+        # A `pdftotext` of our own takes too long the first time, always, or never.
+        patterns=self.root/'data/components/patterns.py'
+        code=patterns.read_text()
+        self.assertEqual(code.count('PDF_TIME = 600'),1)
+        patterns.write_text(code.replace('PDF_TIME = 600','PDF_TIME = 5'))
+        tool=self.root/'bin/pdftotext'
+        tool.parent.mkdir()
+        def run(slow,folder):
+            tool.write_text(f'#!/bin/sh\ncat >/dev/null\n{slow}\nprintf "Ref    Value\\nR1     4k7\\nR2     10k\\n"\n')
+            tool.chmod(0o755)
+            with patch.dict(os.environ,PATH=f"{tool.parent}:{os.environ['PATH']}"):
+                self.update(folder)
+            names=('documents','report','parts-table','answers')
+            return {n:(self.root/folder/(n+'.tsv')).read_text() for n in names}
+        self.files['unit/BOM.pdf']='%PDF of our own'
+        self.refresh()
+        quiet=run('','quiet')
+        self.assertIn('R2',quiet['parts-table'])
+        self.assertEqual(run('[ -e "$0.seen" ] || { touch "$0.seen"; exec sleep 60; }','busy'),quiet)
+        never=run('exec sleep 60','never')
+        self.assertIn(common.TIME_RAN_OUT,never['report'])
+        self.assertIn(common.TIME_RAN_OUT,never['documents'])
+        # The next run tries it again.
+        self.assertEqual(run('','never'),quiet)
 
     def test_three_edits(self):
         self.update()

@@ -6,7 +6,7 @@ from collections import defaultdict
 import json
 
 from common import archive_parts, archive_tail
-from common import (DOCS, DRAWINGS, REPORT, Problem, Words, atomic, code_stamp,
+from common import (DOCS, DRAWINGS, REPORT, TIME_RAN_OUT, Problem, Words, atomic, code_stamp,
                     digest, encode, index, inputs, message, options, parallel,
                     pending, read_json, state_dir, tsv)
 from designs import json_kind
@@ -303,14 +303,24 @@ def run(root,out):
     places,skips,rules,repos = inputs(root)
     jobs = [(repo,root,out,[p for p in places if p['repo']==repo],
              [s for s in skips if s['repo']==repo],rules) for repo in repos]
-    documents,issues = [],[]
-    for repo,result,error in parallel(discover,jobs):
-        if error:
-            old = read_json(state_dir(out,repo)/'find.json',{})
-            result = old.get('docs',[]),old.get('issues',[])
-            issues.append(dict(local_repo=repo,issue='repo failed',path='find',detail=error))
-        documents.extend(result[0])
-        issues.extend(result[1])
+    found = {}
+    def search(jobs,**how):
+        for repo,result,error in parallel(discover,jobs,**how):
+            failed = []
+            if error:
+                old = read_json(state_dir(out,repo)/'find.json',{})
+                result = old.get('docs',[]),old.get('issues',[])
+                failed = [dict(local_repo=repo,issue='repo failed',path='find',detail=error)]
+            found[repo] = result[0],failed+result[1]
+    def late():
+        return [(repo,d) for repo,(docs,_) in found.items() for d in docs if TIME_RAN_OUT in d['reason'].split(' | ')]
+    search(jobs)
+    if again:=dict(late()):
+        # Everything else in these repos is already read. One at a time, the files get the whole computer.
+        search([job for job in jobs if job[0] in again],workers=1)
+    documents = [d for docs,_ in found.values() for d in docs]
+    issues = [i for _,problems in found.values() for i in problems]
+    issues += [dict(local_repo=repo,issue=TIME_RAN_OUT,path=d['document'],detail='tried twice. The document itself can be fine, so run the program again') for repo,d in late()]
     tsv(out/'documents.tsv',DOCS,documents)
     # Carry even repos with no documents forward. Only find reads places.tsv.
     atomic(out/'.state'/'repos.json', encode(repos))
@@ -321,6 +331,8 @@ def run(root,out):
     atomic(out/'.state'/'modules.json', encode({m:r for m,r in homes.items() if r}))
     tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
     print(f'{len(repos)} repos, {len(documents)} document list entries, {len(issues)} report entries')
+    if late():
+        print(len(late()),'documents could not be read, because',TIME_RAN_OUT+'. report.tsv names them. Run the program again.')
 
 
 if __name__=='__main__':

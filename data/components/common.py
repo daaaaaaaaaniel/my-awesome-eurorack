@@ -24,6 +24,7 @@ SAVED = ("local_repo document kind references quantity value footprint flat_pads
          "tayda other_order_number title description maker_notes tolerance voltage power notes").split()
 NOT_KNOWN = '?'                  # the quantity of a row that only says how many pieces somebody has ordered
 MISSED = 'components missed'
+TIME_RAN_OUT = 'the time ran out'     # it says nothing about the document itself
 NOTHING_FOUND = 'no components found'
 DOCS = "local_repo document kind fingerprint modules same_hardware new status files reason".split()
 REPORT = "local_repo issue path detail".split()
@@ -51,7 +52,7 @@ def message(error):
         "ExpatError": "invalid or unsafe XML",
         "BadZipFile": "damaged ZIP",
         "JSONDecodeError": "invalid JSON",
-        "TimeoutExpired": "time limit",
+        "TimeoutExpired": TIME_RAN_OUT,
     }.get(type(error).__name__, "could not decode file (" + type(error).__name__ + ")")
 
 
@@ -526,16 +527,16 @@ def worker_limits():
 WORKERS = 2
 
 
-def parallel(fn, jobs):
+def parallel(fn, jobs, workers=WORKERS):
     """Run fn for each repo, and yield the outcomes in the order of the jobs. A long repo doesn't hold up the others:
     as soon as a worker is free, it gets the next job. Outcomes that are ready early wait here for their turn."""
     from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
     from collections import deque
-    with ProcessPoolExecutor(max_workers=WORKERS,initializer=worker_limits) as pool:
+    with ProcessPoolExecutor(max_workers=workers,initializer=worker_limits) as pool:
         jobs = iter(jobs)
         queue,running = deque(),set()
         while True:
-            while len(running)<WORKERS and (job:=next(jobs,None)) is not None:
+            while len(running)<workers and (job:=next(jobs,None)) is not None:
                 future = pool.submit(fn,*job)
                 queue.append((job[0],future))
                 running.add(future)
