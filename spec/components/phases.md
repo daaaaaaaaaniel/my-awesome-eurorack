@@ -162,16 +162,16 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, after the fourth round of rules. The corrections from its review aren't built yet. They change no answer and no grade.)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 693990b67)
 
 | Condition | Met? | What is missing |
 |---|---|---|
 | 1. The program can read more modules than the old scripts | yes | 95 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
 | 2. No new wrong results | yes | In the 7 modules with another answer than in the main table, the program is right. See the table below. The review of the fourth round found no wrong answer |
-| 3. All kinds of results are as good as today or better | nearly | The corrections from the review of the fourth round |
-| 4. The data behind a result is right too | nearly | The same corrections. The check for missed components is built and finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component. `answers.tsv` names them |
-| 5. The program works reliably | nearly | A last complete run. On a very busy computer, some long PDFs weren't read. Since db9c15aa8, the program gives them more time and tries again |
-| 6. d has approved the change | no | d gets one short summary when 1 to 5 are met. It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
+| 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
+| 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
+| 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
+| 6. d has approved the change | no | d has got the short summary (2026-12-26). It also asks d about p1202 (`both`) and p1215 (`THT`): their boards only contain the maker's template, and their schematics aren't finished. The recommendation is that both stay blank |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
