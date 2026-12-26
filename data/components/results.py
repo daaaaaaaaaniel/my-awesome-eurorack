@@ -12,7 +12,7 @@ from common import (NOT_KNOWN, NOTHING_FOUND, Problem, atomic, code_stamp, diges
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
-from solder import bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
+from solder import answer_with_optional, bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = 'module answer reason source documents rest_tht nothing_found'.split()+REPORTING
@@ -299,24 +299,36 @@ def calculate(module,all_docs,all_parts,old,stamps):
 
     full=completed(parts)
     kind,selected,rows,reason=choose(docs,full)
-    named,rest=rows,[]
-    if kind in ('BOM','schematic'):
-        rows,rest=rest_as_tht(rows)
+    named=rows
+    optional=[r for r in named if 'optional' in marks_of(r)]
+    def rest_of(rows):
+        return rest_as_tht(rows) if kind in ('BOM','schematic') else (rows,[])
     chosen={key(d) for d in selected}
     fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
     selected_too=selected+[d for d in docs+helping if key(d) in fillers]
-    details=dict(evidence(docs,selected_too,excluded),rest_tht=join(rest))
+    details=evidence(docs,selected_too,excluded)
     shared=[d['document'] for d in selected if ' | ' in d['modules'] and d['same_hardware']!='yes']
     names=join(d['document'] for d in selected_too)
     layers=[d for d in docs if d['kind']=='gerbers']
-    settled=dict(evidence(docs,selected_too+layers,excluded),rest_tht=join(rest))
+    settled=evidence(docs,selected_too+layers,excluded)
     def answer():
-        result=dict(decided(),nothing_found=empty)
+        result,possible=decided(named)
+        if optional and result['answer']!='THT' and kind!='gerbers' and not reason:
+            other,needed=decided([r for r in named if 'optional' not in marks_of(r)])
+            counts=answer_with_optional({result['answer']} if result['answer'] else possible,{other['answer']} if other['answer'] else needed)
+            if counts=='needed':
+                result=other
+            elif not counts:
+                result=dict(result,answer='',reason='incomplete · nobody knows whether all SMD components are optional')
+        result=dict(result,nothing_found=empty)
         if empty and not result['answer']:
             nothing=result['reason'].startswith('not available')
             result['reason']=NOTHING_FOUND+' in a BOM' if nothing else result['reason']+' · '+NOTHING_FOUND+' in a BOM'
         return result
-    def decided():
+    def decided(named):
+        """The answer from these components, and every answer that is possible"""
+        rows,rest=rest_of(named)
+        possible=set()
         if reason:
             value,why='',reason
         elif kind=='gerbers':
@@ -331,17 +343,17 @@ def calculate(module,all_docs,all_parts,old,stamps):
                     more=[d for d in docs+helping if d['kind']==enough[1] and d['status']=='readable']
                     return dict(module=module,answer=value,reason='',source=join(enough),
                                 documents=join(d['document'] for d in selected_too+more),
-                                **dict(evidence(docs,selected_too+more,excluded),rest_tht=join(rest)))
+                                rest_tht=join(rest),**evidence(docs,selected_too+more,excluded)),possible
             if settled_by_gerbers(value,possible,docs,len(selected)):
                 return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
-                            documents=join(d['document'] for d in selected_too+layers),**settled)
-        return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details)
+                            documents=join(d['document'] for d in selected_too+layers),rest_tht=join(rest),**settled),possible
+        return dict(module=module,answer=value,reason=why,source=kind,documents=names,rest_tht=join(rest),**details),possible
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','kind_by_letters','variants','own_facts']
     schematics=[r for d in docs+helping if d['kind']=='schematic' and d['status']=='readable' for r in full.get(key(d),())] if kind=='BOM' else []
     reuse('answer',[stamps['answer'],empty,[[r[k] for k in ('component_kind','variants')] for r in schematics],kind,names,shared,details,reason,settled,
                     [[d[k] for k in ('document','status','gerbers')] for d in layers],
-                    [[p[k] for k in needed] for p in rows],[p['component_kind'] for p in named]],answer)
+                    [[p[k] for k in needed] for p in named]],answer)
     supplied=maker_supplied(docs,parts)
     drawings=[d for d in docs if d['kind'] in ('board','schematic')]
     reuse('boms',[stamps['boms'],supplied,evidence(docs,drawings,excluded),drawings,

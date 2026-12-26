@@ -18,7 +18,7 @@ BOARD = '''(kicad_pcb (footprint "R_0603" (layer "F.Cu") (attr smd)
 
 def work(name,seconds):
     time.sleep(seconds)
-    return seconds
+    return seconds,time.monotonic()
 
 
 class Update(unittest.TestCase):
@@ -123,11 +123,12 @@ class Update(unittest.TestCase):
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
 
     def test_a_long_repo_does_not_hold_up_the_others(self):
-        start = time.monotonic()
         done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))
-        self.assertLess(time.monotonic()-start,1.3)      # with the waiting, it would take 1.4 or more
+        finished = [d[1][1] for d in done[:-1]]
+        # If the others waited, only one of them would be ready before the long one. The order holds on a busy computer too.
+        self.assertGreater(sum(f<finished[0] for f in finished[1:]),1)
         self.assertEqual([d[0] for d in done],['long']+[f'short {i}' for i in range(5)]+['bad'])
-        self.assertEqual([d[1] for d in done[:-1]],[1]+[.2]*5)
+        self.assertEqual([d[1][0] for d in done[:-1]],[1]+[.2]*5)
         self.assertTrue(done[-1][2])
 
     def test_three_edits(self):

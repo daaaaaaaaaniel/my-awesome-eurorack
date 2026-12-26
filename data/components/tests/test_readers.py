@@ -121,6 +121,13 @@ class Readers(unittest.TestCase):
         self.out=common.Reading(self.words)
         rows=self.read('Ref,Order Qty.,Value\n"R1, R2",100,10k\nC1,50,1n\n')
         self.assertEqual([r.get('quantity') for r in rows],[None,None])
+        # A note beside the references. Below 'Order Qty.', nothing ever is the quantity.
+        self.out=common.Reading(self.words)
+        rows=self.read('2x 1n (C1, C2, optional, less noise)\n1x 10k (R1)\n'+'1x screw\n'*3,'README.md')
+        self.assertEqual([(r.get('maker_notes'),r.get('marks')) for r in rows[:2]],[('optional, less noise','optional'),(None,None)])
+        self.out=common.Reading(self.words)
+        rows=self.read('Customer #,Description,Order Qty.\nC7,capacitor,1\n,resistor,4\n,chip,0\n')
+        self.assertEqual([(r.get('references'),r.get('quantity')) for r in rows],[('C7',None),(None,'?')])
 
     def test_nothing_found(self):
         self.read('Ref,Value\n_2,jack\n_3,jack\n')

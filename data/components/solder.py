@@ -256,6 +256,15 @@ def bom_is_enough(bom,schematic,gerbers):
 
 
 # spec-beta.md: What if the documents are incomplete?
+# spec-beta.md: What if the SMD components are optional?
+def answer_with_optional(everything,needed):
+    """`everything` and `needed`: the answers that are possible with all components, and without the optional ones.
+    Returns which of the two counts, or nothing if nobody knows it."""
+    if needed=={'THT'}:
+        return 'needed'
+    return '' if 'THT' in needed and everything!={'THT'} else 'everything'
+
+
 def settled_by_gerbers(answer,possible,docs,boards):
     return not answer and 'THT' in possible and gerbers_show_tht(docs,boards)
 

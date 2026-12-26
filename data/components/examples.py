@@ -4,11 +4,11 @@
 import json
 import re
 
-from common import Words, is_number, pads
+from common import Words, is_number, is_optional, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
 from patterns import joined_rows, list_rows, name_reason, quantity, references, split_quantities, valkey
-from solder import bom_is_enough, builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
+from solder import answer_with_optional, bom_is_enough, builder_needs, completed, conclusions, rest_as_tht, rest_is_tht, settled_by_gerbers
 from tables import analyse
 
 from results import grade_from_placement, same_part, usable
@@ -197,6 +197,11 @@ def enough(bom,schematic,gerbers):
     return 'yes' if bom_is_enough(listed(bom),listed(schematic) if schematic else [],gerbers=='everything is THT') else ''
 
 
+def with_optional(everything,needed):
+    counts = answer_with_optional(set(everything.split(' or ')),set(needed.split(' or ')))
+    return dict(everything=everything,needed=needed).get(counts,'')
+
+
 def bare_board(value,description,notes):
     k,s,*_ = classifier.identify(dict(value=value,description=description,maker_notes=notes),'')
     return ' '.join(v for v in (k,s) if v)
@@ -216,6 +221,6 @@ RUN = dict(pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,
            left_out=left_out, newest=newest, answer=answer,
            answer_with_gerbers=answer_with_gerbers, chips_with_socket=with_socket, learned=learned, grade_from_placement=from_placement,
            heading=lambda name:(Words().heading(name) or '').replace('_',' '), is_number=lambda cell:'yes' if is_number(cell) else '',
-           list_rows=lambda lines:' / '.join('; '.join(v or '-' for v in row) for row in list_rows(lines.split(' / '))),
-           bom_is_enough=enough, bare_board=bare_board,
+           list_rows=lambda lines:' / '.join('; '.join(v or '-' for v in (row if row[3] else row[:3])) for row in list_rows(lines.split(' / '))),
+           bom_is_enough=enough, bare_board=bare_board, is_optional=lambda cell:'yes' if is_optional(cell) else '', answer_with_optional=with_optional,
            same_part=lambda first,second:'yes' if same_part(*(['' if v=='-' else v for v in re.fullmatch(r'(\S+) (.*) (\S+)',p).groups()] for p in (first,second))) else '')

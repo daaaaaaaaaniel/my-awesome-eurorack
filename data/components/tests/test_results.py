@@ -267,6 +267,21 @@ class Choice(unittest.TestCase):
         self.assertEqual(len(decide([board,bom],[part(board,'R1 R2'),open_row(),open_row(value='x')])['boms']['value']['files']),1)
         self.assertFalse(decide([board,bom],[part(board,'R1 R2'),open_row(quantity='2',count='2')])['boms']['value']['files'])
 
+    def test_optional_components(self):
+        board=doc()
+        def answer(*rows):
+            a=decide([board],list(rows))['answer']['value']
+            return a['answer'],a['reason']
+        smd,tht=part(board,'C1',marks='optional'),part(board,'R1',soldered='THT',mounting='THT')
+        self.assertEqual(answer(smd,tht),('THT',''))
+        self.assertEqual(answer(smd,part(board,'R2'),tht),('SMD',''))
+        value,why=answer(smd,tht,part(board,'R3',soldered='unknown',mounting=''))
+        self.assertEqual((value,'optional' in why),('',True))
+        self.assertEqual(answer(smd),('SMD',''))            # without it, nothing is left
+        # The grade and the generated BOM treat it like all others.
+        made=decide([board],[smd,tht])
+        self.assertEqual(made['grade/main.kicad_pcb']['value']['smd'],1)
+
     def test_bom_without_components(self):
         info=dict(doc('bom.csv','BOM'),has_parts=False,nothing_found=True)
         pt.select_documents([info])

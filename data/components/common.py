@@ -185,6 +185,12 @@ def reference_letters():
     return {r['letters'].upper() for r in read_table(LISTS/'reference-letters.tsv')}
 
 
+# crutch-beta.md: Components that the maker calls optional
+def is_optional(text):
+    """Does the word stand by itself, between commas or brackets?"""
+    return any(part.strip().casefold() in ('optional','opt') for part in re.split(r'[,()\[\]{}|]',text))
+
+
 class Words:
     def __init__(self, folder=LISTS):
         def rows(name):
@@ -462,6 +468,8 @@ class Reading:
                 self.warnings.add('unknown mounting ' + row.pop('mounting'))
         if w.left_out(row.get('value') or ''):
             marks.add('not fitted')
+        if any(is_optional(row.get(k) or '') for k in ('value','description','title','maker_notes')):
+            marks.add('optional')
         if marks:
             row['marks'] = ' | '.join(sorted(marks))
             if included and 'not fitted' in marks:

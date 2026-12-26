@@ -557,18 +557,18 @@ def eagle_placement(rows):
 # crutch-beta.md: BOMs written as lines
 LIST_LINE = re.compile(r'\s*(?:[-*.•·]\s*)?(\d{1,3}) ?[x×] +(\S.*)',re.I)
 ONE = r'(?:'+REF.pattern+r')(?:\s*-\s*(?:'+REF.pattern+r'|\d+))?(?!\w)'
-IN_BRACKETS = re.compile(r'\(\s*('+ONE+r'(?:[\s,;&]+'+ONE+r')*)[^)]*\)',re.I)
+IN_BRACKETS = re.compile(r'\(\s*('+ONE+r'(?:[\s,;&]+'+ONE+r')*)(?P<notes>[^)]*)\)',re.I)
 
 
 def list_rows(lines):
-    """Quantity, references and description of each line, or nothing if this isn't a BOM"""
+    """Quantity, references, description and notes of each line, or nothing if this isn't a BOM"""
     rows = []
     for line in lines:
         m = LIST_LINE.fullmatch(line) if '|' not in line else None
         if m:
             refs = IN_BRACKETS.search(m[2])
             rest = m[2][:refs.start()]+' '+m[2][refs.end():] if refs else m[2]
-            rows.append([m[1],refs[1].strip() if refs else '',' '.join(rest.split())])
+            rows.append([m[1],refs[1].strip() if refs else '',' '.join(rest.split()),refs['notes'].strip(' ,;&') if refs else ''])
     return rows if len(rows)>=5 else []
 
 
@@ -577,7 +577,7 @@ def text_tables(text, ext, notices=None):
         text = text.replace('`','')
     tables = eagle_bom(text) if ext=='txt' else []
     if ext in ('txt','md','markdown') and not tables and (rows:=list_rows(text.splitlines())):
-        tables = [[['Quantity','References','Description'],*rows]]
+        tables = [[['Quantity','References','Description','Notes'],*rows]]
     yield from tables
     if tables and ext=='txt':
         return              # all other lines don't belong to the table

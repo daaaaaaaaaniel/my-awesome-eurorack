@@ -270,11 +270,13 @@ def extract_tables(plan, kind, out):
             qty = quantity(raw)
             ordered = table['names'][table['keys'].index('ordered')] if 'ordered' in table['keys'] else ''
             if ordered:
-                qty = 1 if (quantity(cells.get('ordered','').removesuffix('.0')) or 0)>0 else None
                 fields = [f for f in fields if f[1]!='ordered']
             if raw and qty is None:
                 out.warnings.add('invalid quantity '+raw)
             refs = references(ref,qty) if kind=='BOM' else ([ref] if ref else [])
+            only_ordered = bool(ordered) and not refs and (quantity(cells.get('ordered','').removesuffix('.0')) or 0)>0
+            if only_ordered:
+                qty = 1
             # spec-beta.md: How many components does a row of a BOM stand for? (A quantity alone doesn't say what it is.)
             if not refs and (qty is None or kind!='BOM' or not any(v and k not in ('ignore','quantity') for _,k,v in fields)):
                 out.skipped += 1
@@ -285,7 +287,7 @@ def extract_tables(plan, kind, out):
             row = {}
             if kind=='BOM':
                 row['title'] = table['titles'][n-1]
-            if ordered:
+            if only_ordered:
                 row.update(quantity=NOT_KNOWN,notes=f"the quantity isn't known, only '{ordered}'")
             if qty is not None and refs and qty!=len(refs):
                 row['notes'] = f'the quantity is {qty}, but there are {len(refs)} references'
@@ -376,7 +378,7 @@ def analyse(headings,rows,words):
             issues[i]='quantities do not match most references'
         if not heads[i]:
             filled = [v for v in col if v]
-            if agrees or most(sum(map(multiple,filled)),len(filled)):
+            if not ordered_quantity(names[i]) and (agrees or most(sum(map(multiple,filled)),len(filled))):
                 forms[i].add('quantity')
     if shaped:
         for i,key in enumerate(keys):
@@ -493,11 +495,15 @@ def with_own_quantities(table,words):
 
 
 # spec-beta.md: How many components does a row of a BOM stand for? (What somebody has ordered)
+def ordered_quantity(name):
+    return bool(re.fullmatch('order(?:ed)?(?:qty|quantity)|(?:qty|quantity)order(?:ed)?',norm(name)))
+
+
 def with_ordered(table):
     keys = table['keys']
-    if 'reference' in keys or 'quantity' in keys:
+    if 'quantity' in keys:
         return table
-    found = [i for i,n in enumerate(table['names']) if keys[i] is None and re.fullmatch('order(?:ed)?(?:qty|quantity)|(?:qty|quantity)order(?:ed)?',norm(n))]
+    found = [i for i,n in enumerate(table['names']) if keys[i] is None and ordered_quantity(n)]
     return dict(table,keys=[k if i not in found[:1] else 'ordered' for i,k in enumerate(keys)]) if found else table
 
 
