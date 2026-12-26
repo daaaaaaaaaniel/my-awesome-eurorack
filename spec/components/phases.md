@@ -141,7 +141,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
   - **A check for misread values.** Whenever step 2 changes, an agent compares samples with the makers' documents.
   - **A connection to the main table** (`eurorack-open-source.csv`). The script that builds the main table starts the component program. For each module, it takes three results from it: the THT/SMD answer, the assembly grade of each board and a link to the generated BOMs (d, 2026-12-24). The grades of all boards stand in one cell, for example `main: parts-identified, control: no-smd`, or `control: missing` if a board has no grade. So the main table gets more columns. The numbers that are shown as evidence, such as the number of SMD components, come from the parts table.
     - **THT/SMD answers that were worked out by hand** stay, whether a person or Claude worked them out (d, 2026-12-25). Fields that somebody left blank on purpose stay blank too. All of them are in `data/components-by-hand.tsv`, and [the program reads this table](spec-beta.md#what-if-somebody-has-worked-out-the-answer-by-hand). Many old answers don't say who worked them out. Then the table says so, and doesn't guess.
-  - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23).
+  - **A look at every changed answer.** New answers are written on a branch. Before they are merged into `main`, an agent explains each difference: is it an improvement or a mistake? The maker's document decides (d, 2026-12-23). For the answers of the switch, d has [limited this check](#who-has-looked-at-the-changed-answers) (2026-12-26).
 - **What it perhaps adds, or else a later version:**
   - **Parts that are connected with wires** ([issue 28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28)). Some jacks, pots, switches and LEDs aren't soldered to the board, but connected to it with wires. d, 2026-12-22: 'These are truly parts of the module, but they're connected by wires instead of PCB mounting. These should be included in the BOM.' This belongs to 'a future phase, potentially the beta' (d, 2026-12-24). The program already counts such a part if its footprint says that it is for wires, and [crutch-beta.md](crutch-beta.md#panel-hardware-that-looks-like-something-else) says how it recognises it. All others are still missing.
     - **What makes it difficult:** one pad isn't one part. A pot has two or three pads, a pad for ground has no part of its own, and some wires only lead to another board of the module. Pads for testing look the same, but aren't parts. Often the file doesn't say which part a pad belongs to.
@@ -168,7 +168,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
-| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. Before the answers reach `main`, [an agent has to look at each of them](#who-has-looked-at-the-changed-answers) |
+| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [An agent checks 17 of them](#who-has-looked-at-the-changed-answers) before they reach `main` |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
@@ -212,14 +212,15 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 
 ### Who has looked at the changed answers?
 
-Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. An agent has to have looked at each of them in the maker's documents before they reach `main`.
+Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). d was answering a sentence about the 17 least certain ones, so the fork has asked whether d meant these. They are the answers that rest on a BOM without any part that is called SMD.
 
 | Modules | Who has looked, and at what |
 |---|---|
 | the 22 new answers that rest on gerbers | the check of 2026-12-25 above: a second reader found no flat pads |
 | p200, p207, p319, p331, p333, p335, p419, p608, p617, p620, p622, p624, p626, p628, p634 and p637 | the review of the third round, by somebody who hadn't written the rules (2026-12-25). All are right |
 | p404 | the fork, with the README and the gerbers (2026-12-25) |
-| the other 54 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. A new helper checks them now (begun 2026-12-26), and first of all those that rest on a BOM without any part that is called SMD. p200 and p207 are such cases too, so it looks at them again |
+| 15 of the 17 least certain answers | a new helper checks them now (begun 2026-12-26). The other two are p200 and p207, so it looks at these again |
+| the other 39 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. They aren't checked again if the 17 are all good |
 
 p1202 and p1215 aren't in this table, because they stay blank.
 
