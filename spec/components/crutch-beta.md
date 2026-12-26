@@ -280,7 +280,7 @@ A semicolon separates two columns, and ` / ` separates two rows.
 
 Rows without a reference don't count here. If both are true, all numbers in this place are quantities, also those that don't match and those in rows without a reference. They count as the quantity of the row, unless the table has a column for it.
 
-**Rows in which the column for the quantity is empty:** a table can have a column for the quantity, and only in some rows of a PDF, the number has slipped into the next column, as in `6 B10K` or `2 D1, D2`. If this column is empty in a row, and the value or the reference begins with a number and a space, the number is the quantity of this row, if it is equal to the number of references. In the value, this only counts if the rest doesn't begin with a unit, as in `1 uF` or `1 uF 50V`. In the reference, names count too, as in `2 CV_LEVEL, OFFSET`, if they contain no small letters or have a number. `0 Transistors` and `1 Transistors` are titles.
+**Rows in which the column for the quantity is empty:** a table can have a column for the quantity, and only in some rows of a PDF, the number has slipped into the next column, as in `6 B10K` or `2 D1, D2`. If the table has several such columns, the one directly in front of the references counts. If this column is empty in a row, and the value or the reference begins with a number and a space, the number is the quantity of this row, if it is equal to the number of references. In the value, this only counts if the rest doesn't begin with a unit, as in `1 uF` or `1 uF 50V`. In the reference, names count too, as in `2 CV_LEVEL, OFFSET`, if they contain no small letters or have a number. `0 Transistors` and `1 Transistors` are titles.
 
 **What it gets wrong:** if every row has only one reference, and the table has no column for the quantity, the number stays in the value.
 
@@ -975,6 +975,32 @@ THT chips aren't enough, because many makers combine DIP chips with SMD resistor
 **Pattern:** a number in the field `part_number` counts as full if it has at least six characters and contains both a letter and a digit. Spaces and capital letters make no difference. The fields `lcsc`, `mouser`, `digikey` and `tayda` always contain full numbers.
 
 **What it gets wrong:** `1N4148` and `TL074CN` both count as full, but the first one is sold in several packages. If the boards of several makers show different packages, the field stays blank. But if only one board shows the part, the program takes its package.
+
+## Numbers that don't fit the value
+
+**Gap:** the program only fills in something from other modules if [the number fits the component's value](spec-beta.md#what-can-other-modules-show). But makers write the same value in different ways, and some of the other makers can be wrong too.
+
+**Pattern:**
+
+- **What counts as a value:** the number at the beginning with its prefix or unit, such as `4.7k` in `4.7k_0603` or `100n` in `100nF X7R`. The program compares it as in [the spelling of values](#spelling-of-values-and-references), so `4.7k_0603` is the same as `4700`. A number without a prefix or a unit only counts for a resistor, because `0.1` can mean 0.1 µF for a capacitor.
+- **Which value belongs to a number:** the one that most of the other makers give for it. The component's own maker doesn't count. If two values have equally many makers, both are right.
+- **If there is nothing to compare,** for example because the value is a name such as `TL072`, the number counts as fitting.
+
+**What it gets wrong:** if only one other maker has the number, and this maker is wrong, the program fills in nothing, although the number is right.
+
+### Examples: `number_fits(value, reference, others)`
+
+| value | reference | others | result | Remark |
+|---|---|---|---|---|
+| `4.7k_0603` | R1 | 4700, 4k7 | yes | |
+| `10u` | C10 | 100k, 100k | | seen in p376 |
+| `1k6` | R15 | 1.5k | | seen in p369 |
+| `100k` | R3 | 100k, 100k, 47k | yes | one maker is wrong |
+| `10k` | R3 | 10k, 12k | yes | equally many makers |
+| `0.1` | C1 | 100n | yes | can't be compared |
+| `TL072` | U1 | TL072CDR | yes | can't be compared |
+
+In `others`, there is one value for each of the other makers.
 
 ## Names of footprints on other boards
 
