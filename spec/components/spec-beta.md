@@ -60,11 +60,11 @@ If something changes, the program makes only those things again that are made fr
 | 1. Find (`find.py`) | local repo | finds the documents among all the files | local repo, repo index, `places.tsv`, `skips.tsv`, `agent-paths.tsv` | document list (`documents.tsv`) |
 | 2. Extract (`extract.py`) | document | reads the document and saves the relevant information about its components | document list, documents | saved components (`saved/`), extraction report (`extraction-report.tsv`) |
 | 3. Build the parts table (`parts_table.py`) | module | brings together the components from the module's documents, and works out what each one is | document list, saved components, extraction report | parts table (`parts-table.tsv`), `part-numbers.tsv`, `module-documents.tsv` |
-| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
+| 4. Work out the results (`results.py`) | module | draws conclusions from the parts table | parts table, `module-documents.tsv`, `by-hand.tsv` | THT/SMD answers (`answers.tsv`), generated BOMs (`generated-boms/`, `generated-boms.tsv`), assembly grades (`grades.tsv`) |
 
 The program makes everything in the last column, and writes it into its output folder. For us, this is `data/components/current/`. Every run uses this folder and brings it up to date.
 
-Everything else comes from the input folder, except for the word lists. The input folder contains the repo index of each maker's repo and three tables. `places.tsv` says which folder or files each module has. `skips.tsv` names folders and files that don't belong to any module. `agent-paths.tsv` has patterns for files that the program never opens. Our other scripts fill the input folder, but we decide ourselves what stands in `places.tsv`, `skips.tsv` and the word lists. [phases.md](phases.md#the-form-of-the-input) describes the exact form of the input.
+Everything else comes from the input folder, except for the word lists. The input folder contains the repo index of each maker's repo and four tables. `places.tsv` says which folder or files each module has. `skips.tsv` names folders and files that don't belong to any module. `agent-paths.tsv` has patterns for files that the program never opens. `by-hand.tsv` has [the THT/SMD answers that somebody has worked out by hand](#what-if-somebody-has-worked-out-the-answer-by-hand). Our other scripts fill the input folder, but we decide ourselves what stands in `places.tsv`, `skips.tsv` and the word lists. [phases.md](phases.md#the-form-of-the-input) describes the exact form of the input.
 
 The program works on several local repos at the same time. If it fails on one of them, it continues with the others. For the local repo that failed, the results of the last successful run stay in use. If a run is interrupted, the next run continues with the local repos that weren't finished.
 
@@ -657,8 +657,6 @@ Sometimes the documents allow more than one possibility. For example, a BOM name
 
 Panel hardware and gerbers alone say little about a module. So the program uses them for an answer only if no board, schematic or BOM of the module is missing or unreadable. For gerbers, this also holds if they settle something that another document leaves open, because the missing document could show a further board.
 
-`answers.tsv` contains the answer for each module, the documents that it comes from, also those that only filled a gap, the BOMs and schematics whose open components counted as THT because of the rest, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, the files that were left out as solder stencils or front panels, and the reason if it is blank.
-
 ### When isn't a BOM enough for `THT`?
 
 Some modules come with SMD components that the factory has already soldered. Their BOM often only lists what the builder adds, such as jacks, pots and pin headers, and doesn't mention the rest. In p1120, for example, the build guide speaks of pre-installed SMD parts, but the BOM doesn't name them. Such a BOM looks as if everything were THT.
@@ -708,6 +706,80 @@ Otherwise, the answer stays blank, and the reason says that the BOM could be inc
 | `42 other SMD, 1 chip` | `everything is THT` | | the document names SMD components, so `THT` isn't possible |
 | `9 other THT, 3 other` | `flat pad` | | the flat pad could be a test point |
 
+### What if somebody has worked out the answer by hand?
+
+Some right answers come from something that the program can't read, such as a drawing. In other cases, d has decided something else than the rules say. These answers are in `data/components-by-hand.tsv`. The script that fills the input folder copies what the program needs from it into `by-hand.tsv`.
+
+**An entry counts as long as it is in the table.** The program still works out its own answer, and saves it beside the one that counts. d said about this: 'if the program disagrees with the hand results, then the table should record the correct answer, but the program doesn't necessarily need to be updated' (2026-12-25). If the program turns out to be right, somebody deletes the entry.
+
+- **`blank` in an entry** means that somebody left the answer empty on purpose. Then it stays empty, also if the program has one.
+- **Entries that somebody has to look at:** `answers.tsv` and the report name the module if one of these is true:
+  - The program has an answer, and it is another one than in the entry. This doesn't hold if the same answer is in the field `rejected`, because then somebody has already checked it and found it wrong.
+  - A document that the entry rests on has changed or isn't there any more. The script that fills the input folder finds this out and writes it into `by-hand.tsv`.
+- **If the program has no answer,** there is nothing to look at. The entry exists because of such cases.
+- **Entries never count for anything else.** They change neither the parts table nor the grades or the generated BOMs.
+- **Whoever checks how good the program is,** looks at its own answer and never at the one that counts. This also holds for the tests. Otherwise, an answer by hand would look like a success of the program.
+
+### Examples: `final_answer(program, by_hand, rejected)`
+
+| program | by_hand | rejected | result | Remark |
+|---|---|---|---|---|
+| THT | | | THT | no entry |
+| | THT | | THT | as in p1267 |
+| THT | THT | | THT | |
+| SMD | THT | | THT, look | |
+| SMD | THT | SMD | THT | somebody has already looked |
+| both | THT | SMD | THT, look | the program has found yet another answer |
+| THT | blank | | blank, look | |
+| | blank | | blank | |
+
+`look` means that `answers.tsv` and the report name the module.
+
+### What if the documents are only on a web page?
+
+The program only reads the makers' repos, so it can't read anything of p1146 and p1265. But every module needs a line in the results, because otherwise nobody would know why it is missing. In `places.tsv`, the field `repo` is empty for such a module. It gets the answer by hand if there is one, and otherwise a blank with the reason 'the documents are only on a web page'. For its grade and its generated BOMs, the same reason stands in `grades.tsv` and `generated-boms.tsv`.
+
+### What is in `answers.tsv`?
+
+There is one line for each module. An empty field means that there is nothing to say.
+
+| Field | What it contains |
+|---|---|
+| `answer` | the answer that counts, or nothing |
+| `by` | who the answer comes from, also if it is blank: `program`, or what the entry says, so `d`, `Claude` or `not recorded` |
+| `program_answer` | what the program itself says |
+| `reason` | why the program has no answer |
+| `reason_by_hand` | the reason in the entry |
+| `look` | why somebody has to look at the entry: the program's other answer, or the document that has changed |
+| `smd`, `smd_chips`, `tht`, `tht_chips`, `panel_hardware`, `unclear` | how many components the program's own answer rests on, see below |
+| `grade`, `grade_reason` | [one grade for the whole module](#which-grade-does-the-whole-module-get), or why there is none |
+| `commit` | the commit of the maker's repo that the results come from. If the module has files in several repos, ` \| ` stands between the commits |
+| the other fields | the documents that the program's answer comes from, also those that only filled a gap, the BOMs and schematics whose open components counted as THT because of the rest, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels |
+
+**The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
+
+- **Each component is in only one of these four:**
+  - `smd`: all SMD components, also SMD panel hardware, because the answer treats it in the same way
+  - `tht`: all THT components except for panel hardware. Sockets of chips are in here too
+  - `panel_hardware`: the panel hardware that isn't SMD
+  - `unclear`: components of which the program doesn't know whether they are SMD or THT, or whether the builder needs them. If only the kind is unknown, the component is in `smd` or `tht`
+- **`smd_chips` and `tht_chips`** are the chips among `smd` and `tht`. Sockets don't count here, so a chip and its socket aren't counted as two chips.
+- **Components that are `SMD or THT`** are in `tht` if the answer is `THT`, and otherwise in `smd`.
+- **What isn't counted:** accessories, everything that is `not a component`, components that the builder doesn't need, and optional components that the program has left out for the answer.
+- **If the references and the quantity don't match,** the number of references counts here.
+- **If only gerbers show the answer,** all six fields are empty, because gerbers don't show components. The same holds for a module whose documents are only on a web page.
+
+### Examples: `component_numbers(components, answer)`
+
+| components | answer | result | Remark |
+|---|---|---|---|
+| `30 SMD other, 4 SMD chip, 12 THT panel hardware` | SMD | smd 34, smd_chips 4, tht 0, tht_chips 0, panel_hardware 12, unclear 0 | |
+| `1 SMD panel hardware, 8 THT panel hardware` | SMD | smd 1, smd_chips 0, tht 0, tht_chips 0, panel_hardware 8, unclear 0 | an SMD LED |
+| `20 THT other, 3 THT chip, 3 THT chip socket, 2 THT transistor` | THT | smd 0, smd_chips 0, tht 28, tht_chips 3, panel_hardware 0, unclear 0 | |
+| `10 THT other, 5 SMD or THT other` | THT | smd 0, smd_chips 0, tht 15, tht_chips 0, panel_hardware 0, unclear 0 | |
+| `10 SMD other, 5 SMD or THT other` | SMD | smd 15, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 0 | |
+| `10 SMD other, 2 unknown other` | SMD | smd 10, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 2 | |
+
 ## Generated BOM
 
 Somebody who wants to order the components of a module needs a BOM, but not every maker publishes one. And some BOMs only list a few of the components, for example only the THT parts, because a factory solders the others. If a module has no usable BOM from the maker, the program makes one from the board or schematic. The maker's BOM is usable if it names most of the components. [This pattern](crutch-beta.md#boms-that-name-only-a-few-components) says how the program checks that.
@@ -725,6 +797,8 @@ Somebody who wants to order the components of a module needs a BOM, but not ever
 - If a board or a schematic has no component that belongs in a BOM, the program makes none from it.
 - `generated-boms.tsv` has one line for each module. It names the generated BOMs, or says why there are none, for example because the maker has published a BOM.
 - `generated-boms/` has one folder for each module, named after the module's number. So one link leads to all generated BOMs of a module, however many there are.
+
+- If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file. So `1/4"` becomes `"1/4"""`. Otherwise, GitHub couldn't show the table. The value itself doesn't change. Every script that reads a generated BOM has to read it in this way. In all our other tables, quotation marks have no special meaning.
 
 A generated BOM can only contain what is on the board or in the schematic. Knobs, cables and often the panel aren't there.
 
@@ -751,6 +825,24 @@ The program gives each board that it uses a grade of its own (d, 2026-12-24), be
 
 `grades.tsv` has one line for each board, and one for each module without a board that the program can read. It contains the name of the board, the grade or the reason why there is none, whether the board is new, the number of SMD components, the number of components that are unclear, how many of them the placement file doesn't name, how many of them have a number and from which shop, and what the maker would have to add for a better grade.
 
+### Which grade does the whole module get?
+
+Somebody who looks for modules that a factory can assemble needs one grade for each module and not for each board. So `answers.tsv` has one. The program works it out from the module's lines in `grades.tsv`:
+
+- **Usually,** it is the lowest grade of all boards that have SMD components, because the factory needs all of them. `needs-cleanup` is the lowest, then comes `cpl-ready`, and `parts-identified` is the highest.
+- **`no-smd`** only if no board has SMD components for the factory.
+- **If one of the boards has no grade,** for example because its file is missing, the module has none either. `grade_reason` then names the board and says why. If the module has no board, the reason in `grades.tsv` counts.
+
+### Examples: `module_grade(boards)`
+
+| boards | result | Remark |
+|---|---|---|
+| `main: parts-identified, control: no-smd` | parts-identified | |
+| `main: parts-identified, control: cpl-ready` | cpl-ready | |
+| `main: cpl-ready, control: needs-cleanup` | needs-cleanup | |
+| `main: no-smd, control: no-smd` | no-smd | |
+| `main: parts-identified, control: missing` | | `grade_reason` is `control: missing` |
+
 ### Examples: `grade_from_placement(components)`
 
 | components | result | Remark |
@@ -766,7 +858,7 @@ These examples are for a module without a readable board. `unclear` means that n
 
 # When the program runs again
 
-`python3 data/components/update.py` runs all four steps. Without other instructions, it reads the input from `data/components/input/` and writes the results into `data/components/current/`. For a trial, `--input` and `--output` name other folders. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
+`python3 data/components/update.py` runs all four steps. Without other instructions, it reads the input from `data/components/input/` and writes the results into `data/components/current/`. For a trial, `--input` and `--output` name other folders. Usually only a few things have changed since the last run, and the program does only the work that these changes require. To know what has changed, it saves a fingerprint of everything that an outcome was made from: the documents, `places.tsv`, `skips.tsv`, `agent-paths.tsv`, `by-hand.tsv`, the word lists and the scripts. If all of these are the same as in the last run, the program keeps the outcome. It only tries again to read the documents that it couldn't read (see [Three principles](#three-principles)).
 
 | What has changed | What the program does |
 |---|---|
@@ -774,9 +866,10 @@ These examples are for a module without a readable board. `unclear` means that n
 | We have changed how the program reads BOMs | It reads all BOMs again, but no other documents. Then it updates the modules whose saved components have changed |
 | We have changed a rule or a word list that only step 3 or 4 uses | It doesn't read any document. It repeats step 3 or 4 |
 | We have changed the entry of a module in `places.tsv`, for example its folder | It reads the documents in that folder that it hasn't read before. Then it updates this module, and every module that shares a document with it now or did before |
+| Somebody has changed an answer by hand | It only updates the line of this module in `answers.tsv` |
 | Our other scripts have added a copy of a missing document | It reads the document and updates the modules that use it |
 
-The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. So better rules can change results, and that is intended (d, 2026-12-23).
+The same documents, word lists and scripts always give the same results, on every computer. Only for a document that is missing or unreadable now, the results also depend on what an earlier run has saved. If a result is wrong, we correct the rule or the word list that caused it, not the result itself. The only exception are [THT/SMD answers by hand](#what-if-somebody-has-worked-out-the-answer-by-hand). So better rules can change results, and that is intended (d, 2026-12-23).
 
 **The results of the run before** stay in `data/components/previous/`, so that we can compare the two (d, 2026-12-25). The next run replaces them. The program keeps only this one older run by itself, to save disk space, and it never reads it.
 
