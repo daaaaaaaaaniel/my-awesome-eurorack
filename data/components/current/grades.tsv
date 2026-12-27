@@ -388,8 +388,8 @@ p1085	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	no-smd		0	0	0	0	0
 p1086	Development/Eurorack Set 9/RectangularThing-LEDs.brd	cpl-ready		22	0	22	22	9	0	0	9	0	0	0		add a part or order number for 13 SMD parts		Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-2.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS.csv	no			
 p1086	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	cpl-ready		263	0	263	263	250	4	0	250	0	0	4		add a part or order number for 13 SMD parts		Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-2.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS.csv	no			
 p914	Production/TINRS - Tuesday (third batch).brd	cpl-ready		105	0	105	105	34	34	1	0	0	0	34		add a part or order number for 71 SMD parts			no			
-p915	Production/TINRS - Wobbler (third batch).brd	cpl-ready		106	0	106	106	34	34	1	0	0	0	34		add a part or order number for 72 SMD parts			no			
-p916	Production/TINRS - Edgecutter r2 (first bodge).brd	cpl-ready		119	0	119	119	34	34	1	0	0	0	34		add a part or order number for 85 SMD parts			no			
+p915	Production/TINRS - Wobbler (third batch).brd	cpl-ready		106	0	106	106	34	34	1	0	0	0	34		add a part or order number for 72 SMD parts		Development/Eurorack Set 8 - Second Production Run/Wobbler_Rev1.csv	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	cpl-ready		119	0	119	119	34	34	1	0	0	0	34		add a part or order number for 85 SMD parts		Development/Eurorack Set 8 - Second Production Run/Edgecutter.csv	no			
 p917	Production/BigBus_Error_rev2.brd	cpl-ready		15	0	15	15	0	0	0	0	0	0	0		add a part or order number for 15 SMD parts			no			
 p918	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	needs-cleanup		158	0	158	158	0	0	0	0	0	0	0		mark every SMD footprint as SMD in KiCad or supply a matching placement file			no			
 p57	Modules/AxB/kicad/AxB_Front.kicad_pcb	no-smd		0	0	0	0	0	0	0	0	0	0	0					no			

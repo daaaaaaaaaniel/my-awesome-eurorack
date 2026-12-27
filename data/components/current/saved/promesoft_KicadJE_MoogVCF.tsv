@@ -209,3 +209,103 @@ promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schemati
 promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	C406, C407	2	10n opt	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
 promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	R411, R406, R433	3	5k6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
 promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	R428	1	27k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C201, C204	2	10u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C202, C203, C205, C206, C302, C304, C402, C404	8	100n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C207, C208, C209, C210	4	47n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C211, C212	2	10u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C213	1	Opt_220u	CP_Radial_D10.0mm_P5.00mm	0	2				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C214	1	22u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C215	1	100p	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D201, D202, D301, D302, D401, D404	6	1N1007	D_SOD-123	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D203, D204, D205, D206, D207, D208, D209, D210	8	Zener	D_MiniMELF	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	H201, H202, H203, H204, H401, H402	6			0	9				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J201	1	CV2	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J203	1	CV1	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J204	1	Out VCF	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	P201, P301, P401	3	Doepfer_Power_10pin	IDC-Header_2x05_Pitch2.54mm_Straight	0	10				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q201, Q208, Q209, Q210, Q401	5	UMX1N	UMX1N_UMT6_DualNPN	6	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q202, Q203, Q204, Q205, Q206, Q207, Q211, Q402	8	SS9014	SOT-23_Handsoldering	3	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q212	1	SS9015	SOT-23_Handsoldering	3	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R201, R229	2	330R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R202, R203, R207, R216, R222, R228, R240, R318	8	1K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R204, R205, R209, R241	4	OPEN	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R206, R210, R213, R224	4	150R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R208, R211, R301, R306, R315, R432	6	0R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R212, R302, R307, R316, R435	5	Open	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R214	1	180R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R215	1	22R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R217, R218, R221	3	120k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R219, R220, R426, R430	4	56k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R223, R309, R401, R405	4	10k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R225, R239, R402, R404	4	470R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R226, R227, R313, R322	4	47k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R230, R232	2	270k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R231	1	1k2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R233	1	220R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R234, R238, R243, R412, R418, R422, R439, R440	8	100k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R235, R303, R414	3	680R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R236	1	150k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R237	1	1k8	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV201	1	50k_emphasis	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV202, RV401	2	1k	Bourns3296WV	0	3				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV203	1	50k_CV1	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV204	1	10k_Freq	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV205	1	500R	Bourns3296WV	0	3				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	TP201, TP202, TP401	3			1	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J202	1	Input2	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J205	1	Input1	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV206	1	50k_CV2	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	U201, U301, U401	3	TL072	AJ_SO-8_5.3x6.2mm_P1.27mm	8	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D211, D405	2	LED	LED_0805_2012Metric	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R242	1	12K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV207	1	10k	Bourns3296WV	0	3				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C301, C303, C401, C403	4	1u	C_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C305	1	10n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C306	1	10u_N/A	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C307	1	1u	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C308	1	10n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D303, D304, D305	3	1N4148	D_SOD-123	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D306, D307, D402, D403, D406, D407	6	1N1007	D_SOD-123	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J301	1	ADSRGate	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J302	1	ADSR	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q301	1	SI2302	SOT-23_Handsoldering	3	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q302, Q303	2	MMBT3904	SOT-23_Handsoldering	3	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	Q304	1	MMBT3904	SOT-23_Handsoldering	3	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R304	1	120R_N/A	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R305	1	4k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R308, R319	2	100R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R310, R311	2	22k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R312, R321, R421, R423	4	22k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R314	1	1M	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R317	1	1M2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R320	1	10R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV301	1	1M Attack	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV302	1	1M Decay	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV303	1	10k Sust	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV304	1	1M Release	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	SW302	1	Gate	SW_PUSH_6mm	0	4				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	U302	1	TLC555	AJ_SO-8_5.3x6.2mm_P1.27mm	8	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	SW301	1	SW_DPDT_x2	Johansen_engineering_logo_20mm	0	0				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C405	1	1u/0R	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C406, C407	2	10n opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	C408	1	22u Opt	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	D408, D409, D410, D411, D412, D413, D414, D415, D416, D417, D418, D419, D420, D421, D422, D423, D424, D425, D426, D427	20	LL4148	D_MiniMELF	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J401	1	CV	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J402	1	Output	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J403	1	VCA Out	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	J404	1	Input	PJ301SM	0	3				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R403	1	12K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R406, R411, R433	3	5k6	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R407, R408	2	15k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R409, R415	2	100k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R410, R413	2	10k 1%	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R416, R419, R424, R425, R427, R429, R431, R434, R438	9	15k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R417	1	68k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R420, R437	2	33k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R428	1	27k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	R436	1	2k7	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV402	1	100k CV	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV403	1	100k Range	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV404	1	50k	Bourns3296WV	0	3				bottom														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	RV405	1	100k Shape	Potentiometer_China_RK09_Single_Vertical_AJ	0	5				top														
+promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	U402	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				bottom														

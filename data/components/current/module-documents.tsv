@@ -227,9 +227,11 @@ p180	AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	yes	
 p180	AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	yes		no	p180	readable		no	no				no	
 p180	AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	yes		no	p180	readable		no	no				no	
 p180	AudioMorphology/Europi	kicad/europi_main_v2/front panel gerbers/	gerbers	no	front panel	no	p180	readable		no	no			unknown	no	
+p181	AudioMorphology/Europi	hardware/bom.ods	BOM	no	no components found	no	p181 | p182	readable		no	no				no	
 p181	AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	yes		no	p181	readable		no	no				no	
 p181	AudioMorphology/Europi	kicad/minion/minion.sch	schematic	yes		no	p181	readable		no	no				no	
 p181	AudioMorphology/Europi	kicad/minion/minion_frontpanel.sch	schematic	yes		no	p181	unreadable	incomplete legacy schematic	no	no				no	
+p182	AudioMorphology/Europi	hardware/bom.ods	BOM	no	no components found	no	p181 | p182	readable		no	no				no	
 p182	AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	yes		no	p182	readable		no	no				no	
 p182	AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	yes		no	p182	readable		no	no				no	
 p182	AudioMorphology/Europi	kicad/midi_minion/midi_minion_frontpanel.sch	schematic	yes		no	p182	unreadable	incomplete legacy schematic	no	no				no	
@@ -1822,8 +1824,10 @@ p914	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third b
 p914	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	yes		no	p914	readable		no	no				no	
 p914	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	yes		no	p914	readable		no	no				no	
 p914	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).zip	gerbers	yes		no	p914	readable		no	no			unknown	no	
+p915	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 8 - Second Production Run/Wobbler_Rev1.csv	unknown	yes		no	p915	unreadable	invalid delimited text	no	no				no	
 p915	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	yes		no	p915	readable		no	no				no	
 p915	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	yes		no	p915	readable		no	no				no	
+p916	ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 8 - Second Production Run/Edgecutter.csv	unknown	yes		no	p916	unreadable	invalid delimited text	no	no				no	
 p916	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	yes		no	p916	readable		no	no				no	
 p916	ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	yes		no	p916	readable		no	no				no	
 p917	ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	no	old version	no	p917	readable		no	no				no	
@@ -6051,6 +6055,7 @@ p524	nickajeglin/Eurorack-pcbs	analog logic module/logiverter.kicad_pcb-bak	boar
 p524	nickajeglin/Eurorack-pcbs	analog logic module/logiverter.sch	schematic	yes		no	p524	readable		no	no				no	
 p524	nickajeglin/Eurorack-pcbs	analog logic module/mouser project.txt	unknown	yes		no	p524	missing	no local copy	no	no				no	
 p525	nickajeglin/Eurorack-pcbs	util_LFO/Gerbers/	gerbers	yes		no	p525	readable		no	no			at least one flat pad	no	
+p525	nickajeglin/Eurorack-pcbs	util_LFO/ibom.html	iBOM	yes		no	p525	readable		no	no				no	
 p525	nickajeglin/Eurorack-pcbs	util_LFO/util_LFO.kicad_pcb	board	yes		no	p525	readable		no	no				no	
 p525	nickajeglin/Eurorack-pcbs	util_LFO/util_LFO.sch	schematic	yes		no	p525	readable		no	no				no	
 p526	nickajeglin/Eurorack-pcbs	util_LFO/util_lfo_stripboard.kicad_pcb	board	yes		no	p526	readable		no	no				no	
@@ -6443,11 +6448,14 @@ p299	polykit/vco-1	vco.brd	board	yes		no	p299	readable		no	no				no
 p299	polykit/vco-1	vco.sch	schematic	yes		no	p299	readable		no	no				no	
 p1065	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	board	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p1065	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	yes		no	p1065 | p1066 | p1067	readable		no	no				no	KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_MoogVCF_revB.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_ADSR.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_WaveFolder.sch
+p1065	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p1066	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	board	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p1066	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	yes		no	p1065 | p1066 | p1067	readable		no	no				no	KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_MoogVCF_revB.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_ADSR.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_WaveFolder.sch
+p1066	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p1067	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb	board	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p1067	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch	schematic	yes		no	p1065 | p1066 | p1067	readable		no	no				no	KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_MoogVCF_revB.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_ADSR.sch | KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_WaveFolder.sch
 p1067	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/KicadJE_Yousynth_ADSR_empty.sch	schematic	no	no components	no	p1067	readable		no	no				no	
+p1067	promesoft/KicadJE_MoogVCF	KicadJE_MoogVCF_1_revB/bomRevA/ibom.html	iBOM	yes		no	p1065 | p1066 | p1067	readable		no	no				no	
 p300	ramphands/Exits	gerbers/	gerbers	yes		no	p300	readable		no	no			at least one flat pad	no	
 p300	ramphands/Exits	gerbers/Board A/	gerbers	yes		no	p300	readable		no	no			at least one flat pad	no	
 p300	ramphands/Exits	gerbers/Board B/	gerbers	yes		no	p300	readable		no	no			at least one flat pad	no	
