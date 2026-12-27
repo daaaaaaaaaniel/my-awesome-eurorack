@@ -9,7 +9,7 @@ put(R.BACK + "/sources/o/r/board.kicad_pcb", b"board"); put(R.BACK + "/sources/o
 json.dump([{"source_repo": "other/repo", "source_git_blob": R.blob_hash(b"same text"), "destination": "sources/other/repo/t.txt"}], open(R.BACK + "/ASSET-MANIFEST.json", "w"))
 put(f"{R.STORE}/trees/o/r@{REF}", ("# x\n" + "".join(f"{R.blob_hash(d)}\t{p}\n" for p, d in F.items())).encode())
 def fake(repo, ref, path): got.append(path); return F[path]
-R._download = fake
+D0 = R._download; R._download = fake
 def get(p): got.clear(); return R.get("o/r", REF, p) == F[p], len(got)
 def fails(p, e):
     got.clear()
@@ -31,6 +31,31 @@ ok += [("only what is here: a copy is used", R.here("o/r", REF, "board.kicad_pcb
        ("... and a file for AI agents is refused too", here_refuses("docs/CLAUDE.md"))]
 q = f"{R.STORE}/blobs/{R.blob_hash(b'z')[:2]}/{R.blob_hash(b'z')}"; R._add(q, b"other"); ok.append(("stored file never replaced", open(q, "rb").read() == b"z"))
 put(q, b"damaged"); ok.append(("damaged stored file stops the run", fails("small.zip", R.Failed)))
+# ---------- PDFs and pictures over 20 MB (d 2026-12-27) ----------
+R.LARGE_LIST = T + "/large.tsv"; big = R.blob_hash(b"big")
+def listed(*L): put(R.LARGE_LIST, "".join("\t".join(l) + "\n" for l in [R.LARGE_COLS, *L]).encode()); R._large.clear()
+listed(["o/r", "keep.pdf", big, "30000000", "yes", "why"], ["o/r", "front.jpg", R.blob_hash(b"photo"), "30000000", "", ""])
+ok += [("over the limit: PDFs and pictures only", R.left_out("o/r", "a.PDF", 20_000_001) and R.left_out("o/r", "a.png", 20_000_001) and not R.left_out("o/r", "a.pdf", 20_000_000) and not R.left_out("o/r", "a.gbr", 90_000_000)),
+       ("an exception stays", not R.left_out("o/r", "keep.pdf", 30_000_000)), ("without a size, the list decides", R.left_out("o/r", "front.jpg") and not R.left_out("o/r", "other.jpg")),
+       ("another version of the file is another file", not R.left_out("o/r", "front.jpg", None, "0" * 40)), ("get() refuses one on the list", fails("front.jpg", R.LeftOut))]
+listed(["o/r", "keep.pdf", big, "1", "yes", ""]); bad = False
+try: R.large_files()
+except SystemExit: bad = True
+ok.append(("an exception without a reason stops the run", bad)); listed(["o/r", "keep.pdf", big, "30000000", "yes", "why"])
+import subprocess; real = subprocess.run; calls = []
+def curl(size):
+    def run(cmd, **k):
+        calls.append(cmd); n = int(cmd[cmd.index("--max-filesize") + 1]) if "--max-filesize" in cmd else None
+        return subprocess.CompletedProcess(cmd, 63 if n and size > n else 0, b"" if n and size > n else b"data\n200", b"")
+    return run
+def download(p, size):
+    subprocess.run = curl(size); calls.clear()
+    try: return D0("o/r", REF, p)
+    except R.LeftOut: return "left out"
+    finally: subprocess.run = real
+ok += [("a download of a large PDF stops, without a second try", download("x.pdf", 30_000_000) == "left out" and len(calls) == 1), ("a small one comes", download("x.pdf", 1000) == b"data"),
+       ("a large gerber comes", download("x.gbr", 30_000_000) == b"data"), ("an exception comes", download("keep.pdf", 30_000_000) == b"data")]
+listed()
 def broken(*a): raise R.Failed("no network")
 R._download = broken; os.unlink(q); ok.append(("failed download is an error and is not stored", fails("small.zip", R.Failed) and not os.path.exists(q)))
 R._download = lambda *a: b"<html>"; ok.append(("download with the wrong contents refused", fails("small.zip", R.Failed) and not os.path.exists(q)))

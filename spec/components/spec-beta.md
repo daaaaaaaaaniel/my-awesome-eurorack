@@ -81,6 +81,7 @@ There are four different reasons why the program can lack information for a resu
 | Word | What it means | Example | Who can fix it | What the program does |
 |---|---|---|---|---|
 | missing | The file is on our saved list for that repo (the repo index), but there is no copy of it on this computer | `board.brd` | We can, by downloading it | It leaves the result blank and names the file |
+| left out | It's a PDF or a picture over 20 MB, so we don't keep a copy (d, 2026-12-27) | an illustrated build guide | We can, with an exception in `data/large-files.tsv` | It works without the file and names it |
 | unreadable | There is a copy, but the program can't open it | an Altium board | We can, by improving the program, unless the file is damaged | It uses the next best document and names the file |
 | incomplete | The program can read the document, but the document doesn't say enough for this result | a BOM without packages | Usually only the maker | It gives a result only if the result is the same in every possible case |
 | not available | It isn't on our saved list | only a schematic was published | Nobody, as far as we know | It uses the documents that exist |
@@ -169,7 +170,7 @@ If a document is no longer in the repo index, because the maker has removed it, 
 
 ## What is in the document list?
 
-The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether all of these modules have the same hardware, whether it is new, and whether it is readable, missing or unreadable. If a document consists of several files, the line names all of them. If a file contains both a BOM and a placement file, for example on two sheets of a spreadsheet, it has two lines, one for each kind.
+The document list has one line for each document: the local repo, the path, the kind of document, the fingerprint, the modules that the document belongs to, if any, whether all of these modules have the same hardware, whether it is new, and whether it is readable, missing, left out or unreadable. If a document consists of several files, the line names all of them. If a file contains both a BOM and a placement file, for example on two sheets of a spreadsheet, it has two lines, one for each kind.
 
 Sometimes only step 2 finds out that a document is damaged. Step 2 never changes the document list. If the extraction report says that a document is unreadable, steps 3 and 4 follow the extraction report.
 
@@ -338,6 +339,8 @@ iBOMs need no such check, because the program goes through the maker's list of a
 This check doesn't show whether a value or a footprint was read correctly. For that, somebody has to [compare samples with the makers' documents](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer).
 
 ## What if a document that was read before is now missing or unreadable?
+
+If a file is left out because of its size, nothing that was saved from it stays in use. Otherwise, a run from nothing would give another result.
 
 What an earlier run has saved from a document stays in use if the file is missing now, or if the maker has changed the file and the program can't read the changed one. Otherwise, results that were fine before would disappear. **Steps 3 and 4 then treat the document as readable,** so none of their rules for missing or unreadable documents apply to it. This holds for all results, and also for what the gerbers showed.
 
@@ -758,7 +761,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `smd`, `smd_chips`, `tht`, `tht_chips`, `panel_hardware`, `unclear` | how many components the program's own answer rests on, see below |
 | `grade`, `grade_reason` | [one grade for the whole module](#which-grade-does-the-whole-module-get), or why there is none |
 | `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |
-| the other fields | the documents that the program's answer comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels |
+| the other fields | the documents that the program's answer comes from, also those that only filled a gap, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels, or because they are too large |
 
 **The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
 

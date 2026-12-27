@@ -34,12 +34,12 @@ def main(a):
         for k in want:
             try: size[k] = repofile.size(k[0], commit[k[0]], k[1])
             except (repofile.Failed, repofile.Missing) as e: size[k] = None; repofile.say(e)
-        for k in sorted(want): print(f"  {(size[k] or 0) / 1e6:8.2f} MB  {k[0]} {k[1]}")
+        for k in sorted(want): print(f"  {(size[k] or 0) / 1e6:8.2f} MB  {k[0]} {k[1]}" + (f"   OVER 20 MB{', will be left out' if repofile.left_out(*k, size[k]) else ''}" if (size[k] or 0) > repofile.LARGE else ""))
         print(f"{len(want)} documents without a copy, {sum(v or 0 for v in size.values()) / 1e6:.1f} MB" + (f", and {sum(v is None for v in size.values())} of unknown size" if None in size.values() else "")); return 0
     if len(want) != int(a[2]): sys.exit(f"STOPPED, nothing was downloaded: {len(want)} documents are missing now, but d said yes to {a[2]}")
     bad = 0
     for r, p in sorted(want):
         try: repofile.get(r, commit[r], p)
-        except (repofile.Failed, repofile.Missing) as e: bad += 1; repofile.say(e)
+        except (repofile.Failed, repofile.Missing, repofile.LeftOut) as e: bad += 1; repofile.say(e)
     print(f"downloaded {len(want) - bad} of {len(want)}. Now {results.RUN}"); return 1 if bad else 0
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

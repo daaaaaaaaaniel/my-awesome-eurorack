@@ -6,7 +6,7 @@ from collections import defaultdict
 import json
 
 from common import archive_parts, archive_tail
-from common import (DOCS, DRAWINGS, REPORT, TIME_RAN_OUT, Problem, Words, atomic, code_stamp,
+from common import (DOCS, DRAWINGS, LEFT_OUT, REPORT, TIME_RAN_OUT, Problem, Words, atomic, code_stamp,
                     digest, encode, index, inputs, message, options, parallel,
                     pending, read_state, state_dir, tsv, write_state)
 from designs import json_kind
@@ -127,6 +127,9 @@ class Scan:
         if content is None:
             self.unavailable(path,fp,'missing','no local copy',old)
             return
+        if content==LEFT_OUT:
+            self.unavailable(path,fp,LEFT_OUT,'over 20 MB',old)
+            return
         # Only open a definite, standalone board in step 2. During recognition,
         # stage the bytes already read or the parsed table so the source is read once.
         if can in (['board'],['layout drawing']) and len(archive_parts(path))==1:
@@ -188,7 +191,7 @@ class Scan:
             action,can = self.words.files.get(ext,('',[]))
             if action=='ignore':
                 continue
-            exists = bool(row['copy']) and (self.root/row['copy']).is_file()
+            exists = LEFT_OUT if row['copy']==LEFT_OUT else bool(row['copy']) and (self.root/row['copy']).is_file()
             assigned,skip = self.owners.lookup(path)
             if 'archive' in can:
                 special = [table,stamps,self.words.files,skips,sorted(
@@ -206,7 +209,7 @@ class Scan:
                 self.issues.extend(prev['issues'])
                 continue
             start,i = len(self.facts),len(self.issues)
-            self.inspect(path,fp,(lambda:read_copy(self.root,row,self.rules)) if exists else None,
+            self.inspect(path,fp,(lambda:read_copy(self.root,row,self.rules)) if exists is True else exists or None,
                          prev.get('facts',[]),Budget())
             current[path] = dict(key=key,fp=fp,facts=self.facts[start:],issues=self.issues[i:])
         return current
@@ -223,7 +226,7 @@ class Scan:
                 modules = []
             is_new = kind in DRAWINGS and modules and path not in self.owners.named
             files = [m['path'] for m in group]
-            status = next((s for s in ('missing','unreadable') if any(
+            status = next((s for s in ('missing','unreadable',LEFT_OUT) if any(
                 m['status']==s for m in group)), 'readable')
             reason = ' | '.join(dict.fromkeys(m['reason'] for m in group if m['reason']))
             fp = group[0]['fp'] if len(group)==1 else digest([m['fp'] for m in group])

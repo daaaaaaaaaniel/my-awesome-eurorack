@@ -18,6 +18,7 @@ only what changed and a wrong or damaged copy is never used. Hash lists: <store>
 without file contents per pin. The store only ever ADDS files (written to a temporary name, then linked into place; an
 existing file is never replaced or removed), named by hash and not by path: a maker's CLAUDE.md must not sit in a folder an
 agent reads. Failed downloads are never stored and never read as an empty file.
+PDFs and pictures over 20 MB are left out: never downloaded, and not in the backup (d, 2026-12-27). See left_out() and data/large-files.tsv.
 Files addressed to AI agents are refused by PATH alone, before anything is opened (d, 2026-12-22). Nobody opens one to decide.
 
 Settings (environment): EURORACK_STORE and EURORACK_BACKUP, folders; 'none' switches one off. Defaults: .file-store in the
@@ -30,6 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 class Missing(Exception): code = 22   # the commit has no such file
 class Skipped(Exception): code = 4    # addressed to AI agents
 class Failed(Exception): code = 1     # says nothing about the file
+class LeftOut(Skipped): code = 4      # a PDF or picture over 20 MB
 
 NAMES = {"claude.md", "claude.local.md", "agents.md", "agent.md", "gemini.md", "skill.md", "llms.txt", "llms-full.txt", ".mcp.json",
          ".cursorrules", ".windsurfrules", ".clinerules", "copilot-instructions.md", "skills-lock.json"}
@@ -42,6 +44,29 @@ def for_agents(path):
             or len(p) > 1 and p[-2] in TEXTS_IN and p[-1].endswith(TEXTS)   # not the whole folder: AI can stand for Adobe Illustrator
             or any(a == ".github" and b in ("prompts", "instructions", "agents", "skills", "chatmodes") for a, b in zip(p, p[1:]))
             or any(a == "docs" and b == "agents" for a, b in zip(p, p[1:-1])))
+
+# d, 2026-12-27: 'PDFs and images over 20 MB should be excluded and announced as such in the output of the code that an agent would read, and other
+# files over 20 MB such as gerbers should still be included, but the file output should indicate that they are large.' This is the only place with
+# the rule. Whoever knows the size gives it. Without a size, data/large-files.tsv decides: backup_files.py writes the files there that our tables
+# would need, and a 'yes' in its column 'keep' is an exception, with the reason. get() needs neither: the download stops when the file is too big.
+LARGE = 20_000_000
+PICTURES = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff", ".heic")
+LARGE_LIST = os.path.join(HERE, "large-files.tsv"); LARGE_COLS = ["repo", "path", "fingerprint", "bytes", "keep", "reason"]; _large = {}
+def large_files():
+    """(repo, path) -> its line in data/large-files.tsv"""
+    if LARGE_LIST not in _large:
+        L = [l.split("\t") for l in (_read(LARGE_LIST) or b"").decode("utf-8").splitlines()[1:]]
+        bad = [l[:2] for l in L if len(l) != len(LARGE_COLS) or l[4] not in ("", "yes") or l[4] and not l[5].strip()]
+        if bad: raise SystemExit(f"repofile.py: STOPPED, data/large-files.tsv needs {len(LARGE_COLS)} columns, and a reason for each 'yes': {bad[:3]}")
+        _large[LARGE_LIST] = {(l[0], l[1]): dict(zip(LARGE_COLS, l)) for l in L}
+    return _large[LARGE_LIST]
+def may_be_left_out(repo, path): return path.lower().endswith((".pdf",) + PICTURES) and large_files().get((repo, path), {}).get("keep") != "yes"
+def left_out(repo, path, size=None, h=None):
+    """is this a PDF or picture over 20 MB, and no exception? h: the file's hash, if known, because another version can be smaller"""
+    if not may_be_left_out(repo, path): return False
+    if size is not None: return size > LARGE
+    x = large_files().get((repo, path)); return bool(x) and (h is None or x["fingerprint"] == h)
+def _leave_out(repo, path): return LeftOut(f"{repo} {path}: a PDF or picture over 20 MB (exceptions: data/large-files.tsv)")
 
 _lost = [None]   # a worktree whose main checkout cannot be reached
 def _main_checkout():
@@ -180,7 +205,7 @@ def _on_disk(repo, path, h):
 def _keep(path, d):
     """images and zips over 5 MB are used but not kept (d, 2026-12-22): one the backup lacks is downloaded each time"""
     p = path.lower()
-    return not (p.endswith((".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff", ".heic")) or p.endswith(".zip") and len(d) > 5_000_000)
+    return not (p.endswith(PICTURES) or p.endswith(".zip") and len(d) > 5_000_000)
 
 # ---------- downloading ----------
 def _url(repo, ref, path):
@@ -188,12 +213,13 @@ def _url(repo, ref, path):
     return f"https://raw.githubusercontent.com/{repo}/{ref}/{urllib.parse.quote(path)}"
 def _download(repo, ref, path):
     import subprocess, time
-    u = _url(repo, ref, path); why = ""
+    u = _url(repo, ref, path); why = ""; limit = ["--max-filesize", str(LARGE)] if may_be_left_out(repo, path) else []
     for n in range(4):
         if n: time.sleep(2 ** n)
-        try: r = subprocess.run(["curl", "-sS", "-m", "120", "-w", "\n%{http_code}", u], stdin=subprocess.DEVNULL, capture_output=True)
+        try: r = subprocess.run(["curl", "-sS", "-m", "120", *limit, "-w", "\n%{http_code}", u], stdin=subprocess.DEVNULL, capture_output=True)
         except FileNotFoundError: raise Failed("curl is not installed")
         body, _, code = r.stdout.rpartition(b"\n"); code = code.decode("ascii", "replace")
+        if limit and (r.returncode == 63 or len(body) > LARGE): raise _leave_out(repo, path)     # 63: bigger than --max-filesize, usually before anything came
         if r.returncode == 0 and code == "200": return body
         if r.returncode == 0 and code in ("404", "410"): raise Missing(f"{repo} {path}: HTTP {code} at {ref}")
         why = f"curl {r.returncode}, HTTP {code}"
@@ -208,6 +234,7 @@ def get(repo, ref, path):
     if h is None:
         if b" partial:" in t[:60]: return _download(repo, ref, path)
         raise Missing(f"{repo} {path}: not in commit {ref}")
+    if left_out(repo, path, h=h): raise _leave_out(repo, path)
     d, q = _on_disk(repo, path, h)
     if d is None:
         d = _download(repo, ref, path)
@@ -220,16 +247,17 @@ def get_or_none(repo, ref, path):
     except Missing: return None
     except (Skipped, Failed) as e: say(e); return None
 def here(repo, ref, path):
-    """the file if a copy of it is on this computer, else None. Never downloads the file. For AI agents: refused, as in get()"""
+    """the file if a copy of it is on this computer, else None. Never downloads the file. Refuses the same files as get()"""
     if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")
     t = tree(repo, ref); h = _hash_of(t, path) if t else None
+    if h and left_out(repo, path, h=h): raise _leave_out(repo, path)
     return _on_disk(repo, path, h)[0] if h else None
-NOTES = ("unreadable: ", "not fetched: ", "skipped: ", "note: ", "repofile.py: ")
+NOTES = ("left out: ", "unreadable: ", "not fetched: ", "skipped: ", "note: ", "repofile.py: ")
 def show_notes(err):
     """pass on a helper script's messages: a script that captures its helpers' output must not hide a skipped or unfetched file"""
     for l in dict.fromkeys(err.splitlines()):
         if l.startswith(NOTES): print(l, file=sys.stderr, flush=True)
-def say(e): print(("skipped: " if isinstance(e, Skipped) else "not fetched: ") + str(e), file=sys.stderr, flush=True)
+def say(e): print(("left out: " if isinstance(e, LeftOut) else "skipped: " if isinstance(e, Skipped) else "not fetched: ") + str(e), file=sys.stderr, flush=True)
 def size(repo, ref, path):
     if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")
     ready(); t = tree(repo, ref) if STORE and _pinned(ref) else None; h = _hash_of(t, path) if t else None

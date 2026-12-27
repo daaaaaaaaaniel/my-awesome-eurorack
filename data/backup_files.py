@@ -7,8 +7,8 @@
   python3 data/backup_files.py --check          only the files the table's answers rest on; exit 1 when one is missing
   python3 data/backup_files.py --add GROUP ... NUMBER   download and add these groups (or: all). Ask d first, with the number and
                                                 size; NUMBER is the number of files d said yes to, and any other number stops the run
-                                                Files over 20 MB are named, but not added. To add one, name it (d decides on each):
-                                                --large OWNER/REPO/PATH ... after NUMBER, which counts these files too
+                                                Large files are named: PDFs and pictures over 20 MB are left out, others
+                                                are added (repofile.py has the rule, data/large-files.tsv the names and exceptions)
   python3 data/backup_files.py --verify         every file of the backup against its recorded hash (about a minute)
 
 THE RULE. Every file of every table repo, at its pinned commit, is judged one by one, so a repo that is already in the backup
@@ -259,9 +259,6 @@ class Repo:
                     for p in L:
                         if leave[repo, p][0] in ("automatic copies and hidden files", "old versions, tests, examples"): take[repo, p] = ("design", *leave.pop((repo, p))[1:])
 
-LARGE = 20_000_000   # d, 2026-12-27: 'if there are any other individual files that are excessively large (ie. more than 20 MB) then I want to know about it'
-def large(d): return {k: v for k, v in d.items() if v[1] > LARGE}
-def small(d): return {k: v for k, v in d.items() if v[1] <= LARGE}
 ORDER = ["evidence", "credits", "design", "gerbers", "archive", "library", "partslist", "json", "document", "picture", "referenced", "neighbours", "othermodules"]
 WHY = {"evidence": "read for or linked from the table", "credits": "licences and READMEs", "design": "boards, schematics, projects, stripboard drawings", "gerbers": "gerber, drill and placement files",
        "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "BOMs and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides",
@@ -342,9 +339,11 @@ def survey():
     for (r, p), by in references(have, trees, take).items():
         if RF.for_agents(p) or trees[r][p][2] not in ("100644", "100755"): continue
         leave.pop((r, p), None); take[r, p] = ("referenced", *trees[r][p])
+    big = {k: v for k, v in take.items() if RF.left_out(*k, v[1])}
+    for k, v in big.items(): del take[k]; leave[k] = (TOOBIG, *v[1:])
     miss = {k: v for k, v in take.items() if k[1] not in have[k[0]]}
     webmiss = {u: i for u, i in W.items() if u not in web}
-    return dict(rows=rows, pins=pins, have=have, take=take, leave=leave, miss=miss, evidence=E, lost=lost, gone=gone, web=webmiss, trees=trees)
+    return dict(rows=rows, pins=pins, have=have, take=take, leave=leave, miss=miss, evidence=E, lost=lost, gone=gone, web=webmiss, trees=trees, big=big)
 
 def show(title, d, order=None):
     c = collections.defaultdict(lambda: [0, 0, set()])
@@ -356,23 +355,37 @@ def write(path, d):
     path = os.path.abspath(path)
     if path.startswith(os.path.dirname(HERE) + os.sep): sys.exit("not inside the repo: it is public")
     with open(path, "w", encoding="utf-8") as f: f.write("group\tbytes\trepo\tpath\n" + "".join(f"{v[0]}\t{v[1]}\t{r}\t{p}\n" for (r, p), v in sorted(d.items(), key=lambda x: (x[1][0], x[0]))))
+TOOBIG = "PDFs and pictures over 20 MB"
+def name_large(s):
+    """says which large files there are, each time: d wants to know about them (2026-12-27)"""
+    for (r, p), v in sorted(s.get("big", {}).items()):
+        print(f"LEFT OUT, over 20 MB: {v[1] / 1e6:.1f} MB {r}/{p}  ({v[0]})" + ("  It's still in the backup" if p in s["have"].get(r, {}) else ""))
+    for (r, p), v in sorted(s["miss"].items()):
+        if v[1] > RF.LARGE: print(f"LARGE, will be added: {v[1] / 1e6:.1f} MB {r}/{p}  ({v[0]})")
+def remember_large(s):
+    """data/large-files.tsv gets each newly found one, for the scripts that don't know the size. People's lines stay as they are"""
+    old = RF.large_files(); new = {k: v for k, v in s["big"].items() if old.get(k, {}).get("fingerprint") != v[2]}
+    if not new: return
+    L = {**{k: [x[c] for c in RF.LARGE_COLS] for k, x in old.items()}, **{k: [*k, v[2], str(v[1]), "", ""] for k, v in new.items()}}
+    with open(RF.LARGE_LIST, "w", encoding="utf-8") as f: f.write("".join("\t".join(l) + "\n" for l in [RF.LARGE_COLS] + [L[k] for k in sorted(L)]))
+    RF._large.clear(); print(f"data/large-files.tsv: {len(new)} new. Commit it, then {results.RUN}")
 def check(s):
-    m = sorted((r, p, sorted(s["evidence"][r, p])) for (r, p), v in small(s["miss"]).items() if v[0] == "evidence")
+    name_large(s)
+    m = sorted((r, p, sorted(s["evidence"][r, p])) for (r, p), v in s["miss"].items() if v[0] == "evidence")
     print(f"files the table's answers rest on: {len(s['evidence'])}, missing from the backup: {len(m)}"); [print("  missing:", ",".join(i[:4]), r, p) for r, p, i in m[:20]]
-    for (r, p), v in sorted(large(s["miss"]).items()): print(f"OVER 20 MB, not added, d decides: {v[1] / 1e6:.1f} MB {r}/{p}  ({v[0]})")
     return not m
 
 def is_lfs(b): return b.startswith(b"version https://git-lfs")
-def add(s, groups, approved, again=None, named=()):
+def add(s, groups, approved, again=None):
     """one run at a time. Some files are only known once others are there (pictures in a README, sheets of a schematic): again() looks for
     them after each round, and they are added without asking again unless they are many"""
     import fcntl
     with open(os.path.join(os.path.dirname(RF.BACK), ".adding.lock"), "w") as lock:
         try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError: sys.exit("another run is adding files: nothing done")
-        ok = _add_files(s, groups, approved, named); tried = set(s["miss"])
+        ok = _add_files(s, groups, approved); tried = set(s["miss"])
         for n in range(2, 9) if again else ():
-            s = again(); more = {k: v for k, v in small(s["miss"]).items() if v[0] == "referenced" and k not in tried}; mb = sum(v[1] for v in more.values()) / 1e6
+            s = again(); more = {k: v for k, v in s["miss"].items() if v[0] == "referenced" and k not in tried}; mb = sum(v[1] for v in more.values()) / 1e6
             if not more: break
             print(f"round {n}: {len(more)} more files, {mb:.1f} MB, named inside the files just added")
             if len(more) > 500 or mb > 200: print("  that is a lot: not added, ask d"); ok = False; break
@@ -380,12 +393,12 @@ def add(s, groups, approved, again=None, named=()):
         else:
             if again: print("still finding more after 8 rounds: run again"); ok = False
     return verify() and ok
-def _add_files(s, groups, approved, named=()):
+def _add_files(s, groups, approved):
     """see the last paragraph at the top. approved = the number of files d said yes to: when the list has grown or shrunk since, stop"""
     B = RF.BACK; MF = os.path.join(B, "ASSET-MANIFEST.json"); norm = lambda d: unicodedata.normalize("NFC", d).casefold()
-    todo = {k: v for k, v in small(s["miss"]).items() if "all" in groups or v[0] in groups}; big = {f"{r}/{p}": (r, p) for r, p in large(s["miss"])}
-    if set(named) - set(big): sys.exit(f"not a missing file over 20 MB: {', '.join(sorted(set(named) - set(big)))}: nothing done")
-    todo.update({big[x]: s["miss"][big[x]] for x in named}); mb = sum(v[1] for v in todo.values())
+    todo = {k: v for k, v in s["miss"].items() if "all" in groups or v[0] in groups}; mb = sum(v[1] for v in todo.values())
+    for r, p in todo:
+        if RF.left_out(r, p, todo[r, p][1]): sys.exit(f"over 20 MB: {r} {p}: nothing done")
     if len(todo) != approved: sys.exit(f"the list has {len(todo)} files now, {approved} were approved: nothing done")
     if shutil.disk_usage(B).free < mb + 5e9: sys.exit("not enough free disk space: nothing done")
     raw = open(MF, "rb").read(); old = manifest(raw); enc = lambda v: (json.dumps(v, ensure_ascii=False, indent=2) + "\n").encode()
@@ -457,22 +470,21 @@ def _brief():
         return None
     have, _ = backup(); rows = modules(); more, companions = companion_repos(rows)
     trees = {r: dict.fromkeys(map(scope._s, scope._tree(r) or ())) or None for r in {x["repo"] for x in rows} | set(more)}
-    n = sum(p not in have[r] and not RF.for_agents(p) for r, p in evidence(rows, trees, companions)[0]); no = sorted(r for r in trees if trees[r] is None); out = []
+    n = sum(p not in have[r] and not RF.for_agents(p) and not RF.left_out(r, p) for r, p in evidence(rows, trees, companions)[0]); no = sorted(r for r in trees if trees[r] is None); out = []
     if n: out.append(f"note: {n} files the table's answers rest on are not in the private backup: python3 data/backup_files.py")
     if no: out.append(f"WARNING: {len(no)} repos could not be checked against the private backup, no file list in data/trees/: {', '.join(no[:3])}{' ...' if len(no) > 3 else ''}")
     return "; ".join(out) or None
 
 def main(a):
     if a[:1] == ["--verify"]: return 0 if verify() else 1
-    s = survey()
+    s = survey(); remember_large(s)
     if a[:1] == ["--check"]: return 0 if check(s) else 1
     if a[:1] == ["--add"]:
-        a, named = (a[:a.index("--large")], a[a.index("--large") + 1:]) if "--large" in a else (a, [])
-        if len(a) < (2 if named else 3) or not a[-1].isdigit() or set(a[1:-1]) - set(ORDER) - {"all"}: sys.exit("--add GROUP ... NUMBER, groups: all " + " ".join(ORDER))
-        ok = add(s, a[1:-1], int(a[-1]), survey, named); return 0 if check(survey()) and ok else 1
+        if len(a) < 3 or not a[-1].isdigit() or set(a[1:-1]) - set(ORDER) - {"all"}: sys.exit("--add GROUP ... NUMBER, groups: all " + " ".join(ORDER))
+        ok = add(s, a[1:-1], int(a[-1]), survey); return 0 if check(survey()) and ok else 1
     if a[:1] == ["--left-out"]: write(a[1], {k: v for k, v in s["leave"].items() if k[1] not in s["have"][k[0]]})
     if a[:1] == ["--list"]: write(a[1], s["miss"])
-    show("MISSING from the backup, by the rule:", small(s["miss"]), ORDER)
+    show("MISSING from the backup, by the rule:", s["miss"], ORDER)
     show("LEFT OUT by the rule (and not in the backup):", {k: v for k, v in s["leave"].items() if k[1] not in s["have"][k[0]]})
     check(s); print(f"free disk space: {shutil.disk_usage(RF.BACK).free / 1e9:.0f} GB")
     if s["gone"]: print("gone from GitHub, only what the backup already holds:", ", ".join(s["gone"]))
