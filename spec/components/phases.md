@@ -74,12 +74,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 *BOMs*
 
-- Some modules are blank although they are probably THT, because [their BOM or schematic only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), but doesn't say it for all, and the program can't read a proof. Fourteen such modules have an answer by hand, because somebody has seen the proof (2026-12-26). Only p805 stays blank: for ten of its capacitors, the BOM only names sizes and invented names.
-  - **Photos of all parts, or of the finished board:** p200, p597, p604, p605, p611, p613, p614 and p883.
-  - **Drawings of the board:** p268 and p640.
-  - **Packages in a file that the program can't read, or that it doesn't use for this:** p292 and p616.
-  - **Gerbers:** p207, whose second board the program takes for a front panel.
-  - **The way it is built:** p1153 is built on breadboards, so all parts need leads.
+- Some modules are blank although they are probably THT, because [their BOM or schematic only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), but doesn't say it for all, and the program can't read a proof. Fourteen such modules have an answer by hand, because somebody has seen the proof (2026-12-26). `data/components-by-hand.tsv` names it for each of them. Only p805 stays blank: for ten of its capacitors, the BOM only names sizes and invented names.
 - The program doesn't look at photos or at drawings of a stripboard, although they can settle an answer that the BOM leaves open. A person has to check whether the picture shows the same circuit: in the folder of p597, the stripboard drawing `PT2399+DIY+DELAY.jpg` belongs to a simpler delay (d found it, 2026-12-25).
 - In 118 of 27,388 components that a BOM and a board of the same module both name, the program gives them different kinds, so at least one of the two is wrong (run of 2026-12-25). The two largest groups:
   - 55 pots in 7 modules. The board only has pads for their wires, such as `1X01`, and the program calls these `not a component` (for example p552).
