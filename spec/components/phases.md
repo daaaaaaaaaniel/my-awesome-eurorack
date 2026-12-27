@@ -87,10 +87,9 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A row that names the bare board with a word for a jack, such as `Eurorack_MIDIThru4_TRS` (p563), counts as panel hardware.
 - A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
-- In three modules, the numbers of components are too high, but the answers are right, and there is no generated BOM with wrong quantities:
-  - **p898:** the program counts a sheet with six copies of the same board.
-  - **p376:** it also counts an old board from a backup in a `.zip` file.
-  - **p918:** it counts three versions of the same board, because their names don't show that they are versions.
+- If a module has several versions of a board, or a sheet with several copies of it, and the names don't show this, the program counts all of them. Then the numbers of components are too high. We searched all modules for this (2026-12-26). Eleven of them now have entries in `data/components-skips.tsv` for the boards that don't belong. Two are left:
+  - **p195:** `VCLFO_th_2` is probably the second version, which the README recommends. If only this one counted, the answer would be `THT` and not `both`, so somebody has to decide it.
+  - **p535:** the module has one power supply for Eurorack and one for the maker's own synth, and nothing says which one is meant.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
 - A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
@@ -300,7 +299,7 @@ The input folder never goes to GitHub, because the full paths show where our cop
 
 ### Our list of the files of each module
 
-`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it.
+`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it. A file that `data/components-skips.tsv` rules out must not be named in it too. Otherwise the file counts all the same, as happened in p540, p1175 and p1237. So the script that fills the input folder stops if a file is in both tables, and names it.
 
 **Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis` in `data/modules.tsv`. When the main table takes its answers from the component program, this column will contain the program's own results. Then the program would read them as input, and a wrong assignment would confirm itself in every run.
 
