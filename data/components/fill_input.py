@@ -295,6 +295,17 @@ def compare_lists(modules, listed, pins, report):
     return known, repos
 
 
+# phases.md: Our list of the files of each module
+def check_ruled_out(listed, unusable):
+    """A file that the list names counts, also if somebody has ruled it out. So no file may be in both tables."""
+    ruled_out = {(s['repo'], s['path']) for s in unusable}
+    both = [f"{r['module']}: {r['repo']} {f}" for r in listed for f in r['files'].split(SEPARATOR)
+            if f and {(r['repo'], f), (r['repo'], f.split('!')[0])} & ruled_out]
+    if both:
+        sys.exit('fill_input.py: STOPPED, nothing was changed. data/module-files.tsv names these files, but data/components-skips.tsv rules them '
+                 'out. Take each one out of the table where it is wrong:\n  '+'\n  '.join(both))
+
+
 def pinned_commits():
     with open(DATA/'inventory.tsv', encoding='utf-8') as f:
         rows = [line.rstrip('\r\n').split('\t') for line in f][1:]
@@ -359,10 +370,11 @@ def main():
         for r in rows:
             d[r[key]].append(r)
         return d
-    listed, all_modules = table('module-files.tsv'), table('modules.tsv', quoted=True)
+    listed, all_modules, ruled_out = table('module-files.tsv'), table('modules.tsv', quoted=True), table('components-skips.tsv')
+    check_ruled_out(listed, ruled_out)
     entries = answers_by_hand(by_hand.read(), {m['id']: m for m in all_modules}, by_hand.web_sources())
     known, modules = compare_lists(all_modules, listed, pinned_commits(), report)
-    of_repo, left_out, unusable = by(listed, 'repo'), by(table('skips.tsv'), 'repo'), by(table('components-skips.tsv'), 'repo')
+    of_repo, left_out, unusable = by(listed, 'repo'), by(table('skips.tsv'), 'repo'), by(ruled_out, 'repo')
     belongs = {(r['repo'], r['skip_dir']): r['id'] for r in table('skip-panels.tsv')}
     skips, counts, made = [], collections.Counter(), {}
     pool = ThreadPoolExecutor(6)     # most of the time goes into reading the copies to check them

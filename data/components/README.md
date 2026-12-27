@@ -46,6 +46,7 @@ The component program needs the files below, although they aren't in `data/compo
 - `folder` is the module's folder in the repo, and a dot stands for the whole repo. If several modules share the folder, it stays empty for all of them, and `files` has to name the files of each one.
 - `files` names all schematics, and also every file that the folder alone doesn't give to the module. A board or schematic that isn't named counts as new.
 - If you name a file from the folder of another module, that module loses it. If both use it, name it for both.
+- A file that `data/components-skips.tsv` rules out can't be in this list too. `fill_input.py` stops then and names it, because the file would count all the same.
 - `fill-report.tsv` in the input folder says which lines of the list no longer fit.
 
 **`fill_input.py` no longer reads these tables** (2026-12-25): `comp_pins.tsv`, `more-places.tsv`, `same-hardware.tsv`, `html-boms.tsv`, `bom-links.tsv` and `part-observations.tsv`, all in `data/`. Other scripts and the website still use some of them.

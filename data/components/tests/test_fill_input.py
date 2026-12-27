@@ -97,6 +97,17 @@ class Fill(unittest.TestCase):
                 lines({},**wrong)
             self.assertIn(says,str(stop.exception))
 
+    def test_file_in_both_tables(self):
+        listed = [line('p1',files='a.brd | b.zip!x.brd | HEY!.sch'),line('p2',files='a.brd',repo='other/repo')]
+        def check(*paths):
+            F.check_ruled_out(listed,[dict(repo='maker/repo',path=p,reason='old') for p in paths])
+        check('c.brd','b.zip!y.brd')
+        for path,named in (('a.brd','a.brd'),('b.zip!x.brd','b.zip!x.brd'),('b.zip','b.zip!x.brd'),('HEY!.sch','HEY!.sch')):
+            with self.assertRaises(SystemExit) as stop:
+                check(path)
+            self.assertIn('p1: maker/repo '+named,str(stop.exception))
+            self.assertNotIn('p2',str(stop.exception))
+
     def test_archive_is_a_folder(self):
         self.assertTrue(F.inside('BBD.zip','BBD.zip'))
         self.assertTrue(F.inside('BBD.zip!a/b.brd','BBD.zip'))
