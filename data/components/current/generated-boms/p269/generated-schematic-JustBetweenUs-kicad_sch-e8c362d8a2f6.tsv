@@ -1,0 +1,19 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p269	docs/JustBetweenUs.kicad_sch	schematic	8	R7, R19, R13, R15, R16, R14, R18, R17	10k_0603	4ms_Resistor:R_0603	other	SMD									Yageo		C25804				Part Number: RC0603FR-0710KL		10K, 1%, 1/10W, 0603								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	J6	EurorackPwr	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded	panel hardware	THT									Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	C5, C4	10uF_0805_25V	4ms_Capacitor:C_0805	other	SMD									Murata	CL21A106KAYNNNE	C15850				Part Number: GRM21BR61E106MA73L		10uF, Min. 25V, X5R/X6S/X7R/X7S, 0805, MLCC			25V					no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	U4	TL074		chip	unknown																	Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	5	C2, C2, C1, C1, C3	22uF_0805_25V	4ms_Capacitor:C_0805	other	SMD									Murata	CL21A226MAQNNNE	C45783				Part Number: GRM21BR61E226ME44L		22uF, Min 25V, 0805, MLCC, X5R or similar			25V					no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	R20, R9	4.7k_0603	4ms_Resistor:R_0603	other	SMD									Yageo	0603WAF4701T5E	C23162				Part Number: RC0603FR-074K7L		4k7, 1%, 1/10W, 0603								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	Teensy 4.1, KY-1			unknown	unknown																									no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	9	C5, C9, C13, C11, C10, C4, C14, C6, C12	100nF_0603_16V	4ms_Capacitor:C_0603	other	SMD									AVX Corporation		C14663				Part Number: 0603YC104KAT2A		0.1uF, Min. 16V 10%, X7R or X5R or similar		±10%	50V					no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	J13, J12	AudioJack		panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	3	D2, D3, D1	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	other	THT																	20V 1A Schottky Barrier Rectifier Diode, DO-41								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	J1	Eurorack_Power_16pin_Shrouded	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded	panel hardware	THT									Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	U2	LM78M05_TO252	Package_TO_SOT_SMD:TO-252-2	transistor	SMD																	Positive 500mA 35V Linear Regulator, Fixed Output 5V, TO-252 (D-PAK)								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	R8, R21	1k_0603	4ms_Resistor:R_0603	other	SMD									Yageo		C21190				Part Number: RC0603FR-071KL		1K, 1%, 1/10W, 0603								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	C15, C16	100n		other	unknown																	capacitor, US symbol								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	2	C8, C7	10u		other	unknown																	Polarized capacitor, US symbol								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	SW3	SW_Push		panel hardware	unknown																	Push button switch, generic, two pins								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	J5	PwrHeader	4ms_Connector:Pins_2x05_2.54mm_TH_Europower	panel hardware	THT									TAD						Part Number: 1-1002FBV0T		HEADER 2x5 MALE PINS 0.100” 180deg								no			
+p269	docs/JustBetweenUs.kicad_sch	schematic	1	U3	LM1117T-5.0	Package_TO_SOT_THT:TO-220-3_Vertical	transistor	THT																	800mA Low-Dropout Linear Regulator, 5.0V fixed output, TO-220								no			

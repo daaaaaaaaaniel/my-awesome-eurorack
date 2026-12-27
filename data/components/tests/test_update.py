@@ -13,6 +13,7 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import common
+import zlib
 
 BOARD = '''(kicad_pcb (footprint "R_0603" (layer "F.Cu") (attr smd)
  (property "Reference" "R1") (property "Value" "4k7") (at 1 2)
@@ -129,6 +130,38 @@ class Update(unittest.TestCase):
         self.update('trial')                                    # a trial has no archive and touches neither of them
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
 
+    def test_finder_writes_into_a_folder_that_is_deleted(self):
+        import update
+        out,previous=self.root/'results',self.root/'previous'
+        for folder,text in ((out,'now'),(previous,'before')):
+            folder.mkdir()
+            (folder/'answers.tsv').write_text(text)
+        really=shutil.rmtree
+        def finder(times):
+            left=[times]
+            def delete(folder):
+                really(folder)
+                if left[0]:
+                    left[0]-=1
+                    folder.mkdir()
+                    (folder/'.DS_Store').write_text('')
+                    raise OSError('Directory not empty')
+            return delete
+        def names():
+            return sorted(f.name for f in self.root.glob('previous*'))
+        def unchanged_run(times):
+            with patch.object(update.shutil,'rmtree',finder(times)),patch.object(update.time,'sleep'):
+                with update.archived(out,previous):
+                    pass
+        unchanged_run(2)
+        self.assertEqual(names(),['previous'])
+        with self.assertRaises(OSError):
+            unchanged_run(9)
+        # The rest isn't taken for the results of an interrupted run, and the next run clears it away.
+        self.assertEqual(names(),['previous','previous.unfinished'])
+        unchanged_run(0)
+        self.assertEqual((names(),(previous/'answers.tsv').read_text()),(['previous'],'before'))
+
     def test_a_long_repo_does_not_hold_up_the_others(self):
         done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))
         finished = [d[1][1] for d in done[:-1]]
@@ -186,6 +219,29 @@ class Update(unittest.TestCase):
         self.assertEqual(previous,checkpoint.stat().st_mtime_ns)
         self.assertTrue(list((self.out/'generated-boms/p2').glob('*.tsv')))
         self.assertEqual(len([r for r in self.rows('module-documents') if r['modules']=='p1 | p2']),2)
+
+    def test_saved_state_is_compressed(self):
+        def files():
+            return {f:f.read_bytes() for f in (self.out/'.state').rglob('*') if f.is_file()}
+        self.update()
+        results={f:f.read_bytes() for f in self.out.rglob('*') if f.is_file() and '.state' not in f.parts}
+        before=files()
+        self.assertTrue(before)
+        self.assertFalse([f for f,data in before.items() if data[:1] in (b'{',b'[')])
+        # An uncompressed state of an older program is read, and nothing of it stays behind.
+        for f,data in before.items():
+            f.write_bytes(zlib.decompress(data))
+        self.update()
+        self.assertEqual(files(),before)
+        self.assertEqual({f:f.read_bytes() for f in results},results)
+        # The same content isn't written again.
+        times={f:f.stat().st_mtime_ns for f in before}
+        self.update()
+        self.assertEqual({f:f.stat().st_mtime_ns for f in before},times)
+        damaged=self.out/'.state'/'repos.json'
+        damaged.write_bytes(damaged.read_bytes()[:-9])
+        with self.assertRaises(ValueError):
+            common.read_state(damaged,None)
 
     def test_answers_by_hand(self):
         self.places.write_text(self.places.read_text()+'p7\t\t\t\t\t\np8\t\t\t\t\t\n')       # their documents are only on a web page

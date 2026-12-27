@@ -1,0 +1,19 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	C1, C6	2	100uF											667-EEH-AZF1V101 				Linear Power Board	Capacitor, Organic Polymer or Low ESR Electrolytic					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	C3, C5, C8, C10	4	10uF											661-EKY50ETD100ME11D 				Linear Power Board	Capacitor, Low ESR Electrolytic					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	C2, C4, C7, C9	4	0.1uf											810-FG28X7R1H104KNT0 				Linear Power Board	Capacitor, Ceramic X7R					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	D1	1	LED											859-LTL2R3KRD-EM 				Linear Power Board	LED, Red, 5mm					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	D2	1	LED											859-LTL2R3KYD-EM 				Linear Power Board	LED, Yellow, 5mm					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	HS1, HS2	2	Heatsink											588-FA-T220-51E				Linear Power Board	TO-220 Heatsink					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	J1-13	13	quick disconnect											538-19713-4001 (alternatively 571-928814-1)				Linear Power Board	Right-angle PCB mount quick disconnect					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	R1, R4	2	1.8k											603-MFR-25FTF52-1K8				Linear Power Board	Resistor, 1/4W					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	R2, R5	2	220											603-MFR-25FTE52-220R 				Linear Power Board	Resistor, 1/4W					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	R3, R6	2	2.2k											603-MFR-25FTF52-2K2 				Linear Power Board	Resistor, 1/4W					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	RV1, RV2	2	200											652-3296Y-1-201LF 				Linear Power Board	Trimmer resistor, 25 turns, top adjust, Y lead spacing					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	U1	1	LM350											926-LM350T/NOPB 				Linear Power Board	Adjustable Linear Voltage Regulator 3A 					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM	U2	1	LM337											926-LM337T/NOPB 				Linear Power Board	Adjustable Linear Negative Voltage Regulator 1.5A					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM		2												532-43-77-9 				Additional items for heatsinks:	Insulating thermal interface sheet					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM		2												532-7721-7PPS 				Additional items for heatsinks:	Insulating washer					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM		2																Additional items for heatsinks:	M3x10 screws					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM		2																Additional items for heatsinks:	M3 spring washers					
+ramphands/LinearPowerBoard	linearpowerboard BOM.xlsx	BOM		2																Additional items for heatsinks:	M3 nuts					

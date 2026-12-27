@@ -1,0 +1,301 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+minisystem/860	860-bottom.pos	placement file	C1, C11, C28, C29	4	22pF	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	C2, C5	2	47pF	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	C3, C8	2	4.7pF	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	C4, C9	2	33pF	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	C6, C7, C18, C25	4	330pF	SM0805-HAND-C						bottom														
+minisystem/860	860-bottom.pos	placement file	C10, C23, C24	3	10μF	jrl_c_elec_5x5.3						bottom														
+minisystem/860	860-bottom.pos	placement file	C12, C13, C14, C15, C16, C17, C19, C20, C26, C27	10	100n	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	C21, C22	2	0.47μ	SM0603-C-MURATA						bottom														
+minisystem/860	860-bottom.pos	placement file	D5, D6, D7, D10	4	1N914	SOD323-C1A2						bottom														
+minisystem/860	860-bottom.pos	placement file	D8, D9	2	S1BB	SMB-1C2A						bottom														
+minisystem/860	860-bottom.pos	placement file	F1, F2	2	FUSE	SM0805-HAND						bottom														
+minisystem/860	860-bottom.pos	placement file	G***, G***	2	LOGO	LOGO						bottom														
+minisystem/860	860-bottom.pos	placement file	G***	1	LOGO	Logo_silk_Lead-Free_5x5mm						bottom														
+minisystem/860	860-bottom.pos	placement file	G***	1	LOGO	Logo_silk_CE_5x3.6mm						bottom														
+minisystem/860	860-bottom.pos	placement file	Q1, Q2	2	BCM857BS	sot323-6						bottom														
+minisystem/860	860-bottom.pos	placement file	Q3, Q4, Q5, Q6	4	J112	SOT23-JRL						bottom														
+minisystem/860	860-bottom.pos	placement file	R1, R49, R70, R71	4	10K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R2, R3, R4, R7, R8, R24, R26, R44, R45, R47, R48, R61, R73, R74, R75, R76, R77, R78	18	100K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R5, R6	2	200K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R9	1	110K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R10	1	680K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R11	1	1M	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R12, R54	2	1K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R13, R14, R18, R50	4	47K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R15	1	150K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R16	1	4.7K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R17	1	5.6K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R19	1	10K NTC	SM0805-HAND						bottom														
+minisystem/860	860-bottom.pos	placement file	R20, R27	2	1.5K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R21, R28	2	1.5M	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R22	1	8.2K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R23	1	1.8K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R25	1	820	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R29, R35, R37, R52, R60, R63	6	68K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R30, R36, R38, R53, R62, R65	6	560	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R31, R32, R39, R55, R56, R68	6	18K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R33, R34, R40, R46, R57, R58, R69	7	33K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R41	1	3.3K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R42, R43	2	56K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R51	1	330K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R59, R64	2	330	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	R72	1	270K	SM0603-R-YAGEO						bottom														
+minisystem/860	860-bottom.pos	placement file	REF**, REF**	2	fiducial-1mm	fiducial-1mm						bottom														
+minisystem/860	860-bottom.pos	placement file	U1, U2, U3, U4	4	TL072-	TSSOP8-JRL						bottom														
+minisystem/860	860-bottom.pos	placement file	U5, U6, U7	3	LM13700	SO16-JRL						bottom														
+minisystem/860	860-bottom.pos	placement file	U8	1	DG409	SO16-JRL						bottom														
+minisystem/860	860-bottom.pos	placement file	U9	1	CD4052	TSSOP-16_4.4x5mm_Pitch0.65mm						bottom														
+minisystem/860	860-bottom.pos	placement file	U10	1	CD4027	TSSOP-16_4.4x5mm_Pitch0.65mm						bottom														
+minisystem/860	860-bottom.pos	placement file	U11	1	CD40106	TSSOP-14_4.4x5mm_Pitch0.65mm						bottom														
+minisystem/860	860-bottom.pos	placement file	U12, U13	2	TS321	SOT-23-5						bottom														
+minisystem/860	860-bottom.pos	placement file	VR5, VR7	2	100K	TC33X-2						bottom														
+minisystem/860	860.csv	BOM	REF**,REF**	2	fiducial-1mm	fiducial-1mm																				
+minisystem/860	860.csv	BOM	C6,C7,C18,C25	4	330pF	SM0805-HAND-C																				
+minisystem/860	860.csv	BOM	G***,G***	2	LOGO	LOGO																				
+minisystem/860	860.csv	BOM	SNAP-HOLE-0.125-INCH,SNAP-HOLE-0.125-INCH,SNAP-HOLE-0.125-INCH,SNAP-HOLE-0.125-INCH	4	VAL**	SNAP_HOLE_0.125_INCH																				
+minisystem/860	860.csv	BOM	D1,D2,D3,D4	4	LED	3MM-LED-C1A2																				
+minisystem/860	860.csv	BOM	J1,J2,J3,J4,J5,J6	6	PJ301B	PJ-301B-JACK-SLOTS																				
+minisystem/860	860.csv	BOM	P1	1	CONN_02X05	Pin_Header_Straight_2x05_Pitch2.54mm																				
+minisystem/860	860.csv	BOM	SW1	1	B3F-1050	B3F-1050-OMRON																				
+minisystem/860	860.csv	BOM	U5,U7,U6	3	LM13700	SO16-JRL																				
+minisystem/860	860.csv	BOM	U8	1	DG409	SO16-JRL																				
+minisystem/860	860.csv	BOM	Q6,Q5,Q4,Q3	4	J112	SOT23-JRL																				
+minisystem/860	860.csv	BOM	Q2,Q1	2	BCM857BS	sot323-6																				
+minisystem/860	860.csv	BOM	R78,R77,R76,R75,R74,R73,R61,R48,R47,R45,R44,R26,R24,R8,R7,R4,R3,R2	18	100K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R72	1	270K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R71,R70,R49,R1	4	10K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R69,R58,R57,R46,R40,R34,R33	7	33K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R68,R56,R55,R39,R32,R31	6	18K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R65,R62,R53,R38,R36,R30	6	560	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R64,R59	2	330	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R63,R60,R52,R37,R35,R29	6	68K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R54,R12	2	1K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R51	1	330K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R50,R18,R14,R13	4	47K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R43,R42	2	56K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R41	1	3.3K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R28,R21	2	1.5M	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R27,R20	2	1.5K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R25	1	820	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R23	1	1.8K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R22	1	8.2K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R17	1	5.6K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R16	1	4.7K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R15	1	150K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R11	1	1M	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R10	1	680K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R9	1	110K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	R6,R5	2	200K	SM0603-R-YAGEO																				
+minisystem/860	860.csv	BOM	U4,U3,U2,U1	4	TL072-	TSSOP8-JRL																				
+minisystem/860	860.csv	BOM	U10	1	CD4027	TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.csv	BOM	U9	1	CD4052	TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.csv	BOM	U11	1	CD40106	TSSOP-14_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.csv	BOM	U13,U12	2	TS321	SOT-23-5																				
+minisystem/860	860.csv	BOM	C24,C23,C10	3	10μF	jrl_c_elec_5x5.3																				
+minisystem/860	860.csv	BOM	D9,D8	2	S1BB	SMB-1C2A																				
+minisystem/860	860.csv	BOM	R19	1	10K NTC	SM0805-HAND																				
+minisystem/860	860.csv	BOM	F2,F1	2	FUSE	SM0805-HAND																				
+minisystem/860	860.csv	BOM	VR7,VR5	2	100K	TC33X-2																				
+minisystem/860	860.csv	BOM	C29,C28,C11,C1	4	22pF	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	C27,C26,C20,C19,C17,C16,C15,C14,C13,C12	10	100n	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	C22,C21	2	0.47μ	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	C9,C4	2	33pF	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	C8,C3	2	4.7pF	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	C5,C2	2	47pF	SM0603-C-MURATA																				
+minisystem/860	860.csv	BOM	D10,D7,D6,D5	4	1N914	SOD323-C1A2																				
+minisystem/860	860.csv	BOM	REF***	1	OSHW-Symbol_6.7x6mm_SilkScreen	OSHW-Symbol_6.7x6mm_SilkScreen																				
+minisystem/860	860.csv	BOM	VR6,VR3,VR2,VR1	4	50K	RD901F-40-ALPHA-POT-T18																				
+minisystem/860	860.csv	BOM	REF***	1	WEEE-Logo_4.2x6mm_SilkScreen	WEEE-Logo_4.2x6mm_SilkScreen																				
+minisystem/860	860.csv	BOM	G***	1	LOGO	Logo_silk_CE_5x3.6mm																				
+minisystem/860	860.csv	BOM	G***	1	LOGO	Logo_silk_Lead-Free_5x5mm																				
+minisystem/860	860.kicad_pcb	board	REF**, REF**	2	fiducial-1mm	MyModules:fiducial-1mm	1	0	no			bottom														
+minisystem/860	860.kicad_pcb	board	C6, C7, C18, C25	4	330pF	MyModules:SM0805-HAND-C	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	G***, G***	2	LOGO	LOGO	0	0	no			bottom														
+minisystem/860	860.kicad_pcb	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	4	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0	no			top														
+minisystem/860	860.kicad_pcb	board	D1, D2, D3, D4	4	LED	MyModules:3MM-LED-C1A2	0	2	yes			top														
+minisystem/860	860.kicad_pcb	board	J1, J2, J3, J4, J5, J6	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS	0	3	yes			top														
+minisystem/860	860.kicad_pcb	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+minisystem/860	860.kicad_pcb	board	SW1	1	B3F-1050	MyModules:B3F-1050-OMRON	0	2	yes			top														
+minisystem/860	860.kicad_pcb	board	U5, U7, U6	3	LM13700	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/860	860.kicad_pcb	board	U8	1	DG409	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/860	860.kicad_pcb	board	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL	3	0	yes			bottom														
+minisystem/860	860.kicad_pcb	board	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6	6	0	yes			bottom									SOT323-6					
+minisystem/860	860.kicad_pcb	board	R78, R77, R76, R75, R74, R73, R61, R48, R47, R45, R44, R26, R24, R8, R7, R4, R3, R2	18	100K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R72	1	270K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R71, R70, R49, R1	4	10K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R69, R58, R57, R46, R40, R34, R33	7	33K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R68, R56, R55, R39, R32, R31	6	18K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R65, R62, R53, R38, R36, R30	6	560	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R64, R59	2	330	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R63, R60, R52, R37, R35, R29	6	68K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R54, R12	2	1K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R51	1	330K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R50, R18, R14, R13	4	47K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R43, R42	2	56K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R41	1	3.3K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R28, R21	2	1.5M	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R27, R20	2	1.5K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R25	1	820	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R23	1	1.8K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R22	1	8.2K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R17	1	5.6K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R16	1	4.7K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R15	1	150K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R11	1	1M	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R10	1	680K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R9	1	110K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	R6, R5	2	200K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	U4, U3, U2, U1	4	TL072-	MyModules:TSSOP8-JRL	8	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb	board	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb	board	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb	board	U13, U12	2	TS321	TO_SOT_Packages_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+minisystem/860	860.kicad_pcb	board	C24, C23, C10	3	10μF	MyModules:jrl_c_elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+minisystem/860	860.kicad_pcb	board	D9, D8	2	S1BB	MyModules:SMB-1C2A	2	0	yes	SMD		bottom									DIODE					
+minisystem/860	860.kicad_pcb	board	R19	1	10K NTC	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	F2, F1	2	FUSE	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	VR7, VR5	2	100K	MyModules:TC33X-2	3	0	yes			bottom									http://www.bourns.com/docs/Product-Datasheets/TC33.pdf					
+minisystem/860	860.kicad_pcb	board	C29, C28, C11, C1	4	22pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	C27, C26, C20, C19, C17, C16, C15, C14, C13, C12	10	100n	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	C22, C21	2	0.47μ	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	C9, C4	2	33pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	C8, C3	2	4.7pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	C5, C2	2	47pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb	board	D10, D7, D6, D5	4	1N914	MyModules:SOD323-C1A2	2	0	yes			bottom														
+minisystem/860	860.kicad_pcb	board	REF***	1	OSHW-Symbol_6.7x6mm_SilkScreen	Symbols:OSHW-Symbol_6.7x6mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+minisystem/860	860.kicad_pcb	board	VR6, VR3, VR2, VR1	4	50K	MyModules:RD901F-40-ALPHA-POT-T18	0	4	yes			top														
+minisystem/860	860.kicad_pcb	board	REF***	1	WEEE-Logo_4.2x6mm_SilkScreen	Symbols:WEEE-Logo_4.2x6mm_SilkScreen	0	0	no			bottom									Waste Electrical and Electronic Equipment Directive					
+minisystem/860	860.kicad_pcb	board	G***	1	LOGO	w_logo:Logo_silk_CE_5x3.6mm	0	0	no			bottom									CE logo, 5x3.6mm					
+minisystem/860	860.kicad_pcb	board	G***	1	LOGO	w_logo:Logo_silk_Lead-Free_5x5mm	0	0	no			bottom									Lead Free logo, 5x5mm					
+minisystem/860	860.kicad_pcb-bak	board	REF**, REF**	2	fiducial-1mm	MyModules:fiducial-1mm	1	0	no			bottom														
+minisystem/860	860.kicad_pcb-bak	board	C6, C7, C18, C25	4	330pF	MyModules:SM0805-HAND-C	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	G***, G***	2	LOGO	LOGO	0	0	no			bottom														
+minisystem/860	860.kicad_pcb-bak	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	4	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0	no			top														
+minisystem/860	860.kicad_pcb-bak	board	D1, D2, D3, D4	4	LED	MyModules:3MM-LED-C1A2	0	2	yes			top														
+minisystem/860	860.kicad_pcb-bak	board	J1, J2, J3, J4, J5, J6	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS	0	3	yes			top														
+minisystem/860	860.kicad_pcb-bak	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+minisystem/860	860.kicad_pcb-bak	board	SW1	1	B3F-1050	MyModules:B3F-1050-OMRON	0	2	yes			top														
+minisystem/860	860.kicad_pcb-bak	board	U5, U7, U6	3	LM13700	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/860	860.kicad_pcb-bak	board	U8	1	DG409	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/860	860.kicad_pcb-bak	board	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL	3	0	yes			bottom														
+minisystem/860	860.kicad_pcb-bak	board	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6	6	0	yes			bottom									SOT323-6					
+minisystem/860	860.kicad_pcb-bak	board	R78, R77, R76, R75, R74, R73, R61, R48, R47, R45, R44, R26, R24, R8, R7, R4, R3, R2	18	100K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R72	1	270K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R71, R70, R49, R1	4	10K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R69, R58, R57, R46, R40, R34, R33	7	33K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R68, R56, R55, R39, R32, R31	6	18K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R65, R62, R53, R38, R36, R30	6	560	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R64, R59	2	330	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R63, R60, R52, R37, R35, R29	6	68K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R54, R12	2	1K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R51	1	330K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R50, R18, R14, R13	4	47K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R43, R42	2	56K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R41	1	3.3K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R28, R21	2	1.5M	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R27, R20	2	1.5K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R25	1	820	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R23	1	1.8K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R22	1	8.2K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R17	1	5.6K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R16	1	4.7K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R15	1	150K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R11	1	1M	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R10	1	680K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R9	1	110K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	R6, R5	2	200K	MyModules:SM0603-R-YAGEO	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	U4, U3, U2, U1	4	TL072-	MyModules:TSSOP8-JRL	8	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb-bak	board	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb-bak	board	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/860	860.kicad_pcb-bak	board	U13, U12	2	TS321	TO_SOT_Packages_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+minisystem/860	860.kicad_pcb-bak	board	C24, C23, C10	3	10μF	MyModules:jrl_c_elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+minisystem/860	860.kicad_pcb-bak	board	D9, D8	2	S1BB	MyModules:SMB-1C2A	2	0	yes	SMD		bottom									DIODE					
+minisystem/860	860.kicad_pcb-bak	board	R19	1	10K NTC	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	F2, F1	2	FUSE	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	VR7, VR5	2	100K	MyModules:TC33X-2	3	0	yes			bottom									http://www.bourns.com/docs/Product-Datasheets/TC33.pdf					
+minisystem/860	860.kicad_pcb-bak	board	C29, C28, C11, C1	4	22pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	C27, C26, C20, C19, C17, C16, C15, C14, C13, C12	10	100n	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	C22, C21	2	0.47μ	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	C9, C4	2	33pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	C8, C3	2	4.7pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	C5, C2	2	47pF	MyModules:SM0603-C-MURATA	2	0	yes	SMD		bottom														
+minisystem/860	860.kicad_pcb-bak	board	D10, D7, D6, D5	4	1N914	MyModules:SOD323-C1A2	2	0	yes			bottom														
+minisystem/860	860.kicad_pcb-bak	board	REF***	1	OSHW-Symbol_6.7x6mm_SilkScreen	Symbols:OSHW-Symbol_6.7x6mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+minisystem/860	860.kicad_pcb-bak	board	VR6, VR3, VR2, VR1	4	50K	MyModules:RD901F-40-ALPHA-POT-T18	0	4	yes			top														
+minisystem/860	860.kicad_pcb-bak	board	REF***	1	WEEE-Logo_4.2x6mm_SilkScreen	Symbols:WEEE-Logo_4.2x6mm_SilkScreen	0	0	no			bottom									Waste Electrical and Electronic Equipment Directive					
+minisystem/860	860.kicad_pcb-bak	board	G***	1	LOGO	w_logo:Logo_silk_CE_5x3.6mm	0	0	no			bottom									CE logo, 5x3.6mm					
+minisystem/860	860.kicad_pcb-bak	board	G***	1	LOGO	w_logo:Logo_silk_Lead-Free_5x5mm	0	0	no			bottom									Lead Free logo, 5x5mm					
+minisystem/860	860.sch	schematic	U1, U3, U4, U2	4	TL072-	MyModules:TSSOP8-JRL																				
+minisystem/860	860.sch	schematic	U5, U6, U7	3	LM13700	MyModules:SO16-JRL																				
+minisystem/860	860.sch	schematic	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6																				
+minisystem/860	860.sch	schematic	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.sch	schematic	R6, R5	2	200K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	VR5, VR7	2	100K	MyModules:TC33X-2																				
+minisystem/860	860.sch	schematic	VR1, VR3, VR2	3	50K	MyModules:RD901F-ALPHA-POT-T18																				
+minisystem/860	860.sch	schematic	J3, J2, J5, J4, J6, J1	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS																				
+minisystem/860	860.sch	schematic	R10	1	680K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R13, R14, R18, R50	4	47K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	C5, C2	2	47pF	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	R27, R20	2	1.5K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R28, R21	2	1.5M	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R19	1	10K NTC	MyModules:SM0805-HAND																				
+minisystem/860	860.sch	schematic	R16	1	4.7K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R17	1	5.6K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R23	1	1.8K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R25	1	820	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R1, R71, R49, R70	4	10K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R9	1	110K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R11	1	1M	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R12, R54	2	1K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R15	1	150K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R7, R8, R26, R24, R48, R45, R44, R47, R61, R78, R77, R76, R2, R73, R4, R74, R75, R3	18	100K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	VR6	1	50K	MyModules:RV09AF-40-ALPHA-POT																				
+minisystem/860	860.sch	schematic	C1, C11, C29, C28	4	22pF	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	R22	1	8.2K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	C4, C9	2	33pF	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	R29, R37, R35, R52, R63, R60	6	68K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R30, R38, R36, R53, R65, R62	6	560	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R32, R39, R31, R56, R68, R55	6	18K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	C6, C7, C18, C25	4	330pF	MyModules:SM0805-HAND-C																				
+minisystem/860	860.sch	schematic	R33, R40, R34, R57, R69, R46, R58	7	33K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	R42, R43	2	56K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	C3, C8	2	4.7pF	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	D5, D6, D7, D10	4	1N914	MyModules:SOD323-C1A2																				
+minisystem/860	860.sch	schematic	R72	1	270K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	D1, D2, D3, D4	4	LED	MyModules:3MM-LED-C1A2																				
+minisystem/860	860.sch	schematic	R41	1	3.3K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	SW1	1	B3F-1050	MyModules:B3F-1050-OMRON																				
+minisystem/860	860.sch	schematic	U8	1	DG409	MyModules:SO16-JRL																				
+minisystem/860	860.sch	schematic	R51	1	330K	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm																				
+minisystem/860	860.sch	schematic	C23, C24	2	10μF	MyModules:jrl_c_elec_5x5.3													Part Number: UWJ1E100MCL1GB							
+minisystem/860	860.sch	schematic	C21, C22	2	0.47μ	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.sch	schematic	R64, R59	2	330	MyModules:SM0603-R-JRL																				
+minisystem/860	860.sch	schematic	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm																				
+minisystem/860	860.sch	schematic	C19, C20, C16, C17, C14, C15, C12, C13, C26, C27	10	100n	MyModules:SM0603-C-JRL																				
+minisystem/860	860.sch	schematic	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL																				
+minisystem/860	860.sch	schematic	D8, D9	2	S1BB	MyModules:SMB-1C2A																				
+minisystem/860	860.sch	schematic	U13, U12	2	TS321	TO_SOT_Packages_SMD:SOT-23-5																				
+minisystem/860	860.sch	schematic	C10	1	10μF	MyModules:jrl_c_elec_5x5.3													Part Number: UUQ1E100MCL1GB							
+minisystem/860	860.sch	schematic	F2, F1	2	FUSE	MyModules:SM0805-HAND																				
+minisystem/860	860_backplane.kicad_pcb	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	6	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0				top														
+minisystem/860	860_backplane.kicad_pcb	board	G***	1	LOGO	Logos:860_CPU_backplane	0	0				bottom														
+minisystem/860	860_backplane.kicad_pcb	board	G***	1	LOGO	Logos:80_logo_Fcu	0	0				top														
+minisystem/860	860_backplane.kicad_pcb-bak	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	6	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0				top														
+minisystem/860	860_backplane.kicad_pcb-bak	board	G***	1	LOGO	Logos:860_CPU_backplane	0	0				bottom														
+minisystem/860	860_backplane.kicad_pcb-bak	board	G***	1	LOGO	Logos:80_logo_Fcu	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb	board	G***	1	LOGO	LOGO	0	0				bottom														
+minisystem/860	860_backplane_2.kicad_pcb	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	6	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb	board	G***	1	LOGO	Logos:80_logo_Fcu	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb	board	G***	1	LOGO	LOGO	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb-bak	board	G***	1	LOGO	LOGO	0	0				bottom														
+minisystem/860	860_backplane_2.kicad_pcb-bak	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	6	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb-bak	board	G***	1	LOGO	Logos:80_logo_Fcu	0	0				top														
+minisystem/860	860_backplane_2.kicad_pcb-bak	board	G***	1	LOGO	LOGO	0	0				top														
+minisystem/860	_autosave-860_backplane.kicad_pcb	board	SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH, SNAP-HOLE-0.125-INCH	6	VAL**	MyModules:SNAP_HOLE_0.125_INCH	0	0				top														
+minisystem/860	_autosave-860_backplane.kicad_pcb	board	G***	1	LOGO	Logos:860_CPU_backplane	0	0				bottom														
+minisystem/860	_autosave-860_backplane.kicad_pcb	board	G***	1	LOGO	Logos:80_logo_Fcu	0	0				top														
+minisystem/860	no_future.kicad_pcb	board	G***	1	LOGO	LOGO	0	0				top														

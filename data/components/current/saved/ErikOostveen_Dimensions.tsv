@@ -1,0 +1,59 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	C1,C2,C3	3		CAP-HV-9.0*3.0							ReliaPro	103M/2KV	C3709						10nF					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	D1	1		DO-35_BD2.0-L4.2-P8.20-D0.5-RD							LGE	1N4148	C402212						1N4148					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	D2	1		DO-15_BD3.1-L6.7-P10.70-D0.9-RD							Brightking	SA5.0A	C78396						SA5.0A-C78396					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	F1	1		FUSE-TH_L7.4-W3.1-P5.08-D1.2							Littelfuse	RXEF010	C5392						RXEF010					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	GREEN,YELLOW	2		LED-TH_BD3.8-P2.54-FD							Everlight Elec	264-7SURD/S530-A3	C179080						264-7SURD/S530-A3					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H1,H2	2		HDR-TH_15P-P2.54-V							Ckmtw	220S-1*15P H=8.5MM Ytype Gold-plated	C124408						Header-Female-2.54_1x15					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H3	1		HDR-TH_2P-P2.54-V							TE Connectivity	826629-2	C86471						Header-Male-2.54_1x2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H4	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						Enc 1 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H5	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						Enc 2 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H6	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						Pot 1 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H7	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						Pot 2 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H8	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						MIDI IN 1 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H9	1		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						MIDI IN 2 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	H10,H11	2		HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257						MIDI OUT 2 of 2					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	L1	1		BEAD-TH_BD3.6-L5.0-P9.00-D0.7							Murata Electronics	BL01RN1A1D2B	C237418						BL01RN1A1D2B					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	P1	1		IDC-TH_16P-P2.54_C3406							BOOMELE	IDC Box 2.54mm 16P　Straight	C3406						HDR-IDC-2.54-2X8P					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	P2	1		HDR-TH_8P-P2.54-V							BOOMELE	Female headerHDR1X8-2.54	C27438						Header-Female-2.54_1x8					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	PUSHBUTTON	1		1.5MM_THROUGH_HOLE															Pushbutton					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R1,R2,R3	3		RES-TH_BD2.2-L6.5-P10.50-D0.6															220E					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R7,R8,R9	3		RES-TH_BD2.2-L6.5-P10.50-D0.6															10K					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R5,R6,R10,R11,R12,R13,R14,R15,R16,R17,R18	11		RES-TH_BD2.2-L6.5-P10.50-D0.6															2K7					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R4,R19	2		RES-TH_BD2.2-L6.5-P10.50-D0.6															470E					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R20	1		RES-TH_BD2.2-L6.5-P10.50-D0.6															100E					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	R21	1		RES-TH_BD2.2-L6.5-P10.50-D0.6															4K7					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	SW1,SW3,SW4,SW5,SW6,SW7	6		SW-TH_100SP1T1B1M2QEH							E-Switch	200MSP1T1B1M2QEH	C273365						200MSP1T1B1M2QEH					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	U1	1		DIP-8_L9.8-W6.6-P2.54-LS7.6-BL							Isocom Components	6N138	C255743						6N138					
+ErikOostveen/Dimensions	BOM/BOM_Dimensions_2021-05-31.csv	BOM	U2	1		1.5MM_THROUGH_HOLE															1.5mm Through Hole (x2)					
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/BreakoutPCB_ENC - PCB 1_2021-03-15.json	board	H1, H2	2	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	0	3	yes			bottom														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/BreakoutPCB_ENC - PCB 1_2021-03-15.json	board	SW8	1	10KB	SW-TH_EC11XXXXXXXX	0	7	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	board	J1, J2	2	THONKICONN_JACK_GREEN HOLE	THONKICONN_JACK_GREEN_HOLE	0	3	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/BreakoutPCB_Jack - PCB 1_2021-03-15.json	board	H1, H2, H3, H4	4	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	0	3	yes			bottom														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	P1	1	HDR-IDC-2.54-2X8P	IDC-TH_16P-P2.54_C3406	0	16	yes			bottom	BOOMELE	IDC Box 2.54mm 16P　Straight	C3406											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H1, H2	2	Header-Female-2.54_1x15	HDR-TH_15P-P2.54-V	0	15	yes			bottom	Ckmtw	220S-1*15P H=8.5MM Ytype Gold-plated	C124408											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H3	1	Header-Male-2.54_1x2	HDR-TH_2P-P2.54-V	0	2	yes			bottom	TE Connectivity	826629-2	C86471											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	SW1, SW3, SW4, SW5, SW6, SW7	6	200MSP1T1B1M2QEH	SW-TH_100SP1T1B1M2QEH	0	3	yes			top	E-Switch	200MSP1T1B1M2QEH	C273365											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	C3, C2, C1	3	10nF	CAP-HV-9.0*3.0	0	2	yes			top	ReliaPro	103M/2KV	C3709											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R21	1	4K7	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H9	1	MIDI IN 2 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H8	1	MIDI IN 1 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H11, H10	2	MIDI OUT 2 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H4	1	Enc 1 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H5	1	Enc 2 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H6	1	Pot 1 of 2	HDR-TH_3P-P2.54-V	0	3	yes			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	H7	1	Pot 2 of 2	HDR-TH_3P-P2.54-V	0	3	no			top	BOOMELE	Header2.54mm 1*3P	C49257											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	U2	1	1.5mm Through Hole (x2)	1.5MM_THROUGH_HOLE	0	1	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	PUSHBUTTON	1	Pushbutton	1.5MM_THROUGH_HOLE	0	1	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	D1	1	1N4148	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	0	2	yes			top	LGE	1N4148	C402212											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	GREEN, YELLOW	2	264-7SURD/S530-A3	LED-TH_BD3.8-P2.54-FD	0	2	yes			top	Everlight Elec	264-7SURD/S530-A3	C179080											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	F1	1	RXEF010	FUSE-TH_L7.4-W3.1-P5.08-D1.2	0	2	yes			top	Littelfuse	RXEF010	C5392											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	D2	1	SA5.0A-C78396	DO-15_BD3.1-L6.7-P10.70-D0.9-RD	0	2	yes			top	Brightking	SA5.0A	C78396											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	U1	1	6N138	DIP-8_L9.8-W6.6-P2.54-LS7.6-BL	0	8	yes			top	Isocom Components	6N138	C255743											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	P2	1	Header-Female-2.54_1x8	HDR-TH_8P-P2.54-V	0	8	yes			top	BOOMELE	Female headerHDR1X8-2.54	C27438											
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R10, R11, R12, R13, R14, R15, R5, R6, R16, R17, R18	11	2K7	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R1, R2, R3	3	220E	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R8, R9, R7	3	10K	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R19, R4	2	470E	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	R20	1	100E	RES-TH_BD2.2-L6.5-P10.50-D0.6	0	2	yes			top														
+ErikOostveen/Dimensions	Export_EasyEDA_PCBs/Dimensions - PCB 1_2021-05-30.json	board	L1	1	BL01RN1A1D2B	BEAD-TH_BD3.6-L5.0-P9.00-D0.7	0	2	yes			top	Murata Electronics	BL01RN1A1D2B	C237418											

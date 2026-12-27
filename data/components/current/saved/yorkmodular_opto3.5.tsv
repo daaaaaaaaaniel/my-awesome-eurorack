@@ -1,0 +1,18 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	C1,C2	2	1n																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	CV1,CV2,IN1,IN2,OUT1,OUT2	6	PJ301M-12																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	LED1,LED2	2	3mm red																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	OK1,OK2	2	PC817																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	R1,R3,R5,R6,R8,R10	6	220R																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	R2,R7	2	2k2																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	R4,R9	2	1k																					
+yorkmodular/opto3.5	opto35-bom.xlsx	BOM	VR1,VR2	2	25k																					
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	LED2, LED1	2	LED	LED3MM	0	2				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	R7, R2	2	2k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	R10, R8, R1, R5, R3, R6	6	220R	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	R9, R4	2	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	VR2, VR1	2	25k	9MM_SNAP-IN_POT	0	5				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	CV2, IN2, OUT2, CV1, IN1, OUT1	6	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	OK2, OK1	2	PC817	DIL04	0	4				top														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	C2, C1	2	1n	C_Disc_D7.5mm_W2.5mm_P5.00mm	0	2				bottom														
+yorkmodular/opto3.5	opto35-interactive-BOM.html	iBOM	JP1	1	Jumper_2_Bridged	SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm	2	0				bottom														

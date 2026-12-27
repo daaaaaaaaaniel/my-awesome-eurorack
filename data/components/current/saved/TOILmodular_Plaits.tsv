@@ -1,0 +1,41 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	100R															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	1K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		3	2.2K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		11	10K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		4	20K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		6	33K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	56K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		9	100K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		4	120K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		3	200K															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	LED															BOM	Resistor 1/4W					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	22uF															BOM	Capacitor Electrolytic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		3	22uF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		5	10uF															BOM	Capacitor Electrolytic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	2.2uF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		6	1uF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		23	0.1uF					SMD										BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		16	1000pF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		4	100pF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	20pF															BOM	Capacitor Ceramic					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	BAT54ST															BOM	Diode Array					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	1N5819															BOM	Diode					
+TOILmodular/Plaits	BOM/BOM.md	BOM		8	2-color, common anode															BOM	LED					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	NJM4580 or TL072					SMD										BOM	Op Amp					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	MCP6004					SMD										BOM	Op Amp					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	PCM5100APW					SMD										BOM	DAC					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	STM32F373CCT6					SMD										BOM	Microcontroller					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	TLC59281DBQ					SMD										BOM	LED Driver					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	8MHz															BOM	Oscillator Crystal					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	LD2981ABU33					SMD										BOM	Voltage Regulator					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	R-78E3.3-0.5															BOM	Voltage Regulator					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	LM4040B10					SMD										BOM	Voltage Regulator					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	33uH															BOM	Inductor					
+TOILmodular/Plaits	BOM/BOM.md	BOM		3	BLM18R, 1kOhm					SMD										BOM	Ferrite Bead					
+TOILmodular/Plaits	BOM/BOM.md	BOM		7	B10K															BOM	Potentiometer					
+TOILmodular/Plaits	BOM/BOM.md	BOM		10	3.5mm															BOM	Mono Jack					
+TOILmodular/Plaits	BOM/BOM.md	BOM		2	Tactile															BOM	Switch					
+TOILmodular/Plaits	BOM/BOM.md	BOM		4	2.54mm Male 1x7															BOM	Header					
+TOILmodular/Plaits	BOM/BOM.md	BOM		4	2.54mm Female 1x7															BOM	Header					
+TOILmodular/Plaits	BOM/BOM.md	BOM		1	2.54mm Male 2x5															BOM	Header					

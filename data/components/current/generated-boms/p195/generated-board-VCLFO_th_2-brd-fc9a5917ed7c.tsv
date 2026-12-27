@@ -1,0 +1,29 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p195	VCLFO_th_2.brd	board	2	C2, C3	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	C6	220nF	C050-025X075	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	C7	4,7nF	C025-025X050	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	CV_DIR, RATE	10k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	D1, D2	Diode 1A 50V	D-2.5	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	LED1, LED2		LED5MM	panel hardware	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	PSU		2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p195	VCLFO_th_2.brd	board	1	R1	33k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	3	R11, R2, R4	1k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	6	R12, R14, R3, R8, R15, R18	100k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	R5	220k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	R7	27k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	3	RATE_CV_IN, SQR_OUT, TRI_OUT	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	S2	SKS07SP	TL3XPO	panel hardware	THT			0	3	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	TRI_LVL, SQR_LVL	100k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	D3	1N4148	D-5	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	S3	SKS04SP	TL3XPO	panel hardware	THT			0	3	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	IC2	LM324N	DIL14	chip	THT			0	14	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	R6	4k7	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	Q1, Q2	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	R9, R10	10k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	R13	330k	0204V	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	RANGE_ADJ	10k	B25P	panel hardware	THT			0	3	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	R17	Token PGM5539	PHOTOCELL	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	IC3, IC1	LM358N	DIL08	chip	THT			0	8	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	C8	100p	C025-025X050	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	1	C1	10u bipolar	E2,5-5	other	THT			0	2	yes			top																	no			
+p195	VCLFO_th_2.brd	board	2	C9, C10	10u	E2,5-5	other	THT			0	2	yes			top																	no			

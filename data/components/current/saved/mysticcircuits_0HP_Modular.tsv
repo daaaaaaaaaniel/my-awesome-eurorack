@@ -1,0 +1,63 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.brd	board	U$1, U$2	2	100k	ALPHAPOT_BOARDMOUNT	0	5	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.brd	board	R6, R1	2		0207/10	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.sch	schematic	U$1, U$2	2	100k	ALPHAPOT_BOARDMOUNT	0	5																		
+mysticcircuits/0HP_Modular	Hardware/0HP 0ttenuator/0HP 0ttenuator Final.sch	schematic	R6, R1	2		0207/10	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	OK1	1	H11F1	DIL05	0	6	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	R1, R2, R3, R5	4	1k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	R4, R6	2	1M	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	D1	1		LED3MM	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.brd	board	C1	1	10 nF	C025-024X044	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	OK1	1		DIL05	0	6																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	R1, R2, R3, R5	4	1k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	R4, R6	2	1M	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	D1	1		LED3MM	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP AND Gate/0HP AND Gate REV 1.sch	schematic	C1	1	10 nF	C025-024X044	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.brd	board	R1, R2	2	22k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.brd	board	R3, R4	2	PHOTOCELLPTH-KIT	PHOTOCELL-KIT	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.sch	schematic	R1, R2	2	22k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP EYEtenuator/0HP EYEtenuator REV 1.sch	schematic	R3, R4	2		PHOTOCELL-KIT	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	OK1	1	H11F1	DIL05	0	6	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	R1, R2, R3	3	1k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	R5	1	A	C050-025X075	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	D1	1		LED3MM	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	C1	1	B	C050-025X075	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	D2, D3	2	1N4148DO35-7	DO35-7	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	C2	1	10 nF	C025-024X044	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.brd	board	R4	1	10k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	OK1	1		DIL05	0	6																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	R1, R2, R3	3	1k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	R5	1	A	C050-025X075	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	D1	1		LED3MM	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	C1	1	B	C050-025X075	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	D2, D3	2		DO35-7	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	C2	1	10 nF	C025-024X044	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Filter/passive LPF.sch	schematic	R4	1	10k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	R3, R5, R1	3	1k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	D1, D2	2	1N4148DO35-7	DO35-7	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	C1	1	10 nF	C025-024X044	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.sch	schematic	R3, R5, R1	3	1k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.sch	schematic	D1, D2	2		DO35-7	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP OR Gate/0HP OR Gate REV 1.sch	schematic	C1	1	10 nF	C025-024X044	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	CV2, CV1, OUT, IN	4	3.5MMJACK	3.5MMPHONEJACK	0	3	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	R1, R3, R5	3	1k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	R2	1	10k	0207/2V	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	D1	1		LED3MM	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	C1	1	10nF	C025-024X044	0	2	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.brd	board	U$1	1	VACTROL	VACTROL	0	4	yes			top														
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	CV2, CV1, OUT, IN	4		3.5MMPHONEJACK	0	3																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	R1, R3, R5	3	1k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	R2	1	10k	0207/2V	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	D1	1		LED3MM	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	C1	1	10nF	C025-024X044	0	2																		
+mysticcircuits/0HP_Modular	Hardware/0HP Vactrol LPG-VCA/0HP Vactrol LPG-VCA REV 1.sch	schematic	U$1	1		VACTROL	0	4																		

@@ -1,0 +1,88 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C1		0.1μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C2		100μF 25V															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C3		100μF 25V															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C4		0.1μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C5		0.1μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C6		0.1μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C7		100μF 16V															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C8		27pF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C9		27pF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C10		0.1μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C11		0.47μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C12		0.47μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C13		0.47μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C14		0.001μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C15		0.022μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C16		0.022μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	C17		0.022μF															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D1		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D2		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D3		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D4		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D5		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D6		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D7		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D8		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D9		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D10		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D11		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D12		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D13		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D14		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D15		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D16		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D17		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D18		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D19		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D20		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D21		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D22		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D23		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D24		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D25		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	D26		1N4148															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	IC1		LM78L05															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	IC2		TL064															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	IC3		ATTiny2313															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	J1		DIN 5P 180°															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	JP1		2.5mm ピッチ 2x5 L字型															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	JP2		2.5mm ピッチ 2x3															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	Q1		20MHz															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R1		22kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R2		470kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R3		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R4		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R5		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R6		1MΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R8		56kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R9		20kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R10		47kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R11		820kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R12		500kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R13		47kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R14		1kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R15		220Ω															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R16		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R17		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R18		10kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R19		470kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R20		47kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	R21		1kΩ															MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S1																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S2																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S3																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S4																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S5																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S6																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S7																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S8																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S9																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S10																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S11																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S12																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S13																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	S14																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	SP1																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	SW1																	MInI Board II パーツリスト						
+naokiiwakami/analog2.0	10_miniboard/miniboard_parts_list.md	BOM	U1		TLP552															MInI Board II パーツリスト						

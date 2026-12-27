@@ -1,0 +1,26 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p919	BelaModular/schematics/BelaExpander.brd	board	4	POT_E, POT_F, POT_G, POT_H	POT-ALPS-RK09L1140	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	12	CV_E, CV_F, CV_G, CV_H, TR_IN_3, TR_IN_4, DAC5, DAC6, DAC7, DAC8, TR_OUT_3, TR_OUT_4	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	IC2, IC1	TL074D	SO14	chip	SMD			14	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	10	R501, R500, R601, R600, R701, R700, R801, R800, R904, R24	100k	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	R503, R603, R703, R803	41k2	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	8	R504, R604, R704, R804, R27, R31, R35, R39	1k	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	7	R505, R605, R705, R805, R15, R44, R48	100R	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	9	C500, C501, C1, C2, C3, C4, C5, C6, C7	100n	C0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	R905, R25	1M	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	R906, R26	10k	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	Q901, Q3	BC846	SOT23	transistor	SMD			3	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	T1, T2	BC846	SOT23	other	SMD			3	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	D500, D600, D700, D800	BAT54S	SOT23	other	SMD			3	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	1	IC4	LM4040B10	DBZ_R-PDSO-G3	chip	SMD			3	0	yes			bottom	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT					OC_NEWARK: 43K3376 | OC_FARNELL: 1771733										no			
+p919	BelaModular/schematics/BelaExpander.brd	board	1	JP1		2X10	panel hardware	THT			0	20	yes			top																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	R28, R32, R36, R40	5k36	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	R29, R33, R37, R41	2k7	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	R30, R34, R38, R42	910R	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	4	C16, C18, C19, C20	2n7 C0G	C0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	6	R43, R45, R46, R47, R49, R50	1K	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	1	USBH		1X04	panel hardware	THT			0	4	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	1	X3	KUSBVX	KUSBVX	unknown	THT			0	6	yes			top																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	R3, R4	390R	0603	other	SMD			2	0	yes			bottom																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	SW1, SW2	PB6146L	PB6146L	panel hardware	THT			0	6	yes			top																	no			
+p919	BelaModular/schematics/BelaExpander.brd	board	2	R1, R2	20k	0603	other	SMD			2	0	yes			bottom																	no			

@@ -7,13 +7,13 @@ import json
 import re
 
 import part_numbers
-from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
-                    message, options, outright_words, parallel, read_json, read_table, reference_letters, saved_name, split_references, state_dir, tsv)
+from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, code_stamp, digest, encode,
+                    message, options, outright_words, parallel, read_state, read_table, reference_letters, saved_name, split_references, state_dir, tsv, write_state)
 from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
+                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, saved_by_kicad, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
-      'placement_board placement_reason gerbers same_hardware').split()
+      'placement_board placement_reason gerbers same_hardware sheets').split()
 DETAIL = [k for k in SAVED if k not in
           ('local_repo','document','kind','references','quantity')]
 PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
@@ -377,6 +377,8 @@ def select_documents(docs):
         d['why']=name_reason(d['document'],d['kind'],d.get('files',[]))
         if not d['why'] and d['status']=='readable' and d['kind']!='gerbers' and not d['has_parts']:
             d['why']=NOTHING_FOUND if d.get('nothing_found') else 'no components'
+    # Such a copy is out of date if the maker's own file is gone. So any other document of this kind counts more.
+    others = {d['kind'] for d in active() if d['status']=='readable' and not saved_by_kicad(d['document'])}
     originals = {(d['kind'],backup_key(d['document'])) for d in active()
                  if not BACKUP.search(d['document'])}
     families = defaultdict(list)
@@ -384,6 +386,9 @@ def select_documents(docs):
         path = d['document']
         if BACKUP.search(path) and (d['kind'],backup_key(path)) in originals:
             d['why']='backup'
+            continue
+        if saved_by_kicad(path) and d['kind'] in others:
+            d['why']='automatic copy of KiCad'
             continue
         base,num = version(path)
         families[d['kind'],base].append((num,d))
@@ -537,7 +542,7 @@ def build_module(module,repo,evidence,classifier):
     for d,groups in zip(docs,parts):
         for g in groups:
             result.append({k:d[k] for k in PARTS[:5]} | g)
-    return dict(docs=[{k:d.get(k,'') for k in MD} for d in docs],parts=result)
+    return dict(docs=[dict({k:d.get(k,'') for k in MD},sheets=' | '.join(d.get('sheets',()))) for d in docs],parts=result)
 
 
 # spec-beta.md: When the program runs again
@@ -559,6 +564,8 @@ def collect(by_module,repo,out,documents,extracted):
         info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
+        # The website shows all sheets of a schematic, and `document` is only the main sheet.
+        info['sheets']=[f for f in info['files'] if f!=path] if kind=='schematic' else []
         info['nothing_found']=NOTHING_FOUND in report['warnings'].split(' | ')
         for k in ('status','reason','previous','out_of_date','gerbers','drawn_on'):
             info[k]=report[k]
@@ -573,7 +580,7 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
     """`others`: (repo, its modules here, documents, extracted) for modules with files in several local repos."""
     classifier = Classifier()
     directory = state_dir(out,repo)
-    previous = read_json(directory/'parts.json',{})
+    previous = read_state(directory/'parts.json',{})
     by_module = defaultdict(list)
     collect(by_module,repo,out,documents,extracted)
     for other,mine,*tables in others:
@@ -581,7 +588,8 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
         collect(found,other,out,*tables)
         for module in mine:
             # Two repos can have files with the same name, so the name of the other repo stands in front.
-            by_module[module] += [(dict(i,document=other+'/'+i['document']),rows) for i,rows in found[module]]
+            by_module[module] += [(dict(i,document=other+'/'+i['document'],sheets=[other+'/'+s for s in i['sheets']]),rows)
+                                  for i,rows in found[module]]
     current = {}
     for module in modules:
         evidence = by_module[module]
@@ -598,12 +606,12 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
             current[module]=previous[module]
         else:
             current[module]=dict(key=key,**build_module(module,repo,evidence,classifier))
-    atomic(directory/'parts.json',encode(current))
+    write_state(directory/'parts.json',current)
     return len(current)
 
 
 def stage_info(out,stage):
-    modules = read_json(out/'.state'/'modules.json',None)
+    modules = read_state(out/'.state'/'modules.json',None)
     if modules is None:
         raise Problem('module list absent, run find first')
     for name in modules:
@@ -624,7 +632,7 @@ def stage_info(out,stage):
 def other_repos(out):
     """For each repo: the other repos that its modules have files in, with these modules."""
     result = defaultdict(lambda:defaultdict(list))
-    for module,repos in read_json(out/'.state'/'modules.json',{}).items():
+    for module,repos in read_state(out/'.state'/'modules.json',{}).items():
         for other in repos[1:]:
             result[repos[0]][other].append(module)
     return result
@@ -636,7 +644,7 @@ def finish_report(out,issues):
 
 def snapshots(out,repos,name):
     for repo in sorted(repos):
-        yield from read_json(state_dir(out,repo)/(name+'.json'),{}).values()
+        yield from read_state(state_dir(out,repo)/(name+'.json'),{}).values()
 
 
 def run(root,out):

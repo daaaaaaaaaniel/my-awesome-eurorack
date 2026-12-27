@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1058	4520_divider.brd	board	2	C2, C6	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1058	4520_divider.brd	board	1	D1		D-2.5	other	THT			0	2	yes			top																	no			
+p1058	4520_divider.brd	board	1	IC1	4520N	DIL16	chip	THT			0	16	yes			top																	no			
+p1058	4520_divider.brd	board	1	IC3	78L05Z	TO92	transistor	THT			0	3	yes			top																	no			
+p1058	4520_divider.brd	board	1	JP1	EURORACK PSU	2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p1058	4520_divider.brd	board	11	LED1, LED10, LED11, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p1058	4520_divider.brd	board	4	R1, R15, R2, R3	100k	0204V	other	THT			0	2	yes			top																	no			
+p1058	4520_divider.brd	board	8	R10, R11, R4, R5, R6, R7, R8, R9	1k	R1206	other	SMD			2	0	yes			bottom																	no			
+p1058	4520_divider.brd	board	11	R12, R13, R14, R16, R17, R18, R19, R20, R21, R22, R23	10k	R1206	other	SMD			2	0	yes			bottom																	no			
+p1058	4520_divider.brd	board	11	CLK, OUT64, OUT128, ENA, RST, OUT1, OUT2, OUT4, OUT8, OUT16, OUT32	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p1058	4520_divider.brd	board	1	IC2	4050N	DIL16	chip	THT			0	16	yes			top																	no			
+p1058	4520_divider.brd	board	2	C1, C3	10u	E2,5-5	other	THT			0	2	yes			top																	no			
+p1058	4520_divider.brd	board	2	C4, C5	10u	C1206K	other	SMD			2	0	yes			bottom																	no			

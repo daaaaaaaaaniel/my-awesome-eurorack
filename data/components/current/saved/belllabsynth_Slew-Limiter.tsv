@@ -1,0 +1,58 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	C1, C2	2	10uf																Polarized radial capacitor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	C3	1	4.7uf																Bipolar radial capacitor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	C4, C5	2	100nf																Ceramic disc capacitor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	D1, D2	2	1N5817																Diode					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	D3, D4	2	1N4148																Diode					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	J1	1	Input																Thonkiconn					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	J2	1	Output																Thonkiconn					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	JP1	1	PWR																Power header					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	R1, R2	2	100r																1/4w resistor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	R3, R4	2	100k																1/4w resistor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	R5	1	1k																1/4w resistor					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	RV1	1	250k lin																Alpha 9mm vertical pot					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	SW1	1	ON-OFF-ON																SPDT switch – Tayda 1M series					
+belllabsynth/Slew-Limiter	01 BOM/Slew Limiter BOM.csv	BOM	U1	1	TL072																OpAmp					
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	JP1	1			0	10			not in BOM	bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	C3	1	4.7uf	C_Radial_D5.0mm_H11.0mm_P2.00mm	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	R1, R2	2	100r	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	R3, R4	2	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	R5	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	SW1	1	ON-OFF-ON	SPDT-toggle-switch-1M-series	0	3				top														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	J2	1	Output	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	J1	1	Input	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	RV1	1	250k lin	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	C4, C5	2	100nf	C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	D1, D2	2	1N5817	D_DO-34_SOD68_P7.62mm_Horizontal	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	D4, D3	2	1N4148	D_DO-34_SOD68_P7.62mm_Horizontal	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	C1, C2	2	10uf	CP_Radial_D5.0mm_P2.50mm	0	2				bottom														
+belllabsynth/Slew-Limiter	01 BOM/ibom.html	iBOM	U1	1	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8				bottom														
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	JP1	1	PWR	mainboard:Eurorack_Power	0	10	yes			bottom									PLATED THROUGH HOLE - 2X5 SHROUDED HEADER LOCKING FOOTPRINT					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	C3	1	4.7uf	Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm	0	2	yes			bottom									C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=11mm, Non-Polar Electrolytic Capacitor					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	R1, R2	2	100r	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	R3, R4	2	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	R5	1	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	SW1	1	ON-OFF-ON	eurorack:SPDT-toggle-switch-1M-series	0	3	yes			top														
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	J2	1	Output	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	J1	1	Input	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	RV1	1	250k lin	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	C4, C5	2	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			bottom									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	D1, D2	2	1N5817	Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal	0	2	yes			bottom									Diode, DO-34_SOD68 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=3.04*1.6mm^2, , https://www.nxp.com/docs/en/data-sheet/KTY83_SER.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	D4, D3	2	1N4148	Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal	0	2	yes			bottom									Diode, DO-34_SOD68 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=3.04*1.6mm^2, , https://www.nxp.com/docs/en/data-sheet/KTY83_SER.pdf					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	C1, C2	2	10uf	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes			bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.kicad_pcb	board	U1	1	TL072	Package_DIP:DIP-8_W7.62mm_Socket_LongPads	0	8	yes			bottom									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	J1	1	Input	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	R4, R3	2	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	R5	1	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	C5, C4	2	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	U1	1	TL072	Package_DIP:DIP-8_W7.62mm_Socket_LongPads																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	SW1	1	ON-OFF-ON	eurorack:SPDT-toggle-switch-1M-series																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	D3, D4	2	1N4148	Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	C3	1	4.7uf	Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	J2	1	Output	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	R2, R1	2	100r	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	D2, D1	2	1N5817	Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	C2, C1	2	10uf	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	JP1	1	PWR	mainboard:Eurorack_Power																				
+belllabsynth/Slew-Limiter	02 Main Board/Slew Limiter Board.sch	schematic	RV1	1	250k lin	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+belllabsynth/Slew-Limiter	03 Front Panel/Slew Limiter Front Panel.kicad_pcb	board	G***	1	LOGO	graphics:Slew Limiter Front Panel Graphics	0	0				top														

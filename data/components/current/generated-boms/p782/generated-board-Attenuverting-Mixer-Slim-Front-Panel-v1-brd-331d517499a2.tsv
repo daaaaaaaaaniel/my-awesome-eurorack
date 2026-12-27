@@ -1,0 +1,6 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p782	Attenuverting Mixer Slim Front Panel v1.brd	board	7	IN1, IN2, IN3, MIX, OUT1, OUT2, OUT3		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p782	Attenuverting Mixer Slim Front Panel v1.brd	board	3	R1, R2, R3	200K	0805	other	SMD			2	0	yes			top																	no			
+p782	Attenuverting Mixer Slim Front Panel v1.brd	board	4	R10, R4, R5, R6	1K	0805	other	SMD			2	0	yes			top																	no			
+p782	Attenuverting Mixer Slim Front Panel v1.brd	board	3	R7, R8, R9	100K	0805	other	SMD			2	0	yes			top																	no			
+p782	Attenuverting Mixer Slim Front Panel v1.brd	board	3	VR1, VR2, VR3	B100K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			

@@ -88,7 +88,6 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
 - If a module has several versions of a board, or a sheet with several copies of it, and the names don't show this, the program counts all of them. Then the numbers of components are too high. We searched all modules for this (2026-12-26). Twelve of them now have entries in `data/components-skips.tsv` for the boards that don't belong. One is left, p535: the module has one power supply for Eurorack and one for the maker's own synth, and nothing says which one is meant.
-- The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
 - A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
 - Fritzing files aren't read (p06, p295, p296, p1105, p1106 and p1107). They name every part, but the package only stands in the name of a model, such as `generic_ic_dip_16_300mil`. This is left for the full version.
@@ -96,6 +95,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - A BOM in another language than English mostly leads to blanks.
+- In three real BOMs, the program finds no component. `DLPG BOM.xlsx` (p785) and `Quad VCA (level 4 and no pots) v1 BOM.xlsx` (p794 and p795) have no headings, only a title such as 'MAIN BOARD'. Other BOMs of the same maker look similar, and the program can read them. `USBPower_BOM.xlsx` (p428) names no references, and one of its headings is misspelled (`Qauntity`). The answers don't suffer, because the boards decide. But these modules also get a generated BOM, although the maker has made one. This is left for a later version.
 - In a few PDFs, the program still loses columns, so only the references are left: all of p380, and some rows of p1108.
 - In a few rows of PDFs, components without a reference get lost. In p242, these are eight jacks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
@@ -158,7 +158,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 0399cbf17)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 98aa4792c)
 
 | Condition | Met? | What is missing |
 |---|---|---|
@@ -166,7 +166,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 2. No new wrong results | yes | In the 8 modules in which the program has another answer than the main table, the program is right. d has confirmed p195 (2026-12-26). See the table below. The review of the fourth round found no wrong answer |
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
-| 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
+| 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. On 2026-12-27, a run from nothing gave the same 869 files as the run before it. All tests and examples pass |
 | 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD`. There are now 9 changed answers, because d has decided two more (2026-12-26). p195 becomes `THT`, because only its second version counts now: 'yes version 2 should be THT based on the info'. p379 becomes `both`: 'MONOFA's capacitors are indeed THT components. So given the rest of the information, yes i agree `both` seems correct to me'. d has also agreed to two more new answers by hand, `SMD` for p1120 and `THT` for p569, if nothing complicates them: 'this reasoning justifies the answers' (2026-12-26). An agent then looked at all of their documents that we have, and the photos confirm both. That makes 94 new answers: 55 `THT`, 29 `both` and 10 `SMD` |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 

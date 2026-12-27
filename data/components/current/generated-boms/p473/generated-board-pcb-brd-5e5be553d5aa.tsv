@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p473	hardware/EAGLE/pcb.brd	board	2	IC2, IC3	DG412DJD	SO16	chip	SMD			16	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	4	R1, R7, R2, R8	47k	R0603	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	1	J1	2x5 pin header	2X5-SHROUDED	panel hardware	THT			0	10	yes			bottom															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	2	SV1, SV3	1x10 pin header	MA10-1	panel hardware	THT			0	10	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	10	R14, R19, R10, R11, R12, R13, R15, R16, R17, R18	1k	R0603	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	1	SV2	1x3 pin header	MA03-1	panel hardware	THT			0	3	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	5	R3, R5, R4, R6, R9	10k	R0603	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	6	C4, C5, C6, C7, C8, C3	100n	C0603	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	2	C1, C2	10u	153CLV-0605	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	4	T1, T2, T3, T4	MMBT3904	SOT23-BEC	other	SMD			3	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	5	D1, D2, D5, D6, D7	1N4148W	SOD3715X135	other	SMD			2	0	yes			top	Diodes Incorporated								DIODE GEN PURP 100V 300MA SOD123 						resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	2	D4, D3		SOD123	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/pcb.brd	board	1	IC1	4017D	SO16	chip	SMD			16	0	yes			top															resources/exp2im_command.txt		no			

@@ -1,0 +1,68 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	VR1, VR2, VR3, VR4	4	B10K	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	C1, C2, C6, C7	4	100nF	C0805K															CAPACITOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	C3, C4, C5	3	1uF	C1206															CAPACITOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	D1, D2	2		SMB															DIODE - RECT OR SCHOTTKY					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	SV1	1		EURO_PWR_HEADER_FAT															Power Header					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	LED1	1		LED3MM															LED, AMBER					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	T1	1		SOT23-BEC															NPN Transistror					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	R6	1	100K	R0805W															RESISTOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	SW	1	108-2MS1T1B1M2QE-EVX	TL3XPO															TINY SWITCH ON - MOM					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	R3,R8	2	1K5	R0805W															RESISTOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	R4, R5	2	220R	R0805W															RESISTOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	ZD1, ZD2	2	3.6V	SOD-123															Zener Diode SOD-123					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	R7, R9, R10, R11, R12	5	33K	R0805W															RESISTOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	R1, R2	2	68R	R0805W															RESISTOR, American symbol					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	IC1	1	78L05F	SOT89															POSITIVE-VOLTAGE REGULATORS					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	U1	1	ATTINY84	SO14															Atmel 14-pin 2/4/8kB flash uC					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	AVRISP	1	AVRISP-6	AVRISP					not fitted										AVR ISP HEADER					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	USB1	1	CON-USB-F-MICRO-B	CONN_USB_MICRO-B															USB Female connector					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	U2	1	MCP4802-E/SN	SOIC127P600X175-8N															DAC 8BIT DUAL SPI/VREF					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	U3	1	TL072D	SO08															OP AMP					
+cctvfm/cascadence	hardware/Cascadence BOM.pdf	BOM	CLK_IN, OUTA, OUTB	3	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK															Thonk Style Jack					
+cctvfm/cascadence	hardware/cascadence11.brd	board	U3	1	TL072D	SO08	8	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	AVRISP	1	AVRISP-6	AVRISP	0	6	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R1, R2	2	68R	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R3	1	1K5	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R4, R5	2	220	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	U1	1	ATTINY84	SO14	14	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	U2	1	MCP4802-E/SN	SOIC127P600X175-8N	8	0	yes			top	Microchip								 MCP4812 Series 2 Ch 10-bit SPI Interface Digital-to-Analog Converter - SOIC-8 					
+cctvfm/cascadence	hardware/cascadence11.brd	board	USB1	1	CON-USB-F-MICRO-B	CONN_USB_MICRO-B	11	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5	yes			bottom														
+cctvfm/cascadence	hardware/cascadence11.brd	board	ZD1, ZD2	2	3.6V	SOD-123	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	SW	1	108-2MS1T1B1M2QE-EVX	TL3XPO	0	3	yes			bottom														
+cctvfm/cascadence	hardware/cascadence11.brd	board	OUTA, OUTB, CLK_IN	3	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+cctvfm/cascadence	hardware/cascadence11.brd	board	T1	1		SOT23-BEC	3	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R6	1	100K	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R7, R9, R10, R11, R12	5	33K	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	SV1	1		EURO_PWR_HEADER_FAT	0	10	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	D1, D2	2		SMB	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	C1, C2, C6, C7	4	100nF	C0805K	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	C3, C5	2	1 uF	C1206	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	C4	1	1uF	C1206	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	LED1	1		LED3MM	0	2	yes			bottom														
+cctvfm/cascadence	hardware/cascadence11.brd	board	R8	1	1k5	R0805W	2	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.brd	board	IC1	1	78L05F	SOT89	4	0	yes			top														
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	U1	1	ATTINY84	SO14	14	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	USB1	1		CONN_USB_MICRO-B	11	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	ZD1, ZD2	2	3.6V	SOD-123	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	AVRISP	1		AVRISP	0	6																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R1, R2	2	68R	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R3	1	1K5	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	U2	1	MCP4802-E/SN	SOIC127P600X175-8N	8	0					Microchip								 MCP4812 Series 2 Ch 10-bit SPI Interface Digital-to-Analog Converter - SOIC-8 					
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	U3	1		SO08	8	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R4, R5	2	220	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	SW	1	108-2MS1T1B1M2QE-EVX	TL3XPO	0	3																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	OUTA, OUTB, CLK_IN	3		WQP-PJ301M-12_JACK	0	3																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	T1	1		SOT23-BEC	3	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R6	1	100K	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R7, R9, R10, R11, R12	5	33K	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	D1, D2	2		SMB	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	C1, C2, C6, C7	4	100nF	C0805K	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	C3, C5	2	1 uF	C1206	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	C4	1	1uF	C1206	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	LED1	1		LED3MM	0	2																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	R8	1	1k5	R0805W	2	0																		
+cctvfm/cascadence	hardware/cascadence11.sch	schematic	IC1	1		SOT89	4	0																		

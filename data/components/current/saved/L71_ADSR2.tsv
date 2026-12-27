@@ -1,0 +1,160 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/ADSR2	adsr2.brd	board	C1	1	10u 16V	C1206K	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	C11	1	4u7	C1206K	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	C12	1	4u7	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	C13, C8, C9	3	100n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	C7	1	470n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	D1	1	1N4004 equiv	DO214AA	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	D3, D4, D5, D2	4	1N4148	SOD-323F	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	GATE_IN, GATE_THRU, AT_TRIG, CV_OUT	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/ADSR2	adsr2.brd	board	IC1	1	LM324D	SO14	14	0	yes			top														
+L71/ADSR2	adsr2.brd	board	IC2	1	4066D	SO14	14	0	yes			top														
+L71/ADSR2	adsr2.brd	board	IC3	1	4555D	SO16	16	0	yes			top														
+L71/ADSR2	adsr2.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			top														
+L71/ADSR2	adsr2.brd	board	LED4	1	GATE_LED	LED3MM	0	2	yes			bottom														
+L71/ADSR2	adsr2.brd	board	R1, R15	2	470	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R10, R11, R12, R14, R20, R21, R9, R7, R24, R25	10	10k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R13, R19, R22, R23	4	1k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R18	1	39k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R2	1	100k	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr2.brd	board	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr2.brd	board	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr2.brd	board	T1, T4	2	BC847	SOT23	3	0	yes			top														
+L71/ADSR2	adsr2.brd	board	T2, T3, T5	3	BC857	SOT23-BEC	3	0	yes			top														
+L71/ADSR2	adsr2.brd	board	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr2.brd	board	R6, R17	2	100k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R8, R26	2	4k7	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	R16, R27	2	3k3	R0603	2	0	yes			top														
+L71/ADSR2	adsr2.brd	board	LED1	1	AT_TRIG_LED	LED3MM	0	2	yes			bottom														
+L71/ADSR2	adsr2.sch	schematic	FRAME1	1			0	0																		
+L71/ADSR2	adsr2.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/ADSR2	adsr2.sch	schematic	D1	1	1N4004 equiv	DO214AA	2	0																		
+L71/ADSR2	adsr2.sch	schematic	IC2, IC1	2		SO14	14	0																		
+L71/ADSR2	adsr2.sch	schematic	C7	1	470n	C0603K	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R2	1	100k	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr2.sch	schematic	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr2.sch	schematic	C8, C9, C13	3	100n	C0603K	2	0																		
+L71/ADSR2	adsr2.sch	schematic	GATE_IN, CV_OUT, AT_TRIG, GATE_THRU	4		WQP-PJ301M-12_JACK	0	3																		
+L71/ADSR2	adsr2.sch	schematic	R9, R10, R20, R21, R11, R12, R14, R7, R24, R25	10	10k	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	T1, T4	2		SOT23	3	0																		
+L71/ADSR2	adsr2.sch	schematic	C1	1	10u 16V	C1206K	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R13, R19, R22, R23	4	1k	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6																		
+L71/ADSR2	adsr2.sch	schematic	C11	1	4u7	C1206K	2	0																		
+L71/ADSR2	adsr2.sch	schematic	C12	1	4u7	C0603K	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R1, R15	2	470	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R18	1	39k	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	LED4	1	GATE_LED	LED3MM	0	2																		
+L71/ADSR2	adsr2.sch	schematic	T2, T3, T5	3	BC857	SOT23-BEC	3	0																		
+L71/ADSR2	adsr2.sch	schematic	IC3	1		SO16	16	0																		
+L71/ADSR2	adsr2.sch	schematic	D3, D4, D5, D2	4	1N4148	SOD-323F	2	0																		
+L71/ADSR2	adsr2.sch	schematic	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6																		
+L71/ADSR2	adsr2.sch	schematic	R6, R17	2	100k	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R8, R26	2	4k7	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	R16, R27	2	3k3	R0603	2	0																		
+L71/ADSR2	adsr2.sch	schematic	LED1	1	AT_TRIG_LED	LED3MM	0	2																		
+L71/ADSR2	adsr2_v2.brd	board	C1	1	10u 16V	C1206K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	C11	1	4u7	C1206K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	C12	1	4u7	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	C7	1	470n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	C8, C9, C3	3	100n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	D1	1	1N4004 equiv	DO214AA	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	D3, D4, D5, D2	4	1N4148	SOD-323F	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	GATE_IN, GATE_THRU, PEAK_OUT, CV_OUT	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	IC1	1	LM324D	SO14	14	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	LED4	1	GATE_LED	LED5MM	0	2	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	R1, R13, R15, R22, R23, R28	6	1k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	R10, R11, R12, R14, R19, R21, R24, R29, R30	9	10k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	R18	1	39k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	R2	1	100k	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	R20, R9, R6, R7, R17, R25	6	100k	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	T1, T4	2	BC847	SOT23	3	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	T2, T3, T5	3	BC857	SOT23-BEC	3	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	R8, R26	2	4k7	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	R16, R27	2	3k3	R0603	2	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	LED1	1	PEAK_LED	LED5MM	0	2	yes			bottom														
+L71/ADSR2	adsr2_v2.brd	board	IC2	1	4052D	SO16	16	0	yes			top														
+L71/ADSR2	adsr2_v2.brd	board	C2	1	4n7	C0603K	2	0	yes			top														
+L71/ADSR2	adsr2_v2.sch	schematic	FRAME1	1			0	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/ADSR2	adsr2_v2.sch	schematic	D1	1	1N4004 equiv	DO214AA	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	C7	1	470n	C0603K	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	R2	1	100k	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr2_v2.sch	schematic	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr2_v2.sch	schematic	C8, C9, C3	3	100n	C0603K	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	GATE_IN, CV_OUT, PEAK_OUT, GATE_THRU	4		WQP-PJ301M-12_JACK	0	3																		
+L71/ADSR2	adsr2_v2.sch	schematic	R9, R20, R6, R7, R17, R25	6	100k	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	T1, T4	2		SOT23	3	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	R10, R19, R21, R11, R12, R14, R24, R29, R30	9	10k	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	C1	1	10u 16V	C1206K	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	R13, R1, R15, R22, R23, R28	6	1k	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6																		
+L71/ADSR2	adsr2_v2.sch	schematic	C11	1	4u7	C1206K	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	C12	1	4u7	C0603K	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	R18	1	39k	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	IC1	1		SO14	14	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	LED4	1	GATE_LED	LED5MM	0	2																		
+L71/ADSR2	adsr2_v2.sch	schematic	T2, T3, T5	3	BC857	SOT23-BEC	3	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	D3, D4, D5, D2	4	1N4148	SOD-323F	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6																		
+L71/ADSR2	adsr2_v2.sch	schematic	R8, R26	2	4k7	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	R16, R27	2	3k3	R0603	2	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	LED1	1	PEAK_LED	LED5MM	0	2																		
+L71/ADSR2	adsr2_v2.sch	schematic	IC2	1		SO16	16	0																		
+L71/ADSR2	adsr2_v2.sch	schematic	C2	1	4n7	C0603K	2	0																		
+L71/ADSR2	adsr_v3.brd	board	C1	1	10u 16V	C1206K	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	C11	1	4u7	C1206K	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	C12	1	4u7	C0603K	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	C7	1	470n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	C8, C9, C3, C2	4	100n	C0603K	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	D1	1	1N4004 equiv	DO214AA	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	D4, D5	2	1N4148	SOD-323F	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	GATE_IN, GATE_THRU, PEAK_OUT, CV_OUT	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	IC1	1	LM324D	SO14	14	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			top														
+L71/ADSR2	adsr_v3.brd	board	LED4	1	GATE_LED	LED5MM	0	2	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	R1, R13, R15, R22, R23	5	1k	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R10, R24	2	27k	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R11, R14, R29, R30	4	10k	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R18	1	39k	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R19, R9, R6	3	100k	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R2	1	100k	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	T1	1	BC847	SOT23	3	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	R8, R26	2	4k7	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	R16, R27	2	3k3	R0603	2	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	LED1	1	PEAK_LED	LED5MM	0	2	yes			bottom														
+L71/ADSR2	adsr_v3.brd	board	IC2	1	4052D	SO16	16	0	yes			top														
+L71/ADSR2	adsr_v3.brd	board	IC3	1	40106D	SO14	14	0	yes			top														
+L71/ADSR2	adsr_v3.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/ADSR2	adsr_v3.sch	schematic	D1	1	1N4004 equiv	DO214AA	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	C7	1	470n	C0603K	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	R2	1	100k	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr_v3.sch	schematic	R3, R4, R5	3	1M	ALPS_POT_VERTICAL	0	5																		
+L71/ADSR2	adsr_v3.sch	schematic	C8, C9, C3, C2	4	100n	C0603K	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	GATE_IN, CV_OUT, PEAK_OUT, GATE_THRU	4		WQP-PJ301M-12_JACK	0	3																		
+L71/ADSR2	adsr_v3.sch	schematic	R9, R19, R6	3	100k	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	T1	1		SOT23	3	0																		
+L71/ADSR2	adsr_v3.sch	schematic	R10, R24	2	27k	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	C1	1	10u 16V	C1206K	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	R13, R1, R15, R22, R23	5	1k	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	SW1_TIME, SW2_TRIG	2	TL2285 L	TL2285_PCB	0	6																		
+L71/ADSR2	adsr_v3.sch	schematic	C11	1	4u7	C1206K	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	C12	1	4u7	C0603K	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	R18	1	39k	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	IC1, IC3	2		SO14	14	0																		
+L71/ADSR2	adsr_v3.sch	schematic	LED4	1	GATE_LED	LED5MM	0	2																		
+L71/ADSR2	adsr_v3.sch	schematic	R11, R14, R29, R30	4	10k	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	D4, D5	2	1N4148	SOD-323F	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	SW_MANUAL	1	TL2285 Mom.	TL2285_PCB	0	6																		
+L71/ADSR2	adsr_v3.sch	schematic	R8, R26	2	4k7	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	R16, R27	2	3k3	R0603	2	0																		
+L71/ADSR2	adsr_v3.sch	schematic	LED1	1	PEAK_LED	LED5MM	0	2																		
+L71/ADSR2	adsr_v3.sch	schematic	IC2	1		SO16	16	0																		
+L71/ADSR2	adsr_v3.sch	schematic	FRAME1	1			0	0																		

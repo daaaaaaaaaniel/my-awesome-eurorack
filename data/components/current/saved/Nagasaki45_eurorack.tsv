@@ -1,0 +1,177 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	R13, R14, R15, R16, R17, R18, R19, R20	8	1K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	R2, R6, R7, R10, R11	5	10K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	R1, R3, R4, R8, R9	5	100K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	R5, R12	2	1M	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	C1	1	10nF	ceramic capacitor, , 2.54mm pitch														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	C4, C5, C6, C7, C8, C9, C10	7	100nF	ceramic capacitor, , 2.54mm pitch														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	C2, C3	2	10uF	electrolytic capacitor, 2.5mm pitch														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	D1, D2	2	1N4001	DO41														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11	9	1N4148	DO35														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	T1, T2, T3, T4	4	2N3904	TO92														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	IC1	1	4022N	DIP16														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	IC2, IC3	2	TL074P	DIP14														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	IC1	1	DIP16	DIP socket														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	IC2, IC3	2	DIP14	DIP socket														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	L1, L2	2	BL01RN1A	ferrite bead														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	JP1	1	2x5 male header	eurorack power connector, 2.54mm pitch, 6mm exposed lead height														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	JP2	1	1x24 angled pin header	boards connector, 2.54mm pitch														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM		2	M3 screws	to install module														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM		1	10-16 pin power cable	to power module														Main board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	R1	1	560R	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Electronics board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	D1, D2	2	1N4148	DO35														Electronics board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		3mm led														Electronics board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	S1	1	D6	C&K Tactile Switch														Electronics board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	CLOCK, J1, J2, J3, J4, J5, J6, J7, J8, RESET	10	PJ398SM	thonkiconn														Electronics board						
+Nagasaki45/eurorack	1 2 3/bom.ods	BOM	CLOCK, J1, J2, J3, J4, J5, J6, J7, J8, RESET	10	Nut	for thonkiconn														Electronics board						
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	CLOCK, J8, RESET, J1, J2, J3, J4, J5, J6, J7	10	THONKICONN	WQP-PJ301M-12_JACK	0	3	yes			top														
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED_3MM	0	2	yes			top	BROADCOM	HLMP-1700					OC_FARNELL: 1003207							
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	R1	1	560	0204/5	0	2	yes			top	MULTICOMP PRO	MCF 0.25W 560R					OC_FARNELL: 9339590							
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	S1	1	DT6	DT6	0	4	yes			top														
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	D1, D2	2	1N4148	DO35-7	0	2	yes			top														
+Nagasaki45/eurorack	1 2 3/electronics_board.brd	board	JP2	1		1X24	0	24	yes			bottom														
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	J1, RESET, J2, J3, J4, J5, J6, J7, J8, CLOCK	10	THONKICONN	WQP-PJ301M-12_JACK	0	3																		
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED_3MM	0	2					BROADCOM	HLMP-1700					OC_FARNELL: 1003207							
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	R1	1	560	0204/5	0	2					MULTICOMP PRO	MCF 0.25W 560R					OC_FARNELL: 9339590							
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	S1	1		DT6	0	4																		
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	D1, D2	2	1N4148	DO35-7	0	2																		
+Nagasaki45/eurorack	1 2 3/electronics_board.sch	schematic	JP2	1		1X24	0	24																		
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	C1	1	10nF	C025-024X044	0	2	yes			top	MULTICOMP	MC0805Y103M500A2.54MM					OC_FARNELL: 1694335							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	C10, C6, C7, C8, C9, C4, C5	7	100nF	C025-024X044	0	2	yes			top	EPCOS	B32529C0104J289					OC_FARNELL: 2797801							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	C2, C3	2	10uF	E2,5-6E	0	2	yes			top	RUBYCON	35ZLG10MEFC5X7					OC_FARNELL: 1281818							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	D1, D2	2	1N4001	DO41-10	0	2	yes			top	VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	D3, D4, D5, D6, D7, D8, D9, D10, D11	9	1N4148	DO35-7	0	2	yes			top	DIODES INC.	1N5817-T					OC_FARNELL: 3127178							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	IC1	1	4022N	DIL16	0	16	yes			top	TEXAS INSTRUMENTS	CD4022BE					OC_FARNELL: 3006269							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	IC2, IC3	2	TL074P	DIL14	0	14	yes			top	TEXAS INSTRUMENTS	TL074ACN					OC_FARNELL: 3117798							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	R1, R8, R9, R3, R4	5	100K	0204/5	0	2	yes			top	MULTICOMP PRO	MCF 0.25W 100K					OC_FARNELL: 9339078							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	R10, R11, R2, R6, R7	5	10K	0204/5	0	2	yes			top	MULTICOMP PRO	MCF 0.25W 10K					OC_FARNELL: 9339060							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	R12, R5	2	1M	0204/5	0	2	yes			top	MULTICOMP PRO	MCF 0.25W 1M					OC_FARNELL: 9339086							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	JP1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			top														
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	T1, T2, T3, T4	4	2N3904	TO92	0	3	yes			top	MULTICOMP PRO	2N3904					OC_FARNELL: 1574370							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	L1, L2	2	BL01RN1A	BL01RN1A	0	2	yes			top														
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	R13, R14, R15, R16, R17, R18, R19, R20	8	1K	0204/5	0	2	yes			top	MULTICOMP PRO	MCF 0.25W 1K					OC_FARNELL: 9339051							
+Nagasaki45/eurorack	1 2 3/main_board.brd	board	JP2	1		1X24/90	0	24	yes			bottom														
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	IC1	1		DIL16	0	16					TEXAS INSTRUMENTS	CD4022BE					OC_FARNELL: 3006269							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	C7, C9, C6, C8, C10, C4, C5	7	100nF	C025-024X044	0	2					EPCOS	B32529C0104J289					OC_FARNELL: 2797801							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	R3, R8, R1, R4, R9	5	100K	0204/5	0	2					MULTICOMP PRO	MCF 0.25W 100K					OC_FARNELL: 9339078							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	T1, T3, T2, T4	4	2N3904	TO92	0	3					MULTICOMP PRO	2N3904					OC_FARNELL: 1574370							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	R10, R6, R2, R11, R7	5	10K	0204/5	0	2					MULTICOMP PRO	MCF 0.25W 10K					OC_FARNELL: 9339060							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	R5, R12	2	1M	0204/5	0	2					MULTICOMP PRO	MCF 0.25W 1M					OC_FARNELL: 9339086							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	JP1	1		EURO_PWR_HEADER_FAT	0	10																		
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	D1, D2	2	1N4001	DO41-10	0	2					VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	C2, C3	2	10uF	E2,5-6E	0	2					RUBYCON	35ZLG10MEFC5X7					OC_FARNELL: 1281818							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	D3, D4, D5, D6, D7, D8, D9, D10, D11	9	1N4148	DO35-7	0	2					DIODES INC.	1N5817-T					OC_FARNELL: 3127178							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	C1	1	10nF	C025-024X044	0	2					MULTICOMP	MC0805Y103M500A2.54MM					OC_FARNELL: 1694335							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	IC2, IC3	2		DIL14	0	14					TEXAS INSTRUMENTS	TL074ACN					OC_FARNELL: 3117798							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	L1, L2	2		BL01RN1A	0	2																		
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	R13, R14, R15, R16, R17, R18, R19, R20	8	1K	0204/5	0	2					MULTICOMP PRO	MCF 0.25W 1K					OC_FARNELL: 9339051							
+Nagasaki45/eurorack	1 2 3/main_board.sch	schematic	JP2	1		1X24/90	0	24																		
+Nagasaki45/eurorack	1 2 3/panel.brd	board	E$1, E$2, E$3, E$4, E$5, E$6, E$7, E$8, E$9, E$10	10		PANEL_THONK_SOCKET	0	1				top														
+Nagasaki45/eurorack	I M smart/board.brd	board	C1, C2	2	10uF	E2,5-6E	0	2	yes			bottom	NICHICON	UVR2A100MED1TD					OC_FARNELL: 1822773							
+Nagasaki45/eurorack	I M smart/board.brd	board	C3, C4	2	100nF	C025-024X044	0	2	yes			bottom	MULTICOMP	MC0805Y104M500A2.54MM					OC_FARNELL: 2112751							
+Nagasaki45/eurorack	I M smart/board.brd	board	D1, D2	2	1N4001	DO41-10	0	2	yes			bottom	VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	I M smart/board.brd	board	IC1	1	TL072P	DIL08	0	8	yes			bottom	TEXAS INSTRUMENTS	TL072IP					OC_FARNELL: 3117794							
+Nagasaki45/eurorack	I M smart/board.brd	board	IN1, IN2, IN3, MIX, OUT1, OUT2	6	PJ301M	WQP-PJ301M-12_JACK	0	3	yes			top														
+Nagasaki45/eurorack	I M smart/board.brd	board	JP1	1	POWER	EURO_PWR_HEADER_FAT	0	10	yes			bottom	MULTICOMP PRO	2213S-10G					OC_FARNELL: 1593442							
+Nagasaki45/eurorack	I M smart/board.brd	board	L1, L2	2	BL01RN1A	BL01RN1A	0	2	yes			bottom	MURATA	BL01RN1A1D2B					OC_FARNELL: 9526820							
+Nagasaki45/eurorack	I M smart/board.brd	board	R1, R2, R3, R4, R5, R6, R8, R9	8	100K	0204/5	0	2	yes			bottom	TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	I M smart/board.brd	board	R7	1	1K	0204/5	0	2	yes			bottom	TE CONNECTIVITY	LR0204F1K0					OC_FARNELL: 2329885							
+Nagasaki45/eurorack	I M smart/board.brd	board	VR1, VR2, VR3	3	100K lin	9MM_SNAP-IN_POT	0	5	yes			top														
+Nagasaki45/eurorack	I M smart/board.sch	schematic	JP1	1	POWER	EURO_PWR_HEADER_FAT	0	10					MULTICOMP PRO	2213S-10G					OC_FARNELL: 1593442							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	D1, D2	2	1N4001	DO41-10	0	2					VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	C1, C2	2	10uF	E2,5-6E	0	2					NICHICON	UVR2A100MED1TD					OC_FARNELL: 1822773							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	C3, C4	2	100nF	C025-024X044	0	2					MULTICOMP	MC0805Y104M500A2.54MM					OC_FARNELL: 2112751							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	L1, L2	2		BL01RN1A	0	2					MURATA	BL01RN1A1D2B					OC_FARNELL: 9526820							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	R4, R5, R6, R1, R2, R3, R8, R9	8	100K	0204/5	0	2					TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	R7	1	1K	0204/5	0	2					TE CONNECTIVITY	LR0204F1K0					OC_FARNELL: 2329885							
+Nagasaki45/eurorack	I M smart/board.sch	schematic	IN1, IN2, OUT1, OUT2, MIX, IN3	6	PJ301M	WQP-PJ301M-12_JACK	0	3																		
+Nagasaki45/eurorack	I M smart/board.sch	schematic	VR1, VR2, VR3	3	100K lin	9MM_SNAP-IN_POT	0	5																		
+Nagasaki45/eurorack	I M smart/board.sch	schematic	IC1	1		DIL08	0	8					TEXAS INSTRUMENTS	TL072IP					OC_FARNELL: 3117794							
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	R7	1	1K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	R1, R2, R3, R4, R5, R6, R8, R9	8	100K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	C3, C4	2	100nF	ceramic capacitor, , 2.54mm pitch														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	C1, C2	2	10uF	electrolytic capacitor, 2.5mm pitch														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	D1, D2	2	1N4001	DO41														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	IC1	1	TL072P	DIP8														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	IC1	1	DIP8	DIP socket														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	L1, L2	2	BL01RN1A	ferrite bead														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	JP1	1	2x5 male header	eurorack power connector, 2.54mm pitch, 6mm exposed lead height														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	VR1, VR2, VR3	3	100K	alpha 9mm potentiometer, vertical, snap-in, linear														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	VR1, VR2, VR3	3	Knob	according to pots (D shaft / round / T18)														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	IN1, IN2, IN3, MIX, OUT1, OUT2	6	PJ398SM	thonkiconn														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM	IN1, IN2, IN3, MIX, OUT1, OUT2	6	Nut	for thonkiconn														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM		2	M3 screws	to install module														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/bom.ods	BOM		1	10-16 pin power cable	to power module														Yellow lines for thonk						
+Nagasaki45/eurorack	I M smart/panel.brd	board	E$1, E$2, E$3	3		PANEL_POT	0	1				top														
+Nagasaki45/eurorack	I M smart/panel.brd	board	E$4, E$5, E$6, E$7, E$8, E$9	6		PANEL_THONK_SOCKET	0	1				top														
+Nagasaki45/eurorack	eurodev/eurodev.brd	board	C1, C2	2	10uF	E2,5-6E	0	2	yes			top	RUBYCON	35ZLG10MEFC5X7					OC_FARNELL: 1281818							
+Nagasaki45/eurorack	eurodev/eurodev.brd	board	C3, C4	2	100n	C050-025X075	0	2	yes			top	EPCOS	B32529C0104J289					OC_FARNELL: 2797801							
+Nagasaki45/eurorack	eurodev/eurodev.brd	board	D1, D2	2	1N4001	DO41-10	0	2	yes			top	VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	eurodev/eurodev.brd	board	PPTC1, PPTC2	2	100mA	R-5	0	2	yes			top	LITTELFUSE	60R010XU					OC_FARNELL: 1822246							
+Nagasaki45/eurorack	eurodev/eurodev.brd	board	SV1, SV2, SV3	3		MA05-2	0	10	yes			top	AMPHENOL ICC	67997-410HLF					OC_FARNELL: 2751378							
+Nagasaki45/eurorack	eurodev/eurodev.sch	schematic	SV1, SV2, SV3	3		MA05-2	0	10					AMPHENOL ICC	67997-410HLF					OC_FARNELL: 2751378							
+Nagasaki45/eurorack	eurodev/eurodev.sch	schematic	D1, D2	2	1N4001	DO41-10	0	2					VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	eurodev/eurodev.sch	schematic	PPTC2, PPTC1	2	100mA	R-5	0	2					LITTELFUSE	60R010XU					OC_FARNELL: 1822246							
+Nagasaki45/eurorack	eurodev/eurodev.sch	schematic	C1, C2	2	10uF	E2,5-6E	0	2					RUBYCON	35ZLG10MEFC5X7					OC_FARNELL: 1281818							
+Nagasaki45/eurorack	eurodev/eurodev.sch	schematic	C3, C4	2	100n	C050-025X075	0	2					EPCOS	B32529C0104J289					OC_FARNELL: 2797801							
+Nagasaki45/eurorack	lets play together/board.brd	board	C1, C2	2	10uF	E2,5-6E	0	2	yes			bottom	NICHICON	UVR2A100MED1TD					OC_FARNELL: 1822773							
+Nagasaki45/eurorack	lets play together/board.brd	board	C3, C4	2	100nF	C025-024X044	0	2	yes			top	MULTICOMP	MC0805Y104M500A2.54MM					OC_FARNELL: 2112751							
+Nagasaki45/eurorack	lets play together/board.brd	board	D1, D2	2	1N4001	DO41-10	0	2	yes			top	VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	lets play together/board.brd	board	IC1	1	TL074P	DIL14	0	14	yes			top	TEXAS INSTRUMENTS	TL074BCN					OC_FARNELL: 3005122							
+Nagasaki45/eurorack	lets play together/board.brd	board	L1, L2	2	BL01RN1A	BL01RN1A	0	2	yes			top	MURATA	BL01RN1A1D2B					OC_FARNELL: 9526820							
+Nagasaki45/eurorack	lets play together/board.brd	board	ANALOG	1	PJ398SM	WQP-PJ301M-12_JACK	0	3	yes			top														
+Nagasaki45/eurorack	lets play together/board.brd	board	R1	1	1K	0204/5	0	2	yes			top	TE CONNECTIVITY	LR0204F1K0					OC_FARNELL: 2329885							
+Nagasaki45/eurorack	lets play together/board.brd	board	VR1	1	100K lin	9MM_SNAP-IN_POT	0	5	yes			top														
+Nagasaki45/eurorack	lets play together/board.brd	board	R3, R2	2	220R	0204/5	0	2	yes			top	TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	lets play together/board.brd	board	LED1	1		LED3MM	0	2	yes			top	BROADCOM	HLMP-1700					OC_FARNELL: 1003207							
+Nagasaki45/eurorack	lets play together/board.brd	board	R4	1	560R	0204/5	0	2	yes			top	TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	lets play together/board.brd	board	JP2	1		JP1	0	2	yes			bottom	AMP - TE CONNECTIVITY	826926-2					OC_FARNELL: 1248140							
+Nagasaki45/eurorack	lets play together/board.brd	board	MIDI	1	THONKI-STEREO	WQP-PJ366ST_JACK	0	3	yes			top														
+Nagasaki45/eurorack	lets play together/board.brd	board	SW3	1	JS202011CQN	JS202011CQN	0	6	yes			bottom	C & K COMPONENTS	JS202011CQN					OC_FARNELL: 2320018							
+Nagasaki45/eurorack	lets play together/board.brd	board	JP1	1		EUROPOWER16	0	16	yes			bottom														
+Nagasaki45/eurorack	lets play together/board.brd	board	JP3	1	ARDUINO_PRO_MINI_SOCKET	ARDUINO_PRO_MINI_SOCKET	0	24	yes			bottom														
+Nagasaki45/eurorack	lets play together/board.brd	board	SW1	1	SUB-MINI	TL3XPO	0	3	yes			top														
+Nagasaki45/eurorack	lets play together/board.sch	schematic	D1, D2	2	1N4001	DO41-10	0	2					VISHAY	1N4001-E3/54					OC_FARNELL: 2889052							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	C1, C2	2	10uF	E2,5-6E	0	2					NICHICON	UVR2A100MED1TD					OC_FARNELL: 1822773							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	C3, C4	2	100nF	C025-024X044	0	2					MULTICOMP	MC0805Y104M500A2.54MM					OC_FARNELL: 2112751							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	L1, L2	2		BL01RN1A	0	2					MURATA	BL01RN1A1D2B					OC_FARNELL: 9526820							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	R1	1	1K	0204/5	0	2					TE CONNECTIVITY	LR0204F1K0					OC_FARNELL: 2329885							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	ANALOG	1	PJ398SM	WQP-PJ301M-12_JACK	0	3																		
+Nagasaki45/eurorack	lets play together/board.sch	schematic	IC1	1		DIL14	0	14					TEXAS INSTRUMENTS	TL074BCN					OC_FARNELL: 3005122							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	VR1	1	100K lin	9MM_SNAP-IN_POT	0	5																		
+Nagasaki45/eurorack	lets play together/board.sch	schematic	R3, R2	2	220R	0204/5	0	2					TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	LED1	1		LED3MM	0	2					BROADCOM	HLMP-1700					OC_FARNELL: 1003207							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	R4	1	560R	0204/5	0	2					TE CONNECTIVITY	LR0204F100K					OC_FARNELL: 2329853							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	JP2	1		JP1	0	2					AMP - TE CONNECTIVITY	826926-2					OC_FARNELL: 1248140							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	MIDI	1		WQP-PJ366ST_JACK	0	3																		
+Nagasaki45/eurorack	lets play together/board.sch	schematic	SW3	1		JS202011CQN	0	6					C & K COMPONENTS	JS202011CQN					OC_FARNELL: 2320018							
+Nagasaki45/eurorack	lets play together/board.sch	schematic	JP1	1		EUROPOWER16	0	16																		
+Nagasaki45/eurorack	lets play together/board.sch	schematic	JP3	1		ARDUINO_PRO_MINI_SOCKET	0	24																		
+Nagasaki45/eurorack	lets play together/board.sch	schematic	SW1	1	SUB-MINI	TL3XPO	0	3																		
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	R2, R3	2	220R	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	R4	1	560R	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	R1	1	1K	1/6W, 1/8W or 0.4W miniature resistor, ±5% or better														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	C3, C4	2	100nF	ceramic capacitor, , 2.54mm pitch														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	C1, C2	2	10uF	electrolytic capacitor, 2.5mm pitch														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	D1, D2	2	1N4001	DO41														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	IC1	1	TL074P	DIP14														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	IC1	1	DIP14	DIP socket														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	L1, L2	2	BL01RN1A	ferrite bead														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	JP1	1	2x8 male header	eurorack power connector, 2.54mm pitch, 6mm exposed lead height														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	JP2	1	2x1 male header	gate bus jumper pins, 2.54mm pitch, 6mm exposed lead height														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM		1	jumper	for gate bus jumper														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	JP3	2	12x1 female header	arduino socket, 2.54mm pitch														Yellow lines for thonk						the quantity is 2, but there are 1 references
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	LED	1		3mm led														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	SW1	2	SPDT on-on	Sub-mini toggel, 2.54 pitch														Yellow lines for thonk						the quantity is 2, but there are 1 references
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	SW2	1	DPDT on-on	slide switch, 2.5x3.3 pitch														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	TEMPO	1	100K	alpha 9mm potentiometer, vertical, snap-in, linear														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	VR1	1	Knob	according to pots (D shaft / round / T18)														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	ANALOG	1	PJ398SM	thonkiconn														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	MIDI	1	PJ366ST	stereo thonkiconn														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	ANALOG, MIDI	2	Nut	for thonkiconns														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM	Arduino mini pro 5v w/ headers	1																Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM		2	M3 screws	to install module														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/bom.ods	BOM		1	16-16 pin power cable	to power module														Yellow lines for thonk						
+Nagasaki45/eurorack	lets play together/panel.brd	board	E$1	1		PANEL_POT	0	1				top														
+Nagasaki45/eurorack	lets play together/panel.brd	board	E$6, E$7	2		PANEL_THONK_SOCKET	0	1				top														
+Nagasaki45/eurorack	lets play together/panel.brd	board	E$2	1		PANEL_SMALL_SWITCH	0	0				top														

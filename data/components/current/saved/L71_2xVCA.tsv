@@ -1,0 +1,87 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/2xVCA	2xVCA.brd	board	C1, C3	2	470p	C025-025X050	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	C10, C5, C6, C7, C8, C9	6	100n	C025-025X050	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	C11, C12	2	10uF	E2,5-5	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	C2, C4	2	47p	C025-025X050	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	D1, D2	2	1N4004	DO41-10	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	IC1, IC3	2	TL072P	DIL08	0	8	yes			top														
+L71/2xVCA	2xVCA.brd	board	IC2	1	LM13700N	DIL16	0	16	yes			top														
+L71/2xVCA	2xVCA.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			bottom														
+L71/2xVCA	2xVCA.brd	board	Q1, Q2	2	2N3906	TO92	0	3	yes			top														
+L71/2xVCA	2xVCA.brd	board	R1, R9	2	4.7k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R10, R3	2	10k LIN	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/2xVCA	2xVCA.brd	board	R11, R2	2	33k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R12, R4	2	47k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R13, R15, R5, R7	4	100k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R14, R6	2	220	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R16, R8	2	1k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	CV1, IN1, OUT1, CV2, IN2, OUT2	6	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/2xVCA	2xVCA.brd	board	R17, R18	2	1M	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	R19, R20	2	10k	0207/2V	0	2	yes			top														
+L71/2xVCA	2xVCA.brd	board	Q3, Q4	2	BC548B	TO92-EBC	0	3	yes			top														
+L71/2xVCA	2xVCA.brd	board	LED1, LED2	2		LED3MM	0	2	yes			top														
+L71/2xVCA	2xVCA.sch	schematic	FRAME1	1			0	0																		
+L71/2xVCA	2xVCA.sch	schematic	CV1, IN1, OUT1, CV2, IN2, OUT2	6		WQP-PJ301M-12_JACK	0	3																		
+L71/2xVCA	2xVCA.sch	schematic	R1, R9	2	4.7k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R2, R11	2	33k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R3, R10	2	10k LIN	ALPS_POT_VERTICAL	0	5																		
+L71/2xVCA	2xVCA.sch	schematic	IC1, IC3	2		DIL08	0	8																		
+L71/2xVCA	2xVCA.sch	schematic	Q1, Q2	2		TO92	0	3																		
+L71/2xVCA	2xVCA.sch	schematic	C1, C3	2	470p	C025-025X050	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R4, R12	2	47k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R5, R7, R13, R15	4	100k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R6, R14	2	220	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	IC2	1		DIL16	0	16																		
+L71/2xVCA	2xVCA.sch	schematic	C2, C4	2	47p	C025-025X050	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R8, R16	2	1k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	C5, C6, C7, C8, C9, C10	6	100n	C025-025X050	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/2xVCA	2xVCA.sch	schematic	C11, C12	2	10uF	E2,5-5	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	D1, D2	2		DO41-10	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R17, R18	2	1M	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	R19, R20	2	10k	0207/2V	0	2																		
+L71/2xVCA	2xVCA.sch	schematic	Q3, Q4	2		TO92-EBC	0	3																		
+L71/2xVCA	2xVCA.sch	schematic	LED1, LED2	2		LED3MM	0	2																		
+L71/2xVCA	2xVCA_SMD.brd	board	C1, C3	2	470p	C0603K	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	C11, C12	2	10u 16V	C1206K	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	C2, C4	2	47p	C0603K	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	C5, C6, C7, C8, C9, C10	6	100n	C0603K	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	CV1, CV2, IN1, IN2, OUT1, OUT2	6	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+L71/2xVCA	2xVCA_SMD.brd	board	D1, D2	2	1N4004	DO214AA	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	IC1, IC3	2	TL072D	SO08	8	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	IC2	1	LM13700M	SO16	16	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	LED1, LED2	2		LED3MM	0	2	yes			bottom														
+L71/2xVCA	2xVCA_SMD.brd	board	Q1, Q2	2	MMBT3906LT1SMD	SOT23-BEC	3	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	Q4, Q5	2	BC847SMD	SOT23	3	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R1, R9	2	4.7k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R10, R3	2	10k LIN	ALPS_POT_VERTICAL	0	5	yes			bottom														
+L71/2xVCA	2xVCA_SMD.brd	board	R11, R2	2	33k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R12, R4	2	47k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R13, R15, R5, R7	4	100k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R14, R8	2	1k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R16, R6	2	220	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R17, R20	2	1M	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.brd	board	R18, R19	2	10k	R0603	2	0	yes			top														
+L71/2xVCA	2xVCA_SMD.sch	schematic	FRAME1	1			0	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	CV1, IN1, OUT1, CV2, IN2, OUT2	6		WQP-PJ301M-12_JACK	0	3																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R1, R9	2	4.7k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R2, R11	2	33k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R3, R10	2	10k LIN	ALPS_POT_VERTICAL	0	5																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	IC1, IC3	2	TL072D	SO08	8	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	C1, C3	2	470p	C0603K	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R4, R12	2	47k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R5, R7, R13, R15	4	100k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R6, R16	2	220	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	IC2	1	LM13700M	SO16	16	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	C2, C4	2	47p	C0603K	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R8, R14	2	1k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	C5, C6, C7, C8, C9, C10	6	100n	C0603K	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R17, R20	2	1M	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	R19, R18	2	10k	R0603	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	LED1, LED2	2		LED3MM	0	2																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	D1, D2	2	1N4004	DO214AA	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	C11, C12	2	10u 16V	C1206K	2	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	Q4, Q5	2		SOT23	3	0																		
+L71/2xVCA	2xVCA_SMD.sch	schematic	Q2, Q1	2		SOT23-BEC	3	0																		

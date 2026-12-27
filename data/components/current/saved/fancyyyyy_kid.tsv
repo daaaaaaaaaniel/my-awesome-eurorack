@@ -1,0 +1,157 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R6	1	10R	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R12 R21 R31 R41	4	330R	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R44 R45	2	470R	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R22	1	510R	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R20 R25 R28	3	1K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R11	1	1K TEMPCO	R0805														Resistors	RESISTOR, American symbol	Use a normal 0805 1k if u dgaf about western tuning				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R48	1	4.3k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R23	1	4.7k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R24	1	6.8k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R5	1	8.06K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R34 R35	2	9.1K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R2 R36 R38 R40	4	10K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R30 R37 R39	3	20K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R7	1	22K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R47	1	24k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R10	1	51k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R26	1	56k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R9	1	91k	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R1 R3 R4 R13 R14 R42 R43	7	100K	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R16 R17 R46	3	1M	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R15 R19	2	2.2M	R0603														Resistors	RESISTOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C5	1	33p	C0603														Capacitors	CAPACITOR, European symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C6	1	330p	C0603														Capacitors	CAPACITOR, European symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C1	1	1n	C0603														Capacitors	CAPACITOR, European symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C3	1	2.2n	C0603														Capacitors	CAPACITOR, European symbol	NPO / COG timing cap				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C4 C7 C8 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22	15	100n	C0603														Capacitors	CAPACITOR, European symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C2, C46	2	470n	0603-CAP														Capacitors	CAPACITOR, European symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C23	1	4.7u	PANASONIC_B														Capacitors	POLARIZED CAPACITOR, American symbol	AC coupling cap for linfm, bridge this if you don't care				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	C9, C10	2	22u	PANASONIC_C														Capacitors	POLARIZED CAPACITOR, American symbol					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R27	1	500R	RTRIM3296W														Hardware	Trimm resistor					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R32 R33	2	2k	RTRIM3296W														Hardware	Trimm resistor					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R8	1	10k	RTRIM3296W														Hardware	Trimm resistor					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R29	1	25k	RTRIM3296W														Hardware	Trimm resistor					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	R18	1	100k	RTRIM3296W														Hardware	Trimm resistor					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	LED1	1	LED3MM	LED3MM														Hardware	ProductDetail 604 WP937EGW	bi-colour if you want				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	SV2	1	EURO_POWER_HEADER	EURO_PWR_HEADER_LOCK														Hardware	Power Header					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	SW1	1	SUBMINI_SPDT ON-ON	SUBMINI_TOGGLE														Hardware	shop sub mini toggle switches	ON-ON				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	SW2	1	SUBMINI_SPDT ON-OFF-ON	SUBMINI_TOGGLE														Hardware	shop sub mini toggle switches	ON-OFF-ON				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	U1, U2, U3, U4, U5, U6, U7, U8	8	THONKICONNNEW	WQP-PJ301M-12_JACK														Hardware	3.5mm socket for Eurorack modular synths shop thonkiconn					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	VR1, VR2	2		9MM_SNAP-IN_POT														Hardware	9mm vertical snap-in pot, Alpha / Panasonic style shop alpha 9mm pots	Course & Fine				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	VR3, VR4	2		9MM_TALL-TRIM-POT														Hardware	product category parts pot 9mm 9mm trimmer pots	FM Attenuation				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	D1	1	1N4148	SOD-323														Semi	Diode					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	IC3	1	LM13700M	SO16														Semi	Dual OTA with buffers					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	IC8 IC13	2	LM4040C10	SOT23-3														Semi	PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE	The higher class regulators you use, the better the octave switch is - C is fine				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	Q10	1	MOSFET-N	SOT23-3														Semi		Reverse power protection, there are cheaper options if you wanna look - none in stock when I built mine, so I used these				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	Q8	1	MOSFET-P	SOT23-3														Semi		Don't use diodes, for reverse protection - the drop is too much for 10v reg				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	Q3	1	MMBFJ310	SOT23-3														Semi	N-Channel JFETs	Other fets could work here				
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	IC1, IC2, IC5, IC6, IC7	5	TL072D	SO08														Semi	OP AMP					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	IC9	1	TL331	SOT23-5														Semi	SINGLE DIFFERENTIAL COMPARATOR					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	Q2	1	mmbt3904	SOT23-3														Semi	Transistor NPN					
+fancyyyyy/kid	Kid-v2 BOM.xlsx	BOM	Q1	1	pmp5201	SOT-363-6														Semi		Put in contact with the 1k tempco, smear some thermal paste on top. You could try a dab of hot glue on top of that to insulate the whole thing				
+fancyyyyy/kid	kid-v2.brd	board	C1	1	1n	C0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C3	1	2.2n	C0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C4, C7, C8, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22	15	100n	C0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	D1	1	1N4148	SOD-323	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	IC1, IC5, IC6, IC7, IC2	5	TL072D	SO08	8	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	IC3	1	LM13700M	SO16	16	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	LED1	1	LED3MM	LED3MM	0	2	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	Q1	1	pmp5201	SOT363	6	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R1, R13, R14, R3, R4, R42, R43	7	100K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R10	1	51k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R11	1	1K TEMPCO	R0805	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R12, R21, R31, R41	4	330R	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R15, R19	2	2.2M	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R16, R17	2	1M	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R18	1	100k	RTRIM3296W	0	3	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R2, R36, R38, R40	4	10K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R20, R25, R28	3	1K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R22	1	510	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R23	1	4.7k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R24	1	6.8k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R5	1	8.06K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R6	1	10R	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R7	1	22K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R8	1	10k	RTRIM3296W	0	3	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R9	1	91k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	SW1, SW2	2	SUBMINI_SPDT	SUBMINI_TOGGLE	0	3	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	U1, U2, U4, U5, U6, U7, U8	7	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	U3	1	THONKICONNNOGROUND	THONKICONNNOGROUND	0	2	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	VR1, VR2, VR4, VR3	4		9MM_SNAP-IN_POT	0	5	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	R26	1	56k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R27	1	500R	RTRIM3296W	0	3	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R29	1	25k	RTRIM3296W	0	3	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R30, R37, R39	3	20K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C5	1	33p	C0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R32, R33	2	2k	RTRIM3296W	0	3	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R34, R35	2	9.1K	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	Q2	1	mmbt3904	SOT23	3	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C6	1	330p	C0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C9, C10	2	22u	PANASONIC_C	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	SV2	1	EURO_POWER_HEADERLOCK_PADS	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	C23	1	4.7u	PANASONIC_B	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	IC13	1	LM404010	DBZ_R-PDSO-G3	3	0	yes			top	TEXAS INSTRUMENT CONNECTORS	LM4041D12QDBZT					OC_FARNELL: 1755118 | OC_NEWARK: 43K3381							
+fancyyyyy/kid	kid-v2.brd	board	R44	1	470	0603-RES	2	0	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	C46, C2	2	470n	0603-CAP	2	0	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	IC8	1	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	R45	1	470	R0603	2	0	yes			top														
+fancyyyyy/kid	kid-v2.brd	board	R46	1	1m	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	IC9	1	TL331	DBV-R-PDSO-G5	5	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	Q3	1	SST5484	SOT23	3	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	Q8	1	MOSFET-P	SOT23-3	3	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	Q10	1	MOSFET-N	SOT23-3	3	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R47	1	24k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.brd	board	R48	1	4.3k	R0603	2	0	yes			bottom														
+fancyyyyy/kid	kid-v2.sch	schematic	IC3	1		SO16	16	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R1, R3, R4, R13, R14, R42, R43	7	100K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	IC1, IC5, IC6, IC7, IC2	5		SO08	8	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R2, R36, R38, R40	4	10K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	U1, U2, U4, U5, U6, U7, U8	7		WQP-PJ301M-12_JACK	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	R5	1	8.06K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R6	1	10R	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	Q1	1	pmp5201	SOT363	6	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R7	1	22K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R8	1	10k	RTRIM3296W	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	R9	1	91k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R10	1	51k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R11	1	1K TEMPCO	R0805	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	VR1, VR2, VR4, VR3	4		9MM_SNAP-IN_POT	0	5																		
+fancyyyyy/kid	kid-v2.sch	schematic	R15, R19	2	2.2M	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R16, R17	2	1M	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C1	1	1n	C0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	D1	1	1N4148	SOD-323	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R18	1	100k	RTRIM3296W	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	U3	1		THONKICONNNOGROUND	0	2																		
+fancyyyyy/kid	kid-v2.sch	schematic	SW1, SW2	2		SUBMINI_TOGGLE	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	C3	1	2.2n	C0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C4, C7, C8, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22	15	100n	C0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R12, R21, R31, R41	4	330R	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R20, R25, R28	3	1K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	LED1	1		LED3MM	0	2																		
+fancyyyyy/kid	kid-v2.sch	schematic	R22	1	510	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R23	1	4.7k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R24	1	6.8k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R26	1	56k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R27	1	500R	RTRIM3296W	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	R29	1	25k	RTRIM3296W	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	R30, R37, R39	3	20K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C5	1	33p	C0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R32, R33	2	2k	RTRIM3296W	0	3																		
+fancyyyyy/kid	kid-v2.sch	schematic	R34, R35	2	9.1K	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	Q2	1	mmbt3904	SOT23	3	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C6	1	330p	C0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C9, C10	2	22u	PANASONIC_C	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	SV2	1		EURO_PWR_HEADER_LOCK	0	10																		
+fancyyyyy/kid	kid-v2.sch	schematic	C23	1	4.7u	PANASONIC_B	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	IC13	1	LM404010	DBZ_R-PDSO-G3	3	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R44	1	470	0603-RES	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	C46, C2	2	470n	0603-CAP	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	IC8	1	LM4040B10	DBZ_R-PDSO-G3	3	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R45	1	470	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R46	1	1m	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	IC9	1		DBV-R-PDSO-G5	5	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	Q3	1		SOT23	3	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	Q8, Q10	2		SOT23-3	3	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R47	1	24k	R0603	2	0																		
+fancyyyyy/kid	kid-v2.sch	schematic	R48	1	4.3k	R0603	2	0																		

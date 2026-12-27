@@ -1,0 +1,73 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+reidevries/shiitakevm	shiitakevm.sch	schematic	IC11, IC5, IC4	3		SO14	14	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	IC3	1		SO16	16	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R30, R6, R7, R10, R31, R32, R33, R34, R35, R36, R37, R38	12	10k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R64, R1, R2	3	47k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R67, R9, R11, R14, R16, R19, R21	7	220k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R68, R70, R76, R82, R8, R4, R5, R15, R20, R28, R29	11	100k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	INMAX, BOUND, OFFSET	3	50k	3386-MULTI	0	6																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	TESTMAXV	1		2,0/0,9-S	0	1																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	C9, C12, C17, C5, C14, C24, C25, C26, C3, C4, C6	11	100n	C1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R81, R73, R17, R22, R27	5	49.9k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	JSERIAL	1		61300611821	0	6																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	JBUS	1		61301621121	0	16																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	IC9	1		SOT223	4	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	C22, C23	2	47u	PANASONIC_B	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	BUS5V	1		JP2	0	3																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R83, R84	2	22	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R71	1	24.9k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	C30	1	100p	C1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	IC1	1		DIL18	0	18																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	C11	1	10n	C1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	LDR1	1	KE10720	LDR	0	2																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	C2, C1, C7	3	470p	C1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	T1	1		SOT23-BEC	3	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R12, R24	2	33k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R13, R18, R23	3	220	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	JPWR, JEXPAND	2		61300511121	0	5																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	R25	1	22k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevm.sch	schematic	JSIGNAL	1		61301211121	0	12																		
+reidevries/shiitakevm	shiitakevmctl.brd	board	2XSAWOUT, 4XSAWOUT, 8XSAWOUT, CLOCKIN, INPUT, INTERPCVIN, OUTPUT	7	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	ATTEN, INTERPOLATION	2	10k	308	0	5	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	C1, C2, C3, C4	4	100n	C1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	C10	1	220p	C1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	IC3	1	TL072D	SO08	8	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	JPWR, JSW	2		61300511121	0	5	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	JSIGNAL	1		61301211121	0	12	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	LED1	1		CHIPLED_0805	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	LEDS0, LEDS1, LEDS2, LEDS3, LEDS4, LEDS5, LEDS6, LEDS7	8		LED3MM	0	2	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	OFFSET	1		308	0	5	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	R12	1	3.3k	R1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	R13, R2, R4, R7	4	100k	R1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	R14, R3, R6	3	220	R1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	R15	1	33k	R1206	2	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	R24	1	150k	R1206	2	0	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	S0, S1, S2, S3, S4, S5, S6, S7	8	100k	308	0	5	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	T1, T4	2		SOT23-BEC	3	0	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	IC4, IC5	2	4051D	SO16	16	0	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	SW1	1	PUSHSWITCH	PUSHSWITCH	0	2	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	SW2	1	ON-OFF-ON	320-916	0	3	yes			top														
+reidevries/shiitakevm	shiitakevmctl.brd	board	OUTOFFSET, OUTGAIN	2	100K	3386C	0	3	yes			bottom														
+reidevries/shiitakevm	shiitakevmctl.brd	board	C5	1	1u	C1206	2	0	yes			top														
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	INPUT, INTERPCVIN, CLOCKIN, 8XSAWOUT, 4XSAWOUT, 2XSAWOUT, OUTPUT	7		WQP-PJ301M-12_JACK	0	3																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	INTERPOLATION, ATTEN	2	10k	308	0	5																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	OFFSET	1		308	0	5																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	R7, R13, R2, R4	4	100k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	LED1	1		CHIPLED_0805	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	S0, S1, S2, S3, S4, S5, S6, S7	8	100k	308	0	5																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	R24	1	150k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	LEDS0, LEDS2, LEDS4, LEDS6, LEDS1, LEDS3, LEDS5, LEDS7	8		LED3MM	0	2																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	C10	1	220p	C1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	R12	1	3.3k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	T4, T1	2		SOT23-BEC	3	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	R14, R3, R6	3	220	R1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	R15	1	33k	R1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	IC3	1		SO08	8	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	C1, C2, C3, C4	4	100n	C1206	2	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	JSIGNAL	1		61301211121	0	12																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	JPWR, JSW	2		61300511121	0	5																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	IC4, IC5	2		SO16	16	0																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	SW1	1		PUSHSWITCH	0	2																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	SW2	1	ON-OFF-ON	320-916	0	3																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	OUTOFFSET, OUTGAIN	2	100K	3386C	0	3																		
+reidevries/shiitakevm	shiitakevmctl.sch	schematic	C5	1	1u	C1206	2	0																		

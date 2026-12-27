@@ -1,0 +1,66 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	J1, J2, J3, J4	4	Thonkiconn	trigger_warning:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes	THT		top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	J5	1	Thonkiconn	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes	THT		top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	SW1	1	SPDT_ON-ON	trigger_warning:submini_switch_3_pin	0	3	yes	THT		top														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	SW2	1	SPDT_ON-OFF-ON	trigger_warning:submini_switch_3_pin	0	3	yes	THT		top														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	R1, R2	2	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	R3	1	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	D2, D1	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		bottom									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb	board	Ref**	1	Val**	logo:logo_W8	0	0	no	THT		bottom														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	Ref**	1	Val**	logo:logo_W8	0	0	no			bottom														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	J5	1	Thonkiconn	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes			top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	J3, J1, J4, J2	4	Thonkiconn	trigger_warning:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes			top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	D1, D2	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			bottom									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	SW2	1	SPDT_ON-OFF-ON	trigger_warning:submini_switch_3_pin	0	3	yes			top														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	SW1	1	SPDT_ON-ON	trigger_warning:submini_switch_3_pin	0	3	yes			top														
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	R3	1	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_pcb-bak	board	R2, R1	2	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	SW2	1	SPDT_ON-OFF-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	J1, J3, J2, J4	4	Thonkiconn	trigger_warning:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	R1, R2	2	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	R3	1	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	SW1	1	SPDT_ON-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	D1, D2	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.kicad_sch	schematic	J5	1	Thonkiconn	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	J1, J3, J2, J4	4	Thonkiconn	trigger_warning:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	R1, R2	2	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	R3	1	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	SW1	1	SPDT_ON-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	D1, D2	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	J5	1	Thonkiconn	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch	schematic	SW2	1	SPDT_ON-OFF-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	J1, J3, J2, J4	4	Thonkiconn	trigger_warning:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	R1, R2	2	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	R3	1	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	SW1	1	SPDT_ON-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	D1, D2	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	J5	1	Thonkiconn	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	TW_PCB_1V1/TW_PCB_1V1.sch-bak	schematic	SW2	1	SPDT_ON-OFF-ON	trigger_warning:submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	TW_Panel_1V1/TW_Panel_1V1.kicad_pcb	board	G***	1	LOGO	LOGO	0	0			board only | not in BOM | not in placement file	top														
+mzourack/TRIGGER-WARNING	TW_Panel_1V1/TW_Panel_1V1.kicad_pcb-bak	board	Ref**	1	Val**	trigger_warning_panel:panel_vrstvy	0	0				top														
+mzourack/TRIGGER-WARNING	bom.csv	BOM	J5	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	J3	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	J1	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	J4	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	J2	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	D1	1	BAT42	D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	D2	1	BAT42	D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	SW2	1	SPDT_ON-OFF-ON	submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	SW1	1	SPDT_ON-ON	submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	R3	1	100K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	R2	1	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	bom.csv	BOM	R1	1	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	J5	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	J3	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	J1	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	J4	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	J2	1	Thonkiconn	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	D1	1	BAT42	D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	D2	1	BAT42	D_DO-35_SOD27_P7.62mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	SW2	1	SPDT_ON-OFF-ON	submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	SW1	1	SPDT_ON-ON	submini_switch_3_pin																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	R3	1	100K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	R2	1	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!bom.csv	BOM	R1	1	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!positions.csv	placement file	J5, J3, J1, J4, J2, SW2, SW1	7								top														
+mzourack/TRIGGER-WARNING	gerbers/PCB_gerber.zip!positions.csv	placement file	D1, D2, R3, R2, R1	5								bottom														

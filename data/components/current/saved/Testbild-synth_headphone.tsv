@@ -1,0 +1,11 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Testbild-synth/headphone	BOM.csv	BOM	P1	1		DUAL_9MM_SNAP-IN_POT															RD902F A50k					
+Testbild-synth/headphone	BOM.csv	BOM	U1	1		THONKICONN STEREO																				
+Testbild-synth/headphone	BOM.csv	BOM	J1, J2	1		THONKICONN_1															IN_L, IN_R	Thonk				the quantity is 1, but there are 2 references
+Testbild-synth/headphone	BOM.csv	BOM	R1,R2	2		R_AXIAL-0.3															470					
+Testbild-synth/headphone	design files/circuit_pcb_easyeda.json	board	P1	1	RD902F A50k	DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+Testbild-synth/headphone	design files/circuit_pcb_easyeda.json	board	U1	1		THONKICONN STEREO	0	3	yes			top														
+Testbild-synth/headphone	design files/circuit_pcb_easyeda.json	board	J1	1	IN_L	THONKICONN_1	0	3	yes			top										Thonk				
+Testbild-synth/headphone	design files/circuit_pcb_easyeda.json	board	J2	1	IN_R	THONKICONN_1	0	3	yes			top										Thonk				
+Testbild-synth/headphone	design files/circuit_pcb_easyeda.json	board	R1, R2	2	470	R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/headphone	design files/panel.kicad_pcb	board	G***, G***, G***, G***, G***, G***	6	LOGO	LOGO	0	0				top														

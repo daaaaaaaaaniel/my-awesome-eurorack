@@ -1,0 +1,241 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	CVIN1	1	CVIN	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	CVIN2	1	VOCT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	GATEIN1	1	TRIGGER	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	GATEOUT1	1	EOC	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	GATEOUT2	1	NOTEOC	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	IN1	1		THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	OUT2	1	DCOUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	SW1	1	CVSWITCH	MTS-103	0	3	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	LD1	1	LED1	LED-TH_BD4.1-P2.00-D0.5-RD_RED	0	2	yes			top	null	LED-DIP-3MM_Red	C9900002364											
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	D1	1	1N4148	1N4148	0	2	yes			top		1N4148					Supplier Part: C85057							
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	OUT1	1	ACOUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	OUT3	1	BPOUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	PT1	1	B50k	R09-5KΩ	0	5	yes			top							Tayda Electronics: A-1662							
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	PT2, PT3	2	A50k	R09-5KΩ	0	5	yes			top							Tayda Electronics: A-1662							
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R4	1	1M	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R6	1	1k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R7	1	150k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	TR1	1	BC547	BC547	0	3	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	C2	1	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD	0	2	yes			bottom	ValuePro	47uF 16V Aluminum electrolytic capacitors	C22320											
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	D2	1	1N5232	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	0	2	yes			bottom	PANJIT International	1N5232B_AY_10001	C391353											
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R1	1	470k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R5	1	1M	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R8	1	2.2k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R9	1	1k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R10, R14, R15	3	82k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R11, R12, R3, R2	4	100k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	R13	1	330	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	C1	1	1nf	CAP FILM KEMET 2.5*7.2	0	2	yes			bottom	kemet	F211JU105J050ALG5C					TME: SMR5105J50J06L16.5CBULK							
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	J3	1	CTRLTOP	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	design files/sigma_control_easyeda.json	board	J4	1	CTRLBOTTOM	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	C1	1	47pF	CERAMIC-2.54	0	2	yes			top	ReliaPro	CC4-0805N470J500	C32133								±5%			
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	C4, C6, C7, C9, C10	5	0.1uf	RAD-0.1	0	2	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	D3	1	1N4148	1N4148	0	2	yes			top		1N4148					Supplier Part: C85057							
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	D4, D5	2	1N5819	DO-41_BD2.4-L4.7-P8.70-D0.9-RD	0	2	yes			top	ON Semicon	1N5819G	C232463											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R2, R20	2	820k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R4, R9, R13, R14	4	220k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R6	1	10M	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R8	1	330k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R10, R11, R19	3	1M	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R12	1	8k2	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R16, R21	2	100k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R25	1	100	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R29, R27	2	10	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	TR1, TR2, TR5	3	2N3906	2N3906	0	3	yes			top	CJ	2N3906	C9809											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	TR3, TR4	2	2N3904	2N3906	0	3	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	U1	1	LM3900	DIP14	0	14	yes			top									Quad Single-Supply Operational Amplifier					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	U2	1	TL074	DIP-14	0	14	yes			top		TL074												
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	J1	1	CTRLBOTTOM	HDR-M-2.54_1X10	0	10	yes			top			C57369											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	J2	1	TOP	HDR-M-2.54_1X10	0	10	yes			top			C57369											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R28	1	1k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R1	1	820k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R3, R17, R23	3	33k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R26, R22	2	2k2	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R7	1	68k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R15	1	470k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	C2	1	47pF	CERAMIC-2.54	0	2	yes			bottom	ReliaPro	CC4-0805N470J500	C32133								±5%			
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	C3	1	22nF	CAPACITOR 22NF #7	0	2	yes			bottom	ReliaPro	Calibration capacitor22NF（223） 100V 5%	C26612											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	C5, C8	2	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD	0	2	yes			bottom	ValuePro	47uF 16V 5*5	C43802											
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	D1, D2	2	1N4148	1N4148	0	2	yes			bottom		1N4148					Supplier Part: C85057							
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	P1	1	POWER	EURORACK SHROUDED POWER 10 PIN	0	5	yes			bottom										New SchematicLib				
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R5	1	10M	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	R18, R24	2	47k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	TM1	1	100k	TRIMPOT-ELETROCURSOS-FOOTPRINT	0	3	yes			bottom	Vishay	TS63Y104KR10			TS63Y-100KCT-ND									
+Testbild-synth/sigma-squared	design files/sigma_main_easyeda.json	board	TM2	1	2K	TRIMPOT-ELETROCURSOS-FOOTPRINT	0	3	yes			bottom	Vishay	TS63Y104KR10			TS63Y-100KCT-ND									
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	D8	1	1N5232	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	0	2	yes			top	PANJIT International	1N5232B_AY_10001	C391353											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R20, R19, R3	3	100k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R17	1	1k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R38	1	150k	R_AXIAL-0.3	0	2	yes			top									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	GATEIN1	1	TRIGGER1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	GATEOUT1	1	EOC1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	IN1	1	IN1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT1	1	ACOUT1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	SW1	1	CVSWITCH1	MTS-103	0	3	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN3	1	S2OUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN4	1	S2IN	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN5	1	S4OUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN6	1	SUM	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN7	1	INV	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN8	1	S1OUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN12	1	CVIN2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN13	1	VOCT2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	GATEIN2	1	TRIGGER2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	GATEOUT4	1	NOTEOC2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	IN2	1	IN2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT4	1	DCOUT2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT6	1	BPOUT2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	SW2	1	CVSWITCH2	MTS-103	0	3	yes			top														
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN10	1	CVIN1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN11	1	VOCT1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT3	1	DCOUT1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT5	1	BPOUT1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN1	1	S3OUT	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN2	1	S3IN	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	GATEOUT2	1	EOC2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	OUT2	1	ACOUT2	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	PFALL1, PFALL2, PRISE1, PRISE2	4	A50k	R09-5KΩ	0	5	yes			top							Tayda Electronics: A-1662							
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	CVIN9	1	OR	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	PCVIN1, PT1	2	B50k	R09-5KΩ	0	5	yes			top							Tayda Electronics: A-1662							
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	C3, C4, C10, C1, C9, C2	6	100nf	RAD-0.1	0	2	yes			top	ReliaPro	Calibration capacitor22NF（223） 100V 5%	C26612											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	NOTEOC1	1	NOTEOC1	THONKICONN_1	0	3	yes			top	Tayda Electronics	PJ-301BM				A-2566								
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	PATT1, PATT2, PATT3, PATT4	4	B100k	R09-5KΩ	0	5	yes			top							Tayda Electronics: A-1662							
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	LED4, LED5, LED_INV, LED_SUM	4	LED_LED3MM	LED_LED3MM	0	2	yes			top									LED					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	LED1	1	LED_OR	LED_LED3MM	0	2	yes			top									LED					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R21, R32, R2, R16, R54, R1, R11, R27, R28, R48, R49, R58, R7, R10, R13, R15, R25, R31, R45, R47, R8, R22, R18	23	100k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R5, R6, R9	3	47k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	U1, U2, U3	3	TL074	DIP14	0	14	yes			bottom									Low-Noise JFET-Input Operational Amplifier, 7 to 36 V, 0 to 70 degC, 14-pin DIP (N14), Pb-Free (RoHS)					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	D5, D6	2	1N4148	1N4148	0	2	yes			bottom		1N4148					Supplier Part: C85057							
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R30, R46	2	470k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	D1, D4, D3, D2	4	1N4148	DO-35_BD2.0-L4.0-P8.00-D0.5-FD	0	2	yes			bottom	SEMTECH	1N4148	C14516											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R39	1	150k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	REF1, REF2	2	10k	TRIMPOT-ELETROCURSOS-FOOTPRINT	0	3	yes			bottom	Vishay	TS63Y104KR10			TS63Y-100KCT-ND									
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	TR1, TR2	2	BC547	BC547	0	3	yes			bottom														
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	C7, C6	2	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD	0	2	yes			bottom	ValuePro	47uF 16V Aluminum electrolytic capacitors	C22320											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R23, R24, R37, R43, R4, R12, R14, R26, R41, R35	10	1k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R29	1	10k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R36, R50, R33, R34	4	1M	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R52, R51	2	330	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R53, R57, R59, R44, R55, R56	6	82k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	C5, C8	2	1nf	CAP FILM KEMET 2.5*7.2	0	2	yes			bottom	kemet	F211JU105J050ALG5C					TME: SMR5105J50J06L16.5CBULK							
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	D7	1	1N5232	DO-35_BD2.0-L4.2-P8.20-D0.5-RD	0	2	yes			bottom	PANJIT International	1N5232B_AY_10001	C391353											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	J2	1	CTRLBOTTOM1	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	J4	1	TOP1	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	R40, R60, R61, R62, R42	5	2.2k	R_AXIAL-0.3	0	2	yes			bottom									Resistor					
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	J3	1	CTRLTOP2	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	design files/sigma_squared_control_easyeda.json	board	J1	1	CTRLBOTTOM2	HDR-M-2.54_1X10	0	10	yes			bottom			C57369											
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	CVIN1	1	CVIN	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	CVIN2	1	VOCT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	GATEIN1	1	TRIGGER	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	GATEOUT1	1	EOC	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	GATEOUT2	1	NOTEOC	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	IN1	1		THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	OUT2	1	DCOUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	SW1	1	CVSWITCH	MTS-103																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	LD1	1	LED1	LED-TH_BD4.1-P2.00-D0.5-RD_RED																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	D1	1	1N4148	1N4148																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	OUT1	1	ACOUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	OUT3	1	BPOUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	PT1	1	B50k	R09-5KΩ																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	PT2,PT3	2	A50k	R09-5KΩ																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R4,R5	2	1M	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R6,R9	2	1k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R7	1	150k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	TR1	1	BC547	BC547																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	C2	1	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	D2	1	1N5232	DO-35_BD2.0-L4.2-P8.20-D0.5-RD																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R1	1	470k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R8	1	2.2k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R10,R14,R15	3	82k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R11,R12,R3,R2	4	100k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	R13	1	330	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	C1	1	1nf	CAP FILM KEMET 2.5*7.2																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	J3	1	CTRLTOP	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_control_BOM.csv	BOM	J4	1	CTRLBOTTOM	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	C1,C2	2	47pF	CERAMIC-2.54																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	C3	1	22nF	CAPACITOR 22NF #7																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	C4,C6,C7,C9,C10	5	0.1uf	RAD-0.1																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	C5,C8	2	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	D1,D2,D3	3	1N4148	1N4148																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	D4,D5	2	1N5819	DO-41_BD2.4-L4.7-P8.70-D0.9-RD																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	J1	1	CTRLBOTTOM	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	J2	1	CTRLTOP	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	P1	1	POWER	EURORACK SHROUDED POWER 10 PIN																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R1,R2,R20	3	820k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R3,R17,R23	3	33k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R4,R9,R13,R14	4	220k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R5,R6	2	10M	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R7	1	68k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R8	1	330k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R10,R11,R19	3	1M	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R12	1	8k2	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R15	1	470k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R16,R21	2	100k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R18,R24	2	47k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R22,R26	2	2k2	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R25	1	100	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R27,R29	2	10	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	R28	1	1k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	TM1	1	100k	TRIMPOT-ELETROCURSOS-FOOTPRINT																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	TM2	1	2K	TRIMPOT-ELETROCURSOS-FOOTPRINT																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	TR1,TR2,TR5	3	2N3906	2N3906																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	TR3,TR4	2	2N3904	2N3906																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	U1	1	LM3900	DIP14																				
+Testbild-synth/sigma-squared	sigma_main_BOM.csv	BOM	U2	1	TL074	DIP-14																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	D8,D7	2	1N5232	DO-35_BD2.0-L4.2-P8.20-D0.5-RD																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R20,R19,R3,R21,R32,R2,R16,R54,R1,R11,R27,R28,R48,R49,R58,R7,R10,R13,R15,R25,R31,R45,R47,R8,R22,R18	26	100k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R17,R23,R24,R37,R43,R4,R12,R14,R26,R41,R35	11	1k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R38,R39	2	150k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	GATEIN1	1	TRIGGER1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	GATEOUT1	1	EOC1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	IN1	1	IN1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT1	1	ACOUT1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	SW1	1	CVSWITCH1	MTS-103																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN3	1	S2OUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN4	1	S2IN	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN5	1	S4OUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN6	1	SUM	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN7	1	INV	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN8	1	S1OUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN12	1	CVIN2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN13	1	VOCT2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	GATEIN2	1	TRIGGER2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	GATEOUT4	1	NOTEOC2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	IN2	1	IN2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT4	1	DCOUT2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT6	1	BPOUT2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	SW2	1	CVSWITCH2	MTS-103																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN10	1	CVIN1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN11	1	VOCT1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT3	1	DCOUT1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT5	1	BPOUT1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN1	1	S3OUT	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN2	1	S3IN	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	GATEOUT2	1	EOC2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	OUT2	1	ACOUT2	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	PFALL1,PFALL2,PRISE1,PRISE2	4	A50k	R09-5KΩ																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	CVIN9	1	OR	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	PCVIN1,PT1	2	B50k	R09-5KΩ																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	C3,C4,C10,C1,C9,C2	6	100nf	RAD-0.1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	NOTEOC1	1	NOTEOC1	THONKICONN_1																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	PATT1,PATT2,PATT3,PATT4	4	B100k	R09-5KΩ																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	LED4,LED5,LED_INV,LED_SUM	4	LED_LED3MM	LED_LED3MM																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	LED1	1	LED_OR	LED_LED3MM																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R5,R6,R9	3	47k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	U1,U2,U3	3	TL074	DIP14																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	D5,D6	2	1N4148	1N4148																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R30,R46	2	470k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	D1,D4,D3,D2	4	1N4148	DO-35_BD2.0-L4.0-P8.00-D0.5-FD																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	REF1,REF2	2	10k	TRIMPOT-ELETROCURSOS-FOOTPRINT																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	TR1,TR2	2	BC547	BC547																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	C7,C6	2	47uF	CAP-TH_BD5.0-P2.00-D0.8-FD																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R29	1	10k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R36,R50,R33,R34	4	1M	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R52,R51	2	330	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R53,R57,R59,R44,R55,R56	6	82k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	C5,C8	2	1nf	CAP FILM KEMET 2.5*7.2																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	J2	1	CTRLBOTTOM1	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	J4	1	TOP1	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	R40,R60,R61,R62,R42	5	2.2k	R_AXIAL-0.3																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	J3	1	CTRLTOP2	HDR-M-2.54_1X10																				
+Testbild-synth/sigma-squared	sigma_squared_control_BOM.csv	BOM	J1	1	CTRLBOTTOM2	HDR-M-2.54_1X10																				

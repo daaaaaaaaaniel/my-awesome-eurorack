@@ -22,6 +22,7 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - `answers.tsv` also has the numbers of components that the program's answer rests on, one grade for the whole module, and the commit that the results come from. If the numbers don't fit the program's answer, `report.tsv` says so. Then either the way of counting or the answer is wrong.
 - p1146 and p1265 have a line in the results too, although their documents are only on a web page and the program can't read them.
 - If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file, because GitHub can't show the table otherwise. Use `common.read_table(path, output=True, quoted=True)` to read these files. All other tables have no such cells.
+- A copy that KiCad saved automatically (`_autosave-…`) only counts if the module has no other usable document of the same kind. Otherwise, `module-documents.tsv` says `automatic copy of KiCad`.
 - If a smaller board with a higher version number has at least three quarters as many components as a larger one that contains them, the smaller one counts now. The reason of the older one then ends in `which has a higher version`.
 
 ## Files outside this folder that must stay
@@ -113,10 +114,10 @@ It needs Linux with Python 3.12 or later, openpyxl, xlrd and Poppler's `pdftotex
    `python3 data/repofile.py --stats` shows the two folders `STORE` and `BACKUP`. `docker/run.sh` works too, but it connects the store so that it can be changed, and it has internet.
 
 - **Input folder:** `data/components/input/`. [phases.md](../../spec/components/phases.md#the-form-of-the-input) describes what has to be in it. `fill-report.tsv` in the same folder names everything that `fill_input.py` left out or had to decide. The program doesn't read it. The folder must never go to GitHub, because it shows where our copies of the makers' files are.
-- **Results:** `data/components/current/`. Every run uses this folder and brings it up to date, so nobody has to name one. d decides first which results may be pushed.
+- **Results:** `data/components/current/`. Every run uses this folder and brings it up to date, so nobody has to name one. Six of them are in git and may become public (d, 2026-12-27): `answers.tsv`, `grades.tsv`, `generated-boms.tsv`, `module-documents.tsv`, `generated-boms/` and `saved/`. After a run, `git status` shows what has changed there, and also new files. Commit them together.
 - **The run before that:** `data/components/previous/`. `update.py` keeps this one older run by itself, to save disk space, and the next run replaces it (d, 2026-12-25). The program never reads it; it is only there to compare with. **If an older run is still needed,** give its folder another name that says what it is for. The program leaves such a folder alone. If a run changes no result, the archive stays as it is. It doesn't have `.state/`, which only saves time in the next run. While a run is going on, or after one that was interrupted, there is also a folder `previous.copy/`. The next complete run tidies it up.
 - **Trials:** `--output FOLDER` writes into another folder, without an archive. Delete that folder when nobody needs the trial any more.
-- **Git ignores everything in `data/components/` except the code** (see `.gitignore` there), so neither the input nor a result gets committed by accident.
+- **Git ignores everything else in `data/components/`** apart from the code (see `.gitignore` there), so neither the input nor another result gets committed by accident. d decides first if another result may become public.
 
 To run one step at a time, use the same command with `find.py`, `extract.py`, `parts_table.py` and `results.py`, in that order. They use `current/` too, but only `update.py` keeps the older run. Run the full command again after a change. The index must give the current fingerprint for each copy. At most two repositories run at once.
 
@@ -127,7 +128,7 @@ All of these are in `data/components/current/`.
 - `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
-- `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.
+- `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks. `sheets` names the other sheets of a schematic that has several files; `document` is its main sheet.
 - `parts-table.tsv` includes rows from excluded drawings. References are a JSON list. It preserves duplicate names. When a written quantity differs from the reference count, the row stands alone with both counts. The optional `variants` list gives each reference’s kind, mounting, known package flag, chip reference flag, and whether only the letters of the reference show the kind, in that order.
 
 ## Check the source readings
@@ -136,7 +137,7 @@ All of these are in `data/components/current/`.
 - `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
 - `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
 - `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
-- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
+- `.state/` holds the information used to avoid rereading files and the last good readings. Its files are JSON, compressed with zlib to save disk space (d, 2026-12-26). `read_state` in `common.py` reads them. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.
 

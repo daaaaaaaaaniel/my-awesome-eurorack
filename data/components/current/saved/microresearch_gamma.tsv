@@ -1,0 +1,91 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+microresearch/gamma	gamma001.sch	schematic	R24, R23, R15, R14, R11, R4, R3, R2	8	1K																					
+microresearch/gamma	gamma001.sch	schematic	D12	1	LED																					
+microresearch/gamma	gamma001.sch	schematic	U8	1	74HC14																					
+microresearch/gamma	gamma001.sch	schematic	C21	1	10nF																					
+microresearch/gamma	gamma001.sch	schematic	R20, R19, R13	3	100K																					
+microresearch/gamma	gamma001.sch	schematic	D11	1	1N4148																					
+microresearch/gamma	gamma001.sch	schematic	C20, C13, C19, C9, C5, C6, C1	7	100N																					
+microresearch/gamma	gamma001.sch	schematic	C16	1	330pF 1000V																					
+microresearch/gamma	gamma001.sch	schematic	R22	1	1.5K																					
+microresearch/gamma	gamma001.sch	schematic	R21, R9, R8, R1	4	10K																					
+microresearch/gamma	gamma001.sch	schematic	Q3, Q1	2	2n3904-smd																					
+microresearch/gamma	gamma001.sch	schematic	P5, P4, P3	3	CONN_1																					
+microresearch/gamma	gamma001.sch	schematic	P6	1	CONN_2																					
+microresearch/gamma	gamma001.sch	schematic	R18	1	4.7M																					
+microresearch/gamma	gamma001.sch	schematic	C18	1	10nF 1000V																					
+microresearch/gamma	gamma001.sch	schematic	D10	1	1N4937																					
+microresearch/gamma	gamma001.sch	schematic	L1	1	INDUCTOR																					
+microresearch/gamma	gamma001.sch	schematic	R17	1	6.8R																					
+microresearch/gamma	gamma001.sch	schematic	R16	1	10R																					
+microresearch/gamma	gamma001.sch	schematic	Q2	1	FJN3303F																					
+microresearch/gamma	gamma001.sch	schematic	C17	1	1nF																					
+microresearch/gamma	gamma001.sch	schematic	D9	1	1N914																					
+microresearch/gamma	gamma001.sch	schematic	R12	1	220K																					
+microresearch/gamma	gamma001.sch	schematic	U7	1	TLC555N																					
+microresearch/gamma	gamma001.sch	schematic	SW2, SW1	2	SWITCH_INV																					
+microresearch/gamma	gamma001.sch	schematic	U9, U6, U5, U1, U2	5	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK																					
+microresearch/gamma	gamma001.sch	schematic	D6, D5, D4, D3, D1, D2	6	ZENER																					
+microresearch/gamma	gamma001.sch	schematic	C12	1	10N																					
+microresearch/gamma	gamma001.sch	schematic	R10	1	121K																					
+microresearch/gamma	gamma001.sch	schematic	C8, C7	2	47N																					
+microresearch/gamma	gamma001.sch	schematic	R5, R6	2	56K																					
+microresearch/gamma	gamma001.sch	schematic	R7	1	33K																					
+microresearch/gamma	gamma001.sch	schematic	U3	1	TL072																					
+microresearch/gamma	gamma001.sch	schematic	P2	1	CONN_5X2																					
+microresearch/gamma	gamma001.sch	schematic	D8, D7	2	DIODE																					
+microresearch/gamma	gamma001.sch	schematic	C10, C11	2	CP																					
+microresearch/gamma	gamma001.sch	schematic	P1	1	CONN_5																					
+microresearch/gamma	gamma001.sch	schematic	C4	1	1 uF																					
+microresearch/gamma	gamma001.sch	schematic	C3, C2	2	22 pF																					
+microresearch/gamma	gamma001.sch	schematic	X1	1	16 MHz																					
+microresearch/gamma	gamma001.sch	schematic	C15	1	1uF																					
+microresearch/gamma	gamma001.sch	schematic	C14	1	10uF																					
+microresearch/gamma	gamma001.sch	schematic	U4	1	7805																					
+microresearch/gamma	gamma001.sch	schematic	RV2, RV3	2	POT																					
+microresearch/gamma	gamma001.sch	schematic	IC1	1	MEGA48/88/168-AU	avr-4-TQFP32-08																				
+microresearch/gamma	gamma001_revised.sch	schematic	R24, R23, R15, R14, R11, R4, R3, R2	8	1K																					
+microresearch/gamma	gamma001_revised.sch	schematic	D12	1	LED																					
+microresearch/gamma	gamma001_revised.sch	schematic	U8	1	74HC14																					
+microresearch/gamma	gamma001_revised.sch	schematic	C21	1	10nF																					
+microresearch/gamma	gamma001_revised.sch	schematic	R20, R19, R13	3	100K																					
+microresearch/gamma	gamma001_revised.sch	schematic	D11	1	1N4148																					
+microresearch/gamma	gamma001_revised.sch	schematic	C20, C13, C19, C9, C5, C6, C1	7	100N																					
+microresearch/gamma	gamma001_revised.sch	schematic	C16	1	330pF 1000V																					
+microresearch/gamma	gamma001_revised.sch	schematic	R22	1	1.5K																					
+microresearch/gamma	gamma001_revised.sch	schematic	R21, R9, R8, R1	4	10K																					
+microresearch/gamma	gamma001_revised.sch	schematic	Q3, Q1	2	2n3904-smd																					
+microresearch/gamma	gamma001_revised.sch	schematic	P5, P4, P3	3	CONN_1																					
+microresearch/gamma	gamma001_revised.sch	schematic	P6	1	CONN_2																					
+microresearch/gamma	gamma001_revised.sch	schematic	R18	1	4.7M																					
+microresearch/gamma	gamma001_revised.sch	schematic	C18	1	10nF 1000V																					
+microresearch/gamma	gamma001_revised.sch	schematic	D10	1	1N4937																					
+microresearch/gamma	gamma001_revised.sch	schematic	L1	1	INDUCTOR																					
+microresearch/gamma	gamma001_revised.sch	schematic	R17	1	6.8R																					
+microresearch/gamma	gamma001_revised.sch	schematic	R16	1	10R																					
+microresearch/gamma	gamma001_revised.sch	schematic	Q2	1	FJN3303F																					
+microresearch/gamma	gamma001_revised.sch	schematic	C17	1	1nF																					
+microresearch/gamma	gamma001_revised.sch	schematic	D9	1	1N914																					
+microresearch/gamma	gamma001_revised.sch	schematic	R12	1	220K																					
+microresearch/gamma	gamma001_revised.sch	schematic	U7	1	TLC555N																					
+microresearch/gamma	gamma001_revised.sch	schematic	SW2, SW1	2	SWITCH_INV																					
+microresearch/gamma	gamma001_revised.sch	schematic	U9, U6, U5, U1, U2	5	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK																					
+microresearch/gamma	gamma001_revised.sch	schematic	D6, D5, D4, D3, D1, D2	6	ZENER																					
+microresearch/gamma	gamma001_revised.sch	schematic	C12	1	10N																					
+microresearch/gamma	gamma001_revised.sch	schematic	R10	1	121K																					
+microresearch/gamma	gamma001_revised.sch	schematic	C8, C7	2	47N																					
+microresearch/gamma	gamma001_revised.sch	schematic	R5, R6	2	56K																					
+microresearch/gamma	gamma001_revised.sch	schematic	R7	1	33K																					
+microresearch/gamma	gamma001_revised.sch	schematic	U3	1	TL072																					
+microresearch/gamma	gamma001_revised.sch	schematic	P2	1	CONN_5X2																					
+microresearch/gamma	gamma001_revised.sch	schematic	D8, D7	2	DIODE																					
+microresearch/gamma	gamma001_revised.sch	schematic	C10, C11	2	CP																					
+microresearch/gamma	gamma001_revised.sch	schematic	P1	1	CONN_5																					
+microresearch/gamma	gamma001_revised.sch	schematic	C4	1	1 uF																					
+microresearch/gamma	gamma001_revised.sch	schematic	C3, C2	2	22 pF																					
+microresearch/gamma	gamma001_revised.sch	schematic	X1	1	16 MHz																					
+microresearch/gamma	gamma001_revised.sch	schematic	C15	1	1uF																					
+microresearch/gamma	gamma001_revised.sch	schematic	C14	1	10uF																					
+microresearch/gamma	gamma001_revised.sch	schematic	U4	1	7805																					
+microresearch/gamma	gamma001_revised.sch	schematic	RV2, RV3	2	POT																					
+microresearch/gamma	gamma001_revised.sch	schematic	IC1	1	MEGA48/88/168-AU	avr-4-TQFP32-08																				

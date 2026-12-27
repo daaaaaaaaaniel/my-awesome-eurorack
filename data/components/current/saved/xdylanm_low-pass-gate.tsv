@@ -1,0 +1,176 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C1	1	2n2																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C2	1	1u																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C3	1	220p																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C4	1	4n7																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C5	1	1n																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C6	1	22p																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C7	1	47n																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C8	1	10n																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C9,C13,C14,C15,C16	5	100n																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C10	1	470n																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	C11,C12	2	10u																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	D1	1	3.9V Zener																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	D2,D3	2	1N5819																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	D4,D5	2	3mm LED																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	J1,J2,J3,J4	4	WQP-PJ301M-12																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	J5	1	IDC 10P Header																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	Q1,Q2	2	BC547																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R1	1	150k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R2	1	470k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R3,R4,R5,R9,R14,R16,R17,R21	8	100k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R6,R8,R10,R19,R24	5	47k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R7	1	22k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R11	1	470																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R12,R18,R25,R26	4	10k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R13	1	4M7																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R15,R20	2	1k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	R22,R23	2	10																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	RV1,RV2,RV5,RV6	4	B100k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	RV3	1	B30k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	RV4	1	B50k																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	SW1	1	4P3T SS-43D01																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	SW2	1	SPDT 2MS1T1B1M1																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	U1	1	TL074																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	U2,U3	2	VTL5C																					
+xdylanm/low-pass-gate	docs/assets/bom.csv	BOM	U4	1	TLC555																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C1	1	2n2																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C2	1	1u																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C3	1	220p																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C4	1	4n7																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C5	1	1n																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C6	1	22p																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C7	1	47n																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C8	1	10n																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C9,C13,C14,C15,C16	5	100n																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C10	1	470n																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	C11,C12	2	10u																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	D1	1	3.9V Zener																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	D2,D3	2	1N5819																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	D4,D5	2	3mm LED																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	J1,J2,J3,J4	4	WQP-PJ301M-12																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	J5	1	IDC 10P Header																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	Q1,Q2	2	BC547																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R1	1	150k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R2	1	470k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R3,R4,R5,R9,R14,R16,R17,R21	8	100k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R6,R8,R10,R19,R24	5	47k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R7	1	22k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R11	1	470																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R12,R18,R25,R26	4	10k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R13	1	4M7																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R15,R20	2	1k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	R22,R23	2	10																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	RV1,RV2,RV5,RV6	4	B100k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	RV3	1	B30k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	RV4	1	B50k																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	SW1	1	4P3T SS-43D01																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	SW2	1	SPDT 2MS1T1B1M1																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	U1	1	TL074																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	U2,U3	2	VTL5C																					
+xdylanm/low-pass-gate	docs/assets/bom.md	BOM	U4	1	TLC555																					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R26, R18	2	10k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	RV6, RV2, RV5, RV1	4	100k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns PTV09A-1 Single, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R15, R20	2	1k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	D2, D3	2	D_Schottky	Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Vertical, pin pitch=2.54mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C12, C11	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C1	1	2n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R13	1	4M7	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C9, C14, C13	3	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C10	1	470n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R1, R21	2	150k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	Q2, Q1	2	BC547	Package_TO_SOT_THT:TO-92_Inline_Wide	0	3	yes	THT		top									TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R2	1	470k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C7	1	47n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R19, R6, R24	3	47k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C6	1	22p	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	J1, J4, J2, J3	4	AudioJack2_SwitchT	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R5, R9, R17, R14, R4, R3, R16	7	100k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	D1	1	3.9V Zener	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Vertical, pin pitch=2.54mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R23, R22	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C4	1	4n7	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C5	1	1n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R12	1	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=15.24mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	U2, U3	2	VTL5C	OptoDevice:PerkinElmer_VTL5C	0	4	yes	THT		top									Axial Vactrol (http://www.qsl.net/wa1ion/vactrol/vactrol.pdf)					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C3	1	220p	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C8	1	10n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	D5, D4	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C2	1	1u	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	RV4	1	50k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns PTV09A-1 Single, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	U4	1	TLC555xP	Package_DIP:DIP-8_W7.62mm_Socket	0	8	yes	THT		top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R7	1	33k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	SW1	1	SW_4P3T_x4	Switches:SW_4P3T_SS-43D01_NoFrame	0	16	yes	THT		top									Switch, 4 pole 3 throw, separate symbols					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	RV3	1	20k	Potentiometer_THT:Potentiometer_Piher_PT-6-V_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Piher PT-6-V, http://www.piher-nacesa.com/pdf/11-PT6v03.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	SW2	1	SW_SPDT	Switches:SW_Dailywell_SPDT_2MS1T1B1M1	0	3	yes	THT		top									Switch, single pole double throw					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R10, R8	2	15k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=2.54mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	J5	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R25	1	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=15.24mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	R11	1	470	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	U1	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C15	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes	THT		bottom									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_pcb	board	C16	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		bottom									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	U1	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	Q1, Q2	2	BC547	Package_TO_SOT_THT:TO-92_Inline_Wide															0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C4	1	4n7	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	D5, D4	2	LED	LED_THT:LED_D3.0mm															Light emitting diode					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R11	1	470	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C7	1	47n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	J5	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C2	1	1u	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C10	1	470n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C6	1	22p	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	SW2	1	SW_SPDT	Switches:SW_Dailywell_SPDT_2MS1T1B1M1															Switch, single pole double throw					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	U2, U3	2	VTL5C	OptoDevice:PerkinElmer_VTL5C															Low Cost Axial Vactrols					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R5, R17, R16, R14, R3, R9, R4, R21	8	100k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	SW1	1	SW_4P3T_x4	Switches:SW_4P3T_SS-43D01_NoFrame															Switch, 4 pole 3 throw, separate symbols					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R19, R10, R8, R24, R6	5	47k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C11, C12	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R20, R15	2	1k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C5	1	1n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R23, R22	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C9, C13, C16, C14	4	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R18, R26	2	10k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R2	1	470k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R13	1	4M7	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	RV2, RV6, RV1, RV5	4	100k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical															Potentiometer, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R1	1	150k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	J4, J3, J1, J2	4	AudioJack2_SwitchT	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	U4	1	TLC555xP	Package_DIP:DIP-8_W7.62mm_Socket															Single LinCMOS Timer, 555 compatible, PDIP-8					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	RV4	1	50k	Audio_Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical															Potentiometer, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	RV3	1	30k	Potentiometer_THT:Potentiometer_Piher_PT-6-V_Vertical															Potentiometer, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C3	1	220p	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R7	1	22k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	D3, D2	2	1N5819	Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp															Schottky diode					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	R12, R25	2	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C15	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C8	1	10n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	C1	1	2n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/lpg.kicad_sch	schematic	D1	1	3.9V Zener	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp															Zener diode					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	U6, U7	2	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	D5, D6	2	LED																Light emitting diode					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R28	1	470k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	D4	1	3.9V Zener																Zener diode					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	C8	1	2n																Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R23, R22	2		Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R24, R26, R27, R25	4	100k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R19	1	R1	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	C4	1	1n																Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	C3	1	4n7																Unpolarized capacitor					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R20	1	R2	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	U5	1	74LVC2G34																Dual Buffer, Low-Voltage CMOS					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	SW3, SW4	2	SW_SPST																Single Pole Single Throw (SPST) switch					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R21	1	470	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg/sketches.kicad_sch	schematic	R5	1	10k	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical															Resistor, US symbol					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H10, H9, H7, H6, H14	5	MountingHole	Mounting_Faceplate:PanelHole_Potentiometer_M6_6.8mm_13mm_knob	0	0			not in BOM | not in placement file	top									Mounting Hole 6.5mm, no annular					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H1, H3	2	MountingHole	Mounting_Faceplate:PanelHole_RailMounting_M3_Slot_3.2mm_x_4.0mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6.5mm, no annular					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H2, H4	2	MountingHole	Mounting_Faceplate:PanelHole_RailMounting_M3_3.2mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6.5mm, no annular					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H12, H13, H8, H5	4	MountingHole	Mounting_Faceplate:PanelHole_AudioJack_M6_6.8mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6.5mm, no annular					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H17, H16	2	MountingHole	MountingHole:MountingHole_3.2mm_M3_DIN965	0	0			not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3, DIN965					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_pcb	board	H11	1	MountingHole	Mounting_Faceplate:PanelHole_ToggleSwitch_M5_5.8mm	0	0			not in BOM | not in placement file	top									Mounting Hole 6.5mm, no annular					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H1, H3	2	MountingHole	Mounting_Faceplate:PanelHole_RailMounting_M3_Slot_3.2mm_x_4.0mm					not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H9, H14, H7, H10, H6	5	MountingHole	Mounting_Faceplate:PanelHole_Potentiometer_M6_6.8mm_13mm_knob					not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H12, H5, H8, H13	4	MountingHole	Mounting_Faceplate:PanelHole_AudioJack_M6_6.8mm					not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H2, H4	2	MountingHole	Mounting_Faceplate:PanelHole_RailMounting_M3_3.2mm					not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H16, H17	2	MountingHole	MountingHole:MountingHole_3.2mm_M3_DIN965					not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H15	1	MountingHole						not in BOM										Mounting Hole without connection					
+xdylanm/low-pass-gate	hardware/lpg_faceplate/lpg_faceplate.kicad_sch	schematic	H11	1	MountingHole	Mounting_Faceplate:PanelHole_ToggleSwitch_M5_5.8mm					not in BOM										Mounting Hole without connection					

@@ -1,0 +1,132 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	J?, J?	2	CV1																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	J?, J?	2	CV2																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	J?, J?	2	Out																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	RV?, RV?, RV?, RV?	4	470k																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	R?, R?	2																						
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	R?, R?, R?, R?	4	1k																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	C?, C?, C?	3	0.1uf																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	C?	1	0.01uf																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	D?, D?	2	LED																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	C?, C?	2	10uf																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	J?, J?	2	Power Connector																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	U?, U?, U?, U?	4	LM556																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch	schematic	U?, U?	2	L7809																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	J?, J?	2	CV1																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	J?, J?	2	CV2																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	J?, J?	2	Out																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	RV?, RV?, RV?, RV?	4	470k																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	R?, R?	2																						
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	R?, R?, R?, R?	4	1k																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	C?, C?, C?, C?	4	0.1uf																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	D?, D?	2	LED																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	C?, C?	2	10uf																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	J?, J?	2	Power Connector																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	U?, U?, U?, U?	4	LM556																					
+Schreibmaschine-Berlin/eurorack	1U Atari Punk/1U Atari Punk.sch-bak	schematic	U?, U?	2	L7809																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?, U?, U?, U?, U?, U?	6	TL074																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, C?, C?, C?, C?, C?, D?, D?, D?, D?	25																						
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?	2	100R																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?, R?, R?, R?, R?	6	100k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?	2	100K																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?	2	10k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?	1	47k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	R?, R?, R?, R?, R?, R?, R?	7	4.7k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	C?	1	100pf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	C?	1	22pf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	C?	1	100nf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?	1	BC548	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?	1	BC558	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	RV?, RV?, RV?, RV?, RV?	5	R_POT																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	RV?, RV?	2	R_POT_TRIM																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	TH?, TH?, TH?, TH?, TH?	5	Thermistor_NTC																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	D?	1	1n4148																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?, Q?	2	2N3906	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?, Q?	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?	1	2N7002	Package_TO_SOT_SMD:SOT-23																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?	1	4051																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?, U?, U?, U?, U?, U?	6	4072																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?	1	4022																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	J?	1	AudioJack2																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	Q?, Q?	2	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?	1	4029																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	U?	1	40106																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	D?, D?, D?, D?, D?, D?, D?, D?, D?, D?	10	LED																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	SW?	1	SW_MEC_5G																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch	schematic	J?	1	AudioJack3_SwitchTR																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?, U?, U?, U?, U?, U?	6	TL074																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, C?, C?, C?, C?, C?, D?, D?, D?, D?	25																						
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?	2	100R																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?, R?, R?, R?, R?	6	100k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?	2	100K																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?	2	10k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?	1	47k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	R?, R?, R?, R?, R?, R?, R?	7	4.7k																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	C?	1	100pf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	C?	1	22pf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	C?	1	100nf																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?	1	BC548	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?	1	BC558	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	RV?, RV?, RV?, RV?, RV?	5	R_POT																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	RV?, RV?	2	R_POT_TRIM																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	TH?, TH?, TH?, TH?, TH?	5	Thermistor_NTC																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	D?	1	1n4148																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?, Q?	2	2N3906	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?, Q?	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?	1	2N7002	Package_TO_SOT_SMD:SOT-23																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?	1	4051																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?, U?, U?, U?, U?, U?	6	4072																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?	1	4022																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	J?	1	AudioJack2																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	Q?, Q?	2	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?	1	4029																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	U?	1	40106																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	D?, D?, D?, D?, D?, D?, D?, D?, D?, D?	10	LED																					
+Schreibmaschine-Berlin/eurorack	3Voice_Synth/3Voice_Synth.sch-bak	schematic	SW?	1	SW_MEC_5G																					
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	J?, J?, J?, J?, J?, J?, J?, J?	8	AudioJack2_Dual_Switch																					
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	C?, C?	2	100n																					
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	C?, C?	2	10uf																					
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	D?, D?	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	D?, D?, D?, D?	4	LED																					
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?	10																						
+Schreibmaschine-Berlin/eurorack	LearningCircuits/A150Switch/A150Switch.sch	schematic	J?	1	Conn_02x05_Odd_Even																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?	29	4069																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?	74	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	D?	1	1N5818	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?	66	BC557	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	J?	1	AudioJack2_SwitchT																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	D?	1	LED																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	R?	1	15k																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	R?, R?	2	1.2k																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch	schematic	D?, D?, D?	3																						
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch-bak	schematic	U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?, U?	29	4069																					
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch-bak	schematic	Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?	73	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch-bak	schematic	D?	1	1N5818	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+Schreibmaschine-Berlin/eurorack	MegaLogic/MegaLogic.sch-bak	schematic	Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?, Q?	66	BC557	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	Q?, Q?, Q?, Q?	4	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Power Header																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	D?	1	1N5818	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	R?	1	10r																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	R?, R?, R?, R?, R?, R?, R?, D?	8																						
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	R?, R?	2	270r																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	R?, R?	2	4k7																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	C?, C?, C?, C?	4	100nf																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	C?, C?	2	47nf																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	C?	1	10uf																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	RV?, RV?	2	10k																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Input																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger1																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger2																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger3																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger4																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger5																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger6																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger7																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Trigger8																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	D?, D?, D?, D?, D?, D?, D?	7	LED																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	U?, U?, U?, U?, U?, U?	6	TL074																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	D?	1	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Con1_PCB1																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Con1_PCB2																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Con2_PCB1																					
+Schreibmaschine-Berlin/eurorack	SemitoneVoltageAdder/SemitoneVoltageAdder.sch	schematic	J?	1	Con2_PCB2																					

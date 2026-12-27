@@ -1,0 +1,180 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+shannon-greenlight/Melper	Melper.csv	BOM	C1 C2 C5 C6 C7 	5	10uF	Capacitor_THT:CP_Radial_D8.0mm_P5.00mm											399-20957-1-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	C3 C4 	2	.1uF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm											399-9877-1-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	D1 	1	RED LED	LED_THT:LED_D3.0mm											160-1035-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	D2 	1	YELLOW LED	LED_THT:LED_D3.0mm											160-1961-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	D3 	1	GREEN LED	LED_THT:LED_D3.0mm											732-5008-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	GR1 	1	small_logo	panel:small_face																				
+shannon-greenlight/Melper	Melper.csv	BOM	GR2 	1	Logo_Open_Hardware_Small	Symbol:OSHW-Logo_5.7x6mm_SilkScreen																				
+shannon-greenlight/Melper	Melper.csv	BOM	J1 J2 J3 J4 J5 J6 	6	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical											S9171-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	J7 	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical											900-0022232021-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	L1 	1	10uH	Inductor_THT:L_Radial_D8.7mm_P5.00mm_Fastron_07HCP											RLB0914-100KL-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	R1 R3 	2	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal											S10KQCT-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	R2 	1	4.7K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal											CF14JT4K70CT-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	TP1 	1	TestPoint	TestPoint:TestPoint_Keystone_5005-5009_Compact											36-5006-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	TP2 TP3 TP4 	3	TestPoint	TestPoint:TestPoint_Pad_D2.0mm											36-5006-ND									
+shannon-greenlight/Melper	Melper.csv	BOM	U1 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown											497-12404-ND				PowerSolutions document MC7800 D PDF					
+shannon-greenlight/Melper	Melper.csv	BOM	U2 	1	VXO78012-1000	Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical											102-4259-ND				data power oki 78sr pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	H2, H4, H3, H1	4	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	TP2, TP4, TP3	3	TestPoint	TestPoint:TestPoint_Pad_D2.0mm	1	0	yes		not in placement file	top									SMD pad as test Point, diameter 2.0mm					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D1	1	RED LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top					160-1035-ND				LED, diameter 3.0mm, 2 pins					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D2	1	YELLOW LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top					160-1961-ND				LED, diameter 3.0mm, 2 pins					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	J5, J3, J4, J1, J6, J2	6	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical	0	16	yes	THT		top			C305956		S9171-ND				Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	C2, C4	2	.1uF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2	yes	THT		top			C84772 		399-9877-1-ND				C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	R6	1	.33	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top			C119970		A138238CT-ND				Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	C8	1	1000uF	Capacitor_THT:CP_Radial_D10.0mm_P5.00mm	0	2	yes	THT		top			C43909		1189-1545-1-ND				CP, Radial series, Radial, pin pitch=5.00mm, , diameter=10mm, Electrolytic Capacitor					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	J7	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		top			C2905434		900-0022232021-ND				Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	GR2	1	Logo_Open_Hardware_Small	Symbol:OSHW-Logo_5.7x6mm_SilkScreen	0	0	no		not in placement file	top									Open Source Hardware Logo					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	U2	1	MC34063AD	Package_DIP:DIP-8_W7.62mm_LongPads	0	8	yes	THT		top			C5180		497-7412-5-ND				8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), LongPads					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D8	1	Blue SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top			C2288						LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	C7, C1	2	10uF	Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm	0	2	yes	THT		top			C531341 		445-173437-1-ND				C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5.1*3.2mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	R1, R3	2	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top			C57436 		S10KQCT-ND				Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	GR1	1	small_logo	panel:small_face	0	0	no	THT		top														
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D4	1	Red SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top			C2286						LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	L2	1	1.8uH	Inductor_THT:L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC	0	2	yes	THT		top			C17370623		495-76032-1-ND				Inductor, Axial series, Axial, Horizontal, pin pitch=12.7mm, , length*diameter=9.5*4mm^2, Fastron, SMCC, http://cdn-reichelt.de/documents/datenblatt/B400/DS_SMCC_NEU.pdf, http://cdn-reichelt.de/documents/datenblatt/B400/LEADEDINDUCTORS.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown	0	3	yes	THT		top			C111887 		497-12404-ND				TO-220-3, Horizontal, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	R5	1	8.2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top			C172593		MFR-25FBF52-8K2-ND				Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D3	1	GREEN LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top					732-5008-ND				LED, diameter 3.0mm, 2 pins					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	TP1	1	TestPoint	TestPoint:TestPoint_Keystone_5005-5009_Compact	0	1	yes	THT		top			C238124 		36-5006-ND				Keystone Miniature THM Test Point 5005-5009, http://www.keyelco.com/product-pdf.cfm?p=1314					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	C10, C9	2	100uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		top			C45075		1189-1300-ND				CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	R2	1	4.7K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top			C176521		CF14JT4K70CT-ND				Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	L3	1	1.8uH	Inductor_SMD:L_Sunlord_SWPA4012S	2	0	yes	SMD		top			C96867						Inductor, Sunlord, SWPA4012S, 4.0x4.0x1.2mm, (https://www.sunlordinc.com/UploadFiles/PDF_Cat/20120704094224784.pdf), generated with kicad-footprint-generator gen_inductor.py					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	C3	1	330pF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2	yes	THT		top			C2896045		399-4231-ND				C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D7	1	Yellow LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top			C72038						LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D6	1	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes	THT		top			C110032		497-6610-1-ND				Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	D5	1	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		top			C895212		1N4001RLGOSCT-ND				Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	R4	1	953	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top			C57435		13-MFR-25FRF52-953RCT-ND				Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+shannon-greenlight/Melper	Melper.kicad_pcb	board	L1	1	100uH	Inductor_THT:L_Radial_D8.7mm_P5.00mm_Fastron_07HCP	0	2	yes	THT		top			C7343084		RLB0914-101KL-ND				Inductor, Radial series, Radial, pin pitch=5.00mm, , diameter=8.7mm, Fastron, 07HCP, http://cdn-reichelt.de/documents/datenblatt/B400/DS_07HCP.pdf					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D2	1	YELLOW LED	LED_THT:LED_D3.0mm											160-1961-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	C9, C10	2	100uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm									C45075		1189-1300-ND				Polarized capacitor, US symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	H1, H2, H4, H3	4	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad					not in BOM															
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D8	1	Blue SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C2288						Light emitting diode, small symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	J4, J1, J3, J2, J5, J6	6	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical									C305956		S9171-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	C3	1	330pF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm									C2896045		399-4231-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	L2	1	1.8uH	Inductor_THT:L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC									C17370623		495-76032-1-ND				Inductor with ferrite core					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	C2, C4	2	.1uF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm									C84772 		399-9877-1-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	TP4, TP3, TP2	3	TestPoint	TestPoint:TestPoint_Pad_D2.0mm																				
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	TP1	1	TestPoint	TestPoint:TestPoint_Keystone_5005-5009_Compact									C238124 		36-5006-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D7	1	Yellow SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C72038						Light emitting diode, small symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	J7	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical									C2905434		900-0022232021-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D1	1	RED LED	LED_THT:LED_D3.0mm											160-1035-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	R2	1	4.7K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C176521		CF14JT4K70CT-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	C1, C7	2	10uF	Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm									C531341 		445-173437-1-ND				Unpolarized capacitor, small symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	L1	1	100uH	Inductor_THT:L_Radial_D8.7mm_P5.00mm_Fastron_07HCP									C7343084		RLB0914-101KL-ND				Inductor with ferrite core					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown									C111887 		497-12404-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D3	1	GREEN LED	LED_THT:LED_D3.0mm											732-5008-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	U2	1	MC34063AD	Package_DIP:DIP-8_W7.62mm_LongPads									C5180		497-7412-5-ND				1.5A, step-up/down/inverting switching regulator, 3-40V Vin, 100kHz, SO-8					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	R1, R3	2	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C57436 		S10KQCT-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	GR1	1	small_logo	panel:small_face																				
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D5	1	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal									C895212		1N4001RLGOSCT-ND				50V 1A General Purpose Rectifier Diode, DO-41					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	C8	1	1000uF	Capacitor_THT:CP_Radial_D10.0mm_P5.00mm									C43909		1189-1545-1-ND				Polarized capacitor, US symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D4	1	Red SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C2286						Light emitting diode, small symbol					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	R6	1	.33	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C119970		A138238CT-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	D6	1	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal									C110032		497-6610-1-ND				Schottky diode					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	R4	1	953	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C57435		13-MFR-25FRF52-953RCT-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	L3	1	1.8uH	Inductor_SMD:L_Sunlord_SWPA4012S									C96867						Inductor with ferrite core					
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	R5	1	8.2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C172593		MFR-25FBF52-8K2-ND									
+shannon-greenlight/Melper	Melper.kicad_sch	schematic	GR2	1	Logo_Open_Hardware_Small	Symbol:OSHW-Logo_5.7x6mm_SilkScreen																				
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	C1, C7, 	2	10uF												445-173437-1-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	C2, C4, 	2	.1uF												399-9877-1-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	C3, 	1	330pF												399-4231-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	C8, 	1	1000uF												1189-1545-1-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	C9, C10, 	2	100uF												1189-1300-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	D1, 	1	RED LED												160-1035-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	D2, 	1	YELLOW LED												160-1961-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	D3, 	1	GREEN LED												732-5008-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	D5, 	1	1N4001												1N4001RLGOSCT-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	D6, 	1	1N5819												497-6610-1-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	J1, J2, J3, J4, J5, J6, 	6	Conn_02x08_Odd_Even												S9171-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	J7, 	1	Conn_01x02												900-0022232021-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	L1, 	1	100uH												RLB0914-101KL-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	L2, 	1	1.8uH												495-76032-1-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	R1, R3, 	2	10K												S10KQCT-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	R2, 	1	4.7K												CF14JT4K70CT-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	R4, 	1	953												13-MFR-25FRF52-953RCT-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	R5, 	1	8.2K												MFR-25FBF52-8K2-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	R6, 	1	.33												A138238CT-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	TP1, 	1	TestPoint												36-5006-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	U1, 	1	LM7805_TO220												497-12404-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_full.csv	BOM	U2, 	1	MC34063AD												497-7412-5-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_split.csv	BOM	D1, 	1	RED LED												160-1035-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_split.csv	BOM	D2, 	1	YELLOW LED												160-1961-ND									
+shannon-greenlight/Melper	bom/Digi-Key/Melper_split.csv	BOM	D3, 	1	GREEN LED												732-5008-ND									
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	C1, C7, 		10uF	Capacitor_THT:C_Disc_D5.1mm_W3.2mm_P5.00mm									C531341 											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	C2, C4, 		.1uF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm									C84772 											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	C3, 		330pF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm									C2896045											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	C8, 		1000uF	Capacitor_THT:CP_Radial_D10.0mm_P5.00mm									C43909											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	C9, C10, 		100uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm									C45075											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	D4, 		Red SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C2286											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	D5, 		1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal									C895212											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	D6, 		1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal									C110032											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	D7, 		Yellow SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C72038											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	D8, 		Blue SMT LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder									C2288											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	J1, J2, J3, J4, J5, J6, 		Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical									C305956											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	J7, 		Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical									C2905434											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	L1, 		100uH	Inductor_THT:L_Radial_D8.7mm_P5.00mm_Fastron_07HCP									C7343084											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	L2, 		1.8uH	Inductor_THT:L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC									C17370623											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	L3, 		1.8uH	Inductor_SMD:L_Sunlord_SWPA4012S									C96867											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	R1, R3, 		10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C57436 											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	R2, 		4.7K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C176521											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	R4, 		953	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C57435											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	R5, 		8.2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C172593											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	R6, 		.33	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal									C119970											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	TP1, 		TestPoint	TestPoint:TestPoint_Keystone_5005-5009_Compact									C238124 											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	U1, 		LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown									C111887 											
+shannon-greenlight/Melper	bom/LCSC/Melper_bom.csv	BOM	U2, 		MC34063AD	Package_DIP:DIP-8_W7.62mm_LongPads									C5180											
+shannon-greenlight/Melper	fab/melper_cpl.xlsx	placement file	C1, C2, C3, C4, C7, C8, C9, C10, D1, D2, D3, D4, D5, D6, D7, D8, GR1, J1, J2, J3, J4, J5, J6, J7, L1, L2, L3, R1, R2, R3, R4, R5, R6, TP1, U1, U2	36								top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	C1, C7	2	10uF	C_Disc_D5.1mm_W3.2mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	C2, C4	2	.1uF	C_Disc_D4.3mm_W1.9mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	C3	1	330pF	C_Disc_D4.3mm_W1.9mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	C8	1	1000uF	CP_Radial_D10.0mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	C9, C10	2	100uF	CP_Radial_D6.3mm_P2.50mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D1	1	RED LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D2	1	YELLOW LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D3	1	GREEN LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D4	1	Red SMT LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D5	1	1N4001	D_DO-41_SOD81_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D6	1	1N5819	D_DO-41_SOD81_P7.62mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D7	1	Yellow LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	D8	1	Blue SMT LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	GR1	1	small_logo	small_face						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	J1, J2, J3, J4, J5, J6	6	Conn_02x08_Odd_Even	PinHeader_2x08_P2.54mm_Vertical						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	J7	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	L1	1	100uH	L_Radial_D8.7mm_P5.00mm_Fastron_07HCP						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	L2	1	1.8uH	L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	L3	1	1.8uH	L_Sunlord_SWPA4012S						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	R1, R3	2	10K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	R2	1	4.7K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	R4	1	953	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	R5	1	8.2K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	R6	1	.33	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	TP1	1	TestPoint	TestPoint_Keystone_5005-5009_Compact						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	U1	1	LM7805_TO220	TO-220-3_Horizontal_TabDown						top														
+shannon-greenlight/Melper	fab/pos/Melper-top-pos.csv	placement file	U2	1	MC34063AD	DIP-8_W7.62mm_LongPads						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	C1, C7	2	10uF	C_Disc_D5.1mm_W3.2mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	C2, C4	2	.1uF	C_Disc_D4.3mm_W1.9mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	C3	1	330pF	C_Disc_D4.3mm_W1.9mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	C8	1	1000uF	CP_Radial_D10.0mm_P5.00mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	C9, C10	2	100uF	CP_Radial_D6.3mm_P2.50mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D1	1	RED_LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D2	1	YELLOW_LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D3	1	GREEN_LED	LED_D3.0mm						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D4	1	Red_SMT_LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D5	1	1N4001	D_DO-41_SOD81_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D6	1	1N5819	D_DO-41_SOD81_P7.62mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D7	1	Yellow_LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	D8	1	Blue_SMT_LED	LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	GR1	1	small_logo	small_face						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	J1, J2, J3, J4, J5, J6	6	Conn_02x08_Odd_Even	PinHeader_2x08_P2.54mm_Vertical						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	J7	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	L1	1	100uH	L_Radial_D8.7mm_P5.00mm_Fastron_07HCP						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	L2	1	1.8uH	L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	L3	1	1.8uH	L_Sunlord_SWPA4012S						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	R1, R3	2	10K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	R2	1	4.7K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	R4	1	953	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	R5	1	8.2K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	R6	1	.33	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	TP1	1	TestPoint	TestPoint_Keystone_5005-5009_Compact						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	U1	1	LM7805_TO220	TO-220-3_Horizontal_TabDown						top														
+shannon-greenlight/Melper	fab/pos/Melper-top.pos	placement file	U2	1	MC34063AD	DIP-8_W7.62mm_LongPads						top														

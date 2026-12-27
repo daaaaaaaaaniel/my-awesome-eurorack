@@ -1,0 +1,96 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+atoav/TH-VCO1	vco1_components.brd	board	C1, C3	2	1nf	C050-024X044	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	C4	1	47pf	C050-024X044	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	D1	1	1N4148	DO35-7	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	HIGH_FREQ_TRIM, SINE_ROUND_TRIM	2	100k	BOURNS_3362P_TRIMMER	0	3	yes			bottom														
+atoav/TH-VCO1	vco1_components.brd	board	IC1	1	LM13700N	DIL16	0	16	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	Q3, Q4	2	2N3904	TO92D	0	3	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R10	1	1.2m	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R12, R19, R22, R23	4	10k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R13, R20	2	100k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R15	1	27k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R16	1	20k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R17, R25	2	18k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R18	1	5.1k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R2	1	2k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R21, R28, R30	3	2.2k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R24	1	390R	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R26, R27	2	12k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R3, R31	2	2.2m	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R36	1	150k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R7	1	47R	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R8	1	820R	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	R9	1	22k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	SINE_SYMMETRY	1	50k	BOURNS_3362P_TRIMMER	0	3	yes			bottom														
+atoav/TH-VCO1	vco1_components.brd	board	U1, U2, U3	3	TL072_	DIL08	0	8	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	V/OCT_TRIM	1	100R	BOURNS_3362P_TRIMMER	0	3	yes			bottom														
+atoav/TH-VCO1	vco1_components.brd	board	U$1	1	THAT-340	DIL14	0	14	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	SV1	1	EURO_POWER_HEADERLOCK_PADS	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+atoav/TH-VCO1	vco1_components.brd	board	C6, C7	2	10uf	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	C5, C8, C9, C10, C11, C12, C13, C14	8	100n	C050-024X044	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	D5, D6	2	1N4001	DO41-10	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	F1, F2	2	FUSE	C050H075X075	0	2	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	JP1	1	M10"	1X10	0	10	yes			top														
+atoav/TH-VCO1	vco1_components.brd	board	JP2, JP3	2		1_05X2MM	0	5	yes			top														
+atoav/TH-VCO1	vco1_components.sch	schematic	R2	1	2k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R3, R31	2	2.2m	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	U1, U2, U3	3		DIL08	0	8																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R7	1	47R	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	V/OCT_TRIM	1	100R	BOURNS_3362P_TRIMMER	0	3																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R8	1	820R	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R9	1	22k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	C1, C3	2	1nf	C050-024X044	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R10	1	1.2m	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	D1	1	1N4148	DO35-7	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	HIGH_FREQ_TRIM, SINE_ROUND_TRIM	2	100k	BOURNS_3362P_TRIMMER	0	3																		
+atoav/TH-VCO1	vco1_components.sch	schematic	IC1	1		DIL16	0	16																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R12, R19, R22, R23	4	10k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R13, R20	2	100k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R15	1	27k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	Q3, Q4	2		TO92D	0	3																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R16	1	20k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R17, R25	2	18k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R18	1	5.1k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	C4	1	47pf	C050-024X044	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R21, R28, R30	3	2.2k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R24	1	390R	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	SINE_SYMMETRY	1	50k	BOURNS_3362P_TRIMMER	0	3																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R26, R27	2	12k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	R36	1	150k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	U$1	1	THAT-340	DIL14	0	14																		
+atoav/TH-VCO1	vco1_components.sch	schematic	SV1	1		EURO_PWR_HEADER_LOCK	0	10																		
+atoav/TH-VCO1	vco1_components.sch	schematic	C6, C7	2	10uf	CPOL-RADIAL-10UF-25V	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	C5, C8, C9, C10, C11, C12, C13, C14	8	100n	C050-024X044	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	D5, D6	2	1N4001	DO41-10	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	F1, F2	2	FUSE	C050H075X075	0	2																		
+atoav/TH-VCO1	vco1_components.sch	schematic	JP1	1		1X10	0	10																		
+atoav/TH-VCO1	vco1_components.sch	schematic	JP2, JP3	2		1_05X2MM	0	5																		
+atoav/TH-VCO1	vco1_components.sch	schematic	FRAME1	1			0	0																		
+atoav/TH-VCO1	vco1_panel.brd	board	U$1, U$2, U$3, U$4	4		SLOT_HOLE	0	0				top														
+atoav/TH-VCO1	vco1_pots.brd	board	1V/OCT, EXP_FM, LINEAR_FM, PULSE_OUT, PWM_INPUT, SINE_OUT, TRIANGLE_OUT	7	WQP-PJ301M-12_JACK_LOW_SPACE	WQP-PJ301M-12_JACK_LOW_SPACE	0	3	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	C2	1	220nf	C050-024X044	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	COARSE, FINE, FM_LEVEL, LIN_FM_LEVEL1, PULSE_WIDTH, PWM_CV	6	100k	9MM_SNAP-IN_POT	0	5	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R1, R34, R4, R5	4	100k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R11	1	1m	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R14, R29	2	1k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R3	1	2.2m	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R32	1	3k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R33	1	1.8k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R35	1	330k	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	R6	1	2.4M	7MM_RESISTOR	0	2	yes			top														
+atoav/TH-VCO1	vco1_pots.brd	board	U$2, U$3	2		MOUNTING_HOLE	0	0	no			top														
+atoav/TH-VCO1	vco1_pots.brd	board	JP1	1	M10"	1X10	0	10	yes			bottom														
+atoav/TH-VCO1	vco1_pots.brd	board	JP2, JP3	2		1_05X2MM	0	5	yes			bottom														
+atoav/TH-VCO1	vco1_pots.sch	schematic	1V/OCT, EXP_FM, LINEAR_FM, TRIANGLE_OUT, SINE_OUT, PULSE_OUT, PWM_INPUT	7		WQP-PJ301M-12_JACK_LOW_SPACE	0	3																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	FINE, COARSE, FM_LEVEL, LIN_FM_LEVEL1, PULSE_WIDTH, PWM_CV	6	100k	9MM_SNAP-IN_POT	0	5																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R1, R4, R5, R34	4	100k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R3	1	2.2m	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R6	1	2.4M	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R11	1	1m	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	C2	1	220nf	C050-024X044	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R14, R29	2	1k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R32	1	3k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R33	1	1.8k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	R35	1	330k	7MM_RESISTOR	0	2																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	JP1	1		1X10	0	10																		
+atoav/TH-VCO1	vco1_pots.sch	schematic	JP2, JP3	2		1_05X2MM	0	5																		

@@ -1,0 +1,37 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U1	ADC0808N	DIL28-6	chip	THT			0	28	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	10	R1, R2, R3, R4, R5, R6, R7, R8, R16, R18	20k	R0805	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	8	R9, R10, R11, R12, R13, R14, R15, R54	10k	R0805	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	8	R24, R25, R26, R27, R28, R29, R30, R37	1M	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U6	LM3914N	DIL18	chip	THT			0	18	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U7	LM555D	SO08	chip	SMD			8	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U5	TL072D	SO08	chip	SMD			8	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	5	R32, R33, R36, R53, R35	100k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	R38, R34	1k	R0805	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	10	C10, C11, C12, C7, C2, C6, C9, C13, C14, C3	0.1uF	C0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R39	100R	R1206	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	C4	470pF	C0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	C5, C17	0.01uF	C0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	8	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	8	R43, R44, R45, R46, R47, R48, R49, R50	2k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	U2, U3	4053D	SO16	chip	SMD			16	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	OK2	H11F1	DIL05	chip	THT			0	5	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	R52, R40	51R	R1206	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	4	R58, R57, R64, R65	120k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	3	D1, D2, D3	MBRA340T3	SMA	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U$2	M08X2	2X8	panel hardware	THT			0	16	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	5	C8, C1, C16, C15, C18	10u	E2-5	other	THT			0	2	yes			bottom																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	3	F1, F2, F3	SMDFUSE	1206	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	R55, R56	51K	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	4	R59, R60, R62, R63	120K	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	4	SAMP_CV, AUDIOIN, AUDIOOUT, CRUSH_CV	CON-LUMBERG_1502_03	CON-LUMBERG_1502_03	unknown	THT			0	3	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	4	R19, R21, R23, R22	10K	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R61	3.9k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R41	39k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	R31, R51	10k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R20	50k	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	2	D6, D4	BAS40-04	SOT23	other	SMD			3	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	U4	741G3157DBVR	DBV_R-PDSO-G6	chip	SMD			6	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R42	330k	R0402	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	R17	3.3K	R0805	other	SMD			2	0	yes			top																	no			
+p920	BitReactor/schematics/Bit Reactor modular.brd	board	1	IC1	TL074D	SO14	chip	SMD			14	0	yes			top																	no			

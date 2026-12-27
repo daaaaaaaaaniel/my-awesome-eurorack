@@ -1,0 +1,529 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D7, D8	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4, J1, J2	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		top									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_105234.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	CLIP1, BASS1	2		Library:ThreeHole_Connector	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4, J2, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	BASS1, CLIP1	2		Library:ThreeHole_Connector	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_111030.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4, J2, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	BASS1, CLIP1	2		Library:ThreeHole_Connector	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_112041.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4, J2, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	BASS1, CLIP1	2		Library:ThreeHole_Connector	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_113056.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4, J2, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	BASS1, CLIP1	2		Library:ThreeHole_Connector	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_114110.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	LEDR, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	FS	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J5	1	CV IN TONE2	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J4	1	CV IN TONE1	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J2	1	AUDIO OUT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J1	1	AUDIO IN	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	FS1	1	BYPASS_SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_pcb	board	J6	1	CV IN LEVEL1	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J2, J4, J1	3	AudioJack2_SwitchT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	FS1	1	SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer-backups/EuroTubeScreamer-2024-04-06_115712.zip!_autosave-EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	J5	1	CV IN TONE2	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	>NAME, >NAME	2	>VALUE	SparkFun-Electromechanical:SWITCH-SPDT	0	3	no		not in BOM | not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	REF**, REF**	2	Eurorack_Panel_ScrewHole_Oval	Library:Eurorack_Panel_ScrewHole_Oval	0	0	no			top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	J4	1	CV IN TONE1	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	LEVEL1	1	100K	eurocad:Alpha9mmPot	0	4	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	D11	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	J2	1	AUDIO OUT	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	J1	1	AUDIO IN	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	FS1	1	BYPASS_SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT	0	9	yes		not in placement file	top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_pcb	board	J6	1	CV IN LEVEL1	eurocad:PJ301M-12_T_S	0	3	yes	THT		top														
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J2	1	AUDIO OUT	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C16	1	100nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	LEDR1, R14	2	47K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	FS1	1	BYPASS_SWITCH-3PDT	SparkFun-Electromechanical:STOMP-SWITCH-3PDT																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C8	1	47pF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	U1	1	RC4558																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C5, C7, C2	3	1uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R6, R4, R16, R3, R15, R10, R12	7	10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	D1, D4, D3, D6, D2, D5	6	1N914	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	D7, D8	2	LED																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	Q1, Q2	2	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C15	1	10nF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C1, C10	2	22n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C9	1	47n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C3, C4	2	220n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C14, C18, C6	3	100n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R20, R21	2	66.5K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R13	1	51K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	U2	1	TL072																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	RPD1	1	2M2																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R9, R2	2	510K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	BASS1, CLIP1	2		Library:ThreeHole_Connector																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	D9, D10	2	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R17	1	220R																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R11	1	100																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C12	1	100uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R8, R5, R7, R1	4	1K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	D11	1	LED	LED_THT:LED_D3.0mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J5	1	CV IN TONE2	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J4	1	CV IN TONE1	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	RV1	1	DELAY_TIME_POT_10K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C13	1	47uF																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R19	1	100K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	TONE2, TONE1	2	20K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J3	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	U3	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C11	1	68n																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R22	1	2K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	C17	1	4.7uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	LEVEL1	1	100K	eurocad:Alpha9mmPot																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J1	1	AUDIO IN	eurocad:PJ301M-12_T_S																				
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	R18	1	200K																					
+fablabnk/EuroTubeScreamer	EuroTubeScreamer/EuroTubeScreamer.kicad_sch	schematic	J6	1	CV IN LEVEL1	eurocad:PJ301M-12_T_S																				

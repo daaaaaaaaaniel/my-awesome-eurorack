@@ -1,0 +1,21 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	C1,C9	2	10uF	C1206							SAMSUNG(三星)	CL31A106KBHNNNE	C13585											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	C2,C5,C6,C7,C8,C10	6	100nF	C0603																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	C3,C4	2	15pF	C0603							SAMSUNG(三星)	CL10C150JB8NNNC	C1644											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	D1,D3,D5	3		SOD-323_L1.7-W1.3-LS2.5-RD							TWGMC(台湾迪嘉)	1N5818WS	C5240366											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	D2,D4	2		SMA_L4.4-W2.8-LS5.4-RD							LGE(鲁光)	1SMA5918A	C713624											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H1	1		HDR-TH_5P-P2.54-V-M																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H2	1		HDR-TH_7P-P2.54-V-M																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H3	1		HDR-TH_8P-P2.54-V-M																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H4	1		HDR-TH_6P-P2.54-V-M-1																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H5	1		HDR-TH_3P-P2.54-V-M_PZ254V-11-03P																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	R1,R3,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R18,R19	14	220	R0603																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	R2,R4	2	100K	R0603																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	R17	1	10K	R0603																				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	U1	1		TQFP-32_L7.0-W7.0-P0.80-LS9.0-BL							MICROCHIP(美国微芯)	ATMEGA328P-AU	C14877											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	U2	1		SOT-89-3_L4.5-W2.5-P1.50-LS4.2-TL							ST(意法半导体)	L78L05ABUTR	C42738											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	X1	1	16MHz	CRYSTAL-SMD_4P-L3.2-W2.5-BL							YXC(扬兴晶振)	X322516MLB4SI	C13738											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H2.2	1		HDR-TH_7P-P2.54-V-M							XFCN(兴飞)	7 PIN HEADER	C492406											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	H3.2	1		HDR-TH_8P-P2.54-V-M							XFCN(兴飞)	8 PIN HEADER	C492407											
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	INCLOCK,INSTART	2		WQP518MA							WQP									Thonkiconn				
+TimbreIndustriesCo/BeatsAndBars	BOM_BeatsAndBars.xlsx	BOM	U1,U2,U3,U4,U5,U6,U7,U8,U9,U10,U11,U12	12		LED-TH_BD3.6-P2.54-D0.5-FD_GREEN																				

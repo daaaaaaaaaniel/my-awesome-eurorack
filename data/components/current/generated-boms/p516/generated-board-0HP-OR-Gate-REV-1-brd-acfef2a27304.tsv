@@ -1,0 +1,5 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p516	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	4	CV2, CV1, OUT, IN	3.5MMJACK	3.5MMPHONEJACK	unknown	THT			0	3	yes			top																	no			
+p516	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	3	R3, R5, R1	1k	0207/2V	other	THT			0	2	yes			top																	no			
+p516	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	2	D1, D2	1N4148DO35-7	DO35-7	other	THT			0	2	yes			top																	no			
+p516	Hardware/0HP OR Gate/0HP OR Gate REV 1.brd	board	1	C1	10 nF	C025-024X044	other	THT			0	2	yes			top																	no			

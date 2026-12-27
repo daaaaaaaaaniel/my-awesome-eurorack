@@ -1,0 +1,41 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	C1, C6, C14, C8, C15, C7, C2, C5	8	100n	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R13, R10, R14, R12, R15	5	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R16, R1	2	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	GAIN1, MIX1	2	100k	Alpha9mmPot	0	5				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	D2, D1	2	LED	LED_D3.0mm	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	IN1, OUT1	2	PJ301M-12	PJ301M-12	0	3				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R9, R8	2	22k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	U1, U3, U2	3	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R11	1	4k7	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	FILTER2-1, FILTER1-1	2	10k	Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	8				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	LOOP-GAIN1, INPUT-LEVEL1	2	B100k	Alpha9mmPot	0	5				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	C17, C16	2	47p	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R7, R6	2	22R	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	C3, C11, C4, C10	4	100n	C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R4, R5	2	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R3	1	15k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	R2	1	2k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	C9, C12, C13, C18	4	10u	CP_Radial_D5.0mm_P2.50mm	0	2				bottom														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	JP3, JP2, JP1, JP4	4	Jumper_3_Open	PinHeader_1x03_P2.54mm_Vertical	0	3				bottom														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.html	iBOM	J1	1	EURO_PWR_2x5	EURO-POWER	0	10				bottom														
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	C1,C2,C5,C6,C7,C8,C14,C15	8	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	C3,C4,C10,C11	4	100n	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	C9,C12,C13,C18	4	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	C16,C17	2	47p	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	D1,D2	2	LED	LED_THT:LED_D3.0mm																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	FILTER1-1,FILTER2-1	2	10k	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	GAIN1,MIX1	2	100k	Eurocad:Alpha9mmPot																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	IN1,OUT1	2	PJ301M-12	Eurocad:PJ301M-12																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	INPUT-LEVEL1,LOOP-GAIN1	2	B100k	Eurocad:Alpha9mmPot																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	J1	1	EURO_PWR_2x5	Eurocad:EURO-POWER																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	JP1,JP2,JP3,JP4	4	Jumper_3_Open	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R1,R16	2	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R2	1	2k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R3	1	15k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R4,R5	2	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R6,R7	2	22R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R8,R9	2	22k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R10,R12,R13,R14,R15	5	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	R11	1	4k7	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+yorkmodular/C7H5NO3S	sweetie-v2 BOM.xlsx	BOM	U1,U2,U3	3	TL072	Package_DIP:DIP-8_W7.62mm_Socket_LongPads																				

@@ -1,0 +1,21 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	C2, C5, C8	3	1nF	C_Rect_L7.0mm_W2.0mm_P5.00mm	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	C3, C4, C10, C12, C7, C6	6	100n	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	D1, D2	2	LED	LED_D3.0mm	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	D3, D4	2		D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	J1	1	EURO_PWR_2x5	EURO-POWER	0	10				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	Q1, Q2	2	2N3906	TO-92_HandSolder	0	3				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R1, R2, R5, R6, R17, R23, R20	7	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R3, R8, R10, R4	4	470	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R7, R12, R16	3	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R9, R11	2	1k8	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R13, R19, R21	3	2k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R15	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R18, R24	2	22R	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	R22, R25	2	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	RES1, CV-LVL1, CUTOFF1	3	B100k	Alpha9mmPot	0	5				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	U1	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	U2	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	LP-IN1, OUT1, CV1, HP-IN1	4	PJ302-M	PJ301M-12	0	3				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	C1	1	220n	C_Rect_L7.0mm_W2.0mm_P5.00mm	0	2				top														
+yorkmodular/yavcf	yavcf-interactive-BOM.html	iBOM	C9, C11	2	10u	CP_Radial_D5.0mm_P2.50mm	0	2				bottom														

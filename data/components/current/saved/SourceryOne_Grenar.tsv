@@ -1,0 +1,27 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	D1	1	1N5817 or 1N4001	DO-41_BD2.4-L4.7-P8.70-D0.9-FD	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	D2	1	BZX55C5V1	DO-41_BD2.4-L4.7-P8.70-D0.9-RD	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	R15	1	1k5	R_AXIAL-0.4	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	Q2, Q1	2	2N3904	TO-92-3_L5.1-W4.1-P1.27-L	0	3	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	C1, C2	2	1n	RAD-0.1	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	R3, R4, R6, R7, R10, R9, R5, R8	8	100k	R_AXIAL-0.4	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	R12, R17	2	1k	R_AXIAL-0.4	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	C3	1	100nF	RAD-0.1	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	C4, C5	2	22u	CAP-D4.0×F1.5	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	P2	1	HDR-IDC-2.54-2X5P	IDC-TH_10P-P2.54_C5665	0	10	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	U3	1	ARDUINO_NANO	COMM-TH_ARDUINO_NANO	0	30	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	U2	1	MCP6002	PDIP-8_L9.3-W6.4-P2.54-LS7.6-BL	0	8	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	H1	1	HDR-F-2.54_1x2	HDR-F-2.54_1X2	0	2	yes			bottom														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	SW1	1	SW1	KEY-TH_4P-L6.0-W6.0-P4.50-LS6.50	0	4	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	SW2	1	SW2	KEY-TH_4P-L6.0-W6.0-P4.50-LS6.50	0	4	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	R1, R2	2	10kΩ	RES-TH_RK09K1130A70	0	5	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	R11, R13, R14, R16	4	1k	R_AXIAL-0.4	0	2	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J1	1	CVIN1	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J2	1	CVIN2	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J3	1	IN1	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J4	1	IN2	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J5	1	OUT1A	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J6	1	OUT1B	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J7	1	OUT2A	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	J8	1	OUT2B	THONKICONN KB FOR LCSC PART	0	3	yes			top														
+SourceryOne/Grenar	iBOM_MiaW_Grenar_v1.3.html	iBOM	LEDCH2, LEDCH3	2	dual color	LED-TH_BD3.0_RED	0	2	yes			top														

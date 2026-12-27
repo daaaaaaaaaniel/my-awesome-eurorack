@@ -1,0 +1,42 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	A, A, A	3		NONE	0	0																		
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	R1	1	100	1/4W RESISTOR							Chian Chia Elec		C119304											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	R2, R3	2	220	1/4W RESISTOR							UniOhm	MFR0W4F2200A50	C57439											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	C2	1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD							ValuePro	10uF 50V 5*11	C43345											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	U2	1	L7805	TO-220-3_L10.0-W4.5-P2.54-L							Youtai Semiconductor Co., Ltd.	L7805CV	C347289											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P4	1	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54							SAMTEC	TST-105-02-G-D	C131327											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	MIDI	1	Female Connector	POT-REMOTE																				
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	U1	1	ARDUINO NANO V3	ARDUINO NANO V3								arduino_nano1												
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P2F, P3F, P5F	3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54							CONNFLY	DS1023-2*2SF11	C92273											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P4F	1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54							CONNFLY	DS1023-2*3SF11	C92272											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P4M	1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54							BOOMELE	Header-Male-2.54_2x3	C65114											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P2M, P3M, P5M	3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54							BOOMELE	Double Rows2.54mm2*2pHeaders  Pins	C66690											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	C1	1	100nF	CERAMIC CAPACITOR_100NF								Ceramic capacitor0.1UF50V												
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	P1	1	Extension Port	IDC-TH_6P-P2.54_C11214							BOOMELE	2X3 2.54mm IDC Box	C11214											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	D2, D4, D6, D7, D9, D12	6	BZT52C4V7T-7	SOD-523_L1.2-W0.8-LS1.6-RD							DIODES	BZT52C4V7T-7	C151452											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	D1, D3, D5, D8, D10, D11	6	MB10S_C2488	DIO-BG-SMD_4P-L4.9-W4.0-P2.54-LS7.0-TL							MDD	MB10S	C2488											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	CC1, CC2, CC3, CC4, CC5, CC6, TRG1, TRG2, TRG3, TRG4, TRG5, TRG6, TRG7, TRG8, TRG9, TRG10	16	PJ301M	PJ301M							thonk	PJ301M					Supplier Part: PJ301M							
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	R4, R5, R6, R7, R8, R9	6	4.7K	R0402							UniOhm	0402WGF4701TCE	C25900											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	R30, R31, R32, R33, R34, R35, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29	26	10K	R0402							UniOhm	0402WGF1002TCE	C25744											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	D13, D14, D15, D16, D17, D18, D19, D20, D21, D22	10	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD							CJ	1N4148WS T4	C2128											
+Mental-Noise/Synapse	schematics/1-Schematic_Synapse.json	schematic	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10	10	S8050_C2146	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR							CJ	S8050	C2146											
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	P4F	1	Header-Female-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	0	6	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	P5F, P3F, P2F	3	Header-Female-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	0	4	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	D4, D2, D9, D12, D7, D6	6	BZT52C4V7T-7	SOD-523_L1.2-W0.8-LS1.6-RD	2	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	Q9, Q8, Q10, Q7, Q5, Q3, Q4, Q1, Q2, Q6	10	S8050_C2146	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR	3	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	R25, R24, R28, R26, R27, R23, R22, R29, R19, R18, R14, R15, R16, R17, R10, R11, R13, R12, R20, R21, R35, R34, R33, R32, R31, R30	26	10K	R0402	2	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	D20, D22, D19, D21, D17, D15, D16, D13, D14, D18	10	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD	2	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	R4, R5, R8, R9, R7, R6	6	4.7K	R0402	2	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	D1, D3, D10, D11, D8, D5	6	MB10S_C2488	DIO-BG-SMD_4P-L4.9-W4.0-P2.54-LS7.0-TL	4	0	yes			bottom														
+Mental-Noise/Synapse	schematics/2-PCB_Components.json	board	CC1, CC2, CC4, TRG9, TRG10, TRG7, TRG8, TRG5, TRG6, TRG3, TRG4, TRG1, TRG2, CC6, CC5, CC3	16	PJ301M	PJ301M	0	3	yes			top														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	P4M	1	Header-Male-2.54_2x3	HDR-TH_6P-P2.54-V-R2-C3-S2.54	0	6	yes			top														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	P5M, P3M, P2M	3	Header-Male-2.54_2x2	HDR-TH_4P-P2.54-V-R2-C2-S2.54	0	4	yes			top														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	R2, R3	2	220	1/4W RESISTOR	0	2	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	U2	1	L7805	TO-220-3_L10.0-W4.5-P2.54-L	0	3	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	U1	1	ARDUINO NANO V3	ARDUINO NANO V3	0	30	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	MIDI1	1	MIDI Connector	POT-REMOTE	0	3	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	R1	1	100	1/4W RESISTOR	0	2	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	P4	1	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54	0	10	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	P1	1	Extension Port	IDC-TH_6P-P2.54_C11214	0	6	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	C1	1	100nF	CERAMIC CAPACITOR_100NF	0	2	yes			bottom														
+Mental-Noise/Synapse	schematics/3-PCB_Arduino.json	board	C2	1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD	0	2	yes			bottom														

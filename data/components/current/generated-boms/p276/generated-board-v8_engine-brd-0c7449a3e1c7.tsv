@@ -1,0 +1,29 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p276	v8_engine.brd	board	2	C1, C3	470p	C050-025X075	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	3	C10, C8, C9	100n	C050-025X075	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	C13, C14	10u	E2,5-6	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	C2, C4	1n	C050-025X075	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	C5, C6	4,7n	C050-025X075	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	1	C7	10n	C050-025X075	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	6	D1, D2, D3, D4, D5, D6	1N4148DO35-10	DO35-10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	3	IC4, IC5, IC6	LM358N	DIL08	chip	THT			0	8	yes			top																	no			
+p276	v8_engine.brd	board	4	R1, R2, R3, R4	1k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	R10, R11	15k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	4	R12, R13, R14, R15	22k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	1	R16	33k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	3	R17, R18, R19	47k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	4	R21, R22, R23, R25	100k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	R24, R33	10	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	R26, R27	220k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	R28, R29	470k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	1	R30	1M	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	4	R31, R20, R37, R38	1.5M	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	2	R32, R35	2.2M	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	1	R34	20k	RTRIM3339P	panel hardware	THT			0	3	yes			top																	no			
+p276	v8_engine.brd	board	2	R36, R39	100k	RTRIM3339P	panel hardware	THT			0	3	yes			top																	no			
+p276	v8_engine.brd	board	2	R5, R6	2.2k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	3	R7, R8, R9	10k	0207/10	other	THT			0	2	yes			top																	no			
+p276	v8_engine.brd	board	1	POWER	POWER_SIMPLE10	POWER_10	panel hardware	THT			0	10	yes			top																	no			
+p276	v8_engine.brd	board	1	IC7	4046D	SO16	chip	SMD			16	0	yes			top																	no			
+p276	v8_engine.brd	board	1	IC2	4024D	SO14	chip	SMD			14	0	yes			top																	no			
+p276	v8_engine.brd	board	1	IC1	40106D	SO14	chip	SMD			14	0	yes			top																	no			

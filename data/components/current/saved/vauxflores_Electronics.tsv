@@ -1,0 +1,404 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	C1	1	1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	C2, C3	2	100 uf	E2,5-7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	C4	1	.01uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	C5	1	0.1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R1, R10	2	100k	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R2	1	220k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R3	1	5k	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R4	1	10k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R5	1	220r	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R6, R9	2	10k	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R7	1	100k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	R8	1	100ka	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	T1, T2, T3	3	2N3904	TO92	0	3	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	U$1	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	U$2	1		EURO_PCB_8HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	U1, U2	2	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	IC3	1	78L09	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	C10, C8	2	100uf	E2,5-7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	T1, T2, T3	3		TO92	0	3																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R2	1	220k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	C3, C2	2	100 uf	E2,5-7	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R5	1	220r	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	C4	1	.01uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	C1	1	1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R7	1	100k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	C5	1	0.1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R8	1	100ka	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R9, R6	2	10k	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R1, R10	2	100k	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R4	1	10k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	R3	1	5k	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	U$1	1		M9040P	0	3																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	U1, U2	2		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	IC3	1	78L09	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	C10, C8	2	100uf	E2,5-7	0	2																		
+vauxflores/Electronics	Eurorack/24/PCB Files/VF_24Euro_PCB.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/24/Panel Files/VF_24Euro_PANEL.brd	board	U$3	1		EURO_PANEL_8HP	0	0				top														
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	POWER	1		MA05-2															PIN HEADER					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	C5, C6	2	0.1uf	C050-025X075															CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	VR1, VR2, VR3, VR4	4	100k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R12, R24	2	100k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R1, R13	2	120k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R8, R20	2	18k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	D1, D2	2	1N4148DO35-7	DO35-7															DIODE					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R4, R9, R16, R21	4	1k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	C1, C3	2	1nf	C050-025X075															CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	Q1, Q2	2	2N3906	TO92															PNP Transistor					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R2, R6, R14, R18	4	330k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R3, R15	2	33k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	C2, C4	2	470nf	C050-025X075															CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	C7, C8	2	47uf	E2,5-6E															POLARIZED CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R7, R19	2	6.8k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	R10, R11, R22, R23	4	620r	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	OTA1	1	LM13700N	DIP16															Dual OTA with linearizing diode and output buffers					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	U2, U3, U5, U8, U9, U10	6	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+vauxflores/Electronics	Eurorack/Dual VCA/Gerbers/PCB/VFVCA_PCB.zip!CAMOutputs/Assembly/DualVCA.txt	BOM	U4, U6	2	TL072	DIL08-SML															Generic Dual Op Amp					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/PnP_deuber sketch4Rev1a_front.txt	placement file	PAD1, PAD2, PAD3, PAD4	4		SMD1,27-2,54																				
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	POWER	1		MA05-2															PIN HEADER					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	PAD1, PAD2, PAD3, PAD4	4		SMD1,27-2,54															SMD PAD					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	D2, D4, D5, D6, D7, D8	6		DO34Z7															Z-Diode					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	D3	1		DO34Z7															Z-Diode					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	C5, C6, C9, C10	4	0.001	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	C1, C2, C3, C7, C11, C12	6	0.1 uf	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	C4, C8, C13, C16, C17, C18	6	10 uf	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R14, R32	2	100k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R11, R13, R21, R23, R31, R40, R45, R46	8	10k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	D1	1	1N4001	DO41-10															DIODE					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R26, R35	2	1m	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R24, R29, R30, R33, R38, R39	6	220k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R5, R6, R17, R18	4	22k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	F1, F2, Q1, Q2	4	25k	EVUFXL															9 mm Square Rotary Potentiometers					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R25, R27, R28, R34, R36, R37, R53, R54	8	4.7k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R10, R20, R47, R48, R49, R50, R51, R52	8	470	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	R1, R2, R3, R4, R7, R8, R9, R12, R15, R16, R19, R22	12	47k	0204/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	IC3	1	78L09	78LXX															VOLTAGE REGULATOR					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	T1, T5	2	BC547	TO92															NPN TRANSISTOR					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	T2, T3, T4, T6, T7, T8	6	BC557	TO92-EBC															PNP Transistror					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	OTA1, OTA3	2	LM13700N	DIP16															Dual OTA with linearizing diode and output buffers					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	IC1, IC4	2	TL084P	DIL14															OP AMP					
+vauxflores/Electronics	Eurorack/Duber/Revision/Gerbers/IFM_DuberFilter_ThroughHole_PCB_REVISION_a.zip!CAMOutputs/Assembly/deuber sketch4Rev1a.txt	BOM	U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11	10	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	C1, C2, C3, C7, C12, C11	6	0.1 uf	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	C4, C8, C16, C17, C18, C13	6	10 uf	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	IC1, IC4	2	TL084P	DIL14	0	14	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R1, R2, R3, R4, R7, R8, R9, R12, R15, R16, R19, R22	12	47k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R5, R6, R17, R18	4	22k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11	10	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R10, R48, R51, R52, R20, R47, R49, R50	8	470	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	OTA1, OTA3	2	LM13700N	DIP16	0	16	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R11, R13, R31, R45, R21, R23, R40, R46	8	10k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	C5, C6, C9, C10	4	0.001	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	Q1, Q2, F2, F1	4	25k	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R14, R32	2	100k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R24, R29, R30, R33, R38, R39	6	220k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R25, R27, R28, R53, R34, R36, R37, R54	8	4.7k	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	T1, T5	2	BC547	TO92	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	R26, R35	2	1m	0204/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	T2, T3, T4, T6, T7, T8	6	BC557	TO92-EBC	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	IC3	1	78L09	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	D2, D3, D4, D5, D6, D7, D8	7		DO34Z7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.brd	board	PAD1, PAD2, PAD3, PAD4	4		SMD1,27-2,54	1	0	yes			top														
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	C1, C2, C3, C7, C12, C11	6	0.1 uf	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R1, R2, R3, R4, R7, R8, R9, R12, R15, R16, R19, R22	12	47k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	IC1, IC4	2		DIL14	0	14																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R5, R6, R17, R18	4	22k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	C4, C8, C16, C17, C18, C13	6	10 uf	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11	10		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R10, R48, R51, R52, R20, R47, R49, R50	8	470	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	OTA1, OTA3	2		DIP16	0	16																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R11, R13, R31, R45, R21, R23, R40, R46	8	10k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	C5, C6, C9, C10	4	0.001	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	Q1, Q2, F2, F1	4	25k	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R14, R32	2	100k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R24, R29, R30, R33, R38, R39	6	220k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R25, R27, R28, R53, R34, R36, R37, R54	8	4.7k	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	T1, T5	2		TO92	0	3																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	R26, R35	2	1m	0204/7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	T2, T3, T4, T6, T7, T8	6	BC557	TO92-EBC	0	3																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	IC3	1	78L09	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	D2, D3, D4, D5, D6, D7, D8	7		DO34Z7	0	2																		
+vauxflores/Electronics	Eurorack/Duber/Revision/PCB Files/IFM_DuberFilter_ThroughHole_PCB_REV1a.sch	schematic	PAD1, PAD2, PAD3, PAD4	4		SMD1,27-2,54	1	0																		
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	POWER	1		MA05-2															PIN HEADER					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	R2	1		EVUFXL															9 mm Square Rotary Potentiometers					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	LED1, LED2	2		LED3MM															LED					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	INPUT, INPUT1	2		WQP-PJ301M-12_JACK																				
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	C1, C13, C16	3	.1uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	C14, C15	2	0.01uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	R1, R3, R4	3	100k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	C4, C11	2	100uf	E2,5-7															POLARIZED CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	R5	1	10k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	D1	1	1N4001	DO41-10															DIODE					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	C2	1	1uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	IC1	1	40106N	DIL14															Hex SCHMITT TRIGGER					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	IC7	1	4066N	DIL14															Quad bilateral ANALOG SWITCH					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	IC3	1	78l09	78LXX															VOLTAGE REGULATOR					
+vauxflores/Electronics	Eurorack/Fabrica/Gerbers/VF_FabricaDeUnicorniosMuertos.zip!CAMOutputs/Assembly/VF_FabricaDeUnicorniosMuertos_PCB.txt	BOM	IC8	1	TL072	DIL08															Generic Dual Op Amp					
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	C13, C16, C1	3	.1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	C14, C15	2	0.01uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	IC1	1	40106N	DIL14	0	14	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	IC7	1	4066N	DIL14	0	14	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	IC8	1	TL072	DIL08	0	8	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	R2	1		EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	INPUT, INPUT1	2		WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	IC3	1	78l09	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	C4, C11	2	100uf	E2,5-7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	R1, R3, R4	3	100k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	C2	1	1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	U$1	1		EURO_PCB_6HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	R5	1	10k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.brd	board	LED1, LED2	2		LED3MM	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	IC1	1	40106N	DIL14	0	14																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	IC7	1	4066N	DIL14	0	14																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	IC8	1	TL072	DIL08	0	8																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	C13, C16, C1	3	.1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	C14, C15	2	0.01uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	R2	1		EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	INPUT, INPUT1	2		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	IC3	1	78l09	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	C4, C11	2	100uf	E2,5-7	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	R1, R3, R4	3	100k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	C2	1	1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	R5	1	10k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/PCB Files/VF_FabricaDeUnicorniosMuertos_PCB.sch	schematic	LED1, LED2	2		LED3MM	0	2																		
+vauxflores/Electronics	Eurorack/Fabrica/Panel Files/Blank w LED Holes/VF_FabricaDeUnicorniosMuertos_BlankPANEL+LED.brd	board	U$2	1		EURO_PANEL_6HP	0	0				top														
+vauxflores/Electronics	Eurorack/Fabrica/Panel Files/Blank/VF_FabricaDeUnicorniosMuertos_BlankPANEL.brd	board	U$2	1		EURO_PANEL_6HP	0	0				top														
+vauxflores/Electronics	Eurorack/Fabrica/Panel Files/Production/VF_FabricaDeUnicorniosMuertos_PANEL.brd	board	U$2	1		EURO_PANEL_6HP	0	0				top														
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	POWER	1		MA05-2															PIN HEADER					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	INPUT, INPUT1	2		WQP-PJ301M-12_JACK																				
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	C9	1	.01uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	C11	1	0.1uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	C8, C12	2	100 uf	E2,5-6															POLARIZED CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R1	1	100k	EVUFXL															9 mm Square Rotary Potentiometers					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R13	1	100k	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R3	1	10k	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R15	1	10k	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	C1, C2	2	10uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R16	1	1M	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	D1	1	1N4001	DO41-10															DIODE					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R12	1	1k	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	C10	1	1uf	C050-025X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R11	1	2.2m	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R14	1	220r	0207/7															RESISTOR, American symbol					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	T1, T2, T3	3	2N5088	TO92															NPN TRANSISTOR					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	IC3	1	78L09	78LXX															VOLTAGE REGULATOR					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	R17, R18	2	EVUF3L	EVUFXL															9 mm Square Rotary Potentiometers					
+vauxflores/Electronics	Eurorack/GS/Gerbers/VF_GS.zip!CAMOutputs/Assembly/untitled.txt	BOM	U$2	1	T-80-T-SPDT-ON-OFF-ON	M9040P																				
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	C10	1	1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	C11	1	0.1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	C12, C8	2	100 uf	E2,5-6	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	C9	1	.01uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R11	1	2.2m	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R12	1	1k	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R13	1	100k	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R14	1	220r	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R15, R3	2	10k	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R16	1	1M	0207/7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R17, R18	2	EVUF3L	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	T1, T2, T3	3	2N5088	TO92	0	3	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	U$1	1		EURO_PCB_4HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	R1	1	100k	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	INPUT, INPUT1	2		WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	IC3	1	78L09	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	U$2	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.brd	board	C1, C2	2	10uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	T1, T2, T3	3		TO92	0	3																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R3, R15	2	10k	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R11	1	2.2m	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R12	1	1k	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	C8, C12	2	100 uf	E2,5-6	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R13	1	100k	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R14	1	220r	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	C9	1	.01uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	C10	1	1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R16	1	1M	0207/7	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	C11	1	0.1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R17, R18	2		EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	R1	1	100k	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	INPUT, INPUT1	2		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	IC3	1	78L09	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	U$2	1		M9040P	0	3																		
+vauxflores/Electronics	Eurorack/GS/PCB Files/VF_GS_PCB.sch	schematic	C1, C2	2	10uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/GS/Panel Files/Production/VF_GS_PANEL.brd	board	U$3	1		EURO_PANEL_4HP	0	0				top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	U11	1	PT2399	DIL16	0	16	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C76, C77, C78, C79, C85, C1	6	0.1 uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R53, R54, R55, R56, R57, R8, R9, R16, R19, R20, R21, R10	12	10k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C80, C82	2	1 nf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C81, C83	2	10 nf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C84, C6, C4, C10, C13, C14	6	47uf	E2,5-6E	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R1, R3	2	1M	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R2, R6	2	1K	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	INPUT, OUTPUT, U5	3	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	U2, U4	2	TL072	DIL08-SML	0	8	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R4, R5	2	22k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R7, R12	2	100k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C2, C3, C5, C9, C7	5	1uf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R60	1	47k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	R61, R13	2	1k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	C86	1	1 uF	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	U$1	1		EURO_PCB_10HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	DELAY	1	250-500k	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	DEPTH, FEEDBACK, MIX, GAIN	4	100k	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	PH5	1		VT900	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	WAVE	1	5k	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	SPEED	1	1m	EVUFXL	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	LED1, LED2	2		LED3MM	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	LED3, LED4	2		LED5MM	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	IC3	1	78l09	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	IC1	1	78l05	78LXX	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	U$2	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	U11	1		DIL16	0	16																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C76, C77, C78, C79, C85, C1	6	0.1 uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R53, R54, R55, R56, R57, R8, R9, R16, R19, R20, R21, R10	12	10k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C80, C82	2	1 nf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C81, C83	2	10 nf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C84, C6, C4, C10, C13, C14	6	47uf	E2,5-6E	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R1, R3	2	1M	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R2, R6	2	1K	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	INPUT, OUTPUT, U5	3		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	U2, U4	2		DIL08-SML	0	8																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R4, R5	2	22k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R7, R12	2	100k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C2, C3, C5, C9, C7	5	1uf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R60	1	47k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	R61, R13	2	1k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	C86	1	1 uF	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	DELAY	1	250-500k	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	DEPTH, FEEDBACK, MIX, GAIN	4	100k	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	PH5	1		VT900	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	WAVE	1	5k	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	SPEED	1	1m	EVUFXL	0	5																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	LED1, LED2	2		LED3MM	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	LED3, LED4	2		LED5MM	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	IC3	1	78l09	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	IC1	1	78l05	78LXX	0	3																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.sch	schematic	U$2	1		M9040P	0	3																		
+vauxflores/Electronics	Eurorack/Menu de Secreciones/Panel Files/VF_MDS_Panel.brd	board	U$2	1		EURO_PANEL_10HP	0	0				top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	C1, C2	2	0.1 uf	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	C17, C18	2	10 uf	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	C3	1	1 nf	C050-025X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	C5, C6	2	1 nf	C050-030X075	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	D1	1	1N4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	D3	1	1N4148	DO35-7	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	IC1	1	TL084P	DIL14	0	14	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	OTA1	1	LM13700N	DIP16	0	16	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	POWER	1		MA05-2	0	10	yes			bottom														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	Q1	1	2N3906	TO92	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R1, R12, R7, R8, R9	5	47k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R10, R48, R51, R52	4	470	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R11, R13	2	10k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R14, R2	2	100k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R15	1	33k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R16	1	1k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R17, R6	2	330k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R18	1	6.8k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	R5	1	120k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	INPUT, OUTPUT, FREQCV	3	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	U$3	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	U4	1	TL072	DIL08-SML	0	8	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	VR1	1	25k	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	RESONANCE, CVGAIN	2	100k	9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.brd	board	U$1	1		EURO_PCB_8HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	C1, C2	2	0.1 uf	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R1, R7, R8, R9, R12	5	47k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	IC1	1		DIL14	0	14																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	INPUT, OUTPUT, FREQCV	3		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R10, R48, R51, R52	4	470	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	OTA1	1		DIP16	0	16																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R11, R13	2	10k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	C5, C6	2	1 nf	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	VR1	1	25k	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R14, R2	2	100k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	POWER	1		MA05-2	0	10																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	D1	1	1N4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	C17, C18	2	10 uf	C050-030X075	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	U$3	1		M9040P	0	3																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R5	1	120k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	RESONANCE, CVGAIN	2	100k	9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R6, R17	2	330k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R15	1	33k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R16	1	1k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	U4	1		DIL08-SML	0	8																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	D3	1	1N4148	DO35-7	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	C3	1	1 nf	C050-025X075	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	Q1	1		TO92	0	3																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Eagle Files/VF_OrdRes_PCB.sch	schematic	R18	1	6.8k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	POWER	1		MA05-2															PIN HEADER					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	C1, C2	2	0.1 uf	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	C3	1	1 nf	C050-025X075															CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	C5, C6	2	1 nf	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	C17, C18	2	10 uf	C050-030X075															CAPACITOR, American symbol					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	CVGAIN, RESONANCE	2	100k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R2, R14	2	100k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R11, R13	2	10k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R5	1	120k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	D1	1	1N4001	DO41-10															DIODE					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	D3	1	1N4148	DO35-7															DIODE					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R16	1	1k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	VR1	1	25k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	Q1	1	2N3906	TO92															PNP Transistor					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R6, R17	2	330k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R15	1	33k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R10, R48, R51, R52	4	470	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R1, R7, R8, R9, R12	5	47k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	R18	1	6.8k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	OTA1	1	LM13700N	DIP16															Dual OTA with linearizing diode and output buffers					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	U$3	1	T-80-T-SPDT-ON-OFF-ON	M9040P																				
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	U4	1	TL072	DIL08-SML															Generic Dual Op Amp					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	IC1	1	TL084P	DIL14															OP AMP					
+vauxflores/Electronics	Eurorack/Ordovician Restraint/PCB/Gerber/VF_OrdRes_PCB.zip!CAMOutputs/Assembly/OrdRes_001.txt	BOM	FREQCV, INPUT, OUTPUT	3	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+vauxflores/Electronics	Eurorack/Ordovician Restraint/Panels/Eagle Files/Production/VF_OrdRes_Panel.brd	board	U$2	1		EURO_PANEL_8HP	0	0				top														
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	SV1, SV2, SV3, SV4	4		FE08-2															FEMALE HEADER					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	LED1, LED2	2		LED3MM															LED					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	X2	1		SCD-014-A															Power Jack 2.5mm					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	D1	1	1n4001	DO41-10															DIODE					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	C2	1	47 uf	E2,5-6E															POLARIZED CAPACITOR, European symbol					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	R1, R2	2	4k7	0207/10															RESISTOR, European symbol					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	PS1	1	DKM10A-12	SKM10B05							Mean Well	DKM10A-12		709-DKM10A-12					Isolated DC/DC Converters 9-18Vin +/-12Vout +/-416mA DIP Iso Reg ProductDetail MEAN WELL DKM10A 12 qs 5aG0NVq1C4w4nILNzTqi1g 3D 3D					
+vauxflores/Electronics	Eurorack/Power/Gerber/VF_Micropower.zip!CAMOutputs/Assembly/Micropower.txt	BOM	H1, H2, H3, H4	4	MOUNT-HOLE3.0	3,0															MOUNTING HOLE with drill center marker					
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	SV1, SV2, SV3, SV4	4		FE08-2	0	16	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	PS1	1	DKM10A-12	SKM10B05	0	6	yes			top	Mean Well	DKM10A-12		709-DKM10A-12					Isolated DC/DC Converters 9-18Vin +/-12Vout +/-416mA DIP Iso Reg					
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	D1	1	1n4001	DO41-10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	C2	1	47 uf	E2,5-6E	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	X2	1		SCD-014-A	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	R1, R2	2	4k7	0207/10	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	LED1, LED2	2		LED3MM	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.brd	board	H1, H2, H3, H4	4	MOUNT-HOLE3.0	3,0	0	0	no			top														
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	SV1, SV2, SV3, SV4	4		FE08-2	0	16																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	PS1	1		SKM10B05	0	6					Mean Well	DKM10A-12		709-DKM10A-12					Isolated DC/DC Converters 9-18Vin +/-12Vout +/-416mA DIP Iso Reg					
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	D1	1	1n4001	DO41-10	0	2																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	C2	1	47 uf	E2,5-6E	0	2																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	X2	1		SCD-014-A	0	3																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	R1, R2	2	4k7	0207/10	0	2																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	LED1, LED2	2		LED3MM	0	2																		
+vauxflores/Electronics	Eurorack/Power/PCB/VF_Micropower.sch	schematic	H1, H2, H3, H4	4		3,0	0	0																		
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/Gerber/VF_4Channel_ResistanceMixer.zip!CAMOutputs/Assembly/VF_4Channel_ResistanceMixer.txt	BOM	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/Gerber/VF_4Channel_ResistanceMixer.zip!CAMOutputs/Assembly/VF_4Channel_ResistanceMixer.txt	BOM	R1, R2, R3, R7	4	100k	7MM_RESISTOR															Standard resistor, various versions					
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/Gerber/VF_4Channel_ResistanceMixer.zip!CAMOutputs/Assembly/VF_4Channel_ResistanceMixer.txt	BOM	CH1, CH2, CH3, CH4, OUT	5	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.brd	board	R1, R2, R3, R7	4	100k	7MM_RESISTOR	0	2	yes			top														
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.brd	board	CH1, CH2, CH3, OUT, CH4	5	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.brd	board	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5	yes			top														
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.brd	board	U$2	1		EURO_PCB_4HP	0	0	no			top														
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.sch	schematic	CH1, CH2, CH3, OUT, CH4	5		WQP-PJ301M-12_JACK	0	3																		
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.sch	schematic	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5																		
+vauxflores/Electronics	Eurorack/Resistance Mixer/PCB Files/VF_4Channel_ResistanceMixer.sch	schematic	R1, R2, R3, R7	4	100k	7MM_RESISTOR	0	2																		
+vauxflores/Electronics	Eurorack/Resistance Mixer/Panel Files/VF_4Channel_ResistanceMixer_PANEL.brd	board	U$1	1		EURO_PANEL_4HP	0	0				top														

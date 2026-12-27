@@ -446,7 +446,7 @@ The program never leaves out the board file of a front panel because of its name
 **What it gets wrong:**
 
 - A front panel with another name isn't recognised. That only matters if the panel has holes of the size for components. If the module has no other document that the program can use, its answer is then wrongly `THT`.
-- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter` or `Panel-Board` (seen in p207). If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
+- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter` or `Panel-Board` (seen in p207). In p1183, the front panel is itself a board with SMD components. Its BOM names them all, so nothing is missing there. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
 
 ### Examples: `left_out(document)`
 
@@ -470,10 +470,12 @@ The program never leaves out the board file of a front panel because of its name
 
 - **A backup** has `backup`, `autosave` or `-bak` in its path.
 - **The original** isn't a backup and has the same file name, apart from these words and from version numbers.
+- **A copy that KiCad has saved automatically** has a file name that begins with `_autosave-`.
 
 **What it gets wrong:**
 
-- When a maker has renamed a board, a backup with the old name counts as a further board.
+- When a maker has renamed a board, a backup with the old name counts as a further board. Only KiCad's automatic copies don't (seen in p247).
+- If one of several boards only exists as an automatic copy, it is left out.
 - When a module has several backups of a board, but not the original, each of them counts as a board, unless they have version numbers.
 - A new module whose board looks like a backup of a board that we have isn't reported, so nobody notices it.
 

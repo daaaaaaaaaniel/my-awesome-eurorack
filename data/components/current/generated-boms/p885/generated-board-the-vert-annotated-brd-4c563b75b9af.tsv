@@ -1,0 +1,28 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p885	Hardware/the vert annotated.brd	board	2	JP1, JP2		1X30	panel hardware	THT			0	30	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	IC2	ADC0820-N_NFH_20	NFH20	other	THT			0	20	yes			top		adc0820_dw_20															no			
+p885	Hardware/the vert annotated.brd	board	1	IC1	555DIL	DIL08	chip	THT			0	8	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	SV1		2X05	panel hardware	THT			0	10	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	7L805		78LXX	unknown	THT			0	3	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	SV2		MA08-2	panel hardware	THT			0	16	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	C9, C14	10nf	C1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	C10, C11		E5-5	other	THT			0	2	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	C12	22pF	C1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	C13	1uF	C1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	3	R1, R2, R13	100k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	3	R3, R10, R12	2.2k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	R5	220k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	R8	22k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	R9	10k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	D1, D2	1N4004	DO41-10	other	THT			0	2	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	R11	1k	R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	U$1, U$2	FB	FB	other	THT			0	2	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	J1		1X4MTA	panel hardware	THT			0	4	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	JP3		1X03	panel hardware	THT			0	3	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	IC3	74HC373	DIL20	chip	THT			0	20	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	C1	10nF	C1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	8	R6, R7, R14, R15, R16, R17, R18, R19		R1206	other	SMD			2	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	D3, D4	BAS70-04	SOT23	other	SMD			3	0	yes			bottom																	no			
+p885	Hardware/the vert annotated.brd	board	1	D5	BAS70-04	SOT23	other	SMD			3	0	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	2	IC5, IC6	LM339N	DIL14	chip	THT			0	14	yes			top																	no			
+p885	Hardware/the vert annotated.brd	board	1	IC7	TL072P	DIL08	chip	THT			0	8	yes			top																	no			

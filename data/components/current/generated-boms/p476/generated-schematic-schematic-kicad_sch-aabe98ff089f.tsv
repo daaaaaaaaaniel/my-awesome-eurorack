@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p476	clock/schematic/schematic.kicad_sch	schematic	1	RV1	10K - Skip		panel hardware	THT																	Potentiometer, US symbol								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	SW1	Speed (gang 1)	Button_Switch_SMD:Nidec_Copal_CAS-120A	panel hardware	SMD																	Switch, single pole double throw								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	C1	100nF		other	unknown																	Unpolarized capacitor								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	2	R1, R3	220		other	unknown																	Resistor, US symbol								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	SW2	Speed (gang 2)	Button_Switch_SMD:Nidec_Copal_CAS-120A	panel hardware	SMD																	Switch, single pole double throw								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	RV3	10K - Gate1 Duty		panel hardware	THT																	Potentiometer, US symbol								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	RV4	10K - Period		panel hardware	THT																	Potentiometer, US symbol								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	2	D2, D1	LED		panel hardware	unknown																	Light emitting diode								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	SW3	Random	Button_Switch_SMD:Nidec_Copal_CAS-120A	panel hardware	SMD																	Switch, single pole double throw								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	A1	Arduino_Nano_v3_custom	Module:Arduino_Nano	accessory	unknown																	Arduino Nano								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	U1	L78L05_TO92	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																	Positive 100mA 30V Linear Regulator, Fixed Output 5V, TO-92								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	2	R4, R2	1K		other	unknown																	Resistor, US symbol								no			
+p476	clock/schematic/schematic.kicad_sch	schematic	1	RV2	10K - Gate2 Duty		panel hardware	THT																	Potentiometer, US symbol								no			

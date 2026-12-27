@@ -1,0 +1,1143 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	C5, C6, C3, C4	4	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	J102, J100, J101	3	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	C2, C1	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R25, R1	2	33k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	Q10, Q4, Q6, Q1, Q5, Q7, Q8	7	MMBT3904	SOT23-BEC	3	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	Q9, Q2, Q3	3	MMBT3906	SOT23-BEC	3	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	D8, D7, D4, D3, D5, D6	6	1N4148	SOD323-W	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R24, R19	2	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R21, R15, R4	3	22k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R13, R11, R2, R5, R9	5	47k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R17, R3	2	56k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R16	1	560k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R102	1	B100kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	IC1, IC2	2	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R18, R10, R7, R8	4	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R14	1	15k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R6, R22	2	330	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R100	1	A500K	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R101, R103	2	A1M	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R20	1	10K	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R26, R27, R23	3	1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	C8	1	4.7u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	C7	1	10u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	C9	1	1u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	FM_SW	1	submini-3T	SPDT-SUB	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	R12	1	150k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.brd	board	LED100	1	WP710A10SEC/J3	LED3MM	0	2	yes			bottom														
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	C5, C6, C3, C4	4	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	J102, J100, J101	3		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	C2, C1	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R25, R1	2	33k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	Q10, Q4, Q6, Q1, Q5, Q7, Q8	7	MMBT3904	SOT23-BEC	3	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	Q9, Q2, Q3	3	MMBT3906	SOT23-BEC	3	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	D8, D7, D4, D3, D5, D6	6	1N4148	SOD323-W	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R24, R19	2	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R21, R15, R4	3	22k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R13, R11, R2, R5, R9	5	47k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R17, R3	2	56k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R16	1	560k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R102	1	B100kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	IC1, IC2	2		SO08	8	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R18, R10, R7, R8	4	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R14	1	15k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R6, R22	2	330	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R100	1	A500K	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R101, R103	2	A1M	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R20	1	10K	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R26, R27, R23	3	1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	C8	1	4.7u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	C7	1	10u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	C9	1	1u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	FM_SW	1	submini-3T	SPDT-SUB	0	3																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	R12	1	150k	R0603	2	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	FRAME1	1			0	0																		
+acobley/Analog-Voice	AJH_100_ADSR/AJH_100m_ADSR_1_0.sch	schematic	LED100	1	WP710A10SEC/J3	LED3MM	0	2																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	IC1	1	LM4040C25	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R1, R35, R36	3	24k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C1, C23, C24, C7	4	470n	C0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C2, C3	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	P1	1	PTCSMD	PTC-1206	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	IC2	1	V2164SZ	SOIC16N	16	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C16, C13	2	100p	C0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R38, R6, R3, R32, R9, R11, R25, R26	8	510	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	J104, J100, J102, J105, J101, J103	6	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	IC6	1	LM4040C10	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R33	1	3.6k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C4, C15, C12, C18, C19, C10, C21, C22	8	100n	C0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	L2, L1	2	742792664	0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C6, C5, C8, C9	4	560p	C0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R23, R17, R22, R15, R19, R13, R14, R24	8	5.1k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R4, R2, R21, R12, R37, R16	6	100k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	LED100, LED101	2	WP7113SRSGW	LED5MM	0	2	yes			bottom														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R27, R34	2	1.2k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R100, R101	2	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	IC3, IC4	2	OPA1654	TSSOP14	14	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R18, R20	2	5.6k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	C14, C20, C17, C11	4	47p	C0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R7, R8	2	20M	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R5, R10	2	49.9k	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	IC5	1	LM358PW	TSSOP8	8	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	R29, R31, R30, R28	4	1.0M	R0402	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	POT100, POT101	2	10kB	ALPS_POT_NOHOLE	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.brd	board	J2, J1	2		1X02	0	2	yes			top														
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	IC2	1	V2164SZ	SOIC16N	16	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C16, C13	2	100p	C0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R38, R6, R3, R25, R32, R9, R11, R26	8	510	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	J104, J100, J102, J105, J101, J103	6		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C6, C5, C8, C9	4	560p	C0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R23, R17, R22, R15, R19, R13, R14, R24	8	5.1k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R4, R2, R21, R12, R37, R16	6	100k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	LED100, LED101	2	WP7113SRSGW	LED5MM	0	2																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R27, R34	2	1.2k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R100, R101	2	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	IC3, IC4	2	OPA1654	TSSOP14	14	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R18, R20	2	5.6k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	FRAME6, FRAME3, FRAME2	3			0	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C14, C17, C20, C11	4	47p	C0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R7, R8	2	20M	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R5, R10	2	49.9k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R36, R35, R1	3	24k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	IC5	1	LM358PW	TSSOP8	8	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R29, R31, R30, R28	4	1.0M	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	IC1	1	LM4040C25	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C1, C23, C24, C7	4	470n	C0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C2, C3	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	P1	1		PTC-1206	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	IC6	1	LM4040C10	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	R33	1	3.6k	R0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	C4, C15, C12, C18, C19, C10, C21, C22	8	100n	C0402	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	L2, L1	2	742792664	0603	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	POT100, POT101	2	10kB	ALPS_POT_NOHOLE	0	3																		
+acobley/Analog-Voice	AJH_2V_VCA/AJH_2v_v1_03.sch	schematic	J2, J1	2		1X02	0	2																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	C7, C8, C5, C6	4	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	J101, J100	2	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	C2, C1	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	OUT	1	STEREO_JACK	WQP_PJ_301M8	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT	0	8	yes			bottom														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	C3, C4	2	100n C0G	C1206	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	R3, R4, R5, R6	4	1R 0.5W	R1206	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	R1, R2	2	100k >0.25W	R1206	2	0	yes			top														
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.brd	board	IC1, IC2	2	NJM4556AV-TE1	SOP65P640X145-8N	8	0	yes			top	New Japan Radio	NJM4556AV-TE1							OP Amp Dual GP 18V 8-Pin SSOP New Japan Radio NJM4556AV-TE1, Dual Op Amp, 8MHz, 8-Pin SSOP	7139458P				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	C7, C8, C5, C6	4	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	J101, J100	2		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	C2, C1	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	OUT	1	STEREO_JACK	WQP_PJ_301M8	0	3																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT	0	8																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	C3, C4	2	100n C0G	C1206	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	R3, R4, R5, R6	4	1R 0.5W	R1206	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	R1, R2	2	100k >0.25W	R1206	2	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	IC1, IC2	2		SOP65P640X145-8N	8	0					New Japan Radio	NJM4556AV-TE1							OP Amp Dual GP 18V 8-Pin SSOP New Japan Radio NJM4556AV-TE1, Dual Op Amp, 8MHz, 8-Pin SSOP	7139458P				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01.sch	schematic	FRAME1	1			0	0																		
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	R1, R2	2	100k >0.25W	R1206															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	C5, C6, C7, C8	4	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	C3, C4	2	100n C0G	C1206															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	R3, R4, R5, R6	4	10R 0.5W	R1206															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	C1, C2	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	IC1, IC2	2	NJM4556AV-TE1	SOP65P640X145-8N							New Japan Radio	NJM4556AV-TE1							OP Amp Dual GP 18V 8-Pin SSOP New Japan Radio NJM4556AV-TE1, Dual Op Amp, 8MHz, 8-Pin SSOP new japan radio njm4556av te1 R1030686 web p products 7139458P	7139458P				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	J100, J101	2	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/AJH_HeadphoneAmp_01.txt	BOM	OUT	1	STEREO_JACK	WQP_PJ_301M8																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	C1, C2	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	C3, C4	2	100n C0G	C1206																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	C5, C6, C7, C8	4	100n	C0603																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	IC1, IC2	2	NJM4556AV-TE1	SOP65P640X145-8N																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	R1, R2	2	100k >0.25W	R1206																				
+acobley/Analog-Voice	AJH_Headphone_Amp/AJH_HeadphoneAmp_01_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_HeadphoneAmp_01_front.txt	placement file	R3, R4, R5, R6	4	10R 0.5W	R1206																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C11, C9, C5, C6	4	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C2, C1	2	22u	PANASONIC_B	2	0	yes			top		EEE-FT1V220AR		667-EEE-FT1V220AR										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R102, R100	2	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	V1	1	VTL5C3/2	VACTROL_5PIN_VTL5C-2	0	5	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R5	1	150k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R4	1	470k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R6, R21, R20, R11, R17, R19	6	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R2	1	33k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R3	1	470R	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R12, R14, R7, R18	4	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C4	1	2n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	IC2	1	TL074D	SO14	14	0	yes			top		TL074CDR		595-TL074CDR										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	J102, J100, J101	3	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R9	1	20k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R1	1	4.7k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	D3	1	1n5228 (3.9v Zener)	SOD123	2	0	yes			top		MMSZ5228BT1G		863-MMSZ5228BT1G										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C12	1	1u	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R13, R15	2	15k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C3	1	220p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C7	1	4.7n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C10	1	1n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R22	1	1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R16	1	4.7M	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	C8	1	33p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R8	1	50k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R101	1	50kB	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	IC1	1	DG212CJD	SO16	16	0	yes			top		ADG212AKRZ-REEL		584-ADG212AKRZ-R										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	R10	1	120k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.brd	board	SW100	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C11, C9, C5, C6	4	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C2, C1	2	22u	PANASONIC_B	2	0						EEE-FT1V220AR		667-EEE-FT1V220AR										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R102, R100	2	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	V1	1	VTL5C3/2	VACTROL_5PIN_VTL5C-2	0	5																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R5	1	150k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R4	1	470k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R6, R21, R20, R11, R17, R19	6	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R2	1	33k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R3	1	470R	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R12, R14, R7, R18	4	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C4	1	2n	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	IC2	1		SO14	14	0						TL074CDR		595-TL074CDR										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	J102, J100, J101	3		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R9	1	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R1	1	4.7k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	D3	1	1n5228 (3.9v Zener)	SOD123	2	0						MMSZ5228BT1G		863-MMSZ5228BT1G										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C12	1	1u	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R13, R15	2	15k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C3	1	220p	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C7	1	4.7n	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C10	1	1n	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R22	1	1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R16	1	4.7M	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	C8	1	33p	C0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R8	1	50k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R101	1	50kB	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	IC1	1		SO16	16	0						ADG212AKRZ-REEL		584-ADG212AKRZ-R										
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	R10	1	120k	R0603	2	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	SW100	1	submini-2T	SPDT-SUB	0	3																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp.sch	schematic	FRAME1	1	foo		0	0																		
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C1, C2	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C10	1	1n	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C11, C5, C6, C9	4	100n	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C12	1	1u	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C3	1	220p	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C4	1	2n	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C7	1	4.7n	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	C8	1	33p	C0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	D3	1	1n5228 (3.9v Zener)	SOD123																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	IC1	1	DG212CJD	SO16																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	IC2	1	TL074D	SO14																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R1	1	4.7k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R10	1	120k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R11, R17, R19, R20, R21, R6	6	100k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R12, R14, R18, R7	4	10k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R13, R15	2	15k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R16	1	4.7M	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R2	1	33k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R22	1	1k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R3	1	470R	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R4	1	470k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R5	1	150k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_lpg_v21_4hp_front.txt	placement file	R8	1	50k	R0603																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R6, R11, R17, R19, R20, R21	6	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C5, C6, C9, C11	4	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R7, R12, R14, R18	4	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R100, R102	2	10kB	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R10	1	120k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R5	1	150k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R13, R15	2	15k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R22	1	1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C10	1	1n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	D3	1	1n5228 (3.9v Zener)	SOD123								MMSZ5228BT1G		863-MMSZ5228BT1G					DIODE					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C12	1	1u	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R9	1	20k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C3	1	220p	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C1, C2	2	22u	PANASONIC_B								EEE-FT1V220AR		667-EEE-FT1V220AR					POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C4	1	2n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R2	1	33k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C8	1	33p	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R16	1	4.7M	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R1	1	4.7k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	C7	1	4.7n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R3	1	470R	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R4	1	470k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R8	1	50k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	R101	1	50kB	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	IC1	1	DG212CJD	SO16								ADG212AKRZ-REEL		584-ADG212AKRZ-R					CMOS SWITCH					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	J100, J101, J102	3	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	IC2	1	TL074D	SO14								TL074CDR		595-TL074CDR					OP AMP					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	V1	1	VTL5C3/2	VACTROL_5PIN_VTL5C-2															5 Pin Vactrol Dual Resistive Photocoupler					
+acobley/Analog-Voice	AJH_LPG/lpg_v21_4hp_2020-02-12.zip!CAMOutputs/Assembly/lpg_v21_4hp.txt	BOM	SW100	1	submini-2T	SPDT-SUB															SPDT Switch					
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C11, C15, C1, C7, C9, C4, C5	7	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R1	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	J100, J101, J102, J103	4	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R102, R100	2	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R2, R17, R23, R3, R5, R7, R6, R4	8	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R16	1	162k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	IC3	1	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R8, R9	2	200k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R11, R12	2	50k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R101	1	50kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	IC2	1	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R15	1	100	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C3, C2	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	U$1	1	SSM2144	SSOP16	16	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	U1	1	BCM847BS	SOT363	6	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C10	1	560p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R22	1	1M	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	D3	1	1N4148	SOD523	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C13, C14, C12	3	6.8n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R19, R24	2	200R	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R10	1	4.7k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R13	1	22k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R14	1	499R	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C6	1	10n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R25	1	68k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	C8	1	100p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R18	1	33.2k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R21	1	499k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.brd	board	R20	1	1k Temp_co	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C11, C15, C7, C9, C1, C4, C5	7	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R1	1	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	J100, J101, J102, J103	4		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R102, R100	2	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R2, R17, R23, R3, R5, R7, R6, R4	8	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R16	1	162k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	IC3	1		SO08	8	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R8, R9	2	200k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R11, R12	2	50k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R101	1	50kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	IC2	1		SO14	14	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R15	1	100	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C3, C2	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	FRAME1	1			0	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	U$1	1		SSOP16	16	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	U1	1		SOT363	6	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C10	1	560p	C0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R22	1	1M	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	D3	1	1N4148	SOD523	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C13, C14, C12	3	6.8n	C0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R19, R24	2	200R	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R10	1	4.7k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R13	1	22k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R14	1	499R	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C6	1	10n	C0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R25	1	68k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	C8	1	100p	C0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R18	1	33.2k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R21	1	499k	R0603	2	0																		
+acobley/Analog-Voice	AJH_SSI2144/AJH_ss12144_01_4hp.sch	schematic	R20	1	1k Temp_co	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	J101, J100	2	PJ301_THONKICONN8	WQP_PJ_301M8	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R102, R101	2	50k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R21, R8, R9, R14, R17, R12, R18, R16, R25	9	33k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C13, C6, C8	3	220n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C2, C1, C18	3	10u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	D5, D6, D3	3	1N4148	SOD523	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	D4	1	BAT54S	SOT23	3	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	IC2	1	4069D	SO14	14	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C5, C4	2	22u	PANASONIC_C	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C7, C20, C3, C11, C14, C15	6	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	IC1	1	LM1117-5.0	SOT223	4	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C10	1	68p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R11, R4, R3, R6, R10, R28, R26	7	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R5, R13, R29	3	51k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R7, R15, R24, R2, R1	5	1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	IC3	1	LM13700M	SO16	16	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C9, C12, C19, C17	4	1n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R23	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R20, R19	2	4.7k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R100, R103	2	10k	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R30	1	1M	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R27	1	39k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R22	1	200k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	C16	1	18p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	R31	1	1.0k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	J102	1	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	SW1	1	submini-2T	SPDT-SUB	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	IC4	1	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.brd	board	S100	1	SS14D0839VG5PA	SS14D0839VG5PA	0	7	yes			bottom	C & K COMPONENTS	SS14D0839VG5PA		611-SS-14D0839-VG5PA					Slide Switches					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	J101, J100	2		WQP_PJ_301M8	0	3																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R102, R101	2	50k	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R21, R8, R9, R14, R17, R12, R18, R16, R25	9	33k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C13, C6, C8	3	220n	C0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C2, C1, C18	3	10u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	D5, D6, D3	3	1N4148	SOD523	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	D4	1	BAT54S	SOT23	3	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	IC2	1		SO14	14	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C5, C4	2	22u	PANASONIC_C	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C7, C20, C3, C11, C14, C15	6	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	IC1	1	LM1117-5.0	SOT223	4	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C10	1	68p	C0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R11, R4, R3, R6, R10, R28, R26	7	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R5, R13, R29	3	51k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R7, R15, R24, R2, R1	5	1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	IC3	1		SO16	16	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C9, C12, C19, C17	4	1n	C0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R23	1	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R20, R19	2	4.7k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R100, R103	2	10k	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R30	1	1M	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R27	1	39k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R22	1	200k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	C16	1	18p	C0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	R31	1	1.0k	R0603	2	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	J102	1		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	SW1	1	submini-2T	SPDT-SUB	0	3																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	IC4	1		SO08	8	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	S100	1		SS14D0839VG5PA	0	7					C & K COMPONENTS	SS14D0839VG5PA		611-SS-14D0839-VG5PA					Slide Switches					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0.sch	schematic	FRAME1	1			0	0																		
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R31	1	1.0k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R3, R4, R6, R10, R11, R28	6	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R26	1	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C3, C11, C14, C15, C20	5	100n	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C7	1	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R100	1	10k	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R103	1	10k	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R23	1	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C1, C2, C18	3	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C16	1	18p	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R30	1	1M	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	D3, D5, D6	3	1N4148	SOD523															DIODE					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R1, R2, R7, R15, R24	5	1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C9, C12, C17, C19	4	1n	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R22	1	200k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C6, C8, C13	3	220n	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C4, C5	2	22u	PANASONIC_C															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R8, R9, R12, R14, R16, R17, R18, R21, R25	9	33k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R27	1	39k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R19, R20	2	4.7k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	IC2	1	4069D	SO14															Hex INVERTER					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R102	1	50k	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R101	1	50k	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	R5, R13, R29	3	51k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	C10	1	68p	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	D4	1	BAT54S	SOT23															2 Diodes - Cathode-Anode|Cathode-Anode					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	IC1	1	LM1117-5.0	SOT223															800mA and 1A Low Dropout (LDO) Positive Regulator					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	IC3	1	LM13700M	SO16															Dual OTA with buffers					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	J102	1	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	J100	1	PJ301_THONKICONN8	WQP_PJ_301M8																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	J101	1	PJ301_THONKICONN8	WQP_PJ_301M8																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	S100	1	SS14D0839VG5PA	SS14D0839VG5PA							C & K COMPONENTS	SS14D0839VG5PA		611-SS-14D0839-VG5PA					Slide Switches Search Refine aspx Keyword 611 SS 14D0839 VG5PA					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	IC4	1	TL072D	SO08															OP AMP					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/AJH_Wasp_1_0.txt	BOM	SW1	1	submini-2T	SPDT-SUB															SPDT Switch					
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C1, C18, C2	3	10u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C10	1	68p	C0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C11, C14, C15, C20, C3, C7	6	100n	C0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C12, C17, C19, C9	4	1n	C0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C13, C6, C8	3	220n	C0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C16	1	18p	C0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	C4, C5	2	22u	PANASONIC_C																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	D3, D5, D6	3	1N4148	SOD523																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	D4	1	BAT54S	SOT23																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	IC1	1	LM1117-5.0	SOT223																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	IC2	1	4069D	SO14																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	IC3	1	LM13700M	SO16																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	IC4	1	TL072D	SO08																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R1, R15, R2, R24, R7	5	1k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R10, R11, R26, R28, R3, R4, R6	7	100k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R12, R14, R16, R17, R18, R21, R25, R8, R9	9	33k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R13, R29, R5	3	51k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R19, R20	2	4.7k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R22	1	200k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R23	1	10k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R27	1	39k	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R30	1	1M	R0603																				
+acobley/Analog-Voice	AJH_Wasp/AJH_Wasp_1_0_2020-02-24.zip!CAMOutputs/Assembly/PnP_AJH_Wasp_1_0_front.txt	placement file	R31	1	1.0k	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	C11, C12, C1, C6, C7, C4, C5, C17, C16	9	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R1, R7, R3, R15, R11, R16, R20	7	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	IC2, IC5	2	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R4, R5	2	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	J102, J100, J101, J103	4	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	C3, C2	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	D4, D3	2	BAS16W	SOT-323	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	IC3, IC4	2	CEM3310SOIC16	SO16	16	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	C9, C14	2	39n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	C10, C15	2	10n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	C8, C13	2	20n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R8, R6, R2, R12, R14, R10	6	470	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R101, R100, R103, R102	4	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R9, R13	2	24k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R17, R21	2	5.6k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.brd	board	R19, R18	2	1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	C11, C12, C6, C7, C1, C4, C5, C17, C16	9	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R1, R7, R3, R15, R11, R16, R20	7	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	IC2, IC5	2		SO08	8	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R4, R5	2	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	J102, J100, J101, J103	4		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	C3, C2	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	D4, D3	2		SOT-323	3	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	IC3, IC4	2	CEM3310SOIC16	SO16	16	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	C9, C14	2	39n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	C10, C15	2	10n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	C8, C13	2	20n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R8, R6, R2, R12, R14, R10	6	470	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R101, R100, R103, R102	4	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R9, R13	2	24k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	FRAME1	1	f1		0	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R17, R21	2	5.6k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp.sch	schematic	R19, R18	2	1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R4, R5	2	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	C1, C4, C5, C6, C7, C11, C12, C16, C17	9	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R1, R3, R7, R11, R15, R16, R20	7	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R100, R101, R102, R103	4	10kB	ALPS_POT_VERTICAL																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	C10, C15	2	10n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R18, R19	2	1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	C8, C13	2	20n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	C2, C3	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R9, R13	2	24k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	C9, C14	2	39n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R2, R6, R8, R10, R12, R14	6	470	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	R17, R21	2	5.6k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	D3, D4	2	BAS16W	SOT-323																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	IC3, IC4	2	CEM3310SOIC16	SO16															CEM 3310 VCEG					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	J100, J101, J102, J103	4	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/AJH_as3310_DUAL_ASR_02_4hp.txt	BOM	IC2, IC5	2	TL072D	SO08															OP AMP					
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	C1, C11, C12, C16, C17, C4, C5, C6, C7	9	100n	C0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	C10, C15	2	10n	C0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	C13, C8	2	20n	C0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	C14, C9	2	39n	C0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	C2, C3	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	D3, D4	2	BAS16W	SOT-323																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	IC2, IC5	2	TL072D	SO08																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	IC3, IC4	2	CEM3310SOIC16	SO16																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R1, R11, R15, R16, R20, R3, R7	7	10k	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R10, R12, R14, R2, R6, R8	6	470	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R13, R9	2	24k	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R17, R21	2	5.6k	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R18, R19	2	1k	R0603																				
+acobley/Analog-Voice	AJH_as3310_DUAL_ASR/AJH_as3310_DUAL_ASR_02_4hp_2020-02-12.zip!CAMOutputs/Assembly/PnP_AJH_as3310_DUAL_ASR_02_4hp_front.txt	placement file	R4, R5	2	100k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	C9, C10, C1, C6, C7, C4, C5	7	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R1	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	J102, J103, J100, J101	4	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R100, R102, R101	3	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R3, R15, R16, R4, R6, R8, R7, R10, R5, R20, R19, R22, R21	13	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R13	1	91k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	IC3	1	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R9	1	200k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R11	1	68k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R23	1	51.1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R18, R17	2	1.8k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	C8	1	1uF	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R12	1	20k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	IC2	1	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R14	1	100	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	C3, C2	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	R2	1	62k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	IC4	1	CEM3320_UNFOLDEDQFN	QFN24	25	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.brd	board	C14, C13, C11, C12	4	300pF	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	C9, C10, C6, C7, C1, C4, C5	7	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R1	1	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	J102, J103, J100, J101	4		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R100, R102, R101	3	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R3, R15, R16, R4, R6, R8, R7, R10, R5, R20, R19, R22, R21	13	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R13	1	91k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	IC3	1		SO08	8	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R9	1	200k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R11	1	68k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R23	1	51.1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R18, R17	2	1.8k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	C8	1	1uF	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R12	1	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	IC2	1		SO14	14	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R14	1	100	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	C3, C2	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	R2	1	62k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	IC4	1		QFN24	25	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp.sch	schematic	C14, C13, C11, C12	4	300pF	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R17, R18	2	1.8k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R14	1	100	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R3, R4, R5, R6, R7, R8, R10, R15, R16, R19, R20, R21, R22	13	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	C1, C4, C5, C6, C7, C9, C10	7	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R1	1	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R100, R101, R102	3	10kB	ALPS_POT_VERTICAL																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	C8	1	1uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R9	1	200k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R12	1	20k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	C2, C3	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	C11, C12, C13, C14	4	300pF	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R23	1	51.1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R2	1	62k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R11	1	68k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	R13	1	91k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	IC4	1	CEM3320_UNFOLDEDQFN	QFN24																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	J100, J101, J102, J103	4	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	IC3	1	TL072D	SO08															OP AMP					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/AJH_as3320_HPF_03_4hp.txt	BOM	IC2	1	TL074D	SO14															OP AMP					
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	C1, C10, C4, C5, C6, C7, C9	7	100n	C0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	C11, C12, C13, C14	4	300pF	C0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	C2, C3	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	C8	1	1uF	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	IC2	1	TL074D	SO14																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	IC3	1	TL072D	SO08																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	IC4	1	CEM3320_UNFOLDEDQFN	QFN24																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R1	1	10k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R10, R15, R16, R19, R20, R21, R22, R3, R4, R5, R6, R7, R8	13	100k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R11	1	68k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R13	1	91k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R14	1	100	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R17, R18	2	1.8k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R2	1	62k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R23	1	51.1k	R0603																				
+acobley/Analog-Voice	AJH_as3320_HPF/AJH_as3320_HPF_03_4hp_2020-01-07.zip!CAMOutputs/Assembly/PnP_AJH_as3320_HPF_03_4hp_front.txt	placement file	R9	1	200k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	V-OCT, FM_IN, SIGNALIN, OUTPUT	4	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R1, R5, R4	3	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R6, R11, R8, R7, R3, R2, R28, R32, R29, R21, R12, R18, R22	13	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R10, R19, R20	3	91k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	IC1, IC4	2	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R31	1	200k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	IC2	1	CEM3320	DIL18	0	18	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	C7, C8, C10, C15	4	300pF	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R17, R13	2	220k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R25	1	68K	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R27	1	51.1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R26, R24	2	1.8k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	C12	1	1uF	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R9	1	20k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R34	1	100	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R35	1	62k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	C5, C6, C3, C4, C11, C1, C2	7	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	R23	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.brd	board	C13, C14	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	V-OCT, FM_IN, SIGNALIN, OUTPUT	4		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R1, R5, R4	3	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R6, R11, R8, R7, R3, R2, R28, R32, R29, R21, R12, R18, R22	13	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R10, R19, R20	3	91k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	IC1, IC4	2		SO14	14	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R31	1	200k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	IC2	1	CEM3320	DIL18	0	18																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	C7, C8, C10, C15	4	300pF	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R17, R13	2	220k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R25	1	68K	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R27	1	51.1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R26, R24	2	1.8k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	C12	1	1uF	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R9	1	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R34	1	100	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R35	1	62k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	C5, C6, C3, C4, C11, C1, C2	7	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	R23	1	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp.sch	schematic	C13, C14	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R24, R26	2	1.8k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R34	1	100	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R12, R18, R21, R22	4	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R2, R3, R6, R7, R8, R11, R28, R29, R32	9	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	C1, C2, C3, C4, C5, C6, C11	7	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R23	1	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R1, R4, R5	3	10kB	ALPS_POT_VERTICAL																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	C12	1	1uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R31	1	200k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R9	1	20k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R13, R16, R17	3	220k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	C13, C14	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	C7, C8, C9, C10	4	300pF	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R25	1	49.9k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R27	1	51.1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R35	1	62k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R14, R15, R19, R20	4	91k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	R10	1	91k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	IC2	1	CEM3320QFN24	QFN24															CEM 3330 VCF					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	J1, J2, J3, J4	4	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	IC1	1	TL072D	SO08															OP AMP					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/AJH_as3320_21_4hp.txt	BOM	IC4	1	TL074D	SO14															OP AMP					
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	C1, C11, C2, C3, C4, C5, C6	7	100n	C0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	C10, C7, C8, C9	4	300pF	C0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	C12	1	1uF	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	C13, C14	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	IC1	1	TL072D	SO08																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	IC2	1	CEM3320QFN24	QFN24																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	IC4	1	TL074D	SO14																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R10, R14, R15, R19, R20	5	91k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R11, R12, R18, R2, R21, R22, R28, R29, R3, R32, R6, R7, R8	13	100k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R13, R16, R17	3	220k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R23	1	10k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R24, R26	2	1.8k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R25	1	49.9k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R27	1	51.1k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R31	1	200k	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R34	1	100	R0603																				
+acobley/Analog-Voice	AJH_as3320_LPF/AJH_as3320_21_4hp_2020-03-30.zip!CAMOutputs/Assembly/PnP_AJH_as3320_21_4hp_front.txt	placement file	R35	1	62k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C6, C7, C19, C26, C3, C20, C27, C10, C8, C9, C11, C4, C5, C16	14	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C1, C2	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	IC5	1	CEM3340SOIC16	SO16	16	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R1	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	SYNC_SW, FM_SW	2	submini-3T	SPDT-SUB	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	SYNC_IN, V_OCT, S_OUT, PWM_IN, FM_IN, P_OUT, T_OUT	7	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C18, C25, C17	3	10u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R41, R30, R42	3	100	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	OSC_SCALE	1	10k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	OSC_HI	1	20k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	FM_MOD, PWM, PW	3	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	OSC_FINE, OSC_COARSE	2	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R7, R8, R11, R13, R12, R14, R16, R26, R36, R22, R20, R39, R40, R5, R4, R32, R29, R28, R33, R2, R6	21	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R3, R18, R24	3	1M	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R10	1	100k 0.1%	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	IC4, IC7, IC2, IC3, IC6	5	TL072D	SO08	8	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	D3	1	BAS16W	SOT-323	3	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C24, C13, C12	3	10n	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R27, R34, R38	3	47k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R37	1	49.9k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R31	1	120k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C15, C28, C14	3	1nF C0G	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R35	1	51k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R23, R21	2	470	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R17	1	360k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R15	1	24k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R9	1	5.6k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R19	1	1.8k	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	R25	1	1.5M	R0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.brd	board	C23, C21, C22, C29	4	18p	C0603	2	0	yes			top														
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	IC5	1	CEM3340SOIC16	SO16	16	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C19, C26, C20, C27, C6, C7, C3, C10, C8, C9, C11, C4, C5, C16	14	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C2, C1	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R1	1	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	SYNC_SW, FM_SW	2	submini-3T	SPDT-SUB	0	3																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	SYNC_IN, V_OCT, S_OUT, PWM_IN, FM_IN, P_OUT, T_OUT	7		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C18, C25, C17	3	10u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R41, R30, R42	3	100	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	OSC_SCALE	1	10k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	OSC_HI	1	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	FM_MOD, PWM, PW	3	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	OSC_FINE, OSC_COARSE	2	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R7, R8, R11, R13, R12, R14, R16, R26, R36, R22, R20, R39, R40, R5, R4, R32, R29, R28, R33, R2, R6	21	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R3, R18, R24	3	1M	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R10	1	100k 0.1%	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	IC4, IC7, IC2, IC3, IC6	5		SO08	8	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	D3	1		SOT-323	3	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C24, C13, C12	3	10n	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R27, R34, R38	3	47k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R37	1	49.9k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R31	1	120k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C15, C28, C14	3	1nF C0G	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R35	1	51k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R23, R21	2	470	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R17	1	360k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R15	1	24k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R9	1	5.6k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R19	1	1.8k	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	R25	1	1.5M	R0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20.sch	schematic	C23, C21, C22, C29	4	18p	C0603	2	0																		
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R25	1	1.5M	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R19	1	1.8k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R30, R41, R42	3	100	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R2, R4, R5, R6, R7, R8, R11, R12, R13, R14, R16, R20, R22, R26, R28, R29, R32, R33, R36, R39, R40	21	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R10	1	100k 0.1%	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C3, C4, C5, C6, C7, C8, C9, C10, C11, C16, C19, C20, C26, C27	14	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	OSC_SCALE	1	10k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R1	1	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	OSC_COARSE, OSC_FINE	2	10kB	ALPS_POT_VERTICAL																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	FM_MOD, PW, PWM	3	10kB	ALPS_POT_VERTICAL_PS																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C24	1	10n	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C12, C13	2	10n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C17, C18, C25	3	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R31	1	120k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C21, C22, C23, C29	4	18p	C0603															CAPACITOR, European symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R3, R18, R24	3	1M	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C14, C15, C28	3	1nF C0G	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	OSC_HI	1	20k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	C1, C2	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R15	1	24k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R17	1	360k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R21, R23	2	470	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R27, R34, R38	3	47k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R37	1	49.9k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R9	1	5.6k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	R35	1	51k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	D3	1	BAS16W	SOT-323																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	IC5	1	CEM3340SOIC16	SO16															CEM 3340 VCO					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	FM_IN, PWM_IN, P_OUT, SYNC_IN, S_OUT, T_OUT, V_OCT	7	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	IC2, IC3, IC4, IC6, IC7	5	TL072D	SO08															OP AMP					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/AJH_as3340_20.txt	BOM	FM_SW, SYNC_SW	2	submini-3T	SPDT-SUB															SPDT Switch					
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C1, C2	2	22u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C10, C11, C16, C19, C20, C26, C27, C3, C4, C5, C6, C7, C8, C9	14	100n	C0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C12, C13, C24	3	10n	C0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C14, C15, C28	3	1nF C0G	C0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C17, C18, C25	3	10u	PANASONIC_B																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	C21, C22, C23, C29	4	18p	C0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	D1, D2	2	1N5819HW	SOD123																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	D3	1	BAS16W	SOT-323																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	IC1	1	LM4040 5.0V	DBZ_R-PDSO-G3																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	IC2, IC3, IC4, IC6, IC7	5	TL072D	SO08																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	IC5	1	CEM3340SOIC16	SO16																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R1	1	10k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R10	1	100k 0.1%	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R11, R12, R13, R14, R16, R2, R20, R22, R26, R28, R29, R32, R33, R36, R39, R4, R40, R5, R6, R7, R8	21	100k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R15	1	24k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R17	1	360k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R18, R24, R3	3	1M	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R19	1	1.8k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R21, R23	2	470	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R25	1	1.5M	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R27, R34, R38	3	47k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R30, R41, R42	3	100	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R31	1	120k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R35	1	51k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R37	1	49.9k	R0603																				
+acobley/Analog-Voice	AJH_as3340_VCO/AJH_as3340_20_2019-12-17.zip!CAMOutputs/Assembly/PnP_AJH_as3340_20_front.txt	placement file	R9	1	5.6k	R0603																				
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C10, C12	2	10u	PANASONIC_A	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C11, C15, C16, C17, C2, C20, C21, C23, C25, C3, C4, C5, C18, C27, C1, C28, C29	17	100n	C0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C22, C8	2	1n	C0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C24, C6	2	4.7u	PANASONIC_A	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C7, C14, C13	3	18p	C0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C9	1	100u	PANASONIC_A	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	D1	1	1N4148	SOD123	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	D2, D3	2	1N5819HW	SOD123	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC1	1	LM4040 4.1V	DBZ_R-PDSO-G3	3	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC2, IC10	2	TL074D	SO14	14	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC3	1	MCP4822SO08	SO08	8	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC5	1	74HC595D	SO16	16	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC6	1	74HC165N	SO16	16	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC7	1	MCP6002	SO08	8	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC9	1	ATMEGA644A	TQFP44	44	0	yes			bottom		ATMEGA644PV-10AU					OC_FARNELL: 1455123 | OC_NEWARK: 58M3748							
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	J1, J10, J2, J3, J4, J5, J6, J8, J9, J11	10	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			top														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	J7	1	M05X2PTH	AVR_ICSP	0	10	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	LED1, LED2, LED3, LED4, LED5, LED6	6		LED3MM	0	2	yes			top														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	OK1	1	6N137SMT	DIL8-SMD	8	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	Q1	1	MMBT3904	SOT23-BEC	3	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R10	1	82k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R11	1	62k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R12, R32	2	47k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R13	1	5k	RTRIM3296W	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R15, R16	2	150k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R17, R5, R6, R26, R36, R37, R38, R39, R40, R41, R1	11	10k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R18, R29, R31, R33, R46, R47, R52, R53, R56, R57, R58, R59	12	100k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R19, R20, R21, R22, R23, R24, R25, R27, R3	9	220	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R2, R34, R35	3	470	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R28	1	33k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R30	1	1M	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R9	1	20k	RTRIM3296W	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	SW1	1	Encoder	ALPS_EC12E_SW	0	7	yes			top														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	U1	1	ISP	2X3	0	6	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	Q2	1	20MHz	HC49UP	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	C26, C19	2	22u	PANASONIC_C	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC8	1	LM1117-5.0	SOT223	4	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	S1, S2, S3, S4, S5, S6	6		TACTILE-PTH	0	4	yes			top														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	DS1	1	NHD-C0216AZ-FSW-GBW	NHDC0216AZFSWGBW	0	16	yes			top	Newhaven Display	NHD-C0216AZ-FSW-GBW		763-C0216AZ-FSW-GBW					LCD Character Display Modules & Accessories STN-GRAY Transfl 54.7 x 25.3 x 5.5					
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R42	1	220R	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R43	1	5k	RTRIM3339P	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	U$1	1		WQP_PJ_301M8	0	3	yes			top														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	IC4	1	LM4040DIM3-5.0V	DBZ_R-PDSO-G3	3	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R7, R8, R54, R55	4	100k	RTRIM3296W	0	3	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R4, R14, R44, R45	4	100k 0.1%	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R48, R49, R50, R51	4	51	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R60	1	1k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.brd	board	R61	1	1.5k	R0603	2	0	yes			bottom														
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C20, C16, C11, C21, C17, C15, C2, C4, C5, C25, C23, C3, C18, C27, C1, C28, C29	17	100n	C0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	FRAME6, FRAME5, FRAME1, FRAME7, FRAME3, FRAME9, FRAME4, FRAME10	8			0	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC5	1	74HC595D	SO16	16	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R19, R20, R21, R22, R23, R25, R27, R3, R24	9	220	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6	6		LED3MM	0	2																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	SW1	1	Encoder	ALPS_EC12E_SW	0	7																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R18, R31, R33, R29, R46, R47, R52, R53, R56, R57, R58, R59	12	100k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R17, R5, R6, R26, R36, R37, R38, R39, R40, R41, R1	11	10k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	D1	1	1N4148	SOD123	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC6	1	74HC165N	SO16	16	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	J10, J1, J2, J3, J5, J4, J6, J8, J9, J11	10		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC3	1	MCP4822SO08	SO08	8	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C6, C24	2	4.7u	PANASONIC_A	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R11	1	62k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R15, R16	2	150k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C7, C14, C13	3	18p	C0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC2, IC10	2	TL074D	SO14	14	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R9	1	20k	RTRIM3296W	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R12, R32	2	47k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R10	1	82k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R13	1	5k	RTRIM3296W	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC7	1	MCP6002	SO08	8	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R30	1	1M	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R28	1	33k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C8, C22	2	1n	C0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C9	1	100u	PANASONIC_A	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R34, R35, R2	3	470	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC1	1	LM4040 4.1V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	OK1	1		DIL8-SMD	8	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	Q1	1	MMBT3904	SOT23-BEC	3	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C12, C10	2	10u	PANASONIC_A	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	D2, D3	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	J7	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC9	1		TQFP44	44	0						ATMEGA644PV-10AU					OC_FARNELL: 1455123 | OC_NEWARK: 58M3748							
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	U1	1	ISP	2X3	0	6																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	Q2	1	20MHz	HC49UP	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	C26, C19	2	22u	PANASONIC_C	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC8	1	LM1117-5.0	SOT223	4	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	S1, S2, S3, S4, S5, S6	6		TACTILE-PTH	0	4																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	DS1	1		NHDC0216AZFSWGBW	0	16					Newhaven Display	NHD-C0216AZ-FSW-GBW		763-C0216AZ-FSW-GBW					LCD Character Display Modules & Accessories STN-GRAY Transfl 54.7 x 25.3 x 5.5					
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R42	1	220R	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R43	1	5k	RTRIM3339P	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	U$1	1		WQP_PJ_301M8	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	IC4	1	LM4040DIM3-5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R7, R8, R54, R55	4	100k	RTRIM3296W	0	3																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R4, R14, R44, R45	4	100k 0.1%	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R48, R49, R50, R51	4	51	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R60	1	1k	R0603	2	0																		
+acobley/Analog-Voice	AJH_module_tester/AJH_module_tester-v02_11.sch	schematic	R61	1	1.5k	R0603	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	V-OCT, OUTPUT, OUTPUT1, V-OCT1, RES-1, RES-2, IN_MIX	7	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R5-F1, R4-RES1, R55-RES2, R1-F2	4	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R6, R11, R8, R28, R32, R29, R14, R16, R36, R38, R2, R7, R59, R70, R72	15	100k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R10, R15, R37, R3	4	91k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	IC1, IC4, IC7, IC9, IC8	5	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R31	1	200k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R9, R60	2	20k	RTRIM3296X	0	3	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R35, R61	2	62k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	C5, C6, C3, C4, C1, C2, C25, C26, C27, C28, C29, C30, C31, C32	14	100n	C0805K	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R23	1	10k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	C11	1	100n	GMSN_C0805K	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	C13, C14	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	IC5	1	CEM3320	DIL18	0	18	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	C9, C16, C17, C19	4	300pF	C0805K	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R30, R33	2	220k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R39	1	137K	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R40	1	51.1k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R41, R42	2	1.8k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	C18	1	1uF	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R34, R57, R79	3	100	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	U$2, U$3, U$4, U$5	4		MOUNTING_HOLE	0	0	no			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	LED1	1	LED_RG_SMD_REV	LSG_T77K	4	0	yes			bottom							RS-PART: 915-4828							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R1	1	330	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	LED2	1	LED_RG_SMD_REV	LSG_T77K	4	0	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R4	1	330	GMSN_M0805	2	0	yes			top							RS-PART: 915-4828							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	IN1, IN2, IN3	3	GMSN_SOCKET_MONO_3.5MMPJ301M-12	GMSN_PJ301M-12	0	3	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	IN1LEVEL, IN2LEVEL, IN3LEVEL, IN_GAIN	4	100K	POT	0	5	yes			bottom														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R5	1	50k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R55, R56	2	150k	R0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R62	1	5	R0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	POWER	1	SMD	2X5-SHROUDED_SMD	10	0	yes			top							RS-PART: 828-1783							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	R69, R71	2	100k	R0805	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	D4, D3	2	1N4001	SMADIODE	2	0	yes			top														
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.brd	board	D5, D6	2	5.1V	SOT23	3	0	yes			top							RS-PART: 816-7962							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	V-OCT, OUTPUT, OUTPUT1, V-OCT1, RES-1, RES-2, IN_MIX	7		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R5-F1, R4-RES1, R55-RES2, R1-F2	4	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R6, R11, R8, R28, R32, R29, R14, R16, R36, R38, R2, R7, R59, R70, R72	15	100k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R10, R15, R37, R3	4	91k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	IC1, IC4, IC7, IC9, IC8	5		SO14	14	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R31	1	200k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R9, R60	2	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R35, R61	2	62k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	C5, C6, C3, C4, C1, C2, C25, C26, C27, C28, C29, C30, C31, C32	14	100n	C0805K	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R23	1	10k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	C11	1	100n	GMSN_C0805K	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	C13, C14	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	IC5	1	CEM3320	DIL18	0	18																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	C9, C16, C17, C19	4	300pF	C0805K	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R30, R33	2	220k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R39	1	137K	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R40	1	51.1k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R41, R42	2	1.8k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	C18	1	1uF	PANASONIC_B	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R34, R57, R79	3	100	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	LED1	1	LED_RG_SMD_REV	LSG_T77K	4	0											RS-PART: 915-4828							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R1	1	330	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	LED2	1	LED_RG_SMD_REV	LSG_T77K	4	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R4	1	330	GMSN_M0805	2	0											RS-PART: 915-4828							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	IN1, IN2, IN3	3	GMSN_SOCKET_MONO_3.5MMPJ301M-12	GMSN_PJ301M-12	0	3																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	IN1LEVEL, IN2LEVEL, IN3LEVEL, IN_GAIN	4	100K	POT	0	5																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R5	1	50k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R55, R56	2	150k	R0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R62	1	5	R0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	POWER	1	SMD	2X5-SHROUDED_SMD	10	0											RS-PART: 828-1783							
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	R69, R71	2	100k	R0805	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	D4, D3	2	1N4001	SMADIODE	2	0																		
+acobley/Analog-Voice	AS3320-24BP/as3320-24BP.sch	schematic	D5, D6	2	5.1V	SOT23	3	0											RS-PART: 816-7962							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	V-OCT, OUTPUT, OUTPUT1, OUTPUT2, V-OCT1, V-OCT2, RES-1, RES-2, RES-3	9	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R5-F1, R4-RES1, R55-RES2, R56-RES3, R1-F2, R62-F3	6	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R6, R11, R8, R28, R32, R29, R21, R12, R18, R22, R14, R16, R36, R38, R43, R45, R48, R50, R2, R7, R59, R63, R65, R66, R5, R70, R72	27	100k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R10, R19, R20, R15, R37, R44, R49, R3, R64	9	91k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	IC1, IC4, IC7, IC9	4	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R31	1	200k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	IC2, IC5, IC6	3	CEM3320	DIL18	0	18	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C7, C8, C15, C9, C16, C17, C19, C20, C21, C22	10	300pF	C0805K	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C10, C24	2	300pF	GMSN_C0805K	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R17, R13, R30, R33, R46, R47	6	220k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R25, R39, R51	3	137K	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R27, R40, R52	3	51.1k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R26, R24, R41, R42, R53, R54	6	1.8k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C12, C18, C23	3	1uF	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R9, R60, R67	3	20k	RTRIM3296X	0	3	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R35, R61, R68	3	62k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C5, C6, C3, C4, C1, C2, C25, C26, C27, C28, C29, C30, C31, C32	14	100n	C0805K	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R23	1	10k	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C11	1	100n	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	C13, C14	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R34, R57, R58	3	100	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	U$2, U$3, U$4, U$5	4		MOUNTING_HOLE	0	0	no			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	LED1	1	LED_RG_SMD_REV	LSG_T77K	4	0	yes			bottom							RS-PART: 915-4828							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R1	1	330	GMSN_M0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	LED2	1	LED_RG_SMD_REV	LSG_T77K	4	0	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R4	1	330	GMSN_M0805	2	0	yes			top							RS-PART: 915-4828							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	IN1, IN2, IN3	3		S_JACK	0	3	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	IN1LEVEL, IN2LEVEL, IN3LEVEL	3	100K	POT	0	5	yes			bottom														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	R55, R56, R62, R69, R71, R73, R74	7	100k	R0805	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	POWER	1	SMD	2X5-SHROUDED_SMD	10	0	yes			top							RS-PART: 828-1783							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	D4, D3, D7	3	1N4001	SMADIODE	2	0	yes			top														
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.brd	board	D5, D6, D8	3	5.1V	SOT23	3	0	yes			top							RS-PART: 816-7962							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	V-OCT, OUTPUT, OUTPUT1, OUTPUT2, V-OCT1, V-OCT2, RES-1, RES-2, RES-3	9		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R5-F1, R4-RES1, R55-RES2, R56-RES3, R1-F2, R62-F3	6	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R6, R11, R8, R28, R32, R29, R21, R12, R18, R22, R14, R16, R36, R38, R43, R45, R48, R50, R2, R7, R59, R63, R65, R66, R5, R70, R72	27	100k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R10, R19, R20, R15, R37, R44, R49, R3, R64	9	91k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	IC1, IC4, IC7, IC9	4		SO14	14	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R31	1	200k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	IC2, IC5, IC6	3	CEM3320	DIL18	0	18																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C7, C8, C15, C9, C16, C17, C19, C20, C21, C22	10	300pF	C0805K	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C10, C24	2	300pF	GMSN_C0805K	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R17, R13, R30, R33, R46, R47	6	220k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R25, R39, R51	3	137K	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R27, R40, R52	3	51.1k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R26, R24, R41, R42, R53, R54	6	1.8k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C12, C18, C23	3	1uF	PANASONIC_B	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R9, R60, R67	3	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R35, R61, R68	3	62k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C5, C6, C3, C4, C1, C2, C25, C26, C27, C28, C29, C30, C31, C32	14	100n	C0805K	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R23	1	10k	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C11	1	100n	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	C13, C14	2	22u	PANASONIC_B	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R34, R57, R58	3	100	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	LED1	1	LED_RG_SMD_REV	LSG_T77K	4	0											RS-PART: 915-4828							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R1	1	330	GMSN_M0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	LED2	1	LED_RG_SMD_REV	LSG_T77K	4	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R4	1	330	GMSN_M0805	2	0											RS-PART: 915-4828							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	IN1, IN2, IN3	3		S_JACK	0	3																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	IN1LEVEL, IN2LEVEL, IN3LEVEL	3	100K	POT	0	5																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	R55, R56, R62, R69, R71, R73, R74	7	100k	R0805	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	POWER	1	SMD	2X5-SHROUDED_SMD	10	0											RS-PART: 828-1783							
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	D4, D3, D7	3	1N4001	SMADIODE	2	0																		
+acobley/Analog-Voice	as3320-Vowel/as3320-Vowel-1.sch	schematic	D5, D6, D8	3	5.1V	SOT23	3	0											RS-PART: 816-7962							
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R1, R4, R5	3	10kB	ALPS_POT_VERTICAL																				
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	FM_IN, OUTPUT, SIGNALIN, V-OCT	4	PJ301_THONKICONN6	WQP_PJ_301M6																				
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	C1, C2, C3, C4, C5, C6, C11	7	100n	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	C7, C8, C10, C15	4	300pF	C0603															CAPACITOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	IC2	1	CEM3320	DIL18															CEM 3330 VCF					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	JP1	1	M05X2PTH	AVR_ICSP															Header 5x2					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	IC1, IC4	2	TL074D	SO14															OP AMP					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	C12	1	1uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	C13, C14	2	22u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R24, R26	2	1.8k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R34	1	100	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R2, R3, R6, R7, R8, R11, R28, R29, R32	9	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R12, R18, R21, R22	4	100k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R23	1	10k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R31	1	200k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R13, R17	2	220k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R27	1	51.1k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R35	1	62k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R25	1	68K	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R10	1	91k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R19, R20	2	91k	R0603															RESISTOR, American symbol					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass-Bom.csv	BOM	R9	1	20k	RTRIM3296X															Trimm resistor					
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	V-OCT, FM_IN, SIGNALIN, OUTPUT	4	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R1, R5, R4	3	10kB	ALPS_POT_VERTICAL	0	5	yes			bottom														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R6, R11, R8, R7, R3, R2, R28, R32, R29, R21, R12, R18, R22	13	100k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R10, R19, R20	3	91k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	IC1, IC4	2	TL074D	SO14	14	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R31	1	200k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	IC2	1	CEM3320	DIL18	0	18	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	C7, C8, C10, C15	4	300pF	C0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R17, R13	2	220k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R25	1	68K	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R27	1	51.1k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R26, R24	2	1.8k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	C12	1	1uF	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R9	1	20k	RTRIM3296X	0	3	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R34	1	100	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R35	1	62k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	C5, C6, C3, C4, C11, C1, C2	7	100n	C0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	R23	1	10k	R0603	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.brd	board	C13, C14	2	22u	PANASONIC_B	2	0	yes			top														
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	V-OCT, FM_IN, SIGNALIN, OUTPUT	4		WQP_PJ_301M6	0	3																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R1, R5, R4	3	10kB	ALPS_POT_VERTICAL	0	5																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R6, R11, R8, R7, R3, R2, R28, R32, R29, R21, R12, R18, R22	13	100k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R10, R19, R20	3	91k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	IC1, IC4	2		SO14	14	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R31	1	200k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	IC2	1	CEM3320	DIL18	0	18																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	C7, C8, C10, C15	4	300pF	C0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R17, R13	2	220k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R25	1	68K	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R27	1	51.1k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R26, R24	2	1.8k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	C12	1	1uF	PANASONIC_B	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R9	1	20k	RTRIM3296X	0	3																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R34	1	100	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R35	1	62k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	C5, C6, C3, C4, C11, C1, C2	7	100n	C0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	IC3	1	LM4040 5.0V	DBZ_R-PDSO-G3	3	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	R23	1	10k	R0603	2	0																		
+acobley/Analog-Voice	as3320_BP/as3320-Bandpass.sch	schematic	C13, C14	2	22u	PANASONIC_B	2	0																		

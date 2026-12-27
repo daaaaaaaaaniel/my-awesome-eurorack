@@ -12,9 +12,9 @@ import ibom
 import kicad
 import tables
 from common import archive_parts
-from common import (DOCS, EXTRACT, MISSED, REPORT, SAVED, Problem, Reading, Words, atomic,
-                    code_stamp, digest, encode, index, inputs, message, options, parallel,
-                    pending, read_json, read_table, saved_name, state_dir, tsv)
+from common import (DOCS, EXTRACT, MISSED, REPORT, SAVED, Problem, Reading, Words,
+                    code_stamp, digest, index, inputs, message, options, parallel,
+                    pending, read_state, read_table, saved_name, state_dir, tsv, write_state)
 from sources import exclusion, extension, load_member
 
 
@@ -57,7 +57,7 @@ class Reader:
         self.words = Words()
         self.stamps = dependencies(self.words)
         self.index = {r['path']:r for r in index(root,repo)}
-        found = read_json(folder/'find.json',{})
+        found = read_state(folder/'find.json',{})
         if found.get('rules')!=digest(rules):
             raise Problem("agent paths changed or find state missing, run find first")
         self.layers = {m['path']:m['layer'] for s in found['sources'].values()
@@ -85,7 +85,7 @@ class Reader:
             out.warnings.add(doc['reason'])
         ext = extension(path)
         if kind in ('BOM','placement file'):
-            plan = read_json(pending(self.folder,path,kind),None)
+            plan = read_state(pending(self.folder,path,kind),None)
             if plan is None:
                 plans,_ = tables.inspect_tables(load(path),path,ext,self.words,self.rules)
                 if kind not in plans:
@@ -171,7 +171,7 @@ def output(repo,results):
 def extract_repo(repo,root,out,rules,docs):
     folder = state_dir(out,repo)
     reader = Reader(root,folder,repo,rules)
-    old = read_json(folder/'extract.json',[])
+    old = read_state(folder/'extract.json',[])
     by_path = defaultdict(list)
     for entry in old:
         by_path[entry['path']].append(entry)
@@ -189,14 +189,14 @@ def extract_repo(repo,root,out,rules,docs):
             results.append(reader.attempt(doc,previous))
     reports,rows = output(repo,results)
     tsv(out/'saved'/saved_name(repo),SAVED,rows)
-    atomic(folder/'extract.json', encode(results))
+    write_state(folder/'extract.json',results)
     for temp in (folder/'pending').glob('*'):
         temp.unlink(missing_ok=True)
     return reports
 
 
 def run(root,out):
-    repos = read_json(out/'.state'/'repos.json',None)
+    repos = read_state(out/'.state'/'repos.json',None)
     if repos is None or not (out/'documents.tsv').is_file():
         raise Problem('missing document list or repo list, run find.py first')
     _,_,rules,repos = inputs(root,repos)
@@ -215,16 +215,16 @@ def run(root,out):
         else:
             reports[repo]=result
     for repo in failed:
-        entries = read_json(state_dir(out,repo)/'extract.json',[])
+        entries = read_state(state_dir(out,repo)/'extract.json',[])
         reports[repo] = output(repo,entries)[0]
     rows = [r for repo in repos for r in reports[repo]]
     tsv(out/'extraction-report.tsv',EXTRACT,rows)
     manifest = out/'.state'/'saved-files.json'
     names = [saved_name(r) for r in repos]
-    for name in set(read_json(manifest,[]))-set(names):
+    for name in set(read_state(manifest,[]))-set(names):
         if '/' not in name and name.endswith('.tsv'):
             (out/'saved'/name).unlink(missing_ok=True)
-    atomic(manifest,encode(names))
+    write_state(manifest,names)
     tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
     count = sum(r.get('components',0) for r in rows)
     print(f'{len(rows)} assigned entries, {count} saved rows, {len(failed)} failed repos')

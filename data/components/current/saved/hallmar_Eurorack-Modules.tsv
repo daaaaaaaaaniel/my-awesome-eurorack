@@ -1,0 +1,893 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	L1	1	33u	Inductor_SMD:L_1206_3216Metric	2	0	yes	SMD		top									Inductor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	L2, L6	2	33u	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U6	1	TL072	Package_SO:SO-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top									SO, 8 Pin (https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U8	1	PCM5100	Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm	20	0	yes	SMD		top									TSSOP, 20 Pin (JEDEC MO-153 Var AC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U10, U9	2	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C1, C4, C15, C16, C18, C19, C20, C25, C26, C27, C28, C29, C36, C37, C46, C45, C17, C3, C39, C43, C51, C52, C11	23	100n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C2, C14, C44, C5	4	100u	Capacitor_SMD:C_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic nonpolar, 5.0x5.8mm					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C6, C7, C10	3	22u	Capacitor_SMD:C_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic nonpolar, 5.0x5.8mm					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C8, C9, C32, C33, C42, C35, C38, C40, C41, C34	10	1n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C21, C23	2	10u	Capacitor_SMD:C_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic nonpolar, 5.0x5.8mm					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C22, C24	2	2.2u	Capacitor_SMD:C_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic nonpolar, 5.0x5.8mm					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C30, C31	2	100p	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	D3	1	1N4148	Diode_SMD:D_0805_2012Metric	2	0	yes	SMD		top									Diode SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	D1, D2	2	STPS1L30U	Diode_SMD:D_SMB	2	0	yes	SMD		top									Diode SMB (DO-214AA)					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	IC1	1	741G17DBV	Package_TO_SOT_SMD:SOT-23-5_HandSoldering	5	0	yes	SMD		top									5-pin SOT23 package					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J6	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD	10	0	yes	SMD		top									surface-mounted straight pin header, 2x05, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J10	1	Conn_01x10_Female	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical_SMD	10	0	yes	SMD		top									surface-mounted straight socket strip, 2x05, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	L4, L5, L7, L3	4	BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	L8, L9, L10, L11	4	BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R1	1	220	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R3, R2, R54, R55, R38, R41	6	1k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R4	1	470	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R8, R7	2	2.2k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R10, R40, R9, R82, R83, R84, R85, R86, R87, R88, R89	11	10k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R11, R13, R28, R17, R23, R25, R26, R15, R66, R68	10	200k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R12, R14, R29, R18, R24, R27, R16, R67, R69	9	100k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R19, R20, R34, R22, R31, R32, R33, R21, R70, R71	10	66.5k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R50	1	33	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U11, U2	2	NCP1117-3.3_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U1, U5	2	L7805	Package_TO_SOT_SMD:TO-252-2	3	0	yes	SMD		top									TO-252 / DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U3	1	6N138	VesturSynthesis:DIL8-SMD	8	0	yes	THT		top									<b>Dual  In Line SMD</b> 8 pol.<p>\nSource: LITE-ON ELECTRONICS, LTV816.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U4	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	SW1, SW2	2	SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12	4	0	yes	SMD		top									Ultraminiature Surface Mount Slide Switch, right-angle, https://www.ckswitches.com/media/1424/pcm.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J7	1	Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD	16	0	yes	SMD		top									surface-mounted straight pin header, 2x08, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J8	1	Conn_01x16_Female	Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical_SMD	16	0	yes	SMD		top									surface-mounted straight socket strip, 2x08, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J5	1	Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD	18	0	yes	SMD		top									surface-mounted straight pin header, 2x09, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J9	1	Conn_01x18_Female	Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical_SMD	18	0	yes	SMD		top									surface-mounted straight socket strip, 2x09, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R51	1	10	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U12	1	PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm	32	0	yes	SMD		top									TSSOP, 32 Pin (JEDEC MO-153 Var DC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm	9	0	yes	SMD		top									SOIC, 8 Pin (https://www.renesas.com/eu/en/www/doc/datasheet/hip2100.pdf#page=13), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R45, R44	2	100k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R6, R39, R42, R43	4	10k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	R5	1	1k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	demp1, xsmt1, flt1, fmt1	4	Jumper_2_Bridged	Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm	2	0	yes		not in placement file	top									SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, open					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	L12	1	33u	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	C13	1	100n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	CV-RAT1, CV-REL1, CV-PM1, CV-RAT2, CV-PM2, LEFT-OUT1, GATE-OUT1, RIGHT-OUT1, CV-CTL2, cv-cutoff1, CV-CTL3, CV-CTL4	12	THONKICONNNEW	VesturSynthesis:WQP-PJ301M-12_JACK	0	3	yes	THT		bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	X1	1	KUSBVX	VesturSynthesis:KUSBVX	0	6	yes	THT		bottom									<b>Vertical,Top Entry Universal Serial Bus Connector</b> KUSBVX Series<p>\nSource: KYCON Sibalco USB vertical socket KUSBV.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J2	1	Conn_02x05_Odd_Even	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD	10	0	yes	SMD		bottom									surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	U7	1	Teensy4.1	teensy:Teensy41-minimal	0	55	yes	THT		bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	ATTACK1, cutoff1, RELEASE1, CTL2, PM2, RATIO1, RATIO2, PM1	8	50k-lin	VesturSynthesis:9MM_SNAP-IN_POT	0	5	yes	THT		bottom									9mm vertical snap-in pot, Alpha / Panasonic style					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	sw-midi1, sw-sel2, sw-sel1	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx	0	4	yes	THT		bottom									SW_TH_Tactile_Omron_B3F-10xx_https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	MIDI-IN1, MIDI-THRU1	2	THONKI-STEREO	VesturSynthesis:WQP-PJ366ST_JACK	0	3	yes	THT		bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J1	1	Conn_02x08_Odd_Even	con-3m:con-3m-PAK100_2500-16	0	16	yes		not in placement file	bottom									3M (TM) PAK 100 4-WALL HEADER STRAIGHT					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	SW3	1	ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm	0	6	yes	THT		bottom									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	SW4	1	ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm	0	6	yes	THT		bottom									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	D5, D6, D7, D8, D9, D10, D11, D12	8	LED_Dual_KAK	LED_THT:LED_D3.0mm-3	0	3	yes	THT		bottom									LED, diameter 3.0mm, 2 pins, diameter 3.0mm, 3 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-3VSURKCGKC(Ver.8A).pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	D4	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		bottom									LED, diameter 3.0mm, 2 pins					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_pcb	board	J3	1	Conn_02x03_Counter_Clockwise	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD	6	0	yes	SMD		bottom									surface-mounted straight pin header, 2x03, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U8	1	PCM5100	Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U6	1	TL072	Package_SO:SO-8_3.9x4.9mm_P1.27mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	L2, L6, L12	3	33u	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	L1	1	33u	Inductor_SMD:L_1206_3216Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U7	1	Teensy4.1	teensy:Teensy41-minimal																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C6, C7, C10	3	22u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U1, U5	2	L7805	Package_TO_SOT_SMD:TO-252-2																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U2, U11	2	NCP1117-3.3_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J2	1	Conn_02x05_Odd_Even	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	D1, D2	2	STPS1L30U	Diode_SMD:D_SMB																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	L4, L5, L3, L7	4	BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	#LOGO1	1	Logo_Open_Hardware_Small																					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C2, C14, C5, C44	4	100u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C23, C21	2	10u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C24, C22	2	2.2u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C27, C26, C20, C28, C29, C25, C16, C15, C19, C4, C1, C18, C3, C17, C13, C36, C37, C46, C11, C39, C43, C51, C52, C45	24	100n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C31, C30	2	100p	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U4	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R2, R3, R55, R54, R41, R38, R5	7	1k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R1	1	220	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R4	1	470	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R7, R8	2	2.2k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R9, R10, R43, R6, R42, R39, R40, R82, R83, R84, R85, R86, R87, R88, R89	15	10k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	D3	1	1N4148	Diode_SMD:D_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	SW1, SW2	2	SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U3	1	6N138	VesturSynthesis:DIL8-SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J1	1	Conn_02x08_Odd_Even	con-3m:con-3m-PAK100_2500-16																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	IC1	1	741G17DBV	Package_TO_SOT_SMD:SOT-23-5_HandSoldering																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	X1	1	KUSBVX	VesturSynthesis:KUSBVX																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J10	1	Conn_01x10_Female	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J6	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J7	1	Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J8	1	Conn_01x16_Female	Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J5	1	Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J9	1	Conn_01x18_Female	Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R44, R45, R29, R18, R12, R14, R16, R27, R24, R69, R67	11	100k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	fmt1, xsmt1, demp1, flt1	4	Jumper_2_Bridged	Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	J3	1	Conn_02x03_Counter_Clockwise	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R28, R17, R11, R13, R15, R26, R25, R23, R68, R66	10	200k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	C42, C35, C32, C33, C34, C41, C40, C38, C9, C8	10	1n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R34, R22, R19, R20, R21, R33, R32, R31, R71, R70	10	66.5k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U9, U10	2	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R50	1	33	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R51	1	10	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	sw-sel2, sw-sel1, sw-midi1	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	CV-PM2, CV-RAT2, cv-cutoff1, CV-CTL2, CV-RAT1, CV-PM1, CV-REL1, LEFT-OUT1, RIGHT-OUT1, GATE-OUT1, CV-CTL3, CV-CTL4	12	THONKICONNNEW	VesturSynthesis:WQP-PJ301M-12_JACK																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	MIDI-THRU1, MIDI-IN1	2	THONKI-STEREO	VesturSynthesis:WQP-PJ366ST_JACK																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	L10, L8, L11, L9	4	BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	RELEASE1, ATTACK1, PM1, PM2, RATIO2, cutoff1, RATIO1, CTL2	8	50k-lin	VesturSynthesis:9MM_SNAP-IN_POT																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	SW3	1	ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	SW4	1	ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	D5, D11, D7, D10, D6, D8, D12, D9	8	LED_Dual_KAK	LED_THT:LED_D3.0mm-3																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	D4	1	LED	LED_THT:LED_D3.0mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/fjol.kicad_sch	schematic	U12	1	PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:env	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-08_220844/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res-solderm	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:env	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-04-30_223417/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res-solderm	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:env	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:detune	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_221825/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:env	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:detune	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-02_224847/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-silk-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:env	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:detune	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1)-backups/frontpanel(1)-2022-05-06_223935/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:right	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:logo-xxsmall	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:release	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:attack	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***, G***	2	LOGO	vestur-logo:???	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:algo	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:gate	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ctl2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:left	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***, G***, G***	3	LOGO	vestur-logo:midi	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:thru	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio1-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pm2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:ratio2-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:rel	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:???-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:freq-small	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:fjol	0	0		THT		top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-solderm	0	0			board only | not in BOM | not in placement file	top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:spread-solderm	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:square-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:saw-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:pwm-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:det-flipped	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/frontpanel/frontpanel(1).kicad_pcb	board	G***	1	LOGO	vestur-logo:res-solderm	0	0			board only | not in BOM | not in placement file	bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	ATTACK1, CTL2, PM1, PM2, RATIO1, RATIO2, RELEASE1, cutoff1	8	50k-lin	9MM_SNAP-IN_POT						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	C49	1	100n	C_0805_2012Metric						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	CV-CTL2, CV-CTL3, CV-CTL4, CV-PM1, CV-PM2, CV-RAT1, CV-RAT2, CV-REL1, GATE-OUT1, LEFT-OUT1, RIGHT-OUT1, cv-cutoff1, env-out1	13	THONKICONNNEW	WQP-PJ301M-12_JACK						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	D5, D6, D7, D8, D9, D10, D11, D12	8	LED_Dual_AAC	LED_D3.0mm-3						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	J2	1	Conn_02x05_Odd_Even	PinHeader_2x05_P1.27mm_Vertical_SMD						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	J4	1	Conn_01x03_Male	PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	MIDI-IN1, MIDI-THRU1	2	THONKI-STEREO	WQP-PJ366ST_JACK						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	Q2, Q3, Q4, Q5	4	BC847	SOT-23						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	R46, R47, R56, R57	4	10k	R_0805_2012Metric						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	R59, R61	2	100k 1%	R_0805_2012Metric						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	SW3	1	ctl1	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	SW4	1	ctl2	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	U7	1	Teensy4.1	Teensy41-minimal						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	X1	1	KUSBVX	KUSBVX						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-bottom-pos.csv	placement file	sw-midi1, sw-sel1, sw-sel2	3	SW_MEC_5G	SW_TH_Tactile_Omron_B3F-10xx						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C1, C3, C4, C11, C12, C15, C16, C17, C18, C19, C20, C25, C26, C27, C28, C29, C36, C37, C39, C43, C46, C51, C52	23	100n	C_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C2, C5, C14	3	100u	C_Elec_5x5.8						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C6, C7, C10	3	22u	C_Elec_5x5.8						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C8, C9, C32, C33, C34, C35, C38, C40, C41, C42, C44, C45, C47, C48	14	1n	C_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C21, C23	2	10u	C_Elec_4x5.8						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C22, C24	2	2.2u	C_Elec_5x5.8						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	C30, C31	2	100p	C_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	D1, D2	2	STPS1L30U	D_SMB						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	D3	1	1N4148	D_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	IC1	1	741G17DBV	SOT-23-5_HandSoldering						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J5	1	Conn_01x18_Male	PinHeader_2x09_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J6	1	Conn_01x10_Male	PinHeader_2x05_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J7	1	Conn_01x16_Male	PinHeader_2x08_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J8	1	Conn_01x16_Female	PinSocket_2x08_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J9	1	Conn_01x18_Female	PinSocket_2x09_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	J10	1	Conn_01x10_Female	PinSocket_2x05_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	L1	1	33u	L_1206_3216Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	L2, L6	2	33u	L_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	L3, L4, L5, L7	4	BLM21PG221SN1D	L_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	L8, L9, L10, L11	4	BLM21AG102SN1D	L_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	LEFT1, RIGHT1	2	50k	Potentiometer_ACP_CA6-VSMD_Vertical_Hole						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	Q1	1	BC847	SOT-23						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R1	1	220	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R2, R3, R38, R41, R54, R55, R81	7	1k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R4	1	470	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R5	1	4.7k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R7, R8	2	2.2k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R9, R10, R40, R82, R83, R84, R85, R86, R87, R88, R89	11	10k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R11, R13, R15, R17, R23, R25, R26, R28, R66, R68	10	200k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R12, R14, R16, R18, R24, R27, R29, R67, R69	9	100k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R19, R20, R21, R22, R31, R32, R33, R34, R70, R71	10	66.5k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R39	1	330k 1%	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R42, R44, R58, R60	4	140k 1%	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R43, R45, R80	3	100k 1%	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R48, R49, R62, R63	4	33k 1%	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R50	1	33	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	R51	1	10	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	SW1, SW2	2	SW_SPDT	SW_SPDT_PCM12						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U1, U5	2	L7805	TO-252-2						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U2	1	NCP1117-3.3_SOT223	SOT-223-3_TabPin2						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U3	1	6N138	DIL8-SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U4	1	LM4040DBZ-10	SOT-23						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U6	1	TL072	SO-8_3.9x4.9mm_P1.27mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U8	1	PCM5100	TSSOP-20_4.4x6.5mm_P0.65mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U9, U10, U11	3	MCP6004	SOIC-14_3.9x8.7mm_P1.27mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U12	1	TLC5940PWP	HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U13	1	MCP6002	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/gerber/main/fjol-top-pos.csv	placement file	U14	1	MCP6001-OT	SOT-23-5						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	ATTACK1, CTL2, PM1, PM2, RATIO1, RATIO2, RELEASE1, cutoff1	8	50k-lin	9MM_SNAP-IN_POT						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	CV-CTL2, CV-CTL3, CV-CTL4, CV-PM1, CV-PM2, CV-RAT1, CV-RAT2, CV-REL1, GATE-OUT1, LEFT-OUT1, RIGHT-OUT1, cv-cutoff1	12	THONKICONNNEW	WQP-PJ301M-12_JACK						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	D4	1	LED	LED_D3.0mm						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	D5, D6, D7, D8, D9, D10, D11, D12	8	LED_Dual_KAK	LED_D3.0mm-3						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	MIDI-IN1, MIDI-THRU1	2	THONKI-STEREO	WQP-PJ366ST_JACK						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	SW3	1	ctl1	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	SW4	1	ctl2	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	X1	1	KUSBVX	KUSBVX						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top-bottom-pos.csv	placement file	sw-midi1, sw-sel1, sw-sel2	3	SW_MEC_5G	SW_TH_Tactile_Omron_B3F-10xx						bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	U10, U9	2	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	C8, C9, C32, C33, C42, C35, C38, C40, C41, C34	10	1n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	C14	1	100u	Capacitor_SMD:C_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic nonpolar, 5.0x5.8mm					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	C18, C36, C37, C46, C45, C39, C43, C51, C52, C11	10	100n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	J6	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD	10	0	yes	SMD		top									surface-mounted straight pin header, 2x05, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	L7	1	BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	L8, L9, L10, L11	4	BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric	2	0	yes	SMD		top									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R11, R13, R28, R17, R23, R25, R26, R15, R66, R68	10	200k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R12, R14, R29, R18, R24, R27, R16, R67, R69	9	100k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R19, R20, R34, R22, R31, R32, R33, R21, R70, R71	10	66.5k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R50	1	33	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R54, R55, R38, R41	4	1k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R40, R82, R83, R84, R85, R86, R87, R88, R89	9	10k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	U5	1	L7805	Package_TO_SOT_SMD:TO-252-2	3	0	yes	SMD		top									TO-252 / DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	SW2	1	SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12	4	0	yes	SMD		top									Ultraminiature Surface Mount Slide Switch, right-angle, https://www.ckswitches.com/media/1424/pcm.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	J7	1	Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD	16	0	yes	SMD		top									surface-mounted straight pin header, 2x08, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	J5	1	Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD	18	0	yes	SMD		top									surface-mounted straight pin header, 2x09, 2.54mm pitch, double rows					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R51	1	10	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	U12	1	PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm	32	0	yes	SMD		top									TSSOP, 32 Pin (JEDEC MO-153 Var DC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm	9	0	yes	SMD		top									SOIC, 8 Pin (https://www.renesas.com/eu/en/www/doc/datasheet/hip2100.pdf#page=13), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	R5	1	1k	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	CV-RAT1, CV-REL1, CV-PM1, CV-RAT2, CV-PM2, LEFT-OUT1, GATE-OUT1, RIGHT-OUT1, CV-CTL2, cv-cutoff1, CV-CTL3, CV-CTL4	12	THONKICONNNEW	VesturSynthesis:WQP-PJ301M-12_JACK	0	3	yes	THT		bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	X1	1	KUSBVX	VesturSynthesis:KUSBVX	0	6	yes	THT		bottom									<b>Vertical,Top Entry Universal Serial Bus Connector</b> KUSBVX Series<p>\nSource: KYCON Sibalco USB vertical socket KUSBV.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	ATTACK1, cutoff1, RELEASE1, CTL2, PM2, RATIO1, RATIO2, PM1	8	50k-lin	VesturSynthesis:9MM_SNAP-IN_POT	0	5	yes	THT		bottom									9mm vertical snap-in pot, Alpha / Panasonic style					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	sw-midi1, sw-sel2, sw-sel1	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx	0	4	yes	THT		bottom									SW_TH_Tactile_Omron_B3F-10xx_https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	MIDI-IN1, MIDI-THRU1	2	THONKI-STEREO	VesturSynthesis:WQP-PJ366ST_JACK	0	3	yes	THT		bottom														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	SW3	1	ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm	0	6	yes	THT		bottom									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	SW4	1	ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm	0	6	yes	THT		bottom									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	D5, D6, D7, D8, D9, D10, D11, D12	8	LED_Dual_KAK	LED_THT:LED_D3.0mm-3	0	3	yes	THT		bottom									LED, diameter 3.0mm, 2 pins, diameter 3.0mm, 3 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-3VSURKCGKC(Ver.8A).pdf					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_pcb	board	D4	1	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		bottom									LED, diameter 3.0mm, 2 pins					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	U5	1	L7805	Package_TO_SOT_SMD:TO-252-2																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	#LOGO1	1	Logo_Open_Hardware_Small																					
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	C14	1	100u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	C18, C36, C37, C46, C11, C39, C43, C51, C52, C45	10	100n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	SW2	1	SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	X1	1	KUSBVX	VesturSynthesis:KUSBVX																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	J6	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	J7	1	Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	J5	1	Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	L7	1	BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R28, R17, R11, R13, R15, R26, R25, R23, R68, R66	10	200k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	C42, C35, C32, C33, C34, C41, C40, C38, C9, C8	10	1n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R29, R18, R12, R14, R16, R27, R24, R69, R67	9	100k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R34, R22, R19, R20, R21, R33, R32, R31, R71, R70	10	66.5k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	U9, U10	2	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R50	1	33	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R51	1	10	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R55, R54, R41, R38, R5	5	1k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R40, R82, R83, R84, R85, R86, R87, R88, R89	9	10k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	sw-sel2, sw-sel1, sw-midi1	3	SW_MEC_5G	Button_Switch_THT:SW_TH_Tactile_Omron_B3F-10xx																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	Q1	1	BC847	Package_TO_SOT_SMD:SOT-23																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	CV-PM2, CV-RAT2, cv-cutoff1, CV-CTL2, CV-RAT1, CV-PM1, CV-REL1, LEFT-OUT1, RIGHT-OUT1, GATE-OUT1, CV-CTL3, CV-CTL4	12	THONKICONNNEW	VesturSynthesis:WQP-PJ301M-12_JACK																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	MIDI-THRU1, MIDI-IN1	2	THONKI-STEREO	VesturSynthesis:WQP-PJ366ST_JACK																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	L10, L8, L11, L9	4	BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	RELEASE1, ATTACK1, PM1, PM2, RATIO2, cutoff1, RATIO1, CTL2	8	50k-lin	VesturSynthesis:9MM_SNAP-IN_POT																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	U13	1	MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	SW3	1	ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	SW4	1	ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	D5, D11, D7, D10, D6, D8, D12, D9	8	LED_Dual_KAK	LED_THT:LED_D3.0mm-3																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	D4	1	LED	LED_THT:LED_D3.0mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/fjol-top.kicad_sch	schematic	U12	1	PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	C8, C9, C32, C33, C34, C35, C38, C40, C41, C42	10	1n	C_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	C11, C18, C36, C37, C39, C43, C45, C46, C51, C52	10	100n	C_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	C14	1	100u	C_Elec_5x5.8						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	J5	1	Conn_01x18_Male	PinHeader_2x09_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	J6	1	Conn_01x10_Male	PinHeader_2x05_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	J7	1	Conn_01x16_Male	PinHeader_2x08_P2.54mm_Vertical_SMD						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	L7	1	BLM21PG221SN1D	L_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	L8, L9, L10, L11	4	BLM21AG102SN1D	L_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	Q1	1	BC847	SOT-23						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R5, R38, R41, R54, R55	5	1k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R11, R13, R15, R17, R23, R25, R26, R28, R66, R68	10	200k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R12, R14, R16, R18, R24, R27, R29, R67, R69	9	100k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R19, R20, R21, R22, R31, R32, R33, R34, R70, R71	10	66.5k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R30, R35, R36, R37, R52, R53, R64, R65, R72, R73, R74, R75, R76, R77, R78, R79	16	100	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R40, R82, R83, R84, R85, R86, R87, R88, R89	9	10k	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R50	1	33	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	R51	1	10	R_0805_2012Metric						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	SW2	1	SW_SPDT	SW_SPDT_PCM12						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	U5	1	L7805	TO-252-2						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	U9, U10	2	MCP6004	SOIC-14_3.9x8.7mm_P1.27mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	U12	1	PCA9622	TSSOP-32_6.1x11mm_P0.65mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol-top-top-pos.csv	placement file	U13	1	MCP6002	SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm						top														
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	ATTACK1,cutoff1,PM1,RATIO1,RELEASE1,CTL2,PM2,RATIO2		50k-lin	VesturSynthesis:9MM_SNAP-IN_POT																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C1,C3,C4,C11,C13,C15,C16,C17,C18,C19,C20,C25,C26,C27,C28,C29,C36,C37,C39,C43,C45,C46,C51,C52		100n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C2,C5,C14,C44		100u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C21,C23		10u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C22,C24		2.2u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C30,C31		100p	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C6,C7,C10		22u	Capacitor_SMD:C_Elec_5x5.8																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	C8,C9,C32,C33,C34,C35,C38,C40,C41,C42		1n	Capacitor_SMD:C_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	D1,D2		STPS1L30U	Diode_SMD:D_SMB																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	D3		1N4148	Diode_SMD:D_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	D4		LED	LED_THT:LED_D3.0mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	D5,D6,D7,D8,D9,D10,D11,D12		LED_Dual_KAK	LED_THT:LED_D3.0mm-3																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	IC1		741G17DBV	Package_TO_SOT_SMD:SOT-23-5_HandSoldering																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J1		Conn_02x08_Odd_Even	con-3m:con-3m-PAK100_2500-16																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J10		Conn_01x10_Female	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J2		Conn_02x05_Odd_Even	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J4		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J5		Conn_01x18_Male	Connector_PinHeader_2.54mm:PinHeader_2x09_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J6		Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J7		Conn_01x16_Male	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J8		Conn_01x16_Female	Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	J9		Conn_01x18_Female	Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical_SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	L1		33u	Inductor_SMD:L_1206_3216Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	L2,L6,L12		33u	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	L3,L4,L5,L7		BLM21PG221SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	L8,L9,L10,L11		BLM21AG102SN1D	Inductor_SMD:L_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	LEFT1,RIGHT1		50k	Potentiometer_SMD:Potentiometer_ACP_CA6-VSMD_Vertical_Hole																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	Q1		BC847	Package_TO_SOT_SMD:SOT-23																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R1		220	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R11,R13,R15,R17,R23,R25,R26,R28,R66,R68		200k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R12,R14,R16,R18,R24,R27,R29,R67,R69		100k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R19,R20,R21,R22,R31,R32,R33,R34,R70,R71		66.5k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R2,R3,R5,R38,R41,R54,R55		1k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R30,R35,R36,R37,R52,R53,R64,R65,R72,R73,R74,R75,R76,R77,R78,R79		100	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R4		470	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R50		33	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R51		10	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R7,R8		2.2k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	R9,R10,R40,R82,R83,R84,R85,R86,R87,R88,R89		10k	Resistor_SMD:R_0805_2012Metric																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	SW1,SW2		SW_SPDT	Button_Switch_SMD:SW_SPDT_PCM12																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	SW3		ctl1	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	SW4		ctl2	Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U1,U5		L7805	Package_TO_SOT_SMD:TO-252-2																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U12		PCA9622	Package_SO:TSSOP-32_6.1x11mm_P0.65mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U13		MCP6002	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.514x3.2mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U2,U11		NCP1117-3.3_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U3		6N138	VesturSynthesis:DIL8-SMD																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U4		LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U6		TL072	Package_SO:SO-8_3.9x4.9mm_P1.27mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U7		Teensy4.1	teensy:Teensy41-minimal																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U8		PCM5100	Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	U9,U10		MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	X1		KUSBVX	VesturSynthesis:KUSBVX																				
+hallmar/Eurorack-Modules	Fjöl-v0.6/Hardware/top-board/placement and bom/fjol.csv	BOM	demp1,flt1,fmt1,xsmt1		Jumper_2_Bridged	Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm																				
+hallmar/Eurorack-Modules	Jump/hardware/back.brd	board	U1, U3, U4, U5, U6, U7, U8, U9, U10, U11	10	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Jump/hardware/back.brd	board	U2	1	THONKICONN16PJ138	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Jump/hardware/back.brd	board	SV2	1		MA06-2	0	12	yes			top														
+hallmar/Eurorack-Modules	Jump/hardware/back.sch	schematic	U1	1	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Jump/hardware/back.sch	schematic	U2	1	THONKICONN16PJ138	WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Jump/hardware/back.sch	schematic	U3, U4, U5, U6, U7, U8, U9, U10, U11	9		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Jump/hardware/back.sch	schematic	SV2	1		MA06-2	0	12																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	C1, C2, C3, C4, C5, C6, C7, C8	8	100n	C050-024X044	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	IC1	1	TL082P	DIL08	0	8	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	R1, R2, R3, R4, R5, R6, R7, R8	8	10k	0204/7	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	R10, R9	2	47k	0204/7	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	R11, R12	2	1k	0204/7	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	SV1	1		MA03-1	0	3	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	SV3	1		MA05-2	0	10	yes			bottom														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	C9	1	100µ	E2,5-6	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	C10	1	100µ	E2,5-6E	0	2	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	SV4, SV5	2		MA04-1	0	4	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8	8	10k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	IC1	1	TL082P	DIL08	0	8																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R9, R10	2	47k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C1, C2, C3, C4, C5, C6, C7, C8	8	100n	C050-024X044	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R11, R12	2	1k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV1	1		MA03-1	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV3	1		MA05-2	0	10																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C9	1	100µ	E2,5-6	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C10	1	100µ	E2,5-6E	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV4, SV5	2		MA04-1	0	4																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	1L, 1R, 2L, 2R, 3L, 3R, 4L, 4R, OUTL, U$10	10	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	VR1, VR2, VR3, VR4	4		DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	SV2	1		MA03-1	0	3	yes			bottom														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	SV4, SV6	2		MA04-1	0	4	yes			bottom														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	1L, 1R, 2L, 2R, 3L, 3R, 4L, 4R, OUTL, U$10	10		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	VR1, VR2, VR3, VR4	4		DUAL_9MM_SNAP-IN_POT	0	8																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	SV2	1		MA03-1	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	SV4, SV6	2		MA04-1	0	4																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	KARPL, SQ, GATE, OSC, TRI, SAW, SIN	7	3mm RED	boards:LED3MM	0	2	yes			top									<B>LED</B><p>\n3 mm, round					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	L1, L3, L2	3	BLM21PG221SN1D	boards:L2012C	2	0	yes			top									<b>INDUCTOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R1, R17	2	470	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	SV7, SV6, SV5	3		boards:FE08	0	8	yes			top									<b>FEMALE HEADER</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	D11, D10	2	STPS1L30U	boards:SMB	2	0	yes			top									<B>DIODE</B>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	WAVE-TRIGGER, FM_CV, RATIO_CV, GATE-OUT, AUDIO-OUT	5	THONKICONNNEW	boards:WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C2, C4, C15, C5	4	100n	boards:C1206	2	0	yes			top									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C6, C13, C7, C14	4	100µ	boards:153CLV-0505	2	0	yes			top									<b>Aluminum electrolytic capacitors</b><p>\nSMD (Chip) Long Life Vertical 153 CLV<p>\nhttp://www.bccomponents.com/					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	@HOLE2, @HOLE1, @HOLE3, @HOLE0	4			0	0	no			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	FEED, RATIO, FM, DECAY	4	50k Lin	boards:9MM_SNAP-IN_POT	0	5	yes			top									9mm vertical snap-in pot, Alpha / Panasonic style					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	MIDI-IN, MIDI-OUT	2	THONKI-STEREO	boards:WQP-PJ366ST_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	D1	1	1n4148	boards:SOD-123	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	T2	1	BC847	boards:SOT23	3	0	yes			top									<b>SOT-23</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R9, R4	2	1k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	TP3, TP2, TP1	3		boards:2,54_1,0	0	1	yes			top									<b>THROUGH-HOLE PAD</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C11, C10	2	3.3µ	boards:153CLV-0405	2	0	yes			top									<b>Aluminum electrolytic capacitors</b><p>\nSMD (Chip) Long Life Vertical 153 CLV<p>\nhttp://www.bccomponents.com/					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	SV2, SV3, SV4	3		boards:MA08-1	0	8	yes			top									<b>PIN HEADER</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	IC1	1	7805DT	boards:TO252	3	0	yes			top									<b>SMALL OUTLINE TRANSISTOR</b><p>\nTS-003					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	IC3	1	OPA134	boards:SO08	8	0	yes			top									<b>Small Outline Package 8</b><br>\nNS Package M08A					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	S1, S3, S2	3		boards:B3F-10XX	0	4	yes			top									<b>OMRON SWITCH</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R29, R18, R6, R8	4	10k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	OK1	1	6N138	boards:DIL08	0	8	yes			top									<b>Dual In Line Package</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R2	1	267k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R3	1	330k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	IC6	1	LM4040B10	boards:DBZ_R-PDSO-G3	3	0	yes			top									<b>DBZ (R-PDSO-G3)</b> SOT-23<p>\nSource: http://focus.ti.com/lit/ds/slcs146e/slcs146e.pdf					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C3	1	3.3n	boards:C1206	2	0	yes			top									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R21	1	47	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R14	1	560	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	IC2	1	74AUC1G17DBV	boards:SOT23-5	5	0	yes			top									<b>Small Outline Transistor</b><p>\nSOT753 - Philips Semiconductors<br>\nSource: http://www.semiconductors.philips.com/acrobat_download/datasheets/74HC_HCT1G66_3.pdf					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	D3, D2	2	1n4148	boards:SOD-123	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	U4	1	CS4334	boards:SOIC127P600X175-8N	8	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R34, R37, R31, R25	4	200k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R26, R13, R16, R12, R15, R10, R11	7	220	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	X1	1	2510-	boards:PAK100_2500-10	0	10	yes			bottom									<b>3M (TM) Pak 100 4-Wall Header</b> Straight<p>\nSource: 3M					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R27, R7, R24, R5	4	1k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C16, C18, C17, C19	4	1n	boards:C1206	2	0	yes			bottom									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	C8, C9, C12, C1	4	100n	boards:C1206	2	0	yes			bottom									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R36, R32, R35, R28	4	66.5k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	T1	1	BC847	boards:SOT23	3	0	yes			bottom									<b>SOT-23</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R23, R20	2	10k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	U3	1		boards:TEENSY3.2_BAREBONES	0	28	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	GAIN	1	10k	boards:BOURNS_3362P_TRIMMER	0	3	yes			bottom									1/4" Square Trimmer					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R30, R33	2	100k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R19	1	330	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	U1	1	MCP6004_SMD	boards:SO14	14	0	yes			bottom									<b>Small Outline Package 14</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R22	1	47	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	KARPL, SQ, GATE, OSC, TRI, SAW, SIN	7	3mm RED	boards:LED3MM	0	2	yes			top									<B>LED</B><p>\n3 mm, round					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	L1, L3, L2	3	BLM21PG221SN1D	boards:L2012C	2	0	yes			top									<b>INDUCTOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R1, R17	2	470	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	SV7, SV6, SV5	3		boards:FE08	0	8	yes			top									<b>FEMALE HEADER</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	D11, D10	2	STPS1L30U	boards:SMB	2	0	yes			top									<B>DIODE</B>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	WAVE-TRIGGER, FM_CV, RATIO_CV, GATE-OUT, AUDIO-OUT	5	THONKICONNNEW	boards:WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C2, C4, C15, C5	4	100n	boards:C1206	2	0	yes			top									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C6, C13, C7, C14	4	100µ	boards:153CLV-0505	2	0	yes			top									<b>Aluminum electrolytic capacitors</b><p>\nSMD (Chip) Long Life Vertical 153 CLV<p>\nhttp://www.bccomponents.com/					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	@HOLE2, @HOLE1, @HOLE3, @HOLE0	4			0	0	no			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	FEED, RATIO, FM, DECAY	4	50k Lin	boards:9MM_SNAP-IN_POT	0	5	yes			top									9mm vertical snap-in pot, Alpha / Panasonic style					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	MIDI-IN, MIDI-OUT	2	THONKI-STEREO	boards:WQP-PJ366ST_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	D1	1	1n4148	boards:SOD-123	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	T2	1	BC847	boards:SOT23	3	0	yes			top									<b>SOT-23</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R9, R4	2	1k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	TP3, TP2, TP1	3		boards:2,54_1,0	0	1	yes			top									<b>THROUGH-HOLE PAD</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C11, C10	2	3.3µ	boards:153CLV-0405	2	0	yes			top									<b>Aluminum electrolytic capacitors</b><p>\nSMD (Chip) Long Life Vertical 153 CLV<p>\nhttp://www.bccomponents.com/					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	SV2, SV3, SV4	3		boards:MA08-1	0	8	yes			top									<b>PIN HEADER</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	IC1	1	7805DT	boards:TO252	3	0	yes			top									<b>SMALL OUTLINE TRANSISTOR</b><p>\nTS-003					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	IC3	1	OPA134	boards:SO08	8	0	yes			top									<b>Small Outline Package 8</b><br>\nNS Package M08A					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	S1, S3, S2	3		boards:B3F-10XX	0	4	yes			top									<b>OMRON SWITCH</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R29, R18, R6, R8	4	10k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	OK1	1	6N138	boards:DIL08	0	8	yes			top									<b>Dual In Line Package</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R2	1	267k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R3	1	330k	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	IC6	1	LM4040B10	boards:DBZ_R-PDSO-G3	3	0	yes			top									<b>DBZ (R-PDSO-G3)</b> SOT-23<p>\nSource: http://focus.ti.com/lit/ds/slcs146e/slcs146e.pdf					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C3	1	3.3n	boards:C1206	2	0	yes			top									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R21	1	47	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R14	1	560	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	IC2	1	74AUC1G17DBV	boards:SOT23-5	5	0	yes			top									<b>Small Outline Transistor</b><p>\nSOT753 - Philips Semiconductors<br>\nSource: http://www.semiconductors.philips.com/acrobat_download/datasheets/74HC_HCT1G66_3.pdf					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	D3, D2	2	1n4148	boards:SOD-123	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	U4	1	CS4334	boards:SOIC127P600X175-8N	8	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R34, R37, R31, R25	4	200k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R26, R13, R16, R12, R15, R10, R11	7	220	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	X1	1	2510-	boards:PAK100_2500-10	0	10	yes			bottom									<b>3M (TM) Pak 100 4-Wall Header</b> Straight<p>\nSource: 3M					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R27, R7, R24, R5	4	1k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C16, C18, C17, C19	4	1n	boards:C1206	2	0	yes			bottom									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	C8, C9, C12, C1	4	100n	boards:C1206	2	0	yes			bottom									<b>CAPACITOR</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R36, R32, R35, R28	4	66.5k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	T1	1	BC847	boards:SOT23	3	0	yes			bottom									<b>SOT-23</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R23, R20	2	10k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	U3	1		boards:TEENSY3.2_BAREBONES	0	28	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	GAIN	1	10k	boards:BOURNS_3362P_TRIMMER	0	3	yes			bottom									1/4" Square Trimmer					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R30, R33	2	100k	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R19	1	330	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	U1	1	MCP6004_SMD	boards:SO14	14	0	yes			bottom									<b>Small Outline Package 14</b>					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_pcb	board	R22	1	47	boards:M1206	2	0	yes			bottom									<b>RESISTOR</b><p>\nMELF 0.25 W					
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	S1, S3, S2	3	10-XX	boards:B3F-10XX																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	WAVE-TRIGGER, RATIO_CV, GATE-OUT, FM_CV, AUDIO-OUT	5	THONKICONNNEW	boards:WQP-PJ301M-12_JACK																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	U1	1	MCP6004_SMD	boards:SO14																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	D3, D2, D1	3	1n4148	boards:SOD-123																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R18, R20, R8, R29, R23, R6	6	10k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	SV6, SV5, SV7	3	FE08-1	boards:FE08																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	MIDI-IN, MIDI-OUT	2	THONKI-STEREO	boards:WQP-PJ366ST_JACK																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	SQ, SAW, OSC, SIN, KARPL, TRI, GATE	7	3mm RED	boards:LED3MM																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R25, R37, R31, R34	4	200k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R32, R28, R36, R35	4	66.5k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R9, R27, R24, R7, R5, R4	6	1k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	T1, T2	2	BC847	boards:SOT23																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	FEED, FM, RATIO, DECAY	4	50k Lin	boards:9MM_SNAP-IN_POT																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R21, R22	2	47	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	C16, C19, C18, C17	4	1n	boards:C1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	#FRAME2	1	A3L-LOC	boards:																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	C14, C13, C7, C6	4	100µ	boards:153CLV-0505																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R26, R15, R13, R16, R12, R11, R10	7	220	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R30, R33	2	100k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R19	1	330	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	L3, L2, L1	3	BLM21PG221SN1D	boards:L2012C																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	C15, C9, C1, C5, C4, C8, C2, C12	8	100n	boards:C1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	TP1, TP3, TP2	3	2,54{slash}1,0	boards:2,54_1,0																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	X1	1	2510-	boards:PAK100_2500-10																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	OK1	1	6N138	boards:DIL08																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	IC2	1	741G17DBV	boards:SOT23-5																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R14	1	560	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	D10, D11	2	STPS1L30U	boards:SMB																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R3	1	330k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	SV3, SV4, SV2	3	MA08-1	boards:MA08-1																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	C10, C11	2	3.3µ	boards:153CLV-0405																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	U3	1	TEENSY3.2.BAREBONES	boards:TEENSY3.2_BAREBONES																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	GAIN	1	10k	boards:BOURNS_3362P_TRIMMER																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	U4	1	CS4334	boards:SOIC127P600X175-8N																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R17, R1	2	470	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	IC1	1	78DT	boards:TO252																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	R2	1	267k	boards:M1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	IC3	1	OPA134	boards:SO08																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	C3	1	3.3n	boards:C1206																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards.kicad_sch	schematic	IC6	1	LM4040B10	boards:DBZ_R-PDSO-G3																				
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C1, C8, C9, C12	4	100n	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C6, C7, C13, C14	4	100µ	153CLV-0505	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	IC1	1	7805DT	TO252	3	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	OK1	1	6N138	DIL08	0	8	yes			top	VISHAY/TELEFUNKEN	6N138					OC_FARNELL: 9860150 | OC_NEWARK: 35K5294							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R1, R17	2	470	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R10, R11, R12, R13, R15, R16, R26	7	220	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R2	1	267k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R3	1	330k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R5, R7, R27, R24	4	1k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R6, R29, R8, R18	4	10k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	SV2, SV3, SV4	3		MA08-1	0	8	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	U3	1		TEENSY3.2_BAREBONES	0	28	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	GAIN	1	10k	BOURNS_3362P_TRIMMER	0	3	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C2, C4, C5, C15	4	100n	C1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C10, C11	2	3.3µ	153CLV-0405	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	U4	1	CS4334	SOIC127P600X175-8N	8	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R14	1	560	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C3	1	3.3n	C1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	IC2	1	74AUC1G17DBV	SOT23-5	5	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	X1	1	2510-	PAK100/2500-10	0	10	yes			bottom	3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	L1, L2, L3	3	BLM21PG221SN1D	L2012C	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	D10, D11	2	STPS1L30U	SMB	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	IC6	1	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top		LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R4, R9	2	1k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	IC3	1	OPA134	SO08	8	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	D1	1	1n4148	SOD-123	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	RATIO, DECAY, FM, FEED	4	50k Lin	9MM_SNAP-IN_POT	0	5	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	AUDIO-OUT, RATIO_CV, FM_CV, GATE-OUT, WAVE-TRIGGER	5	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	GATE, KARPL, SAW, SIN, SQ, TRI, OSC	7	3mm RED	LED3MM	0	2	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	MIDI-IN, MIDI-OUT	2	THONKI-STEREO	WQP-PJ366ST_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R19	1	330	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R20, R23	2	10k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R21	1	47	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R22	1	47	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	S1, S2, S3	3		B3F-10XX	0	4	yes			top		B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	SV5, SV6, SV7	3		FE08	0	8	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	T1	1	BC847	SOT23	3	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	T2	1	BC847	SOT23	3	0	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	U1	1	MCP6004_SMD	SO14	14	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R25, R31, R34, R37	4	200k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R28, R32, R35, R36	4	66.5k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	R30, R33	2	100k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	C16, C17, C18, C19	4	1n	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	TP2, TP1, TP3	3		2,54/1,0	0	1	yes			top														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.brd	board	D3, D2	2	1n4148	SOD-123	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	U3	1		TEENSY3.2_BAREBONES	0	28																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	IC1	1		TO252	3	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	OK1	1		DIL08	0	8					VISHAY/TELEFUNKEN	6N138					OC_FARNELL: 9860150 | OC_NEWARK: 35K5294							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R1, R17	2	470	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	C1, C8, C9, C2, C4, C5, C12, C15	8	100n	C1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R5, R7, R4, R27, R9, R24	6	1k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	FRAME1, FRAME2	2			0	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R6, R20, R29, R8, R18, R23	6	10k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	SV2, SV3, SV4	3		MA08-1	0	8																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R2	1	267k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R3	1	330k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	GAIN	1	10k	BOURNS_3362P_TRIMMER	0	3																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	C6, C7, C13, C14	4	100µ	153CLV-0505	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R10, R11, R12, R13, R15, R16, R26	7	220	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	C10, C11	2	3.3µ	153CLV-0405	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	U4	1		SOIC127P600X175-8N	8	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R14	1	560	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	C3	1	3.3n	C1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	IC2	1		SOT23-5	5	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	X1	1		PAK100/2500-10	0	10					3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	L1, L2, L3	3	BLM21PG221SN1D	L2012C	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	D10, D11	2	STPS1L30U	SMB	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	IC6	1	LM4040B10	DBZ_R-PDSO-G3	3	0						LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	IC3	1	OPA134	SO08	8	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	D1, D3, D2	3	1n4148	SOD-123	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	FM, FEED, RATIO, DECAY	4	50k Lin	9MM_SNAP-IN_POT	0	5																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	MIDI-IN, MIDI-OUT	2		WQP-PJ366ST_JACK	0	3																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	AUDIO-OUT, FM_CV, RATIO_CV, WAVE-TRIGGER, GATE-OUT	5		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R21, R22	2	47	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	SV6, SV5, SV7	3		FE08	0	8																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	GATE, SIN, SQ, SAW, TRI, KARPL, OSC	7	3mm RED	LED3MM	0	2																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R19	1	330	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	S1, S2, S3	3		B3F-10XX	0	4						B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542							
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	T1, T2	2		SOT23	3	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	U1	1		SO14	14	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R25, R31, R34, R37	4	200k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R28, R32, R35, R36	4	66.5k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	R30, R33	2	100k	M1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	C16, C17, C18, C19	4	1n	C1206	2	0																		
+hallmar/Eurorack-Modules	Polyg v2/hardware/boards.sch	schematic	TP2, TP1, TP3	3		2,54/1,0	0	1																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	BASS, TREBLE	2	20k lin	DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C1	1	820p	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C10, C11	2	100n	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C12, C9	2	100n	C1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C2	1	22p	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C3, C6	2	12n	C1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C4	1	820p	C1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C5	1	22p	C1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	C7, C8	2	47µ	153CLV-0505	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	LIN, LOUT, RIN, ROUT	4	THONKICONN16PJ138	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R1, R2	2	10k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R10, R12	2	13k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R11	1	22k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R13	1	82k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R14	1	220	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R3, R5	2	13k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R4	1	22k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R6	1	82k	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R7	1	220	M1206	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	R8, R9	2	10k	M1206	2	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	SV1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	U1	1	NE5532	SO08	8	0	yes			top														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	U2	1	NE5532	SO08	8	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.brd	board	D1, D2	2		SOD-323F	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	BASS, TREBLE	2	20k lin	DUAL_9MM_SNAP-IN_POT	0	8																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	LOUT, LIN, ROUT, RIN	4		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	U2, U1	2	NE5532	SO08	8	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	R1, R2, R8, R9	4	10k	M1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	R3, R5, R10, R12	4	13k	M1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	R4, R11	2	22k	M1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	R6, R13	2	82k	M1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	R7, R14	2	220	M1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	C1, C4	2	820p	C1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	C2, C5	2	22p	C1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	C3, C6	2	12n	C1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	C7, C8	2	47µ	153CLV-0505	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	C9, C10, C11, C12	4	100n	C1206	2	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	FRAME1	1			0	0																		
+hallmar/Eurorack-Modules	Stereo EQ/hardware/back.sch	schematic	D1, D2	2		SOD-323F	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C14, C3, C10	3	100n	C0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C15, C5, C6	3	100µ	153CLV-0505	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	D10, D11	2	STPS1L30U	SMB	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	IC8	1	7805DT	TO252	3	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	L1, L2	2	BLM21PG221SN1D	L2012C	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	U$1	1	Teensy 3.2	TEENSY3.2_BAREBONES	0	28	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	X1	1	2510-	PAK100/2500-10	0	10	yes			bottom	3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	U$2	1	CS5341	TSSOP16	16	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C1	1	100u	153CLV-0605	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C2, C9	2	1u	153CLV-0405	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C4, C11, C7, C8, C20	5	100n	C0805	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R1	1	5.1	M0805	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R2	1	10k	M0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	INL, INR	2	THONKICONN16PJ138	WQP-PJ301M-12_JACK	0	3	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	U3, U4	2	OP275	SO08	8	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R3, R5, R26	3	100k	M0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R4, R6	2	47k	M0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C12, C17	2	470p	C0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C13, C18	2	4.7u	153CLV-0405	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R9	1	634	M0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R10, R24	2	91	M0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C16	1	2.7n	C0805	2	0	yes			bottom														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R11, R12, R25	3	100k	M0805	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	R23	1	634	M0805	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	C19	1	2.7n	C0805	2	0	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.brd	board	X3	1	KUSBVX-BS1N	KUSBVX-BS1N	0	6	yes			top														
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	FRAME1	1	Hallmar		0	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	X1	1		PAK100/2500-10	0	10					3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	L1, L2	2	BLM21PG221SN1D	L2012C	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	D10, D11	2	STPS1L30U	SMB	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	IC8	1		TO252	3	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C14, C3, C4, C10, C11, C7, C8, C20	8	100n	C0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C15, C5, C6	3	100µ	153CLV-0505	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	U$1	1	Teensy 3.2	TEENSY3.2_BAREBONES	0	28																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	U$2	1		TSSOP16	16	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C1	1	100u	153CLV-0605	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C2, C9	2	1u	153CLV-0405	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R1	1	5.1	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R2	1	10k	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	INL, INR	2		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	U3, U4	2	OP275	SO08	8	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R3, R5, R11, R12, R25, R26	6	100k	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R4, R6	2	47k	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C12, C17	2	470p	C0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C13, C18	2	4.7u	153CLV-0405	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R9, R23	2	634	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	R10, R24	2	91	M0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	C16, C19	2	2.7n	C0805	2	0																		
+hallmar/Eurorack-Modules	Tvinna/Hardware/backboard.sch	schematic	X3	1		KUSBVX-BS1N	0	6																		

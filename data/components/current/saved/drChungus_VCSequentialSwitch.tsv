@@ -1,0 +1,43 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	U$1	1		EURO_PCB_4HP	0	0	no			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J2, J3	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			bottom														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	D1, D2, D3, D4	4		LED_3MM	0	2	yes			bottom														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	SV1, SV2	2	1x10 pin header	MA10-1	0	10	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	S1	1		SWITCH_SPDT_PTH_11.6X4.0MM	0	3	yes			bottom														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	R1	1	470k	R0603	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	SV3	1	1x3 pin header	MA03-1	0	3	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.brd	board	SW1	1	SPDT On-Off-On	TACTILE-PTH	0	4	yes			bottom														
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J2, J3	12		WQP_PJ_301M6	0	3																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	D1, D2, D3, D4	4		LED_3MM	0	2																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	SV1, SV2	2	1x10 pin header	MA10-1	0	10																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	S1	1		SWITCH_SPDT_PTH_11.6X4.0MM	0	3																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	R1	1	470k	R0603	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	SV3	1	1x3 pin header	MA03-1	0	3																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/io.sch	schematic	SW1	1	SPDT On-Off-On	TACTILE-PTH	0	4																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/panel.brd	board	U$2	1		EURO_PANEL_4HP	0	0				top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	IC2, IC3	2	DG412DJD	SO16	16	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	R1, R7, R2, R8	4	47k	R0603	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	U$1	1		EURO_PCB_4HP	0	0	no			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	J1	1	2x5 pin header	2X5-SHROUDED	0	10	yes			bottom														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	SV1, SV3	2	1x10 pin header	MA10-1	0	10	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	R14, R19, R10, R11, R12, R13, R15, R16, R17, R18	10	1k	R0603	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	SV2	1	1x3 pin header	MA03-1	0	3	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	R3, R5, R4, R6, R9	5	10k	R0603	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	C4, C5, C6, C7, C8, C3	6	100n	C0603	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	C1, C2	2	10u	153CLV-0605	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	T1, T2, T3, T4	4	MMBT3904	SOT23-BEC	3	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	D1, D2, D5, D6, D7	5	1N4148W	SOD3715X135	2	0	yes			top	Diodes Incorporated								DIODE GEN PURP 100V 300MA SOD123 					
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	D4, D3	2		SOD123	2	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.brd	board	IC1	1	4017D	SO16	16	0	yes			top														
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	IC2, IC3, IC1	3		SO16	16	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	R1, R7, R2, R8	4	47k	R0603	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	J1	1	2x5 pin header	2X5-SHROUDED	0	10																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	SV1, SV3	2	1x10 pin header	MA10-1	0	10																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	R14, R19, R10, R11, R12, R13, R15, R16, R17, R18	10	1k	R0603	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	SV2	1	1x3 pin header	MA03-1	0	3																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	R3, R5, R4, R6, R9	5	10k	R0603	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	C4, C5, C6, C7, C8, C3	6	100n	C0603	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	C1, C2	2	10u	153CLV-0605	2	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	T1, T2, T3, T4	4	MMBT3904	SOT23-BEC	3	0																		
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	D1, D2, D5, D6, D7	5	1N4148W	SOD3715X135	2	0					Diodes Incorporated								DIODE GEN PURP 100V 300MA SOD123 					
+drChungus/VCSequentialSwitch	hardware/EAGLE/pcb.sch	schematic	D4, D3	2		SOD123	2	0																		

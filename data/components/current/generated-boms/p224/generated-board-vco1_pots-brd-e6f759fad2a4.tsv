@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p224	vco1_pots.brd	board	7	1V/OCT, EXP_FM, LINEAR_FM, PULSE_OUT, PWM_INPUT, SINE_OUT, TRIANGLE_OUT	WQP-PJ301M-12_JACK_LOW_SPACE	WQP-PJ301M-12_JACK_LOW_SPACE	panel hardware	THT			0	3	yes			top																	no			
+p224	vco1_pots.brd	board	1	C2	220nf	C050-024X044	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	6	COARSE, FINE, FM_LEVEL, LIN_FM_LEVEL1, PULSE_WIDTH, PWM_CV	100k	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p224	vco1_pots.brd	board	4	R1, R34, R4, R5	100k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R11	1m	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	2	R14, R29	1k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R3	2.2m	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R32	3k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R33	1.8k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R35	330k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	R6	2.4M	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p224	vco1_pots.brd	board	1	JP1	"M10"""	1X10	panel hardware	THT			0	10	yes			bottom																	no			
+p224	vco1_pots.brd	board	2	JP2, JP3		1_05X2MM	panel hardware	THT			0	5	yes			bottom																	no			

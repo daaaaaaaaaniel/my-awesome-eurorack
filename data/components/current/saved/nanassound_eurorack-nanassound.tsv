@@ -1,0 +1,142 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	C1	1	10uF										C72482											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	C2,C5,C7,C8	4	100nF										C14663											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	C3	1	10nF										C100042											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	C4,C6	2	100uF										C48587228											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	D1	1	SMBJ5.0A										C83333											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	D2	1	L 12V										C6717903											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	D3	1	L 5V										C6717903											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	D4	1	L -12V										C6717903											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	F1	1	Fuse 2A										C135364											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	J1	1	UJC-HP2-3-SMT-TR										C20611612											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	J2,J3	2	Eurorack_Power_16pin_Shrouded						not fitted															
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	J6	1	VN02A1500000G						not fitted				C5188442											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	PS1	1	DKM10E-12						not fitted															
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	R1,R2	2	5.1kΩ										C26033											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	R3,R4	2	2.2kΩ										C17948											
+nanassound/eurorack-nanassound	Mini/V3.0/Mini-V3.csv	BOM	R5	1	680Ω										C17975											
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	C5, C2, C8, C7	4	100nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		top			C14663						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	R2, R1	2	5.1kΩ	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top			C26033						Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	J1	1	UJC-HP2-3-SMT-TR	SameSky_USB-C-Power-Only:UJCHP23SMTTR	6	4	yes	THT		top	Same Sky	UJC-HP2-3-SMT-TR	C20611612	179-UJC-HP2-3-SMT-TR					UJC-HP2-3-SMT-TR-1					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	R4, R3	2	2.2kΩ	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top			C17948						Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	C1	1	10uF	Capacitor_SMD:CP_Elec_6.3x7.7	2	0	yes	SMD		top			C72482						SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	D1	1	SMBJ5.0A	TVS_Diode:DIOM5436X244N	2	0	yes	SMD		top	Bourns	SMBJ5.0A	C83333	652-SMBJ5.0A					DO-214AA					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	R5	1	680Ω	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top			C17975						Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	C6, C4	2	100uF	Capacitor_SMD:CP_Elec_6.3x7.7	2	0	yes	SMD		top			C48587228						SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	F1	1	Fuse 2A	Fuse:Fuse_1812_4532Metric	2	0	yes	SMD		top			C135364						Fuse SMD 1812 (4532 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.nikhef.nl/pub/departments/mt/projects/detectorR_D/dtddice/ERJ2G.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	C3	1	10nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		top			C100042						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	J2, J3	2	Eurorack_Power_16pin_Shrouded	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded_reducedsilk	0	16	yes	THT	not fitted | not in BOM	bottom	Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	D2	1	L 12V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop	0	2	yes	THT	not fitted	bottom			C6717903						LED, Round, Flat Top, Rectangular, size 4.8x2.5mm, diameter 2.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/20160808bak/L-13GD(Ver.9B).pdf, generated by kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	J6	1	VN02A1500000G	Amphenol_VN02A1500000G:VN02A1500000G	0	2	yes	THT	not fitted	bottom	Amphenol	VN02A1500000G	C5188442	649-VN02A15000J0G					VN02A1500000G-4					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	PS1	1	DKM10E-12	DKM10E-12:DKM10E12	0	6	yes	THT	not fitted | not in BOM	bottom	Mean Well	DKM10E-12		709-DKM10E-12					DKM10E-12-2					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	D4	1	L -12V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop	0	2	yes	THT	not fitted	bottom			C6717903						LED, Round, Flat Top, Rectangular, size 4.8x2.5mm, diameter 2.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/20160808bak/L-13GD(Ver.9B).pdf, generated by kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	D3	1	L 5V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop	0	2	yes	THT	not fitted	bottom			C6717903						LED, Round, Flat Top, Rectangular, size 4.8x2.5mm, diameter 2.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/20160808bak/L-13GD(Ver.9B).pdf, generated by kicad-footprint-generator					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb	board	G***	1	LOGO	nanassound:logo_nanas	0	0	no		board only | not in BOM | not in placement file	bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	C1	1	10uF	CP_Elec_6.3x7.7				SMD					C72482						Polarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	C2, C5, C7, C8	4	100nF	C_0603_1608Metric				SMD					C14663						Unpolarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	C3	1	10nF	C_0603_1608Metric				SMD					C100042						Unpolarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	C4, C6	2	100uF	CP_Elec_6.3x7.7				SMD					C48587228						Polarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	D1	1	SMBJ5.0A	DIOM5436X244N				SMD			Bourns	SMBJ5.0A	C83333	652-SMBJ5.0A					Bourns SMBJ5.0A, Uni-Directional TVS Diode, 600W, 2-Pin DO-214AA ProductDetail Bourns SMBJ5 0A qs 252Bf8Cd6aE5bzxiTejuNj8Ig 3D 3D					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	D2	1	L 12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT	not fitted				C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	D3	1	L 5V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT	not fitted				C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	D4	1	L -12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT	not fitted				C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	F1	1	Fuse 2A	Fuse_1812_4532Metric				SMD					C135364						Fuse					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	J1	1	UJC-HP2-3-SMT-TR	UJCHP23SMTTR				THT			Same Sky	UJC-HP2-3-SMT-TR	C20611612	179-UJC-HP2-3-SMT-TR					UJC-HP2-3-SMT-TR - Type C, Power Only, 20 Vdc, 3 A, Horizontal, Surface Mount Anchor Pins Mounting Style, Surface Mount Contact Pin Type, Gold Plated 1 in, 6 Pins, USB Receptacle ProductDetail Same Sky UJC HP2 3 SMT TR qs HoCaDK9Nz5cglCCyoWNzZg 3D 3D					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	J6	1	VN02A1500000G	VN02A1500000G				THT	not fitted		Amphenol	VN02A1500000G	C5188442	649-VN02A15000J0G					2 Position Wire to Board Terminal Block Horizontal with Board 0.100" (2.54mm) Through Hole ProductDetail Amphenol Anytek VN02A1500000G qs Mv7BduZupUgf8d3Xo6xdxw 3D 3D					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	R1, R2	2	5.1kΩ	R_1206_3216Metric				SMD					C26033						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	R3, R4	2	2.2kΩ	R_1206_3216Metric				SMD					C17948						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_bom.csv	BOM	R5	1	680Ω	R_1206_3216Metric				SMD					C17975						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	C1	1	10uF	CP_Elec_6.3x7.7				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	C2, C5, C7, C8	4	100nF	C_0603_1608Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	C3	1	10nF	C_0603_1608Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	C4, C6	2	100uF	CP_Elec_6.3x7.7				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	D1	1	SMBJ5.0A	DIOM5436X244N				SMD		top		SMBJ5.0A												
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	D2	1	L 12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT		bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	D3	1	L 5V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT		bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	D4	1	L -12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop				THT		bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	F1	1	Fuse 2A	Fuse_1812_4532Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	J1	1	UJC-HP2-3-SMT-TR	UJCHP23SMTTR				THT		top		UJC-HP2-3-SMT-TR												
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	J2, J3	2	Eurorack_Power_16pin_Shrouded	Pins_2x08_2.54mm_TH_EuroPower_Shrouded_reducedsilk				THT		bottom		LL1007-1 (2*8 HITEMP)												
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	J6	1	VN02A1500000G	VN02A1500000G				THT		bottom		VN02A1500000G												
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	PS1	1	DKM10E-12	DKM10E12				THT		bottom		DKM10E-12												
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	R1, R2	2	5.1kΩ	R_1206_3216Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	R3, R4	2	2.2kΩ	R_1206_3216Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_pcb.zip!PCBWay_positions.csv	placement file	R5	1	680Ω	R_1206_3216Metric				SMD		top														
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	D4	1	L -12V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop									C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	D3	1	L 5V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop									C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	J2, J3	2	Eurorack_Power_16pin_Shrouded	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded_reducedsilk					not in BOM		Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	D1	1	SMBJ5.0A	TVS_Diode:DIOM5436X244N							Bourns	SMBJ5.0A	C83333	652-SMBJ5.0A					Bourns SMBJ5.0A, Uni-Directional TVS Diode, 600W, 2-Pin DO-214AA					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	C7, C5, C8, C2	4	100nF	Capacitor_SMD:C_0603_1608Metric									C14663						Unpolarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	R1, R2	2	5.1kΩ	Resistor_SMD:R_1206_3216Metric									C26033						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	R4, R3	2	2.2kΩ	Resistor_SMD:R_1206_3216Metric									C17948						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	C4, C6	2	100uF	Capacitor_SMD:CP_Elec_6.3x7.7									C48587228						Polarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	C1	1	10uF	Capacitor_SMD:CP_Elec_6.3x7.7									C72482						Polarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	F1	1	Fuse 2A	Fuse:Fuse_1812_4532Metric									C135364						Fuse					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	J6	1	VN02A1500000G	Amphenol_VN02A1500000G:VN02A1500000G							Amphenol	VN02A1500000G	C5188442	649-VN02A15000J0G					2 Position Wire to Board Terminal Block Horizontal with Board 0.100" (2.54mm) Through Hole					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	R5	1	680Ω	Resistor_SMD:R_1206_3216Metric									C17975						Resistor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	D2	1	L 12V	LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop									C6717903						Light emitting diode					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	J1	1	UJC-HP2-3-SMT-TR	SameSky_USB-C-Power-Only:UJCHP23SMTTR							Same Sky	UJC-HP2-3-SMT-TR	C20611612	179-UJC-HP2-3-SMT-TR					UJC-HP2-3-SMT-TR - Type C, Power Only, 20 Vdc, 3 A, Horizontal, Surface Mount Anchor Pins Mounting Style, Surface Mount Contact Pin Type, Gold Plated 1 in, 6 Pins, USB Receptacle					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	C3	1	10nF	Capacitor_SMD:C_0603_1608Metric									C100042						Unpolarized capacitor					
+nanassound/eurorack-nanassound	Mini/V3.0/V3.0.kicad_sch	schematic	PS1	1	DKM10E-12	DKM10E-12:DKM10E12					not in BOM		Mean Well	DKM10E-12		709-DKM10E-12					Isolated DC/DC Converters 4.7-9Vin +/-12Vout +/-416mA DIP Iso Reg					
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	D2	1	L_12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	D3	1	L_5V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	D4	1	L_-12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	J2, J3	2	Eurorack_Power_16pin_Shrouded	Pins_2x08_2.54mm_TH_EuroPower_Shrouded_reducedsilk						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	J6	1	VN02A1500000G	VN02A1500000G						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-bottom.pos	placement file	PS1	1	DKM10E-12	DKM10E12						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	C1	1	10uF	CP_Elec_6.3x7.7						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	C2, C5, C7, C8	4	100nF	C_0603_1608Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	C3	1	10nF	C_0603_1608Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	C4, C6	2	100uF	CP_Elec_6.3x7.7						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	D1	1	SMBJ5.0A	DIOM5436X244N						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	F1	1	Fuse_2A	Fuse_1812_4532Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	J1	1	UJC-HP2-3-SMT-TR	UJCHP23SMTTR						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	R1, R2	2	5.1kΩ	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	R3, R4	2	2.2kΩ	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/Mini-V3-pnp.zip!V3.0-top.pos	placement file	R5	1	680Ω	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	D2	1	L_12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	D3	1	L_5V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	D4	1	L_-12V	LED_D2.0mm_W4.8mm_H2.5mm_FlatTop						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	J2, J3	2	Eurorack_Power_16pin_Shrouded	Pins_2x08_2.54mm_TH_EuroPower_Shrouded_reducedsilk						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	J6	1	VN02A1500000G	VN02A1500000G						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-bottom.pos	placement file	PS1	1	DKM10E-12	DKM10E12						bottom														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	C1	1	10uF	CP_Elec_6.3x7.7						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	C2, C5, C7, C8	4	100nF	C_0603_1608Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	C3	1	10nF	C_0603_1608Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	C4, C6	2	100uF	CP_Elec_6.3x7.7						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	D1	1	SMBJ5.0A	DIOM5436X244N						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	F1	1	Fuse_2A	Fuse_1812_4532Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	J1	1	UJC-HP2-3-SMT-TR	UJCHP23SMTTR						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	R1, R2	2	5.1kΩ	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	R3, R4	2	2.2kΩ	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Mini/V3.0/pick-and-place/V3.0-top.pos	placement file	R5	1	680Ω	R_1206_3216Metric						top														
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	J1	1										2.54-2*8P							16 pins IDC header product detail IDC Connectors BOOMELE Boom Precision Elec 2 54 2 8P C3406 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	J2, J3, J4, J5	4										PJ-3001F							3.5mm mono phone jack hardware 3 5mm plugs jacks pj 3001f 3 5 mm mono phone jack html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	C1, C2	2										0402B104K250NT							100nF 25V product detail Multilayer Ceramic Capacitors MLCC SMD SMT FH Guangdong Fenghua Advanced Tech 0402B104K250NT C56392 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	C3, C4	2										UV2E100M1010							10uF electrolyte caps product detail Aluminum Electrolytic Capacitors SMD Honor Elec UV2E100M1010 C98552 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	C5, C7	2										CL05A105KA5NQNC							1uF 25V product detail Multilayer Ceramic Capacitors MLCC SMD SMT Samsung Electro Mechanics CL05A105KA5NQNC C52923 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	C6, C8	2										CC0402JRNPO8BN330							33pF 25V product detail Multilayer Ceramic Capacitors MLCC SMD SMT YAGEO CC0402JRNPO8BN330 C526997 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	R1, R3	2										1206W4F1002T5E							10k 250mW product detail Chip Resistor Surface Mount UNI ROYAL Uniroyal Elec 1206W4F1002T5E C17902 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	R2, R4	2										FRC1206J102 TS							1k 250mW product detail Chip Resistor Surface Mount FOJAN FRC1206J102 TS C2907440 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	IC1	1										TL072CDR							TL072 OpAmp product detail FET Input Amplifiers Texas Instruments TL072CDR C67473 html					
+nanassound/eurorack-nanassound	Uksed/BOM.csv	BOM	RV1, RV2	2										RD901F-40-15K-B100K							100k linear pot 100k ohm linear taper potentiometer knurled plastic spline shaft pcb 9mm html					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	C1, C2	2	100nF	CAPC1005X60																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	C3, C4	2	10uF	CAPAE1030X1050N																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	C5, C7	2	1uF	CAPC1005X60																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	C6, C8	2	33pF	CAPC1005X60																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	IC1	1	TL072	SOIC127P600X175-8N																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	J1	1	70246-1602	SHDR16W99P254_2X8_2794X889X927																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	R1, R3	2	10k	RESC3216X70																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_back.txt	placement file	R2, R4	2	1k	RESC3216X70																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_front.txt	placement file	J2, J3, J4, J5	4	PJ398SM-12	THONK_PJ398SM-12																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/PnP_Uksed v47_front.txt	placement file	RV1, RV2	2	RD901F-40-15K-B10K-00DL1POT_RD901F_ATW	POT_RD901F_ATW																				
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	C1, C2	2	100nF	CAPC1005X60															Capacitor - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	R1, R3	2	10k	RESC3216X70															Resistor Fixed - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	C3, C4	2	10uF	CAPAE1030X1050N							C98552	UV2E100M1010							Capacitor Polarised - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	R2, R4	2	1k	RESC3216X70															Resistor Fixed - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	C5, C7	2	1uF	CAPC1005X60															Capacitor - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	C6, C8	2	33pF	CAPC1005X60															Capacitor - Generic					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	J1	1	70246-1602	SHDR16W99P254_2X8_2794X889X927							Molex	70246-1602		538-70246-1602					Headers & Wire Housings 2.54mm CGrid Hdr Shr d /Slt .76AuLF 16Ckt ProductDetail Molex 70246 1602 qs Y 2FrI5Y8Al89vLxTpaytoaQ 3D 3D					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	J2, J3, J4, J5	4	PJ398SM-12								Thonk								parts PJ398SM 12 Thonk view part ref eda parts PJ398SM 12 Thonk view part ref snap					
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	RV1, RV2	2	RD901F-40-15K-B10K-00DL1POT_RD901F_ATW	POT_RD901F_ATW							Alpha Taiwan	RD901F-40-15K-B10K-00DL1												
+nanassound/eurorack-nanassound	Uksed/Uksed v47_2025-08-21.zip!Nanas Sound/Admin Project/CAMOutputs/Assembly/Uksed v47.txt	BOM	IC1	1	TL072	SOIC127P600X175-8N							Generic								FET-Input Operational Amplifiers	Generic				

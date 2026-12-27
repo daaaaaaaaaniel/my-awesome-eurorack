@@ -1,0 +1,11 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	1	C1	100µF	E2,5-6	other	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	2	C2, C3	10µF	E2-5	other	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	1	D1	1N4004	DO41-10	other	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	1	DCDC1	+/- 12V	VRA_ZP-6WR3_SERIES	unknown	THT			0	8	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	3	VIN, VREF1, VREF2	2XMOLEX	MOLEX-1X2	panel hardware	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	6	P1, P2, P3, P4, P5, P6	4XMOLEX	MOLEX-1X4	panel hardware	THT			0	4	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	3	LEDV+, LEDV-, LINK	2XWIREPAD	1X02	panel hardware	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	2	PREF1, PREF2	LM4040 10V	TO-92	transistor	THT			0	3	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	2	R1, R2	4K7	0207/10	other	THT			0	2	yes			top																	no			
+p551	ModularSeries/DCModuleSplitSupply/DCModuleSplitSupply.brd	board	2	R3, R4	1K	0207/10	other	THT			0	2	yes			top																	no			

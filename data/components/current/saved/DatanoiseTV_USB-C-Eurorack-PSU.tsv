@@ -1,0 +1,101 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	C13, C18, C19, C5, C8, C9, C12, C14, C17	9	100nF	C0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	C7, C10, C15	3	100uF	CAP-SMD_BD6.3-L6.6-W6.6-FD	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	C6, C11, C16	3	10nF	C0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	L1, L2, L3	3	10uH	IND-SMD_L7.1-W6.6	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	PROG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V	0	3	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	USBC1	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17	16	1	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	12VN, 12V, 5V	3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD	0	2	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R12	1	1.5K	R0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R10, R11	2	4.3K	R0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	D2, D3, D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6	25	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO	0	1	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	U2, U3, U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP	9	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R5, R6	2	3K	R0402	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R8	1	10K	R0402	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R9	1	3.24K	R0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL	9	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R1	1	1K	R0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	C1, C2, C3	3	1uF	C0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	CN2	1	X9555WV-2×08-PTV01	CONN-TH_X9555WV-2×08-PTV01	0	16	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R3	1	100K	R1206	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR	3	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	C4	1	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R4, R7	2	27K	R0402	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json	board	R2	1	18K	R0603	2	0	yes			top														
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	USBC1	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17							LCSC		C167321											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6							STMicroelectronics	STUSB4500LQTR	C506650											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	U2, U3, U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP							TI	TPS5430DDAR	C9864											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL							Alpha & Omega Semicon	AONR21357	C431196											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR							STMicroelectronics	ESDA25L	C95343											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	C1, C2, C3	3	1uF	C0603							SAMSUNG	CL10A105KB8NNNC	C15849											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R1	1	1K	R0603							UniOhm	0603WAF1001T5E	C21190											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R2	1	18K	R0603							UniOhm	0603WAF1802T5E	C25810											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R3	1	100K	R1206							UniOhm	1206W4F1003T5E	C17900											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO															Wire Pad - Single					
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	C4	1	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD							Lelon	VE-471M1E1010-TR0	C249931											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	C5, C8, C9, C12, C14, C17, C13, C18, C19	9	100nF	C0603							YAGEO	CC0603KRX7R9BB104	C14663											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	D2, D3, D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD							MDD	SS34	C8678											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R4, R7	2	27K	R0402							UniOhm	0402WGF2702TCE	C25771											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R5, R6	2	3K	R0402							UniOhm	0402WGF3001TCE	C25784											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	CN2	1	X9555WV-2×08-PTV01	CONN-TH_X9555WV-2×08-PTV01							XKB Connectivity	X9555WV-2×08-PTV01	C707058											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R8	1	10K	R0402							UniOhm	0402WGF1002TCE	C25744											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R9	1	3.24K	R0603							UniOhm	0603WAF3241T5E	C22994											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R10, R11	2	4.3K	R0603							UniOhm	0603WAF4301T5E	C23159											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	R12	1	1.5K	R0603							UniOhm	0603WAF1501T5E	C22843											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	12VN, 12V, 5V	3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD							KENTO	LEDOrange orange 3AO4UD	C62095											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	PROG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	L1, L2, L3	3	10uH	IND-SMD_L7.1-W6.6							Sunlord	MWSA0603-100MT	C132141											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	C6, C11, C16	3	10nF	C0603							FH	0603B103K500NT	C57112											
+DatanoiseTV/USB-C-Eurorack-PSU	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json	schematic	C7, C10, C15	3	100uF	CAP-SMD_BD6.3-L6.6-W6.6-FD							Lite-On Semicon	VE-101M1CTR-0605	C134723											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	D2,D3,D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD							MDD	SS34	C8678											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6							STMicroelectronics	STUSB4500LQTR	C506650											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO																				
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	U2,U3,U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP							TI	TPS5430DDAR	C9864											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R5,R6	2	3K	R0402							UniOhm	0402WGF3001TCE	C25784											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R8	1	10K	R0402							UniOhm	0402WGF1002TCE	C25744											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	PROG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V							BOOMELE	Header2.54mm 1*3P	C49257											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R9	1	3.24K	R0603							UniOhm	0603WAF3241T5E	C22994											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R12	1	1.5K	R0603							UniOhm	0603WAF1501T5E	C22843											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	USBC1	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17							LCSC		C167321											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	C6,C11,C16	3	10nF	C0603							FH	0603B103K500NT	C57112											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	C5,C8,C9,C12,C14,C17,C13,C18,C19	9	100nF	C0603							YAGEO	CC0603KRX7R9BB104	C14663											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	C7,C10,C15	3	100uF	CAP-SMD_BD6.3-L6.6-W6.6-FD							Lite-On Semicon	VE-101M1CTR-0605	C134723											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	12VN,12V,5V	3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD							KENTO	LEDOrange orange 3AO4UD	C62095											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL							Alpha & Omega Semicon	AONR21357	C431196											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R1	1	1K	R0603							UniOhm	0603WAF1001T5E	C21190											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	C1,C2,C3	3	1uF	C0603							SAMSUNG	CL10A105KB8NNNC	C15849											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	CN2	1	X9555WV-2×08-PTV01	CONN-TH_X9555WV-2×08-PTV01							XKB Connectivity	X9555WV-2×08-PTV01	C707058											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R3	1	100K	R1206							UniOhm	1206W4F1003T5E	C17900											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR							STMicroelectronics	ESDA25L	C95343											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	C4	1	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD							Lelon	VE-471M1E1010-TR0	C249931											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R4,R7	2	27K	R0402							UniOhm	0402WGF2702TCE	C25771											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R10,R11	2	4.3K	R0603							UniOhm	0603WAF4301T5E	C23159											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	L1,L2,L3	3	10uH	IND-SMD_L7.1-W6.6							Sunlord	MWSA0603-100MT	C132141											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_bom.csv	BOM	R2	1	18K	R0603							UniOhm	0603WAF1802T5E	C25810											
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	C13, C18, C19, C5, C8, C9, C12, C14, C17	9	100nF	C0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	C7, C10, C15	3	100uF	CAP-SMD_BD6.3-L6.6-W6.6-FD						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	C6, C11, C16	3	10nF	C0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	L1, L2, L3	3	10uH	IND-SMD_L7.1-W6.6						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	PROG	1	Header-Male-2.54_1x3	HDR-TH_3P-P2.54-V						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	USBC1	1	USB3.1C16PFSMT	USB-C-SMD_TYPE-C-USB-17						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	12VN, 12V, 5V	3	LEDOrange orange 3AO4UD	LED-TH_BD3.8-P2.54-FD						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R12	1	1.5K	R0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R10, R11	2	4.3K	R0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	D2, D3, D4	3	SS34_C8678	DO-214AC_L4.3-W2.7-LS5.3-RD						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	U1	1	STUSB4500LQTR	QFN-24_L4.0-W4.0-P0.50-BL-EP2.6						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	VOUT	1	WPAD-1-POGO	WPAD-1-PTH-POGO						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	U2, U3, U4	3	TPS5430DDAR	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R5, R6	2	3K	R0402						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R8	1	10K	R0402						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R9	1	3.24K	R0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	Q1	1	AONR21357	DFN-8_L3.0-W3.0-P0.65-BL						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R1	1	1K	R0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	C1, C2, C3	3	1uF	C0603						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	CN2	1	X9555WV-2×08-PTV01	CONN-TH_X9555WV-2×08-PTV01						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R3	1	100K	R1206						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	D1	1	ESDA25L	SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	C4	1	470uF	CAP-SMD_BD10.0-L10.3-W10.3-RD						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R4, R7	2	27K	R0402						T														
+DatanoiseTV/USB-C-Eurorack-PSU	Gerbers_v10/v10_pnp.csv	placement file	R2	1	18K	R0603						T														

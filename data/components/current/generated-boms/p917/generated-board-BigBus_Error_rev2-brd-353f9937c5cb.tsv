@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p917	Production/BigBus_Error_rev2.brd	board	25	U$1, U$2, U$3, U$4, U$5, U$6, U$8, U$9, U$7, U$10, U$11, U$12, U$13, U$14, U$15, U$16, U$17, U$18, U$20, U$21, U$23, U$24, U$25, U$26, U$27	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	panel hardware	THT			0	16	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	6	C10, C13, C15, C18, C20, C27	10uF	CASE-A_3216	other	SMD			2	0	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	3	D1, D2, D3	yellow	LED0603	panel hardware	SMD			2	0	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	2	R1, R2	680	R0603	other	SMD			2	0	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	1	R3	220	R0603	other	SMD			2	0	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	2	U$19, U$22	4PIN5MM	4PIN5MM	other	THT			0	4	yes			top																	no			
+p917	Production/BigBus_Error_rev2.brd	board	3	C1, C2, C3	10uF	PANASONIC_D	other	SMD			2	0	yes			top																	no			

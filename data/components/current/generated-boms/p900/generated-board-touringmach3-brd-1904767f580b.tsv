@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p900	hardware/touringmach3.brd	board	2	TJ1, TJ2		1X05	panel hardware	THT			0	5	yes			bottom																	no			
+p900	hardware/touringmach3.brd	board	2	VR1, VR2	50k	9MM_SNAP-IN_POT	panel hardware	THT			0	5	yes			top																	no			
+p900	hardware/touringmach3.brd	board	2	J1, J2	THONKICONNOLD	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p900	hardware/touringmach3.brd	board	1	R3	100k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	2	R2, R1	470r	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	2	D1, D2	1N4148 or BAT42	DO34-7	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	1	J3	neopixel	1X03	panel hardware	THT			0	3	yes			top																	no			
+p900	hardware/touringmach3.brd	board	1	SV1	EURO_POWER_HEADERREGULAR	EURO_POWER_HEADER	panel hardware	THT			0	10	yes			bottom																	no			
+p900	hardware/touringmach3.brd	board	1	IC1	7805L	TO92	transistor	THT			0	3	yes			top																	no			
+p900	hardware/touringmach3.brd	board	2	C1, C2	10uF	E2,5-6	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	1	D3	1N5819	DO41-7.6	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	2	R4, R5	1k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p900	hardware/touringmach3.brd	board	1	S1	SPST-PTH-6.0MM	TACTILE_SWITCH_PTH_6.0MM	panel hardware	THT			0	4	yes			top																	no			

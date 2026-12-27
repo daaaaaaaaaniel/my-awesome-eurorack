@@ -1,0 +1,246 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+westlicht/performer-hardware	bom/bom.csv	BOM	C1 C2 C3 C4 C6 C7 C8 C14 C17 C19 C20 C25 C27 C28 C30 C31 C32 C35 C36 C43 C44 C45 C47 C48 C49	25	100n	0603															1 GRM188R71E104JA01J Murata datasheet 66077098 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C11 C12 C15 C16 C33 C34 C37 C38 C41 C42	10	18p	0603															2 GRM1885C1H180JA01J Murata datasheet 66077082 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C9 C10 C21 C22	4	1n	0603															3 GRM1885C1H102FA01J Murata datasheet 66077081 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C39	1	1u	0603															4 GRM188R61A105KA61J Murata datasheet 66077091 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C18 C23 C26 C29	4	2.2u	0805															5 C2012X5R1A225K085AA TDK datasheet 41194876 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C5 C24 C40	3	22u	Panasonic C															6 EEE FP1E220AR Panasonic datasheet 13268972 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	C13 C46	2	47u	Panasonic D															7 EEE FK1V470P Panasonic datasheet 13266987 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	D2 D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20 D21 D22 D23 D24 D25 D26 D27 D28 D29 D30 D31 D32 D33 D34 D35 D36 D37 D38 D39 D40 D41	38	1N4148	SOD-123															8 1N4148W 7 F Diodes Inc datasheet 12518151 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	D3 D4	2	1N5819HW	SOD-123															9 1N5819HW 7 F Diodes Inc datasheet 34441420 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	D1	1	LM4040CIM3-10.0	SOT-23															10 product lm4040 n technicaldocuments HQS TI null null octopart df pf null wwe					
+westlicht/performer-hardware	bom/bom.csv	BOM	ENC1	1	PEC11R																11 PEC11R 4220F S0024 Bourns datasheet 68303416 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	J3 J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 J14 J15 J16 J17 J18 J19 J20 J21 J22 J23 J24 J25 J26	24	PJ301BM																12 en products wqp pj3010bm 34 html					
+westlicht/performer-hardware	bom/bom.csv	BOM	J1 J2	2	PJ301CM																13 en products WQP PJ301CM 40 html					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP4	1	JTAG																14 20021111 00010T4LF FCI datasheet 11548804 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP3	1	NHD-3.12-25664UC																15 NHD 3 12 25664UCY2 Newhaven Display datasheet 10504909 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP2	1	PJS008U-3000																16 PJS008U 3000 0 Yamaichi datasheet 32042463 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP5	1	POWER																17 67996 410HLF Areva datasheet 10288749 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP6	1	Serial / Bootloader																18 68002 106HLF FCI datasheet 8449737 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	JP1	1	USB_A																19 105057 0001 Molex datasheet 48881000 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	L1 L2	2	Bead	0603															20 MI0603K300R 10 Steward datasheet 14357321 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	LED1 LED2 LED3 LED4 LED5 LED6 LED7 LED8 LED9 LED10 LED11 LED12 LED13 LED14 LED15 LED16 LED17 LED18 LED19 LED20 LED21 LED22 LED23 LED24 LED25 LED26 LED27 LED28 LED29 LED30 LED31 LED32	32	LTL1BEKVJNN																21 LTL1BEKVJNN Lite On datasheet 25352782 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	Q1 Q2 Q3 Q4 Q5	5	MMBT3904	SOT-23															22 MMBT3904LT1G ON Semiconductor datasheet 11971584 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R14 R17 R26 R27 R28 R29 R34 R35 R45 R46 R56 R57 R59 R60 R69	15	100k	0603															23 ERJ 3EKF1003V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R2 R5 R6 R7 R19 R20 R36 R49 R50 R55 R58 R61 R66 R67 R79 R82	16	10k	0603															24 ERJ 3EKF1002V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R9 R15 R16	3	1M	0603															25 ERJ 3EKF1004V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R8 R18 R21 R68 R70 R71 R72 R73 R74 R75 R76 R77 R78 R80 R81 R83 R84 R85 R86	19	1k	0603															26 ERJ 3EKF1001V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R30 R33 R37 R40	4	200k	0603															27 ERJ 3EKF2003V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R1 R3 R4 R23 R24 R42 R43 R52 R53 R63 R64	11	220	0603															28 ERJ3EKF2200V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R47	1	22k	0603															29 ERJ3EKF2202V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R22 R25 R41 R44 R51 R54 R62 R65	8	24k	0603															30 ERJ 3EKF2402V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	R10 R11 R12 R13 R31 R32 R38 R39 R48	9	33k	0603															31 ERJ3EKF3302V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	SW8 SW19	2	EVQQ2																32 EVQ Q2K01W Panasonic datasheet 13267673 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	SW1 SW2 SW3 SW4 SW5 SW6 SW7 SW9 SW10 SW11 SW12 SW13 SW14 SW15 SW16 SW17 SW18 SW20 SW21 SW22 SW23 SW24 SW25 SW26 SW27 SW28 SW29 SW30 SW31 SW32 SW33 SW34 SW35 SW36 SW37 SW38 SW39	37	TL1105																33 TL1105SPF160Q E Switch datasheet 502092 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	U11	1	74HC165	SOIC-16															34 click track ct datasheets hlid 24916538 ppid 35776 sid 370 sig 03765d0					
+westlicht/performer-hardware	bom/bom.csv	BOM	U12 U13 U14	3	74HC595	SOIC-16															35 click track ct datasheets hlid 24917219 ppid 44183 sid 370 sig 036bbbe					
+westlicht/performer-hardware	bom/bom.csv	BOM	U5	1	74HCT125	SOIC-14															36 click track ct datasheets hlid 24917456 ppid 464455 sid 370 sig 085083f					
+westlicht/performer-hardware	bom/bom.csv	BOM	U2	1	74LV1T34	SOT-23-5															37 click track ct datasheets hlid 24919287 ppid 33260490 sid 370 sig 060f3df					
+westlicht/performer-hardware	bom/bom.csv	BOM	U8	1	DAC8568C	TSSOP-16															38 click track ct datasheets hlid 24881192 ppid 10447789 sid 370 sig 0a14fa8					
+westlicht/performer-hardware	bom/bom.csv	BOM	U7 U10	2	LM1117-3.3	SOT-223															39 click track ct datasheets hlid 24885394 ppid 24812450 sid 370 sig 0f3ff9a					
+westlicht/performer-hardware	bom/bom.csv	BOM	U6	1	MCP6004	SOIC-14															40 MCP6004 I SL Microchip datasheet 8823409 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	U4 U15	2	OPA4172	SOIC-14															41 click track ct datasheets hlid 24903049 ppid 47153707 sid 370 sig 086dfac					
+westlicht/performer-hardware	bom/bom.csv	BOM	U16	1	R-78E5.0-1.0																42 R 78E5 0 1 0 Recom Power datasheet 68298118 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	U9	1	STM32F405RGTx	LQFP-64															43 STM32F405RGT6 STMicroelectronics datasheet 12357803 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	U3	1	STMPS2151	SOT-23-5															44 STMPS2151STR STMicroelectronics datasheet 15207125 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	U1	1	VO0600T	SOIC-8															45 VO0600T Vishay datasheet 8549194 pdf					
+westlicht/performer-hardware	bom/bom.csv	BOM	Y1	1	8MHz																46 ABM3 8 000MHZ D2Y T Abracon datasheet 8815637 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C1 C2 C3 C4 C6 C7 C8 C14 C17 C19 C20 C25 C27 C28 C30 C31 C32 C35 C36 C43 C44 C45 C47 C48 C49	25	100n	0603															GRM188R71E104JA01J Murata datasheet 66077098 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C11 C12 C15 C16 C33 C34 C37 C38 C41 C42	10	18p	0603															GRM1885C1H180JA01J Murata datasheet 66077082 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C9 C10 C21 C22	4	1n	0603															GRM1885C1H102FA01J Murata datasheet 66077081 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C39	1	1u	0603															GRM188R61A105KA61J Murata datasheet 66077091 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C18 C23 C26 C29	4	2.2u	0805															C2012X5R1A225K085AA TDK datasheet 41194876 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C5 C24 C40	3	22u	Panasonic C															EEE FP1E220AR Panasonic datasheet 13268972 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	C13 C46	2	47u	Panasonic D															EEE FK1V470P Panasonic datasheet 13266987 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	D2 D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20 D21 D22 D23 D24 D25 D26 D27 D28 D29 D30 D31 D32 D33 D34 D35 D36 D37 D38 D39 D40 D41	38	1N4148	SOD-123															1N4148W 7 F Diodes Inc datasheet 12518151 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	D3 D4	2	1N5819HW	SOD-123															1N5819HW 7 F Diodes Inc datasheet 34441420 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	D1	1	LM4040CIM3-10.0	SOT-23															product lm4040 n technicaldocuments HQS TI null null octopart df pf null wwe					
+westlicht/performer-hardware	bom/bom.html	BOM	ENC1	1	PEC11R																PEC11R 4220F S0024 Bourns datasheet 68303416 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	J3 J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 J14 J15 J16 J17 J18 J19 J20 J21 J22 J23 J24 J25 J26	24	PJ301BM																en products wqp pj3010bm 34 html					
+westlicht/performer-hardware	bom/bom.html	BOM	J1 J2	2	PJ301CM																en products WQP PJ301CM 40 html					
+westlicht/performer-hardware	bom/bom.html	BOM	JP4	1	JTAG																20021111 00010T4LF FCI datasheet 11548804 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	JP3	1	NHD-3.12-25664UC																NHD 3 12 25664UCY2 Newhaven Display datasheet 10504909 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	JP2	1	PJS008U-3000																PJS008U 3000 0 Yamaichi datasheet 32042463 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	JP5	1	POWER																67996 410HLF Areva datasheet 10288749 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	JP6	1	Serial / Bootloader																68002 106HLF FCI datasheet 8449737 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	JP1	1	USB_A																105057 0001 Molex datasheet 48881000 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	L1 L2	2	Bead	0603															MI0603K300R 10 Steward datasheet 14357321 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	LED1 LED2 LED3 LED4 LED5 LED6 LED7 LED8 LED9 LED10 LED11 LED12 LED13 LED14 LED15 LED16 LED17 LED18 LED19 LED20 LED21 LED22 LED23 LED24 LED25 LED26 LED27 LED28 LED29 LED30 LED31 LED32	32	LTL1BEKVJNN																LTL1BEKVJNN Lite On datasheet 25352782 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	Q1 Q2 Q3 Q4 Q5	5	MMBT3904	SOT-23															MMBT3904LT1G ON Semiconductor datasheet 11971584 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R14 R17 R26 R27 R28 R29 R34 R35 R45 R46 R56 R57 R59 R60 R69	15	100k	0603															ERJ 3EKF1003V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R2 R5 R6 R7 R19 R20 R36 R49 R50 R55 R58 R61 R66 R67 R79 R82	16	10k	0603															ERJ 3EKF1002V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R9 R15 R16	3	1M	0603															ERJ 3EKF1004V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R8 R18 R21 R68 R70 R71 R72 R73 R74 R75 R76 R77 R78 R80 R81 R83 R84 R85 R86	19	1k	0603															ERJ 3EKF1001V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R30 R33 R37 R40	4	200k	0603															ERJ 3EKF2003V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R1 R3 R4 R23 R24 R42 R43 R52 R53 R63 R64	11	220	0603															ERJ3EKF2200V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R47	1	22k	0603															ERJ3EKF2202V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R22 R25 R41 R44 R51 R54 R62 R65	8	24k	0603															ERJ 3EKF2402V Panasonic datasheet 82288794 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	R10 R11 R12 R13 R31 R32 R38 R39 R48	9	33k	0603															ERJ3EKF3302V Panasonic datasheet 13266541 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	SW8 SW19	2	EVQQ2																EVQ Q2K01W Panasonic datasheet 13267673 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	SW1 SW2 SW3 SW4 SW5 SW6 SW7 SW9 SW10 SW11 SW12 SW13 SW14 SW15 SW16 SW17 SW18 SW20 SW21 SW22 SW23 SW24 SW25 SW26 SW27 SW28 SW29 SW30 SW31 SW32 SW33 SW34 SW35 SW36 SW37 SW38 SW39	37	TL1105																TL1105SPF160Q E Switch datasheet 502092 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	U11	1	74HC165	SOIC-16															click track ct datasheets hlid 24916538 ppid 35776 sid 370 sig 03765d0					
+westlicht/performer-hardware	bom/bom.html	BOM	U12 U13 U14	3	74HC595	SOIC-16															click track ct datasheets hlid 24917219 ppid 44183 sid 370 sig 036bbbe					
+westlicht/performer-hardware	bom/bom.html	BOM	U5	1	74HCT125	SOIC-14															click track ct datasheets hlid 24917456 ppid 464455 sid 370 sig 085083f					
+westlicht/performer-hardware	bom/bom.html	BOM	U2	1	74LV1T34	SOT-23-5															click track ct datasheets hlid 24919287 ppid 33260490 sid 370 sig 060f3df					
+westlicht/performer-hardware	bom/bom.html	BOM	U8	1	DAC8568C	TSSOP-16															click track ct datasheets hlid 24881192 ppid 10447789 sid 370 sig 0a14fa8					
+westlicht/performer-hardware	bom/bom.html	BOM	U7 U10	2	LM1117-3.3	SOT-223															click track ct datasheets hlid 24885394 ppid 24812450 sid 370 sig 0f3ff9a					
+westlicht/performer-hardware	bom/bom.html	BOM	U6	1	MCP6004	SOIC-14															MCP6004 I SL Microchip datasheet 8823409 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	U4 U15	2	OPA4172	SOIC-14															click track ct datasheets hlid 24903049 ppid 47153707 sid 370 sig 086dfac					
+westlicht/performer-hardware	bom/bom.html	BOM	U16	1	R-78E5.0-1.0																R 78E5 0 1 0 Recom Power datasheet 68298118 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	U9	1	STM32F405RGTx	LQFP-64															STM32F405RGT6 STMicroelectronics datasheet 12357803 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	U3	1	STMPS2151	SOT-23-5															STMPS2151STR STMicroelectronics datasheet 15207125 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	U1	1	VO0600T	SOIC-8															VO0600T Vishay datasheet 8549194 pdf					
+westlicht/performer-hardware	bom/bom.html	BOM	Y1	1	8MHz																ABM3 8 000MHZ D2Y T Abracon datasheet 8815637 pdf					
+westlicht/performer-hardware	bom/ibom.html	iBOM	C42, C41, C16, C12, C11, C15, C38, C34, C33, C37	10	18p	C_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C49, C45, C44, C43, C6, C7, C19, C14, C35, C31, C1, C8, C2, C30, C32, C20, C17, C36, C4, C48, C3, C47, C27, C28, C25	25	100n	C_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C22, C10, C9, C21	4	1n	C_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C39	1	1u	C_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	131			0	1				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R70, R21, R18, R86, R85, R84, R83, R81, R80, R78, R68, R8, R77, R76, R75, R74, R73, R72, R71	19	1k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	SW39, SW38, SW37, SW36, SW35, SW34, SW33, SW32, SW29, SW28, SW27, SW26, SW25, SW24, SW23, SW22, SW18, SW17, SW16, SW15, SW14, SW13, SW12, SW11, SW31, SW30, SW21, SW20, SW10, SW9, SW2, SW1, SW7, SW6, SW5, SW4, SW3	37	TL1105	TL1105T	0	4				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP2	1	PJS008U-3000	PJS008U-3000-0	0	10				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	J6, J4, J25, J23, J21, J19, J17, J15, J13, J11, J10, J9, J8, J7, J26, J24, J22, J20, J18, J16, J14, J12, J5, J3	24	PJ301BM	PJ301BM	0	5				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP1	1	USB_A	MOLEX_USB_105057	0	7				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	ENC1	1	PEC11R	ALPS_STEC12E08	0	7				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	LED1, LED2, LED3, LED4, LED13, LED14, LED23, LED24, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED25, LED26, LED27, LED28, LED29, LED30, LED31, LED32	32	LTL1BEKVJNN	LTL1BEKVJNN	0	3				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U16	1	R-78E5.0-1.0	R-78E-1.0	0	3				bottom														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R20, R7, R19, R6, R82, R79, R2, R5, R50, R55, R58, R61, R49, R67, R66, R36	16	10k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R17, R14, R46, R27, R26, R45, R35, R29, R28, R34, R60, R57, R56, R59, R69	15	100k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R39, R32, R31, R38, R48, R10, R11, R12, R13	9	33k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R40, R33, R30, R37	4	200k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R1, R4, R3, R24, R43, R23, R42, R64, R53, R52, R63	11	220	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	L1, L2	2	Bead	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R44, R25, R22, R41, R65, R54, R51, R62	8	24k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R47	1	22k	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	R9, R15, R16	3	1M	R_0603	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C29, C26, C23, C18	4	2.2u	C_0805	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	D4, D3	2	1N5819HW	D_SOD-123	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	D2, D7, D8, D9, D10, D11, D5, D6, D12, D13, D22, D23, D34, D32, D14, D15, D16, D17, D18, D19, D20, D21, D24, D25, D26, D27, D28, D29, D30, D31, D33, D35, D36, D37, D38, D39, D40, D41	38	1N4148	D_SOD-123	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	J1, J2	2	PJ301CM	PJ301CM_OFFSET	0	4				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP3	1	NHD-3.12-25664UC	NHD-3.12-25664UC	0	24				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C5, C24, C40	3	22u	CP_Elec_5x5.8	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	C13, C46	2	47u	CP_Elec_6.3x5.7	2	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	D1	1	LM4040CIM3-10.0	SOT-23	3	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP4	1	JTAG	PinHeader_2x05_P1.27mm_Vertical	0	10				bottom														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP5	1	POWER	PinHeader_2x05_P2.54mm_Vertical	0	10				bottom														
+westlicht/performer-hardware	bom/ibom.html	iBOM	JP6	1	Serial / Bootloader	PinHeader_1x06_P2.54mm_Vertical	0	6				bottom														
+westlicht/performer-hardware	bom/ibom.html	iBOM	Q1, Q2, Q3, Q4, Q5	5	MMBT3904	SOT-23	3	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	SW8, SW19	2	EVQQ2	SW_SPST_EVQQ2	4	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U1	1	VO0600T	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U2	1	74LV1T34	SOT-23-5	5	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U3	1	STMPS2151	SOT-23-5	5	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U4, U15	2	OPA4172	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U5	1	74HCT125	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U6	1	MCP6004	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U7, U10	2	LM1117-3.3	SOT-223-3_TabPin2	4	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U8	1	DAC8568C	TSSOP-16_4.4x5mm_P0.65mm	16	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U9	1	STM32F405RGTx	LQFP-64_10x10mm_P0.5mm	64	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U11	1	74HC165	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	U12, U13, U14	3	74HC595	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+westlicht/performer-hardware	bom/ibom.html	iBOM	Y1	1	8MHz	Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm_HandSoldering	2	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	PLAY, BPM, PERF, PATT, <<, >>, SHIFT, PAGE, SW317, SW318, SW319, SW320, SW321, SW322, SW323, SW324, SW325, SW326, SW327, SW328, SW329, SW330, SW331, SW332, SW333, SW334, SW335, SW336, SW337, SW338, SW339, SW340	32	TL1105T	w_frontpanel:TL1105_1R_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	LED432, LED431, LED430, LED429, LED428, LED427, LED426, LED425, LED424, LED423, LED422, LED421, LED420, LED419, LED418, LED417, LED416, LED415, LED414, LED413, LED412, LED411, LED410, LED409, LED408, LED407, LED406, LED405, LED404, LED403, LED402, LED401	32	WP115VEGW	w_frontpanel:WP115VEGW_FP	0	0				top									WP115VEGW					
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	ENC101	1	ALPS-STEC12E08	w_frontpanel:ALPS_STEC12E08_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	J603, J605, J611, J612, J613, J614, J615, J616, J617, J618, J607, J608, J609, J610, J619, J620, J621, J622, J623, J624, J625, J626, J604, J606	24	PJ301BM	w_frontpanel:PJ301BM_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	JP102	1	NHD-3.12-25664UC	w_frontpanel:NHD-3.12-25664UC_FP	0	0				top									Newhaven OLED LCD 256x64					
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	SW301, SW302, SW303, SW304, SW305	5	TL1105T	w_frontpanel:TL1105_1D_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	J601, J602	2	PJ301CM	w_frontpanel:PJ301BM_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	JP103	1	PJS008U-3000	w_frontpanel:PJS008U-3000-0_FP_LARGER	0	0				top									https://www.yamaichi.de/uploads/media/PJS008U-3000.pdf					
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	JP101	1	USB_A	w_frontpanel:MOLEX_USB_105057_FP	0	0				top														
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	REF**	1	MountingHole_2.2mm_M2_Pad	Mounting_Holes:MountingHole_2.2mm_M2_Pad	0	0				top									Mounting Hole 2.2mm, M2					
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3	Mounting_Holes:MountingHole_3.2mm_M3	0	0				top									Mounting Hole 3.2mm, no annular, M3					
+westlicht/performer-hardware	frontpanel.kicad_pcb	board	G***	1	LOGO	frontpanel:frontpanel	0	0				top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C42, C41, C16, C12, C11, C15, C38, C34, C33, C37	10	18p	w_capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C49, C45, C44, C43, C6, C7, C19, C14, C35, C31, C1, C8, C2, C30, C32, C20, C17, C36, C4, C48, C3, C47, C27, C28, C25	25	100n	w_capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C22, C10, C9, C21	4	1n	w_capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C39	1	1u	w_capacitor:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	130	VIA-0.6mm	w_via:VIA-0.7mm	0	1	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R70, R21, R18, R86, R85, R84, R83, R81, R80, R78, R68, R8, R77, R76, R75, R74, R73, R72, R71	19	1k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	SW39, SW38, SW37, SW36, SW35, SW34, SW33, SW32, SW29, SW28, SW27, SW26, SW25, SW24, SW23, SW22, SW18, SW17, SW16, SW15, SW14, SW13, SW12, SW11, SW31, SW30, SW21, SW20, SW10, SW9, SW2, SW1, SW7, SW6, SW5, SW4, SW3	37	TL1105	w_switch:TL1105T	0	4	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP2	1	PJS008U-3000	w_connector:PJS008U-3000-0	0	9	yes			top									https://www.yamaichi.de/uploads/media/PJS008U-3000.pdf					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	J6, J4, J25, J23, J21, J19, J17, J15, J13, J11, J10, J9, J8, J7, J26, J24, J22, J20, J18, J16, J14, J12, J5, J3	24	PJ301BM	w_connector:PJ301BM	0	4	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP1	1	USB_A	w_connector:MOLEX_USB_105057	0	5	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	ENC1	1	PEC11R	w_rotary_encoder:ALPS_STEC12E08	0	6	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	LED1, LED2, LED3, LED4, LED13, LED14, LED23, LED24, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED25, LED26, LED27, LED28, LED29, LED30, LED31, LED32	32	LTL1BEKVJNN	w_led:LTL1BEKVJNN	0	3	yes			top									LED, diameter 3.0mm, 2 pins, diameter 3.0mm, 3 pins					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U16	1	R-78E5.0-1.0	w_power:R-78E-1.0	0	3	yes			bottom									RECOM R-78E-0.5 DC/DC converter					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R20, R7, R19, R6, R82, R79, R2, R5, R50, R55, R58, R61, R49, R67, R66, R36	16	10k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R17, R14, R46, R27, R26, R45, R35, R29, R28, R34, R60, R57, R56, R59, R69	15	100k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R39, R32, R31, R38, R48, R10, R11, R12, R13	9	33k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R40, R33, R30, R37	4	200k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R1, R4, R3, R24, R43, R23, R42, R64, R53, R52, R63	11	220	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	L1, L2	2	Bead	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R44, R25, R22, R41, R65, R54, R51, R62	8	24k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R47	1	22k	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	R9, R15, R16	3	1M	w_resistor:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C29, C26, C23, C18	4	2.2u	w_capacitor:C_0805	2	0	yes			top									C0805					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	D4, D3	2	1N5819HW	w_diode:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	D2, D7, D8, D9, D10, D11, D5, D6, D12, D13, D22, D23, D34, D32, D14, D15, D16, D17, D18, D19, D20, D21, D24, D25, D26, D27, D28, D29, D30, D31, D33, D35, D36, D37, D38, D39, D40, D41	38	1N4148	w_diode:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	J1, J2	2	PJ301CM	w_connector:PJ301CM_OFFSET	0	4	yes			top														
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP3	1	NHD-3.12-25664UC	w_lcd:NHD-3.12-25664UC	0	20	yes			top									Newhaven OLED LCD 256x64					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C5, C24, C40	3	22u	Capacitor_SMD:CP_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic, 5.0x5.8mm					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	C13, C46	2	47u	Capacitor_SMD:CP_Elec_6.3x5.7	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, United Chemi-Con, 6.3x5.7mm					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	D1	1	LM4040CIM3-10.0	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP4	1	JTAG	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical	0	10	yes			bottom									Through hole straight pin header, 2x05, 1.27mm pitch, double rows					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP5	1	POWER	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	JP6	1	Serial / Bootloader	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	Q1, Q2, Q3, Q4, Q5	5	MMBT3904	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	SW8, SW19	2	EVQQ2	Button_Switch_SMD:SW_SPST_EVQQ2	2	0	yes	SMD		top									Light Touch Switch, https://industrial.panasonic.com/cdbs/www-data/pdf/ATK0000/ATK0000CE28.pdf					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U1	1	VO0600T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification http://ww1.microchip.com/downloads/en/PackagingSpec/00000049BQ.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U2	1	74LV1T34	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		top									5-pin SOT23 package					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U3	1	STMPS2151	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		top									5-pin SOT23 package					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U4, U15	2	OPA4172	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U5	1	74HCT125	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U6	1	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U7, U10	2	LM1117-3.3	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U8	1	DAC8568C	Package_SO:TSSOP-16_4.4x5mm_P0.65mm	16	0	yes	SMD		top									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U9	1	STM32F405RGTx	Package_QFP:LQFP-64_10x10mm_P0.5mm	64	0	yes	SMD		top									64 LEAD LQFP 10x10mm (see MICREL LQFP10x10-64LD-PL-1.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U11	1	74HC165	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									16-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	U12, U13, U14	3	74HC595	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									16-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	Y1	1	8MHz	Crystal:Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm_HandSoldering	2	0	yes	SMD		top									Abracon Miniature Ceramic Smd Crystal ABM3 http://www.abracon.com/Resonators/abm3.pdf, hand-soldering, 5.0x3.2mm^2 package					
+westlicht/performer-hardware	sequencer.kicad_pcb	board	REF**	1	MountingHole_2.2mm_M2_Pad	Mounting_Holes:MountingHole_2.7mm_M2.5_Pad	0	1	no			top									Mounting Hole 2.7mm, M2.5					
+westlicht/performer-hardware	sequencer.sch	schematic	ENC1	1	PEC11R	w_rotary_encoder:ALPS_STEC12E08																				
+westlicht/performer-hardware	sequencer.sch	schematic	U11	1	74HC165	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	U12, U13, U14	3	74HC595	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	C6, C43, C44, C45, C49, C14, C31, C2, C1, C19, C35, C8, C30, C32, C20, C17, C36, C7, C4, C48, C3, C47, C28, C27, C25	25	100n	w_capacitor:C_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP3	1	NHD-3.12-25664UC	w_lcd:NHD-3.12-25664UC																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP2	1	PJS008U-3000	w_connector:PJS008U-3000-0																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP1	1	USB_A	w_connector:MOLEX_USB_105057																				
+westlicht/performer-hardware	sequencer.sch	schematic	R50, R55, R58, R61, R49, R36, R67, R66, R5, R82, R79, R6, R7, R19, R20, R2	16	10k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	R76, R77, R75, R74, R70, R71, R72, R73, R8, R18, R21, R68, R78, R80, R81, R83, R84, R85, R86	19	1k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	U5	1	74HCT125	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	R13, R10, R11, R12, R39, R31, R32, R38, R48	9	33k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	R9, R15, R16	3	1M	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	Q5, Q1, Q2, Q3, Q4	5	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+westlicht/performer-hardware	sequencer.sch	schematic	R69, R14, R17, R46, R26, R27, R45, R35, R29, R28, R34, R60, R57, R56, R59	15	100k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP5	1	POWER	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+westlicht/performer-hardware	sequencer.sch	schematic	D3, D4	2	1N5819HW	w_diode:D_SOD-123																				
+westlicht/performer-hardware	sequencer.sch	schematic	C13, C46	2	47u	Capacitor_SMD:CP_Elec_6.3x5.7																				
+westlicht/performer-hardware	sequencer.sch	schematic	U7, U10	2	LM1117-3.3	Package_TO_SOT_SMD:SOT-223-3_TabPin2																				
+westlicht/performer-hardware	sequencer.sch	schematic	L1, L2	2	Bead	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	C24, C40, C5	3	22u	Capacitor_SMD:CP_Elec_5x5.8																				
+westlicht/performer-hardware	sequencer.sch	schematic	D1	1	LM4040CIM3-10.0	Package_TO_SOT_SMD:SOT-23																				
+westlicht/performer-hardware	sequencer.sch	schematic	U3	1	STMPS2151	Package_TO_SOT_SMD:SOT-23-5																				
+westlicht/performer-hardware	sequencer.sch	schematic	U16	1	R-78E5.0-1.0	w_power:R-78E-1.0																				
+westlicht/performer-hardware	sequencer.sch	schematic	SW32, SW22, SW11, SW1, SW3, SW33, SW23, SW12, SW2, SW4, SW34, SW24, SW13, SW9, SW5, SW35, SW25, SW14, SW10, SW6, SW36, SW26, SW15, SW20, SW7, SW37, SW27, SW16, SW21, SW38, SW28, SW17, SW30, SW39, SW29, SW18, SW31	37	TL1105	w_switch:TL1105T																				
+westlicht/performer-hardware	sequencer.sch	schematic	D7, D5, D14, D24, D33, D8, D6, D15, D25, D35, D9, D12, D16, D26, D36, D10, D13, D17, D27, D37, D11, D22, D18, D28, D38, D23, D19, D29, D39, D34, D20, D30, D40, D32, D21, D31, D41, D2	38	1N4148	w_diode:D_SOD-123																				
+westlicht/performer-hardware	sequencer.sch	schematic	LED1, LED5, LED15, LED25, LED2, LED6, LED16, LED26, LED3, LED7, LED17, LED27, LED4, LED8, LED18, LED28, LED13, LED9, LED19, LED29, LED14, LED10, LED20, LED30, LED23, LED11, LED21, LED31, LED24, LED12, LED22, LED32	32	LTL1BEKVJNN	w_led:LTL1BEKVJNN																				
+westlicht/performer-hardware	sequencer.sch	schematic	U9	1	STM32F405RGTx	Package_QFP:LQFP-64_10x10mm_P0.5mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP6	1	Serial / Bootloader	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical																				
+westlicht/performer-hardware	sequencer.sch	schematic	JP4	1	JTAG	Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical																				
+westlicht/performer-hardware	sequencer.sch	schematic	Y1	1	8MHz	Crystal:Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm_HandSoldering																				
+westlicht/performer-hardware	sequencer.sch	schematic	C41, C42, C16, C12, C11, C15, C38, C34, C33, C37	10	18p	w_capacitor:C_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	C23, C18, C29, C26	4	2.2u	w_capacitor:C_0805																				
+westlicht/performer-hardware	sequencer.sch	schematic	SW19, SW8	2	EVQQ2	Button_Switch_SMD:SW_SPST_EVQQ2																				
+westlicht/performer-hardware	sequencer.sch	schematic	C39	1	1u	w_capacitor:C_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	J3, J4, J5, J6, J12, J14, J16, J18, J20, J22, J24, J26, J11, J13, J15, J17, J19, J21, J23, J25, J7, J8, J9, J10	24	PJ301BM	w_connector:PJ301BM																				
+westlicht/performer-hardware	sequencer.sch	schematic	U6	1	MCP6004	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	R40, R30, R33, R37	4	200k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	C22, C9, C10, C21	4	1n	w_capacitor:C_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	J1, J2	2	PJ301CM	w_connector:PJ301CM_OFFSET																				
+westlicht/performer-hardware	sequencer.sch	schematic	R1, R3, R4, R43, R24, R23, R42, R64, R53, R52, R63	11	220	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	U1	1	VO0600T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	U2	1	74LV1T34	Package_TO_SOT_SMD:SOT-23-5																				
+westlicht/performer-hardware	sequencer.sch	schematic	U8	1	DAC8568C	Package_SO:TSSOP-16_4.4x5mm_P0.65mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	U4, U15	2	OPA4172	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+westlicht/performer-hardware	sequencer.sch	schematic	R44, R25, R22, R41, R65, R54, R51, R62	8	24k	w_resistor:R_0603																				
+westlicht/performer-hardware	sequencer.sch	schematic	R47	1	22k	w_resistor:R_0603																				

@@ -1,0 +1,258 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	Eurorack USB 5V power adapter 					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	Eurorack PC Compute faceplate  documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	U1	1															Part number: DCDC5V		DC-DC BUCK converter documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	C1	1															Part number: 100uf*25V		Capacitor, 100uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	C2	1															Part number: 10uf*25V		Capacitor, 10uf 25V					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	C3	1															Part number: 104		Capacitor, 0.1uf documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	R1	1																	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	D4	1															Part number: 1N5817		Diode					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	D1	1															Part number: 3mm LED various colors		Light emitting diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	J3	1															Part number: UE27AC54100		USB socket 					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	6-pin jumper header ds 2 18 40 c091 abd e 75918 pdf	header				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	5-pin jumper header	header				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM	J1	1																	Angle 16-Pin Header	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1															Part number: MTS-103-C2		Power switch, On-Off-On					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	HDMI female-female adapter	adapter				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		2																	2.5mm screws for HDMI adapter	screw				
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		2															Part number: IDC16		IDC 16-Pin connector					
+Deftaudio/Midi-boards	Eurorack_Compute/Eurorack_Compute_bom.xlsx	BOM		1																	1ft 16-pin ribbon cable	ribbon cable				
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM		1																	Eurorack_MIDI-BLE_2x2_PCB					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM		1																	Eurorack_MIDI-BLE_2x2_front_panel documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U1, U3	2	6N138																Optocoupler documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U2	1																	RaspberryPi Pico 2W					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U5	1	LM7805																Power regulator documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	C1, C2	2	104																Non polarized capacitor, 0.1uf 50V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	C3	1	100uf*25V																Capacitor, 100uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	C4	1	10uf*25V																Capacitor, 10uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	R2, R3, R4, R5	4	47 Ohm																Resistor					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	R6, R7, R8, R11	4	220 Ohm																Resistor					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	R9, R10	2	4.7 kOhm																Resistor					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	R12, R13	2	100 kOhm																Resistor					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	R17, R18	2	470 Ohm																Resistor					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	D1, D2	2	1N4148																Diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	D4	1	1N5817																Diode					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	D3	1	3mm Green/RED LED																Dual color LED ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J1, J2, J7, J8	4	TRS socket																3-pin TRS connector ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U1, U3	2	DIP8																DIP-8 W7.62mm IC socket round pins ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U5	1	TO-220 pad																Thermal pad isolation					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	U5	1																	m3 screw and nut for LM7805					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J3	1	Eurorack power																IDC 16-Pin Header					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J4	2	pin header																5-pin 2.00mm header					the quantity is 2, but there are 1 references
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J5	1	USB-B1HSxx																USB-B connector					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J6, S1, S2, S6, S7	10	Jumper																3-pin jumper header and jumper					the quantity is 10, but there are 5 references
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J11	1	7774 type																Terminal mount					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	J11	1																	Black screw for terminal					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM	SW1	1																	Angled push button 					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM		2	IDC16																IDC 16-Pin connector					
+Deftaudio/Midi-boards	Eurorack_MIDI-BLE_2x2/Eurorack_MIDI-BLE_2x2_bom.xlsx	BOM		1	ribbon cable																1ft 16-pin ribbon cable					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		1																	Eurorack_MIDIThru4_DIN					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		1																	Eurorack_MIDIThru4_DIN_front_panel documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	U1	1															Part number: 74HC14		Hex inverter schmitt trigger documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	U2	1															Part number: 6N138		Optocoupler					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	U3	1															Part number: L7805		Power regulator documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	C3, C4	2															Part number: 104		Non polarized capacitor, 0.1uf 50V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	C1	1															Part number: 100uf*25V		Capacitor, 100uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	C2	1															Part number: 10uf*25V		Capacitor, 10uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	R1, R2, R4-12	11																	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	R13	1																	Resistor	1k				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	R3	1																	Resistor	470 Ohm				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	D2	1															Part number: 1N4148		Diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	D4	1															Part number: 1N5817		Diode					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	D1, D3	2															Part number: 3mm LED various colors		Light emitting diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	J1-J5	5															Part number: SDS-50J		5-pin DIN connector ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	U1	1															Part number: DIP14		DIP-14 W7.62mm IC socket round pins ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	U2	1															Part number: DIP8		DIP-8 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	J6	1																	IDC 16-Pin Header	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	JP1-JP2	2																	3-pin jumper header and jumper	Jumper				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM	J7	1															Part number: 5.5x2.1mm barrel socket		DC Barrel Jack					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		2															Part number: IDC16		IDC 16-Pin connector					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		1																	1ft 16-pin ribbon cable	ribbon cable				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		15																	Screws for DIN connector	screw				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx	BOM		1																	USB power cable 2.5mm					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM		1																	Eurorack_MIDIThru4_TRS					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM		1																	Eurorack_MIDIThru4_TRS_front_panel documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	U1	1															Part number: 74HC14		Hex inverter schmitt trigger documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	U2	1															Part number: 6N138		Optocoupler					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	U3	1															Part number: L7805		Power regulator documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	C3, C4	2															Part number: 104		Non polarized capacitor, 0.1uf 50V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	C1	1															Part number: 100uf*25V		Capacitor, 100uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	C2	1															Part number: 10uf*25V		Capacitor, 10uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	R1, R2, R4-12	11																	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	R13	1																	Resistor	1k				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	R3	1																	Resistor	470 Ohm				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	D2	1															Part number: 1N4148		Diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	D4	1															Part number: 1N5817		Diode					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	D1, D3	2															Part number: 3mm LED various colors		Light emitting diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	J1-J5	5																	3-pin TRS connector ds 2 18 40 c091 abd e 75918 pdf	TRS socket				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	U1	1															Part number: DIP14		DIP-14 W7.62mm IC socket round pins ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	U2	1															Part number: DIP8		DIP-8 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	J6	1																	Angle 16-Pin Header	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM	JP1, S1-S5	11																	3-pin jumper header and jumper	Jumper				the quantity is 11, but there are 6 references
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM		2															Part number: IDC16		IDC 16-Pin connector					
+Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx	BOM		1																	1ft 16-pin ribbon cable	ribbon cable				
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM		1																PCB:	Eurorack_MIDI_Teensy_5x5_mainboard					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM		1																PCB:	Eurorack_MIDI_Teensy_5x5_daughterboard					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM		1																PCB:	Eurorack_MIDI_Teensy_5x5_faceplate					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	U7	1															Part number: Teensy4.0 at PJRC.COM	ICs:	Programmed Microcontroller  (not included)					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	U1-U5	5															Part number: 6N138	ICs:	Optocoupler					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	U6	1															Part number: L7805	ICs:	Power regulator					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	C1-C5	5															Part number: 104	Capacitors:	Non polarized capacitor, 0.1uf 50V					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	C6	1															Part number: 100uf*16V	Capacitors:	Capacitor, 100uf 16V					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	C7-C9	3															Part number: 10uf*16V	Capacitors:	Capacitor, 10uf 16V					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	R6-R10	10																Resistors:	Resistor	47 Ohm				the quantity is 10, but there are 5 references
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	R1-R5, R11	6																Resistors:	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	R12-R21	5																Resistors:	Resistor	470 Ohm				the quantity is 5, but there are 10 references
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	D1-D5	5															Part number: 1N4148	Diodes:	Diode					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	D6	1															Part number: 1N5817	Diodes:	Diode					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	D7	1															Part number: 3mm LED various colors	Diodes:	Light emitting diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	J1-J11	11																Sockets, switches, housing:	3-pin TRS connector	TRS socket				
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	J6	1																Sockets, switches, housing:	IDC 16-Pin Header male	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	JP1, S1-S10	21																Sockets, switches, housing:	3-pin jumper header and jumper	Jumper				the quantity is 21, but there are 11 references
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM		2															Part number: IDC16	Sockets, switches, housing:	IDC 16-Pin connector female					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM		1																Sockets, switches, housing:	1ft 16-pin ribbon cable	ribbon cable				
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	J13	1															Part number: Single row 8pin	Sockets, switches, housing:	Long PinHeader 2.54mm male					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	J14-J16	3															Part number: Single row 40pin	Sockets, switches, housing:	PinHeader 2.54mm male					
+Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx	BOM	U7, J17	2															Part number: Single row 40pin	Sockets, switches, housing:	PinHeader 2.54mm female					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM		1																PCB:	Eurorack MidiMerge 2in/3out PCB					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM		1																PCB:	Eurorack MidiMerge 2in/3out faceplate					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U1, U2	2															Part number: 6N138	ICs:	Optocoupler					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U3	1															Part number: L78L05	ICs:	Power regulator					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U4	1																ICs:	Programmed Microcontroller	Merge IC				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U5	1															Part number: 74HC14	ICs:	Hex inverter schmitt trigger					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	C1,C2,C5,C6	4															Part number: 104	Capacitors:	Non polarized capacitor, 0.1uf 50V					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	C3	1															Part number: 100uf*25V	Capacitors:	Capacitor, 100uf 25V					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	C4	1															Part number: 10uf*25V	Capacitors:	Capacitor, 10uf 25V					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	R1,R2,R7-R15	11																Resistors:	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	R3, R4	2																Resistors:	Resistor	1k				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	R5,R6	2																Resistors:	Resistor	470 Ohm				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	D1, D2	2															Part number: 1N4148	Diodes:	Diode					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	D3, D5, D6	3															Part number: 3mm LED various colors	Diodes:	Light emitting diode					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	D4	1															Part number: 1N5817	Diodes:	Diode					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	J1, J2, J4, J5, J6	5																Sockets, switches, housing:	5-pin DIN connector	MIDI socket				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U1, U2	2															Part number: DIP8	Sockets, switches, housing:	DIP-8 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U4	1															Part number: DIP18	Sockets, switches, housing:	DIP-18 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	U5	1															Part number: DIP14	Sockets, switches, housing:	DIP-14 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	J3	1																Sockets, switches, housing:	IDC 16-Pin Header	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	JP1	1																Sockets, switches, housing:	3-pin jumper header and jumper	Jumper				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM	D5	1																Sockets, switches, housing:	2-pin  header for LED extension	Header				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM		2															Part number: IDC16	Sockets, switches, housing:	IDC 16-Pin connector					
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM		1																Sockets, switches, housing:	1ft 16-pin ribbon cable	ribbon cable				
+Deftaudio/Midi-boards	Eurorack_MidiMerge2in3out/Eurorack_MIDIMerge2in3out_bom.xlsx	BOM		15																Sockets, switches, housing:	Screws for DIN connector	screw				
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM		1																https://github.com/Deftaudio/Midi-boards	MotorPot Top PCB					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM		1																https://github.com/Deftaudio/Midi-boards	MotorPot Bottom PCB					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM		1																https://github.com/Deftaudio/Midi-boards	MotorPot aluminum faceplate					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	A1	1																https://github.com/Deftaudio/Midi-boards	DRV8825 breakout board with heatsink					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U1	1	6N138															https://github.com/Deftaudio/Midi-boards	Optocoupler					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U4		Teensy4.0 at PJRC.COM															https://github.com/Deftaudio/Midi-boards	Teensy Microcontroller (not included)					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U5		L7805CV															https://github.com/Deftaudio/Midi-boards	Do not install. Powering from 12V eurorack can cause an overheating. 					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	C1	1	104															https://github.com/Deftaudio/Midi-boards	Non polarized capacitor, 0.1uf 50V					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	C2	1	100uf*16V															https://github.com/Deftaudio/Midi-boards	Capacitor, 100uf 16V					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	C3		100uf*16V															https://github.com/Deftaudio/Midi-boards	Do not install: Capacitor, 100uf 16V					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	C4	1	10uf*16V															https://github.com/Deftaudio/Midi-boards	Capacitor, 10uf 16V					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R1, R2	2	220 Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R3	1	30K Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R4, R8	2	10K Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R5	1	100K Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R6	1	470 Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R7	1	1M / 1.2M Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R11	1	1K Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	R12, R13	2	47 Ohm															https://github.com/Deftaudio/Midi-boards	Resistor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	D1, D4, D5	3	1N4148															https://github.com/Deftaudio/Midi-boards	Diode					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	D2	1	1N5817															https://github.com/Deftaudio/Midi-boards	Diode					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	D6		1N5817															https://github.com/Deftaudio/Midi-boards	Do not install: Diode					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	D3, D7	2	3mm LED various colors															https://github.com/Deftaudio/Midi-boards	Light emitting diode					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U3	1	SSD1315 128X64 I2C 															https://github.com/Deftaudio/Midi-boards	OLED 0.96" display					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	Q2	1	2N3904 or 2N2222															https://github.com/Deftaudio/Midi-boards	Transistor (note: need to cross pin 2 and 3)					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	J7	1	17HS13-0404S1															https://github.com/Deftaudio/Midi-boards	Stepper motor					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	Stepper motor	1	5mm To 6mm															https://github.com/Deftaudio/Midi-boards	Aluminum Shaft Coupler					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	J1, J2, J4, J5	4	TRS socket															https://github.com/Deftaudio/Midi-boards	3-pin TRS connector					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	J3	1	2.1mm barrel socket															https://github.com/Deftaudio/Midi-boards	DC Barrel Jack					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	J6	1	Eurorack power															https://github.com/Deftaudio/Midi-boards	IDC 16-Pin Header male					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	Eurorack	2	IDC16															https://github.com/Deftaudio/Midi-boards	IDC 16-Pin connector female					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	Eurorack	1	ribbon cable															https://github.com/Deftaudio/Midi-boards	1ft 16-pin ribbon cable					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	OLED	2	IDC16															https://github.com/Deftaudio/Midi-boards	IDC 10-Pin connector female					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	OLED	1	ribbon cable															https://github.com/Deftaudio/Midi-boards	0.5ft 10-pin ribbon cable					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	J12	1	Single row 11pin															https://github.com/Deftaudio/Midi-boards	Long Pin Header 2.54mm male					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	JP1, JP2, U3, J7, S1, S2	2	to be cut in pieces															https://github.com/Deftaudio/Midi-boards	40-pin 2.54mm male header strip					the quantity is 2, but there are 6 references
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U4, J10, A1	2	to be cut in pieces															https://github.com/Deftaudio/Midi-boards	40-pin 2.54mm female header strip					the quantity is 2, but there are 3 references
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	JP1, JP2, S1, S2	6																https://github.com/Deftaudio/Midi-boards	2.54mm jumper					the quantity is 6, but there are 4 references
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	U1	1	DIP8															https://github.com/Deftaudio/Midi-boards	DIP-8 W7.62mm IC socket round pins					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	Stepper motor	4	M3 x 6mm screw															https://github.com/Deftaudio/Midi-boards	Motor mount screw 					
+Deftaudio/Midi-boards	Eurorack_MotorPot/Eurorack_MotorPot_bom.xlsx	BOM	OLED	4	M2.5 x 6mm screw															https://github.com/Deftaudio/Midi-boards	LCD mount screw					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	RPi PCB					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	2x20 female pin header product 1112					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	5" TFT LCD display with capacitive touchscreen and DSI interface item 33024647905 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	RPi aluminum front panel 					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	RPi heatsink solution item 4000219640239 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Required parts	M2.5 Screws, standoffs, etc gp product B07PS8V4V3					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	U1	1																Synth Kit: Eurorack Power Circuit	DC-DC 5V BUCK converter, 1.5A continuos, 3A peak item 4000714722941 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	D4	1																Synth Kit: Eurorack Power Circuit	1N5817 diode (or similar) for reverse protection  ProductDetail STMicroelectronics 1N5817					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	C1	1																Synth Kit: Eurorack Power Circuit	100uf x 25V ProductDetail Nichicon UHE1E101MED1TA qs WX7hMAZ641PKWMGot2ZyFA 3D 3D					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	C2 	1																Synth Kit: Eurorack Power Circuit	10uf x 16V ProductDetail Nichicon UPW1C100MDD1TA					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Eurorack Power Circuit	Male 6-pin or 3-pin jumper header for connecting DC-DC to PCB item 32993182990 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	JP2	1																Synth Kit: Eurorack Power Circuit	Male 6-pin or 3-pin jumper header for connecting DC-DC to PCB item 32912560739 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	D1	1																Synth Kit: Eurorack Power Circuit	LED 3mm or 5mm					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	R1	1																Synth Kit: Eurorack Power Circuit	220 Ohm, 0.25W or 0.125W resistor item 33017467550 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	J5	1																Synth Kit: Eurorack Power Circuit	PCM5102a I2S audio board item 1005001652643218 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Eurorack Power Circuit	Male 5-pin jumper header for connecting PCM5102a to PCB item 32993182990 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	C3	1																Synth Kit: Eurorack Power Circuit	0.1uf cerramic capacitor ProductDetail Vishay BC Components K104K15X7RF5TH5					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	U2	1																Synth Kit: UART-MIDI circuit	6N138 Optocoupler en products detail lite on inc 6N138 1969179					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	R2	1																Synth Kit: UART-MIDI circuit	220 Ohm, 0.25W or 0.125W resistor item 33017467550 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	R3	1																Synth Kit: UART-MIDI circuit	470 Ohm, 0.25W or 0.125W resistor item 33017467550 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	R4	1																Synth Kit: UART-MIDI circuit	4.7 kOhm, 0.25W or 0.125W resistor item 33017467550 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	R5, R6	2																Synth Kit: UART-MIDI circuit	47 Ohm, 0.25W or 0.125W resistor item 33017467550 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	C4	1																Synth Kit: UART-MIDI circuit	0.1uf cerramic capacitor ProductDetail Vishay BC Components K104K15X7RF5TH5					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	D2	1																Synth Kit: UART-MIDI circuit	1n4148 diode ProductDetail onsemi Fairchild 1N4148					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	J2, J3	2																Synth Kit: UART-MIDI circuit	Male 2-pin jumper header for dupont wires item 32912560739 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Breakout 3.5mm board	Breakout PCB					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM		1																Synth Kit: Breakout 3.5mm board	Male 3-pin jumper header item 32993182990 html					
+Deftaudio/Midi-boards	Eurorack_RPi/Eurorack_RPi_synth_kit_BOM.xlsx	BOM	C3	1																Synth Kit: Breakout 3.5mm board	3-pin TRS PJ-324M connector item 32734945261 html					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																PCB:	Eurorack SpinnerLFO faceplace					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																PCB:	SpinnerLFO breakout PCB					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM	J1	1															Part number: KB3SPRS	Sockets, pickups	3-pin TRS socket					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM	J2	1															Part number: NMJ6HCD2	Sockets, pickups	6.3mm jack socket					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																Sockets, pickups	A set of Bass Double Pickups					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																Hardware:	Fidget Spinner					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																Hardware:	5/16in x 1 1/2" bolt 					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		2																Hardware:	5/16in.-18 nut					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																Hardware:	5/16in. lock washer					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		1																Hardware:	5/16in. washer					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		4																Hardware:	M3 screw 20mm					
+Deftaudio/Midi-boards	Eurorack_SpinnerLFO/Eurorack_SpinnerLFO_bom.xlsx	BOM		4																Hardware:	M3 nut					
+Deftaudio/Midi-boards	Eurorack_TRS-DIN5/Eurorack_TRS-DIN5_bom.xlsx	BOM		1																	Eurorack_TRS_DIN5					
+Deftaudio/Midi-boards	Eurorack_TRS-DIN5/Eurorack_TRS-DIN5_bom.xlsx	BOM		1																	Eurorack_TRS_DIN5_front_panel documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_TRS-DIN5/Eurorack_TRS-DIN5_bom.xlsx	BOM		3																	5-pin DIN connector ds 2 18 40 c091 abd e 75918 pdf	MIDI socket				
+Deftaudio/Midi-boards	Eurorack_TRS-DIN5/Eurorack_TRS-DIN5_bom.xlsx	BOM		3																	3-pin TRS 3.5mm socket ds 2 18 40 c091 abd e 75918 pdf	TRS socket				
+Deftaudio/Midi-boards	Eurorack_TRS-DIN5/Eurorack_TRS-DIN5_bom.xlsx	BOM		6																	3-pin jumper header and jumper					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM		1																PCB:	Eurorack_USB-C_Power_Supply					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	C4, C5, C7	3	104															Capacitors:	Non polarized capacitor, 0.1uf 50V					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	C1, C2, C3, C6, C8	5	100uf*25V															Capacitors:	Capacitor, 100uf 25V					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	R1	1	220 Ohm															Resistors:	Resistor					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	R2, R3	2	1k															Resistors:	Resistor					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	D1, D2, D3	3	3mm LED various colors															Diodes:	Light emitting diode					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	S1	1	100SP1T1B4M2QE															Sockets, switches, housing:	On-Off Toggle Switch					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	L1	1	10uH															Sockets, switches, housing:	Power Inductor					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	J7, J8	2	Jumper															Sockets, switches, housing:	2-pin jumper header and jumper					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	J1-J4	4	Eurorack power															Sockets, switches, housing:	IDC 16-Pin Header					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	J6	1																Input Option #1: USB-C socket	USB-C input module					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	J6	2																Input Option #1: USB-C socket	2-pin 2.54mm jumper 					the quantity is 2, but there are 1 references
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	J5	1	USB-B1HSxx															Input Option #2: USB-B socket	USB-B connector					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	PS1	1	DD1912PA															DC-DC Option #1: Noname 10W DC-DC	Noname 10W DD1912PA					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM		1																DC-DC Option #1: Noname 10W DC-DC	5 pins 2.00mm pitch 					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	PS2	1	DCWN03E-12															DC-DC Option #2: Mean Well 3W	Mean Well 3W DCWN03E-12					
+Deftaudio/Midi-boards	Eurorack_USB-C_Power_Supply/Eurorack_USB-C_Power_Supply_bom.xlsx	BOM	PS3	1	TEM 3-0522N															DC-DC Option #3: Traco Power 3W	Traco Power TEM 3W 3-0522N					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM		1																	Eurorack USB 5V power adapter 					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	U1	1															Part number: DCDC5V		DC-DC BUCK converter documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	C1	1															Part number: 100uf*25V		Capacitor, 100uf 25V documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	C2	1															Part number: 10uf*25V		Capacitor, 10uf 25V					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	C3	1															Part number: 104		Capacitor, 0.1uf documents data sheet 74HC HCT04 pdf					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	R1	1																	Resistor	220 Ohm				
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	D4	1															Part number: 1N5817		Diode					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	D1	1															Part number: 3mm LED various colors		Light emitting diode ds 2 18 40 c091 abd e 75918 pdf					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	J3	1															Part number: UE27AC54100		USB socket 					
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM		1																	6-pin jumper header ds 2 18 40 c091 abd e 75918 pdf	header				
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM		1																	5-pin jumper header	header				
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM	J1	1																	Angle 16-Pin Header	Eurorack power				
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM		1																	Jumper	jumper				
+Deftaudio/Midi-boards	Eurorack_USB_Power/Eurorack_USB_power_BOM.xlsx	BOM		2															Part number: IDC16		IDC 16-Pin connector					

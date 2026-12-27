@@ -1,0 +1,96 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C6, C5, C75, C76	4	2.2uF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R3, R126, R128, R55, R53	5	10k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C36, C7, C9, C13, C18, C23, C8, C10, C14, C19, C24, C28, C27, C37, C38, C39, C40, C41, C42, C43, C35, C34, C33, C32, C31, C30, C29, C26, C25, C22, C21, C20, C15, C12, C11, C52, C53, C46, C51, C49, C59, C62, C63, C64, C58, C61, C143, C138, C135, C136, C148, C151, C150, C149, C128, C127, C141, C153, C154, C87, C88, C84, C80, C105, C101, C103, C99, C83, C79, C104, C100, C57, C60, C65, C66, C70, C71, C121, C120, C119, C126, C125, C124, C123, C122	85	0.1uF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	S1	1	RESET	4ms-footprints:BUTTON-TACT-PTS540																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C2, C1	2	18pF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	X1	1	16MHz	4ms-footprints:FA-238																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	U2	1	4C16M16SA	4ms-footprints:TSOP-54_W400																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	U1	1	STM32F42xZ	4ms-footprints:LQFP-144_20x20mm_Pitch0.5mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R1, R2, R64, R65, R66, R18, R32	7	1M	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J1	1	IN-1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J2	1	IN-2	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J3	1	OUT-1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J4	1	OUT-2	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	CON1	1	microSD_Card	4ms-footprints:MICROSD-YAMAICHI-PJS-VERT																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R8, R7, R6, R5, R4, R45, R46	7	33k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C17, C16, C95, C96, C107, C108, C109, C69, C86	9	10nF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	P3	1	CONN_02X04	Pin_Headers:Pin_Header_Straight_2x04																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	DEBUG1	1	CONN_02X10	4ms-footprints:CONN-2x10-SMT-127																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	P1	1	Needle Prog	4ms-footprints:J-LINK_6PIN_NEEDLE_ADAPTER																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R24, R33, R34, R23, R58, R57, R59, R60, R61, R9, R31, R13, R14, R15, R19, R20	16	100k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	P2	1	SWD	4ms-footprints:Pin_Header_Straight_1x04_Pitch2.54mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	W6, W7	2	GND	4ms_TestPoint:TestPoint_Pad_10																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	D2, D1	2	B140-E3	4ms-footprints:SMA_Standard																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C47, C48, C139	3	47uF	Capacitors_SMD:c_elec_5x5.3																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C44	1	10uF/16V	4ms-footprints:C0805																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	V1	1	NCP51460SN33T1G	4ms_Package_SOT:SOT23-3_PO132																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C54, C142, C137	3	10uF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	W1	1	ADCGND	4ms-footprints:PAD-06																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	W2, W4	2	GND	4ms-footprints:PAD-06																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	P5	1	POWER	4ms-footprints:Header_2x05_Pitch2.54mm_TH_-12v_Label																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C56	1	22uF	4ms_Capacitor:C_1206							Taiyo Yuden						Part number: TMK316BBJ226ML-T							
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	U6	1	AP65211A	4ms_Package_SOT:TSOT-23-6							Diodes Inc													
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R40	1	100k	4ms_Resistor:R_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C77	1	0.1uF	4ms_Capacitor:C_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	L1	1	6.8uH	Inductor_SMD:L_Taiyo-Yuden_NR-40xx							Taiyo Yuden						Part number: NRS4018T6R8MDGJ							
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R44	1	40.2k	4ms_Resistor:R_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R47	1	13k	4ms_Resistor:R_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R43	1	75k	4ms_Resistor:R_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C81	1	22uF	4ms_Capacitor:C_0805							Taiyo Yuden						Part number: JMK212ABJ226MD-T							
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C78	1	47pF	4ms_Capacitor:C_0603							Wurth						Part number: 885012005078							
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C82	1	10uF	4ms_Capacitor:C_0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C144	1	10uF/25V	4ms-footprints:C1206																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	V4	1	KA78L05	TO_SOT_Packages_SMD:SOT89-3_Housing																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C140, C110, C113, C111, C114, C112, C115, C118, C117, C116	10	1uF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R119, R120, R81, R79, R78, R98, R97, R96, R94, R82, R104, R103	12	4k7	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	W3, W5	2	AGND	4ms-footprints:PAD-06																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	IC11, IC12, IC13, IC10	4	NJM2068	4ms_Package_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm							NJR						Part Number: NJM2068V-TE1 | Part Number: NJM2068V-TE1 | Part Number: NJM2068V-TE1							
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R121, R123	2	100	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R127, R125	2	34k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R124, R109, R113, R122	4	715	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C152, C130, C132, C147	4	470pF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R110, R114	2	7.87k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R106, R105, R49, R41, R50, R42, R63, R62, R22, R21, R102, R100, R71, R77, R67, R75, R89, R95, R85, R92, R101, R99, R83, R91, R73, R80	26	1k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R111, R107	2	7.15k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	U5	1	CS4271	4ms-footprints:TSSOP-28_4.4x9.7mm_Pitch0.65mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C145, C146, C129, C131	4	2.7nF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R108, R112, R72, R68, R90, R86, R84, R74	8	2.7k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R115, R117	2	1.5k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R116, R118	2	1.2k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C133, C134	2	4.7nF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C72, C73	2	120pF	4ms-footprints:C0603																	1%			
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R25, R26	2	30k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C3, C4	2	330pF	4ms-footprints:C0603																	1%			
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J13	1	SAMPLE1_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J14	1	SAMPLE2_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	IC5, IC6, IC1, IC14, IC9, IC2, IC3	7	TL082	4ms-footprints:TSSOP-8_4.4x3mm_Pitch0.65mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J11	1	PITCH1_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	C91, C92, C74, C45, C50, C55, C67, C68	8	1nF	4ms-footprints:C0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	D9, D10, D4, D13, D14, D15, D3, D8, D5, D6, D7, D11, D12	13	BAT54S	4ms-footprints:SOT23																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R37, R38	2	600	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J12	1	PITCH2_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J7	1	START2_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J6	1	START1_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R27, R10, R11, R12, R16, R17	6	49k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J8	1	LENGTH1_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J9	1	LENGTH2_CV	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R56, R54	2	68k	4ms-footprints:R0603																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J19	1	ENDOUT2	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J18	1	ENDOUT1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J15	1	PLAYTRIG1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J16	1	PLAYTRIG2	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J17	1	RECTRIG1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J5	1	REVTRIG1	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	J10	1	REVTRIG2	4ms-footprints:PJ301M-12																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	PITCH1, PITCH2	2	10k-CtrDet	4ms-footprints:16MM-RV16AF-4A-CTRDET																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	SAMPLE1, SAMPLE2, START1, START2, LENGTH2, LENGTH1, RECSAMPLE1	7	10k-NoDet	4ms-footprints:16MM-RV16AF-4A-NODET																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	LED_CLIP2	1	red	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	LED_CLIP1	1	blue	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	S4, S9, S6, S5	4	RGB-BUTTON-5mm	4ms-footprints:RGB-SPST-LED-TC002																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	S3, S8	2	RGB-BUTTON-7MM	4ms_Switch:Button_RgbLED_SPST_PB615303HL-7mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	S2, S7	2	RGB-BUTTON-5mm	4ms_Switch:Button_RgbLED_SPST_TC002																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	LED_PLAY2, LED_PLAY1	2	white	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	U3, U4	2	PCA9685	4ms-footprints:TSSOP-28_4.4x9.7mm_Pitch0.65mm																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	EDIT1	1	SW_PUSH_SMALL	4ms-footprints:SPST-SUB																				
+4ms/STS	hardware/Kicad-6-project/TrigSampler.kicad_sch	schematic	R28, R29, R30, R35, R36, R39	6	150	4ms-footprints:R0603																				

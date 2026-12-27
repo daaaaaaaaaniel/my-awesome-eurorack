@@ -1,0 +1,673 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jhbruhn/eurorack	bus/hardware_design/pcb/bus.brd	board	JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8	8		2X08	0	16	yes			top														
+jhbruhn/eurorack	bus/hardware_design/pcb/bus.brd	board	X1	1	22-23-2041	22-23-2041	0	4	yes			top	MOLEX	22-23-2041					OC_FARNELL: 1462920 | OC_NEWARK: 38C0355							
+jhbruhn/eurorack	bus/hardware_design/pcb/bus.sch	schematic	JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8	8		2X08	0	16																		
+jhbruhn/eurorack	bus/hardware_design/pcb/bus.sch	schematic	X1	1		22-23-2041	0	4					MOLEX	22-23-2041					OC_FARNELL: 1462920 | OC_NEWARK: 38C0355							
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	C1, C2, C3, C4, C5	5	10pF	C0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	C10, C6, C7, C8, C9	5	10uF	A/3216-18W																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	C12, C13, C14, C15, C16, C17, C18, C19, C20, C21	10	100nF	C0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	D1, D2, D3, D4	4	1N4148	SOD-323F																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	D5, D6	2	M7	SMADIODE																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	R1, R26, R27, R28, R3, R5	6	100k	R0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	R10, R11, R12, R13, R14, R7, R8, R9	8	10k	R0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	R15, R16, R17, R18	4	75R	R0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	R19, R20, R21, R22, R23, R24, R25	7	1k	R0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	R2, R4, R6	3	39k	R0402																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	T1, T2, T3	3	MMBT3904	SOT23-BEC																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	U1, U2, U3	3	TL072CD	SOIC8																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/PnP_out_front.txt	placement file	U4, U5	2	NE5532D	SOIC8																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	R1, R3, R5, R26, R27, R28	6	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	C12, C13, C14, C15, C16, C17, C18, C19, C20, C21	10	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	R7, R8, R9, R10, R11, R12, R13, R14	8	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	C1, C2, C3, C4, C5	5	10pF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	C6, C7, C8, C9, C10	5	10uF	A/3216-18W															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	D1, D2, D3, D4	4	1N4148	SOD-323F															Diode					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	R19, R20, R21, R22, R23, R24, R25	7	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	R2, R4, R6	3	39k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	R15, R16, R17, R18	4	75R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	C11	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP3	1	IN_CUE	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP1	1	IN_L	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP2	1	IN_R	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP14	1	LED_CUE	1X02															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP12	1	LED_L	1X02															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP13	1	LED_R	1X02															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	D5, D6	2	M7	SMADIODE															Diode					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	T1, T2, T3	3	MMBT3904	SOT23-BEC															NPN Transistror					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	U4, U5	2	NE5532D	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP10	1	OUT_HP	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP8	1	OUT_L	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP9	1	OUT_R	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP6	1	POT_HPL	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP7	1	POT_HPR	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP4	1	POT_ML	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP5	1	POT_MR	1X03															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	JP11	1	SWITCH	1X06															PIN HEADER					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_2020-01-11.zip!CAMOutputs/Assembly/out.txt	BOM	U1, U2, U3	3	TL072CD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	R1, R3, R5, R26, R27, R28		100k	0402_R																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	C12, C13, C14, C15, C16, C17, C18, C19, C20, C21		100nF	0402_C																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	R7, R8, R9, R10, R11, R12, R13, R14		10k	0402_R																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	C1, C2, C3, C4, C5		10pF	0402_C																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	C6, C7, C8, C9, C10		10uF	A/3216-18W																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	D1, D2, D3, D4		1N4148	SOD-323F																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	R19, R20, R21, R22, R23, R24, R25		1k	0402_R																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	R2, R4, R6		39k	0402_R																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	R15, R16, R17, R18		75R	0402_R																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	C11		EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP3		IN_CUE	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP1		IN_L	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP2		IN_R	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP14		LED_CUE	1X02																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP12		LED_L	1X02																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP13		LED_R	1X02																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	D5, D6		M7	SMADIODE																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	T1, T2, T3		MMBT3904	SOT23-BEC																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	U4, U5		NE5532D	SOIC8																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP10		OUT_HP	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP8		OUT_L	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP9		OUT_R	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP6		POT_HPL	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP7		POT_HPR	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP4		POT_ML	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP5		POT_MR	1X03																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	JP11		SWITCH	1X06																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_bom.csv	BOM	U1, U2, U3		TL072CD	SOIC8																				
+jhbruhn/eurorack	out/hardware_design/pcb/assembly/out_cpl.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, D1, D2, D3, D4, D5, D6, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, T1, T2, T3, U1, U2, U3, U4, U5	62								Top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	C1, C2, C3, C4, C5	5	10pF	C0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	C10, C6, C7, C8, C9	5	10uF	A/3216-18W	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	C11	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	C12, C13, C14, C15, C16, C17, C18, C19, C20, C21	10	100nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	D1, D2, D3, D4	4	1N4148	SOD-323F	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	D5, D6	2	M7	SMADIODE	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP1	1	IN_L	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP10	1	OUT_HP	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP11	1	SWITCH	1X06	0	6	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP12	1	LED_L	1X02	0	2	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP13	1	LED_R	1X02	0	2	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP14	1	LED_CUE	1X02	0	2	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP2	1	IN_R	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP3	1	IN_CUE	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP4	1	POT_ML	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP5	1	POT_MR	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP6	1	POT_HPL	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP7	1	POT_HPR	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP8	1	OUT_L	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	JP9	1	OUT_R	1X03	0	3	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	R1, R26, R27, R28, R3, R5	6	100k	R0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	R10, R11, R12, R13, R14, R7, R8, R9	8	10k	R0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	R15, R16, R17, R18	4	75R	R0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	R19, R20, R21, R22, R23, R24, R25	7	1k	R0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	R2, R4, R6	3	39k	R0402	2	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	T1, T2, T3	3	MMBT3904	SOT23-BEC	3	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	U1, U2, U3	3	TL072CD	SOIC8	8	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.brd	board	U4, U5	2	NE5532D	SOIC8	8	0	yes			top														
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	U1, U2, U3, U4, U5	5		SOIC8	8	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP1	1	IN_L	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP2	1	IN_R	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP3	1	IN_CUE	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP4	1	POT_ML	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP5	1	POT_MR	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP6	1	POT_HPL	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP7	1	POT_HPR	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP8	1	OUT_L	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP9	1	OUT_R	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP10	1	OUT_HP	1X03	0	3																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP11	1	SWITCH	1X06	0	6																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	R1, R3, R5, R26, R27, R28	6	100k	R0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	R2, R4, R6	3	39k	R0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	R7, R8, R9, R10, R11, R12, R13, R14	8	10k	R0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	R15, R16, R17, R18	4	75R	R0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	R19, R20, R21, R22, R23, R24, R25	7	1k	R0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	C1, C2, C3, C4, C5	5	10pF	C0402	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	D1, D2, D3, D4	4	1N4148	SOD-323F	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	C6, C7, C8, C9, C10	5	10uF	A/3216-18W	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP12	1	LED_L	1X02	0	2																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP13	1	LED_R	1X02	0	2																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	JP14	1	LED_CUE	1X02	0	2																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	T1, T2, T3	3	MMBT3904	SOT23-BEC	3	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	C11	1		EURO_PWR_HEADER_LOCK	0	10																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	D5, D6	2	M7	SMADIODE	2	0																		
+jhbruhn/eurorack	out/hardware_design/pcb/out.sch	schematic	C12, C13, C14, C15, C16, C17, C18, C19, C20, C21	10	100nF	C0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C19 C20 C21 C22 C67 C68 C69 C70		1.0nF	C0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R95 R96		1k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	X1		8MHz	NX5032																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R85		10k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C37 C38 C39 C41		10uF	CASE-A_3216																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C49 C50 C51 C52 C53 C54 C55 C56		10uF	C0805																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C65 C66		10uF	CASE-A_3216																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R9 R10 R11 R12 R41 R42 R43 R44		15k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R73 R74 R75 R76 R97 R98 R99 R100		20k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C26 C27		22pF	C0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C47 C48		22uF	C0805																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R13 R14 R15 R16 R17 R18 R19 R20 R45 R46 R47 R48 R49 R50 R51 R52 R86 R87		47k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R1 R3 R5 R7 R33 R35 R37 R39		91k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R91 R92 R93 R94		100R	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R2 R4 R6 R8 R21 R22 R24 R27 R29 R30 R31 R32 R34 R36 R38 R40 R53 R54 R55 R56 R61 R62 R63 R64 R66 R68 R70 R72 R88 R89		100k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C23 C24 C25 C28 C29 C30 C31 C34 C35 C40 C42 C43 C44 C45 C46 C57 C58 C59 C60 C61 C62 C63 C64		100nF	C0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R65 R67 R69 R71 R81 R82 R83 R101		120k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R77 R78 R79 R80		200k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	C32 C33		220pF	C0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R23 R25 R26 R28 R57 R58 R59 R60		300k	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	R90		470R	R0402																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	IC1		4051CD4051	SOIC16N																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	IC2		AMS1117-3.3	SOT223																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	D1 D2		B5819W	SOD123																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	D3		LM4040AIM3-10.0	SOT23																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	U1 U2 U9 U10		MCP4822E-SN	SOIC8																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	U5 U6 U13 U14		MCP4922E/SL	SO-14																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	U3 U4 U11 U12 U17 U18 U19 U20		MCP6002T-I/SN	SOIC8																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	U21		STM32F030C8T6	LQFP48																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_bom.csv	BOM	U7 U8 U15 U16 U22		TL072CD	SOIC8																				
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/assembly/stereo_mix_back_digital_bottom_cpl.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, D1, D2, D3, IC1, IC2, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, R55, R56, R57, R58, R59, R60, R61, R62, R63, R64, R65, R66, R67, R68, R69, R70, R71, R72, R73, R74, R75, R76, R77, R78, R79, R80, R81, R82, R83, R85, R86, R87, R88, R89, R90, R91, R92, R93, R94, R95, R96, R97, R98, R99, R100, R101, U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, U11, U12, U13, U14, U15, U16, U17, U18, U19, U20, U21, U22, X1	197								Bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C36	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U7, U8, U15, U16, U22	5	TL072CD	SOIC8	8	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R9, R10, R11, R12, R41, R42, R43, R44	8	15k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R25, R23, R26, R28, R57, R59, R58, R60	8	300k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R14, R15, R13, R16, R17, R18, R45, R46, R47, R48, R52, R49, R50, R20, R19, R51, R86, R87	18	47k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R2, R4, R6, R8, R34, R36, R38, R40, R88, R89, R29, R30, R31, R32, R61, R63, R62, R64, R66, R68, R70, R72, R24, R21, R27, R22, R53, R54, R55, R56	30	100k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R1, R3, R5, R7, R33, R35, R37, R39	8	91k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U5, U6, U13, U14	4	MCP4922E/SL	SO-14	14	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U3, U17, U18, U4, U11, U12, U19, U20	8	MCP6002T-I/SN	SOIC8	8	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R73, R74, R75, R76, R97, R98, R99, R100	8	20k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R65, R67, R69, R71, R81, R82, R83, R101	8	120k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R77, R78, R79, R80	4	200k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C34, C35, C8, C6, C4, C2, C1, C3, C5, C7, C12, C11, C10, C9, C24, C23, C18, C17, C42, C15, C16, C14, C13, C29, C28, C25, C30, C40, C31, C43, C44, C45, C46, C57, C58, C59, C60, C61, C62, C63, C64	41	100nF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C19, C20, C21, C22, C67, C68, C69, C70	8	1.0nF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C32, C33	2	220pF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	LOGO1	1	OSHW-LOGOS	OSHW-LOGO-S	0	0	no			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U1, U2, U9, U10	4	MCP4822E-SN	SOIC8	8	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	J1, J2, J3, J4, J5, J6, J7, J8, J13, J9, J14, J10, J15, J11, J16, J12, J19, J18	18	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	VR1, VR3, VR5, VR7, VR2, VR4, VR6, VR8	8	10k	9MM_SNAP-IN_POT	0	5	yes			top														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U21	1	STM32F030C8T6	LQFP48	48	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	IC2	1	AMS1117-3.3	SOT223	4	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C26, C27	2	22pF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C37, C38, C39, C41, C65, C66	6	10uF	CASE-A_3216	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	J17	1	CORTEX_DEBUG_PTH	2X5-PTH-1.27MM	0	10	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R85	1	10k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	D1, D2	2	B5819W	SOD123	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	X1	1	8MHz	NX5032	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	D3	1	LM4040AIM3-10.0	SOT23	3	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R90	1	470R	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	IC1	1	4051CD4051	SOIC16N	16	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C47, C48	2	22uF	C0805	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	C49, C50, C51, C52, C53, C54, C55, C56	8	10uF	C0805	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R91, R92, R93, R94	4	100R	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	R95, R96	2	1k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	S1, S2, S3, S4	4		TACTILE-PTH	0	4	yes			top														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.brd	board	U$1, U$2, U$3, U$4	4	LED-BICOLOR-SHARED-THROUGHHOLE	LED3MM	0	2	yes			top														
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C36	1		EURO_PWR_HEADER_LOCK	0	10																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	U5, U6, U13, U14	4		SO-14	14	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	U7, U8, U15, U16, U22	5	TL072CD	SOIC8	8	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	U3, U17, U18, U4, U11, U12, U19, U20, U1, U2, U9, U10	12		SOIC8	8	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R9, R10, R11, R12, R41, R42, R43, R44	8	15k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R2, R4, R6, R8, R34, R36, R38, R40, R88, R89, R29, R30, R31, R32, R61, R63, R62, R64, R66, R68, R70, R72, R24, R21, R27, R22, R53, R54, R55, R56	30	100k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R1, R3, R5, R7, R33, R35, R37, R39	8	91k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R23, R25, R26, R28, R57, R59, R58, R60	8	300k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R13, R16, R14, R15, R17, R18, R45, R46, R47, R48, R52, R49, R50, R20, R19, R51, R86, R87	18	47k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R73, R74, R75, R76, R97, R98, R99, R100	8	20k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R65, R67, R69, R71, R81, R82, R83, R101	8	120k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R77, R78, R79, R80	4	200k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C34, C35, C8, C6, C4, C2, C1, C3, C5, C7, C12, C11, C10, C9, C24, C23, C18, C17, C42, C15, C16, C14, C13, C29, C28, C25, C30, C40, C31, C43, C44, C45, C46, C57, C58, C59, C60, C61, C62, C63, C64	41	100nF	C0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C19, C20, C21, C22, C67, C68, C69, C70	8	1.0nF	C0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C32, C33	2	220pF	C0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	LOGO1	1		OSHW-LOGO-S	0	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8, J13, J9, J14, J10, J15, J11, J16, J12, J19, J18	18		WQP-PJ301M-12_JACK	0	3																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	VR1, VR3, VR5, VR7, VR2, VR4, VR6, VR8	8	10k	9MM_SNAP-IN_POT	0	5																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	U21	1		LQFP48	48	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	IC2	1		SOT223	4	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C26, C27	2	22pF	C0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C37, C38, C39, C41, C65, C66	6	10uF	CASE-A_3216	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	J17	1		2X5-PTH-1.27MM	0	10																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R85	1	10k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	D1, D2	2	B5819W	SOD123	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	X1	1	8MHz	NX5032	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	D3	1	LM4040AIM3-10.0	SOT23	3	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R90	1	470R	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	IC1	1		SOIC16N	16	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C47, C48	2	22uF	C0805	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	C49, C50, C51, C52, C53, C54, C55, C56	8	10uF	C0805	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R91, R92, R93, R94	4	100R	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	R95, R96	2	1k	R0402	2	0																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	S1, S2, S3, S4	4		TACTILE-PTH	0	4																		
+jhbruhn/eurorack	stereo_mix/hardware_design/pcb/stereo_mix.sch	schematic	U$1, U$2, U$3, U$4	4		LED3MM	0	2																		
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	C10, C11, C14, C15	4	22pF	C0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	C12, C13, C8, C9	4	100pF	C0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	C16, C17, C18, C19, C2, C20, C21, C22, C23, C3, C4, C5	12	100nF	C0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	C24, C25	2	10uF	A/3216-18W																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	D1, D2	2	STTH102A	SMADIODE																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	D3, D4	2	1N4148-2	SOD-123																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	FD1, FD2, FD3, FD4	4	FIDUCIAL1X2	FIDUCIAL-1X2																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	IC1	1	LM13700M	SO16																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	IC2, IC5	2	NCS20074D	SO14																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	IC4, U1, U2	3	TL072CD	SOIC8																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R1, R21, R24, R44, R47	5	1k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R10, R33, R54	3	10k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R11, R34	2	10M	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R12, R35	2	1k5	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R13, R19, R27, R28, R36, R4, R42, R48, R49, R5, R50, R51, R52, R53	14	100k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R14, R16, R37, R39	4	680R	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R15, R38	2	47k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R17, R2, R25, R26, R3, R40	6	1M	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R20, R43	2	68k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R22, R45	2	15k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R23, R46	2	680k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R29, R30, R6, R7	4	220R	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R31, R8	2	56k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R32, R9	2	33k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	R55	1	50k	R0402																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	SJ1, SJ2, SJ3, SJ4	4		SJ																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	T1, T3, T4, T6	4	2N3906	SOT23-BEC																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/PnP_vca2_back.txt	placement file	T2, T5	2	BC847BS	SOT363																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	SJ1, SJ2, SJ3, SJ4	4		SJ															SMD solder JUMPER					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	VR1, VR2, VR3, VR4	4	100k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R4, R5, R13, R19, R27, R28, R36, R42, R48, R49, R50, R51, R52, R53	14	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R18, R41	2	100k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	C2, C3, C4, C5, C16, C17, C18, C19, C20, C21, C22, C23	12	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	C8, C9, C12, C13	4	100pF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R11, R34	2	10M	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R10, R33, R54	3	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	C24, C25	2	10uF	A/3216-18W															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R22, R45	2	15k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R2, R3, R17, R25, R26, R40	6	1M	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	D3, D4	2	1N4148-2	SOD-123															Diode					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R1, R21, R24, R44, R47	5	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R12, R35	2	1k5	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R6, R7, R29, R30	4	220R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	C10, C11, C14, C15	4	22pF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	T1, T3, T4, T6	4	2N3906	SOT23-BEC															PNP Transistror					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R9, R32	2	33k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R15, R38	2	47k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R55	1	50k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R8, R31	2	56k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R14, R16, R37, R39	4	680R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R23, R46	2	680k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	R20, R43	2	68k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	T2, T5	2	BC847BS	SOT363															NPN/NPN general-purpose transistor pair in a very small SOT363 (SC-88) Surface-Mounted Device (SMD) plastic package.					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	C1	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	FD1, FD2, FD3, FD4	4	FIDUCIAL1X2	FIDUCIAL-1X2															Fiducial Alignment Points					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	IC1	1	LM13700M	SO16															Dual OTA with buffers					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	IC2, IC5	2	NCS20074D	SO14															OP AMP					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	LOGO1	1	OSHW-LOGOM	OSHW-LOGO-M															Open-Source Hardware (OSHW) Logo					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	D1, D2	2	STTH102A	SMADIODE															Diode					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	IC4, U1, U2	3	TL072CD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_2020-01-11.zip!CAMOutputs/Assembly/vca2.txt	BOM	U$1, U$2, U$3, U$4, U$6, U$7, U$8, U$9	8	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	SJ1, SJ2, SJ3, SJ4			SJ																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	VR1, VR2, VR3, VR4		100k	9MM_SNAP-IN_POT																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R4, R5, R13, R19, R27, R28, R36, R42, R48, R49, R50, R51, R52, R53		100k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R18, R41		100k	RTRIM64W																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	C2, C3, C4, C5, C16, C17, C18, C19, C20, C21, C22, C23		100nF	0402_C																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	C8, C9, C12, C13		100pF	0402_C																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R11, R34		10M	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R10, R33, R54		10k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	C24, C25		10uF	A/3216-18W																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R22, R45		15k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R2, R3, R17, R25, R26, R40		1M	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	D3, D4		1N4148	SOD-123																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R1, R21, R24, R44, R47		1k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R12, R35		1k5	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R6, R7, R29, R30		220R	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	C10, C11, C14, C15		22pF	0402_C																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	T1, T3, T4, T6		2N3906	SOT23-BEC																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R9, R32		33k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R15, R38		47k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R55		50k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R8, R31		56k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R14, R16, R37, R39		680R	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R23, R46		680k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	R20, R43		68k	0402_R																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	T2, T5		BC847BS	SOT363																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	C1		EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	FD1, FD2, FD3, FD4		FIDUCIAL1X2	FIDUCIAL-1X2																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	IC1		LM13700M	SO16																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	IC2, IC5		NCS20074D	SOIC-14_150MIL																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	LOGO1		OSHW-LOGOM	OSHW-LOGO-M																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	D1, D2		STTH102A	SMADIODE																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	IC4, U1, U2		TL072CD	SOIC8																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_bom.csv	BOM	U$1, U$2, U$3, U$4, U$6, U$7, U$8, U$9		WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vca/hardware_design/pcb/assembly/vca2_cpl.csv	placement file	C2, C3, C4, C5, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, D1, D2, D3, D4, FD1, FD2, FD3, FD4, IC1, IC2, IC4, IC5, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, R55, SJ1, SJ2, SJ3, SJ4, T1, T2, T3, T4, T5, T6, U1, U2	99								Bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	IC1	1	LM13700M	SO16	16	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	U$1, U$3, U$4, U$6, U$7, U$8, U$9, U$2	8	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	VR1, VR2, VR3, VR4	4	100k	9MM_SNAP-IN_POT	0	5	yes			top														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	C1	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	D1, D2	2	STTH102A	SMADIODE	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	C2, C3, C4, C5, C16, C17, C18, C19, C20, C21, C22, C23	12	100nF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	IC2, IC5	2	NCS20074D	SO14	14	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R1, R21, R24, R44, R47	5	1k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R2, R3, R17, R25, R26, R40	6	1M	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R4, R5, R13, R19, R27, R28, R36, R42, R48, R49, R50, R51, R52, R53	14	100k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R6, R7, R29, R30	4	220R	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R8, R31	2	56k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	T1, T3, T4, T6	4	2N3906	SOT23-BEC	3	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	D3, D4	2	1N4148-2	SOD-123	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R9, R32	2	33k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R10, R33, R54	3	10k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	C8, C9, C12, C13	4	100pF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	T2, T5	2	BC847BS	SOT363	6	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R11, R34	2	10M	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R12, R35	2	1k5	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R14, R16, R37, R39	4	680R	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R15, R38	2	47k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	C10, C11, C14, C15	4	22pF	C0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R18, R41	2	100k	RTRIM64W	0	3	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R20, R43	2	68k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R22, R45	2	15k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R23, R46	2	680k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	IC4, U1, U2	3	TL072CD	SOIC8	8	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	LOGO1	1	OSHW-LOGOM	OSHW-LOGO-M	0	0	no			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	FD1, FD2, FD3, FD4	4	FIDUCIAL1X2	FIDUCIAL-1X2	1	0	no			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	SJ1, SJ2, SJ3, SJ4	4		SJ	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	R55	1	50k	R0402	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.brd	board	C24, C25	2	10uF	A/3216-18W	2	0	yes			bottom														
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	U$1, U$3, U$4, U$6, U$7, U$8, U$9, U$2	8		WQP-PJ301M-12_JACK	0	3																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	IC1	1		SO16	16	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	VR1, VR2, VR3, VR4	4	100k	9MM_SNAP-IN_POT	0	5																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	C1	1		EURO_PWR_HEADER_LOCK	0	10																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	D1, D2	2	STTH102A	SMADIODE	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	C2, C3, C4, C5, C16, C17, C18, C19, C20, C21, C22, C23	12	100nF	C0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	IC2, IC5	2		SO14	14	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R1, R21, R24, R44, R47	5	1k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R2, R3, R17, R25, R26, R40	6	1M	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R4, R5, R13, R19, R27, R28, R36, R42, R48, R49, R50, R51, R52, R53	14	100k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R6, R7, R29, R30	4	220R	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R8, R31	2	56k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	T1, T3, T4, T6	4	2N3906	SOT23-BEC	3	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	D3, D4	2	1N4148-2	SOD-123	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R9, R32	2	33k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R10, R33, R54	3	10k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	C8, C9, C12, C13	4	100pF	C0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	T2, T5	2		SOT363	6	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R11, R34	2	10M	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R12, R35	2	1k5	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R14, R16, R37, R39	4	680R	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R15, R38	2	47k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	C10, C11, C14, C15	4	22pF	C0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R18, R41	2	100k	RTRIM64W	0	3																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R20, R43	2	68k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R22, R45	2	15k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R23, R46	2	680k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	IC4, U1, U2	3		SOIC8	8	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	LOGO1	1		OSHW-LOGO-M	0	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	FD1, FD2, FD3, FD4	4		FIDUCIAL-1X2	1	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	SJ1, SJ2, SJ3, SJ4	4		SJ	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	R55	1	50k	R0402	2	0																		
+jhbruhn/eurorack	vca/hardware_design/pcb/vca.sch	schematic	C24, C25	2	10uF	A/3216-18W	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	LED1, LED2	2		SML0603															LED					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	VR1, VR2, VR3, VR4, VR5	5	100k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R1, R2, R3, R18, R19, R20	6	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C3, C4, C5, C6, C10, C11, C12, C13	8	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R7, R8, R9, R12, R13, R15	6	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C14, C15	2	10uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	D1, D2	2	1N4001	SMADIODE															Diode					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R17	1	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R25	1	1k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R24	1	1k5	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C1, C2	2	1nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R5, R6, R10, R11	4	220R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R21	1	220k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	T1, T2	2	3904	SOT23-BEC															PNP Transistror					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C8	1	4.7nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R22	1	470k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C7	1	470nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R16	1	47k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	R4, R14, R23	3	4k7	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	C9	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	IC1	1	LM13700M	SO16															Dual OTA with buffers					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	U3	1	NE5532D	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	U1, U2	2	TL072AD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20.csv	BOM	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	C1, C2	2	1nF	C0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	C10, C11, C12, C13, C3, C4, C5, C6	8	100nF	C0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	C14, C15	2	10uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	C7	1	470nF	C0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	C8	1	4.7nF	C0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	D1, D2	2	1N4001	SMADIODE																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	IC1	1	LM13700M	SO16																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	LED1, LED2	2		SML0603																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R1, R18, R19, R2, R20, R3	6	100k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R10, R11, R5, R6	4	220R	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R12, R13, R15, R7, R8, R9	6	10k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R14, R23, R4	3	4k7	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R16	1	47k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R17	1	1k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R21	1	220k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R22	1	470k	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	R24	1	1k5	R0402																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	T1, T2	2	3904	SOT23-BEC																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	U1, U2	2	TL072AD	SOIC8																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf20_front.txt	placement file	U3	1	NE5532D	SOIC8																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	LED1, LED2	2		SML0603															LED					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	VR1, VR2, VR3, VR4, VR5	5	100k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R1, R2, R3, R18, R19, R20	6	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C3, C4, C5, C6, C10, C11, C12, C13	8	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R7, R8, R9, R12, R13, R15	6	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C14, C15	2	10uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	D1, D2	2	1N4001	SMADIODE															Diode					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R17	1	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R25	1	1k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R24	1	1k5	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C1, C2	2	1nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R5, R6, R10, R11	4	220R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R21	1	220k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	T1, T2	2	3904	SOT23-BEC															PNP Transistror					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C8	1	4.7nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R22	1	470k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C7	1	470nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R16	1	47k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	R4, R14, R23	3	4k7	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	C9	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	IC1	1	LM13700M	SO16															Dual OTA with buffers					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	U3	1	NE5532D	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	U1, U2	2	TL072AD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_2019-12-16.zip!CAMOutputs/Assembly/vcf20.txt	BOM	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	LED1, LED2			SML0603																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	VR1, VR2, VR3, VR4, VR5		100k	9MM_SNAP-IN_POT																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R1, R2, R3, R18, R19, R20		100k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C3, C4, C5, C6, C10, C11, C12, C13		100nF	0402_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R7, R8, R9, R12, R13, R15		10k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C14, C15		10uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	D1, D2		1N4001	SMADIODE																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R17		1k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R25		1k	RTRIM64W																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R24		1k5	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C1, C2		1nF	0402_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R5, R6, R10, R11		220R	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R21		220k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	T1, T2		3904	SOT23-BEC																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C8		4.7nF	0402_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R22		470k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C7		470nF	0402_C																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R16		47k	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	R4, R14, R23		4k7	0402_R																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	C9		EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	IC1		LM13700M	SO16																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	U3		NE5532D	SOIC8																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	U1, U2		TL072AD	SOIC8																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_bom.csv	BOM	J1, J2, J3, J4		WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_cpl.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C10, C11, C12, C13, C14, C15, D1, D2, IC1, LED1, LED2, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, T1, T2, U1, U2, U3	48								Top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/assembly/vcf20_cpl.csv	placement file	Comment\\,"Designator"\\,"Footprint"\\,"LCSC	1								Bottom														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	IC1	1	LM13700M	SO16	16	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R1, R2, R3, R18, R19, R20	6	100k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R10, R11, R5, R6	4	220R	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R12, R13, R15, R7, R8, R9	6	10k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R14, R4, R23	3	4k7	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R16	1	47k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R17	1	1k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	U1, U2	2	TL072AD	SOIC8	8	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	U3	1	NE5532D	SOIC8	8	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C1, C2	2	1nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C3, C4, C5, C6, C10, C11, C12, C13	8	100nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C7	1	470nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	VR1, VR2, VR3, VR4, VR5	5	100k	9MM_SNAP-IN_POT	0	5	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	LED1, LED2	2		SML0603	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R21	1	220k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	T1, T2	2	3906	SOT23-BEC	3	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R22	1	470k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C8	1	4.7nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R24	1	1k5	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	R25	1	1k	RTRIM64W	0	3	yes			bottom														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C9	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	D1, D2	2	1N4001	SMADIODE	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.brd	board	C14, C15	2	10uF	PANASONIC_C	2	0	yes			top														
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	U1, U2, U3	3		SOIC8	8	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R1, R2, R3, R18, R19, R20	6	100k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R4, R14, R23	3	4k7	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R5, R6, R10, R11	4	220R	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R7, R8, R9, R12, R13, R15	6	10k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R16	1	47k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R17	1	1k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	IC1	1		SO16	16	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C1, C2	2	1nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C3, C4, C5, C6, C10, C11, C12, C13	8	100nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C7	1	470nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	VR1, VR2, VR3, VR4, VR5	5	100k	9MM_SNAP-IN_POT	0	5																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	J1, J2, J3, J4	4		WQP-PJ301M-12_JACK	0	3																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	LED1, LED2	2		SML0603	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R21	1	220k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	T1, T2	2	3906	SOT23-BEC	3	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R22	1	470k	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C8	1	4.7nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R24	1	1k5	R0402	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	R25	1	1k	RTRIM64W	0	3																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C9	1		EURO_PWR_HEADER_LOCK	0	10																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	D1, D2	2	1N4001	SMADIODE	2	0																		
+jhbruhn/eurorack	vcf-20/hardware_design/pcb/vcf20.sch	schematic	C14, C15	2	10uF	PANASONIC_C	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R11, R12, R20, R24, R25, R26	6	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R15	1	100k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	C8, C9, C10, C11	4	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	VR1, VR2, VR3, VR4	4	10k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R16	1	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R21	1	10k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	C6, C7, C12, C13	4	10uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R14	1	1M	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	D1, D2	2	1N4001	SMADIODE															Diode					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R13, R19	2	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R23	1	1k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R22	1	1k2	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R9, R10	2	1k5	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R3, R4, R5, R6, R7, R8	6	220R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	C5	1	220uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R1, R2, R28	3	470R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	C1, C2, C3, C4	4	47nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R17, R27	2	4k7	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	R18	1	6k8	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	Q1, Q2, Q3, Q4, Q5, Q6	6	BC847BS	SOT363_PHILIPS															NPN general purpose double transistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	T2	1	BC857	SOT23-BEC															PNP Transistror					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	C14	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	U1, U2	2	TL072AD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter.csv	BOM	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	C1, C2, C3, C4	4	47nF	C0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	C10, C11, C8, C9	4	100nF	C0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	C12, C13, C6, C7	4	10uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	C5	1	220uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	D1, D2	2	1N4001	SMADIODE																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	Q1, Q2, Q3, Q4, Q5, Q6	6	BC847BS	SOT363_PHILIPS																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R1, R2, R28	3	470R	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R10, R9	2	1k5	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R11, R12, R20, R24, R25, R26	6	100k	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R13, R19	2	1k	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R14	1	1M	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R16	1	10k	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R17, R27	2	4k7	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R18	1	6k8	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R22	1	1k2	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	R3, R4, R5, R6, R7, R8	6	220R	R0402																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	T2	1	BC857	SOT23-BEC																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/PnP_vcf_leiter_front.txt	placement file	U1, U2	2	TL072AD	SOIC8																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R11, R12, R20, R24, R25, R26	6	100k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R15	1	100k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	C8, C9, C10, C11	4	100nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	VR1, VR2, VR3, VR4	4	10k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R16	1	10k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R21	1	10k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	C6, C7, C12, C13	4	10uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R14	1	1M	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	D1, D2	2	1N4001	SMADIODE															Diode					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R13, R19	2	1k	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R23	1	1k	RTRIM64W															Trimm resistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R22	1	1k2	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R9, R10	2	1k5	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R3, R4, R5, R6, R7, R8	6	220R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	C5	1	220uF	PANASONIC_C															POLARIZED CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R1, R2, R28	3	470R	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	C1, C2, C3, C4	4	47nF	C0402															CAPACITOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R17, R27	2	4k7	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	R18	1	6k8	R0402															RESISTOR, European symbol					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	Q1, Q2, Q3, Q4, Q5, Q6	6	BC847BS	SOT363_PHILIPS															NPN general purpose double transistor					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	T2	1	BC857	SOT23-BEC															PNP Transistror					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	C14	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	U1, U2	2	TL072AD	SOIC8															Generic Dual Op Amp					
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_2019-12-16.zip!CAMOutputs/Assembly/vcf_leiter.txt	BOM	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R11, R12, R20, R24, R25, R26		100k	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R15		100k	RTRIM64W																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	C8, C9, C10, C11		100nF	0402_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	VR1, VR2, VR3, VR4		10k	9MM_SNAP-IN_POT																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R16		10k	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R21		10k	RTRIM64W																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	C6, C7, C12, C13		10uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R14		1M	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	D1, D2		1N4001	SMADIODE																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R13, R19		1k	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R23		1k	RTRIM64W																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R22		1k2	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R9, R10		1k5	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R3, R4, R5, R6, R7, R8		220R	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	C5		220uF	PANASONIC_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R1, R2, R28		470R	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	C1, C2, C3, C4		47nF	0402_C																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R17, R27		4k7	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	R18		6k8	0402_R																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	Q1, Q2, Q3, Q4, Q5, Q6		BC847BS	SOT363_PHILIPS																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	T2		BC857	SOT23-BEC																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	C14		EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	U1, U2		TL072AD	SOIC8																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_bom.csv	BOM	J1, J2, J3, J4		WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/assembly/vcf_leiter_cpl.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, D1, D2, Q1, Q2, Q3, Q4, Q5, Q6, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R16, R17, R18, R19, R20, R22, R24, R25, R26, R27, R28, T2, U1, U2	49								Top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	C1, C2, C3, C4	4	47nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	C5	1	220uF	PANASONIC_C	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	Q1, Q2, Q3, Q4, Q5, Q6	6	BC847BS	SOT363_PHILIPS	6	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R1, R2, R28	3	470R	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R3, R4, R5, R6, R7, R8	6	220R	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	U1, U2	2	TL072AD	SOIC8	8	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R9, R10	2	1k5	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R11, R12, R20, R24, R25, R26	6	100k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R13, R19	2	1k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R14	1	1M	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R15	1	100k	RTRIM64W	0	3	yes			bottom														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	J1, J2, J3, J4	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	VR1, VR2, VR3, VR4	4	10k	9MM_SNAP-IN_POT	0	5	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R16	1	10k	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	C6, C7, C12, C13	4	10uF	PANASONIC_C	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R17, R27	2	4k7	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R18	1	6k8	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	T2	1	BC857	SOT23-BEC	3	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R21	1	10k	RTRIM64W	0	3	yes			bottom														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R22	1	1k2	R0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	R23	1	1k	RTRIM64W	0	3	yes			bottom														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	C8, C9, C10, C11	4	100nF	C0402	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	C14	1	EURO_POWER_LOCKFAT-LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.brd	board	D1, D2	2	1N4001	SMADIODE	2	0	yes			top														
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	Q1, Q2, Q3, Q4, Q5, Q6	6		SOT363_PHILIPS	6	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	C1, C2, C3, C4	4	47nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R1, R2, R28	3	470R	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R3, R4, R5, R6, R7, R8	6	220R	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	C5	1	220uF	PANASONIC_C	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	U1, U2	2		SOIC8	8	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R9, R10	2	1k5	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R11, R12, R20, R24, R25, R26	6	100k	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R13, R19	2	1k	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R14	1	1M	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R15	1	100k	RTRIM64W	0	3																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	J1, J2, J3, J4	4		WQP-PJ301M-12_JACK	0	3																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	VR1, VR2, VR3, VR4	4	10k	9MM_SNAP-IN_POT	0	5																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R16	1	10k	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	C6, C7, C12, C13	4	10uF	PANASONIC_C	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R17, R27	2	4k7	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R18	1	6k8	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	T2	1	BC857	SOT23-BEC	3	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R21	1	10k	RTRIM64W	0	3																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R22	1	1k2	R0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	R23	1	1k	RTRIM64W	0	3																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	C8, C9, C10, C11	4	100nF	C0402	2	0																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	C14	1		EURO_PWR_HEADER_LOCK	0	10																		
+jhbruhn/eurorack	vcf-leiter/hardware_design/pcb/vcf_leiter.sch	schematic	D1, D2	2	1N4001	SMADIODE	2	0																		

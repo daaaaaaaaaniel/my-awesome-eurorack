@@ -1,0 +1,109 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	AU_A_IN, AU_B_IN, AU_A_OUT, AU_B_OUT, CV_AF_IN, CV_AQ_IN, CV_BF_IN, CV_BQ_IN	8	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	IC1	1	TS924N	DIL14	0	14	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	R1, R2, R3, R4, R6, R9, R11, R12, R13, R14, R15, R16, R19, R20, R21, R22, R23, R24, R25, R26	20	100k	0207/2V	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	C1, C2, C3, C4	4	100p	C025-025X050	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	R7, R10	2	1k	0207/2V	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	A_BP, A_HP, A_LP, B_BP, B_HP, B_LP	6	TL2285	TL2285_PCB	0	6	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	R5_AF, R8_AQ, R17_BF, R18_BQ	4	10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	C7, C8, C9	3	100n	C025-025X050	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	JP1	1	Power	1X08	0	8	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	JP2	1	CVs	1X08	0	8	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	JP3	1	AUDIO	1X10	0	10	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.brd	board	C5, C6, C11, C12, C13, C14	6	100n	C050-025X075	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	FRAME1	1			0	0																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	AU_A_IN, AU_B_IN, AU_A_OUT, AU_B_OUT, CV_AF_IN, CV_AQ_IN, CV_BF_IN, CV_BQ_IN	8		ERTHENVAR-JACK	0	4																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	IC1	1		DIL14	0	14																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	R1, R2, R3, R4, R6, R9, R11, R12, R13, R14, R15, R16, R19, R20, R21, R22, R23, R24, R25, R26	20	100k	0207/2V	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	C1, C2, C3, C4	4	100p	C025-025X050	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	R7, R10	2	1k	0207/2V	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	A_BP, A_HP, A_LP, B_BP, B_HP, B_LP	6		TL2285_PCB	0	6																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	R5_AF, R8_AQ, R17_BF, R18_BQ	4	10k	ALPS_POT_VERTICAL	0	5																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	C7, C8, C9	3	100n	C025-025X050	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	JP1	1	Power	1X08	0	8																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	JP2	1	CVs	1X08	0	8																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	JP3	1	AUDIO	1X10	0	10																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2.sch	schematic	C5, C6, C11, C12, C13, C14	6	100n	C050-025X075	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	R1, R2, R3, R4, R6, R9, R11, R12, R13, R14, R15, R16, R19, R20, R21, R22, R23, R24, R25, R26	20	100k	R-EU_0207/2V																				
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	C7, C8, C9	3	100n	C-EU025-025X050															Ceramic capacitors					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	C5, C6, C11, C12, C13, C14	6	100n	C-EU050-025X075															DC elimination capacitors. Can be skipped if desired.					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	C1, C2, C3, C4	4	100p	C-EU025-025X050															Ceramics, 47-100pF OK. 					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	R5_AF, R8_AQ, R17_BF, R18_BQ	4	10k	POT_USVERTICAL															ALPS 10K lin PCB mount potentiometer Mouser Pt No 688-RK09D1130C2P					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	R7, R10	2	1k	R-EU_0207/2V																				
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	AU_A_IN, AU_A_OUT, AU_B_IN, AU_B_OUT, CV_AF_IN, CV_AQ_IN, CV_BF_IN, CV_BQ_IN	8	AUDIO-JACKERTHENVAR	AUDIO-JACKERTHENVAR															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	JP3	1	AUDIO	PINHD-1X10															Arduino board stacking connector (mounted on back side of PCB)					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	JP2	1	CVs	PINHD-1X8															Arduino board stacking connector (mounted on back side of PCB)					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	JP1	1	Power	PINHD-1X8															Arduino board stacking connector (mounted on back side of PCB)					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	A_BP, A_HP, A_LP, B_BP, B_HP, B_LP	6	TL2285	TL2285															E-Switch TL2285 (PCB switch, latching) Mouser Pt.No. 612-TL2285EE300Q					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM	IC1	1	TS924N	TS924N															R2R Opamp (Prototypes use TLV2374)					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		6	cap for switch SW1																Mouser part no 612-1RWHT, 612-1R-BK, 612-1R-RD					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		4	knobs for potentiometers																The pots mentioned have 6mm D-shaped shafts. The panel is designed to have bigger knobs for the frequency settings. 					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		1	0x01 Panel IO PCB																					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		1	0x01 Front panel																					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		8	12mm M3 spacer bolts																Total 8. Screw → front panel → spacer → PCB → spacer-> PCB → nut.					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		4	6mm M3 screws																					
+L71/0x01_max261	Hardware/PCBs/Max2_FP_v2_BOM.ods	BOM		4	M3 nuts																					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	IC1	1	MAX261	DIL24-3	0	24	yes			top		MAX261BCNG+					OC_NEWARK: 89K3470							
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	IC2	1	ATmega328P	DIL28-3	0	28	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	Q1	1	20MHz	HC49/S	0	2	yes			top							OC_FARNELL: 1667008							
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	C2, C3	2	22pF	C025-025X050	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	JP1	1	Eurorack power	2X05	0	10	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	IC3	1	7805	78XXS	0	3	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	IC4	1	7905	79XXS	0	3	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	D1, D2	2	1N4004	DO41-10	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	C1, C4, C5, C6	4	22uF	E2,5-7	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	C7, C8, C21, C22, C23, C24, C27, C28, C33, C34, C13	11	100nF	C025-025X050	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	IC5, IC6	2	MCP6002	DIL08	0	8	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	R1, R3, R7, R8, R11, R12, R15, R16	8	100K	0207/2V	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	C9, C10, C11, C12	4	10nF	C025-025X050	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	ISP	1		2X3-NS	0	6	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	R17	1	10K	0207/2V	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	JP5	1	POWER	1X08	0	8	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	JP3	1	AUDIO	1X08	0	8	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	JP2	1	CV_IO	1X06	0	6	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	JP4, JP6, JP7	3		1X02	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	LED1	1		LED3MM	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	R2	1	1K	0207/2V	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.brd	board	C15, C16	2	4,7uF	E2,5-6	0	2	yes			top														
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	FRAME1	1			0	0																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	IC1	1		DIL24-3	0	24						MAX261BCNG+					OC_NEWARK: 89K3470							
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	IC2	1	ATmega328P	DIL28-3	0	28																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	Q1	1	20MHz	HC49/S	0	2											OC_FARNELL: 1667008							
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	C2, C3	2	22pF	C025-025X050	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	JP1	1	Eurorack power	2X05	0	10																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	IC3	1	7805	78XXS	0	3																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	IC4	1	7905	79XXS	0	3																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	D1, D2	2		DO41-10	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	C1, C4, C5, C6	4	22uF	E2,5-7	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	C7, C8, C21, C22, C23, C24, C27, C28, C33, C34, C13	11	100nF	C025-025X050	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	IC5, IC6	2	MCP6002	DIL08	0	8																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	R1, R3, R7, R8, R11, R12, R15, R16	8	100K	0207/2V	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	C9, C10, C11, C12	4	10nF	C025-025X050	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	ISP	1		2X3-NS	0	6																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	R17	1	10K	0207/2V	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	JP5	1	POWER	1X08	0	8																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	JP3	1	AUDIO	1X08	0	8																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	JP2	1	CV_IO	1X06	0	6																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	JP4, JP6, JP7	3		1X02	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	LED1	1		LED3MM	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	R2	1	1K	0207/2V	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU.sch	schematic	C15, C16	2	4,7uF	E2,5-6	0	2																		
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	ISP	1		AVR_SPI_PRG_6NS															AVR ISP 6 Pin header for MCU programming					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	LED1	1		LED3MM															LED for MCU life indicator					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	R1, R3, R7, R8, R11, R12, R15, R16	8	100K	R-EU_0207/2V																				
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	C7, C8, C13, C21, C22, C23, C24, C27, C28, C33, C34	11	100nF	C-EU025-025X050															Ceramic capacitors					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	R17	1	10K	R-EU_0207/2V																				
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	C9, C10, C11, C12	4	10nF	C-EU025-025X050															Ceramic capacitors					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	R2	1	1K	R-EU_0207/2V															LED current limiting resistor. 4,7-10 K OK with very bright LEDs.					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	D1, D2	2	1N4004	1N4004															1N4001 also OK.					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	Q1	1	20MHz	CRYSTALHC49S															20MHz crystal. Make sure its specs matches C2 and C3.					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	C2, C3	2	22pF	C-EU025-025X050																				
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	C1, C4, C5, C6	4	22uF	CPOL-EUE2.5-7															Electrolytic capacitors					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	C15, C16	2	4,7uF	CPOL-EUE2.5-6															Electrolytic capacitors					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	IC3	1	7805	78XXS															Voltage regulator +5V TO220					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	IC4	1	7905	79XXS															Voltage regulator -5V TO220					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	IC2	1	ATmega328P	MEGA8-P															Atmel ATmega328P DIL28 microcontroller. Also works with (likely) 88s and 168s (tested).					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	JP1	1	Eurorack power	PINHD-2X5															2x5 2.54mm pin header for Eurorack power supply.					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	IC1	1	MAX261	MAX261															Maxim Max261 filter IC DIL24.					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM	IC5, IC6	2	MCP6002	MCP602P															Single Supply CMOS opamps					
+L71/0x01_max261	Hardware/PCBs/Max2_PWR_CPU_BOM.ods	BOM		3	pin headers																2x8 pin, 1x10pin pin headers for board stacking (mounted on back side of PCB)					

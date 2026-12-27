@@ -1,0 +1,157 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	P3, P2, P1	3	100K	Potentiometer 9mm Vertical Linear Centred	0	3				top														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	J1, J2, J4	3	Thonkiconn_Mono_Jack	Thonkiconn Mono Jack	0	3				top														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	SW1	1	SW_SPDT	Sub-Miniature Toggle Switch SPDT	0	3				top														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	LED3, LED1, LED2	3	LED_Dual_Bidirectional	LED 3mm	0	2				top														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	C1, C2	2	10u	Capacitor Small Polarised	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Resistor 0.25W Through-Hole	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	C4, C3	2	100n	Capacitor Small Non-Polarised	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	R8, R14, R15, R13	4	1K	Resistor 0.25W Through-Hole	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	D3, D1, D2	3	DIODE	Schottky Diode	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	J3	1	Conn_02x05_Odd_Even	Eurorack Power Header	0	10				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	U1	1	TL074	DIP-14 IC Socket	0	14				bottom														
+Allen-Synthesis/Kompari	kicad/bom/ibom.html	iBOM	R7	1	4K7	Resistor 0.25W Through-Hole	0	2				bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_103230.zip!kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-09-20_152009.zip!kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-06_174603.zip!kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-12_180400.zip!kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari-backups/kompari-2022-10-13_183737.zip!kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	J1, J2, J4	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	LED3, LED1, LED2	3	LED_Dual_Bidirectional	Eurorack:LED 3mm	0	2	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred	0	3	yes	THT		top														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	C1, C2	2	10u	Eurorack:Capacitor Small Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	R11, R10, R12, R6, R3, R4, R9, R5, R2, R1	10	100K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	C4, C3	2	100n	Eurorack:Capacitor Small Non-Polarised	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	R8, R14, R15, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	D3, D1, D2	3	DIODE	Eurorack:Schottky Diode	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header	0	10	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	U1	1	TL074	Eurorack:DIP-14 IC Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+Allen-Synthesis/Kompari	kicad/kompari.kicad_pcb	board	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole	0	2	yes	THT		bottom														
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	C3, C4	2	100n	Eurorack:Capacitor Small Non-Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	R11, R1, R9, R6, R3, R4, R5, R10, R12, R2	10	100K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	P2, P1, P3	3	100K	Eurorack:Potentiometer 9mm Vertical Linear Centred																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	LED2, LED3, LED1	3	LED_Dual_Bidirectional	Eurorack:LED 3mm																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	J3	1	Conn_02x05_Odd_Even	Eurorack:Eurorack Power Header																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	R15, R14, R8, R13	4	1K	Eurorack:Resistor 0.25W Through-Hole																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	J4, J2, J1	3	Thonkiconn_Mono_Jack	Eurorack:Thonkiconn Mono Jack																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	D2, D3, D1	3	DIODE	Eurorack:Schottky Diode																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	C2, C1	2	10u	Eurorack:Capacitor Small Polarised																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	SW1	1	SW_SPDT	Eurorack:Sub-Miniature Toggle Switch SPDT																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	U1	1	TL074	Eurorack:DIP-14 IC Socket																				
+Allen-Synthesis/Kompari	kicad/kompari.kicad_sch	schematic	R7	1	4K7	Eurorack:Resistor 0.25W Through-Hole																				

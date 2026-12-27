@@ -1,0 +1,114 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+cslammy/CP3	BOM.txt	BOM	C1		.0033uF	C025-030X050															CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	C3		1uF	E2,5-6E															POLARIZED CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	C4		.01uF	C025-030X050															CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	C5		.01uF	C025-030X050															CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	IN1			WQP-PJ301M-12_JACK																				
+cslammy/CP3	BOM.txt	BOM	IN2			WQP-PJ301M-12_JACK																				
+cslammy/CP3	BOM.txt	BOM	IN3			WQP-PJ301M-12_JACK																				
+cslammy/CP3	BOM.txt	BOM	IN4			WQP-PJ301M-12_JACK																				
+cslammy/CP3	BOM.txt	BOM	LEVEL1		A25K	9MM_SNAP-IN_POT														available from thonk, for instance:https://www.thonk.co.uk/shop/ttpots/	9mm vertical snap-in pot, Alpha / Panasonic style					
+cslammy/CP3	BOM.txt	BOM	LEVEL2		A25K	9MM_SNAP-IN_POT														available from thonk, for instance:https://www.thonk.co.uk/shop/ttpots/	9mm vertical snap-in pot, Alpha / Panasonic style					
+cslammy/CP3	BOM.txt	BOM	LEVEL3		A25K	9MM_SNAP-IN_POT														available from thonk, for instance:https://www.thonk.co.uk/shop/ttpots/	9mm vertical snap-in pot, Alpha / Panasonic style					
+cslammy/CP3	BOM.txt	BOM	LEVEL4		A25K	9MM_SNAP-IN_POT														available from thonk, for instance:https://www.thonk.co.uk/shop/ttpots/	9mm vertical snap-in pot, Alpha / Panasonic style					
+cslammy/CP3	BOM.txt	BOM	3.5mm PJ301 style mono PCB jacks--tayda part is PJ-3001F:																	available from thonk, for instance:https://www.thonk.co.uk/shop/ttpots/						
+cslammy/CP3	BOM.txt	BOM	OUT1A			WQP-PJ301M-12_JACK														https://www.taydaelectronics.com/hardware/3-5mm-plugs-jacks/pj-3001f-3-5-mm-mono-phone-jack.html						
+cslammy/CP3	BOM.txt	BOM	OUT1B			WQP-PJ301M-12_JACK														https://www.taydaelectronics.com/hardware/3-5mm-plugs-jacks/pj-3001f-3-5-mm-mono-phone-jack.html						
+cslammy/CP3	BOM.txt	BOM	OUT2A			WQP-PJ301M-12_JACK														https://www.taydaelectronics.com/hardware/3-5mm-plugs-jacks/pj-3001f-3-5-mm-mono-phone-jack.html						
+cslammy/CP3	BOM.txt	BOM	OUT2B			WQP-PJ301M-12_JACK														https://www.taydaelectronics.com/hardware/3-5mm-plugs-jacks/pj-3001f-3-5-mm-mono-phone-jack.html						
+cslammy/CP3	BOM.txt	BOM	R1		100R	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R2		47K	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R4		22K	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R5		22K	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R6		22K	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R7		22K	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R8		100R	0204/7														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	U$1		CLICK FILTER	SUBMINI_TOGGLE														https://www.taydaelectronics.com/potentiometer-variable-resistors/10k-ohm-linear-dual-taper-potentiometer-round-shaft-pcb-9mm.html						
+cslammy/CP3	BOM.txt	BOM	7906              7906T                    TO220H            Negative VOLTAGE REGULATOR																	###########################MIX BOARD###############################						
+cslammy/CP3	BOM.txt	BOM	C2		10uF	E5-8,5														###########################MIX BOARD###############################	POLARIZED CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	C3		10uF	E5-8,5														###########################MIX BOARD###############################	POLARIZED CAPACITOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R1		6.8k	0204/7														EUROPWR           EURO_POWER_HEADERREGULAR EURO_POWER_HEADER Power Header	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R4		100R	3386X														Bournes-style 100R 10 turn trimmer or equiv.	3386 Series					
+cslammy/CP3	BOM.txt	BOM	R5      560R_1/2w R-US_0617/22             0617/22           RESISTOR, American symbol																	Bournes-style 100R 10 turn trimmer or equiv.						
+cslammy/CP3	BOM.txt	BOM	R6      560R_1/2w R-US_0617/22             0617/22           RESISTOR, American symbol																	Bournes-style 100R 10 turn trimmer or equiv.						
+cslammy/CP3	BOM.txt	BOM	R7		15K	0204/7														Bournes-style 100R 10 turn trimmer or equiv.	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R8		200	0204/7														Bournes-style 100R 10 turn trimmer or equiv.	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	R9		15K	0204/7														Bournes-style 100R 10 turn trimmer or equiv.	RESISTOR, American symbol					
+cslammy/CP3	BOM.txt	BOM	At the time I wrote the CP3 audiodiwhy CP3 blog post Mouser had 3392 and 4058's  https://www.mouser.com/																	To me, the 390x sounded the same or maybe a bit better.						
+cslammy/CP3	BOM.txt	BOM	Q1		2N3904	TO92														Anyway, here is the listing for 390x. Just shut up n' use those.	NPN Transistor					
+cslammy/CP3	BOM.txt	BOM	Q2		2N3906	TO92														Anyway, here is the listing for 390x. Just shut up n' use those.	PNP Transistor					
+cslammy/CP3	BOM.txt	BOM	Q3		2N3904	TO92														Anyway, here is the listing for 390x. Just shut up n' use those.	NPN Transistor					
+cslammy/CP3	BOM.txt	BOM	Q4		2N3906	TO92														Anyway, here is the listing for 390x. Just shut up n' use those.	PNP Transistor					
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	C2, C3	2	10uF	E5-8,5	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	Q1, Q3	2	2N3904	TO92	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	Q2, Q4	2	2N3906	TO92	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	R1	1	6.8k	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	7906	1		TO220H	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	R4	1	100R	3386X	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	EUROPWR	1		EURO_POWER_HEADER	0	10	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	R5, R6	2	560R_1/2w	0617/22	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	R7, R9	2	15K	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	R8	1	200	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	OUT2, IN, GND, OUT1	4		1,6/0,9	0	1	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.brd	board	3392-1B, 3392-2B, 4058-2B, 4058-1B, 3392-1C, 3392-2C, 3392-2E, 3392-1E, 4058-1C, 4058-2C, 4058-2E, 4058-1E	12	TPPAD1-13	P1-13	0	1	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	R1	1	6.8k	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	C2, C3	2	10uF	E5-8,5	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	Q1, Q2, Q3, Q4	4		TO92	0	3																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	7906	1		TO220H	0	3																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	R4	1	100R	3386X	0	3																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	EUROPWR	1		EURO_POWER_HEADER	0	10																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	R5, R6	2	560R_1/2w	0617/22	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	R7, R9	2	15K	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	R8	1	200	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	OUT2, IN, GND, OUT1	4		1,6/0,9	0	1																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!Moog 3P mixer 7-13-22.sch	schematic	3392-1B, 3392-2B, 4058-2B, 4058-1B, 3392-1C, 3392-2C, 3392-2E, 3392-1E, 4058-1C, 4058-2C, 4058-2E, 4058-1E	12		P1-13	0	1																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	C1	1	.0033uF	C025-030X050	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	R1, R8	2	100R	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	R2	1	47K	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	OUTLEVEL	1	B10K	DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	LEVEL1, LEVEL2, LEVEL3, LEVEL4	4	A25K	9MM_SNAP-IN_POT	0	5	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	R4, R5, R6, R7	4	22K	0204/7	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	GND, IN, OUT2, OUT1	4		1,6/0,9	0	1	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	IN1, IN2, IN3, IN4, OUT1A, OUT1B, OUT2A, OUT2B	8		WQP-PJ301M-12_JACK	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	U$1	1	CLICK FILTER	SUBMINI_TOGGLE	0	3	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	C3	1	1uF	E2,5-6E	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.brd	board	C4, C5	2	.01uF	C025-030X050	0	2	yes			top														
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	R1, R8	2	100R	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	R2	1	47K	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	C1	1	.0033uF	C025-030X050	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	OUTLEVEL	1	B10K	DUAL_9MM_SNAP-IN_POT	0	8																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	LEVEL1, LEVEL2, LEVEL3, LEVEL4	4	A25K	9MM_SNAP-IN_POT	0	5																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	R4, R5, R6, R7	4	22K	0204/7	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	GND, IN, OUT2, OUT1	4		1,6/0,9	0	1																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	IN1, IN2, IN3, IN4, OUT1A, OUT1B, OUT2A, OUT2B	8		WQP-PJ301M-12_JACK	0	3																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	U$1	1	CLICK FILTER	SUBMINI_TOGGLE	0	3																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	C3	1	1uF	E2,5-6E	0	2																		
+cslammy/CP3	CP3 eagle files 7-13-22.zip!moog CP3 mixer pots board 7-13-22.sch	schematic	C4, C5	2	.01uF	C025-030X050	0	2																		
+cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/Moog 3P front panel 7-13-22.txt	BOM	R1, R2	2		M3216															RESISTOR, American symbol					
+cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/Moog 3P front panel 7-13-22.txt	BOM	TP1, TP2	2	PTR1B1,27	B1,27															TEST PIN					
+cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/PnP_Moog 3P front panel 7-13-22_back.txt	placement file	R1, R2	2		M3216																				
+cslammy/CP3	Moog 3P front panel 7-13-22_2022-09-09 39 x 129 .zip!CAMOutputs/Assembly/PnP_Moog 3P front panel 7-13-22_front.txt	placement file	TP1, TP2	2	PTR1B1,27	B1,27																				
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	7906	1		TO220H															Negative VOLTAGE REGULATOR					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	EUROPWR	1		EURO_POWER_HEADER															Power Header					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	GND, IN, OUT1, OUT2	4		1,6/0,9															Wire PAD connect wire on PCB					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	R4	1	100R	3386X															3386 Series					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	C2, C3	2	10uF	E5-8,5															POLARIZED CAPACITOR, American symbol					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	R7, R9	2	15K	0204/7															RESISTOR, American symbol					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	R8	1	200	0204/7															RESISTOR, American symbol					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	Q1, Q3	2	2N3904	TO92															NPN Transistor					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	Q2, Q4	2	2N3906	TO92															PNP Transistor					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	R5, R6	2	560R_1/2w	0617/22															RESISTOR, American symbol					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	R1	1	6.8k	0204/7															RESISTOR, American symbol					
+cslammy/CP3	Moog 3P mixer 7-13-22_2022-09-09 mainboard 38x105.zip!CAMOutputs/Assembly/Moog 3P mixer 7-13-22.txt	BOM	3392-1B, 3392-1C, 3392-1E, 3392-2B, 3392-2C, 3392-2E, 4058-1B, 4058-1C, 4058-1E, 4058-2B, 4058-2C, 4058-2E	12	TPPAD1-13	P1-13															Test pad					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	OUT1, OUT2	2		1,6/0,9															THROUGH-HOLE PAD					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	GND, IN	2		1,6/0,9															Wire PAD connect wire on PCB					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	IN1, IN2, IN3, IN4, OUT1A, OUT1B, OUT2A, OUT2B	8		WQP-PJ301M-12_JACK																				
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	C1	1	.0033uF	C025-030X050															CAPACITOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	C4, C5	2	.01uF	C025-030X050															CAPACITOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	R1, R8	2	100R	0204/7															RESISTOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	C3	1	1uF	E2,5-6E															POLARIZED CAPACITOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	R4, R5, R6, R7	4	22K	0204/7															RESISTOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	R2	1	47K	0204/7															RESISTOR, American symbol					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	LEVEL1, LEVEL2, LEVEL3, LEVEL4	4	A25K	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	OUTLEVEL	1	B10K	DUAL_9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+cslammy/CP3	moog CP3 mixer pots board 7-13-22_2022-09-09 38 x 105.zip!CAMOutputs/Assembly/moog CP3 mixer pots board 7-13-22.txt	BOM	U$1	1	CLICK FILTER	SUBMINI_TOGGLE																				

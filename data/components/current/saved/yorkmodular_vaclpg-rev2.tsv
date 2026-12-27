@@ -1,0 +1,17 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	AUDIO-IN1, AUDIO-OUT1, CV1	3	PJ301M-12																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	C1	1	47n																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	C2	1	470n																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	CV-LVL1	1	100k																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	CV-TRIM1	1	10k																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	D1	1	LED																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	SW1	1	SUBMIN-TOGGLE																					
+yorkmodular/vaclpg-rev2	vaclpg-BOM.xlsx	BOM	U1	1	VTL5C																					
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	D1	1	LED	LED_D3.0mm	0	2				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	CV-LVL1	1	100k	Alpha9mmPot-2HP	0	3				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	AUDIO-IN1, CV1, AUDIO-OUT1	3	PJ301M-12	PJ301M-12	0	3				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	U1	1	VTL5C	PerkinElmer_VTL5C	0	4				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	C1	1	2n2	C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	C2	1	22n	C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	SW1	1	SUBMIN-TOGGLE	SUBMIN-SPDT	0	3				top														
+yorkmodular/vaclpg-rev2	vaclpg-interactive-BOM.html	iBOM	CV-TRIM1	1	10k	Alpha9mmPot-2HP	0	3				top														

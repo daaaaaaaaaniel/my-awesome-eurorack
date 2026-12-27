@@ -1,0 +1,33 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		8	100R															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	1K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	2.2K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		12	10K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	12K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	15K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	27K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	33K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		14	100K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		6	150K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	200K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	330K															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	1M															BOM	Resistor 1/4W					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	50K															BOM	Trimmer					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	47uF															BOM	Capacitor Electrolytic					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	47uF															BOM	Capacitor Electrolytic					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	22uF															BOM	Capacitor Electrolytic					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		12	0.1uF															BOM	Capacitor Ceramic					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	BC557															BOM	Transistor					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	LM13700															BOM	OTA					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		3	TL074															BOM	Op Amp					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	TL074															BOM	Op Amp					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	TL072															BOM	Op Amp					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		4	B100K															BOM	Potentiometer					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		2	A100K															BOM	Potentiometer					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		6	3.5mm															BOM	Mono Jack					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	3.5mm															BOM	Stereo Jack					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	2.54mm Male 1x3															BOM	Header					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		3	2.54mm Male 1x2															BOM	Header					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	2.54mm Female 1x3															BOM	Header					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		3	2.54mm Female 1x2															BOM	Header					
+TOILmodular/EurorackVCPanner	BOM/BOM.md	BOM		1	2.54mm Male 2x5															BOM	Header					

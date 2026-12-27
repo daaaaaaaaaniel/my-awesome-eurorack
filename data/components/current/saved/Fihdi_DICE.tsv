@@ -1,0 +1,122 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	C1,C105,C106	3	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	C2	1	10p	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	C3,C104	2	1u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	C101,C103	2	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	C102	1	1n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	D101,D102,D103,D104,D110,D111,D112,D113,D114,D117	10	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	J2,J101,J109,J116	4	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	J110	1	Conn_01x05_Pin	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	J114,J115	2	Conn_01x07_Pin	Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	Q101,Q102,Q103	3	BC847	Package_TO_SOT_SMD:SOT-23																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R1,R134	2	1M	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R2	1	2M2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R4,R127,R128,R129,R130,R131	6	4k7	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R5,R6,R13,R101,R102,R103,R104,R105,R106,R107,R108,R110,R111,R112,R114	15	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R7,R113,R116	3	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R109,R123,R124,R125,R126	5	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R119	1	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	R121,R122	2	33k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	U1,U102,U103	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+Fihdi/DICE	DICE-B-Board-BOM.csv	BOM	U101	1	DG412xUE	Package_SO:TSSOP-16_4.4x5mm_P0.65mm																				
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	C1,C105,C106	3	100n	Capacitor_SMD:C_1206_3216Metric								C309030						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	C2	1	10p	Capacitor_SMD:C_1206_3216Metric					not fitted									DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	C3,C104	2	1u	Capacitor_SMD:C_1206_3216Metric								C377070						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	C101,C103	2	10n	Capacitor_SMD:C_1206_3216Metric								C5137623						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	C102	1	1n	Capacitor_SMD:C_1206_3216Metric								C282811						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	D101,D102,D103,D104,D110,D111,D112,D113,D114,D117	10	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	J2,J101,J109,J116	4	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical					not fitted									DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	J110	1	Conn_01x05_Pin	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical					not fitted									DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	J114,J115	2	Conn_01x07_Pin	Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical					not fitted									DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	Q101,Q102,Q103	3	BC847	Package_TO_SOT_SMD:SOT-23								C475630						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R1,R134	2	1M	Resistor_SMD:R_1206_3216Metric								C2907373						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R2	1	2M2	Resistor_SMD:R_1206_3216Metric								C2090939						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R4,R127,R128,R129,R130,R131	6	4k7	Resistor_SMD:R_1206_3216Metric								C2907387						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R5,R6,R13,R101,R102,R103,R104,R105,R106,R107,R108,R110,R111,R112,R114	15	100k	Resistor_SMD:R_1206_3216Metric								C2907421						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R7,R113,R116	3	1k	Resistor_SMD:R_1206_3216Metric								C131398						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R109,R123,R124,R125,R126	5	10k	Resistor_SMD:R_1206_3216Metric								C2907423						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R119	1	47k	Resistor_SMD:R_1206_3216Metric								C2907507						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	R121,R122	2	33k	Resistor_SMD:R_1206_3216Metric								C2907483						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	U1,U102,U103	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm								C12594						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-BOM.xlsx	BOM	U101	1	DG412xUE	Package_SO:TSSOP-16_4.4x5mm_P0.65mm								C6601631						DICE B-Board BOM						
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	C1, C105, C106	3	100n	C_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	C2	1	10p	C_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	C3, C104	2	1u	C_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	C101, C103	2	10n	C_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	C102	1	1n	C_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	D101, D102, D103, D104, D110, D111, D112, D113, D114, D117	10	1N4148	D_SOD-323_HandSoldering						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	Q101, Q102, Q103	3	BC847	SOT-23						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R1, R134	2	1M	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R2	1	2M2	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R4, R127, R128, R129, R130, R131	6	4k7	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R5, R6, R13, R101, R102, R103, R104, R105, R106, R107, R108, R110, R111, R112, R114	15	100k	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R7, R113, R116	3	1k	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R109, R123, R124, R125, R126	5	10k	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R119	1	47k	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	R121, R122	2	33k	R_1206_3216Metric						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	U1, U102, U103	3	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/DICE	DICE-B-Board-all-pos.csv	placement file	U101	1	DG412xUE	TSSOP-16_4.4x5mm_P0.65mm						top														
+Fihdi/DICE	DICE.kicad_pcb	board	R128, R131, R127, R129, R130, R4	6	4k7	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	, , , , , , , , , 	10		clipboard:d6b1d540-2acd-48cb-859c-b6cadd5b8444	0	0	no		board only	top														
+Fihdi/DICE	DICE.kicad_pcb	board	, , , , , , , , , , 	11			0	0	no		board only	top														
+Fihdi/DICE	DICE.kicad_pcb	board	J102, J103, J11, J106, J105, J107, J104	7	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/DICE	DICE.kicad_pcb	board	D101, D110, D117, D114, D112, D102, D104, D113, D103, D111	10	1N4148	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		top									SOD-323					
+Fihdi/DICE	DICE.kicad_pcb	board	R123, R124, R126, R109, R125	5	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	J101, J116, J117	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		top									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_pcb	board	C104, C3	2	1u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	R105, R108, R6, R103, R104, R13, R110, R114, R106, R112, R102, R111, R5, R101, R107	15	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	D115, D106, D108, D105, D116, D109, D107	7	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	REF**, REF**	2	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/DICE	DICE.kicad_pcb	board	RV2, RV1	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/DICE	DICE.kicad_pcb	board	U1, U102, U103	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/DICE	DICE.kicad_pcb	board	C101, C103	2	10n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	C106, C105, C1	3	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	J110	1	Conn_01x05_Pin	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		top									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_pcb	board	R134	1	1M	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+Fihdi/DICE	DICE.kicad_pcb	board	Q102, Q101, Q103	3	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/DICE	DICE.kicad_pcb	board	R7, R113, R116	3	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	C102	1	1n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	J115, J114	2	Conn_01x07_Pin	Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical	0	7	yes	THT		top									Through hole straight pin header, 1x07, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_pcb	board	SW101, SW102, SW1	3	SW_SPDT	Library:Switch	0	3	yes	THT		top									Switch, single pole double throw					
+Fihdi/DICE	DICE.kicad_pcb	board	R122, R121	2	33k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	R2	1	2M2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	R1	1	1M	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	C2	1	10p	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	R119	1	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	U101	1	DG412xUE	Package_SO:TSSOP-16_4.4x5mm_P0.65mm	16	0	yes	SMD		top									TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/DICE	DICE.kicad_pcb	board	J113, J112	2	Conn_01x07_Pin	Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical	0	7	yes	THT		bottom									Through hole straight pin header, 1x07, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_pcb	board	J109, J2	2	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_pcb	board	R132, R133	2	4k7	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	R117, R118	2	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	J108	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/DICE	DICE.kicad_pcb	board	D10, D9	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		bottom									SOD-323					
+Fihdi/DICE	DICE.kicad_pcb	board	R115, R120	2	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	C107, C108	2	1u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		bottom									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/DICE	DICE.kicad_pcb	board	J111	1	Conn_01x05_Pin	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+Fihdi/DICE	DICE.kicad_sch	schematic	R117, R119, R118	3	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	R110, R107, R106, R105, R104, R5, R108, R102, R114, R101, R13, R103, R112, R111, R6	15	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	J108	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+Fihdi/DICE	DICE.kicad_sch	schematic	D116, D108, D109, D106, D107, D105, D115	7	LED	LED_THT:LED_D3.0mm															Light emitting diode					
+Fihdi/DICE	DICE.kicad_sch	schematic	R115, R113, R7, R116, R120	5	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	R122, R121	2	33k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	J104, J105, J107, J103, J11, J102, J106	7	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/DICE	DICE.kicad_sch	schematic	U102, U103	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+Fihdi/DICE	DICE.kicad_sch	schematic	R124, R126, R109, R123, R125	5	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	Q102, Q101, Q103	3	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+Fihdi/DICE	DICE.kicad_sch	schematic	U101	1	DG412xUE	Package_SO:TSSOP-16_4.4x5mm_P0.65mm															Quad SPST Monolithic CMOS Analog Switches, normally OFF, 17Ohm Ron, TSSOP-16					
+Fihdi/DICE	DICE.kicad_sch	schematic	J116, J2, J117, J101, J109	5	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical															Generic connector, single row, 01x03, script generated					
+Fihdi/DICE	DICE.kicad_sch	schematic	C101, C103	2	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	D114, D101, D102, D112, D111, D104, D103, D113, D117, D110	10	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/DICE	DICE.kicad_sch	schematic	C106, C105, C1	3	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	C108, C104, C3, C107	4	1u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+Fihdi/DICE	DICE.kicad_sch	schematic	R128, R133, R127, R4, R129, R130, R132, R131	8	4k7	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	SW101, SW1, SW102	3	SW_SPDT	Library:Switch															Switch, single pole double throw					
+Fihdi/DICE	DICE.kicad_sch	schematic	R1, R134	2	1M	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	D10, D9	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering															Diode					
+Fihdi/DICE	DICE.kicad_sch	schematic	RV1, RV2	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+Fihdi/DICE	DICE.kicad_sch	schematic	C102	1	1n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	J112, J115, J113, J114	4	Conn_01x07_Pin	Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical															Generic connector, single row, 01x07, script generated					
+Fihdi/DICE	DICE.kicad_sch	schematic	C2	1	10p	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/DICE	DICE.kicad_sch	schematic	J110, J111	2	Conn_01x05_Pin	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical															Generic connector, single row, 01x05, script generated					
+Fihdi/DICE	DICE.kicad_sch	schematic	R2	1	2M2	Resistor_SMD:R_1206_3216Metric																				

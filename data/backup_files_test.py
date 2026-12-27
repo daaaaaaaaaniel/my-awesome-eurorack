@@ -66,5 +66,9 @@ R.BACKUP = T + "/none"; ok.append(("no backup on this machine: silent", B.brief(
 if env is not None: os.environ["EURORACK_BACKUP"] = env
 gone = B.modules()[0]["repo"]; B.scope._tree(gone); tree, B.scope._T[gone] = B.scope._T[gone], None; ok.append(("a missing file list in data/trees/ is named", gone in B.brief() and "WARNING" in B.brief())); B.scope._T[gone] = tree
 real, B.evidence = B.evidence, lambda *a: 1 / 0; ok.append(("any other fault: the reminder says so", warns("ZeroDivisionError"))); B.evidence = real
+# the whole look at the real table, with made-up lists of files (no network): it once stopped at the modules from web pages, which have no repo
+B.backup = lambda: (B.collections.defaultdict(dict), {}); B.listing = lambda repo, ref: {}; B.settled = lambda *a: True
+try: got = B.survey(); ok.append(("the real table gets past the check of the results", got["gone"] == [] and len(got["rows"]) < len(B.all_modules())))
+except SystemExit as e: ok.append((f"the real table gets past the check of the results: {str(e)[:120]}", False))
 for name, r in ok: print("ok  " if r else "FAIL", name)
 bad = sum(not r for _, r in ok); print(f"{len(ok) - bad} of {len(ok)} ok"); sys.exit(1 if bad else 0)

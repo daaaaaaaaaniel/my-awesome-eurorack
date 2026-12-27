@@ -1,0 +1,123 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	C7 C8 	2	22u/50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672011		710-860020672011	732-8857-1-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	D1 D2 D3 	3	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	U1 	1	PYBE30-Q24-D15	psu:PYBE30							CUI Inc.	PYBE30-Q24-D15		490-PYBE30-Q24-D15	102-6005-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu.csv	BOM	U5 	1	VR20S12	Package_TO_SOT_THT:TO-220-3_Vertical							XP Power	VR20S12		209-VR20S12	1470-VR20S12-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	D1 	1	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	U1 	1	PYBE30-Q24-D15	psu:PYBE30							CUI Inc.	PYBE30-Q24-D15		490-PYBE30-Q24-D15	102-6005-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_PYBE30.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	C7 C8 	2	22u/50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672011		710-860020672011	732-8857-1-ND 									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	D2 D3 	2	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/BOM/psu_VR20S12.csv	BOM	U5 	1	VR20S12	Package_TO_SOT_THT:TO-220-3_Vertical							XP Power	VR20S12		209-VR20S12	1470-VR20S12-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	D1	1	1N5406RLG	Diode_THT:D_DO-201AD_P15.24mm_Horizontal	0	2	yes			top									Diode, DO-201AD series, Axial, Horizontal, pin pitch=15.24mm, , length*diameter=9.5*5.2mm^2, , http://www.diodes.com/_files/packages/DO-201AD.pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	SW2	1	Conn_02x03_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			top									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	R5, R4, R1	3		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	H4, H3, H2, H1	4	MountingHole	MountingHole:MountingHole_3.2mm_M3	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	J3, J2, J1	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal	0	2	yes			top									Generic Phoenix Contact connector footprint for: MC_1,5/2-G-3.5; number of pins: 02; pin pitch: 3.50mm; Angled || order number: 1844210 8A 160V					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	U3	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	U2	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	J13, J12, J11, J10, J9, J8, J7, J6, J5, J4	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical	0	16	yes			top									Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	C6, C5, C4, C3, C2, C1	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	U4	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+WiggisModular/mmc	psu/eurorack1A/psu.kicad_pcb	board	U1	1	PYBE30-Q24-D15	psu:PYBE30	0	6	yes			top														
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	R1, R4, R5	3		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	U1	1	PYBE30-Q24-D15	psu:PYBE30																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	C1, C2, C4, C3, C5, C6	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	D1	1	1N5406RLG	Diode_THT:D_DO-201AD_P15.24mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	U3	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	U2	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	U4	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	J4, J5, J6, J7, J8, J9, J10, J11, J12, J13	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	J2, J3, J1	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	H1, H2, H3, H4	4	MountingHole	MountingHole:MountingHole_3.2mm_M3																				
+WiggisModular/mmc	psu/eurorack1A/psu.sch	schematic	SW2	1	Conn_02x03_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	C7 C8 	2	22u/50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672011		710-860020672011	732-8857-1-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	D1 D2 D3 	3	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	U1 	1	PYBE30-Q24-D15	psu:PYBE30							CUI Inc.	PYBE30-Q24-D15		490-PYBE30-Q24-D15	102-6005-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu.csv	BOM	U5 	1	VR20S12	Package_TO_SOT_THT:TO-220-3_Vertical							XP Power	VR20S12		209-VR20S12	1470-VR20S12-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	D1 	1	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	U1 	1	PYBE30-Q24-D15	psu:PYBE30							CUI Inc.	PYBE30-Q24-D15		490-PYBE30-Q24-D15	102-6005-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_PYBE30.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	C1 C2 C4 C3 C5 C6 	6	330n	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672003		710-860020672003	732-8849-1-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	C7 C8 	2	22u/50V	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm							Wurth Elektronik	860020672011		710-860020672011	732-8857-1-ND 									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	D2 D3 	2	1N5406RLG	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal							ON Semiconductor	1N5406RLG		863-1N5406RLG	1N5406RLGOSCT-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	J2 J3 J1 	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal							Phoenix	1844210		651-1844210	277-2416-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	J2a J3a J1a	3									Phoenix	1840366		651-1840366	277-2417-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	J4 J5 J6 J7 J8 J9 J10 J11 J12 J13 	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical							On Shore Technology Inc.	 302-S161			ED10523-ND									
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	R1 	1		Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	R3 R2 	2	0R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	SW1 	1	SW_MEC_5G_LED	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical															int index php controller attachment id attachment 488					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	U2 	1	LM7812_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7812CV		511-L7812CV	497-1452-5-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	U3 	1	LM7912_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7912CV		511-L7912CV	497-1476-5-ND				ds LM LM7905 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	U4 	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical							STMicroelectronics	L7805CV		511-L7805CV	497-1443-5-ND 				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/BOM/psu_VR20S12.csv	BOM	U5 	1	VR20S12	Package_TO_SOT_THT:TO-220-3_Vertical							XP Power	VR20S12		209-VR20S12	1470-VR20S12-ND				ds LM LM7805 pdf					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	U4	1	LM7805_TO220	Package_TO_SOT_SMD:TO-263-2	3	0	yes	SMD		top									TO-263 / D2PAK / DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-3-1/					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	U3	1	LM7912_TO220	Package_TO_SOT_SMD:TO-263-2	3	0	yes	SMD		top									TO-263 / D2PAK / DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-3-1/					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	U2	1	LM7812_TO220	Package_TO_SOT_SMD:TO-263-2	3	0	yes	SMD		top									TO-263 / D2PAK / DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-3-1/					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	R5, R4, R1	3		Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	D1	1	1N5406RLG	Diode_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	C6, C5, C4, C3, C2, C1	6	330n	Capacitor_SMD:CP_Elec_6.3x4.9	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic C5, 6.3x4.9mm					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	SW2	1	Conn_02x03_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			top									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	H4, H3, H2, H1	4	MountingHole	MountingHole:MountingHole_3.2mm_M3	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	J3, J2, J1	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal	0	2	yes			top									Generic Phoenix Contact connector footprint for: MC_1,5/2-G-3.5; number of pins: 02; pin pitch: 3.50mm; Angled || order number: 1844210 8A 160V					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	J13, J12, J11, J10, J9, J8, J7, J6, J5, J4	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical	0	16	yes			top									Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.kicad_pcb	board	U1	1	PYBE30-Q24-D15	psu:PYBE30	0	6	yes			top														
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	R1, R4, R5	3		Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	U1	1	PYBE30-Q24-D15	psu:PYBE30																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	C1, C2, C4, C3, C5, C6	6	330n	Capacitor_SMD:CP_Elec_6.3x4.9																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	D1	1	1N5406RLG	Diode_SMD:D_SOD-123																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	U3	1	LM7912_TO220	Package_TO_SOT_SMD:TO-263-2																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	U2	1	LM7812_TO220	Package_TO_SOT_SMD:TO-263-2																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	U4	1	LM7805_TO220	Package_TO_SOT_SMD:TO-263-2																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	J4, J5, J6, J7, J8, J9, J10, J11, J12, J13	10	Conn_02x08_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	J2, J3, J1	3	Conn_01x02_Male	Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	H1, H2, H3, H4	4	MountingHole	MountingHole:MountingHole_3.2mm_M3																				
+WiggisModular/mmc	psu/eurorack1A_SMD/psu1A_smd.sch	schematic	SW2	1	Conn_02x03_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				

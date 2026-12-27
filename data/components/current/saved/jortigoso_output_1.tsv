@@ -1,0 +1,25 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jortigoso/output_1	output.csv	BOM	J7,J10,J8,J9	4	Conn_01x01	SolderWirePad_1x01_SMD_5x10mm																				
+jortigoso/output_1	output.csv	BOM	J2	1	InL	PinSocket_1x02_P2.54mm_Vertical																				
+jortigoso/output_1	output.csv	BOM	J4,J3	2	OutL	Jack_6.35mm_PJ_629HAN																				
+jortigoso/output_1	output.csv	BOM	C6,C1,C5,C2	4	10p	C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+jortigoso/output_1	output.csv	BOM	J5	1	OutR	Jack_6.35mm_PJ_629HAN																				
+jortigoso/output_1	output.csv	BOM	J1	1	InR	PinSocket_1x02_P2.54mm_Vertical																				
+jortigoso/output_1	output.csv	BOM	RV1,RV2	2	100k	PinSocket_2x03_P2.54mm_Vertical																				
+jortigoso/output_1	output.csv	BOM	D1,D2	2	1N5819	D_DO-41_SOD81_P10.16mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	J6	1	Conn_02x05_Odd_Even	IDC-Header_2x05_P2.54mm_Vertical																				
+jortigoso/output_1	output.csv	BOM	R11,R9,R19,R20	4	1k	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	R14,R13	2	2k5	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	U4,U3	2	LM386	DIP-8_W7.62mm_Socket																				
+jortigoso/output_1	output.csv	BOM	C11,C18,C17,C12,C8,C16,C7,C15,C10,C9	10	100n	C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+jortigoso/output_1	output.csv	BOM	R17,R18	2	10	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	R7,R5,R6,R8	4	10k	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	U2	1	TL072	DIP-8_W7.62mm_Socket																				
+jortigoso/output_1	output.csv	BOM	C13,C14	2	C_Polarized_Small_US	CP_Radial_D5.0mm_P2.00mm																				
+jortigoso/output_1	output.csv	BOM	R4,R1,R2	3	100k	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	R15,R16	2	1k35	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	C4,C3	2	10u	C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+jortigoso/output_1	output.csv	BOM	R10,R12	2	250k	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	R3	1	100K	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+jortigoso/output_1	output.csv	BOM	U1	1	TL074	DIP-14_W7.62mm_Socket																				
+jortigoso/output_1	output.csv	BOM	C19,C20	2	CP1	CP_Radial_D4.0mm_P2.00mm																				
