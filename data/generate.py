@@ -164,6 +164,10 @@ def validate(mods):
         for c in COLS:
             if "\t" in (m.get(c) or "") or "\n" in (m.get(c) or ""):
                 errs.append(f"{i}: field {c} contains a tab or newline")
+    ids = {m["id"] for m in mods}
+    for n, l in enumerate(open("data/bom-links.tsv", encoding="utf-8"), 1):      # a broken line would drop a link without a word (p1160, 2026-12-27)
+        if l.strip() and not l.startswith(("#", "id\t")) and (not re.match(r"p\d+\thttps?://\S+\t[^\t]+\t[^\t]*$", l) or l.split("\t")[0] not in ids):
+            errs.append(f"bom-links.tsv line {n}: not an id of modules.tsv, an address, a kind and a basis: {l.strip()[:80]!r}")
     if errs:
         raise SystemExit("generate.py: refusing to write\n  " + "\n  ".join(errs))
 
