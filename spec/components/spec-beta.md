@@ -754,7 +754,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `look` | why somebody has to look at the entry: the program's other answer, or the document that has changed |
 | `smd`, `smd_chips`, `tht`, `tht_chips`, `panel_hardware`, `unclear` | how many components the program's own answer rests on, see below |
 | `grade`, `grade_reason` | [one grade for the whole module](#which-grade-does-the-whole-module-get), or why there is none |
-| `commit` | the commit of the maker's repo that the results come from. If the module has files in several repos, ` \| ` stands between the commits |
+| `commit` | the maker's repo and its commit that the results come from, such as `OWNER/REPO@751f79b`. The repo is named because some modules have their files in another repo than the one in the main table, for example p904 to p910. If the module has files in several repos, ` \| ` stands between the commits |
 | the other fields | the documents that the program's answer comes from, also those that only filled a gap, the BOMs and schematics whose open components counted as THT because of the rest, the missing or unreadable documents that could have changed it, the new boards and schematics that it comes from, and the files that were left out as solder stencils or front panels |
 
 **The numbers of components** show why the program's answer is as it is. They count what the program has counted for it, after the documents have completed each other. So each component counts once, also if it is on the board and in the BOM.
@@ -762,15 +762,17 @@ There is one line for each module. An empty field means that there is nothing to
 - **Each component is in only one of these four:**
   - `smd`: all SMD components, also SMD panel hardware, because the answer treats it in the same way
   - `tht`: all THT components except for panel hardware
-  - `panel_hardware`: the panel hardware that isn't SMD
-  - `unclear`: components of which the program doesn't know whether they are SMD or THT, or whether the builder needs them. If only the kind is unknown, the component is in `smd` or `tht`. If a component only [counts as THT because of the rest of its BOM or schematic](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), it's in here too, also if the answer is `THT`, because nobody knows it for certain
+  - `panel_hardware`: THT panel hardware
+  - `unclear`: components of which the program doesn't know whether they are SMD or THT, or [whether the builder needs them](#what-do-the-makers-marks-mean-for-the-builder). Panel hardware can be in here too. If only the kind is unknown, the component is in `smd` or `tht`. If a component only [counts as THT because of the rest of its BOM or schematic](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts), it's in here too, also if the answer is `THT`, because nobody knows it for certain
 - **`smd_chips` and `tht_chips`** are the chips among `smd` and `tht`, without sockets.
 - **Sockets of chips** only count in `tht` as far as there are more of them than THT chips. A chip and its socket are one component for the reader, and only BOMs name sockets. Otherwise, the same module would have more THT components if its answer comes from the BOM and not from the board.
 - **Components that are `SMD or THT`** are in `tht` if the answer is `THT`, and in `smd` if it is `SMD` or `both`. If there is no answer, they are in `unclear`.
-- **What isn't counted:** accessories, everything that is `not a component`, components that the builder doesn't need, and optional components that the program has left out for the answer.
+- **What isn't counted:** accessories, everything that is `not a component`, and optional components that the program has left out for the answer.
 - **If the references and the quantity don't match,** the number of references counts here. A row whose quantity isn't known counts as one component.
 - **The numbers have to fit the program's answer.** A test checks this for every module. If the answer is `THT`, `smd` is 0. If it is `SMD`, `smd` is at least 1, `tht_chips` is 0, and `tht` contains no socket and at most five components that aren't transistors. If it is `both`, `smd` and `tht` are at least 1. If a module doesn't fit, either the way of counting or the answer is wrong.
-- **If only gerbers show the answer,** all six fields are empty, because gerbers don't show components. The same holds for a module whose documents are only on a web page.
+- **If two boards have a component with the same reference and value,** it counts twice, because each board has its own `R1`. In all other documents, it counts once. If one of them shows it as SMD and the other as THT, it's in `unclear`.
+- **If several modules share a document,** all of its components count for each of them, although some belong to another module.
+- **If the program has counted nothing,** all six fields are empty and not 0. That is the case if only gerbers show the answer, if a board is missing, or if the documents are only on a web page.
 
 ### Examples: `component_numbers(components, answer)`
 
@@ -780,7 +782,7 @@ There is one line for each module. An empty field means that there is nothing to
 | `1 SMD panel hardware, 8 THT panel hardware` | SMD | smd 1, smd_chips 0, tht 0, tht_chips 0, panel_hardware 8, unclear 0 | an SMD LED |
 | `20 THT other, 3 THT chip, 3 THT chip socket, 2 THT transistor` | THT | smd 0, smd_chips 0, tht 25, tht_chips 3, panel_hardware 0, unclear 0 | each chip has its socket |
 | `10 SMD other, 2 THT chip, 3 THT chip socket` | both | smd 10, smd_chips 0, tht 3, tht_chips 2, panel_hardware 0, unclear 0 | one socket more than chips |
-| `6 THT chip, 20 unknown other` | THT | smd 0, smd_chips 0, tht 6, tht_chips 6, panel_hardware 0, unclear 20 | the BOM only names THT parts |
+| `14 THT other, 1 THT chip, 11 unknown other` | THT | smd 0, smd_chips 0, tht 15, tht_chips 1, panel_hardware 0, unclear 11 | the BOM only names THT parts |
 | `3 SMD or THT other, 4 unknown other` | | smd 0, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 7 | no answer |
 | `10 THT other, 5 SMD or THT other` | THT | smd 0, smd_chips 0, tht 15, tht_chips 0, panel_hardware 0, unclear 0 | |
 | `10 SMD other, 5 SMD or THT other` | SMD | smd 15, smd_chips 0, tht 0, tht_chips 0, panel_hardware 0, unclear 0 | |
