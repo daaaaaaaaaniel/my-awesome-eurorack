@@ -142,5 +142,5 @@ shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.1dpwe.brd	an older version; amy
 shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.1dpwe.sch	an older version; amyboard-v1.5 is the newest
 L71/VCLFO	VCLFO_th.brd	the older version; README: 'Version 2 works better'. d on 2026-12-26: 'yes version 2 should be THT based on the info'
 L71/VCLFO	VCLFO_th.sch	the older version; README: 'Version 2 works better'. d on 2026-12-26: 'yes version 2 should be THT based on the info'
-gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_pcb	another, simpler circuit; the board of this module is oscillator.kicad_pcb
-gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_sch	another, simpler circuit; the schematic of this module is oscillator.kicad_sch
+gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_pcb	a stripped-down rebuild to look for a fault (README of oscillator/); the board of this module is oscillator.kicad_pcb
+gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_sch	a stripped-down rebuild to look for a fault (README of oscillator/); the schematic of this module is oscillator.kicad_sch

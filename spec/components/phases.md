@@ -157,7 +157,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 0399cbf17)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 512b1686b)
 
 | Condition | Met? | What is missing |
 |---|---|---|

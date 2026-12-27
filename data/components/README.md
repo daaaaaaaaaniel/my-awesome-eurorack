@@ -137,7 +137,7 @@ All of these are in `data/components/current/`.
 - `report.tsv` lists new and unassigned drawings, skips, blocked paths, unknown extensions and repository failures. Step 3 removes excluded drawings from the new drawing list.
 - `extraction-report.tsv` gives the outcome for each assigned entry. It takes priority if Step 2 found a fault. The tables field names the sheets or table numbers used. An empty field means that information was unavailable. A zero is an actual count.
 - `saved/` holds one file per repository. Each row comes from one source. A BOM row can cover many parts. A shared board appears once.
-- `.state/` holds the information used to avoid rereading files and the last good readings. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
+- `.state/` holds the information used to avoid rereading files and the last good readings. Its files are JSON, compressed with zlib to save disk space (d, 2026-12-26). `read_state` in `common.py` reads them. It can contain temporary copies between steps. Keep it private. To try a fresh run, use `--output` with a new empty folder, and delete it afterwards.
 
 When a copy goes missing, the program can still use a saved reading. It can also do this if the maker changed a file and the new one cannot be read. Check `previous`, `out_of_date` and `saved_fingerprint`. If the reader fails on the same file after a code change, the old rows stay out of the result.
 

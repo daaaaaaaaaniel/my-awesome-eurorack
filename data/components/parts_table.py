@@ -7,8 +7,8 @@ import json
 import re
 
 import part_numbers
-from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
-                    message, options, outright_words, parallel, read_json, read_table, reference_letters, saved_name, split_references, state_dir, tsv)
+from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, code_stamp, digest, encode,
+                    message, options, outright_words, parallel, read_state, read_table, reference_letters, saved_name, split_references, state_dir, tsv, write_state)
 from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, saved_by_kicad, valkey, version, word_tokens)
 
@@ -578,7 +578,7 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
     """`others`: (repo, its modules here, documents, extracted) for modules with files in several local repos."""
     classifier = Classifier()
     directory = state_dir(out,repo)
-    previous = read_json(directory/'parts.json',{})
+    previous = read_state(directory/'parts.json',{})
     by_module = defaultdict(list)
     collect(by_module,repo,out,documents,extracted)
     for other,mine,*tables in others:
@@ -603,12 +603,12 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
             current[module]=previous[module]
         else:
             current[module]=dict(key=key,**build_module(module,repo,evidence,classifier))
-    atomic(directory/'parts.json',encode(current))
+    write_state(directory/'parts.json',current)
     return len(current)
 
 
 def stage_info(out,stage):
-    modules = read_json(out/'.state'/'modules.json',None)
+    modules = read_state(out/'.state'/'modules.json',None)
     if modules is None:
         raise Problem('module list absent, run find first')
     for name in modules:
@@ -629,7 +629,7 @@ def stage_info(out,stage):
 def other_repos(out):
     """For each repo: the other repos that its modules have files in, with these modules."""
     result = defaultdict(lambda:defaultdict(list))
-    for module,repos in read_json(out/'.state'/'modules.json',{}).items():
+    for module,repos in read_state(out/'.state'/'modules.json',{}).items():
         for other in repos[1:]:
             result[repos[0]][other].append(module)
     return result
@@ -641,7 +641,7 @@ def finish_report(out,issues):
 
 def snapshots(out,repos,name):
     for repo in sorted(repos):
-        yield from read_json(state_dir(out,repo)/(name+'.json'),{}).values()
+        yield from read_state(state_dir(out,repo)/(name+'.json'),{}).values()
 
 
 def run(root,out):

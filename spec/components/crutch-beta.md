@@ -446,7 +446,7 @@ The program never leaves out the board file of a front panel because of its name
 **What it gets wrong:**
 
 - A front panel with another name isn't recognised. That only matters if the panel has holes of the size for components. If the module has no other document that the program can use, its answer is then wrongly `THT`.
-- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter` or `Panel-Board` (seen in p207). If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
+- The gerbers of a real board are left out if their name contains `panel` for another reason, for example `touch_panel_filter` or `Panel-Board` (seen in p207). In p1183, the front panel is itself a board with SMD components. Its BOM names them all, so nothing is missing there. If the module has other gerbers, its answer can then be wrongly `THT`. Otherwise, it stays blank.
 
 ### Examples: `left_out(document)`
 

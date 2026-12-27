@@ -7,6 +7,7 @@ import json
 import os
 import re
 import tempfile
+import zlib
 from pathlib import Path
 from xml.parsers import expat
 import xml.etree.ElementTree as ET
@@ -64,8 +65,22 @@ def digest(obj):
     return hashlib.sha256(encode(obj).encode()).hexdigest()
 
 
-def read_json(path, default):
-    return json.loads(path.read_bytes()) if path.exists() else default
+# The files in .state are compressed, because they repeat themselves a lot. The same content always gives the same bytes.
+def read_state(path, default):
+    if not path.exists():
+        return default
+    data = path.read_bytes()
+    # Until 2026-12-26, they were plain JSON. The next run writes them again, compressed.
+    if data[:1] in (b'{',b'['):
+        return json.loads(data)
+    try:
+        return json.loads(zlib.decompress(data))
+    except zlib.error as e:
+        raise ValueError(f'{path} is damaged ({e})')
+
+
+def write_state(path, obj):
+    atomic(path, zlib.compress(encode(obj).encode(),6))
 
 
 def atomic(path, data):
