@@ -1,9 +1,0 @@
-module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
-p797	Trig to Gate Converter main V1.brd	board	4	C1, C2, C5, C6	10u	1206	other	SMD			2	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	4	C10, C11, C3, C4	.1u	0805	other	SMD			2	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	2	D1, D4		SOD-123	other	SMD			2	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	2	IC1, IC2	TL084D	SO14	chip	SMD			14	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	1	JP1		AVR_ICSP	panel hardware	THT			0	10	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	2	R1, R2		0805	other	SMD			2	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	9	R11, R12, R13, R18, R23, R24, R25, R4, R5	100K	0805	other	SMD			2	0	yes			top																	no			
-p797	Trig to Gate Converter main V1.brd	board	1	R6	1K	0805	other	SMD			2	0	yes			top																	no			

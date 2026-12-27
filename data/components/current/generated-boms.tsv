@@ -160,27 +160,27 @@ p1157			maker supplied a usable BOM or iBOM	docs/architecture.md | docs/interfac
 p778	generated-boms/p778/generated-board-2PLUS-Osc-Breakout-Euro-brd-80741cdc76a4.tsv	2PLUS Osc Breakout Euro.brd							
 p779			maker supplied a usable BOM or iBOM						
 p780			maker supplied a usable BOM or iBOM						
-p781	generated-boms/p781/generated-board-Angelo-Dual-Filter-CTRL-v1-1-brd-284b331c176a.tsv | generated-boms/p781/generated-board-Angelo-Dual-Filter-MAIN-v1-brd-72df21225e88.tsv	Angelo Dual Filter CTRL v1.1.brd | Angelo Dual Filter MAIN v1.brd							
+p781			maker supplied a usable BOM or iBOM						
 p782	generated-boms/p782/generated-board-Attenuverting-Mixer-Slim-Front-Panel-v1-brd-331d517499a2.tsv | generated-boms/p782/generated-board-Attenuverting-Mixer-Slim-main-v1-brd-1a0c1abdd393.tsv	Attenuverting Mixer Slim Front Panel v1.brd | Attenuverting Mixer Slim main v1.brd							
-p783	generated-boms/p783/generated-board-Attenuverting-mixer-mutes-brd-4317f077b6cb.tsv	Attenuverting mixer mutes.brd							
-p784	generated-boms/p784/generated-board-buffered-multiple-brd-742b6de3d205.tsv	buffered multiple.brd							
+p783			maker supplied a usable BOM or iBOM						
+p784			maker supplied a usable BOM or iBOM						
 p785	generated-boms/p785/generated-board-DLPG-ctrl-v3-brd-5ade1c8be627.tsv | generated-boms/p785/generated-board-DLPG-main-v3-brd-b704f22928ad.tsv	DLPG ctrl v3.brd | DLPG main v3.brd							
-p786	generated-boms/p786/generated-board-Delay-Chorus-PT2399-CTRL-brd-407a960aeb48.tsv | generated-boms/p786/generated-board-Delay-Chorus-PT2399-MAIN-v1-1-brd-e2903b16edc8.tsv	Delay.Chorus PT2399 CTRL.brd | Delay.Chorus PT2399 MAIN v1.1.brd							
-p787	generated-boms/p787/generated-board-Dual-VCLFO-CTRL-brd-ebcd7a8b64ec.tsv | generated-boms/p787/generated-board-Dual-VCLFO-MAIN-brd-e041acc32df5.tsv	Dual VCLFO CTRL.brd | Dual VCLFO MAIN.brd							
+p786			maker supplied a usable BOM or iBOM						
+p787			maker supplied a usable BOM or iBOM						
 p788	generated-boms/p788/generated-board-Four-Monks-Expander-1-mix-lvl-brd-3a3e869ee5a9.tsv	Four Monks Expander 1 (mix lvl).brd							
-p789	generated-boms/p789/generated-board-Gate-to-Trig-Converter-V1-brd-dc85482c587b.tsv	Gate to Trig Converter V1.brd							
+p789			maker supplied a usable BOM or iBOM						
 p790			maker supplied a usable BOM or iBOM						
-p791	generated-boms/p791/generated-board-Output-Mixer-v1-1-brd-2fb3af871cd0.tsv	Output Mixer v1.1.brd							
+p791			maker supplied a usable BOM or iBOM						
 p792	generated-boms/p792/generated-board-Passive-Attn-brd-e6894c84a694.tsv	Passive Attn.brd							
 p793	generated-boms/p793/generated-board-Passive-Mult-brd-8e7596dfb794.tsv	Passive Mult.brd							
 p794	generated-boms/p794/generated-board-Quad-VCA-CTRL-v1-brd-03dd57cddafb.tsv | generated-boms/p794/generated-board-Quad-VCA-MAIN-v1-brd-cd92dac290d2.tsv	Quad VCA CTRL v1.brd | Quad VCA MAIN v1.brd							
 p795	generated-boms/p795/generated-board-Quad-VCA-no-pots-CTRL-v1-brd-50f76d0db658.tsv | generated-boms/p795/generated-board-Quad-VCA-MAIN-v1-brd-cd92dac290d2.tsv	Quad VCA (no pots) CTRL v1.brd | Quad VCA MAIN v1.brd							
 p796			maker supplied a usable BOM or iBOM						
-p797	generated-boms/p797/generated-board-Trig-to-Gate-Converter-ctrl-V1-brd-f9097c93628e.tsv | generated-boms/p797/generated-board-Trig-to-Gate-Converter-main-V1-brd-cfdb606fdb83.tsv	Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter main V1.brd							
+p797			maker supplied a usable BOM or iBOM						
 p798			maker supplied a usable BOM or iBOM						
 p799	generated-boms/p799/generated-board-Wave-Fold-Osc-CTRL-V2-brd-f3e77fc008da.tsv | generated-boms/p799/generated-board-Wave-Fold-Osc-MAIN-V2-1-brd-6127e47e9ff7.tsv	Wave Fold Osc CTRL V2.brd | Wave Fold Osc MAIN V2.1.brd							
 p800			maker supplied a usable BOM or iBOM						
-p801	generated-boms/p801/generated-board-mixer-4x1-v1-brd-9daa71227158.tsv	mixer 4x1 v1.brd							
+p801			maker supplied a usable BOM or iBOM						
 p329			maker supplied a usable BOM or iBOM				Miasma_Panel/Gerbers/ | Miasma_Panel/Gerbers/Miasma_Panel_Gerbers.zip		
 p07			maker supplied a usable BOM or iBOM			benjolin_1.6.1.brd	benjolin_panel_2019-04-28.zip		
 p1048			maker supplied a usable BOM or iBOM						
@@ -762,7 +762,7 @@ p899			maker supplied a usable BOM or iBOM		ERDSIR.brd		erdsir_panel_all.zip
 p946			unreadable drawings		ERDERD.brd				
 p380			maker supplied a usable BOM or iBOM		revival/worm001.brd | revival/worm001_panel.brd | revival/worm001_panel_revised.brd | revival/worm001_panel_revised_reducing.brd | revival/worm001_panel_revised_reducing002.brd | revival/worm001_revised.brd | revival/worm001_revised_reducing.brd | revival/worm001_revised_reducing002.brd | revival/worm001_revised_reducing003.brd				
 p381			maker supplied a usable BOM or iBOM		revival/worm001.brd | revival/worm001_panel.brd | revival/worm001_panel_revised.brd | revival/worm001_panel_revised_reducing.brd | revival/worm001_panel_revised_reducing002.brd | revival/worm001_revised.brd | revival/worm001_revised_reducing.brd | revival/worm001_revised_reducing002.brd | revival/worm001_revised_reducing003.brd				
-p1076			maker supplied a usable BOM or iBOM			all_colours_kicad/allcolours.kicad_pcb			
+p1076			maker supplied a usable BOM or iBOM						
 p1077	generated-boms/p1077/generated-schematic-control-kicad_sch-c4e437888092.tsv | generated-boms/p1077/generated-schematic-filter-sch-4ac0d1573e6e.tsv | generated-boms/p1077/generated-schematic-outs-kicad_sch-19f68b1634e2.tsv | generated-boms/p1077/generated-schematic-sigma-sch-a869151a62ac.tsv | generated-boms/p1077/generated-board-toad2-kicad_pcb-2c3224c516b9.tsv	TOAD/FINAL_FINAL/control.kicad_sch | TOAD/FINAL_FINAL/filter.sch | TOAD/FINAL_FINAL/outs.kicad_sch | TOAD/FINAL_FINAL/sigma.sch | TOAD/FINAL_FINAL/toad2.kicad_pcb							
 p1078			maker supplied a usable BOM or iBOM		SR_segments/segments_fixed_adc/segments.kicad_sch				
 p1079			maker supplied a usable BOM or iBOM						

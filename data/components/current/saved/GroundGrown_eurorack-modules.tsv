@@ -129,6 +129,18 @@ GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C8	1	4.7u	CPOL-RADIAL-
 GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R14, R15	2	100K	0805@1	2	0																		
 GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	G, T, R, D, A, P, S, IO, O, +, GND, 0	12		1X01	0	1																		
 GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	R6, R10, R14, R21	4	1K																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	R15, R16, R17, R18, R19, R20	6	100K																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	R3, R5, R8, R9, R12, R13	6	200K																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	C3, C4	2	.1u																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	C1, C2	2	10u																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	IC1	1	TL084																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	IC2	1	TL082																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	JP1	1	2x5 pos male .1" Header																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	VR1, VR2, VR3	3	B100K																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	IN1, IN2, IN3, OUT1, OUT2, OUT3, MIX	7	WQP-PJ301M-12_JACK																					
+GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	S1, S2, S3	3	ON-ON toggle M9040P																					
 GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	+, 0, F1, F2, GND, I1, I2, O1, O2, RS1, RS2, _	12		1X01	0	1	yes			top														
 GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	1_FCV, 1_RCV, 2_FCV, 2_RCV, COMP, FCV, IN1, IN2, MIX, OUT1, OUT2, RCV	12		WQP-PJ301M-12_JACK	0	3	yes			bottom														
 GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	1_FCVA, 2_FCVA, FCVA, F_1, F_2, RCVA, RES_1, RES_2, F_3	9	B100K	ALPS_POT	0	5	yes			bottom														
@@ -368,6 +380,51 @@ GroundGrown/eurorack-modules	BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx	BOM		
 GroundGrown/eurorack-modules	BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx	BOM	CVA1, CVA2	2	B100K TALL TRIM															CTRL BOARD						
 GroundGrown/eurorack-modules	BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx	BOM	PAN1, PAN2	2	B100K															CTRL BOARD						
 GroundGrown/eurorack-modules	BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx	BOM	IN1, IN2, CV1, CV2, OUTL, OUTR	6	WQP-PJ301M-12_JACK															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R23, R55, R84, R85	4	10 OHM															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R5, R9, R10, R37, R41, R42	6	470 OHM															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R19, R30, R51, R62	4	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R7, R12, R39, R44	4	1.8K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R17, R20, R32, R49, R52, R64	6	2.2K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R31, R63	2	3.3K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R22, R54	2	4.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R28, R33, R60, R65	4	10K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R6, R8, R11, R18, R25, R29, R38, R40, R43, R50, R59, R61 	12	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	C5, C6, C9, C10	4	.001u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	C8, C12	2	.001u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	C3, C4, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22	12	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	C1, C2, C7, C11	4	10u					THT										MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	14	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	Q1, Q2, Q3, Q4, Q5, Q6	6	3906															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	IC2, IC4, IC6	3	TL082															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	IC1, IC3, IC7	3	LM13700															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		3	1X4 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R4, R36	2	470 OHM															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R21, R53, R79, R81	4	1K 															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R69, R70, R71, R72, R77, R78, R80	7	10K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R13, R14, R45, R46, R82, R83	6	33K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R16, R48	2	82K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R3, R15, R24, R34, R35, R47, R56, R66, R86, R87, R88, R89, R90, R91	14	100K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R67, R68, R73, R74	4	200K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	R26, R27, R57, R58, R75, R76	6	220K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	C23, C24, C25, C26, C27, C28	6	.1u															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	IC5, IC8, IC9	3	TL082															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		3	1X4 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		1	Toggle Switch ON-ON															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		5	B100K 9mm															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		6	B100K 9mm tall trim															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM		12	WQP-PJ301M-12_JACK															CTRL BOARD						
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	R7, R8, R9, R10, R11, R13, R14, R16, R17, R18	10	330 ohm																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	R12, R15, R19, R20	4	1K																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	R3, R4, R5, R6	4	100K																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	C3, C4	2	.1u																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	C1, C2	2	10u																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	IC1	1	TL084																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	D1, D2, D3, D4	4	Bi-color LED																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	JP1	1	2x5 pos male .1" Header																					
+GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	IN1, IN2, IN3, IN4, O1A, O1B, O1C, O2A, O2B, O2C, O3A, O3B, O4A, O4B	14	WQP-PJ301M-12_JACK																					
 GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	ATT, ATW, CV1, CV2, GND, IN1, IN2, MODE1, MODE2, OUT1, OUT2, R1T, R1W, R2T, R2W, V+	16		1X01	0	1	yes			top														
 GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	C1, C3	2	2.0n	C0805K	2	0	yes			top														
 GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	C2, C4	2	1u	C2220K	2	0	yes			top														
@@ -665,6 +722,69 @@ GroundGrown/eurorack-modules	Gate to Trig Converter V1.sch	schematic	R4, R7, R10
 GroundGrown/eurorack-modules	Gate to Trig Converter V1.sch	schematic	R5, R8, R11, R14	4	2.2K	0805	2	0																		
 GroundGrown/eurorack-modules	Gate to Trig Converter V1.sch	schematic	R6, R9, R12, R15, R18, R20	6	1K	0805	2	0																		
 GroundGrown/eurorack-modules	Gate to Trig Converter V1.sch	schematic	IC1	1		SO14	14	0																		
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	R6, R9, R12, R15, R18, R20	6	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	R5, R8, R11, R14	4	2.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	R4, R7, R10, R13	4	2.2K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	R3, R16, R17, R19	4	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	C5, C6	2	.01u															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	C3, C4	2	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	C1, C2	2	10u	1206														MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	D1, D3, D5, D7	4	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	D2, D4, D6, D8	4	3mm LED															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	IC1	1	TL084															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	IN1, IN2, ROUT1, ROUT2, FOUT1 FOUT2	6	WQP-PJ301M-12_JACK															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R3, R4, R13, R17, R19, R24	6	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R14	1	3K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R10, R22, R37	3	4.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R30, R34	2	15K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R39	1	18K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R5, R6, R7, R8, R9, R40	6	20K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R29, R33	2	43K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R21, R36	2	47K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R41, R42	2	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R16, R18, R23	3	200K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R28	1	270K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R20, R35, R38	3	470K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R27	1	680K															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R15	1	1M															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C29	1	22p															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C25	1	100p															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C22, C23	2	560p															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C5, C6, C7, C8, C9, C10, C11, C12, C15, C18, C19, C20, C21	13	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C3, C4, C24, C27, C28, C31	6	1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C1, C2	2	10u															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C17	1	47u															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C13, C14	2	220u															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	D3, D4	2	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	D1, D2	2	5.1V ZENER															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	T1, T2	2	3904															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	T3, T4	2	3906															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	IC5	1	LM78L05															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	IC2, IC3	2	TL082															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	IC1	1	TL084															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	IC4	1	LM13700															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	U1	1	PT2399															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM		2	1x6 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R44	1	1K															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R11, R12, R25, R26, R31, R32	6	100K															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R45	1	LDR															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	R43	1	B100K TRIM															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C34	1	2200p															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C26	1	.01u															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C33	1	.022u															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C35, C36	2	.1u															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C16, C32	2	1u															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	C30	1	10u															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM		2	1x6 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	S1	1	SPDT Toggle Switch ON-OFF-ON															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	S2	1	DPDT Toggle Switch ON-ON															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	TIME, FB	2	B100K															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	IN_LVL, DRY_LVL, TIME_AMT, FB_AMT, WET_AMT, WET_LVL	6	B100K TALL TRIM															CTRL BOARD						
+GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM		5	WQP-PJ301M-12_JACK															CTRL BOARD						
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	R12, R16	2	330 OHM															MAIN BOARD						
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	R3, R4, R5, R6, R7, R8, R9, R10, R11, R13, R14, R15, R17	13	100K															MAIN BOARD						
@@ -674,6 +794,35 @@ GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	C1, C2	2	10u									
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	RV1, RV2, RV3, RV4, RV5, RV6	6	B100K															MAIN BOARD						
 GroundGrown/eurorack-modules	MIX6 AC Mixer v2 BOM.xlsx	BOM	IN1, IN2, IN3, IN4, IN5, IN6, OUT1, OUT2	8	WQP-PJ301M-12_JACK															MAIN BOARD						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R1, R2	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R28, R32	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R20, R24	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R18, R19, R22, R23, R26, R27, R30, R31	8																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R17, R21, R25, R29	4																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R33, R34	14																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	R15, R16	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	C5, C6, C7, C8, C13, C14, C15, C16	8																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	C3, C4, C21, C22, C23, C24, C25, C26	8																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	C27, C28, C29, C30	4																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	C1, C2	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	C9, C10, C11, C12	4																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	IC1, IC2	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	IC3, IC4	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	JP1	1																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	LVL1, LVL2, PAN1, PAN2	4																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	LVL3/4, LVL_MAIN, HP_LVL	3																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	IN1, IN2, IN3, IN4	4																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	L_OUT, R_OUT	2																						
+GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	HP_OUT	1																						
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	R10	1	330 OHM																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	R3, R4, R5, R6, R7, R8, R9	7	100K																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	C3, C4	2	.1u																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	C1, C2	2	10u	1206																				
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	IC1	1	TL082																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM		1	2x5 .1" Header Male																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM		4	B100K Tall Trim																					
+GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM		5	WQP-PJ301M-12_JACK																					
 GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	0, CV1, CV2, DP1, DP2, E1, E2, GND, HN, I1, I2, LN, O1, O2, OM, T1, T2, WN, +	19		1X01	0	1	yes			top														
 GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	C13, C15	2	.01u	0805	2	0	yes			top														
 GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	CV.1, CV.2, DK1, DK2, HP_N, IN1, IN2, LP_N, MIX, OUT1, OUT2, TR1, TR2, W_N	14		WQP-PJ301M-12_JACK	0	3	yes			bottom														
@@ -1025,6 +1174,27 @@ GroundGrown/eurorack-modules	Trig to Gate Converter main V1.sch	schematic	IC1, I
 GroundGrown/eurorack-modules	Trig to Gate Converter main V1.sch	schematic	R4, R5, R11, R12, R13, R18, R23, R24, R25	9	100K	0805	2	0																		
 GroundGrown/eurorack-modules	Trig to Gate Converter main V1.sch	schematic	R6	1	1K	0805	2	0																		
 GroundGrown/eurorack-modules	Trig to Gate Converter main V1.sch	schematic	CV1, I1, I2, CV2, O1, O2, GND, +, 0, ., .., ...	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R6	1	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R4, R5, R11, R12, R13, R18, R23, R24, R25	9	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	C3, C4, C10, C11	4	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	C1, C2, C5, C6	4	10u	1206														MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	D1, D4	2	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	IC1, IC2	2	TL084															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM		4	1x3 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R7, R14, R19, R26	4	1K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R16, R28	2	2.2K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R15, R27	2	2.7K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R8, R20	2	22K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	R3, R9, R10, R17, R21, R22	6	100K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	C5, C7	2	.01u															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	C9	1	.1u															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	D2, D6	2	4148															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	D3, D5	2	3mm LED															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM		4	1x3 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	AMT1, AMT2, LENGTH1, LENGTH2	4	A100K															CTRL BOARD						
+GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	IN1, IN2, CV.1, CV.2, OUT1, OUT2	6	WQP-PJ301M-12_JACK															CTRL BOARD						
 GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	+, -, ., GND, I1, I2, LOUT, ROUT, RIN, LIN, LB, LE1, LE2, RB, RI1, RI2, +5, -5	18		1X01	0	1	yes			top														
 GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	C15, C16, C17, C18, C25, C26	6	.1u	0805	2	0	yes			top														
 GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	CV1, CV2, IN1, IN2, OUTL, OUTR	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
@@ -1085,6 +1255,35 @@ GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R65, R66	2	1K	0
 GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	D5, D6	2	5.1V	SOD-123	2	0																		
 GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	C23, C24	2	220u	CPOL-RADIAL-10UF-25V	0	2																		
 GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	IC2, IC3	2		SO14	14	0																		
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R11, R30	2	10K															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R15, R18, R34, R37	4	47K															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R13, R32	2	49K															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R14, R17, R33, R36	4	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R12, R31	2	510K															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	C3, C4, C5, C6, C7, C8, C13, C14	8	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	C11, C12	2	.1u FILM															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	C1, C2	2	10u					THT										MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	IC3, IC5	2	TL082															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	IC1, IC4	2	LM13700															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM		2	1x3 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM		2	1x4 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R16, R19, R20, R21, R35, R38, R39, R40	8	1K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R6, R8, R25, R27	4	5.1K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R5, R24	2	6.8K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R10, R29	2	10K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R4, R7, R23, R26	4	200K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R9, R28	2	510K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	R3, R22	2	100K TRIM															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	C9, C10	2	.1u															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	Q1, Q2	2	PMP5201															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	IC2	1	TL082															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	D3, D4, D5, D6	4	3mm Bi-color LEDs															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM		2	1x3 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM		2	1x4 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	RATE1, RATE2	2	B10K															CTRL BOARD						
+GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	CV1, CV2, TRI1, SQARE1, TRI2, SQUARE2	6	WQP-PJ301M-12_JACK															CTRL BOARD						
 GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	., F1, F2, F3, FCV1, FCV2, FCV3, GND, SUM, SYNC., V+, V-, R, W, T, .., ...	17		1X01	0	1	yes			top														
 GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	1V/O, CV1, CV2, CV3, FOLD1, FOLD2, FOLD3, MIX, SYNC, WAVE	10		WQP-PJ301M-12_JACK	0	3	yes			bottom														
 GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	AMT1, AMT2, AMT3, COR, FIN, OFF1, OFF2, OFF3	8	100K	ALPS_POT	0	5	yes			bottom														

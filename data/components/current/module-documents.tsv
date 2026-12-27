@@ -1096,12 +1096,16 @@ p781	GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	yes		no
 p781	GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	yes		no	p781	readable		no	no				no	
 p781	GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	yes		no	p781	readable		no	no				no	
 p781	GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	yes		no	p781	readable		no	no				no	
+p781	GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx	BOM	yes		no	p781	readable		no	no				no	
+p782	GroundGrown/eurorack-modules	ATVS Slim Attenuverter_Mixer v1.1 BOM.xlsx	BOM	no	no components found	no	p782	readable		no	no				no	
 p782	GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	yes		no	p782	readable		no	no				no	
 p782	GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	yes		no	p782	readable		no	no				no	
 p782	GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	yes		no	p782	readable		no	no				no	
 p782	GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	yes		no	p782	readable		no	no				no	
+p783	GroundGrown/eurorack-modules	ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx	BOM	yes		no	p783	readable		no	no				no	
 p783	GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	yes		no	p783	readable		no	no				no	
 p783	GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	yes		no	p783	readable		no	no				no	
+p784	GroundGrown/eurorack-modules	Buffered Mult v1.2 BOM.xlsx	BOM	yes		no	p784	readable		no	no				no	
 p784	GroundGrown/eurorack-modules	buffered multiple.brd	board	yes		no	p784	readable		no	no				no	
 p784	GroundGrown/eurorack-modules	buffered multiple.sch	schematic	yes		no	p784	readable		no	no				no	
 p785	GroundGrown/eurorack-modules	BOMs/VCAs:VCFs:LPGs/DLPG BOM.xlsx	BOM	no	no components found	no	p785	readable		no	no				no	
@@ -1113,19 +1117,24 @@ p786	GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	yes		no	p78
 p786	GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	yes		no	p786	readable		no	no				no	
 p786	GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	yes		no	p786	readable		no	no				no	
 p786	GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	yes		no	p786	readable		no	no				no	
+p786	GroundGrown/eurorack-modules	Heliotrope BOM.xlsx	BOM	yes		no	p786	readable		no	no				no	
 p787	GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	yes		no	p787	readable		no	no				no	
 p787	GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	yes		no	p787	readable		no	no				no	
 p787	GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	yes		no	p787	readable		no	no				no	
 p787	GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	yes		no	p787	readable		no	no				no	
+p787	GroundGrown/eurorack-modules	VCLFO BOM v1.xlsx	BOM	yes		no	p787	readable		no	no				no	
+p788	GroundGrown/eurorack-modules	BOMs/VCOs:LFOs/4 MONKS Expander 1 V1 BOM.xlsx	BOM	no	no components found	no	p788	readable		no	no				no	
 p788	GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).brd	board	yes		no	p788	readable		no	no				no	
 p788	GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).sch	schematic	yes		no	p788	readable		no	no				no	
 p789	GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	yes		no	p789	readable		no	no				no	
 p789	GroundGrown/eurorack-modules	Gate to Trig Converter V1.sch	schematic	yes		no	p789	readable		no	no				no	
+p789	GroundGrown/eurorack-modules	Gate to Trig v1 BOM.xlsx	BOM	yes		no	p789	readable		no	no				no	
 p790	GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	yes		no	p790	readable		no	no				no	
 p790	GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	yes		no	p790	readable		no	no				no	
 p790	GroundGrown/eurorack-modules	Noise Percussion main.brd	board	yes		no	p790	readable		no	no				no	
 p790	GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	yes		no	p790	readable		no	no				no	
 p790	GroundGrown/eurorack-modules	Tish-Tosh Noise Percussion v1 BOM.xlsx	BOM	yes		no	p790	readable		no	no				no	
+p791	GroundGrown/eurorack-modules	Main_Headphone Out Mixer v1 BOM.xlsx	BOM	yes		no	p791	readable		no	no				no	
 p791	GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	yes		no	p791	readable		no	no				no	
 p791	GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	yes		no	p791	readable		no	no				no	
 p792	GroundGrown/eurorack-modules	Passive Attn.brd	board	yes		no	p792	readable		no	no				no	
@@ -1149,11 +1158,13 @@ p797	GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	yes		
 p797	GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.sch	schematic	yes		no	p797	readable		no	no				no	
 p797	GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	yes		no	p797	readable		no	no				no	
 p797	GroundGrown/eurorack-modules	Trig to Gate Converter main V1.sch	schematic	yes		no	p797	readable		no	no				no	
+p797	GroundGrown/eurorack-modules	Trig to Gate v1 BOM.xlsx	BOM	yes		no	p797	readable		no	no				no	
 p798	GroundGrown/eurorack-modules	BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx	BOM	yes		no	p798	readable		no	no				no	
 p798	GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	yes		no	p798	readable		no	no				no	
 p798	GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	yes		no	p798	readable		no	no				no	
 p798	GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	yes		no	p798	readable		no	no				no	
 p798	GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	yes		no	p798	readable		no	no				no	
+p799	GroundGrown/eurorack-modules	BOMs/VCOs:LFOs/4 MONKS Oscillator V2 BOM.xlsx	BOM	no	no components found	no	p799	readable		no	no				no	
 p799	GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	yes		no	p799	readable		no	no				no	
 p799	GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	yes		no	p799	readable		no	no				no	
 p799	GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	yes		no	p799	readable		no	no				no	
@@ -1164,6 +1175,7 @@ p800	GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	yes		no	p800	read
 p800	GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	yes		no	p800	readable		no	no				no	
 p800	GroundGrown/eurorack-modules	gate delay v2 main.brd	board	yes		no	p800	readable		no	no				no	
 p800	GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	yes		no	p800	readable		no	no				no	
+p801	GroundGrown/eurorack-modules	Mixer 4_1 v1 BOM.xlsx	BOM	yes		no	p801	readable		no	no				no	
 p801	GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	yes		no	p801	readable		no	no				no	
 p801	GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	yes		no	p801	readable		no	no				no	
 p329	JMHanson4/Miasma_1.03_Revised	Miasma_IO_smd/BOM and CPL/Miasma_IO_smd-bottom-pos.csv	placement file	yes		no	p329	readable		no	no	Miasma_IO_smd/Miasma_IO_smd.kicad_pcb			no	
@@ -5264,17 +5276,12 @@ p381	microresearch/WORM	revival/worm001_revised_reducing003.brd	board	yes		no	p3
 p381	microresearch/WORM	worm_bom.pdf	BOM	yes		no	p380 | p381	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/	gerbers	yes		no	p1076	readable		no	no			at least one flat pad	no	
 p1076	microresearch/allcolours	all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	BOM	yes		no	p1076	readable		no	no				no	
-p1076	microresearch/allcolours	all_colours_kicad/allcolours.kicad_pcb	board	yes		yes	p1076	readable		no	no				no	
-p1076	microresearch/allcolours	all_colours_kicad/allcolours.kicad_pcb-bak	board	no	backup	yes	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours.sch	schematic	yes		no	p1076	readable		no	no				no	all_colours_kicad/file5AD5ACBA.sch | all_colours_kicad/allcolfilter.sch | all_colours_kicad/ionorms.sch
-p1076	microresearch/allcolours	all_colours_kicad/allcolours_back01.kicad_pcb	board	no	same board as all_colours_kicad/allcolours.kicad_pcb	yes	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours_bom_.csv	BOM	completes	same BOM as all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	no	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours_bom_.txt	BOM	completes	same BOM as all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	no	p1076	readable		no	no				no	
-p1076	microresearch/allcolours	all_colours_kicad/allcolours_fixed21102020.kicad_pcb	board	no	same board as all_colours_kicad/allcolours.kicad_pcb	yes	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours_in_progress.xls	BOM	completes	same BOM as all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	no	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/allcolours_in_progress_newest.xls	BOM	completes	same BOM as all_colours_kicad/AllColoursoct12_fixed100k_2020.xls	no	p1076	readable		no	no				no	
-p1076	microresearch/allcolours	all_colours_kicad/allcolours_prelastchanges.kicad_pcb	board	no	same board as all_colours_kicad/allcolours.kicad_pcb	yes	p1076	readable		no	no				no	
-p1076	microresearch/allcolours	all_colours_kicad/allcolours_theone.kicad_pcb	board	no	same board as all_colours_kicad/allcolours.kicad_pcb	no	p1076	readable		no	no				no	
+p1076	microresearch/allcolours	all_colours_kicad/allcolours_theone.kicad_pcb	board	yes		no	p1076	readable		no	no				no	
 p1076	microresearch/allcolours	all_colours_kicad/compout.sch	schematic	yes		no	p1076	readable		no	no				no	
 p1077	microresearch/allcolours	TOAD/FINAL_FINAL/control.kicad_sch	schematic	yes		no	p1077	readable		no	no				no	
 p1077	microresearch/allcolours	TOAD/FINAL_FINAL/filter.sch	schematic	yes		no	p1077	readable		no	no				no	TOAD/FINAL_FINAL/bintic.sch | TOAD/FINAL_FINAL/power.sch | TOAD/FINAL_FINAL/control.sch
