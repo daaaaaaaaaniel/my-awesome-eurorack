@@ -144,3 +144,8 @@ L71/VCLFO	VCLFO_th.brd	the older version; README: 'Version 2 works better'. d on
 L71/VCLFO	VCLFO_th.sch	the older version; README: 'Version 2 works better'. d on 2026-12-26: 'yes version 2 should be THT based on the info'
 gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_pcb	a stripped-down rebuild to look for a fault (README of oscillator/); the board of this module is oscillator.kicad_pcb
 gridbugs/briefcase-synth	oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_sch	a stripped-down rebuild to look for a fault (README of oscillator/); the schematic of this module is oscillator.kicad_sch
+microresearch/allcolours	all_colours_kicad/allcolours.kicad_pcb	an older version: allcolours_theone.kicad_pcb is the newest of the five boards by commit date, April 2023 (followup of p1076 in modules.tsv)
+microresearch/allcolours	all_colours_kicad/allcolours_back01.kicad_pcb	an older version: allcolours_theone.kicad_pcb is the newest of the five boards by commit date, April 2023 (followup of p1076 in modules.tsv)
+microresearch/allcolours	all_colours_kicad/allcolours_fixed21102020.kicad_pcb	an older version: allcolours_theone.kicad_pcb is the newest of the five boards by commit date, April 2023 (followup of p1076 in modules.tsv)
+microresearch/allcolours	all_colours_kicad/allcolours_prelastchanges.kicad_pcb	an older version: allcolours_theone.kicad_pcb is the newest of the five boards by commit date, April 2023 (followup of p1076 in modules.tsv)
+microresearch/allcolours	all_colours_kicad/allcolours.kicad_pcb-bak	a backup of allcolours.kicad_pcb, which is an older version itself

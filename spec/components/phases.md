@@ -95,6 +95,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - About 125 modules have nothing but a schematic that names no packages, so the program can't fill their blanks. It isn't decided yet how the main table should show them.
 - When a maker forgot a reference in a row of a BOM, the component gets no order number from this BOM, and the grade can be too low.
 - A BOM in another language than English mostly leads to blanks.
+- In three real BOMs, the program finds no component. `DLPG BOM.xlsx` (p785) and `Quad VCA (level 4 and no pots) v1 BOM.xlsx` (p794 and p795) have no headings, only a title such as 'MAIN BOARD'. Other BOMs of the same maker look similar, and the program can read them. `USBPower_BOM.xlsx` (p428) names no references, and one of its headings is misspelled (`Qauntity`). The answers don't suffer, because the boards decide. But these modules also get a generated BOM, although the maker has made one. This is left for a later version.
 - In a few PDFs, the program still loses columns, so only the references are left: all of p380, and some rows of p1108.
 - In a few rows of PDFs, components without a reference get lost. In p242, these are eight jacks.
 - A BOM that lists an SMD and a THT option in one table is read as one build.
@@ -157,7 +158,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
     - the website no longer works out by itself which of a maker's BOMs belong to a module, but reads it from the component program
     - the old scripts are gone, and `CLAUDE.md` describes the new program
 
-**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 1730074fc)
+**How far the seven conditions are met** (2026-12-26, with the results of the last complete run, 98aa4792c)
 
 | Condition | Met? | What is missing |
 |---|---|---|

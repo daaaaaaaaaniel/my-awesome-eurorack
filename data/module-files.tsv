@@ -167,7 +167,7 @@ p785	GroundGrown/eurorack-modules		BOMs/VCAs:VCFs:LPGs/DLPG BOM.xlsx | DLPG ctrl
 p786	GroundGrown/eurorack-modules		Delay.Chorus PT2399 CTRL.brd | Delay.Chorus PT2399 CTRL.sch | Delay.Chorus PT2399 MAIN v1.1.brd | Delay.Chorus PT2399 MAIN v1.1.sch | Heliotrope BOM.xlsx		
 p787	GroundGrown/eurorack-modules		Dual VCLFO CTRL.brd | Dual VCLFO CTRL.sch | Dual VCLFO MAIN.brd | Dual VCLFO MAIN.sch | VCLFO BOM v1.xlsx		
 p788	GroundGrown/eurorack-modules		BOMs/VCOs:LFOs/4 MONKS Expander 1 V1 BOM.xlsx | Four Monks Expander 1 (mix lvl).brd | Four Monks Expander 1 (mix lvl).sch		
-p789	GroundGrown/eurorack-modules		Gate to Trig Converter V1.brd | Gate to Trig Converter V1.sch		
+p789	GroundGrown/eurorack-modules		Gate to Trig Converter V1.brd | Gate to Trig Converter V1.sch | Gate to Trig v1 BOM.xlsx		
 p790	GroundGrown/eurorack-modules		Noise Percussion ctrl.brd | Noise Percussion ctrl.sch | Noise Percussion main.brd | Noise Percussion main.sch | Tish-Tosh Noise Percussion v1 BOM.xlsx		
 p791	GroundGrown/eurorack-modules		Main_Headphone Out Mixer v1 BOM.xlsx | Output Mixer v1.1.brd | Output Mixer v1.1.sch		
 p792	GroundGrown/eurorack-modules		Passive Attn.brd | Passive Attn.sch		
@@ -175,7 +175,7 @@ p793	GroundGrown/eurorack-modules		BOMs/Utilities/Passive Mult : Passive Attenua
 p794	GroundGrown/eurorack-modules		Quad VCA (level 4 and no pots) v1 BOM.xlsx | Quad VCA CTRL v1.brd | Quad VCA CTRL v1.sch | Quad VCA MAIN v1.brd | Quad VCA MAIN v1.sch		
 p795	GroundGrown/eurorack-modules		Quad VCA (level 4 and no pots) v1 BOM.xlsx | Quad VCA (no pots) CTRL v1.brd | Quad VCA (no pots) CTRL v1.sch | Quad VCA MAIN v1.brd | Quad VCA MAIN v1.sch		
 p796	GroundGrown/eurorack-modules		BOMs/CV Generators: Modulators/The Wonk Slew and Hold v1 BOM.xlsx | Slew and Hold v1.brd | Slew and Hold v1.sch		
-p797	GroundGrown/eurorack-modules		Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter ctrl V1.sch | Trig to Gate Converter main V1.brd | Trig to Gate Converter main V1.sch		
+p797	GroundGrown/eurorack-modules		Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter ctrl V1.sch | Trig to Gate Converter main V1.brd | Trig to Gate Converter main V1.sch | Trig to Gate v1 BOM.xlsx		
 p798	GroundGrown/eurorack-modules		BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx | VC Panning Mixer CTRL.brd | VC Panning Mixer CTRL.sch | VC Panning Mixer main.brd | VC Panning Mixer main.sch		
 p799	GroundGrown/eurorack-modules		BOMs/VCOs:LFOs/4 MONKS Oscillator V2 BOM.xlsx | Wave Fold Osc CTRL V2.brd | Wave Fold Osc CTRL V2.sch | Wave Fold Osc MAIN V2.1.brd | Wave Fold Osc MAIN V2.1.sch		
 p800	GroundGrown/eurorack-modules		BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx | Gate Delay v2 BOM.xlsx | gate delay v2 ctrl.brd | gate delay v2 ctrl.sch | gate delay v2 main.brd | gate delay v2 main.sch		
