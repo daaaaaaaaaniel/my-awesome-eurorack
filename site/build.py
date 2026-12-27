@@ -550,8 +550,10 @@ def missing_sheets(r):
     """a line of html about sheets that the schematic names but the repo doesn't have, or ''"""
     documents_of(r); L = [os.path.basename(p) for _, p in _missing.get(r["id"], {})]
     if not L: return ""
+    old = all(p.endswith(".kicad_sch") and p[:-len(".kicad_sch")] + ".sch" in repo_tree(repo) for repo, p in _missing[r["id"]])
+    older = " The repo has them in the older KiCad 5 format." if old else ""
     return (f'<p class="small mute">The schematic is incomplete: {len(L)} of its sheets {"is" if len(L) == 1 else "are"} missing in the '
-            f'maker\'s repo ({e(", ".join(L))}).</p>')
+            f'maker\'s repo ({e(", ".join(L))}).{older}</p>')
 
 def pin_of(r, repo):
     """the commit whose files the program has read"""
