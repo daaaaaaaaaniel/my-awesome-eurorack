@@ -470,10 +470,12 @@ The program never leaves out the board file of a front panel because of its name
 
 - **A backup** has `backup`, `autosave` or `-bak` in its path.
 - **The original** isn't a backup and has the same file name, apart from these words and from version numbers.
+- **A copy that KiCad has saved automatically** has a file name that begins with `_autosave-`.
 
 **What it gets wrong:**
 
-- When a maker has renamed a board, a backup with the old name counts as a further board.
+- When a maker has renamed a board, a backup with the old name counts as a further board. Only KiCad's automatic copies don't (seen in p247).
+- If one of several boards only exists as an automatic copy, it is left out.
 - When a module has several backups of a board, but not the original, each of them counts as a board, unless they have version numbers.
 - A new module whose board looks like a backup of a board that we have isn't reported, so nobody notices it.
 
