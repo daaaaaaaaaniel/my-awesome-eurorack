@@ -443,3 +443,5 @@ p487	https://github.com/hallmar/Eurorack-Modules/blob/master/MFOS%204ch%20Stereo
 p785	https://github.com/GroundGrown/eurorack-modules/blob/main/BOMs/VCAs%3AVCFs%3ALPGs/DLPG%20BOM.xlsx	xlsx	the same references and values as the main board v3 (opened 2026-12-27)
 p1160	https://github.com/jakplugg/uTest/blob/master
 /BOM.txt	txt	names only the address of a Google Sheet with the BOM; the sheet itself wasn't opened (2026-12-27)
+p794	https://github.com/GroundGrown/eurorack-modules/blob/main/Quad%20VCA%20(level%204%20and%20no%20pots)%20v1%20BOM.xlsx	xlsx	one BOM for both versions: the sections MAIN BOARD and CTRL BOARD (Level 4) belong to this one; R1 and R2 are ferrite beads, 100K on the board (opened 2026-12-27)
+p795	https://github.com/GroundGrown/eurorack-modules/blob/main/Quad%20VCA%20(level%204%20and%20no%20pots)%20v1%20BOM.xlsx	xlsx	one BOM for both versions: the sections MAIN BOARD and CTRL BOARD (no pots) belong to this one; R1 and R2 are ferrite beads, 100K on the board (opened 2026-12-27)

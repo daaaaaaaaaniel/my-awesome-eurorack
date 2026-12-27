@@ -158,7 +158,7 @@ p193			maker supplied a usable BOM or iBOM
 p194			not available · no eligible drawing parts						
 p1157			maker supplied a usable BOM or iBOM	docs/architecture.md | docs/interface-board.md | docs/pinout.md | schematic/interface-board-netlist.txt			panel/variant-A/gerbers/ | panel/variant-B/gerbers/		
 p778	generated-boms/p778/generated-board-2PLUS-Osc-Breakout-Euro-brd-80741cdc76a4.tsv	2PLUS Osc Breakout Euro.brd							
-p779	generated-boms/p779/generated-board-AC-mixer-v2-brd-ee30385c852a.tsv	AC mixer v2.brd							
+p779			maker supplied a usable BOM or iBOM						
 p780			maker supplied a usable BOM or iBOM						
 p781	generated-boms/p781/generated-board-Angelo-Dual-Filter-CTRL-v1-1-brd-284b331c176a.tsv | generated-boms/p781/generated-board-Angelo-Dual-Filter-MAIN-v1-brd-72df21225e88.tsv	Angelo Dual Filter CTRL v1.1.brd | Angelo Dual Filter MAIN v1.brd							
 p782	generated-boms/p782/generated-board-Attenuverting-Mixer-Slim-Front-Panel-v1-brd-331d517499a2.tsv | generated-boms/p782/generated-board-Attenuverting-Mixer-Slim-main-v1-brd-1a0c1abdd393.tsv	Attenuverting Mixer Slim Front Panel v1.brd | Attenuverting Mixer Slim main v1.brd							
@@ -169,15 +169,15 @@ p786	generated-boms/p786/generated-board-Delay-Chorus-PT2399-CTRL-brd-407a960aeb
 p787	generated-boms/p787/generated-board-Dual-VCLFO-CTRL-brd-ebcd7a8b64ec.tsv | generated-boms/p787/generated-board-Dual-VCLFO-MAIN-brd-e041acc32df5.tsv	Dual VCLFO CTRL.brd | Dual VCLFO MAIN.brd							
 p788	generated-boms/p788/generated-board-Four-Monks-Expander-1-mix-lvl-brd-3a3e869ee5a9.tsv	Four Monks Expander 1 (mix lvl).brd							
 p789	generated-boms/p789/generated-board-Gate-to-Trig-Converter-V1-brd-dc85482c587b.tsv	Gate to Trig Converter V1.brd							
-p790	generated-boms/p790/generated-board-Noise-Percussion-ctrl-brd-b571f5075644.tsv | generated-boms/p790/generated-board-Noise-Percussion-main-brd-ea70d5fb42a4.tsv	Noise Percussion ctrl.brd | Noise Percussion main.brd							
+p790			maker supplied a usable BOM or iBOM						
 p791	generated-boms/p791/generated-board-Output-Mixer-v1-1-brd-2fb3af871cd0.tsv	Output Mixer v1.1.brd							
 p792	generated-boms/p792/generated-board-Passive-Attn-brd-e6894c84a694.tsv	Passive Attn.brd							
 p793	generated-boms/p793/generated-board-Passive-Mult-brd-8e7596dfb794.tsv	Passive Mult.brd							
 p794	generated-boms/p794/generated-board-Quad-VCA-CTRL-v1-brd-03dd57cddafb.tsv | generated-boms/p794/generated-board-Quad-VCA-MAIN-v1-brd-cd92dac290d2.tsv	Quad VCA CTRL v1.brd | Quad VCA MAIN v1.brd							
 p795	generated-boms/p795/generated-board-Quad-VCA-no-pots-CTRL-v1-brd-50f76d0db658.tsv | generated-boms/p795/generated-board-Quad-VCA-MAIN-v1-brd-cd92dac290d2.tsv	Quad VCA (no pots) CTRL v1.brd | Quad VCA MAIN v1.brd							
-p796	generated-boms/p796/generated-board-Slew-and-Hold-v1-brd-a3ccf070e633.tsv	Slew and Hold v1.brd							
+p796			maker supplied a usable BOM or iBOM						
 p797	generated-boms/p797/generated-board-Trig-to-Gate-Converter-ctrl-V1-brd-f9097c93628e.tsv | generated-boms/p797/generated-board-Trig-to-Gate-Converter-main-V1-brd-cfdb606fdb83.tsv	Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter main V1.brd							
-p798	generated-boms/p798/generated-board-VC-Panning-Mixer-CTRL-brd-026e5352bc73.tsv | generated-boms/p798/generated-board-VC-Panning-Mixer-main-brd-efe68dcdfffd.tsv	VC Panning Mixer CTRL.brd | VC Panning Mixer main.brd							
+p798			maker supplied a usable BOM or iBOM						
 p799	generated-boms/p799/generated-board-Wave-Fold-Osc-CTRL-V2-brd-f3e77fc008da.tsv | generated-boms/p799/generated-board-Wave-Fold-Osc-MAIN-V2-1-brd-6127e47e9ff7.tsv	Wave Fold Osc CTRL V2.brd | Wave Fold Osc MAIN V2.1.brd							
 p800			maker supplied a usable BOM or iBOM						
 p801	generated-boms/p801/generated-board-mixer-4x1-v1-brd-9daa71227158.tsv	mixer 4x1 v1.brd							

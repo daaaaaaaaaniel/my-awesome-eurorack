@@ -159,17 +159,17 @@ p1157	Gianducaconte/algoradix-hardware	.	bom/interface-board-bom.csv
 p778	GroundGrown/eurorack-modules		2PLUS Osc Breakout Euro.brd | 2PLUS Osc Breakout Euro.sch		
 p779	GroundGrown/eurorack-modules		AC mixer v2.brd | AC mixer v2.sch | MIX6 AC Mixer v2 BOM.xlsx		
 p780	GroundGrown/eurorack-modules		ADSR 7555 CTRL.brd | ADSR 7555 CTRL.sch | ADSR 7555 MAIN.brd | ADSR 7555 MAIN.sch | BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx		
-p781	GroundGrown/eurorack-modules		Angelo Dual Filter CTRL v1.1.brd | Angelo Dual Filter CTRL v1.1.sch | Angelo Dual Filter MAIN v1.brd | Angelo Dual Filter MAIN v1.sch		
-p782	GroundGrown/eurorack-modules		Attenuverting Mixer Slim Front Panel v1.brd | Attenuverting Mixer Slim Front Panel v1.sch | Attenuverting Mixer Slim main v1.brd | Attenuverting Mixer Slim main v1.sch		which files count: main board + front board: the 'Front Panel' board carries 7 jacks, 3 pots and 10 SMD resistors that the main board lacks; only the wire pads between them have the same names. It had been left out by hand (d 2026-12-23: 'these should get fixed')
-p783	GroundGrown/eurorack-modules		Attenuverting mixer mutes.brd | Attenuverting mixer mutes.sch		
-p784	GroundGrown/eurorack-modules		buffered multiple.brd | buffered multiple.sch		
+p781	GroundGrown/eurorack-modules		Angelo Dual Filter CTRL v1.1.brd | Angelo Dual Filter CTRL v1.1.sch | Angelo Dual Filter MAIN v1.brd | Angelo Dual Filter MAIN v1.sch | BOMs/VCAs:VCFs:LPGs/Angelo Filter v1.1 BOM.xlsx		
+p782	GroundGrown/eurorack-modules		ATVS Slim Attenuverter_Mixer v1.1 BOM.xlsx | Attenuverting Mixer Slim Front Panel v1.brd | Attenuverting Mixer Slim Front Panel v1.sch | Attenuverting Mixer Slim main v1.brd | Attenuverting Mixer Slim main v1.sch		which files count: main board + front board: the 'Front Panel' board carries 7 jacks, 3 pots and 10 SMD resistors that the main board lacks; only the wire pads between them have the same names. It had been left out by hand (d 2026-12-23: 'these should get fixed')
+p783	GroundGrown/eurorack-modules		ATVM Attenuverter_Mute_Mixer v1.3 BOM.xlsx | Attenuverting mixer mutes.brd | Attenuverting mixer mutes.sch		
+p784	GroundGrown/eurorack-modules		Buffered Mult v1.2 BOM.xlsx | buffered multiple.brd | buffered multiple.sch		
 p785	GroundGrown/eurorack-modules		BOMs/VCAs:VCFs:LPGs/DLPG BOM.xlsx | DLPG ctrl v3.brd | DLPG ctrl v3.sch | DLPG main v3.brd | DLPG main v3.sch		
-p786	GroundGrown/eurorack-modules		Delay.Chorus PT2399 CTRL.brd | Delay.Chorus PT2399 CTRL.sch | Delay.Chorus PT2399 MAIN v1.1.brd | Delay.Chorus PT2399 MAIN v1.1.sch		
-p787	GroundGrown/eurorack-modules		Dual VCLFO CTRL.brd | Dual VCLFO CTRL.sch | Dual VCLFO MAIN.brd | Dual VCLFO MAIN.sch		
-p788	GroundGrown/eurorack-modules		Four Monks Expander 1 (mix lvl).brd | Four Monks Expander 1 (mix lvl).sch		
+p786	GroundGrown/eurorack-modules		Delay.Chorus PT2399 CTRL.brd | Delay.Chorus PT2399 CTRL.sch | Delay.Chorus PT2399 MAIN v1.1.brd | Delay.Chorus PT2399 MAIN v1.1.sch | Heliotrope BOM.xlsx		
+p787	GroundGrown/eurorack-modules		Dual VCLFO CTRL.brd | Dual VCLFO CTRL.sch | Dual VCLFO MAIN.brd | Dual VCLFO MAIN.sch | VCLFO BOM v1.xlsx		
+p788	GroundGrown/eurorack-modules		BOMs/VCOs:LFOs/4 MONKS Expander 1 V1 BOM.xlsx | Four Monks Expander 1 (mix lvl).brd | Four Monks Expander 1 (mix lvl).sch		
 p789	GroundGrown/eurorack-modules		Gate to Trig Converter V1.brd | Gate to Trig Converter V1.sch		
 p790	GroundGrown/eurorack-modules		Noise Percussion ctrl.brd | Noise Percussion ctrl.sch | Noise Percussion main.brd | Noise Percussion main.sch | Tish-Tosh Noise Percussion v1 BOM.xlsx		
-p791	GroundGrown/eurorack-modules		Output Mixer v1.1.brd | Output Mixer v1.1.sch		
+p791	GroundGrown/eurorack-modules		Main_Headphone Out Mixer v1 BOM.xlsx | Output Mixer v1.1.brd | Output Mixer v1.1.sch		
 p792	GroundGrown/eurorack-modules		Passive Attn.brd | Passive Attn.sch		
 p793	GroundGrown/eurorack-modules		BOMs/Utilities/Passive Mult : Passive Attenuator.xlsx | Passive Mult _ Passive Attenuator.xlsx | Passive Mult.brd | Passive Mult.sch		
 p794	GroundGrown/eurorack-modules		Quad VCA (level 4 and no pots) v1 BOM.xlsx | Quad VCA CTRL v1.brd | Quad VCA CTRL v1.sch | Quad VCA MAIN v1.brd | Quad VCA MAIN v1.sch		
@@ -177,9 +177,9 @@ p795	GroundGrown/eurorack-modules		Quad VCA (level 4 and no pots) v1 BOM.xlsx | 
 p796	GroundGrown/eurorack-modules		BOMs/CV Generators: Modulators/The Wonk Slew and Hold v1 BOM.xlsx | Slew and Hold v1.brd | Slew and Hold v1.sch		
 p797	GroundGrown/eurorack-modules		Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter ctrl V1.sch | Trig to Gate Converter main V1.brd | Trig to Gate Converter main V1.sch		
 p798	GroundGrown/eurorack-modules		BOMs/Mixers/PANR VC Panning Mixer BOM v1.xlsx | VC Panning Mixer CTRL.brd | VC Panning Mixer CTRL.sch | VC Panning Mixer main.brd | VC Panning Mixer main.sch		
-p799	GroundGrown/eurorack-modules		Wave Fold Osc CTRL V2.brd | Wave Fold Osc CTRL V2.sch | Wave Fold Osc MAIN V2.1.brd | Wave Fold Osc MAIN V2.1.sch		
+p799	GroundGrown/eurorack-modules		BOMs/VCOs:LFOs/4 MONKS Oscillator V2 BOM.xlsx | Wave Fold Osc CTRL V2.brd | Wave Fold Osc CTRL V2.sch | Wave Fold Osc MAIN V2.1.brd | Wave Fold Osc MAIN V2.1.sch		
 p800	GroundGrown/eurorack-modules		BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx | Gate Delay v2 BOM.xlsx | gate delay v2 ctrl.brd | gate delay v2 ctrl.sch | gate delay v2 main.brd | gate delay v2 main.sch		
-p801	GroundGrown/eurorack-modules		mixer 4x1 v1.brd | mixer 4x1 v1.sch		
+p801	GroundGrown/eurorack-modules		Mixer 4_1 v1 BOM.xlsx | mixer 4x1 v1.brd | mixer 4x1 v1.sch		
 p329	JMHanson4/Miasma_1.03_Revised	.	Miasma_IO_smd/Miasma_IO_smd.kicad_pcb | Miasma_IO_smd/Miasma_IO_smd.sch | Miasma_Main_smd/Miasma_Main_smd.kicad_pcb | Miasma_Main_smd/Miasma_Main_smd.sch		
 p07	KittenVillage/Benjolin	.	Forestcaver Benjolin ibom/Forestcaver Benjolin ibom.html | benjolin_1.0.sch | benjolin_1.0_BOM.xlsx | benjolin_1.6.pdf | benjolin_1.6.sch | benjolin_1.6_BOM.xlsx		
 p1048	L71/0x01_max261	.	Hardware/PCBs/Max2_FP_v2.brd | Hardware/PCBs/Max2_FP_v2.sch | Hardware/PCBs/Max2_FP_v2_BOM.ods | Hardware/PCBs/Max2_PWR_CPU.brd | Hardware/PCBs/Max2_PWR_CPU.sch | Hardware/PCBs/Max2_PWR_CPU_BOM.ods		

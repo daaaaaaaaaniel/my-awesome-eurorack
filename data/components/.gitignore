@@ -1,8 +1,20 @@
-# The component program gets its input from input/ and writes its results into current/. The run before
-# that is in previous/. Git ignores everything here except the code. The input must never go to GitHub, and d decides first
-# which results may (spec/components/phases.md).
+# The component program gets its input from input/ and writes its results into current/. The run before that is in previous/.
+# Git only follows the code and the results that may become public (d, 2026-12-27). It ignores everything else here.
+# The input must never go to GitHub. d decides first if another result may (spec/components/phases.md).
 *
 !.gitignore
 !README.md
 !*.py
 !tests/
+!current/
+current/*
+!current/answers.tsv
+!current/grades.tsv
+!current/generated-boms.tsv
+!current/generated-boms/
+!current/generated-boms/**
+!current/module-documents.tsv
+!current/saved/
+!current/saved/**
+.DS_Store
+__pycache__/
