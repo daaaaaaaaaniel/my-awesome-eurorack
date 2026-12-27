@@ -76,8 +76,9 @@ def tsv(name):
     p = os.path.join(HERE, name)
     if not os.path.exists(p): return []
     with open(p, encoding="utf-8", newline="") as f: return list(csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t", quoting=csv.QUOTE_NONE))
-def modules():
-    with open(os.path.join(HERE, "modules.tsv"), encoding="utf-8", newline="") as f: return [r for r in csv.DictReader(f, delimiter="\t") if not r["sha"].startswith("sha256")]
+def all_modules():
+    with open(os.path.join(HERE, "modules.tsv"), encoding="utf-8", newline="") as f: return list(csv.DictReader(f, delimiter="\t"))
+def modules(): return [r for r in all_modules() if not r["sha"].startswith("sha256")]   # without the modules from web pages: they have no repo
 def under(p, d): return d in ("", ".") or p == d or p.startswith(d.rstrip("/") + "/")
 
 # ---------- the makers' file lists: path -> (size, git hash, mode). GitHub's listing only, no contents ----------
@@ -311,7 +312,7 @@ def wanted(p, b):
 
 def survey():
     if not RF.BACK: sys.exit("the backup is not here: " + RF.BACKUP)
-    rows = modules(); bad = results.problems(rows, hand=False)
+    rows = modules(); bad = results.problems(all_modules(), hand=False)
     if bad: sys.exit(f"STOPPED: the results of the component program don't fit data/modules.tsv ({len(bad)}), so {results.RUN}\n  " + "\n  ".join(bad[:10]))
     pins = {r["repo"]: r["sha"] for r in rows}; more, companions = companion_repos(rows); pins.update(more); have, web = backup()
     with cf.ThreadPoolExecutor(8) as ex: trees = dict(zip(pins, ex.map(lambda k: listing(*k), pins.items())))
