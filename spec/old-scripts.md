@@ -12,6 +12,28 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 
 **Changed since then:** the component program takes the files of each module from `module-files.tsv` and reads no old results for it any more (c46651d46, 2026-12-25). Its input and all its results stayed the same. The lines of seven tables below are corrected for this.
 
+## What the old files still teach us
+
+d, 2026-12-27: 'If they contain any leads for future work, we should take note of that.' So this section lists what we looked at before anything is deleted. A deleted file isn't gone: git keeps every old version.
+
+| Old file | What is in it that we may need later | Where it is now |
+|---|---|---|
+| `part_class_test.py` | 61 components that the old script once misread, each with its module | **Nowhere else yet.** They should become tests of the component program. See below |
+| `test-rows.tsv` | 100 modules of every kind, each with the reason why it is difficult | nowhere else. **The file stays** |
+| `known_parts.tsv` | one part number that d identified: LCSC C286227 is a heatsink (p71, p72) | the component program already gets it right without this table |
+| `comp_pins.tsv` | why some files of a module don't count | the reasons are in `components-skips.tsv`, and the files that count in `module-files.tsv` |
+| `board_copies_test.py`, `board_backups_test.py`, `kicad_parts_test.py` | boards that are there twice, backups, and names with a space in them | the rules are in [the specification](components/spec-beta.md). Nobody has run these cases with the component program yet |
+| `modules.tsv`, columns `comp_basis` and `comp_conf` | remarks by people about the answers of 20 modules | 19 are in `components-by-hand.tsv`. The other one (p68: the board file is empty) is what the program finds by itself |
+
+**The 61 components, tried with the component program (2026-12-27):** for 51 of them, it gives the same result as the old script. No answer in the table depends on the other ten. Two of them are real gaps:
+
+- **A relay counts as panel hardware** (`Relay_THT:Relay_DPDT_Panasonic_JW2`, p462). It is a component on the board.
+- **A connector with a rare name has no kind** (`Connector-new:HW4-SMD-2.0-90D`, p912).
+
+The other eight are right in the parts table, or they are in a file that doesn't count. There, the program also uses the description or other modules, which this test doesn't have.
+
+**Open issues about the old scripts:** 2, 3, 4, 9, 12, 16, 20, 22, 28, 30 and 31. Their ideas are written down there, so they don't get lost with the scripts. Somebody still has to check which ones the component program has solved.
+
 ## How to read the table
 
 - **Where the files are:** in `data/`, unless another folder is named.
