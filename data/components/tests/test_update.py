@@ -130,6 +130,38 @@ class Update(unittest.TestCase):
         self.update('trial')                                    # a trial has no archive and touches neither of them
         self.assertEqual((folders(),text('previous')),(['current','previous'],third))
 
+    def test_finder_writes_into_a_folder_that_is_deleted(self):
+        import update
+        out,previous=self.root/'results',self.root/'previous'
+        for folder,text in ((out,'now'),(previous,'before')):
+            folder.mkdir()
+            (folder/'answers.tsv').write_text(text)
+        really=shutil.rmtree
+        def finder(times):
+            left=[times]
+            def delete(folder):
+                really(folder)
+                if left[0]:
+                    left[0]-=1
+                    folder.mkdir()
+                    (folder/'.DS_Store').write_text('')
+                    raise OSError('Directory not empty')
+            return delete
+        def names():
+            return sorted(f.name for f in self.root.glob('previous*'))
+        def unchanged_run(times):
+            with patch.object(update.shutil,'rmtree',finder(times)),patch.object(update.time,'sleep'):
+                with update.archived(out,previous):
+                    pass
+        unchanged_run(2)
+        self.assertEqual(names(),['previous'])
+        with self.assertRaises(OSError):
+            unchanged_run(9)
+        # The rest isn't taken for the results of an interrupted run, and the next run clears it away.
+        self.assertEqual(names(),['previous','previous.unfinished'])
+        unchanged_run(0)
+        self.assertEqual((names(),(previous/'answers.tsv').read_text()),(['previous'],'before'))
+
     def test_a_long_repo_does_not_hold_up_the_others(self):
         done = list(common.parallel(work,[('long',1)]+[(f'short {i}',.2) for i in range(5)]+[('bad',None)]))
         finished = [d[1][1] for d in done[:-1]]
