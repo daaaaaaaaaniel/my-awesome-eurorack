@@ -88,7 +88,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
 - If a module has several versions of a board, or a sheet with several copies of it, and the names don't show this, the program counts all of them. Then the numbers of components are too high. We searched all modules for this (2026-12-26). Eleven of them now have entries in `data/components-skips.tsv` for the boards that don't belong. Two are left:
-  - **p195:** `VCLFO_th_2` is probably the second version, which the README recommends. If only this one counted, the answer would be `THT` and not `both`, so somebody has to decide it.
+  - **p195:** `VCLFO_th_2` is the second version, which the README recommends, because only this board has the transistors for the exponential response. If only this one counted, the answer would be `THT` and not `both`. The fork asks d about it (2026-12-26), and `both` stays until then.
   - **p535:** the module has one power supply for Eurorack and one for the maker's own synth, and nothing says which one is meant.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
