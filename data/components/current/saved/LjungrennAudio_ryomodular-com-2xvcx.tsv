@@ -51,7 +51,7 @@ LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R25 R26 R
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
-LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on											108-1MS3T2B3M2QE-EVX										
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					
@@ -85,7 +85,7 @@ LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX B
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
-LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on											108-1MS3T2B3M2QE-EVX										
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					
@@ -119,7 +119,7 @@ LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R25 R26 
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
-LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	SW1 SW2	2	on-off-on											108-1MS3T2B3M2QE-EVX										
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
 LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					

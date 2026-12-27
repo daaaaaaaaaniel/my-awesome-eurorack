@@ -13,17 +13,17 @@ mxmxmx/CV2Midi	hardware/BOM.md	BOM		4x	10uF															capacitors 0603		(0805
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	22uF-47uF															capacitors (electrolytic / SMD)		e.g. UUD1H220MCL1GS (⌀ 6.3mm)				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	0.47uF (2.5mm)						optional									capacitors (electrolytic / TH)		(optional) should be subminiature ( H < 10mm)				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	6N137 (optocoupler)	SMD														ICs/semis/etc		e.g. mouser # 512-6N137SVM				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	MCP6002	SOIC8														ICs/semis/etc		mouser # 579-MCP6002T-I/SN				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	MCP6004	SOIC14														ICs/semis/etc		mouser # 579-MCP6004T-I/SL				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	MMBT3904	SOT-23														ICs/semis/etc		mouser # 512-MMBT3904				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	MCP6002	SOIC8										579-MCP6002T-I/SN				ICs/semis/etc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	MCP6004	SOIC14										579-MCP6004T-I/SL				ICs/semis/etc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	MMBT3904	SOT-23										512-MMBT3904				ICs/semis/etc						
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	ADP150	TSOT														ICs/semis/etc		3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	LM1117-5	SOT-223														ICs/semis/etc		5v0 regulator; mouser # 511-LD1117S50				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	LM4040-10v	SOT-23														ICs/semis/etc		e.g. mouser # 926-LM4040DIM3X10NPB				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL														ICs/semis/etc		mouser # 833-SM5817PL-TP				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	1N4148	SOD-323														ICs/semis/etc		mouser # 833-1N4148WX-TP				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL										833-SM5817PL-TP				ICs/semis/etc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	1N4148	SOD-323										833-1N4148WX-TP				ICs/semis/etc						
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	Teensy 3.2 dev board															ICs/semis/etc		(Teensy LC might/should work, too ... I haven't tried)				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	C&K 1P2T SMD SUBMIN															misc		mouser # 611-AYZ0202AGRLC				
-mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	switch OFF/(ON) (E-switch)															misc		mouser # 612-TL1105SP-250				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	C&K 1P2T SMD SUBMIN											611-AYZ0202AGRLC				misc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	switch OFF/(ON) (E-switch)											612-TL1105SP-250				misc						
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	+ cap															misc		mouser # 612-1R-BK (= black)				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		15x	PJ398SM (mono 3.5mm)															misc		thonkiconn / kobiconn				
 mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	PJ366ST (stereo 3.5mm)															misc		thonkiconn "green stereo" (or 2.5mm, if you can find one with the same footprint / if you want to comply with the TRS midi spec)				

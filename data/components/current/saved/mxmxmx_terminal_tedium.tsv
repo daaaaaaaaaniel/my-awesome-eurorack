@@ -21,13 +21,13 @@ mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	1uF															caps 0603 (25v or
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	10uF															caps 0603 (25v or better)		MLCC (may be 0805)				
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		5x	10uF															electrolytic caps, SMD		16V or better; diameter < 5.3mm; e.g. mouser # 647-UUQ1E100MCL1GB				
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	33uF															electrolytic caps, SMD		25V or better; diameter < 8mm				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1 x	WM8731	TSSOP-28														ICs/semis/etc		mouser # 238-WM8731SEDS/V				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP3208	SOIC16														ICs/semis/etc		mouser # 579-MCP3208CISL				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1 x	WM8731	TSSOP-28										238-WM8731SEDS/V				ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP3208	SOIC16										579-MCP3208CISL				ICs/semis/etc						
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	TL072	SOIC8														ICs/semis/etc		see note (†)				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6002	SOIC8														ICs/semis/etc		mouser # 579-MCP6002T-I/SN				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6004	SOIC14														ICs/semis/etc		mouser # 579-MCP6004T-I/SL				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	MMBT3904	SOT-23														ICs/semis/etc		mouser # 512-MMBT3904				
-mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	SM5817PL-TP	SOD-123FL														ICs/semis/etc		mouser # 833-SM5817PL-TP				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6002	SOIC8										579-MCP6002T-I/SN				ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6004	SOIC14										579-MCP6004T-I/SL				ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	MMBT3904	SOT-23										512-MMBT3904				ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	SM5817PL-TP	SOD-123FL										833-SM5817PL-TP				ICs/semis/etc						
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	ADP150	TSOT														ICs/semis/etc		3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7				
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	LM4040-2v5	SOT-23														ICs/semis/etc						
 mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	LM4040-10v	SOT-23														ICs/semis/etc						
