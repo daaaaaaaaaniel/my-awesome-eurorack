@@ -217,7 +217,7 @@ def files_of(r):
     if "gerber" in lay: out.append("gerbers")
     if lay and not any(t in lay for t in ("kicad", "eagle", "gerber")):
         out.append("other layout")
-    if r["bom"] == "y" or bom_files(r): out.append("bom")
+    if bom_files(r) or bom_links(r) or is_web(r) and r["bom"] == "y": out.append("bom")
     return out
 
 # ---------------------------------------------------------------- html
@@ -751,14 +751,19 @@ def bom_cell(r):
         # iBOM: the label opens the interactive page (htmlpreview); "source" beside it is the GitHub file page, a fallback (d 16:21)
         src = f' <a class="small" href="{e(bom_url(d, page=False))}" title="GitHub file page (HTML source)">source</a>' if lab == "iBOM" else ""
         lines.append(f'<a href="{e(bom_url(d))}" title="{e(d["path"])}">{e(lab)}</a>{src} <span class="mute small">{e(name)}</span>')
-    lines += [f'<a href="{e(u)}">{e(lab)}</a> <span class="mute small">{e(n)}</span>' for lab, u, n in extra]
+    page = lambda lab, u: "https://htmlpreview.github.io/?" + u if lab.startswith("iBOM") and u.startswith("https://github.com/") else u
+    lines += [f'<a href="{e(page(lab, u))}">{e(lab)}</a> <span class="mute small">{e(n)}</span>' for lab, u, n in extra]
     if len(files) > 10:
         lines.append(f'<span class="mute small">+{len(files) - 10} more in the <a href="{e(r["link"])}">source folder</a></span>')
     lines += generated_lines(r)
     if lines:
         return "<br>".join(lines)
     if is_web(r) and r["bom"] == "y": return "on the web page (not a machine-readable file)"
-    return "in the repo, but no single file located" if r["bom"] == "y" else nd("none found" if r["bom"] == "-" else "")
+    return nd("none found" if r["bom"] in ("y", "-") else "")      # "y" without a known BOM is a mistake in our data: bom_mistakes names it
+
+def bom_mistakes(rows):
+    """modules whose `bom` says y although no BOM of the maker is known for them, neither from the program nor from bom-links.tsv"""
+    return [r["id"] for r in rows if r["bom"] == "y" and not is_web(r) and not bom_files(r) and not bom_links(r)]
 
 # ---- BOM box (d, 2026-09-28 17:51): every BOM file of the module, shown in the page on request (BOM_JS)
 BOM_KIND = {"iBOM": "html", "HTML": "html", "CSV": "csv", "TSV": "tsv", "TXT": "txt", "MD": "md",
@@ -1138,8 +1143,9 @@ def kicanvas_box(r):
     files, old = kicanvas_listed(r)
     if not files:
         return ""
-    raw = lambda d: f"https://raw.githubusercontent.com/{d['repo']}/{repo_branch(d['repo'])}/{quote(d['path'], safe='/')}"
-    page_ = lambda d: file_url(d["repo"], d["path"])
+    # the commit that the program has read, not the branch: a maker can move or delete files later (Bus Board)
+    raw = lambda d: f"https://raw.githubusercontent.com/{d['repo']}/{pin_of(r, d['repo'])}/{quote(d['path'], safe='/')}"
+    page_ = lambda d: file_url(d["repo"], d["path"], pin_of(r, d["repo"]))
     ns, nb = sum(d["path"].endswith(".kicad_sch") for d in files), sum(d["path"].endswith(".kicad_pcb") for d in files)
     what = " and ".join(x for x in [f"{ns} schematic sheet{'s' if ns != 1 else ''}" if ns else "",
                                      f"{nb} board{'s' if nb != 1 else ''}" if nb else ""] if x)
@@ -2105,6 +2111,8 @@ def main():
             f'<table class="t"><thead><tr><th>Module</th><th>Maker</th><th>Sheets</th><th>Boards</th><th>Left out</th></tr></thead><tbody>{li}</tbody></table></div>')
     with open(os.path.join(OUT, "kicanvas-coverage.html"), "w", encoding="utf-8") as f: f.write(page("KiCanvas viewer coverage — " + SITE_TITLE, body, "", "Which module pages carry the KiCanvas viewer."))
     n = sum(kicad_version(d["repo"], d["path"]) is None for r in rows for d in kicad_files(r)[2])
+    L = bom_mistakes(rows)
+    if L: print(f"MISTAKE in data/modules.tsv: {len(L)} modules have bom = y, but no BOM of the maker is known: {', '.join(L)}. Link it in data/bom-links.tsv, or set bom to -")
     if n: print(f"note: the viewer leaves out {n} boards whose KiCad version isn't known yet: python3 data/kicad_versions.py")
     print(f"wrote {len(rows)} module pages + index/about to {os.path.relpath(OUT, ROOT)}/")
 

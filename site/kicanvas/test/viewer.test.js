@@ -5,6 +5,7 @@
 //   NODE_PATH=$(npm root -g) node site/kicanvas/test/viewer.test.js --sample 30     # + 30 random viewer pages
 //   NODE_PATH=$(npm root -g) node site/kicanvas/test/viewer.test.js slug1 slug2     # just these module pages
 //
+// CHANNEL=chrome in front of node: use the installed Google Chrome instead of Playwright's own Chromium.
 // Needs Playwright with Chromium (npm i -g playwright; npx playwright install chromium) and network access to
 // raw.githubusercontent.com. Pages are served from docs/ through a fake host, so nothing is deployed.
 // Google Fonts / CDNs are blocked on purpose: KiCanvas icons then show as words, which is fine.
@@ -90,7 +91,7 @@ async function run(browser, slug, break404) {
 }
 
 (async () => {
-  const b = await chromium.launch({ args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader", "--ignore-gpu-blocklist"] });
+  const b = await chromium.launch({ channel: process.env.CHANNEL, args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader", "--ignore-gpu-blocklist"] });
   const all = [];
   for (const s of slugs) {
     const f = await run(b, s).catch((e) => [`${s}: ${e.message.slice(0, 160)}`]);
@@ -115,7 +116,7 @@ async function run(browser, slug, break404) {
     await p.goto(`http://site.test/m/${FIXED[0]}/`);
     await p.click("#kicanvas .kcbtn");
     const out = [];
-    await p.waitForFunction(() => /Try again/.test(document.querySelector(".kcbtn")?.textContent || "") && !document.querySelector(".kcbtn").hidden, null, { timeout: 70000 })
+    await p.waitForFunction(() => /Try again/.test(document.querySelector("#kicanvas .kcbtn")?.textContent || "") && !document.querySelector("#kicanvas .kcbtn").hidden, null, { timeout: 70000 })
       .catch(() => out.push("no 'Try again' after a failed download"));
     if (!out.length) {
       await p.click("#kicanvas .kcbtn");
