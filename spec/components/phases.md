@@ -171,7 +171,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
-| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [An agent checks 17 of them](#who-has-looked-at-the-changed-answers) before they reach `main` |
+| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD` |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
@@ -217,6 +217,8 @@ p884 was in this table until the fourth round. Now its front panel has an entry 
 
 Of the 100 answers that d has approved provisionally, 93 are new and 7 are different from today's. d has decided how many of them an agent checks in the maker's documents before they reach `main`: 'start with the 17 most certain ones, and if they are all good, then don't continue checking the others' (2026-12-26). The fork asked whether d meant the 17 least certain ones, and d answered: 'least certain' (2026-12-26). They are the answers that rest on a BOM without any part that is called SMD. For these, the BOM alone doesn't count as a check. Another document has to show how the open components are soldered, such as a photo of the board or the gerbers. d: 'Why not look at the other available documents to provide clearer verification?' (2026-12-26)
 
+**The check is finished** (2026-12-26). 16 of the 17 are confirmed and none was wrong, so the others aren't checked. Only p805 has nothing that confirms it, so it gets no answer.
+
 | Modules | Who has looked, and at what |
 |---|---|
 | the 22 new answers that rest on gerbers | the check of 2026-12-25 above: a second reader found no flat pads |
@@ -225,7 +227,7 @@ Of the 100 answers that d has approved provisionally, 93 are new and 7 are diffe
 | p268, p467, p616, p640, p644, p883 and p1153, and again p200 and p207 | a new helper (2026-12-26). Another document confirms `THT`, such as photos, gerbers or a drawing of the board. For p1153, it's the README, which describes a module built on breadboards |
 | p597, p604, p605, p611, p613, p614 and p292 | the session that writes these rules (2026-12-26). Photos show the parts and the finished boards of the first six, and all are THT. For p292, `ClockDelay.BOM` names a THT package for every part |
 | p805 | the helper. Nothing confirms `THT`, so it stays blank |
-| the other 39 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. They aren't checked again if the 17 are all good |
+| the other 39 new answers, and the 7 that differ from the main table | somebody has looked at them in the program's results or in some of the documents, but it isn't recorded for each one. They aren't checked again |
 
 p1202 and p1215 aren't in this table, because they stay blank.
 
