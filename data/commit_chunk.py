@@ -19,6 +19,7 @@ see the commands that are printed at the end.
 import csv, json, os, re, subprocess, sys
 from datetime import date
 import module_files, repofile
+from find_boms import BOMDIR, BOMF
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 csv.field_size_limit(10**8)
@@ -59,6 +60,8 @@ for x in dec:
         row["link"] = f"https://github.com/{d['repo']}/tree/{br}/" + urllib.parse.quote(x["module_dir"])
     if row["schematic"].startswith("path:"):
         row["schematic"] = f"https://github.com/{d['repo']}/blob/{branch[d['repo']]}/{quote(row['schematic'][5:], safe='/')}"
+    if "files" in x and "bom" not in x:      # its folder holds several modules: a BOM there can belong to another one (p1069, 2026-12-27)
+        row["bom"] = "y" if any(BOMF.search(os.path.basename(p)) or BOMDIR.search(p) for p in x["files"]) else "-"
     for need in ("module_name", "type", "type_basis", "creator"):
         if not row[need].strip(): bad.append(f"k={x['k']}: {need} empty")
     row["id"] = f"p{nid}"; nid += 1
