@@ -1,6 +1,6 @@
 # The switch to the component program
 
-**This page is a plan** (2026-12-25). d has decided some points, and they are marked. Only step 1 is built. It says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
+**This page is a plan** (2026-12-25). d has decided some points, and they are marked. Steps 1 to 4 are built (2026-12-26), but only on a branch. The table, the website and the backup that are in use haven't changed. It says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
 
 **The aim:** after a change, one command brings the table up to date, and the website and the backup read the same results. No result gets lost, and nobody has to keep the same fact in two places.
 
@@ -16,7 +16,7 @@
 
 ## Answers that were worked out by hand
 
-**A new table, `data/components-by-hand.tsv`,** has one line for each THT/SMD answer that a person decided or read out of a document. It exists since 2026-12-25, but the component program doesn't read it yet.
+**A new table, `data/components-by-hand.tsv`,** has one line for each THT/SMD answer that a person decided or read out of a document. It exists since 2026-12-25, and the component program reads it since 2026-12-26.
 
 | Column | Example | Meaning |
 |---|---|---|
@@ -49,7 +49,7 @@
   - 59 are answers that somebody read out of a document or that d decided. 15 of them are new since 2026-12-26: a BOM that only names THT parts no longer leads to `THT` by itself, so the program will have no answer for these modules. But photos, drawings or gerbers show that they are THT.
   - 4 are cases in which d overruled the old script: p243, p359, p695 and p1085.
   - p1202 and p1215 are blank on purpose.
-  - How many of these answers the program finds too is counted again after the next run, because its code changes before that.
+  - The program finds 37 of the 65 by itself (2026-12-26), and has no answer for 27. For p1202, it says `both`, and somebody has checked that this is wrong. No entry waits for somebody to look at it.
 - **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
@@ -73,7 +73,7 @@ Everything else in this folder stays out, and so does the input.
 
 **The results aren't committed after every run,** but only when they belong to a state that is meant to stay. Each version makes the repo bigger.
 
-**What is missing in these files,** so the component program has to add it:
+**What was missing in these files.** The component program has added all of it (step 2, 2026-12-26):
 
 | File | What is missing | Who needs it |
 |---|---|---|
@@ -81,7 +81,7 @@ Everything else in this folder stays out, and so does the input.
 | `answers.tsv` | how many components the answer rests on: SMD, SMD chips, THT, THT chips, panel hardware, and those that are still unclear. Only the program knows which rows of the parts table it has counted | website. It shows these numbers today |
 | `answers.tsv` | one grade for the whole module: the lowest one of its boards that have SMD components. It is `no-smd` only if no board has any. If a board that counts has no grade, for example because its file is missing, the module has none either, and the reason says so | website. Its visitors can filter by it today. The table shows the grades of all boards |
 | `answers.tsv` | the repo and the commit that the results come from, such as `VoltageFoundryMod/ForgeSeries-Hardware@751f79b`. The repo has to be there too, because the files of 8 modules are in another repo than the one in `modules.tsv` (p29 and p904 to p910) | main table. It has to notice results that are out of date |
-| `generated-boms/` | GitHub can't show a table if a cell has a bare straight quotation mark, as in `1/4"`. 8 of the 475 files have one. The maker's value doesn't change, but the cell is written as in a CSV file: `"1/4"""`. GitHub shows that correctly (checked with the old BOM of p224). Every script that reads these files then has to read them in the same way | everybody who follows the link |
+| `generated-boms/` | GitHub can't show a table if a cell has a bare straight quotation mark, as in `1/4"`. 8 of the first 475 files had one. The maker's value doesn't change, but the cell is written as in a CSV file: `"1/4"""`. GitHub shows that correctly (checked with the old BOM of p224). Every script that reads these files then has to read them in the same way | everybody who follows the link |
 
 ## Who reads what
 
@@ -132,12 +132,14 @@ It has to keep every file that one of our answers comes from. Today, it finds th
 
 - **After the switch, `module-documents.tsv` replaces all four.** It names the documents of each module, with the repo. That also solves modules whose board is in another repo.
 - **The documents in `components-by-hand.tsv` are added,** because the program doesn't recognise all of them, for example the drawing of p1267. The other lists that the backup reads today stay, such as `bom-links.tsv`.
-- **No file drops out unnoticed.** Before the change, the two lists are compared. A first look found that every file named in a tally of the old script is there, apart from three schematics of p328. 32 of 2,178 files of the old parts table aren't, mostly old versions, or boards that somebody has ruled out. Each one gets an explanation.
+- **What doesn't count:** automatic copies, and files without components, such as most panels. No answer rests on them. The backup's own rule goes on deciding about them.
+- **No file has dropped out unnoticed** (compared on 2026-12-26). The new list has 11,005 files, and the old one had 6,663. It has more because it also names all gerbers and schematics of a module. 191 files of the old list aren't in the new one. All of them are in the backup already, and each has an explanation: 95 belong to boards without components, 70 are ruled out in `skips.tsv` or `components-skips.tsv`, 17 are in a folder that isn't part of the module, and 9 are placement files without a component.
+- **52 files are missing in the backup now,** and before it was 22. 42 of the 52 are on this Mac already. 10 have to be downloaded, such as the drawing of p1267. Adding them needs d's yes.
 - **Nothing in the backup is deleted or changed.** The script only decides what is still missing there.
 
 ### Panels and photos (`data/panel_photos.py`)
 
-If several modules share a folder, this script finds out from the board names in `comp_basis` which panel belongs to which module. After the switch, it takes the board names from `module-documents.tsv`. For a module that has no results yet, it takes them from `data/module-files.tsv`.
+If several modules share a folder, this script finds out from the board names in `comp_basis` which panel belongs to which module. Now it takes the board names from `module-documents.tsv`. For a module that has no results yet, it takes them from `data/module-files.tsv`. For the 179 modules that share a folder, no panel and no picture has lost its module. Six modules get more pictures, because their boards weren't known before (p835, p838, p941 and p1065 to p1067).
 
 ### Other scripts that read the old columns
 
@@ -166,16 +168,18 @@ With `--table-only`, it skips the first two steps. That is for changes that have
 
 ## A new module
 
-Today, `commit_chunk.py` starts an old script to get the answer. After the switch:
+Until now, `commit_chunk.py` started an old script to get the answer. Now:
 
 1. Whoever adds the module writes its row with `commit_chunk.py`, as today, but without anything about components.
-2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files. Nobody has to edit two tables by hand.
-3. The missing files are downloaded after d's yes, with their number and size. Today, the old script downloaded them by itself. The component program never downloads anything, so a small script has to take the missing documents of the new modules and get them through `data/repofile.py`. It is only needed until the function `download` exists.
-4. The command above does the rest.
+2. **The same command writes the line in `data/module-files.tsv`,** if [the list needs one](phases.md#our-list-of-the-files-of-each-module). That is the case if several modules share a folder, or if a folder has an SMD and a THT build. Whoever adds the module names the files in the decision, with `files`. If the folder belonged to one older module until now, the command asks for the files of that module too. If something is missing or wrong, it writes nothing. Nobody has to edit two tables by hand.
+3. The command below brings the table up to date and finds out which documents the module has.
+4. `python3 data/get_documents.py p1268` says how many of these documents have no copy here, and how big they are. With d's yes, `--get` and the number, it downloads them. Then the command below runs once more. The component program never downloads anything itself. This small script is only needed until the function `download` exists.
+
+The command is `docker/run.sh python3 data/generate.py`.
 
 If a line in the list is needed and missing, the program names the module and stops. It never becomes a blank silently.
 
-`cards.py` shows an answer for each new folder in advance, from the old script. That goes away, because the answer isn't needed for the decision whether we take a module.
+`cards.py` showed an answer for each new folder in advance, from the old script. That is gone, because the answer isn't needed for the decision whether we take a module.
 
 ## What is a full check?
 
@@ -196,16 +200,16 @@ After each step, everything still works. If a step fails, the step before it sti
 | Step | What happens | Who does it | What has to be there first |
 |---|---|---|---|
 | 1 | `components-by-hand.tsv` is filled from today's `modules.tsv` (done, 2026-12-25) | this session | the fork agrees to this plan |
-| 2 | The component program reads this table and adds [what is missing](#which-results-are-kept-in-the-repo) | the sessions for the rules and for the code | step 1 |
-| 3 | `generate.py` reads the new results. The new table is compared with today's, row by row, and each kind of difference is explained. The old columns in `modules.tsv` stay for now, but the table no longer reads them | this session | step 2 |
-| 4 | The backup (after the comparison of the two lists), `panel_photos.py`, `commit_chunk.py` and `cards.py` read the new files. The small script for downloads is written | this session | step 2 |
+| 2 | The component program reads this table and adds [what is missing](#which-results-are-kept-in-the-repo) (done, 2026-12-26) | the sessions for the rules and for the code | step 1 |
+| 3 | `generate.py` reads the new results. The new table is compared with today's, row by row, and each kind of difference is explained. The old columns in `modules.tsv` stay for now, but the table no longer reads them (done, 2026-12-26. The new table itself isn't committed yet, because d decides first about the results in step 5) | this session | step 2 |
+| 4 | The backup (after the comparison of the two lists), `panel_photos.py`, `commit_chunk.py` and `cards.py` read the new files. The small script for downloads is written (done, 2026-12-26) | this session | step 2 |
 | 5 | Somebody checks the results for personal details in the makers' notes, and d decides about them. **Only then are the results committed,** because a push takes along everything that was ever committed | an agent, d | the last round of rules is built |
 | 6 | The website reads the new files, on a branch cut from `website`. The links on each module's page are compared with today's | this session | steps 3 and 5, reviewed |
 | 7 | Full check. d approves the changed answers and the new table | d | conditions 1 to 5 of the beta |
 | 8 | `main` gets everything, then the website. The website and the data have to arrive together, because the new pages need the new files. The new text of `CLAUDE.md` comes along, because every new session would otherwise follow the old rules. d sees it before | the coordinator, after d's yes | step 7 |
 | 9 | What nobody reads any more goes | this session, after d's yes | step 8 |
 
-**Until step 9, `comp_basis` and the old columns are still in `modules.tsv`,** although they are out of date. That is on purpose: the website that is online reads them until step 8. In step 9, `components`, `comp_basis`, `comp_conf` and `detector_version` are removed, so that the same fact isn't in two places.
+**Until step 9, `comp_basis` and the old columns are still in `modules.tsv`,** although they are out of date. That is on purpose: the website that is online reads them until step 8. For a new module, they stay empty. In step 9, `components`, `comp_basis`, `comp_conf` and `detector_version` are removed, so that the same fact isn't in two places.
 
 **What can go in step 9,** each with d's yes:
 

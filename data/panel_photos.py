@@ -34,7 +34,7 @@ because panels and photos usually sit beside it.
 import concurrent.futures as cf, csv, io, math, os, re, sys, urllib.parse, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); import find_boms, repofile, scope as SCOPE
+sys.path.insert(0, HERE); import component_results, find_boms, repofile, scope as SCOPE
 CHECK = "--no-content-check" not in sys.argv
 if CHECK:
     try: import photo_check as PC
@@ -389,14 +389,13 @@ def norm(name):
     return re.sub(r"[^a-z0-9]", "", b)
 
 # ---------- folders that hold several modules (2026-12-23) ----------
-# Each file goes to the module it is named after: by the module's own board files (comp_basis) and its name. The longest
+# Each file goes to the module it is named after: by the module's own boards (component_results.boards) and its name. The longest
 # match wins, so 2xVCA_SMD_6HP_panel.svg goes to 2xVCA (SMD) and not to 2xVCA. A tie goes to all of them (an SMD and a
 # THT version with one panel). A file named after none of them is left out. Test: data/panel_shared_test.py
 SHARED = {}
-def add_module(rid, repo, md, name, comp_basis):
-    m = re.search(r"\(files=\d+: (.*?)\): smd=", comp_basis or "")
+def add_module(rid, repo, md, name, boards):
     v = SHARED.setdefault((repo, (md or ".").strip("/") or "."), [])
-    v[:] = [x for x in v if x[0] != rid] + [(rid, name or "", tuple(sorted(m.group(1).split(", "))) if m else ())]
+    v[:] = [x for x in v if x[0] != rid] + [(rid, name or "", tuple(sorted(boards)))]
 
 def words(name):
     b = re.sub(r"(?<![0-9a-z])\d{1,2}\s?hp(?![a-z])|(?<=[-_ ])\d+\.\d+(?=[-_ ]|$)", " ", name.lower())      # sizes and versions: 4520-1.0-6HP-panel
@@ -426,7 +425,8 @@ def own_files(rid, repo, md, files, alone=None):
             if alone is not None and list(score.values()).count(score[rid]) == 1: alone.add(f)
     return out
 
-for _r in MODS: add_module(_r["id"], _r["repo"], _r["module_dir"], _r["module_name"], _r["comp_basis"])
+_boards = component_results.boards()
+for _r in MODS: add_module(_r["id"], _r["repo"], _r["module_dir"], _r["module_name"], _boards.get(_r["id"], ()))
 
 # Panel sizes read by hand (data/panel-sizes.tsv: id, hp, basis), for a drawing the script cannot settle, e.g. one file
 # with the panels of two modules (p1178). They beat a measured size, so a new run keeps them.
@@ -574,10 +574,10 @@ def row(rid, repo, md, hint=""):
     return [rid, panel, basis, links, pbasis if (im or extra) else "", " ".join(blinks), bbasis]
 
 if __name__ == "__main__":
-    # stdin: id, repo, module_dir, then if wanted: hint, and for a module not yet in modules.tsv its name and comp_basis
+    # stdin: id, repo, module_dir, then if wanted: hint, and for a module not yet in modules.tsv its name and its files, separated by " | "
     rows = [l.rstrip("\n").split("\t") for l in sys.stdin if l.strip()]
     for r in rows:
-        if len(r) > 5: add_module(r[0], r[1], r[2], r[4], r[5]); NAMES[r[0]] = r[4]
+        if len(r) > 5: add_module(r[0], r[1], r[2], r[4], component_results.named(component_results.parts(r[5]))); NAMES[r[0]] = r[4]
     ck = [a[len("--checks="):] for a in sys.argv if a.startswith("--checks=")]
     with cf.ThreadPoolExecutor(8) as ex:
         for out in ex.map(lambda r: row(*r[:4]), rows):

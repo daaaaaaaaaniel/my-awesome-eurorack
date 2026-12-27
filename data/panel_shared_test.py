@@ -4,7 +4,7 @@ module. Run after any change to it:  python3 data/panel_shared_test.py"""
 import os, sys
 sys.argv.append("--no-content-check"); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import panel_photos as P
-B = lambda *b: f"eagle packages (files={len(b)}: {', '.join(b)}): smd=1"
+B = lambda *b: b
 FOLDERS = [   # modules (id, name, board files), then file -> the modules it belongs to
     ([("a", "2xVCA", B("2xVCA.brd")), ("b", "2xVCA (SMD)", B("2xVCA_SMD.brd"))],
      {"Panels/2xVCA-1.0-8HP-base-panel-holes-engraving.svg": "a", "Panels/2xVCA_SMD_6HP_panel.svg": "b", "README.md": ""}),
@@ -20,7 +20,7 @@ FOLDERS = [   # modules (id, name, board files), then file -> the modules it bel
 ]
 bad = n = 0
 for k, (mods, files) in enumerate(FOLDERS):
-    for i, name, basis in mods: P.add_module(i, f"test/{k}", ".", name, basis)
+    for i, name, boards in mods: P.add_module(i, f"test/{k}", ".", name, boards)
     got = {i: P.own_files(i, f"test/{k}", ".", list(files)) for i, _, _ in mods}
     for f, want in files.items():
         n += 1; have = "".join(i for i, _, _ in mods if f in got[i])
