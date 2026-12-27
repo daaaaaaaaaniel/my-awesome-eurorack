@@ -92,7 +92,7 @@ p420	DJmerkury/SoundFlask	DualRectify	DualRectify/Schematic - Dual Rectify - Rev
 p421	DJmerkury/SoundFlask	Pipet	Pipet/Schematic - Pipet - Rev 1_1.pdf		
 p422	DJmerkury/SoundFlask	PowerBus	PowerBus/Eagle/PowerBus v1_2.sch		
 p423	DJmerkury/SoundFlask	Ring	Ring/Eagle/Ring v1_0.sch		
-p186	DatanoiseTV/USB-C-Eurorack-PSU	.			
+p186	DatanoiseTV/USB-C-Eurorack-PSU	.	EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-PCB_padfix copy.json | EasyEDA_Project/Project_USB-C-PD Eurorack PSU Inductor_2020-12-07_19-14-40.zip!1-Schematic_USB-C-PD Eurorack PSU Inductor.json		
 p562	Deftaudio/Midi-boards	Eurorack_MIDIThru4_DIN	Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_bom.xlsx | Eurorack_MIDIThru4_DIN/Eurorack_MIDIThru4_DIN_sch.pdf		
 p563	Deftaudio/Midi-boards	Eurorack_MIDIThru4_TRS	Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_bom.xlsx | Eurorack_MIDIThru4_TRS/Eurorack_MIDIThru4_TRS_sch.pdf		
 p564	Deftaudio/Midi-boards	Eurorack_MIDI_Teensy_5x5	Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_bom.xlsx | Eurorack_MIDI_Teensy_5x5/Eurorack_MIDI_Teensy_5x5_sch.pdf		
