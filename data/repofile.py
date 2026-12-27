@@ -219,6 +219,11 @@ def get_or_none(repo, ref, path):
     try: return get(repo, ref, path)
     except Missing: return None
     except (Skipped, Failed) as e: say(e); return None
+def here(repo, ref, path):
+    """the file if a copy of it is on this computer, else None. Never downloads the file. For AI agents: refused, as in get()"""
+    if for_agents(path): raise Skipped(f"{repo} {path}: addressed to AI agents, not opened")
+    t = tree(repo, ref); h = _hash_of(t, path) if t else None
+    return _on_disk(repo, path, h)[0] if h else None
 NOTES = ("unreadable: ", "not fetched: ", "skipped: ", "note: ", "repofile.py: ")
 def show_notes(err):
     """pass on a helper script's messages: a script that captures its helpers' output must not hide a skipped or unfetched file"""

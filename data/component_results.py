@@ -7,7 +7,7 @@ The program works out everything about components, and the scripts for the table
   python3 data/component_results.py     say whether the results fit data/modules.tsv; exit 1 if they don't
 
 In Python: answers(), grades(), boms(), documents(), problems(modules), grade_cell(), bom_link()."""
-import collections, csv, os, sys
+import collections, csv, hashlib, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 CURRENT = os.path.join(HERE, "components", "current")
 SITE = "https://github.com/daaaaaaaaaniel/my-awesome-eurorack/tree/main/data/components/current/"
@@ -44,9 +44,31 @@ def named(files):
     return tuple(sorted(f for f in files if f.lower().endswith((".kicad_pcb", ".brd")))) or tuple(sorted(files))
 def parts(text): return text.split(SEP) if text else []
 
+# The lists that people keep and that the program works from (fill_input.py). generate.py saves in MADE_FROM what they were like in its
+# last run. So nobody builds a table from results that don't know a change yet (2026-12-27: ten new BOMs went unnoticed).
+LISTS = ("modules.tsv", "module-files.tsv", "components-skips.tsv", "skips.tsv", "skip-panels.tsv", "inventory.tsv")
+MADE_FROM = os.path.join(HERE, "components-made-from.tsv")
+def lists_now(modules):
+    """list -> fingerprint. Of modules.tsv and inventory.tsv only the columns that the program uses: other changes don't concern it"""
+    out = {}
+    for name in LISTS:
+        if name == "modules.tsv": data = repr([[m[c] for c in ("id", "repo", "module_dir", "sha", "date")] for m in modules]).encode()
+        else:
+            with open(os.path.join(HERE, name), "rb") as f: data = f.read()
+        if name == "inventory.tsv": data = repr([(c[1], c[5]) for l in data.decode("utf-8").splitlines() if len(c := l.split("\t")) > 5]).encode()
+        out[name] = hashlib.sha256(data).hexdigest()[:16]
+    return out
+def save_lists(lists):
+    with open(MADE_FROM, "w", encoding="utf-8") as f: f.write("list\tfingerprint\n" + "".join(f"{k}\t{v}\n" for k, v in lists.items()))
+def changed_lists(modules):
+    last = {}
+    if os.path.exists(MADE_FROM):
+        with open(MADE_FROM, encoding="utf-8") as f: last = dict(l.rstrip("\n").split("\t") for l in f)
+    return [k for k, v in lists_now(modules).items() if last.get(k) != v]
+
 def problems(modules, A=None, hand=True):
-    """why the results don't fit modules.tsv, as sentences: a module without a line, results from another commit, or an
-    answer by hand that has changed since (left out with hand=False). Without this, a new module would get a blank and nobody would know why"""
+    """why the results don't fit modules.tsv, as sentences: a module without a line, results from another commit, a list that has
+    changed since the last run, or an answer by hand that has changed since (left out with hand=False). Without this, a new module would get a blank and nobody would know why"""
     A = answers() if A is None else A; out = []
     with open(os.path.join(HERE, "inventory.tsv"), encoding="utf-8", newline="") as f:
         pins = {r["repo"]: r["head_sha"] for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
@@ -59,6 +81,7 @@ def problems(modules, A=None, hand=True):
             repo, _, sha = c.rpartition("@"); want = m["sha"] if repo == m["repo"] else pins.get(repo)
             if sha != want: out.append(f"{i}: the results come from {c}, but our tables say {want or 'nothing about this repo'}")
     out += [f"{i} has results, but isn't in modules.tsv" for i in A.keys() - {m["id"] for m in modules}]
+    out += [f"{k} has changed since the last run" for k in changed_lists(modules)]
     if not hand: return out
     import by_hand
     hand = {e["module"]: e for e in by_hand.read()}

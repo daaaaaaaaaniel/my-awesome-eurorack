@@ -114,8 +114,8 @@ ORDER = ["kicad", "eagle", "easyeda", "gerbers", "svg", "dxf", "ai", "pdf", "fpd
 
 def fetch(repo, path, limit=None):
     if "--no-download" in sys.argv:            # for comparisons and tests: only files already in the backup or the store
-        t = repofile.tree(repo, INV[repo]["head_sha"].strip()); h = repofile._hash_of(t, path) if t else None
-        d = repofile._on_disk(repo, path, h)[0] if h else None
+        try: d = repofile.here(repo, INV[repo]["head_sha"].strip(), path)
+        except repofile.Skipped as x: repofile.say(x); return None
         if d is None: print(f"not on disk: {repo} {path}", file=sys.stderr)
         return d
     return repofile.get_or_none(repo, INV[repo]["head_sha"].strip(), path)
