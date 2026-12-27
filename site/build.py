@@ -138,7 +138,7 @@ def counts_of(r):
                 files=len(names), names=names, source=src, unit="footprints" if src in ("board", "iBOM") else "parts")
 
 def source_text(r):
-    """what the mounting was read from, for the key facts"""
+    """what the mounting rests on, for the key facts"""
     a = ANSWERS[r["id"]]
     if a["by"] != "program":
         return "looked up by hand" + (" (see Evidence)" if a["reason_by_hand"] else "")
@@ -506,7 +506,7 @@ def link_name(u):
 # ---- the documents of a module: the component program decides which files belong to it and which of them count
 # (data/components/current/module-documents.tsv). This script only links them.
 BOM_ORDER = ["iBOM", "HTML", "CSV", "TSV", "XLSX", "XLS", "ODS", "PDF", "MD", "TXT"]
-_docs = {}
+_docs, _missing = {}, {}
 def place_of(d):
     """(repo, path, name in the archive or '', first two parts of the path) of a line of module-documents.tsv"""
     repo, f = d["local_repo"], d["document"]; other = "/".join(f.split("/")[:2])
@@ -539,9 +539,19 @@ def documents_of(r, *kinds):
             kind = "schematic" if d["kind"] == "unknown" and path.lower().endswith((".fzz", ".schdoc", ".epro")) else d["kind"]   # a design file that the program can't open
             out.append(dict(repo=repo, path=path, inside=inside, kind=kind, note=d["placement_reason"], main=True))
             for s in results.parts(d.get("sheets") or ""):       # the other sheets of a schematic: the viewer needs them all
-                if not inside: out.append(dict(repo=repo, path=s[len(other) + 1:] if repo == other else s, inside="", kind=kind, note="", main=False))
+                s = s[len(other) + 1:] if repo == other else s
+                if inside: continue
+                if s in repo_tree(repo): out.append(dict(repo=repo, path=s, inside="", kind=kind, note="", main=False))
+                else: _missing.setdefault(r["id"], {})[repo, s] = None      # the main sheet names it, but the maker didn't upload it (p1078)
         _docs[r["id"]] = out
     return [d for d in _docs[r["id"]] if d["kind"] in kinds]
+
+def missing_sheets(r):
+    """a line of html about sheets that the schematic names but the repo doesn't have, or ''"""
+    documents_of(r); L = [os.path.basename(p) for _, p in _missing.get(r["id"], {})]
+    if not L: return ""
+    return (f'<p class="small mute">The schematic is incomplete: {len(L)} of its sheets {"is" if len(L) == 1 else "are"} missing in the '
+            f'maker\'s repo ({e(", ".join(L))}).</p>')
 
 def pin_of(r, repo):
     """the commit whose files the program has read"""
@@ -622,7 +632,7 @@ def schematic_cell(r):
     head = ('inside the design files — <a href="#kicanvas">open in the viewer above</a><br>'   # the viewer box sits above Schematic (d 08:45)
             '<span class="mute small">Also in the repo, not shown in the viewer:</span>' if viewer
             else 'inside the design files (no PDF or image)') + "<br>"
-    return head + "<br>".join(items) + more
+    return head + "<br>".join(items) + more + ("" if viewer else missing_sheets(r))
 
 def schematic_short(r):
     """Key-facts version of schematic_cell (d 10:22): for an `x` row, the head text and the source formats, no file links
@@ -1139,7 +1149,7 @@ def kicanvas_box(r):
             f'<button type="button" class="kcbtn">Open {what} in KiCanvas</button>'
             f'<p class="small mute">KiCanvas is an open-source KiCad viewer; opening it loads the viewer (≈480 KB) and the design files from GitHub. '
             f'Click a file below to show it; ↗ opens it on GitHub.</p>'
-            f'<ul class="links kcfiles">{items}</ul>{skip}<p class="kcstatus small mute"></p>'
+            f'<ul class="links kcfiles">{items}</ul>{skip}{missing_sheets(r)}<p class="kcstatus small mute"></p>'
             f'<div class="kcview" hidden></div></div>'
             f'<script type="module" src="../../kc-embed.js?v={_h(KC_JS)}"></script>')
 
@@ -1473,6 +1483,13 @@ SMT_SAYS = {"parts-identified": "every SMD part has a part number, and the footp
             "cpl-ready": "the footprints export a clean placement (CPL) file; not every SMD part has a part number yet",
             "needs-cleanup": "some footprints need fixing before a placement (CPL) file will list every part",
             "no-smd": "no surface-mount parts to place on the boards checked"}
+SMT_SAYS_NO_BOARD = {"parts-identified": "every SMD part has a part number, and {files} every SMD part",
+                     "cpl-ready": "{files} every SMD part; not every SMD part has a part number yet"}
+def smt_no_board(r):
+    """'BOM' or 'iBOM' if the grade doesn't come from a board but from that and the maker's placement files (p1182), else ''"""
+    a = ANSWERS[r["id"]]
+    return a["source"].replace(" | ", " and ") if a["grade"] and not any(g["board"] for g in GRADES.get(r["id"], [])) else ""
+
 def pn_kind(r):
     """which kind of part number the SMD parts have. The kinds rank equal (d, 2026-09-28 05:48)"""
     L = [g for g in GRADES.get(r["id"], []) if g["grade"] == "parts-identified"]
@@ -1500,7 +1517,7 @@ def smt_cell(r):
         return nd(smt_why_not(r))
     lab, pn = smt_of(r)
     placed = any(x["placement_files"] for x in GRADES.get(r["id"], []))
-    src = "from the board and the designer's placement files" if placed else "from the board"
+    src = f"from the {smt_no_board(r) or 'board'}" + (" and the designer's placement files" if placed else "")
     more = "" if g == "no-smd" else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
     return (f'{e(lab)}{f" ({e(pn)})" if pn else ""} <span class="mute small">· {src}{more}</span>')
 
@@ -1508,21 +1525,21 @@ def smt_box(r):
     g = ANSWERS[r["id"]]["grade"]; boards = [b for b in GRADES.get(r["id"], []) if b["board"] or b["grade"]]
     if (not g or g == "no-smd") and not any(b["grade"] not in ("", "no-smd") for b in boards):   # d 08:48: nothing to say without SMD parts
         return ""
-    lab, pn = smt_of(r); out = []
+    lab, pn = smt_of(r); out = []; alone = smt_no_board(r); pl = documents_of(r, "placement file")
+    says = SMT_SAYS_NO_BOARD.get(g, "").format(files="the designer's placement files name" if len(pl) > 1 else "the designer's placement file names") if alone else SMT_SAYS.get(g, "")
     if g:
-        out.append(f'<p style="margin:0 0 6px"><b>{e(lab)}</b>{f" ({e(pn)} part numbers)" if pn else ""}: <span class="mute">{e(SMT_SAYS.get(g, ""))}.</span></p>')
+        out.append(f'<p style="margin:0 0 6px"><b>{e(lab)}</b>{f" ({e(pn)} part numbers)" if pn else ""}: <span class="mute">{e(says)}.</span></p>')
     else:
         out.append(f'<p style="margin:0 0 6px">{nd(smt_why_not(r))}</p>')
     smd = sum(int(b["smd"] or 0) for b in boards); n = sum(bool(b["grade"]) for b in boards)
     if smd:
-        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} on {n} board{"s" if n != 1 else ""}.</p>')
+        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} ' + (f'in the {alone}; there is no board file to check' if alone else f'on {n} board{"s" if n != 1 else ""}') + '.</p>')
     say = lambda b: (e(SMT_LABEL.get(b["grade"], b["grade"])) if b["grade"] else nd(b["reason"])) + (f' <span class="mute small">— to improve: {e(b["improve"])}</span>' if b["improve"] and b["grade"] else "")
-    li = [f'<li>{e(b["board"]) if b["board"] else "from the placement files"}: {say(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
+    li = [f'<li>{e(b["board"]) if b["board"] else "all parts"}: {say(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
     if li:
         out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
-    pl = documents_of(r, "placement file")
     if pl:
-        why = lambda d: f' <span class="mute small">not used: {e(d["note"])}</span>' if d["note"] else ""
+        why = lambda d: f' <span class="mute small">not used: {e(d["note"])}</span>' if d["note"] and not alone else ""
         out.append('<p class="small mute" style="margin:6px 0 2px">The designer ships these placement files for machine assembly:</p><ul class="links">'
                    + "".join(f'<li><a href="{e(file_url(d["repo"], d["path"], pin_of(r, d["repo"])))}">{e(d["path"] + (" (" + d["inside"] + ")" if d["inside"] else ""))}</a>{why(d)}</li>' for d in pl) + "</ul>")
     out.append('<p class="small mute" style="margin:8px 0 0">Read from the design files only: part stock, rotations and '
@@ -1894,7 +1911,7 @@ def build_detail(r, by_maker, typemap, licmap):
         ("Layout files", nd(r["layout"])),
         ("BOM", bom_cell(r)),
         ("Board parts", board_parts_short(c) if c else not_counted),
-        ("Mounting read from", nd(source_text(r))),
+        ("Basis for the mounting", nd(source_text(r))),
         ("SMT assembly", smt_cell(r)),
         ("License (as recorded)", nd(r["license"], "blank — " + no_lic)),
         ("Build status", {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
