@@ -8,7 +8,7 @@
 
 Runs on the Mac, takes about 30 minutes, and changes nothing in the repo. One line for each part. The details are in
 .measure/full-check.txt, which git ignores. Exit code 1 if anything is wrong. A part that couldn't run counts as wrong."""
-import argparse, collections, csv, filecmp, glob, html, io, os, re, shutil, subprocess, sys, threading, time, urllib.parse
+import argparse, collections, csv, fcntl, filecmp, glob, html, io, os, re, shutil, subprocess, sys, threading, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); os.chdir(ROOT); sys.path.insert(0, HERE); sys.dont_write_bytecode = True
 import component_results as results, repofile
 WORK = ".measure/full-check"; REPORT = ".measure/full-check.txt"; TABLE = "eurorack-open-source.csv"
@@ -26,10 +26,19 @@ def container(*cmd): return run("docker/run.sh", *cmd)
 def names(L, most=8): L = list(L); return ", ".join(L[:most]) + (f" and {len(L) - most} more" if len(L) > most else "")
 def files(folder): return {os.path.relpath(os.path.join(d, f), folder) for d, _, F in os.walk(folder) for f in F if f != ".DS_Store"}
 
+def only_one():
+    """stops if another full check runs in this folder: both would use WORK, and one would delete the other's files (2026-12-27).
+    The lock goes away by itself when the program ends, however it ends"""
+    os.makedirs(".measure", exist_ok=True); f = open(".measure/full-check.lock", "w")
+    try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError: sys.exit("full_check.py: STOPPED, nothing was checked. Another full check is running in this folder. Wait until it has finished")
+    return f
+
 # Each part returns (wrong, fine): what is wrong, as short texts, and a text for the case that nothing is.
 def results_part(say):
     """1. the component program from nothing, and its results compared with those in the repo"""
-    shutil.rmtree(WORK, ignore_errors=True); os.makedirs(WORK)
+    if os.path.exists(WORK): shutil.rmtree(WORK)
+    os.makedirs(WORK)
     for step in (("fill_input.py", "--input", WORK + "/input"), ("update.py", "--input", WORK + "/input", "--output", WORK + "/results")):
         code, out = container("python3", "-B", "data/components/" + step[0], *step[1:]); say(out)
         if code: return [f"{step[0]} ended with an error"], ""
@@ -155,7 +164,7 @@ PARTS = [("1 results", results_part), ("2 tests", tests_part), ("3 table", table
 p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 p.add_argument("--site"); p.add_argument("--no-site", action="store_true"); p.add_argument("--against", default="origin/main"); p.add_argument("--only")
 if __name__ == "__main__":
-    args = p.parse_args(); start = time.time(); args.site = args.site and os.path.abspath(args.site); bad = []
+    args = p.parse_args(); lock = only_one(); start = time.time(); args.site = args.site and os.path.abspath(args.site); bad = []
     todo = [x for x in PARTS if (not args.only or x[0][0] in args.only.split(",")) and not (args.no_site and x[1] is site_part)]
     def one(name, part):
         L = details[name] = []
