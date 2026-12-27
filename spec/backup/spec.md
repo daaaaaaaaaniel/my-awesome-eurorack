@@ -14,6 +14,7 @@ It is still needed if the crawler keeps a Git clone of each repo. [The notes on 
 - **It doesn't depend on the component program.** d, 2026-12-23: 'I think ideally, features like caching and backups would be mostly independent from the spec.' But `backup` could be the same program as the download (d, 2026-12-24).
 - **What belongs in it:** the design files, the iBOMs, and every file that one of our answers was read from (d, 2026-12-22).
 - **Firmware stays out.** If a maker's repo goes down, we try to save the firmware from other people's copies (d, 2026-12-20).
+- **d decides on each file over 20 MB** (2026-12-27: 'if there are any other individual files that are excessively large (ie. more than 20 MB) then I want to know about it'). The script names these files apart and doesn't add them by itself.
 - **Files that are addressed to AI agents stay out.** [The notes on the crawler](../crawler/spec.md#what-d-has-decided) have the rule.
 
 ## What isn't solved
