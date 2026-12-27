@@ -1,0 +1,367 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	C1	1	47p	C050-024X044																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	C2, C3, C5, C6	4	100n	C050-024X044																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	C4	1	47u	E2,5-6																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	D1, D2	2	1N4148	DO35-7																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	IC1	1	CD4013N	DIL14																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	IC2	1	74LS14N  (or CD40106)	DIL14																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	WQP-PJ302M	WQP-PJ302M_JACK																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	JP1	1	POWER	PLD-16 (DS1021-2x8)																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	R1	1	100k	0204/7																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	R2, R3, R4, R5, R6, R7, R8, R9	8	220	0204/7																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	R10	1	1	0204/7																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	IC1, IC2	2	IC SOCKET	SCS-14 (DS1009-14AN)																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	Screw M3	2		M3*6																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	Flat Cable 10 PIN	1		DS1057-16-30 (FRC-16-30)																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	FC-16P Connector for flat cable	2	IDC-16F	IDC-16F (DS1016-16)																				
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	dSPLIT PCB v.0.2	1																						
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	dSPLIT PANEL	1																						
+motovilo/eurorack-diy	dSPLIT/DOC/DSPLIT_BOM_v0.2.xlsx	BOM	NUTS for JACKS	8																						
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	H1	1		6.223-PAD_CLEAR	0	1	yes			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	H7	1		6.223-PAD_X2	0	1	yes			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	H8	1		6.223-PAD_X4	0	1	yes			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	H9, H10	2		3,2-PAD_L	0	1	yes			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	U$2	1		LOGO_SPACE_002A	0	0	no			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	H2, H3, H4, H5, H6	5		6.223-PAD_FILL	0	1	yes			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.brd	board	U$1	1		DSPLIT	0	0	no			top														
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	FRAME1	1			0	0																		
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	H1	1		6.223-PAD_CLEAR	0	1																		
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	H7	1		6.223-PAD_X2	0	1																		
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	H8	1		6.223-PAD_X4	0	1																		
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	H9, H10	2		3,2-PAD_L	0	1																		
+motovilo/eurorack-diy	dSPLIT/PANEL/dSPLIT_fp_00.sch	schematic	H2, H3, H4, H5, H6	5		6.223-PAD_FILL	0	1																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	J1, J2, J3, J4, J5, J6, J7, J8	8	WQP-PJ302M_JACK	WQP-PJ302M_JACK	0	3	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	JP1	1	POWER	POWER_16	0	16	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	U$1	1		LOGO_SPACE_002	0	0	no			bottom														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	U$2	1		LOGO_1	0	0	no			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	C4	1	47u	E2,5-6	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	IC1	1	4013N	DIL14	0	14	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	C5, C6, C2, C3	4	100n	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	C1	1	47p	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	R2, R5, R6, R7, R8, R9, R3, R4	8	220	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	D2, D1	2	1N4148	DO35-7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	IC2	1	74LS14N	DIL14	0	14	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	R1	1	100k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.brd	board	R10	1	1	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8	8		WQP-PJ302M_JACK	0	3																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	FRAME1	1	sheet 1		0	0																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	JP1	1	POWER	POWER_16	0	16																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	C4	1	47u	E2,5-6	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	IC1, IC2	2		DIL14	0	14																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	C5, C6, C2, C3	4	100n	C050-024X044	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	C1	1	47p	C050-024X044	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	R2, R5, R6, R7, R8, R9, R3, R4	8	220	0204/7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	D2, D1	2	1N4148	DO35-7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	R1	1	100k	0204/7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT.sch	schematic	R10	1	1	0204/7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	J1, J2, J3, J4, J5, J6, J7, J8	8	WQP-PJ302M_JACK	WQP-PJ302M_JACK	0	3	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	JP1	1	POWER	POWER_16	0	16	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	U$1	1		LOGO_SPACE_002	0	0	no			bottom														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	U$2	1		LOGO_1	0	0	no			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	C4	1	47u	E2,5-6	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	IC1	1	4013N	DIL14	0	14	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	C5, C6, C2, C3	4	100n	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	C1	1	47p	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	R2, R5, R6, R7, R8, R9, R3, R4	8	220	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	D2, D1	2	1N4148	DO35-7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	IC2	1	74LS14N	DIL14	0	14	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	R1	1	100k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.brd	board	R10	1	1	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8	8		WQP-PJ302M_JACK	0	3																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	FRAME1	1	sheet 1		0	0																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	JP1	1	POWER	POWER_16	0	16																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	C4	1	47u	E2,5-6	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	IC1, IC2	2		DIL14	0	14																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	C5, C6, C2, C3	4	100n	C050-024X044	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	C1	1	47p	C050-024X044	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	R2, R5, R6, R7, R8, R9, R3, R4	8	220	0204/7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	D2, D1	2	1N4148	DO35-7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	R1	1	100k	0204/7	0	2																		
+motovilo/eurorack-diy	dSPLIT/PCB/DSPLIT_v0.2.sch	schematic	R10	1	1	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H1	1	OUT_L	6,223-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H2	1	OUT_R	6,223-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H3	1	GAIN	7.112-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H4	1	IN_L	11.43-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H5	1	IN_R	11.43-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	H6, H7	2	MOUNT	3,2-PAD_L	0	1	yes			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$2	1		OUTPUT_0.1	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$3, E$7	2		L	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$4, E$8	2		R	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$5	1		GAIN	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$6	1		SCALE-0.8M	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	E$9	1		INPUT	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	U$2	1		LOGO_SPACE_002A	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	U$1, U$3	2		CATSEYE3	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	U$4	1		ZLINEIN_6.35	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.brd	board	U$5	1		LOGO_1	0	0	no			bottom														
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	FRAME1	1			0	0																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H1	1	OUT_L	6,223-PAD	0	1																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H2	1	OUT_R	6,223-PAD	0	1																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H3	1	GAIN	7.112-PAD	0	1																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H4	1	IN_L	11.43-PAD	0	1																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H5	1	IN_R	11.43-PAD	0	1																		
+motovilo/eurorack-diy	zLINEIN/PANEL/zLineIn_fp_00.sch	schematic	H6, H7	2	MOUNT	3,2-PAD_L	0	1																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	IC1, IC3	2	NE5532	DIL08_	0	8	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R5, R6, R9, R10, R7, R8, R11, R12	8	22k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R1, R2	2	1k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	J2	1	IN_R	NMJ6HC-S	0	6	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	C17, C18, C19, C20	4	100n	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R15	1	100k	3RP/1610G	0	6	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	J6	1	INT_OUT	10X04MTA	0	4	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	J1	1	IN_L	NMJ6HC-S	0	6	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	C15, C16	2	10u	E2,5-5	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	C5, C6, C7, C8, C11, C12	6	22p	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	J3, J4	2	WQP-PJ302M_JACK	WQP-PJ302M_JACK	0	3	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R18, R19	2	220	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	C1, C2, C3, C4	4	470	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R3, R4	2	1K	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R13, R14	2	10k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	IC2	1	TL072	DIL08_	0	8	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	C9, C10	2	470n	C075-032X103	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R16, R17	2	470k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	J5	1	POWER	POWER_10	0	10	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R22, R23	2	47	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R24, R25	2	1	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	D1, D2	2	1n4004	DO41-7.6	0	2	yes			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	U$2	1		LOGO_SPACE_002	0	0	no			top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.brd	board	R26, R27	2	opt	0204/7	0	2	yes		optional	top														
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	IC1, IC3	2	NE5532	DIL08_	0	8																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R5, R6, R9, R10, R7, R8, R11, R12	8	22k	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R1, R2	2	1k	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	J2	1	IN_R	NMJ6HC-S	0	6																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	C17, C18, C19, C20	4	100n	C050-024X044	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R15	1	100k	3RP/1610G	0	6																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	FRAME1	1	zLINEIN v.0.2		0	0																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	J6	1	INT_OUT	10X04MTA	0	4																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	J1	1	IN_L	NMJ6HC-S	0	6																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	C15, C16	2	10u	E2,5-5	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	C5, C6, C7, C8, C11, C12	6	22p	C050-024X044	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	J3, J4	2		WQP-PJ302M_JACK	0	3																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R18, R19	2	220	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	C1, C2, C3, C4	4	470	C050-024X044	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R3, R4	2	1K	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R13, R14	2	10k	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	IC2	1	TL072	DIL08_	0	8																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	C9, C10	2	470n	C075-032X103	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R16, R17	2	470k	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	J5	1	POWER	POWER_10	0	10																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R22, R23	2	47	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R24, R25	2	1	0204/7	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	D1, D2	2	1n4004	DO41-7.6	0	2																		
+motovilo/eurorack-diy	zLINEIN/PCB/v.0.3a/zLineIn_v.0.3a.sch	schematic	R26, R27	2	opt	0204/7	0	2			optional															
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C1 - C4	4	470	C050-024X044										810-FG28C0G1H471JNT6	445-173500-1-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C5 - C8, C11, C12	6	22p	C050-024X044										810-FG28C0G1H220JNT6	45-173485-1-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C9, C10	2	470n	C075-032X103										594-2222-371-12474	BFC237112474-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C13, C14	2	47u NP	E2,5-7										647-UEP1E470MED	493-14976-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C15, C16	2	10u	E2,5-5										647-USR1E100MDD1TP	493-15999-1-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C17 - C20	4	100n	C050-024X044										810-FG28X7R1H104KNT6	445-173588-1-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	C21, C22	2	100n	C0805										603-CC805KRX7R9BB104	311-1140-1-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	D1, D2	2	1n4004	DIODE										833-1N4004-TP	1N4004-TPMSCT-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	IC1-IC3*	3	DIP-8											517-4808-3000-CP	3M5461-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	IC1, IC3	2	NE5532AP	DIL08										595-NE5532AP	296-7040-5-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	IC2	1	TL072ACP	DIL08										595-TL072ACP	296-7190-5-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	J1, J2	2	IN_L, IN_R	6.3mm Stereo Jack with switch, long contactsNYS219										568-NYS219										
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	J3, J4	2	WQP-PJ302M_JACK	WQP-PJ302M_JACK																				
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	J5	1	POWER											517-9612106404AR	3M9460-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	J6	1	INT_OUT	10X04MTA										571-6404564	A1922-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	JP1	2	Bypass Cap's	2X02										517-929665-01-02-EU	3M156306-04-ND									the quantity is 2, but there are 1 references
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R1-R4	4	1k	0204/7										603-MFR-25FBF52-1K	1.00KXBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R5-R12	8	22k	0204/7										603-MFR-25FBF52-22K	22.1KXBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R13, R14	2	10k	0204/7										603-MFR-25FBF52-10K	10.0KXBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R15	1	100k	3RP/1610G											PDB182-K220K-104B-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R16, R17	2	470k	0204/7										603-MFR-25FBF52-470K	475KXBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R18, R19	2	220	0204/7										603-MFR-25FBF52-220R	221XBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R20, R21, R26*, R27*	4	100k	0204/7										603-MFR-25FBF52-100K	100KXBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R22, R23	2	47	0204/7										603-MFR-25FBF52-47R	47.5XBK-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	R24, R25	2	1	0204/7										603-MFR-25FBF52-1R	RNF14FTD1R00CT-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	Potentiometer Knob	1													1722-1047-ND									
+motovilo/eurorack-diy	zLINEIN/zLINEIN_v.03a_BOM.pdf	BOM	Jumper	2													S9001-ND									
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	H1	1	OUT_L	6,223-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	H2	1	OUT_R	6,223-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	H3	1	GAIN	7.112-PAD	0	1	yes			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	H6, H7	2	MOUNT	3,2-PAD_L	0	1	yes			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$3, E$7	2		L	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$4, E$8	2		R	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$5	1		GAIN	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$6	1		SCALE-0.8M	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	U$2	1		LOGO_SPACE_002A	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$10	1		INPUT	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	E$11	1		OUTPUT_0.1	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	U$1	1		ZOUT	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	U$5, U$6	2		CATSEYE2	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.brd	board	U$3	1		LOGO_1	0	0	no			bottom														
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.sch	schematic	FRAME1	1			0	0																		
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.sch	schematic	H1	1	OUT_L	6,223-PAD	0	1																		
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.sch	schematic	H2	1	OUT_R	6,223-PAD	0	1																		
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.sch	schematic	H3	1	GAIN	7.112-PAD	0	1																		
+motovilo/eurorack-diy	zOUT/PANEL/zOUT_fp_00a.sch	schematic	H6, H7	2	MOUNT	3,2-PAD_L	0	1																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	IC1	1	NE5532	DIL08	0	8	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R8, R9	2	4.7k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R11, R10	2	10k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R16, R18, R17, R19	4	47	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J7	1	OUT R	NMJ6HC-S	0	6	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	C3, C4	2	100n	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R5	1	100k	3RP/1610G	0	6	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R4, R3	2	1M	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J3	1	INT IN	10X04MTA	0	4	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J6	1	OUT L	NMJ6HC-S	0	6	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R1, R2	2	1	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	D1, D2	2	1n4004	DO41-7.6	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	C5, C6	2	47u	E2,5-5	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	C9, C10, C2, C1	4	47u NP	E2,5-6	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R14, R15	2	100k	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	C7, C8	2	47p	C050-024X044	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R6, R7	2	opt	0204/7	0	2	yes		optional	top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J1	1	IN L	WQP-PJ302M_JACK	0	3	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J2	1	IN R	WQP-PJ302M_JACK	0	3	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	R12, R13	2	100	0204/7	0	2	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	JP1	1	CONTROL	1X10	0	10	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	U$2	1		LOGO_SPACE_002	0	0	no			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.brd	board	J4	1	POWER	POWER_10	0	10	yes			top														
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	IC1	1	NE5532	DIL08	0	8																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R8, R9	2	4.7k	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R11, R10	2	10k	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R16, R18, R17, R19	4	47	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J7	1	OUT R	NMJ6HC-S	0	6																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	C3, C4	2	100n	C050-024X044	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R5	1	100k	3RP/1610G	0	6																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	FRAME1	1			0	0																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R4, R3	2	1M	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J3	1	INT IN	10X04MTA	0	4																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J6	1	OUT L	NMJ6HC-S	0	6																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R1, R2	2	1	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	D1, D2	2	1n4004	DO41-7.6	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	C5, C6	2	47u	E2,5-5	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	C9, C10, C2, C1	4	47u NP	E2,5-6	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R14, R15	2	100k	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	C7, C8	2	47p	C050-024X044	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R6, R7	2	opt	0204/7	0	2			optional															
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J1	1	IN L	WQP-PJ302M_JACK	0	3																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J2	1	IN R	WQP-PJ302M_JACK	0	3																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	R12, R13	2	100	0204/7	0	2																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	JP1	1	CONTROL	1X10	0	10																		
+motovilo/eurorack-diy	zOUT/PCB/zOUT_v.1.0.sch	schematic	J4	1	POWER	POWER_10	0	10																		
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R1, R2	2	1	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R12, R13	2	100	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R5	1	100k	3RP/1610G															16mm Potentiometer two level					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R14, R15	2	100k	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	C3, C4	2	100n	C050-024X044															CAPACITOR MLCC PITCH=5mm					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R10, R11	2	10k	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R3, R4	2	1M	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	DIODE	2	1n4004	D1, D2															DIODE					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R8, R9	2	4.7k	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R16, R17, R18, R19	4	47	0204/7															RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	C7, C8	2	47p	C050-024X044															CAPACITOR MLCC PITCH=5mm					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	C5, C6	2	47u 25V	E2,5-5															POLARIZED CAPACITOR, European symbol					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	C1, C2, C9, C10	4	47u NP	E2,5-6															POLARIZED CAPACITOR, European symbol					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	JP1	1	CONTROL	1X10					not fitted										Do Not Place - НЕ ПАЯТЬ!					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J1	1	IN L	WQP-PJ302M_JACK																				
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J2	1	IN R	WQP-PJ302M_JACK																				
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J3	1	INT IN	10X04MTA															AMP connector					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	IC1	1	NE5532	DIL08															OP AMP					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J6	1	OUT L	NMJ6HC-S															1/4" TRS JACK CONNECTOR					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J7	1	OUT R	NMJ6HC-S															1/4" TRS JACK CONNECTOR					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	J4	1	POWER	2x5															PIN HEADER 2.54mm					
+motovilo/eurorack-diy	zOUT/zOUT_v.1.0_BOM.pdf	BOM	R6, R7	2	opt (100к)	0204/7					optional										RESISTOR MF 1/4W					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16	16	I/O Jacks																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	S1, S2, S3, S4, S5, S6, S7, S8	8	PS850L																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	S1, S2, S3, S4, S5, S6, S7, S8	8	SWITCH CAP D6mm*L6mm																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP1	1																						
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP2	1																						
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP3	1																						
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	C1, C2, C7	4	47p																					the quantity is 4, but there are 3 references
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	C3, C4, C6, C7	4	220n																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	C9, C10	2	100uF 25V																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	C11, C12, C13, C14	4	100n																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	C15, C16, C17, C18	4	100n																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	D1, D2	2	1n4004																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	IC1, IC3	2	TL072																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	IC2, IC4	2	NE5532																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	J1, J2, J3	3	MTA04-100																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		3	MTA04-100 wire housing																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		3	MTA04-100 wire housing cover																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	J4	1	POWER																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP1		1																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP2		1																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	JP3		1																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10																							
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	R11, R12, R25, R26	4	16k																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	R13, R14, R27, R28	4	470k																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	R15, R17, R29, R32	4	220																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM	R33, R34	2	1																					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		4		Brass Standoff Spacer M3 Male x M3 Female -5mm Thread 10mm															BRASS PCB SPACER M3*10					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		4		Brass Standoff Spacer M3 Male x M3 Female -5mm Thread 12mm															BRASS PCB SPACER M3*12					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		4																	WASHER M3*1					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		4																	HEX NUT M3					
+motovilo/eurorack-diy	zSUM-4/doc/zSum_4_rev_A_BOM.pdf	BOM		4																	A2 ALLEN SCREW M3*6					
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S5	1	MIX PAD	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S7	1	OUT PAD	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S8	1	MON SEL	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	J1, J2, J9, J10, J13, J14, J3, J4, J5, J6, J7, J8, J11, J12, J15, J16	16		WQP_PJ_301BM	0	4	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S1	1	MUTE 1	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S2	1	MUTE 2	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S3	1	MUTE 3	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S4	1	MUTE 4	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	S6	1	AUX MUTE	9077-2	0	6	yes			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	U$2, U$3, U$4, U$1	4		3,2_NEW	0	0	no			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	JP1	1		1X16_	0	16	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	JP2	1		1X10_	0	10	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	JP3	1		1X04	0	4	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.brd	board	U$6	1		LOGO_SPACE_002	0	0	no			top														
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S5	1	MIX PAD	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S7	1	OUT PAD	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S8	1	MON SEL	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	J1, J2, J9, J10, J13, J14, J3, J4, J5, J6, J7, J8, J11, J12, J15, J16	16		WQP_PJ_301BM	0	4																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	FRAME1	1			0	0																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S1	1	MUTE 1	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S2	1	MUTE 2	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S3	1	MUTE 3	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S4	1	MUTE 4	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	S6	1	AUX MUTE	9077-2	0	6																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	JP1	1		1X16_	0	16																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	JP2	1		1X10_	0	10																		
+motovilo/eurorack-diy	zSUM-4/io_board/zSum_4_io_board_rev_A.sch	schematic	JP3	1		1X04	0	4																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	C9, C10	2	100uF	E2,5-6	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	D1, D2	2	1n4004	DO41-7.6	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	R1, R2, R3, R4, R5, R16, R18, R19, R22, R6, R7, R8, R9, R10, R30, R31, R21, R24, R20, R23	20	47k	0207/7	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	IC2, IC4	2	NE5532	DIL08	0	8	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	R15, R17, R29, R32	4	220	0207/7	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	C1, C2, C5, C8	4	47p	C025-025X050	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	IC1, IC3	2	TL072	DIL08	0	8	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	C3, C4, C6, C7	4	220n	C050-025X075	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	R13, R14, R27, R28	4	470k	0207/7	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	C11, C12, C13, C14	4	100n	C050-025X075	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	R33, R34	2	1	0207/7	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	J1	1	IN 5	10X04MTA	0	4	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	R11, R12, R25, R26	4	16k	0207/7	0	2	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	J3	1	MON OUT	10X04MTA	0	4	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	J2	1	AUX 2	10X04MTA	0	4	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	U$2, U$3, U$4, U$1, U$5, U$6	6		3,2_NEW	0	0	no			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	JP1	1		1X16_	0	16	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	JP2	1		1X10_	0	10	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	JP3	1		1X04	0	4	yes			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	U$8	1		LOGO_SPACE_002	0	0	no			top														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	U$7	1		LOGO_SPACE_002	0	0	no			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	C15, C16, C17, C18	4	100n	C1206	2	0	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.brd	board	J4	1	POWER	POWER_10M	0	10	yes			bottom														
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	C9, C10	2	100uF	E2,5-6	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	D1, D2	2	1n4004	DO41-7.6	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	R1, R2, R3, R4, R5, R16, R18, R19, R22, R6, R7, R8, R9, R10, R30, R31, R21, R24, R20, R23	20	47k	0207/7	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	IC2, IC4	2	NE5532	DIL08	0	8																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	R15, R17, R29, R32	4	220	0207/7	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	C1, C2, C5, C8	4	47p	C025-025X050	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	IC1, IC3	2	TL072	DIL08	0	8																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	C3, C4, C6, C7	4	220n	C050-025X075	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	R13, R14, R27, R28	4	470k	0207/7	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	C11, C12, C13, C14	4	100n	C050-025X075	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	R33, R34	2	1	0207/7	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	J1	1	IN 5	10X04MTA	0	4																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	R11, R12, R25, R26	4	16k	0207/7	0	2																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	J3	1	MON OUT	10X04MTA	0	4																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	FRAME1, FRAME2	2	zSUM-4 mainboard sheet 2		0	0																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	J2	1	AUX 2	10X04MTA	0	4																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	JP1	1		1X16_	0	16																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	JP2	1		1X10_	0	10																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	JP3	1		1X04	0	4																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	C15, C16, C17, C18	4	100n	C1206	2	0																		
+motovilo/eurorack-diy	zSUM-4/mainboard/zSum_4_mainboard_rev_A.sch	schematic	J4	1	POWER	POWER_10M	0	10																		

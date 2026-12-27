@@ -1,0 +1,16 @@
+board	qty	references	value	footprint
+svf	4	C1, C5, C7, C8	100n	Rebel:C0603
+svf	4	C2, C3, C4, C6	560p	Rebel:C0603
+svf	2	C9, C10	220p	Rebel:C0603
+svf	1	D1	BAT54S	diode:SOT23
+svf	1	D2	BAT54A	diode:SOT23
+svf	1	IC1	SSM2164S	ssm2164:SOIC16N
+svf	1	IC2	TL074	linear:SO14
+svf	3	R1, R14, R15	100k	Rebel:0603
+svf	1	R2	5k1	Rebel:0603
+svf	4	R3, R6, R8, R11	510R	Rebel:0603
+svf	5	R4, R5, R7, R9, R10	33k	Rebel:0603
+svf	1	R12	51k	Rebel:0603
+svf	1	R13	1M	Rebel:0603
+svf	1	SV1		con-lstb:MA06-1
+svf	2	SV2, SV3		con-lstb:MA03-1

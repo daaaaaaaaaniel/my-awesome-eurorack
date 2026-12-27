@@ -1,0 +1,69 @@
+board	qty	references	value	footprint	PACKAGE	MPN	OC_NEWARK	OC_FARNELL	SUPPLIER	MF
+Expander	4	C1, C32, C33, C34	4u7	Rebel:C0603						
+Expander	28	C2, C3, C4, C5, C7, C8, C9, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C120	100n	Rebel:C0603						
+Expander	1	C6	2u2	Rebel:C0603						
+Expander	2	C10, C11	20pF	Rebel:C0603						
+Expander	3	C121, C122, C802	47u	Rebel:CPOL-5						
+Expander	2	C803, C804	1u	Rebel:C0603						
+Expander	1	CN1		Rebel:JST-B3B-PH-KL						
+Expander	2	D2, D3		SparkFun:SMA-DIODE						
+Expander	2	F2, F3	PTCSMD	SparkFun:PTC-1206						
+Expander	1	JP2		pinhead:1X03						
+Expander	18	JP6, JP7, JP8, JP9, JP10, JP11, JP12, JP13, JP14, JP15, JP16, JP17, JP18, JP19, JP20, JP23, JP24, JP25		pinhead:1X04						
+Expander	16	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16		Rebel:LED3MM						
+Expander	16	P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16	THONKICONN	Rebel:THONKICONN						
+Expander	2	R1, R28	10K	Rebel:0603						
+Expander	19	R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R21, R122	1k	Rebel:0603						
+Expander	2	R22, R23	560R	Rebel:0603						
+Expander	1	R26	2k2	Rebel:0603						
+Expander	1	R121	330R	Rebel:0603						
+Expander	1	T1	2N3904	transistor:TO92						
+Expander	1	U1	MAX11300GTLTQFP	Rebel:TQFP48						
+Expander	1	U2	STM32F100CBT6B	Rebel:QFP50P900X900X160-48N	LQFP-48	STM32F100CBT6B	86R1308	1838512	STMircroelectronics	
+Expander	1	U3	TLC5946	Rebel:TSSOP28						
+Expander	1	U4	LM317	v-reg:SOT223						
+Expander	1	U5	NCP702	Rebel:TSOP-5						
+Expander	1	U$2	M08X2	SparkFun:2X8						
+Expander	1	X2	53048-05	con-molex:53048-05		53048-0510	57H4722	9732926		MOLEX
+Expander	1	X3	53047-02	con-molex:53047-02		53047-0210	57H4701	9733051		MOLEX
+Expander	1	Y2	8MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P				
+ExpanderBottom	1	5O	CON-JST_PH_5W	Rebel:CON-JST_PH_5W						
+ExpanderBottom	4	C1, C32, C33, C34	4u7	Rebel:C0603						
+ExpanderBottom	26	C2, C3, C4, C5, C7, C8, C9, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C28, C29, C30, C31, C120	100n	Rebel:C0603						
+ExpanderBottom	1	C6	2u2	Rebel:C0603						
+ExpanderBottom	2	C10, C11	20pF	Rebel:C0603						
+ExpanderBottom	3	C121, C122, C802	47u	Rebel:CPOL-5						
+ExpanderBottom	2	C803, C804	1u	Rebel:C0603						
+ExpanderBottom	1	CN1		Rebel:JST-B3B-PH-KL						
+ExpanderBottom	1	JP1	M05X2PTH	SparkFun:AVR_ICSP						
+ExpanderBottom	9	JP15, JP16, JP17, JP18, JP19, JP20, JP23, JP24, JP25		pinhead:1X04						
+ExpanderBottom	1	Q1	SI2309CDS	transistor-small-signal:SOT23				1779264		
+ExpanderBottom	1	Q2	BSS123	transistor-small-signal:SOT23				1843725		
+ExpanderBottom	2	R1, R28	10K	Rebel:0603						
+ExpanderBottom	19	R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R21, R122	1k	Rebel:0603						
+ExpanderBottom	2	R22, R23	560R	Rebel:0603						
+ExpanderBottom	1	R26	2k2	Rebel:0603						
+ExpanderBottom	1	R121	330R	Rebel:0603						
+ExpanderBottom	1	U1	MAX11300GTLTQFP	Rebel:TQFP48						
+ExpanderBottom	1	U2	STM32F100CBT6B	Rebel:QFP50P900X900X160-48N	LQFP-48	STM32F100CBT6B	86R1308	1838512	STMircroelectronics	
+ExpanderBottom	1	U3	TLC5946	Rebel:TSSOP28						
+ExpanderBottom	1	U4	LM317	v-reg:SOT223						
+ExpanderBottom	1	U5	NCP702	Rebel:TSOP-5						
+ExpanderBottom	1	X2	53048-05	con-molex:53048-05		53048-0510	57H4722	9732926		MOLEX
+ExpanderBottom	1	Y2	8MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P				
+MidiExpansion	1	BUS		Rebel:JST-B3B-PH-KL						
+MidiExpansion	2	C1, C6	100n	Rebel:C050-024X044						
+MidiExpansion	1	C2	47u 16v	Rebel:E5-6						
+MidiExpansion	1	C3	100n 16v	Rebel:C050-024X044						
+MidiExpansion	1	C4	47u 10v	Rebel:E5-6						
+MidiExpansion	1	D1	1N4148DO35-7	diode:DO35-7						
+MidiExpansion	1	IC1	74AC14N	74xx-eu:DIL14						
+MidiExpansion	1	IC2	6N137	optocoupler:DIL08		6N137	52M1895	1328376		
+MidiExpansion	1	IC3	7805L	linear:TO92						
+MidiExpansion	8	L1, L2, L3, L4, L5, L6, L7, L8	INDUCTOR	Rebel:0603						
+MidiExpansion	2	LED1, LED2		Rebel:LED3MM						
+MidiExpansion	4	MIDI_IN, MIDI_OUT, MIDI_OUT1, MIDI_THRU	THONKICONN_STEREO	Rebel:THONKICONN_STEREO						
+MidiExpansion	1	PWR	M05X2PTH	SparkFun:AVR_ICSP						
+MidiExpansion	7	R1, R3, R4, R5, R6, R9, R10	220R	Rebel:0204/7						
+MidiExpansion	1	R2	10k	Rebel:0204/7						
+MidiExpansion	2	R7, R8	510R	Rebel:0204/7						

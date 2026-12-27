@@ -1,0 +1,30 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	U11	PT2399	DIL16	chip	THT			0	16	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	6	C76, C77, C78, C79, C85, C1	0.1 uf	C050-025X075	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	12	R53, R54, R55, R56, R57, R8, R9, R16, R19, R20, R21, R10	10k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	C80, C82	1 nf	C050-025X075	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	C81, C83	10 nf	C050-025X075	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	6	C84, C6, C4, C10, C13, C14	47uf	E2,5-6E	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	R1, R3	1M	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	R2, R6	1K	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	INPUT, OUTPUT	THONKICONNNEW	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	U5	THONKICONNNEW	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	U2, U4	TL072	DIL08-SML	chip	THT			0	8	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	R4, R5	22k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	R7, R12	100k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	5	C2, C3, C5, C9, C7	1uf	C050-025X075	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	R60	47k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	R61, R13	1k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	C86	1 uF	C050-025X075	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	DELAY	250-500k	EVUFXL	panel hardware	THT			0	5	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	4	DEPTH, FEEDBACK, MIX, GAIN	100k	EVUFXL	panel hardware	THT			0	5	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	PH5		VT900	unknown	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	WAVE	5k	EVUFXL	panel hardware	THT			0	5	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	SPEED	1m	EVUFXL	panel hardware	THT			0	5	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	LED1, LED2		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	2	LED3, LED4		LED5MM	panel hardware	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	POWER		MA05-2	panel hardware	THT			0	10	yes			bottom																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	IC3	78l09	78LXX	other	THT			0	3	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	D1	1N4001	DO41-10	other	THT			0	2	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	IC1	78l05	78LXX	other	THT			0	3	yes			top																	no			
+p935	Eurorack/Menu de Secreciones/PCB Files/VF_MDS_PCB.brd	board	1	U$2	T-80-T-SPDT-ON-OFF-ON	M9040P	panel hardware	THT			0	3	yes			top																	no			

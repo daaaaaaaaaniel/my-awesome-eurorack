@@ -1,0 +1,172 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+loglow/uClouds_SE	uClouds_SE_Assembly_Template.brd	board	E$1, E$2	2		M2.5-HOLE	0	9				top														
+loglow/uClouds_SE	uClouds_SE_Button_Shim.brd	board	E$1	1		TL1265-HOLES	0	0				top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	J10, J2, J7, J9, J5, J4, J8, J6, J1, J3, J11, J12	12	JACK-THONKICONN	THONKICONN	0	3	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	P6, P5, P4, P7, P2, P1	6	10k	POT-R0904N	0	5	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	HOLE2, HOLE1	2	HOLE	M2.5-HOLE	0	9	no			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	H1, H2, H3, H4	4	HEADER-2X5-PTH-0.1	PTH-0.1-2X5-MALE	0	10	yes			bottom														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	S3, S2	2	SPST-PTH	TL1105	0	4	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	D1, D2, D3, D4	4	LED-DUAL-PTH	LED-T1-3	0	3	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	S1	1	SPST-LED	TL1265	0	6	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	DS1, DS2, DS3, DS4	4	LED-SPACER	LED-SPACER	0	0	no			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.brd	board	P3	1	A50k	POT-RK1109G	0	8	yes			top														
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	P6, P5, P4, P7, P2, P1	6	10k	POT-R0904N	0	5																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	J10, J7, J9, J5, J4, J8, J6, J1, J3, J2, J11, J12	12		THONKICONN	0	3																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	HOLE2, HOLE1	2		M2.5-HOLE	0	9																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	H1, H2, H3, H4	4		PTH-0.1-2X5-MALE	0	10																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	FRAME1	1			0	0																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	S3, S2	2		TL1105	0	4																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	D1, D2, D3, D4	4		LED-T1-3	0	3																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	S1	1		TL1265	0	6																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	DS1, DS2, DS3, DS4	4		LED-SPACER	0	0																		
+loglow/uClouds_SE	uClouds_SE_Control_Board.sch	schematic	P3	1	A50k	POT-RK1109G	0	8																		
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	D1 D2 D3 D4	4									Kingbright				754-1221-ND		Part Number: WP3VEGW		LED GRN/RED DIFF 3MM ROUND T/H					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	DS1 DS2 DS3 DS4	4									Essentra				RPC4261-ND		Part Number: LEDM-2-08		LED SPACER 3MM T-1 BLACK 8MM					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	H1 H2 H3 H4	4									Amphenol FCI				609-3236-ND		Part Number: 67997-210HLF		CONN HEADER 10POS .100 STR 15AU					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9 J10 J11 J12	12									Wenzhou QingPu						Part Number: WQP-PJ398SM		3.5MM JACK VERTICAL PCB MOUNT					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	P1 P2 P4 P5 P6 P7	6									Song Huei						Part Number: R0904N-B10K,L-25KQ/LWS		POT 9MM LINEAR B10K					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	P3	1									Song Huei						Part Number: RK1109G-A50K,L-25KC		POT 9MM AUDIO A50K DUAL GANG					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	S1	1									E-Switch				EG4967-ND		Part Number: TL1265GQSCLR		SWITCH TACTILE SPST-NO 0.05A 12V					
+loglow/uClouds_SE	uClouds_SE_Control_Board_BOM.csv	BOM	S2 S3	2									E-Switch				EG1865-ND		Part Number: TL1105DF160Q		SWITCH TACTILE SPST-NO 0.05A 12V					
+loglow/uClouds_SE	uClouds_SE_Front_Panel.brd	board	E$3	1		NEG-OUT-L	0	0				top														
+loglow/uClouds_SE	uClouds_SE_Front_Panel.brd	board	E$4	1		NEG-OUT-R	0	0				top														
+loglow/uClouds_SE	uClouds_SE_Hardware_BOM.csv	BOM		1																	Button Shim, FR-4, Black, 1.2 mm					
+loglow/uClouds_SE	uClouds_SE_Hardware_BOM.csv	BOM		1																	Micro Knob, T18 Shaft, Black					
+loglow/uClouds_SE	uClouds_SE_Hardware_BOM.csv	BOM		12																	Thonkiconn Knurled Nut, Steel, M6					
+loglow/uClouds_SE	uClouds_SE_Hardware_BOM.csv	BOM		2																	Threaded Hex Standoff, Brass, M2.5 x 11 mm					
+loglow/uClouds_SE	uClouds_SE_Hardware_BOM.csv	BOM		4																	Standoff Screw, Button Head, Hex Socket, M2.5 x 6 mm					
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	HOLE1, HOLE2	2	HOLE	M2.5-HOLE	0	9	no			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	H1, H2, H4, H3	4	HEADER-2X5-PTH-0.1-FLIP	PTH-0.1-2X5-FEMALE	0	10	yes			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	H5	1	HEADER-2X5-PTH-0.05-SHROUDED	PTH-0.05-2X5-SHROUDED	0	10	yes			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	H7	1	HEADER-2X5-PTH-0.1-SHROUDED	PTH-0.1-2X5-SHROUDED	0	10	yes			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U2	1	STM32F405-LQFP-64	LQFP-64	64	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C5, C10	2	2.2u	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	X2	1	8MHz	CRYSTAL-ABM3	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C22, C23, C12, C8, C37, C28	6	18p	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U1	1	WM8731-SSOP-28	SSOP-28	28	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C15, C4, C21, C26, C2, C41, C27, C42, C43	9	10u	ELECTRO-SMD-4.3MM	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C13, C7, C14, C19, C18, C24, C20, C9, C11, C17, C36, C49, C55, C35, C34, C32, C33, C53, C47, C50, C1	21	0.1u	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	X1	1	12.288MHz	CRYSTAL-ABM3	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R4, R5	2	2.2k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	D1, D2	2	DIODE-SOD123	SOD-123	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C44, C52, C48, C51, C54	5	47u	ELECTRO-SMD-6.6MM	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C25, C3, C6, C16	4	1u	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U8, U9	2	LM1117-SOT-223	SOT-223	4	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R45	1	4.7R	1206-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U10	1	ZENER-SOT-23	SOT-23	3	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R54, R31	2	470R	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U5	1	MCP6002-MSOP-8	MSOP-8	8	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U4	1	MCP6004-TSSOP-14	TSSOP-14	14	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R8, R6, R44, R42, R7, R43, R20, R12	8	100k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R11, R9, R34, R32, R33	5	200k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R16, R30	2	66.5k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C31, C29, C40, C38, C30, C39	6	1n	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R14, R28, R29	3	33k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R10	1	180k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R15	1	47k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U3, U7	2	TL072-TSSOP-8	TSSOP-8	8	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	Q2, Q1	2	NPN-SOT23-BEC	SOT-23	3	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R21, R13, R1	3	10k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R25, R27, R19, R18	4	39k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R26, R17, R48, R46, R49, R47	6	5.6k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R23, R22	2	1k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R24, R35, R36, R37, R38, R39, R40, R41	8	68R	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U6	1	HC595	TSSOP-16	16	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R50, R53	2	22k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R52, R51	2	3.3k	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	C45, C46	2	220p	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$1, U$3, U$6	3		FIDUCIAL	0	0	no			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	R2, R3	2	100R	0603-NP	2	0	yes			top														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	H6	1	HEADER-1X2	PTH-0.1-1X2	0	2	yes			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$4	1		LOGO-OSH	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$5	1		LOGO-CC	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$7	1		LOGO-REV	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$2	1		LOGO-OSHW	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$9	1		LOGO-TD	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$8	1		LOGO-SN	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$10	1		LOGO-PN	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.brd	board	U$11	1		LOGO-QC	0	0	no			bottom														
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	HOLE1, HOLE2	2		M2.5-HOLE	0	9																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	H1, H2, H4, H3	4	HEADER-2X5-PTH-0.1-FLIP	PTH-0.1-2X5-FEMALE	0	10																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	FRAME1, FRAME2, FRAME3, FRAME4, FRAME5	5			0	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	H5	1	HEADER-2X5-PTH-0.05-SHROUDED	PTH-0.05-2X5-SHROUDED	0	10																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	H7	1		PTH-0.1-2X5-SHROUDED	0	10																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U2	1		LQFP-64	64	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C5, C10	2	2.2u	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	X2	1	8MHz	CRYSTAL-ABM3	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C22, C23, C12, C8, C37, C28	6	18p	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U1	1	WM8731-SSOP-28	SSOP-28	28	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C15, C4, C21, C26, C2, C41, C27, C42, C43	9	10u	ELECTRO-SMD-4.3MM	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C13, C7, C14, C19, C18, C24, C20, C9, C11, C17, C36, C49, C55, C35, C34, C32, C33, C53, C47, C50, C1	21	0.1u	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	X1	1	12.288MHz	CRYSTAL-ABM3	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R4, R5	2	2.2k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	D1, D2	2		SOD-123	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C44, C52, C48, C51, C54	5	47u	ELECTRO-SMD-6.6MM	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C25, C3, C6, C16	4	1u	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U8, U9	2	LM1117-SOT-223	SOT-223	4	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R45	1	4.7R	1206-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U10, Q1	2		SOT-23	3	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R54, R31	2	470R	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U5	1		MSOP-8	8	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U4	1		TSSOP-14	14	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R8, R6, R44, R42, R7, R43, R20, R12	8	100k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R11, R9, R34, R32, R33	5	200k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R16, R30	2	66.5k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C31, C29, C40, C38, C30, C39	6	1n	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R14, R28, R29	3	33k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R10	1	180k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R15	1	47k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U3, U7	2		TSSOP-8	8	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	Q2	1	NPN-SOT23-BEC	SOT-23	3	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R21, R13, R1	3	10k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R25, R27, R19, R18	4	39k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R26, R17, R48, R46, R49, R47	6	5.6k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R23, R22	2	1k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R24, R35, R36, R37, R38, R39, R40, R41	8	68R	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	U6	1		TSSOP-16	16	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R50, R53	2	22k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R52, R51	2	3.3k	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	C45, C46	2	220p	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	R2, R3	2	100R	0603-NP	2	0																		
+loglow/uClouds_SE	uClouds_SE_Main_Board.sch	schematic	H6	1		PTH-0.1-1X2	0	2																		
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C1 C7 C9 C11 C13 C14 C17 C18 C19 C20 C24 C32 C33 C34 C35 C36 C47 C49 C50 C53 C55	21									Samsung				1276-1939-1-ND		Part Number: CL10B104KO8NNWC		CAP CER 0.1UF 16V X7R 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C2 C4 C15 C21 C26 C27 C41 C42 C43	9									Wurth Electronics				732-8259-1-ND		Part Number: 865230440002		CAP 10 UF 20% 25 V					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C3 C6 C16 C25	4									Samsung				1276-6524-1-ND		Part Number: CL10B105MO8NNWC		CAP CER 1UF 16V X7R 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C5 C10	2									Samsung				1276-1134-1-ND		Part Number: CL10B225KP8NNNC		CAP CER 2.2UF 10V X7R 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C8 C12 C22 C23 C28 C37	6									Samsung				1276-2206-1-ND		Part Number: CL10C180FB8NNNC		CAP CER 18PF 50V C0G/NP0 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C29 C30 C31 C38 C39 C40	6									Samsung				1276-1091-1-ND		Part Number: CL10C102JB8NNNC		CAP CER 1000PF 50V C0G/NP0 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C44 C48 C51 C52 C54	5									Wurth Electronics				732-8262-1-ND		Part Number: 865230445005		CAP 47 UF 20% 25 V					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	C45 C46	2									Samsung				1276-1048-1-ND		Part Number: CL10C221JB8NNNC		CAP CER 220PF 50V C0G/NP0 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	D1 D2	2									Diodes Incorporated				1N5819HW-FDICT-ND		Part Number: 1N5819HW-7-F		DIODE SCHOTTKY 40V 1A SOD123					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	H1 H2 H3 H4	4									Sullins				S7108-ND		Part Number: PPPC052LFBN-RC		CONN HEADER FMAL 10PS.1" DL GOLD					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	H5	1									CNC Tech				1175-1627-ND		Part Number: 3220-10-0100-00		BOX HEADER, 0.050 10 POS					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	H7	1									On Shore Technology				ED1543-ND		Part Number: 302-S101		CONN HEADER VERT 10POS GOLD					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	Q1 Q2	2									Diodes Incorporated				MMBT3904-FDICT-ND		Part Number: MMBT3904-7-F		TRANS NPN 40V 0.2A SMD SOT23-3					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R1 R13 R21	3									Panasonic				P10.0KHCT-ND		Part Number: ERJ-3EKF1002V		RES SMD 10K OHM 1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R2 R3	2									Panasonic				P100HCT-ND		Part Number: ERJ-3EKF1000V		RES SMD 100 OHM 1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R4 R5	2									Panasonic				P2.20KHCT-ND		Part Number: ERJ-3EKF2201V		RES SMD 2.2K OHM 1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R6 R7 R8 R12 R20 R42 R43 R44	8									Susumu				RG16P100KBCT-ND		Part Number: RG1608P-104-B-T5		RES SMD 100K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R9 R11 R32 R33 R34	5									Susumu				RG16P200KBCT-ND		Part Number: RG1608P-204-B-T5		RES SMD 200K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R10	1									Susumu				RG16P180KBCT-ND		Part Number: RG1608P-184-B-T5		RES SMD 180K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R14 R28 R29	3									Susumu				RG16P33.0KBCT-ND		Part Number: RG1608P-333-B-T5		RES SMD 33K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R15	1									Susumu				RG16P47.0KBCT-ND		Part Number: RG1608P-473-B-T5		RES SMD 47K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R16 R30	2									Panasonic				P66.5KDBCT-ND		Part Number: ERA-3AEB6652V		RES SMD 66.5KOHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R17 R26 R46 R47 R48 R49	6									Susumu				RG16P5.6KBCT-ND		Part Number: RG1608P-562-B-T5		RES SMD 5.6K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R18 R19 R25 R27	4									Susumu				RG16P39.0KBCT-ND		Part Number: RG1608P-393-B-T5		RES SMD 39K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R22 R23	2									Susumu				RG16P1.0KBCT-ND		Part Number: RG1608P-102-B-T5		RES SMD 1K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R24 R35 R36 R37 R38 R39 R40 R41	8									Panasonic				P68.0HCT-ND		Part Number: ERJ-3EKF68R0V		RES SMD 68 OHM 1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R31 R54	2									Panasonic				P470HCT-ND		Part Number: ERJ-3EKF4700V		RES SMD 470 OHM 1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R45	1									Panasonic				P4.7ECT-ND		Part Number: ERJ-8GEYJ4R7V		RES SMD 4.7 OHM 5% 1/4W 1206					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R50 R53	2									Susumu				RG16P22.0KBCT-ND		Part Number: RG1608P-223-B-T5		RES SMD 22K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	R51 R52	2									Susumu				RG16P3.3KBCT-ND		Part Number: RG1608P-332-B-T5		RES SMD 3.3K OHM 0.1% 1/10W 0603					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U1	1									Cirrus Logic				WM8731SEDS/RVCT-ND		Part Number: WM8731SEDS/RV		IC CODEC PORT INTERNET 28SSOP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U2	1									STMicroelectronics				497-11767-ND		Part Number: STM32F405RGT6		IC MCU 32BIT 1MB FLASH 64LQFP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U3 U7	2									Texas Instruments				296-7193-1-ND		Part Number: TL072CPWR		IC OPAMP JFET 3MHZ 8TSSOP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U4	1									Microchip Technology				MCP6004T-E/STCT-ND		Part Number: MCP6004T-E/ST		IC OPAMP GP 1MHZ RRO 14TSSOP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U5	1									Microchip Technology				MCP6002T-I/MSCT-ND		Part Number: MCP6002T-I/MS		IC OPAMP GP 1MHZ RRO 8MSOP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U6	1									Texas Instruments				296-23258-1-ND		Part Number: SN74HC595PWR		IC 8BIT SHIFT REGISTER 16-TSSOP					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U8 U9	2									Texas Instruments				LM1117IMP-3.3/NOPBCT-ND		Part Number: LM1117IMP-3.3/NOPB		IC REG LINEAR 3.3V 800MA SOT223					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	U10	1									Texas Instruments				296-20882-1-ND		Part Number: LM4040C10IDBZR		IC VREF SHUNT 10V SOT23-3					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	X1	1									Abracon				535-10635-1-ND		Part Number: ABM3-12.288MHZ-D2Y-T		CRYSTAL 12.2880MHZ 18PF SMD					
+loglow/uClouds_SE	uClouds_SE_Main_Board_BOM.csv	BOM	X2	1									Abracon				535-10630-1-ND		Part Number: ABM3-8.000MHZ-D2Y-T		CRYSTAL 8.0000MHZ 18PF SMD					
+loglow/uClouds_SE	uClouds_SE_Main_Board_XYR.csv	placement file	FIDUCIAL, FIDUCIAL, FIDUCIAL, C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C54, C55, D1, D2, Q1, Q2, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R53, R54, U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, X1, X2	128																						

@@ -1,0 +1,25 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	U1	1	MeanWellRDDW20F-12	KraakenStuff:MeanWell RDDW20F	0	6	yes			top														
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	D2, D1	2	LED	LED_THT:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	, , ~, ~, ~, ~, ~, ~, ~, ~, ~, ~	12	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	J1	1	PWR_IN	KraakenStuff:Klema x2	0	2	yes			top														
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	C1, C2	2	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	~, , , , , , , , , 	10	EuroPower	KraakenStuff:EuroHeader10	0	10	yes			top														
+kraakenstuff/PSU-1.5A	PSU - 1.5A.kicad_pcb	board	R1, R2	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	U1	1	MeanWellRDDW20F-12	KraakenStuff:MeanWell RDDW20F																				
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	J1	1	PWR_IN	KraakenStuff:Klema x2																				
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	D1, D2	2	LED	LED_THT:LED_D5.0mm																				
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	R1, R2	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	J2, J4, J6, J8, J10, J3, J5, J7, J9, J11	10	EuroPower	KraakenStuff:EuroHeader10																				
+kraakenstuff/PSU-1.5A	PSU - 1.5A.sch	schematic	C1, C2	2	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+kraakenstuff/PSU-1.5A	PowerBus.kicad_pcb	board	, , ~, ~, ~, ~, ~, ~	8	MountingHole_3.2mm_M3_with_clearance	KraakenStuff:MountingHole_3.2mm_M3_with_clearance	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+kraakenstuff/PSU-1.5A	PowerBus.kicad_pcb	board	~, ~, ~, ~, ~, ~, , , , , , , , , 	15	EuroPower	KraakenStuff:EuroHeader10	0	10	yes			top														
+kraakenstuff/PSU-1.5A	PowerBus.kicad_pcb	board	~	1	Klema x3	KraakenStuff:Klema x3	0	3	yes			top														
+kraakenstuff/PSU-1.5A	PowerBus.kicad_pcb	board	C1, C2	2	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	U1	1	MeanWellRDDW20F-12	MeanWell RDDW20F	0	6				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	D2, D1	2	LED	LED_D5.0mm	0	2				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	, , ~, ~, ~, ~, ~, ~, ~, ~, ~, ~	12			0	1				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	J1	1	PWR_IN	Klema x2	0	2				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	C1, C2	2	100n	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	~, , , , , , , , , 	10	EuroPower	EuroHeader10	0	10				top														
+kraakenstuff/PSU-1.5A	bom/ibom.html	iBOM	R1, R2	2	1k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														

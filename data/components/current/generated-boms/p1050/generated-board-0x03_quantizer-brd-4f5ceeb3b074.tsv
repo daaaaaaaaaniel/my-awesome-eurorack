@@ -1,0 +1,22 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	C1, C2	1n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	5	C3, C8, C9, C10, C4	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	C6, C7	10u	E2,5-5	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	CV1_IN	CV1_IN	ERTHENVAR-JACK	panel hardware	THT			0	4	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	CV1_OUT, CV2_OUT	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	panel hardware	THT			0	4	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	CV2_IN	CV2_IN	ERTHENVAR-JACK	panel hardware	THT			0	4	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	D1	1N4004	DO41-10	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	IC2	MCP6002	DIL08	chip	THT			0	8	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	IC3	78L05	78LXX	other	THT			0	3	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	JP1	EURORACK_PSU	2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	6	R1, R3, R4, R6, R2, R5	100k	0207/2V	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	R10, R11	10k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	R7	10k	0207/2V	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	R8, R9	220	0207/2V	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	U$1	AVR_ISP	2X3	panel hardware	THT			0	6	yes			bottom																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	U$2	MCP4822	DIL08	chip	THT			0	8	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	U$7	ATTINY84	DIL14	chip	THT			0	14	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	2	LED1, LED3	GREEN	LED5MM	panel hardware	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	3	R12, R13, R14	1k	0207/2V	other	THT			0	2	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	SW1	TL2285	TL2285_PCB	panel hardware	THT			0	6	yes			top																	no			
+p1050	Hardware/PCBs/0x03_quantizer.brd	board	1	LED2	RED	LED5MM	panel hardware	THT			0	2	yes			top																	no			

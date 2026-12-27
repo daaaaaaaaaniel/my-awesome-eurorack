@@ -1,0 +1,7 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p428	USBPower/USBPower.brd	board	8	U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8	POWER	POWER_16	panel hardware	THT			0	16	yes			top																	no			
+p428	USBPower/USBPower.brd	board	3	R1, R2, R3	2k	7MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p428	USBPower/USBPower.brd	board	3	+12, -12, 5V		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p428	USBPower/USBPower.brd	board	1	C1	47uf 16v	050_020	other	THT			0	2	yes			top																	no			
+p428	USBPower/USBPower.brd	board	1	X1	PN61729-S	PN61729-S	unknown	THT			0	6	yes			top																	no			
+p428	USBPower/USBPower.brd	board	1	U$9	DKM-10	1X1	other	THT			0	6	yes			top																	no			

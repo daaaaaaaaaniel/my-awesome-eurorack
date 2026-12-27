@@ -1,0 +1,23 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R5	1	100R	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R21	1	150R	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R4, R7, R8, R15, R19, R20, R26, R31, R36	9	1k	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R3, R6, R11, R13, R24, R29, R34	7	10k	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R22, R27	2	33k	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R10, R32	2	39k	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R1, R9, R42	5	51k	R0603															Resistor					the quantity is 5, but there are 3 references
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	R2, R12, R16, R17, R23, R28, R33, R37, R38	9	100k	R0603															Resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	C6	1	100pF C0G	C0603															Capacitor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	C3, C4, C5	3	100nF	C0603															Capacitor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	D1, D2, D3	3	BAT54A	SOT23															Dual DIODE Cathode-Anode|Anode-Cathode					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM		14	BSS123	SOT23															Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q15 N-CHANNEL MOS FET					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	Q14	1	BSS84	SOT23															P-CHANNEL MOS FET					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	IC1	1	Voltage Reference	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	IC3	1	Dual Op Amp	SO08															OP AMP					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	C1, C2	2	47uF	CPOL-5															POLARIZED CAPACITOR, European symbol					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	V1, V2, V3, V4, V5	5	Trimpot	RTRIM64W															Trimm resistor					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	SW1, SW2, SW3, SW4, SW5, SW6	6	Pushbutton	6mm															E-Switch					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	P1	1	Potentionmeter	RK09L1140															Alps Potentiometer					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	IN_1, IN_2, IN_3, IN_4, IN_5, IN_6, OUT_CV, OUT_TR	8	Jack	THONKICONN															Thonk Jack					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	JP8	1	Header	AVR_ICSP															Header 5x2					
+pingdynasty/Tonic	hardware/TonicRev03-BOM.pdf	BOM	LED1, LED2, LED3, LED4, LED5, LED6	6	LED	LED3MM															LED					

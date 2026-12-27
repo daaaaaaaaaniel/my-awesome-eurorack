@@ -1,0 +1,47 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	200R															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	220R															resistors 0603		filter bead; mouser # 81-BLM18BB221SN1D				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	510R															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	1k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	4k7															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	5k6															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	10k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		12x	24k9															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	27k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		5x	33k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		5x	47k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	49k9															resistors 0603		(or use 47k)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		14x	100k															resistors 0603						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	LED resistors															resistors 0603		(for the 3mm LEDs) (†)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		6x	18-20p															caps 0603 (25v or better)		NP0/C0G				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		7x	10n															caps 0603 (25v or better)		NP0/C0G				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		14x	100n															caps 0603 (25v or better)		MLCC				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	470n															caps 0603 (25v or better)		MLCC				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	1uF															caps 0603 (25v or better)		MLCC (may be 0805)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	10uF															caps 0603 (25v or better)		MLCC (may be 0805)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		5x	10uF															electrolytic caps, SMD		16V or better; diameter < 5.3mm; e.g. mouser # 647-UUQ1E100MCL1GB				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	33uF															electrolytic caps, SMD		25V or better; diameter < 8mm				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1 x	WM8731	TSSOP-28														ICs/semis/etc		mouser # 238-WM8731SEDS/V				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP3208	SOIC16														ICs/semis/etc		mouser # 579-MCP3208CISL				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	TL072	SOIC8														ICs/semis/etc		see note (†)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6002	SOIC8														ICs/semis/etc		mouser # 579-MCP6002T-I/SN				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	MCP6004	SOIC14														ICs/semis/etc		mouser # 579-MCP6004T-I/SL				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		4x	MMBT3904	SOT-23														ICs/semis/etc		mouser # 512-MMBT3904				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		3x	SM5817PL-TP	SOD-123FL														ICs/semis/etc		mouser # 833-SM5817PL-TP				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	ADP150	TSOT														ICs/semis/etc		3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	LM4040-2v5	SOT-23														ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	LM4040-10v	SOT-23														ICs/semis/etc						
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	12.288 MHz crystal	HC-49/S														through-hole parts		low profile				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	electrolytic capacitor, **10uF**	2.5mm														through-hole parts		16V+ (for DC block / **audio** output)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	inductance, 10uH															through-hole parts		e.g. mouser # 542-78F100-RC				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	RECOM 785.0 1.0															through-hole parts		mouser # 919-R-785.0-1.0 (†)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	3mm LEDs															through-hole parts		(use ultra-bright)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		16x	jacks															misc		thonkiconn/kobiconn				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		6x	potentiometers															misc		9mm vertical, 10k**B**				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	tact switches															misc		multimecs 5E/5G series; mouser # 642-5GTH935				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	illum. tact switch															misc		ditto; e.g. mouser # 642-5GTH93542 (= YELLOW)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	caps, black															misc		mouser # 642-1SS09-15.0, or 642-1SS09-16.0				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	caps, transparent															misc		mouser # 642-1IS11-15.0, or 642-1IS11-16.0				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	2-pin header, male															misc		RM2.54 (+ little jumper plastic thingie to match (= the 5V power jumper)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		1x	raspberry GPIO socket, 2x20															misc		RM2.54, extra-tall female socket for RPI (†)				
+mxmxmx/terminal_tedium	BOM_wm8731.md	BOM		2x	spacer/standoff (M3)															misc		to match height of the 2x20 socket/header (c. 20mm for pi B+, pi 2, pi 3)				

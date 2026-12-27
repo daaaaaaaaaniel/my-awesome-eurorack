@@ -1,0 +1,49 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jakplugg/utidesII	BOM.csv	BOM	C1, C12, C13, C16, C18, C21, C42	7	1u																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C2, C3, C5, C6, C7, C8, C14, C15, C17, C22, C23, C30, C33, C34, C35, C43, C44, C45, C48, C49, C51, C52, C53, C54, C55	25	100n																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C4, C11	2	20p																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C9, C10, C29, C50	4	10u																CPOL-USA (CPOL-US)					
+jakplugg/utidesII	BOM.csv	BOM	C19, C20, C25	3	22u																C-USC1206 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C24, C26	2	22u																CPOL-USB (CPOL-US)					
+jakplugg/utidesII	BOM.csv	BOM	C27, C31, C36	3	100p																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C28, C32, C41, C46, C47, C56	6	1.0n																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	C37, C38, C39, C40	4	47p																C-USC0402 (C-US)					
+jakplugg/utidesII	BOM.csv	BOM	D2	1	BAT54S																DIODE_2CACA-SOT23 (DIODE_2CACA-)					
+jakplugg/utidesII	BOM.csv	BOM	D4, D5, D6, D7, D8, D9, D10, D11	8																	TVS					
+jakplugg/utidesII	BOM.csv	BOM	D12	1	MB1S																MB1S					
+jakplugg/utidesII	BOM.csv	BOM	D13, D15, D17, D19, D21	5	red																LED 0603					
+jakplugg/utidesII	BOM.csv	BOM	D14, D16, D18, D20, D22	5	green																LED 0603					
+jakplugg/utidesII	BOM.csv	BOM	IC1	1	STM32F373CCT6																STM32F373C					
+jakplugg/utidesII	BOM.csv	BOM	IC2	1																	4051PW (4051)					
+jakplugg/utidesII	BOM.csv	BOM	IC3	1	R-78E3.3-0.5																WE173950378					
+jakplugg/utidesII	BOM.csv	BOM	IC4	1	DAC8164ICPW																DAC8564					
+jakplugg/utidesII	BOM.csv	BOM	IC5	1	LD2981ABU33																LD2981ABU (LD2981)					
+jakplugg/utidesII	BOM.csv	BOM	IC6, IC7	2	MCP6004																TL074PW (TL074)					
+jakplugg/utidesII	BOM.csv	BOM	IC8, IC9, IC11	3	TLV4172																TL074PW (TL074)					
+jakplugg/utidesII	BOM.csv	BOM	IC10	1	LM4040B10																LM4041DBZB12 (LM4041)					
+jakplugg/utidesII	BOM.csv	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																	PJ301_THONKICONN6 (PJ301_THONKICONN)					
+jakplugg/utidesII	BOM.csv	BOM	JP5	1	M05X2PTH																M05X2PTH					
+jakplugg/utidesII	BOM.csv	BOM	JP6	1																	M04PTH (M04)					
+jakplugg/utidesII	BOM.csv	BOM	JP7	1																	M02PTH (M02)					
+jakplugg/utidesII	BOM.csv	BOM	L1	1	33u																L-USL2012C (L-US)					
+jakplugg/utidesII	BOM.csv	BOM	L2, L3, L4	3																	WE-CBF_0603 (WE-CBF)					
+jakplugg/utidesII	BOM.csv	BOM	LED1, LED2, LED3	3	W115WSURKMGKW																LED-BICOLOR-THROUGHHOLE2.54 (LED-BICOLOR-THROUGHHOLE)					
+jakplugg/utidesII	BOM.csv	BOM	LED4, LED5, LED6, LED7	4	3BC-F																LED-BICOLOR-SHARED-THROUGHHOLE					
+jakplugg/utidesII	BOM.csv	BOM	Q1	1	8MHz																CRYSTAL					
+jakplugg/utidesII	BOM.csv	BOM	R1, R7, R13	3	2.4k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R2, R6, R10, R46	4	1.5k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R3, R61, R62, R63	4	10k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R4, R5, R8, R9	4	100																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R11, R12, R22, R23, R24	5	10kB																POT_USVERTICAL_PS (POT_US)					
+jakplugg/utidesII	BOM.csv	BOM	R14, R28, R37, R38, R39, R40, R42	7	130k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R15, R16, R17, R29, R30, R35, R36, R54, R55	9	100k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R18, R19, R27, R31, R32, R33, R34, R41, R52	9	20k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R20, R21, R25, R43, R51	5	120k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R26, R44	2	390k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R45, R47, R48, R49	4	1.0k																R-US_R0603 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R50	1	140k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R53	1	33k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	R56, R57, R58, R59, R60	5	10kB																POT_USVERTICAL (POT_US)					
+jakplugg/utidesII	BOM.csv	BOM	R64, R65, R66, R67, R68, R69, R70, R71, R72	9	1.0k																R-US_R0402 (R-US_)					
+jakplugg/utidesII	BOM.csv	BOM	SW1, SW2, SW3	3																	TAC_SWITCHPTH (TAC_SWITCH)					
+jakplugg/utidesII	BOM.csv	BOM	U1	1																	LM321MF					

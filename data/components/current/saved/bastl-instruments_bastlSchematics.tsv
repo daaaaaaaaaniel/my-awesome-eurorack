@@ -1,0 +1,157 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	D1, D3	2	SL1M	SOD123	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C19, C20, C11	3	10u	CPOL_4MM	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	F4, F5	2	PTC_0805	PTC0805	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP6	1	PWR_CON_WITHOUT_LABLES	PWR_CON_WITHOUT_LABLES	0	10	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	SIGN_IN	1	100k	JACK_MONO	0	4	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	SIGN_OUT, DRY_WET_CV, DRY_WET_OUT	3	JACK_MONO	JACK_MONO	0	4	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	V2164	1	V2164	SO16	16	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP1, JP2	2		SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	0	6	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	GUITAR, LINE, MODULAR	3	LED_THT	LEDSMALLHOLES	0	2	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R6, R19, R43, R44	4	33k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R8, R42, R21	3	10k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R9, R20, R2, R15	4	470	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C1, C2, C4, C6	4	560pF	CAPACITOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R11, R10	2	130k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R12, R17, R34, R35, R37, R41, R13, R45, R46, R47, R14	11	100k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R16	1	10m	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R18	1	220k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R22, R38, R5, R7	4	1k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C3, C5	2	100pF	CAPACITOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R26, R27, R28, R1, R3	5	330k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	DRY_WET, ATT	2	100k	POT_ALPHA	0	5	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R31	1	1M	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R32, R23, R24, R25	4	2k2	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C10	1	22pF	CAPACITOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C22, C23, C7, C17, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35	16	100n	CAPACITOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP5	1		1X05	0	5	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	GAIN	1	1M	POT_ALPHA	0	5	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R4	1	47k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP3, JP4	2	M15	1X15	0	15	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	U$1	1		3MM_HOLE	0	0	no			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	C8, C9, C16	3	470nF	CAPACITOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	R29	1	470k	RESISTOR0603	2	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	IC3, IC1, IC5, IC6, IC8	5	TL072_SO8	SO8	8	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP8	1		1X05_LONGPADS	0	5	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	IC4	1	OPA2134	SO8	8	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	JP7, JP9, JP10, JP11, JP12	5	M02LOCK	1X02_LOCK	0	2	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.brd	board	J1, J2	2	NEUTRIK_VERT_JACK_6.3MM	RJ5VM	0	3	no			top														
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	D1, D3	2		SOD123	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C19, C20, C11	3	10u	CPOL_4MM	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	F4, F5	2		PTC0805	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP6	1		PWR_CON_WITHOUT_LABLES	0	10																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	SIGN_IN	1	100k	JACK_MONO	0	4																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	SIGN_OUT, DRY_WET_CV, DRY_WET_OUT	3		JACK_MONO	0	4																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	V2164	1	V2164	SO16	16	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP1, JP2	2		SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	0	6																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	GUITAR, LINE, MODULAR	3		LEDSMALLHOLES	0	2																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R6, R19, R43, R44	4	33k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R8, R42, R21	3	10k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R9, R20, R2, R15	4	470	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C1, C2, C4, C6	4	560pF	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R11, R10	2	130k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R12, R17, R34, R35, R37, R41, R13, R45, R46, R47, R14	11	100k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R16	1	10m	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R18	1	220k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R22, R38, R5, R7	4	1k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C3, C5	2	100pF	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R26, R27, R28, R1, R3	5	330k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	DRY_WET, ATT	2	100k	POT_ALPHA	0	5																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R31	1	1M	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R32, R23, R24, R25	4	2k2	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C10	1	22pF	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C22, C23, C7, C17, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35	16	100n	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP5	1		1X05	0	5																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	GAIN	1	1M	POT_ALPHA	0	5																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R4	1	47k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP3, JP4	2		1X15	0	15																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	C8, C9, C16	3	470nF	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	R29	1	470k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	IC3, IC4, IC1, IC5, IC6, IC8	6		SO8	8	0																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP8	1		1X05_LONGPADS	0	5																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	JP7, JP9, JP10, JP11, JP12	5		1X02_LOCK	0	2																		
+bastl-instruments/bastlSchematics	_eagle files/hendrikson_1_1.sch	schematic	J1, J2	2		RJ5VM	0	3																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	B6, B5, B4, B7, B8, B3, B2, B16, B15, B14, B23, B13, B12, B19, B11, B10, B17, B9, B30, B22, B29, B21, B20, B28, B25, B18, B24, B27, B26, B_31, B32	31	_	TACTILE_SWITCH_TALL	4	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	B1	1	PUSH_MOMENTARYSMD-4	TACTILE_SWITCH_TALL	4	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	L_1, L_11, L_6, L_16, L_12, L_7, L_4, L_15, L_5, L_8, L_13, L_21, L_30, L_14, L_22, L_29, L_17, L_24, L_28, L_18, L_23, L_27, L_3, L_20, L_26, L_10, L_19, L_25, L_2, L_9, _L_32, _L_31	32	LED_SMT	LED_0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	R1, R2, R3, R4, R5, R6, R7, R8, R_10, R_11, R_12, R_13, R_14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R_9, R_31, _R_32	32	x	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$2, U$3, U$4, U$5	4		3MM_HOLE	0	0	no			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	JP4	1		2X3-NS	0	6	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	JP5	1		1X03_LOCK	0	3	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	_D1, _D2, _D3, _D4, _D5, _D6, _D7, _D8, _D9, _D10, _D11, _D12, _D13, _D14, _D15, _D16, _D17, _D18, _D19, _D20, _D21, _D22, _D23, _D24, _D25, _D26, _D27, _D28, _D29, _D30, _D31, _D32	32	4148	DIODE_0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	R9	1	1M	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	R10	1	10k	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$1	1		BASTL_WEB_2	0	0	no			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$6	1		DES_PROD	0	0	no			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$11	1		BASTL_HLAVA_1	0	0	no			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	Q2	1	2N3906	SOT23	3	0	yes			top		MMBT3906LT1G												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	IC2, IC3	2	74595D	SO16	16	0	yes			top		SN74HC595DR												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U1	1	7805_1A	DPAK	3	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	F3	1	100mA	PTC0805	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	D3	1	SL1M	SOD123	2	0	yes			top		SL1M												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	C12	1	10uF	CPOL_4MM	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	C14	1	100nF	CAPACITOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	JP2	1	PWR_CON_WITHOUT_LABLES	PWR_CON_WITHOUT_LABLES	0	10	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	IC4	1	4050	SO16	16	0	yes			top		CD4050BDR												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	R31	1	RESISTOR0603	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$8	1	SD_CARD_SLOT	MICRO_SD_CARD_SLOT	13	0	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	C6, C7, C10	3	100n	CAPACITOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U3	1	78L33	SOT23-5	5	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	C8, C11, C16, C17	4		CAPACITOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	C9	1	CPOL_4MM	CPOL_4MM	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	IC_1	1	ATMEGA328P-AU	TQFP32	32	0	yes			top		ATMEGA328P-AU												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	R32	1	100k	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$14	1	CSTCR6M00G53Z	CSTCR6M	3	0	yes			top		CSTCR6M00G53-R0												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	JP12	1		1X06_LOCK	0	6	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	U$15	1	2X3POGO"	2X3_POGO	0	6	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.brd	board	FID1, FID2, FID3	3	FIDUCIAL	FIDUCIAL	1	0	no			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	B6, B5, B4, B7, B8, B3, B2, B16, B15, B14, B23, B13, B12, B19, B11, B10, B17, B9, B30, B22, B29, B21, B20, B28, B25, B18, B24, B27, B26, B_31, B32	31	_	TACTILE_SWITCH_TALL	4	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	B1	1	PUSH_MOMENTARYSMD-4	TACTILE_SWITCH_TALL	4	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	L_1, L_11, L_6, L_16, L_12, L_7, L_4, L_15, L_5, L_8, L_13, L_21, L_30, L_14, L_22, L_29, L_17, L_24, L_28, L_18, L_23, L_27, L_3, L_20, L_26, L_10, L_19, L_25, L_2, L_9, _L_32, _L_31	32		LED_0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8, R_10, R_11, R_12, R_13, R_14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R_9, R_31, _R_32	32	x	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	JP4	1		2X3-NS	0	6																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	JP5	1		1X03_LOCK	0	3																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	_D1, _D2, _D3, _D4, _D5, _D6, _D7, _D8, _D9, _D10, _D11, _D12, _D13, _D14, _D15, _D16, _D17, _D18, _D19, _D20, _D21, _D22, _D23, _D24, _D25, _D26, _D27, _D28, _D29, _D30, _D31, _D32	32	4148	DIODE_0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	R9	1	1M	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	R10	1	10k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	Q2	1		SOT23	3	0						MMBT3906LT1G												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	IC2, IC3	2		SO16	16	0						SN74HC595DR												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	U1	1		DPAK	3	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	F3	1	100mA	PTC0805	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	D3	1		SOD123	2	0						SL1M												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	C12	1	10uF	CPOL_4MM	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	C14	1	100nF	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	JP2	1		PWR_CON_WITHOUT_LABLES	0	10																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	IC4	1	4050	SO16	16	0						CD4050BDR												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	R31	1		RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	U$8	1		MICRO_SD_CARD_SLOT	13	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	C6, C7, C10	3	100n	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	U3	1	78L33	SOT23-5	5	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	C8, C11, C16, C17	4		CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	C9	1		CPOL_4MM	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	IC_1	1		TQFP32	32	0						ATMEGA328P-AU												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	R32	1	100k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	U$14	1		CSTCR6M	3	0						CSTCR6M00G53-R0												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	JP12	1		1X06_LOCK	0	6																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	U$15	1		2X3_POGO	0	6																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_T_1_4_redukce led.sch	schematic	FID1, FID2, FID3	3		FIDUCIAL	1	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	JP1	1		1X06_LOCK	0	6	yes			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	J6, J2, J3, J5, J1, J4	6		JACK_MONO	0	4	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	IC1	1	MCP6004	SO14	14	0	yes			top		MCP6004T-I/SL												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	R2, R9, R5, R4	4	1k	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	R1, R7, R6, R8, R3	5	100k	RESISTOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	LD1	1	+	LEDSMALLHOLES	0	2	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	C1	1	100n	CAPACITOR0603	2	0	yes			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	U$1	1		BASTL_HLAVA_1	0	0	no			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	U$2	1		BASTL_LOGO_1	0	0	no			bottom														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	Q1	1	2N3904	SOT23	3	0	yes			top		MMBT3904LT1G												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.brd	board	FID1, FID2, FID3	3	FIDUCIAL	FIDUCIAL	1	0	no			top														
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	JP1	1		1X06_LOCK	0	6																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	J6, J2, J3, J5, J1, J4	6		JACK_MONO	0	4																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	IC1	1	MCP6004	SO14	14	0						MCP6004T-I/SL												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	R2, R9, R5, R4	4	1k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	R1, R7, R6, R8, R3	5	100k	RESISTOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	LD1	1	+	LEDSMALLHOLES	0	2																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	C1	1	100n	CAPACITOR0603	2	0																		
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	Q1	1		SOT23	3	0						MMBT3904LT1G												
+bastl-instruments/bastlSchematics	_eagle files/knitRider_exp_1_1.sch	schematic	FID1, FID2, FID3	3		FIDUCIAL	1	0																		

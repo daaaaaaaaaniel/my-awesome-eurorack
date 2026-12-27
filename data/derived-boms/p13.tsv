@@ -1,0 +1,46 @@
+board	qty	references	value	footprint	OC_NEWARK	MPN	MF	OC_FARNELL
+ansible	8	C1, C2, C4, C5, C7, C8, C9, C10	100n	rcl:C0402				
+ansible	3	C3, C6, C13	1n	rcl:C0402				
+ansible	3	D1, D3, D4	BAS70-04	diode:SOT23				
+ansible	1	IC1	AD8644R	analog-devices:SO14	59K7037	AD8644ARZ	ALTERA CORPORATION	1438873
+ansible	1	IC2	OPA4171A	analog-devices:SO14	59K7037	AD8644ARZ	ALTERA CORPORATION	1438873
+ansible	1	IC4	TL072D	linear:SO08				
+ansible	1	JP1		pinhead:2X10				
+ansible	5	LED1, LED2, LED3, LED4, LED5	ORANGE	led:CHIP-LED0603				
+ansible	5	LED6, LED7, LED8, LED10, LED11	WHITE	led:CHIP-LED0603				
+ansible	11	R1, R2, R3, R8, R11, R13, R14, R22, R44, R67, R75	1k	rcl:R0402				
+ansible	5	R4, R5, R16, R17, R73	30k	rcl:R0402				
+ansible	19	R6, R7, R18, R19, R20, R21, R23, R39, R40, R41, R42, R43, R45, R48, R49, R70, R71, R72, R74	10k	rcl:R0402				
+ansible	8	R9, R10, R12, R15, R37, R38, R46, R47	20k	rcl:R0402				
+ansible	3	S1, S2, S3		switch-omron:B3F-10XX	36M3542	B3F-1000		176432
+ansible	10	U1, U2, U3, U4, U5, U6, U7, U8, U9, U10	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK				
+ansible	1	USB	SHAPES_PONY_MOLEX-USB-VERT	monome_modular:SHAPES_PONY_MOLEX-USB				
+ansible	1	X1	SSW-110-02-S-S	con-samtec:SSW-110-02-S-S	11P9482	SSW-110-02-S-S		
+runes	14	C1, C3, C7, C18, C21, C26, C30, C31, C41, C42, C46, C47, C50, C56	100n	rc-master-smd:C0402				
+runes	6	C4, C6, C22, C24, C28, C44	10u	rc-master-smd:C1206/T				
+runes	1	C5	4.7u	rc-master-smd:C1206/T				
+runes	4	C8, C13, C14, C15	2.7n	rc-master-smd:C0402				
+runes	3	C9, C48, C55	2.2u	rc-master-smd:C0603				
+runes	8	C10, C12, C16, C17, C45, C52, C53, C54	33n	rc-master-smd:C0402				
+runes	1	C11	470p	rc-master-smd:C0402				
+runes	2	C19, C20	18p	rc-master-smd:C0402				
+runes	2	C49, C51	4.7u	rc-master-smd:C0603				
+runes	1	IC2	OKI-78SR	linear:TO220V				
+runes	1	J40	ISP-ROW	monome-inc:ISP-ROW				
+runes	1	JP1		pinhead:2X10				
+runes	1	JP2		pinhead:2X03				
+runes	1	JP3		pinhead:1X10				
+runes	2	PF1, PF2	PTC-F0805-15V	polyswitch:F0805				
+runes	2	R1, R2	47k	rc-master-smd:R0402				
+runes	6	R3, R4, R6, R8, R10, R40	10k	rc-master-smd:R0402				
+runes	4	R5, R7, R9, R11	20k	rc-master-smd:R0402				
+runes	3	R41, R42, R45	0	rc-master-smd:R0402				
+runes	2	R43, R44	39	rc-master-smd:R0402				
+runes	1	SW40	PANASONIC-EVQ	monome-inc:PANASONIC-EVQ				
+runes	1	U1	TPS2021	monome-inc:SO08				
+runes	1	U2	AT32UC3B064/0128/0256	atmel-avr32-michel-rev1:TQFP64-10X10				
+runes	2	U3, U4	AD5687R	monome-inc:TSSOP16				
+runes	1	U6	BAS70-04	diode:SOT23				
+runes	1	U40	ADP3339	monome-inc:SOT223				
+runes	1	X1	2510-	con-3m:PAK100/2500-10	46F4725	2510-6002UB	3M	9838244
+runes	1	Y1	12mhz	crystal:HC49UP				

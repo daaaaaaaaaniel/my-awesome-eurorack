@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Bulk-run helper 1/2: next N todo module dirs -> compact review cards + prefilled drafts.
 
-  python3 data/cards.py N            # prints cards, writes data/drafts/current.json
+  docker/run.sh python3 data/cards.py N   # prints cards, writes data/drafts/current.json (find_boms.py needs its pdftotext)
 
-Mechanical columns are drafted from the prefetch (components-out.tsv, readme-extracts/,
-trees/, inventory.tsv): sha, date, link, components/*, layout, schematic, license (+basis),
-bom, detector_version. Judgment columns (module_name, type, creator, notes) are drafted
+Mechanical columns are drafted from the prefetch (readme-extracts/, trees/, inventory.tsv): sha, date,
+link, layout, schematic, license (+basis), bom. The THT/SMD answer isn't among them: the component program works it
+out once the module is in the table (d decides about a module without it). Judgment columns (module_name, type, creator, notes) are drafted
 only as hints; data/commit_chunk.py applies the reviewer's decisions on top.
 Skips dirs already in modules.tsv, skips.tsv or needs-ruling.tsv.
 """
@@ -13,6 +13,7 @@ import csv, json, os, re, subprocess, sys
 from collections import Counter
 from datetime import datetime
 from urllib.parse import quote
+from find_boms import BOMDIR, BOMF, find
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 15
@@ -39,10 +40,6 @@ have = {(r["repo"], r["module_dir"]) for r in tsv("modules.tsv")}
 have |= {(r["repo"], r["module_dir"]) for r in tsv("skips.tsv")}
 have |= {(r["repo"], r["module_dir"]) for r in tsv("needs-ruling.tsv")}
 have |= {(r["repo"], r["module_dir"]) for r in tsv("deferred.tsv")}   # collections etc., for a later pass
-comp = {}
-for r in tsv("components-out.tsv", csv.QUOTE_NONE):
-    comp[(r["repo"], r["module_scope"].split(" [")[0] or ".")] = r
-mb = {(r["repo"], r["module_scope"].split(" [")[0] or "."): r["guess"] for r in tsv("multiboard.tsv", csv.QUOTE_NONE)}
 
 KEYS = os.environ.get("KEYS")          # deferred pass: "owner/repo|module_dir" per line in this file
 if KEYS:
@@ -120,21 +117,26 @@ def license_of(sec):
                 return name, f'README "{re.sub(r"^[0-9]+:", "", l).strip()[:90]}"'
     return "", "no LICENSE file, no README statement" if not lic and not readme else "unclear - see card"
 
+EASYEDA = re.compile(r"(^|/)(easy ?eda|pcb-?data)|easyeda|(^|[/_ -])(sch|pcb)[_ .-]", re.I)
 SCH = re.compile(r"(sch|schem|circuit)[^/]*\.(pdf|png|jpe?g|svg)$", re.I)
 EDA = re.compile(r"\.(kicad_pcb|kicad_sch|kicad_pro|pro|sch|brd|dch|dip|fzz|json|epro)$", re.I)
 GERB = re.compile(r"gerber|\.(gbr|gtl|gbl|gko|gm1|drl)$|(gerb|fab|pcb|jlc|seeed|pcbway|oshpark|board|panel)[^/]*\.zip$", re.I)
-# v20: HTML inside a bom/ or ibom/ folder is a BOM whatever its name (iBOM writes bom/<board>.html)
-BOMDIR = re.compile(r"(^|/)i?bom/[^/]+\.html?$", re.I)
-# d 2026-09-26 16:32: also "bill of materials" spelled out (EuroPi: bill_of_materials.md) and singular "part list"
-BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|pdf|html?)$|ibom[^/]*\.html?$", re.I)
 
-def latest(paths):
-    if len(paths) < 2: return paths[0] if paths else ""
+# a schematic in such a folder belongs to a test circuit (p621, p900); a board so named is the smaller one of a module with several (p217)
+SIDE = re.compile(r"(^|/)(firmware|software|code|tests?|examples?|[^/]*[ _-]test|[^/]*standalone[^/]*)/", re.I)
+SUBBOARD = re.compile(r"control|ctrl|expander|breakout|(^|[_ -])io([_ .-]|$)", re.I)
+def schematic_of(paths, d):
+    """the schematic to link, "" when none: the newest version, the main board's, the one nearest to the module's folder d, a PDF
+    before a picture (d 2026-12-23). A guess from names: two boards named after what they do need a look (p603)"""
+    rel = lambda p: p if d == "." else p[len(d) + 1:]
+    paths = [p for p in paths if not SIDE.search(rel(p))]
     out = subprocess.run(["python3", os.path.join(HERE, "latest_files.py")], input="\n".join(paths),
                          capture_output=True, text=True).stdout.splitlines()
     keep = [l for l in out if l and not l.startswith("#SUP")]
-    pdf = [p for p in keep if p.lower().endswith(".pdf")]
-    return (pdf or keep or paths)[0]
+    if not keep: return ""
+    pdf_of = {os.path.splitext(p)[0]: p for p in paths if p.lower().endswith(".pdf")}   # latest_files.py keeps one of a PNG and its PDF
+    keep = [pdf_of.get(os.path.splitext(p)[0], p) for p in keep]
+    return min(keep, key=lambda p: (bool(SUBBOARD.search(os.path.basename(p))), rel(p).count("/"), not p.lower().endswith(".pdf")))
 
 drafts = []
 for i, r in enumerate(pick):
@@ -142,7 +144,6 @@ for i, r in enumerate(pick):
     iv = inv.get(repo, {}); br = iv.get("branch", "main")
     files = [p for p in tree(repo) if d == "." or p.startswith(d + "/")]
     ext = Counter(os.path.splitext(p)[1].lower().lstrip(".") or "-" for p in files)
-    c = comp.get((repo, d), {})
     sec = sections(extract(repo, d))
     lic, lic_b = license_of(sec)
     head = [l for l in sec.get("README head", []) if l.strip() and not l.startswith(("![", "[!", "<", "@"))]
@@ -153,14 +154,15 @@ for i, r in enumerate(pick):
     schs = [p for p in files if SCH.search(os.path.basename(p))
             or (re.search(r"schem", os.path.dirname(p), re.I) and re.search(r"\.(pdf|png|jpe?g|svg)$", p, re.I))]
     schs = [p for p in schs if not re.search(r"bom|parts|layout|placement|panel|silk", os.path.basename(p), re.I)]
-    src = (c.get("comp_basis", "").split(" ") or [""])[0]
-    has_eda = any(EDA.search(p) for p in files if not p.lower().endswith(".json")) or src in ("easyeda", "kicad", "eagle")
-    sch = f"https://github.com/{repo}/blob/{br}/{quote(latest(schs), safe='/')}" if schs else ("x" if has_eda else "")
+    easyeda = [p for p in files if p.lower().endswith(".json") and EASYEDA.search(p if d == "." else p[len(d) + 1:])]   # a guess from names: open one
+    has_eda = any(EDA.search(p) for p in files if not p.lower().endswith(".json")) or bool(easyeda)
+    own = schematic_of(schs, d)
+    sch = f"https://github.com/{repo}/blob/{br}/{quote(own, safe='/')}" if own else ("x" if has_eda else "")
     lay = []
-    if src == "kicad" or ext["kicad_pcb"] or ext["kicad_sch"] or ext["kicad_pro"]: lay.append("kicad")
-    elif src == "eagle" or (ext["brd"] and not ext["pro"]): lay.append("eagle")
+    if ext["kicad_pcb"] or ext["kicad_sch"] or ext["kicad_pro"]: lay.append("kicad")
+    elif (ext["brd"] and not ext["pro"]): lay.append("eagle")
     elif ext["sch"] and ext["pro"]: lay.append("kicad")
-    if src == "easyeda" or ext["epro"]: lay.append("easyEDA")
+    if easyeda or ext["epro"]: lay.append("easyEDA")
     if ext["dip"] or ext["dch"]: lay.append("diptrace")
     if ext["fzz"]: lay.append("fritzing")
     if any(GERB.search(p) for p in files): lay.append("gerbers")
@@ -169,20 +171,17 @@ for i, r in enumerate(pick):
     drafts.append({
         "k": i + 1, "repo": repo, "sha": iv.get("sha", ""), "date": month(iv.get("updated", "")), "module_dir": d,
         "creator": repo.split("/")[0], "module_name": name, "type": "", "license": lic, "schematic": sch,
-        "layout": " + ".join(lay), "components": c.get("components", ""), "link": link, "notes": "",
-        "comp_conf": c.get("comp_conf", "Deferred"), "comp_basis": c.get("comp_basis", "not prefetched"),
+        "layout": " + ".join(lay), "link": link, "notes": "",
         "type_basis": "", "creator_basis": "GitHub owner (no brand name in repo)", "license_basis": lic_b,
-        "bom": "y" if bomf else "-", "followup": "", "detector_version": c.get("detector_version", ""),
+        "bom": "y" if bomf else "-", "followup": "",
     })
     # ---- card ----
-    cb = c.get("comp_basis", "")
-    tally = re.search(r"smd=(\d+) tht_passive=(\d+) tht_to=(\d+) tht_ic=(\d+)", cb)
-    extra = " ".join(re.findall(r"\[(?:superseded|unclassified|no package)[^\]]*\]", cb))[:120]
     top = ", ".join(f"{k}={v}" for k, v in ext.most_common(7))
-    print(f"[{i+1}] {repo} | {d} | t{r['tier']} | {c.get('components') or '-'} {c.get('comp_conf','')} {src}"
-          + (f" s{tally.group(1)}/p{tally.group(2)}/to{tally.group(3)}/ic{tally.group(4)}" if tally else "")
-          + (f" | MB:{mb[(repo, d)]}" if (repo, d) in mb else "") + (f" {extra}" if extra else ""))
+    print(f"[{i+1}] {repo} | {d} | t{r['tier']}")
     print(f"   files({len(files)}): {top}")
+    # Several boards: parts of one module, versions of it, or several modules? For several modules or builds, commit_chunk.py needs 'files'
+    boards = [p for p in files if re.search(r"\.(kicad_pcb|brd)$", p, re.I) and not re.search(r"panel|face ?plate|front ?plate|autosave|backup", p, re.I)] + easyeda
+    if len(boards) > 1: print(f"   BOARDS ({len(boards)}, one module or several?): {'; '.join(p if d == '.' else p[len(d) + 1:] for p in boards[:8])[:300]}")
     same = drafts and len(drafts) > 1 and drafts[-2]["repo"] == repo
     if iv.get("desc") and not same: print(f"   desc: {iv['desc'][:150]}")
     print(f"   title: {title[:80]}" + (f" | fm: {'; '.join(x.strip() for x in fm)[:90]}" if fm else ""))
@@ -195,6 +194,11 @@ for i, r in enumerate(pick):
     for l in ([] if same else br_sig): print(f"   brand: {re.sub(r'^[0-9]+:', '', l).strip()[:140]}")
     print(f"   sch: {sch.split('/blob/'+br+'/')[-1][:80] if sch.startswith('http') else sch or '-'}"
           + (f" (of {len(schs)})" if len(schs) > 1 else "") + f" | layout: {' + '.join(lay) or '-'} | bom: {len(bomf)}")
+    # d 2026-12-22 (issue 22): no BOM file in the folder - the places where the designer may give one. Open them; a real one
+    # goes in data/bom-links.tsv once the row has its id
+    if not bomf:
+        for p in find(repo, iv.get("sha", ""), d, name)[:6]: print(f"   OPEN THIS (BOM?): {p[:150]}")
+        print("   LOOK ON GITHUB (BOM?): the repo's releases, wiki and other branches - the file list doesn't show them (p375 p1122 p1095)")
     # 2026-09-26 (d: COEUR_MAIN.pdf was a schematic the name filter missed): when no schematic was
     # recognised by name, list the other PDFs so the review OPENS them (pdfinfo Creator Eeschema/EAGLE,
     # or render page 1) before leaving the cell blank / x.

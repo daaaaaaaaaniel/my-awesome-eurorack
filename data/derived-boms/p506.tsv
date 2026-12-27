@@ -1,0 +1,9 @@
+board	qty	references	value	footprint
+usb_host_eurorack	1	C1	0.33 uF	rcl:C025-030X050
+usb_host_eurorack	1	C2	0.1 uF	rcl:C025-030X050
+usb_host_eurorack	8	CV1, CV2, GATE1, GATE2, GATE3, GATE4, IN1, IN2	PJ302M	pj302m:PJ302M
+usb_host_eurorack	4	D9, D10, D11, D12		MusicThingModular:DO35-7
+usb_host_eurorack	1	IC4		v-reg:78XXL
+usb_host_eurorack	1	MCU	TEENSY_3.6_DIL	Teensy_3_and_LC_Series_Boards_v1.4:TEENSY_3.6_DIL
+usb_host_eurorack	8	R1, R3, R5, R7, R19, R20, R21, R22	1k	rcl:0207/10
+usb_host_eurorack	1	SV1	EURO_POWER_HEADERFAT_PADS	MusicThingModular:EURO_PWR_HEADER_FAT

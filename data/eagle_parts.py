@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read an Eagle (v6+, XML) .brd on stdin; print one line per placed part:
-<library>:<package>\t<reference>\t<smd|tht|none>\t<pads> (pads added v27)
+<library>:<package>\t<reference>\t<smd|tht|none>\t<pads>\t\t<value> (pads added v27; value v30, in a 6th column that only
+board_copies.py reads: part_class.py would take a 5th as a hint to what the part is)
 
 Mounting type is EXPLICIT in Eagle: a package is drawn from <smd> pads or <pad> (drilled)
 elements, so no library-name heuristics are needed. A package with both (an SMD connector
@@ -30,4 +31,4 @@ for el in root.iter("element"):
     k = kind.get((lib, pkg))
     if k is None:   # package defined under another library name (library_urn variants)
         k = next((v for (l, p), v in kind.items() if p == pkg), ("none", 0))
-    print(f"{lib}:{pkg}\t{ref}\t{k[0]}\t{k[1]}")
+    print(f"{lib}:{pkg}\t{ref}\t{k[0]}\t{k[1]}\t\t{' '.join(el.get('value', '').split())}")

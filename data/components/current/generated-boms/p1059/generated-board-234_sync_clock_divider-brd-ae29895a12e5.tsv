@@ -1,0 +1,16 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1059	234_sync_clock_divider.brd	board	1	C2	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	2	C4, C5	10u	C1206K	other	SMD			2	0	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	2	D1, D2	1N4148	D-2.5	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	D3	1N4004	D-2.5	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	IC1	4022N	DIL16	chip	THT			0	16	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	IC2	78L05Z	TO92	transistor	THT			0	3	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	JP1	EURORACK PSU	2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p1059	234_sync_clock_divider.brd	board	3	LED_OUT, LED_IN, LED_RST		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	Q1	BC547B	TO92	transistor	THT			0	3	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	3	R2, R3, R7	100k	0204V	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	R4	1k	0204V	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	3	R5, R6, R1	10k	0204V	other	THT			0	2	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	S1	TL39PO	TL3XPO	panel hardware	THT			0	3	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	1	S2	SWITCH-MOMENTARY-2PTH	TACTILE-PTH	panel hardware	THT			0	4	yes			top																	no			
+p1059	234_sync_clock_divider.brd	board	3	RESET_IN, CLOCK_IN, CLOCK_OUT	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			

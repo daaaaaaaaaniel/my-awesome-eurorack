@@ -1,0 +1,226 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R25,36,44,51	4	5K linear pot	0.281” hole																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R2,6,10,14	4	510R 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R21,30,37,46,53,54,55,56	8	1K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R42,43,50,52	4	3.3K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R26,27,34,35	4	4.7K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R17,18,19,20,22,29,38,45	8	22K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R1,4,5,8,9,12,13,16,23,24, 28,31,32,33,39,40,41,47, 48,49	20	33K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	R3,7,11,15,57,58,59,60	8	100K 1/4W metal film resistor	0.400 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	C2,3,5,7	4	100pF ceramic capacitor	0.100 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	C1,4,6,8	4	560pF ceramic capacitor	0.100 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	C9,10,11,12,13,14,15,16, 17,18	10	0.1uF ceramic capacitor	0.100 lead spacing																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	C19.20	2	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	D1,2,3,4	4	1N5817 schottky diode	DO-41																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	D5,6	2	1N4001 silicon diode	DO-41																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	U1	1	SSM2164 quad VCA	16DIP 0.300																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	U2,3,4,5	4	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	JACK1,2,3,4,5,6,7,8,9, 10,11,12,13,14,15,16	16	panel mounted mini jack	see datasheet																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	X2,3,4	3	board to panel connections																					
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	SOCKET1	1	16 pin DIP socket	16DIP 0.300																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	SOCKET2,3,4,5	4	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	PANEL	1	blank panel	12HP																				
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	KNOB1,2,3,4	4	plastic knob																					
+hires/Dintree	D100-Quad_VCA/D100-quad_VCA-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	R1,2,3,4,5,6,7,8	8	5K linear pot	0.281” hole																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	R17,18	2	100R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	R21,22	2	1K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	R15,16	2	4.7K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	R9,10,11,12,13,14,19,20	8	10K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	C1,2,3,4,5,6,8,9	8	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	C7,10	2	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	D1,2,3,4	4	1N5817 schottky diode	DO-41																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	LED1,2	2	3mm panel mounted LED – red	0.172” hole																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	Q1,2	2	2N3904 NPN transistor	TO-92																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	U1	1	LTC2622CMS8 dual 12-bit DAC	8MSOP																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	U2	1	PIC16F690 microcontroller	20DIP 0.300																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	U3	1	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	U4	1	LM78L05 +5V 100mA regulator	TO-92																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	S1,2	2	SPDT on-off-on toggle switch	0.250” hole																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	JACK1,2,3,4	4	panel mounted mini jack	see datasheet																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	X4	1	5 pin (5x1) header pins																					
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	SOCKET1	1	8MSOP to SIP adapter	8SIP																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	SOCKET2	1	20 pin DIP socket	20DIP 0.300																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	SOCKET3	1	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	PANEL	1	blank panel	12HP																				
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	KNOB1,2,3,4,5,6,7,8	8	plastic knob																					
+hires/Dintree	D101-Dual_Envelope/D101-dual_envelope-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R59,64	2	5K multi-turn trim pot																					
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R69,70,71,72	4	10K linear dual gang pot	0.281” hole																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R73	1	10K log dual gang pot	0.281” hole																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R1,10,19,28	4	100K linear pot	0.281” hole																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R5,14,23,32	4	100R 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R38,39,45,46	4	1K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R74,75	2	2.7K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R53,60	2	3.3K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R3,6,9,12,15,18,21,24,27, 30,33,36,40,41,42,43,47, 48,49,50,65,66,67,68	24	10K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R2,4,7,8,11,13,16,17,20, 22,25,26,29,31,34,35	16	20K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R52,54,55,58,61,62	6	49.9K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	R37,44,51,56,57,63	6	100K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C2,4,6,9	4	47pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C37,38	2	100pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C11,12,13,14,15,16,17,18, 19,20,21,22,23,24,26,32,33, 34,35,36	20	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C25,28	2	0.47uF ceramic capacitor	0.200” lead spacing																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C1,3,5,8,29,30	6	4.7uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	C7,10,27,31	4	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	D1,2,5,6	4	1N4148 signal diode	DO-35																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	D3,4	2	1N5817 schottky diode	DO-41																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	LED1,2,6,7	4	3mm panel mounted LED – red	0.172” hole																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	LED3,4,5,8,9,10	6	3mm panel mounted LED – green	0.172” hole																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	U1,2,3,4,5,6,7	7	NE5532 dual op amp	8DIP 0.300																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	U8,9	2	LM3915N display driver	18DIP 0.300																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	U10,11	2	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	JACK1,2,3,4,5,6	6	panel mounted mini jack	see datasheet																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	SOCKET1,2,3,4,5,6,7,10,11	9	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	SOCKET8,9	2	18 pin DIP socket	18DIP 0.300																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	PANEL	1	blank panel	18HP																				
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	KNOB1,2,3,4,5,6,7,8,9	9	plastic knob																					
+hires/Dintree	D102-Output_Mixer/D102-output_mixer-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R5,6,7	3	5K linear pot	0.281” hole																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R1,2	2	100R 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R3,4,19,20	4	1K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R13,14	2	3.3K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R16,21	2	4.7K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R8,9,10	3	10K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R15,18	2	15K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R11,12	2	22K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R17,22	2	27K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	R23,24	2	100K 1/4W metal film resistor	0.400” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C10	1	15pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C13,15	2	100pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C6,7,14,16	4	1000pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C1,2,3,19,20	5	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C4,5,8,9	4	1uF 16V electrolytic capacitor	0.100” lead spacing																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	C11,12,17,18,21	5	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	D1,2	2	1N5817 schottky diode	DO-41																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	LED1	1	3mm panel mounted LED – red	0.172” hole																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	U1	1	Spin FV-1 effects processor	28SOIC 0.300																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	U2	1	24LC32AP 32Kbit EEPROM	8DIP 0.300																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	U3	1	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	U4	1	LM1117T-3.3 +3.3V regulator	TO-220																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	S1	1	SPDT on-on toggle switch	0.250” hole																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	S2	1	SPDT on-off-on toggle switch	0.250” hole																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	XTL1	1	32.768kHz crystal																					
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	JACK1,2,3,4	4	panel mounted mini jack	see datasheet																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	SOCKET1	1	SOIC adapter	28SOIC 0.300																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	SOCKET2,3	2	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	PANEL	1	blank panel	8HP																				
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	KNOB1,2,3	3	plastic knob																					
+hires/Dintree	D103-Reverb_Delay/D103-reverb_delay-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	R5,6,7,8	4	5K linear pot	0.281” hole																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	R1,2,3,4	4	100R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	R9,10,11,12	4	1K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	R13,14,15,16	4	100K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	C3,4,5,6,7	5	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	C1,2	2	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	D1,2	2	1N5817 schottky diode	DO-41																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	U1,2	2	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	U3	1	LM78L05 +5V 100mA regulator	TO-92																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	JACK1,2,3,4	4	panel mounted mini jack	see datasheet																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	X2	1	board to panel connections																					
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	SOCKET1,2	2	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	PANEL	1	blank panel	8HP																				
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	KNOB1,2,3,4	4	plastic knob																					
+hires/Dintree	D104-Four_Vs/D104-four_voltages-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	R4,12,20,28	4	10K linear pot	0.281” hole																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	R8,16,35,36,37,40,41,44	8	100R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	R5,13,21,29	4	1K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	R6,7,14,15,22,23,24,30,31, 32,33,34,38,39,42,43	16	10K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	R1,2,3,9,10,11,17,18,19, 25,26,27	12	100K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	C3,4,5,6	4	22pF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	C7,8,9,10,11,12,13,14,15, 16,17,18	12	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	C1,2	2	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	D1,2	2	1N5817 schottky diode	DO-41																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	U1,2,3,4,5,6	6	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	JACK1,2,3,4,5,6,7,8,9,10, 11,12,13,14,15,16	16	panel mounted mini jack	see datasheet																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	SOCKET1,2,3,4,5,6	6	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	PANEL	1	blank panel	12HP																				
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	KNOB1,2,3,4	4	plastic knob																					
+hires/Dintree	D105-Quad_CV_Proc/D105-quad_CV_proc-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R1,2,3,4	4	5K linear pot	0.281” hole																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R9,10,11,12	4	100R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R24,25,26,27	4	330R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R5,6,7,8,23	5	1K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R13,14,15,16,17,18,19, 20,21,22	10	10K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	R28	1	100K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	C3,4,5,6,7,8,9,10,11,12, 13,14	12	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	C1,2	2	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	D1,2,3,4,5,6,7	7	1N5817 schottky diode	DO-41																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	LED1,2,3,4	4	3mm panel mounted LED – red	0.172” hole																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	Q1,2,3	3	2N3904 NPN transistor	TO-92																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	U1,2	2	CD4052N dual 4:1 mux	16DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	U3,4,6	3	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	U5	1	PIC16F690 microcontroller	20DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	U7	1	LM78L05 +5V 100mA regulator	TO-92																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	JACK1,2,3,4,5,6,7,8	8	panel mounted mini jack	see datasheet																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	X4	1	5 pin (5x1) header pins	0.100” pitch																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	SOCKET3,4,6	3	8 pin DIP socket	8DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	SOCKET1,2	2	16 pin DIP socket	16DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	SOCKET5	1	20 pin DIP socket	20DIP 0.300																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	PANEL	1	blank panel	12HP																				
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	KNOB1,2,3,4	4	plastic knob																					
+hires/Dintree	D106-Step_Sequencer/D106-step_sequencer-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	R4,10	2	250K linear pot	0.281” hole																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	R3,5,9,11	4	100R 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	R1,7	2	1K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	R2,6,8,12	4	100K 1/4W resistor	0.400” lead spacing																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	C7,8,9,10	4	0.1uF ceramic capacitor	0.100” lead spacing																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	C1,2,3,4,5,6	6	10uF 25V electrolytic capacitor	2.54mm x 5mm																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	D1,2	2	1N5817 schottky diode	DO-41																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	U1,2	2	TL082 dual op amp	8DIP 0.300																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	JACK1,2,3,4	4	panel mounted mini jack	see datasheet																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	X1	1	16 pin (8x2) header pins	0.100” pitch																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	X2,3	2	board to panel connections																					
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	SOCKET1,2	2	DIP socket	8DIP 0.300																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	PCB	1	prototyping PCB																					
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	PANEL	1	blank panel	8HP																				
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	KNOB1,2	2	plastic knob																					
+hires/Dintree	D107-Slew/D107-dual_slew-parts.pdf	BOM	HARDWARE	1	PCB mounting hardware																					
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	R2		330R 1/4W 5% resistor	0.400” lead spacing							Yageo	CFR-25JB-330R			330QBK-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	R1,3		1K 1/4W 5% resistor	0.400” lead spacing							Yageo	CFR-25JB-1K0			1.0KQBK-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	C4,5,6		0.1uF 50V 10% ceramic	0.100” lead spacing							Murata	RPER71H104K2P1A03B			490-3810-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	C1,2,3,7		100uF 50V electrolytic capacitor	3.5mm x 8mm							Panasonic	EEU-FM1H101			P12392-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	D1		1N5401 3A rectifier	DO-201AD							Fairchild	1N5401			1N5401FSCT-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	LED1,2,3		5mm LED – red	5mm							Kingbright	WP7113ID			754-1264-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	U1		+/-12V 15W isolated DC-DC	see datasheet							CUI	VBED15-D12-D12-1			102-1249-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	U2		+5V 500mA DC-DC	TO-220							CUI	V7805-500			102-1709-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	S1		SPDT toggle switch R/A	see datasheet							Carling	2M1-SP1-T2-B4-M6RE			432-1164-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	X1,2,3,4,5,6,7,8,9,10,11,12		16 pos (8x2) shrouded header pins	see datasheet							Assmann	AWHW16G-0202-T-R			HRP16H-ND									
+hires/Dintree	D112-Power_Supply/D112-power_supply-parts.pdf	BOM	X13		2.1mm DC coax connector	see datasheet							CUI	PJ-102AH			CP-102AH-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	R1,9	2	0.1R 0.5W metal film resistor	6.2mm x 2.3mm							TE	1622598-1			A105964CT-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	R3,5,6,7,8,11	6	1.1K 1% metal film resistor	0.094” x 0.248”							Yageo	MFR-25FBF-1K10			1.10KXBK-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	R4,12	2	4.75K 0.25W 1% metal film resistor	0.094” x 0.248”							Yageo	MFR-25FBF-4K75			4.75KXBK-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	R2,10	2	10K 0.25W 1% metal film resistor	0.094” x 0.248”							Yageo	MFR-25FBF-10K0			10.0KXBK-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	C7,12	2	100pF 50V 5% ceramic	4mm x 2.5mm							TDK	FK18C0G1H101J			445-4771-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	C8,13	2	330pF 50V 5% ceramic	4mm x 2.5mm							TDK	FK18C0G2A331J			445-4385-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	C6,11	2	1000pF 100V 10% ceramic	4mm x 2.5mm							Vishay	K102K15X7RH5TL2			BC1108CT-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	C5,9,10,14,17,18	6	0.1uF 50V 10% ceramic	0.100” lead spacing							Murata	RPER71H104K2P1A03B			490-3810-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	C1,2,3,4,15,16	6	150uF 35V electrolytic capacitor	3.5mm x 8mm							Panasonic	EEU-FM1V151			P12408-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	D1,2,3,4	4	60V 2A schottky diode	DO-41							ST	STPS2L60			497-3214-1-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	LED1,2	2	5mm LED – red	5mm							Kingbright	WP7113ID			754-1264-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	U1,2	2	LT1624 DC-DC controller	8SOIC							Linear	LTC1624CS8#PBF			LTC1624CS8#PBF-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	Q1,2	2	MOSFET N-ch 40V 18A 8.5mR	DPAK							Diodes Inc.	DMN4009LK3-13			DMN4009LK3-13DICT-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	L1,2	2	47uH inductor 2.1A 75mR	see datasheet							TDK	TSL1112RA-470K2R1-PF			445-3770-1-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	X1	1	2.1mm DC jack vertical – high current	see datasheet							CUI	PJ-044AH			CP-044AH-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	X2,3,4	3	16 pos (8x2) shrouded header pins	see datasheet							Sullins	SBH11-PBPC-D08-ST-BK			S9171-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	S1	1	SPDT ON-ON slide switch	see datasheet							CW	GF-126-0159			SW342-ND									
+hires/Dintree	DSupply-Power_Supply/DSUPPLY-power_supply-PCB-parts-verB.pdf	BOM	PCB	1	gold immersion, blue mask, white silk	4.250” x 1.800”							Kilpatrick	DSUPPLY-PCB-B					Supplier Part Number: DSUPPLY-PCB-B							

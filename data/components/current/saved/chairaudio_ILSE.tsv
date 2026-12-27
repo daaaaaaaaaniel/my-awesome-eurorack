@@ -1,0 +1,273 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+chairaudio/ILSE	docs/REV2.html	iBOM	J7	1	Filter In	Jack_3.5mm_QingPu_WQP-WQP518MA	0	4				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	RV5, RV8, RV2, RV4, RV6, RV7	6	100kB	Potentiometer_Alps_RK09K_Single_Vertical	0	5				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	SW1	1	LFO to Filter / Freq CV	Switch_DPDT_(Hybrid Miniature-SubMiniature)	4	10				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	RV1	1	5kB	Potentiometer_Alps_RK09K_Single_Vertical	0	5				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	J4	1	1V/Oct	Jack_3.5mm_QingPu_WQP-WQP518MA	0	4				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	D1, D2	2	LED Superbright	LED_D3.0mm	0	2				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	J5	1	Gate	Jack_3.5mm_QingPu_WQP-WQP518MA	0	4				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	J1	1	OUT	Jack_3.5mm_QingPu_WQP-WQP518MA	0	4				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	J6	1	Cutoff	Jack_3.5mm_QingPu_WQP-WQP518MA	0	4				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	REF**	1			0	0			not in BOM	top														
+chairaudio/ILSE	docs/REV2.html	iBOM	RV9	1	1MB	Potentiometer_Alps_RK09K_Single_Vertical	0	5				top														
+chairaudio/ILSE	docs/REV2.html	iBOM	C12, C13	2	10u	CP_Radial_D5.0mm_P2.50mm	0	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	BT1, BT2	2	9 V	PinHeader_1x02_P2.54mm_Vertical	0	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R36, R38, R39, R18, R17, R13, R14, R3, R4, R28, R27, R25, R24, R20, R8	15	100k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R31	1	2k2	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	U2, U1	2	TL074	DIP-14_W7.62mm	0	14				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R32, R33, R26, R30, R19, R40	6	10k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	J3	1	CV Inputs	PinHeader_2x04_P2.54mm_Vertical	0	8				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R34, R1, R12	3	4k7	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R35, R6, R16, R5, R9	5	1k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R37, R22, R11, R10, R2, R21, R23, R29	8	47k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	RV3	1	500	Potentiometer_Bourns_3266W_Vertical	0	3				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	J2	1	EURO RACK POWER	Euro_Header_10-pin_TH	0	10				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	JP1	1	Freq Gate	PinHeader_1x02_P2.54mm_Vertical	0	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	LOGO1	1			0	0			not in BOM	bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	C4, C3	2	10n	C_Disc_(hybrid SMD-THT)_P5.00mm-0604	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	C9, C7, C8	3	47n	C_Disc_(hybrid SMD-THT)_P5.00mm-0604	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	C1, C5, C11	3	1u	C_Disc_(hybrid SMD-THT)_P5.00mm-0604	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	C2, C6	2	0.1u	C_Disc_(hybrid SMD-THT)_P5.00mm-0604	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R7	1	22k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	Q2, Q3, Q1	3	BC559	TO-92_Inline_Wide	0	3				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	C10	1	1n	C_Disc_(hybrid SMD-THT)_P5.00mm-0604	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	Q5, Q4, Q6	3	BC548	TO-92_Inline_Wide	0	3				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	R15	1	1.5k	R (hybrid SMD-THT)	4	2				bottom														
+chairaudio/ILSE	docs/REV2.html	iBOM	D3, D4, D5	3	1N5819	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	RV3, RV7	2	1MA	Potentiometer_SongHuei_RK09N_Single_Vertical	0	5	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	RV6, RV9, RV2, RV8, RV5, RV10	6	100kB	Potentiometer_SongHuei_RK09N_Single_Vertical	0	5	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	J5	1	Cutoff	Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	J4	1	Gate	Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	REF**	1			0	0			not in BOM	top														
+chairaudio/ILSE	docs/REV4.html	iBOM	RV1	1	10kB	Potentiometer_SongHuei_RK09N_Single_Vertical	0	5	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	J2	1	Filter In	Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	J3	1	1V/Oct	Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	D4	1	LED Superbright	LED_D3.0mm_FlatTop	0	2	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	J6	1	OUT	Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes			top														
+chairaudio/ILSE	docs/REV4.html	iBOM	JP1	1	Jumper_2_Open	PinHeader_1x02_P2.54mm_Vertical	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	LOGO1, REF**	2			0	0			not in BOM	bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	D3, D1, D2	3	1N5817	Diode_P7.62	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R6, R2	2	68k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C8, C10, C4, C11	4	0.1u	C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R14, R3, R26, R34, R27, R15, R25	7	47k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R41, R42	2	2.2k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R21, R1, R40, R36, R9, R29, R22, R35, R32, R28, R33, R19, R37	13	10k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	Q5, Q6, Q4	3	2N3904	TO-92_Inline_Wide LongPads	0	3	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R20, R5, R16, R4, R23, R30, R31, R17, R10, R12, R24, R7	12	100k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	J7	1			0	8	yes		not in BOM	bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	U2, U1	2	TL074	DIP-14_W7.62mm_LongPads	0	14	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	FB2, FB1	2	FerriteBead	Ferrite_Bead_P5.08	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	RV4	1	1k	Trimmer_P2.54_vertical	0	3	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R8	1	1M	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C5, C6	2	1n	C_Rect_L7.00mm_W2.50mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C3, C13, C7	3	1u	C_Rect_L7.00mm_W5.00mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	Q3, Q2, Q1	3	2N3906	TO-92_Inline_Wide LongPads	0	3	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C1, C2	2	10u	CP_Radial_D4mm_P1.778	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R18, R11	2	1.2k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R13	1	22k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C9	1	0.22u	C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	J1	1	EURO RACK POWER	Euro_Header_10-pin_TH	0	10	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R38	1	4.7k	R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C12	1	1n	C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	C14	1	22p	C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes			bottom														
+chairaudio/ILSE	docs/REV4.html	iBOM	R39	1			0	2	yes		not in BOM	bottom														
+chairaudio/ILSE	frontpanel/frontpanel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	9	SONGHUEI_R0904N_MountingHole_6.3mm_Silkscreen+-	CHAIR:SONGHUEI_R0904N_NoHole_Silkscreen-+	0	0			not in BOM | not in placement file	top									Mounting Hole, no annular Silkscreen: -/+ arrows					
+chairaudio/ILSE	frontpanel/frontpanel.kicad_pcb	board	H2	1	Eurorack Mounting hole pair right	CHAIR:MountingHole_Eurorack_3U_slotted_grawart	0	0			not in BOM | not in placement file	top									Pair of Eurorack Mounting slotted holes in 3U height					
+chairaudio/ILSE	frontpanel/frontpanel.kicad_pcb	board	H1	1	Eurorack Mounting hole pair left	CHAIR:MountingHole_Eurorack_3U_slotted_grawart	0	0			not in BOM | not in placement file	top									Pair of Eurorack Mounting slotted holes in 3U height					
+chairaudio/ILSE	frontpanel/frontpanel.kicad_pcb	board	REF**	1	ilse-main-board	mainboard:ilse-main-board	0	0		SMD		top														
+chairaudio/ILSE	frontpanel/frontpanel.kicad_sch	schematic	H1	1	Eurorack Mounting hole pair left	CHAIR:MountingHole_Eurorack_3U_slotted					not in BOM															
+chairaudio/ILSE	frontpanel/frontpanel.kicad_sch	schematic	LOGO1	1	CHAIR-LOGO	CHAIR:CHAIR_logo_silkscreen					not in BOM															
+chairaudio/ILSE	frontpanel/frontpanel.kicad_sch	schematic	H2	1	Eurorack Mounting hole pair right	CHAIR:MountingHole_Eurorack_3U_slotted					not in BOM															
+chairaudio/ILSE	ilse_rev1.ods	BOM	BT1, BT2	2	9 V																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C1, C5, C11	3	1u																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C2, C6	2	0.1u																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C3, C4	2	10n																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C7	1	47n																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C8, C9	2	22n																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C10	1	1n																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	C12, C13	2	10u																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	D1, D2	2	LED Superbright																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	J1, J4-J7	5	AUDIO / CV JACK																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	J2	1	EURO RACK POWER																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	J3	1	CV Input Header Pins																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	JP1	1	Freq Gate Jumper																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	Q1, Q2, Q3	3	BC560																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	Q4, Q5, Q6	3	BC550																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R1, R12, R34	3	4k7																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R2, R21, R23, R24, R25, R29, R37	7	47k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R3, R4, R8, R20, R26, R27, R28, R36, R38, R39	10	100k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R5, R6, R16	3	1k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R7	1	20k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R9, R35	2	1k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R10, R11, R22	3	47k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R13, R14, R17, R18	4	100k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R15	1	1.5k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R19, R30, R32, R33, R40	5	10k																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	R31	1	2k2																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	RV1	1	5kB																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	RV2, RV4, RV5, RV6, RV7, RV8	6	100kB																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	RV3	1	500																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	SW1	1	Power Switch																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	SW2	1	LFO to Filter / Freq CV																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	SW3	1	Resonance L/H																					
+chairaudio/ILSE	ilse_rev1.ods	BOM	U1, U2	2	TL074																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 BT1, BT2		9V																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 C1, C5, C11		1u																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 C2, C6		0.1u																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 C3, C4		10n																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 C7		47n																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 C8, C9		22n																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 C10		1n																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 C12, C13		10u																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 D1, D2		LED Superbright																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	5 J1, J4-J7		AUDIO / CV JACK																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 J2		EURO RACK POWER																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 J3		CV Input Header Pins																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 JP1		Freq Gate Jumper																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 Q1, Q2, Q3		BC560																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 Q4, Q5, Q6		BC550																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 R1, R12, R34		4k7																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	7 R2, R21, R23, R24, R25, R29, R37		47k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	10 R3, R4, R8, R20, R26, R27, R28, R36, R38, R39		100k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 R5, R6, R16		1k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 R7		20k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 R9, R35		1k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	3 R10, R11, R22		47k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	4 R13, R14, R17, R18		100k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 R15		1.5k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	5 R19, R30, R32, R33, R40		10k																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 R31		2k2																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 RV1		5kB																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	6 RV2, RV4, RV5, RV6, RV7, RV8		100kB																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 RV3		500																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 SW1		Power Switch																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 SW2		LFO to Filter / Freq CV																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	1 SW3		Resonance L/H																					
+chairaudio/ILSE	ilse_rev1.pdf	BOM	2 U1, U2		TL074																					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	RV3, RV7	2	1MA	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	RV6, RV9, RV2, RV8, RV5, RV10	6	100kB	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J5	1	Cutoff	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J4	1	Gate	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	REF**	1	OSHW-Logo_5.7x6mm_SilkScreen	Symbol:OSHW-Logo_5.7x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Open Source Hardware Logo					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	RV1	1	10kB	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J2	1	Filter In	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J3	1	1V/Oct	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	D4	1	LED Superbright	Befaco_Footprints:LED_D3.0mm_FlatTop	0	2	yes	THT		top		WP710A10LID, L424SRDT 							LED, Round, FlatTop, diameter 3.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-47XEC(Ver.9A).pdf					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J6	1	OUT	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	LOGO1	1	CHAIR-LOGO	CHAIR:CHAIR_logo_notext	0	0	no	THT	not in BOM	bottom									The Center for Haptic Audio Interaction Research Logo without the text					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	D3, D1, D2	3	1N5817	Befaco_Footprints:Diode_P7.62	0	2	yes	THT		bottom		1N5817							Diode					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R6	1	68k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RR03J100KTB							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C8, C4	2	0.1u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes	THT		bottom		C322C104K5R5TA7305							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4*2.8mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R14, R3, R26, R34, R27, R15, R25	7	47k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RNF14FTD47K0							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R41, R42	2	2.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT2K20							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R21, R40, R22, R32, R33	5	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RNF14FTD10K0							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	Q5, Q6, Q4	3	2N3904	Befaco_Footprints:TO-92_Inline_Wide LongPads	0	3	yes	THT		bottom		2N3904							Transistor TO-92					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R20, R5, R16, R4, R23, R30, R31, R17, R10, R12, R24, R7	12	100k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RR03J100KTB							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J7	1	CV Inputs	Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical	0	8	yes	THT	not in BOM	bottom									Through hole straight pin header, 2x04, 2.54mm pitch, double rows					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	U2, U1	2	TL074	Befaco_Footprints:DIP-14_W7.62mm_LongPads	0	14	yes	THT		bottom		TL074CN							14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), LongPads					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	FB2, FB1	2	FerriteBead	Befaco_Footprints:Ferrite_Bead_P5.08	0	2	yes	THT		bottom									Ferrite Bead loose. Salvage leg of a resistor and stick trough ferite bead					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	RV4	1	1k	Befaco_Footprints:Trimmer_P2.54_vertical	0	3	yes	THT		bottom		3296W-1-102LF							Trimpot upright screw on top					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R8	1	1M	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT1K00							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C5, C6	2	1n	Befaco_Footprints:C_Rect_L7.00mm_W2.50mm_P5.00mm	0	2	yes	THT		bottom		C317C103K5R5TA							C, Rect series, pin pitch=5.00mm , length*width=7*2.5mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R1	1	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT4K70							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C3, C13, C7	3	1u	Befaco_Footprints:C_Rect_L7.00mm_W5.00mm_P5.00mm	0	2	yes	THT		bottom		FG28X5R1H105KRT06							C, Rect series, pin pitch=5.00mm , length*width=7*5mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	Q3, Q2, Q1	3	2N3906	Befaco_Footprints:TO-92_Inline_Wide LongPads	0	3	yes	THT		bottom		2N3906							Transistor TO-92					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C1, C2	2	10u	Befaco_Footprints:CP_Radial_D4mm_P1.778	0	2	yes	THT		bottom		ECE-A1HKS100							Capacitor radial					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R18	1	1.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT1K20							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R11	1	1.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT1K00							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R13	1	22k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT22K0							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C9	1	0.22u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes	THT		bottom		C322C473K5R5TA7301							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4*2.8mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	J1	1	EURO RACK POWER	CHAIR:Euro_Header_10-pin_TH	0	10	yes	THT		bottom		302-S101							Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R38	1	4.7k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT4K70							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C12	1	1n	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes	THT		bottom		SR215C102KAR							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4*2.8mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R36, R9, R35, R19, R37	5	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		CF18JT1K00							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R29, R28	2	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RR03J100KTB							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C10, C11	2	0.1u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes	THT		bottom		C322C473K5R5TA7301							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4*2.8mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R2	1	68k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT		bottom		RNF14FTD47K0							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	REF**	1	CE-Logo_8.5x6mm_SilkScreen	Symbol:CE-Logo_8.5x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	bottom									CE marking					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	C14	1	22p	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm	0	2	yes	THT		bottom		C322C473K5R5TA7301							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4*2.8mm^2, Capacitor					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	R39	1	1k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal	0	2	yes	THT	not in BOM	bottom		CF18JT1K00							Resistor, Axial, Horizontal, pin pitch=5.00mm, 0.167W, length*diameter=3.0*2.0mm^2					
+chairaudio/ILSE	mainboard/ilse.kicad_pcb	board	JP1	1	Jumper_2_Open	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	U1, U2	2	TL074	Befaco_Footprints:DIP-14_W7.62mm_LongPads								TL074CN												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	RV9, RV10, RV2, RV6, RV5, RV8	6	100kB	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R30, R16, R10, R17, R5, R20, R23, R12, R24, R31, R7, R4	12	100k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RR03J100KTB												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C12	1	1n	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm								SR215C102KAR												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C11, C10	2	0.1u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm								C322C473K5R5TA7301												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	Q5, Q4, Q6	3	2N3904	Befaco_Footprints:TO-92_Inline_Wide LongPads								2N3904												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R36, R19, R9, R37, R35	5	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT1K00												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C13, C3, C7	3	1u	Befaco_Footprints:C_Rect_L7.00mm_W5.00mm_P5.00mm								FG28X5R1H105KRT06												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J6	1	OUT	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA								PJ398SM												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R14, R15, R26, R27, R25, R34, R3	7	47k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RNF14FTD47K0												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C5, C6	2	1n	Befaco_Footprints:C_Rect_L7.00mm_W2.50mm_P5.00mm								C317C103K5R5TA												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	Q3, Q2, Q1	3	2N3906	Befaco_Footprints:TO-92_Inline_Wide LongPads								2N3906												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	RV1	1	10kB	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R2	1	68k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RNF14FTD47K0												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R1	1	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT4K70												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	RV4	1	1k	Befaco_Footprints:Trimmer_P2.54_vertical								3296W-1-102LF												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R18	1	1.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT1K20												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R8	1	1M	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT1K00												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R6	1	68k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RR03J100KTB												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C4, C8	2	0.1u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm								C322C104K5R5TA7305												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	RV3, RV7	2	1MA	Befaco_Footprints:Potentiometer_SongHuei_RK09N_Single_Vertical																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C9	1	0.22u	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm								C322C473K5R5TA7301												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R29, R28	2	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RR03J100KTB												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R22, R21, R40, R32, R33	5	10k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								RNF14FTD10K0												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R11	1	1.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT1K00												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R41, R42	2	2.2k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT2K20												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	D4	1	LED Superbright	Befaco_Footprints:LED_D3.0mm_FlatTop								WP710A10LID, L424SRDT 												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R13	1	22k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT22K0												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J2	1	Filter In	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA								PJ398SM												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R38	1	4.7k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal								CF18JT4K70												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	R39	1	1k	Befaco_Footprints:R_Axial_L3.0mm_D2.0mm_P5.00mm_Horizontal					not fitted | not in BOM			CF18JT1K00												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J3	1	1V/Oct	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA								PJ398SM												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J4	1	Gate	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA								PJ398SM												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J5	1	Cutoff	Befaco_Footprints:Jack_3.5mm_QingPu_WQP-WQP518MA								PJ398SM												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	LOGO1	1	CHAIR-LOGO	CHAIR:CHAIR_logo_silkscreen					not in BOM															
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	D1, D2, D3	3	1N5817	Befaco_Footprints:Diode_P7.62								1N5817												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	FB1, FB2	2	FerriteBead	Befaco_Footprints:Ferrite_Bead_P5.08																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C1, C2	2	10u	Befaco_Footprints:CP_Radial_D4mm_P1.778								ECE-A1HKS100												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	#SYM1	1	Logo_Open_Hardware_Small	Symbol:OSHW-Logo2_7.3x6mm_Copper					not in BOM															
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	W1	1	EURORACK_Cable	CHAIR:EURORACK_Ribbon_Cable																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J7	1	CV Inputs	Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical					not fitted | not in BOM															
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	C14	1	22p	Befaco_Footprints:C_Disc_D4.0mm_W2.8mm_P5.00mm								C322C473K5R5TA7301												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	JP1	1	Jumper_2_Open	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	JP2	1	Shorting Tin									STC02SYAN												
+chairaudio/ILSE	mainboard/ilse.kicad_sch	schematic	J1	1	EURO RACK POWER	CHAIR:Euro_Header_10-pin_TH								302-S101												
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J7	1	Filter In	CHAIR:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	RV5, RV8, RV2, RV4, RV6, RV7	6	100kB	CHAIR:Potentiometer_Alps_RK09K_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	RV1	1	5kB	CHAIR:Potentiometer_Alps_RK09K_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J4	1	1V/Oct	CHAIR:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	D1, D2	2	LED Superbright	CHAIR:LED_D3.0mm	0	2	yes	THT		top		WP710A10LID, L424SRDT 							LED, diameter 3.0mm, 2 pins					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J5	1	Gate	CHAIR:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J1	1	OUT	CHAIR:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J6	1	Cutoff	CHAIR:Jack_3.5mm_QingPu_WQP-WQP518MA	0	3	yes	THT		top		PJ398SM							TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	W1	1	EURORACK_Cable	CHAIR:EURORACK_Ribbon_Cable	0	0	no			top														
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R41	1	1k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		top		RNF14FTD10K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R42	1	10k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		top		RNF14FTD10K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	RV9	1	1MA	CHAIR:Potentiometer_Alps_RK09K_Single_Vertical	0	4	yes	THT		top									113004U 1130A6S 11300DR 1130A8G 1130081 1130A5R 1130AP5 1130AST  D1130C3W D1130C1B D1130C3C D1130C2P Potentiometer, vertical, Alps RK09K Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09k/rk09k.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C12, C13	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes	THT		bottom		ECE-A1HKS100							CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	BT1, BT2	2	9 V	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom		36-232-ND							Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R36, R38, R39, R18, R17, R13, R14, R3, R4, R28, R27, R20, R8	13	100k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RR03J100KTB							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R31	1	2k2	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		CF18JT2K20							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	U2, U1	2	TL074	Package_DIP:DIP-14_W7.62mm	0	14	yes	THT		bottom		TL074CN							14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R32, R26, R19, R40	4	10k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RNF14FTD10K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R33, R30	2	1k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RNF14FTD10K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J3	1	CV Inputs	Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical	0	8	yes	THT		bottom		PH2-06-UA							Through hole straight pin header, 2x04, 2.54mm pitch, double rows					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R34, R1, R12	3	4k7	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		CF18JT4K70							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R35, R6, R16, R5, R9	5	1k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RNF14FTD1K00							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R37, R22, R11, R10, R2, R21, R23, R29	8	47k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RNF14FTD47K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	RV3	1	500	Potentiometer_THT:Potentiometer_Bourns_3266W_Vertical	0	3	yes	THT		bottom		67YR500LF							Potentiometer, vertical, Bourns 3266W, https://www.bourns.com/docs/Product-Datasheets/3266.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	J2	1	EURO RACK POWER	CHAIR:Euro_Header_10-pin_TH	0	10	yes	THT		bottom		302-S101							Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	JP1	1	Freq Gate	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom		STC02SYAN							Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	LOGO1	1	CHAIR-LOGO	CHAIR:CHAIR_logo_silkscreen	0	0	no	THT	not in BOM	bottom									The Center for Haptic Audio Interaction Research Logo vertical text					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C4, C3	2	10n	hybrid:C_Disc_(hybrid SMD-THT)_P5.00mm-0604	2	0	yes	THT		bottom		C317C103K5R5TA							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C9, C7, C8	3	0.1u	hybrid:C_Disc_(hybrid SMD-THT)_P5.00mm-0604	2	0	yes	THT		bottom		C322C473K5R5TA7301							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C1, C5, C11	3	1u	hybrid:C_Disc_(hybrid SMD-THT)_P5.00mm-0604	2	0	yes	THT		bottom		FG28X5R1H105KRT06							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C2, C6	2	0.1u	hybrid:C_Disc_(hybrid SMD-THT)_P5.00mm-0604	2	0	yes	THT		bottom		C322C104K5R5TA7305							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R7	1	22k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		CF14JT22K0							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	Q2, Q3, Q1	3	BC559	Package_TO_SOT_THT:TO-92_Inline_Wide	0	3	yes	THT		bottom		BC559BTA							TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	C10	1	1n	hybrid:C_Disc_(hybrid SMD-THT)_P5.00mm-0604	2	0	yes	THT		bottom		SR215C102KAR							C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	Q5, Q4, Q6	3	BC548	Package_TO_SOT_THT:TO-92_Inline_Wide	0	3	yes	THT		bottom		BC548BTA							TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R15	1	1.5k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		CF18JT1K50							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	R25, R24	2	10k	hybrid:R (hybrid SMD-THT)	2	0	yes	THT		bottom		RR03J100KTB							A hybrid footprint for horizontal THT (DIN207) or 0805/0403 SMD resistors					
+chairaudio/ILSE	mainboard/ilseREV2.kicad_pcb	board	D3, D4, D5	3	1N5818	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		bottom		1N5818_R2_00001							Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					

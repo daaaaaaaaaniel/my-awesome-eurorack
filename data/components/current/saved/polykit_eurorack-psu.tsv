@@ -1,0 +1,49 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+polykit/eurorack-psu	README.md	BOM	C1 C2 C3 C4 C5 C6	6	3300uF															BOM						
+polykit/eurorack-psu	README.md	BOM	C9 C10 C12	3	100uF															BOM						
+polykit/eurorack-psu	README.md	BOM	C7 C8 C11	3	1uF															BOM						
+polykit/eurorack-psu	README.md	BOM	D1 D2 D3 D4 D5 D6 D7 D8	8	1N4004															BOM						
+polykit/eurorack-psu	README.md	BOM	D9	1	LED 5mm															BOM						
+polykit/eurorack-psu	README.md	BOM	J1	1	Barrel Jack Socket 5.5mm/2.1mm															BOM						
+polykit/eurorack-psu	README.md	BOM	J2	1	IDC 16-pin															BOM						
+polykit/eurorack-psu	README.md	BOM	J3	1	2-pin 5.4mm**															BOM						
+polykit/eurorack-psu	README.md	BOM	J4	1	IDC 10-pin															BOM						
+polykit/eurorack-psu	README.md	BOM	R1 R2	2	3k3*															BOM						
+polykit/eurorack-psu	README.md	BOM	R3	1	330															BOM						
+polykit/eurorack-psu	README.md	BOM	U1	1	L7812															BOM						
+polykit/eurorack-psu	README.md	BOM	U2	1	L7912															BOM						
+polykit/eurorack-psu	README.md	BOM	U3	1	L7805															BOM						
+polykit/eurorack-psu	README.md	BOM	Heatsink	3	for TO-220 (max. size 30mm x 13mm) eg. SK 145/37,5															BOM						
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	C12, C10, C9	3	100uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	C7, C11, C8	3	1uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	G***, G***, G***, G***, G***	5	LOGO	Polykit:star-silk-tiny	0	0	no			top														
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	G***, G***, G***, G***, G***, G***, G***, G***, G***, G***, G***, G***	12	LOGO	Polykit:blitz-silk-supertiny	0	0	no			top														
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	G***, G***, G***	3	LOGO	Polykit:star-silk	0	0	no			top														
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	G***	1	LOGO	Polykit:logo-silk-2.5cm	0	0	no			top														
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	J4	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			top									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	J3	1	12V AC	Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm	0	2	yes			top									Soldered wire connection, for 2 times 1 mm² wires, basic insulation, conductor diameter 1.4mm, outer diameter 2.7mm, size source Multi-Contact FLEXI-E 1.0 (https://ec.staubli.com/AcroFiles/Catalogues/TM_Cab-Main-11014119_(en)_hi.pdf), bend radius 3 times outer diameter, generated with kicad-footprint-generator					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	G***	1	LOGO	Polykit:bär	0	0	no			bottom														
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	D9	1	LED	LED_THT:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	J1	1	12V AC	Connector_BarrelJack:BarrelJack_Horizontal	0	3	yes			top									DC Barrel Jack					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	U3	1	L7805	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	U2	1	L7912	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	U1	1	L7812	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	R3	1	330	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	R2, R1	2	3k3*	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	J2	1	Connector_Generic:Conn_02x08_Odd_Even	Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical	0	16	yes			top									Through hole IDC box header, 2x08, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	D8, D7, D6, D5, D4, D3, D2, D1	8	1N4004	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes			top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+polykit/eurorack-psu	eurorack-psu.kicad_pcb	board	C6, C5, C4, C3, C2, C1	6	3300uF	Capacitor_THT:CP_Radial_D18.0mm_P7.50mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=7.50mm, , diameter=18mm, Electrolytic Capacitor					
+polykit/eurorack-psu	eurorack-psu.sch	schematic	C1, C2, C3, C5, C4, C6	6	3300uF	Capacitor_THT:CP_Radial_D18.0mm_P7.50mm																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	D1, D3, D5, D4, D2, D6, D7, D8	8	1N4004	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	U1	1	L7812	Package_TO_SOT_THT:TO-220-3_Vertical																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	U2	1	L7912	Package_TO_SOT_THT:TO-220-3_Vertical																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	R1, R2	2	3k3*	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	U3	1	L7805	Package_TO_SOT_THT:TO-220-3_Vertical																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	J2	1	Connector_Generic:Conn_02x08_Odd_Even	Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	R3	1	330	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	D9	1	LED	LED_THT:LED_D5.0mm																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	C8, C11, C7	3	1uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	C10, C12, C9	3	100uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	J1	1	Barrel_Jack	Connector_BarrelJack:BarrelJack_Horizontal																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	J3	1	Conn_01x02	Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm																				
+polykit/eurorack-psu	eurorack-psu.sch	schematic	J4	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				

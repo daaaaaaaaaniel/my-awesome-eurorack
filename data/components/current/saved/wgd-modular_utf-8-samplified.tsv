@@ -1,0 +1,47 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2022-06-06_154502.zip!pcb.kicad_sch	schematic	R?, R?	2	22R	Resistor_SMD:R_0603_1608Metric																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2022-06-06_154502.zip!pcb.kicad_sch	schematic	C?, C?	2	100n	Capacitor_SMD:C_0603_1608Metric																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2022-06-06_154502.zip!pcb.kicad_sch	schematic	C?, C?	2	22u	Capacitor_SMD:CP_Elec_4x3.9																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2022-06-06_154502.zip!pcb.kicad_sch	schematic	J?	1	EURO_PWR_2x5	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_153714.zip!pcb.kicad_sch	schematic	D2, D1	2	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_153714.zip!pcb.kicad_sch	schematic	C4, C3	2	100n	Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_153714.zip!pcb.kicad_sch	schematic	J1	1	EURO_PWR_2x5	Eurocad:Eurorack_Power_Header																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	J6, J9, J5, J3, J7, J8, J4, J2, J10	9	PJ301M-12	Eurocad:PJ301M-12																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	D22, D7, D21, D14, D25, D5, D20, D19, D4, D11, D23, D26, D24, D10, D13, D8	16	1N5711	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	A1	1	Arduino_Nano_v3.x	Module:Arduino_Nano																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	R14, R19, R5, R17, R20, R18, R11, R8	8	2K2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	R28, R10, R1, R26, R25, R7, R2, R4, R13, R16, R27	11	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	R22, R15, R12, R21, R6, R9, R24, R23	8	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	D18, D3, D9, D17, D15, D6, D12, D16	8	LED	LED_THT:LED_D3.0mm																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	D2, D1	2	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	C4, C3, C1	3	100n	Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	R3	1	2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	U1	1	TL072																					
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	C2	1	22u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+wgd-modular/utf-8-samplified	pcb/pcb-backups/pcb-2024-01-19_155409.zip!pcb.kicad_sch	schematic	J1	1	EURO_PWR_2x5	Eurocad:Eurorack_Power_Header																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	D3, D17, D16, D6, D9, D12, D15, D18	8	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	J4, J8, J9, J10, J7, J5, J6, J3, J2	9	PJ301M-12	Eurocad:PJ301M-12	0	3	yes	THT		top														
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	R4, R27, R13, R25, R10, R16, R28, R2, R1, R7, R26	11	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	D23, D14, D5, D4, D26, D8, D19, D11, D22, D24, D20, D10, D7, D25, D21, D13	16	1N5711	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	R9, R24, R22, R21, R15, R6, R12, R23	8	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	R17, R14, R11, R5, R19, R20, R8, R18	8	2K2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	C3, C4, C1	3	100n	Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2	yes	THT		top									C, Rect series, Radial, pin pitch=5.00mm, , length*width=7.2*3.0mm^2, Capacitor, http://www.wima.com/EN/WIMA_FKS_2.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	U1	1	TL072	Package_DIP:DIP-8_W7.62mm	0	8	yes	THT		top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	D2, D1	2	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	R3	1	2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	A1	1	Arduino_Nano_v3.x	Module:Arduino_Nano	0	30	yes	THT		bottom									Arduino Nano, http://www.mouser.com/pdfdocs/Gravitech_Arduino_Nano3_0.pdf					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	J1	1	EURO_PWR_2x5	Eurocad:Eurorack_Power_Header	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_pcb	board	C2	1	22u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes	THT		bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	J6, J9, J5, J3, J7, J8, J4, J2, J10	9	PJ301M-12	Eurocad:PJ301M-12																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	D22, D7, D21, D14, D25, D5, D20, D19, D4, D11, D23, D26, D24, D10, D13, D8	16	1N5711	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	A1	1	Arduino_Nano_v3.x	Module:Arduino_Nano																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	R14, R19, R5, R17, R20, R18, R11, R8	8	2K2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	R28, R10, R1, R26, R25, R7, R2, R4, R13, R16, R27	11	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	R22, R15, R12, R21, R6, R9, R24, R23	8	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	D18, D3, D9, D17, D15, D6, D12, D16	8	LED	LED_THT:LED_D3.0mm																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	D2, D1	2	1N4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	C4, C3, C1	3	100n	Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	R3	1	2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	U1	1	TL072	Package_DIP:DIP-8_W7.62mm																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	C2	1	22u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+wgd-modular/utf-8-samplified	pcb/pcb.kicad_sch	schematic	J1	1	EURO_PWR_2x5	Eurocad:Eurorack_Power_Header																				

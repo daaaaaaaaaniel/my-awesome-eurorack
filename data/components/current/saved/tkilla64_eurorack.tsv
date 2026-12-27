@@ -1,0 +1,1446 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C1, C4, C11, C14, C16, C17	6	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C2, C5, C6, C8	4	10nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C3, C7	2	1uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C9	1	1nF	Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2															Unpolarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C10, C12, C13, C15	4	10uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	C18, C19	2	10pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	D1, D2, D3, D4, D5, D6	6	1N4148WS	Diode_SMD:D_SOD-323															75V 0.15A Fast switching Diode, SOD-323					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J1	1	1V_OCT_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J2	1	CV_MOD_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J3	1	FM_MOD_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J4	1	PWM_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J5	1	SYNC_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J6	1	Bus Power	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J7	1	PULSE_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J8	1	SAW_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J9	1	TRI_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	J10	1	SIN_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R1, R2, R5, R7, R8, R15, R17, R26, R27, R28, R39, R40, R41	13	100k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R3, R22	2	1k8 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R4	1	360 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R6	1	1M8 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R9	1	360k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R10, R11	2	1M 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R12	1	1M5 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R13, R24, R38	3	22k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R14, R16	2	470 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R18	1	200k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R19	1	5k6 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R20, R43	2	10k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R21	1	24k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R23, R30	2	1k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R25	1	180k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R29, R31	2	560 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R32, R34, R36	3	240k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R33, R35, R37	3	91k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R42	1	82k 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R44, R45, R46, R47	4	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	R48	1	10M 1%	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	RV1, RV2, RV3, RV4, RV5, RV7	6	100k	Eurorack_Library:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical															Potentiometer					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	RV6, RV8, RV9	3	B10k	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical															Trim-potentiometer					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	SW1, SW2	2	SW_SPDT	Eurorack_Library:SW_SMTS-102_SPDT_Toggle_Switch															Switch, single pole double throw					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	U1	1	LM337L_SO8	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															100mA 35V Adjustable Negative Linear Regulator, SO-8					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	U2	1	L78L05_SOT89	Package_TO_SOT_SMD:SOT-89-3															Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	U3	1	AS3340	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															Voltage Controlled Oscillator (VCO), DIP-16/SOIC-16					
+tkilla64/eurorack	3340-vco/3340-vco_bom.html	BOM	U4	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C1, C2	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C10, C13, C21	3	470n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C11, C12, C15, C16, C17, C4, C5, C8, C9	9	100n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C14	1	22n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C18	1	27n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C19, C22	2	1n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C20	1	220p	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C23, C24, C3	3	10n	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	C6, C7	2	4n7	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	D1, D2, D3, D4, D5	5	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	J1	1	VEL_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	J3, J4	2	NOISE_BOARD	PinSocket_1x04_P2.54mm_Vertical																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	J5	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	J6	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	Q1, Q3, Q4	3	BC849	SOT-23																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	Q2, Q5, Q6	3	BC859	SOT-23																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R1	1	120k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R10, R46	2	2k2	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R11, R2, R3, R49, R5, R9	6	100k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R12, R17, R19, R20	4	22k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R13	1	150k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R14, R27, R48, R7	4	47k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R15, R16, R28, R37, R47, R6, R8	7	10k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R18, R31, R32, R44	4	1k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R21	1	3k3	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R22	1	47	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R23, R24, R25, R4	4	4k7	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R26, R41	2	470k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R29, R36	2	82k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R30, R34	2	1M	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R33	1	2k7	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R35	1	5k6	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R38, R39, R42	3	68k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R40	1	330	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	R43, R45	2	15k	0805																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	RV1, RV2	2	B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	RV3, RV4	2	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	SW1	1	SW_Push	CherryMX_1.00u																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	U1, U3	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	U2	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!bom.csv	BOM	U4	1	LM2901	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, J3, J4, J5, Q1, Q2, Q3, Q4, Q5, Q6, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R5, R6, R7, R8, R9, U1, U2, U3, U4	91								top														
+tkilla64/eurorack	909-clap/Gerber_909hc_v2.zip!positions.csv	placement file	J1, J2, J6, RV1, RV2, RV3, RV4, SW1	8								bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	Q1, Q4, Q3	3	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	J3, J4	2	NOISE_BOARD	PinSocket_1x04_P2.54mm_Vertical	0	4				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	J5	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C22, C19	2	1n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C1, C2	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C7, C6	2	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R17, R20, R12, R19	4	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R38, R42, R39	3	68k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C8, C12, C9, C16, C17, C15, C5, C4, C11	9	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	D4, D1, D2, D5, D3	5	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R29, R36	2	82k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R18, R44, R31, R32	4	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R47, R8, R15, R16, R37, R28, R6	7	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R26, R41	2	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R27, R48, R14, R7	4	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C13, C21, C10	3	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R22	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	G***	1	LOGO	MeeBilt_small	0	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R9, R49, R11, R2, R3, R5	6	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	U1, U3	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R4, R23, R24, R25	4	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R30, R34	2	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C3, C24, C23	3	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R21	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R1	1	120k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R43, R45	2	15k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R13	1	150k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R40	1	330	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R10, R46	2	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C20	1	220p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	U2	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	Q2, Q5, Q6	3	BC859	SOT-23	3	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	U4	1	LM2901	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C18	1	27n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R33	1	2k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	C14	1	22n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	R35	1	5k6	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	RV3, RV4	2	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	J1	1	VEL_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	RV1, RV2	2	B100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	SW1	1	SW_Push	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-clap/ibom/ibom.html	iBOM	J6	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C1	1	220n	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C10, C5, C6	3	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C11, C12, C13, C14, C15, C17, C18, C2, C22, C7, C8	11	100n	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C16, C23, C9	3	1n	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C19, C25	2	10u/16V	1206																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C20	1	1n2	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C21	1	2n7	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C24	1	390p	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C26	1	10n	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C3	1	100p	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	C4	1	470p	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	D1, D3, D4	3	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	D2	1	RLED	LED_D3.0mm_Red																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	J1	1	TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	J2	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	J4	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	J5	1	VOICE	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	Q1, Q2	2	BC859	SOT-23																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	Q3, Q4, Q5, Q6	4	BC849	SOT-23																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R1, R4	2	22k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R10, R2, R43, R44, R46, R49, R50, R9	8	10k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R11, R3, R5, R52, R53, R55	6	100k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R12, R47	2	1k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R13, R17, R18, R38, R39, R45	6	20k 1%	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R14, R15, R16, R35, R36, R37	6	160k 1%	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R19, R20, R21, R40, R41, R42	6	10k 1%	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R22, R7	2	4k7	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R23, R26, R28, R54	4	2k2	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R24	1	330k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R25	1	220	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R27	1	100	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R29	1	22	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R30, R48, R51	3	47k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R31, R32, R33, R34	4	5k6	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R6	1	6k8	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	R8	1	33k	0805																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	SW1	1	TRIG	CherryMX_1.00u																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	SW2	1	VOICE	SW_SMTS-102_SPDT_Toggle_Switch																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U1	1	4011UB	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U2	1	LM393	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U3	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U4	1	4013	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U5	1	L78L05_SOT89	SOT-89-3																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U6	1	4520	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U7	1	4040	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U8	1	27C256	DIP-28_W15.24mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!bom.csv	BOM	U9	1	40174	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C3, C4, C5, C6, C7, C8, C9, D1, D3, D4, J3, Q1, Q2, Q3, Q4, Q5, Q6, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R5, R50, R51, R52, R53, R54, R55, R6, R7, R8, R9, U1, U2, U3, U4, U5, U6, U7, U9	99								top														
+tkilla64/eurorack	909-cymbals/Gerber_909-cymbals_v2.zip!positions.csv	placement file	D2, J1, J2, J4, J5, RV1, SW1, SW2, U8	9								bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R32, R31, R34, R33	4	5k6	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C13, C15, C18, C11, C7, C12, C17, C8, C22, C14, C2	11	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U5	1	L78L05_SOT89	SOT-89-3	3	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R45, R17, R39, R18, R38, R13	6	20k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C21	1	2n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R55, R11, R52, R53, R5, R3	6	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U4	1	4013	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	D4, D3, D1	3	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C25, C19	2	10u/16V	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C16, C9, C23	3	1n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	Q1, Q2	2	BC859	SOT-23	3	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C3	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R40, R20, R41, R21, R42, R19	6	10k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C4	1	470p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R24	1	330k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C24	1	390p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R29	1	22	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R10, R50, R49, R2, R9, R46, R43, R44	8	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R30, R48, R51	3	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R12, R47	2	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R23, R54, R26, R28	4	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R8	1	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	Q4, Q5, Q6, Q3	4	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R4, R1	2	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U2	1	LM393	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U9	1	40174	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C6, C5, C10	3	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R25	1	220	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R27	1	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C1	1	220n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R6	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R16, R15, R35, R37, R14, R36	6	160k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	R7, R22	2	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U3	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C26	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	C20	1	1n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U6	1	4520	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U1	1	4011UB	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U7	1	4040	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	J2	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	J1	1	TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	J5	1	VOICE	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	SW1	1	TRIG	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	D2	1	RLED	LED_D3.0mm_Red	0	2				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	U8	1	27C256	DIP-28_W15.24mm	0	28				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	J4	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-cymbals/bom/ibom.html	iBOM	SW2	1	VOICE	SW_SMTS-102_SPDT_Toggle_Switch	0	3				bottom														
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C1, C2	2	100p	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C10, C3	2	1n	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C11, C12, C14, C16, C17, C19, C20, C22, C23, C24, C27, C28, C29, C5, C9	15	100n	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C13	1	1u	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C15, C18, C21, C26	4	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C25	1	470p	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C4	1	1n2	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C6	1	390p	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C7	1	2n7	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	C8	1	10n	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	D1, D10, D2, D3, D4, D5, D6, D7, D8, D9	10	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J1	1	OHH_VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J2	1	CHH_VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J3	1	OHH_TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J4	1	CHH_TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J5	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	J6	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	Q1, Q2, Q5, Q6, Q8, Q9	6	BC849	SOT-23																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	Q3, Q4, Q7	3	BC859	SOT-23																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R1, R15, R19, R23, R26, R33, R50, R6	8	100k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R10, R16, R20, R21, R22, R27, R30, R34, R35, R48, R49, R8	12	10k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R11	1	100	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R12	1	150	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R13, R14, R4, R5	4	5k6	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R17, R3	2	47k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R18, R24, R29, R31, R32	5	22k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R2, R47	2	4k7	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R25	1	220k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R28	1	1k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R36, R37, R38	3	160k 1%	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R39, R40, R41	3	20k 1%	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R42	1	6k8	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R43, R44, R46	3	10k 1%	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R45	1	33k	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R7	1	22	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	R9	1	2k2	0805																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	RV1	1	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	RV2	1	A100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	RV3	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	SW1	1	OPEN_HH	CherryMX_1.00u																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	SW2	1	CLOSED_HH	CherryMX_1.00u																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U1	1	TS5A3160DBV	SOT-23-6																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U2	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U3	1	4520	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U4	1	L78L05_SOT89	SOT-89-3																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U5	1	4013	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U6	1	4011UB	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U7	1	40174	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U8	1	4040	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!bom.csv	BOM	U9	1	27C256	DIP-28_W15.24mm																				
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C4, C5, C6, C7, C8, C9, D1, D10, D2, D3, D4, D5, D6, D7, D8, D9, J6, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R5, R50, R6, R7, R8, R9, U1, U2, U3, U4, U5, U6, U7, U8	107								top														
+tkilla64/eurorack	909-hihat/Gerber_909hh_v3.zip!positions.csv	placement file	J1, J2, J3, J4, J5, RV1, RV2, RV3, SW1, SW2, U9	11								bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	D10, D9, D8, D7, D6, D5, D4, D3, D2, D1	10	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R42	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R27, R22, R8, R16, R48, R30, R10, R21, R20, R49, R35, R34	12	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R1, R33, R6, R26, R19, R15, R23, R50	8	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C18, C21, C15, C26	4	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U4	1	L78L05_SOT89	SOT-89-3	3	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C19, C23, C24, C16, C28, C9, C14, C27, C12, C29, C11, C20, C22, C17, C5	15	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R39, R40, R41	3	20k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C13	1	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	Q5, Q9, Q6, Q1, Q8, Q2	6	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R47, R2	2	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C25	1	470p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C1, C2	2	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R7	1	22	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U6	1	4011UB	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U1	1	TS5A3160DBV	SOT-23-6	6	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R29, R31, R24, R32, R18	5	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R45	1	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R12	1	150	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R43, R44, R46	3	10k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R3, R17	2	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	Q3, Q7, Q4	3	BC859	SOT-23	3	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R14, R5, R13, R4	4	5k6	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C6	1	390p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U2	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R11	1	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R9	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R36, R38, R37	3	160k 1%	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C8	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U3	1	4520	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R28	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C7	1	2n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J6	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C3, C10	2	1n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	R25	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U8	1	4040	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U5	1	4013	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	C4	1	1n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U7	1	40174	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J1	1	OHH_VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J2	1	CHH_VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	RV2	1	A100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	U9	1	27C256	DIP-28_W15.24mm	0	28				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J3	1	OHH_TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	SW2	1	CLOSED_HH	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	RV1	1	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J5	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	RV3	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	J4	1	CHH_TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-hihat/ibom/ibom.html	iBOM	SW1	1	OPEN_HH	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C1	1	68n																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C2, C13, C16	3	33n																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C3	1	2n2																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C4, C15	2	10n																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C5, C6	2	1u																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C7, C12, C24, C32	4	100p																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C8	1	3n3																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C9	1	4n7																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C10, C14	2	470n																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C11	1	6n8																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C17, C18, C21, C22, C25, C26, C27, C28, C29, C30, C31	11	100n																Unpolarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C19, C20	2	10u/50V LP																Polarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	C23	1	4u7/50V																Polarized capacitor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	12	1N4148WS																75V 0.15A Fast switching Diode, SOD-323 docs 85751 1n4148ws pdf					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	J1	1	TRIG																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	J2	1	KICK OUT																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	J3	1	VEL																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	J4	1	PWR																Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	J5	1	AUX NOISE OUT																Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	Q1, Q2, Q6, Q7, Q9, Q10	6	BC857																0.1A Ic, 45V Vce, PNP Transistor, SOT-23 pub Collateral BC860 D pdf					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	Q3, Q4, Q5, Q8, Q11, Q12	6	BC847																0.1A Ic, 45V Vce, NPN Transistor, SOT-23 dgdl Infineon BC847SERIES BC848SERIES BC849SERIES BC850SERIES DS v01 01 en pdf fileId db3a304314dca389011541d4630a1657					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R1, R17, R21, R30, R38, R47, R62	7	22k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R2, R15	2	330k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R3, R4, R23, R35, R37, R51, R71	7	47k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R5, R8, R10, R12, R13, R18, R22, R26, R27, R29, R31, R34, R42, R43, R45, R48, R64, R70	18	100k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R6, R11, R14, R19	4	2k2																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R7, R33, R67	3	1k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R9, R44, R53, R61, R63	5	4k7																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R16	1	3k3																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R20	1	220k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R24, R56	2	47																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R25, R54, R57, R58	4	470k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R28, R36, R40, R46, R49, R65, R66, R69	8	10k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R32	1	1k8																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R39	1	39k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R41, R50	2	1M																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R52	1	6k8																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R55	1	330																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R59	1	150k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R60	1	12k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	R68	1	33k																Resistor					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV1	1	B10k																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV2	1	B47k																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV3	1	B10K																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV4	1	A100K																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV5	1	A1M																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	RV6	1	B1K																Potentiometer					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	U1, U2	2	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14 lit ds symlink tl071 pdf					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	U3	1	4070																Quad Xor 2 inputs content dam Intersil documents cd40 cd4070bms 77bms pdf					
+tkilla64/eurorack	909-kick/909_kick_bom_v2.html	BOM	U4, U5, U6, U7	4	4015																					
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R4	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R10	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R40	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q4	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R70	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R7	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C10	1	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R35	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R20	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R52	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C4	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U5	1	4015	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R12	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R17	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R2	1	330k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R31	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C5	1	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R59	1	150k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D7	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R55	1	330	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q2	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R25	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q10	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R15	1	330k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q12	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C28	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R56	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U3	1	4070	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C18	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R16	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R63	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C11	1	6n8	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R36	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U7	1	4015	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R19	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C27	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C32	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D8	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R61	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C3	1	2n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R37	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D2	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q7	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C8	1	3n3	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q1	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C30	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D3	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C16	1	33n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U6	1	4015	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q5	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C26	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R14	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R58	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R47	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R71	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R6	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C14	1	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R32	1	1k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R45	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R50	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D12	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C12	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q11	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C17	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D1	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R51	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C29	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R5	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R26	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C7	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R33	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	J4	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R24	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q6	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R11	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R65	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C21	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R38	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R42	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R21	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R27	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D5	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R67	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C1	1	68n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R28	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R54	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R41	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R13	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q3	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D4	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R60	1	12k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R62	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U4	1	4015	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D6	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R57	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R69	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C15	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	J5	1	AUX NOISE OUT	PinHeader_2x02_P2.54mm_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D9	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C24	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C22	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C23	1	4u7/50V	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R30	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R8	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	U2	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q8	1	BC847	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C13	1	33n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R34	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R44	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R39	1	39k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C31	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R48	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R46	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R18	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R1	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R29	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R43	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R64	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C6	1	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R3	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R68	1	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C19	1	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R9	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R53	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C20	1	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R66	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	Q9	1	BC857	SOT-23																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D11	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C2	1	33n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C9	1	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	D10	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R22	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	C25	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R23	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	R49	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV4	1	A100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV2	1	B47k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV1	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV6	1	B1K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV5	1	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	J1	1	TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	J3	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	RV3	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!bom.csv	BOM	J2	1	KICK OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!positions.csv	placement file	R4, R10, R40, Q4, R70, R7, C10, R35, R20, R52, C4, U5, R12, R17, R2, R31, C5, R59, D7, R55, Q2, R25, Q10, R15, Q12, C28, R56, U3, C18, R16, R63, C11, R36, U7, R19, C27, C32, D8, R61, C3, R37, D2, Q7, C8, Q1, U1, C30, D3, C16, U6, Q5, C26, R14, R58, R47, R71, R6, C14, R32, R45, R50, D12, C12, Q11, C17, D1, R51, C29, R5, R26, C7, R33, J4, R24, Q6, R11, R65, C21, R38, R42, R21, R27, D5, R67, C1, R28, R54, R41, R13, Q3, D4, R60, R62, U4, D6, R57, R69, C15, J5, D9, C24, C22, C23, R30, R8, U2, Q8, C13, R34, R44, R39, C31, R48, R46, R18, R1, R29, R43, R64, C6, R3, R68, C19, R9, R53, C20, R66, Q9, D11, C2, C9, D10, R22, C25, R23, R49	136								top														
+tkilla64/eurorack	909-kick/Gerber_909_kick_v2.zip!positions.csv	placement file	RV4, RV2, RV1, RV6, RV5, J1, J3, RV3, J2	9								bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R4, R35, R37, R71, R51, R3, R23	7	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R10, R70, R12, R31, R45, R5, R26, R42, R27, R13, R8, R34, R48, R18, R29, R43, R64, R22	18	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R40, R36, R65, R28, R69, R46, R66, R49	8	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	Q4, Q12, Q5, Q11, Q3, Q8	6	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R7, R33, R67	3	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C10, C14	2	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R20	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R52	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C4, C15	2	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	U5, U7, U6, U4	4	4015	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R17, R47, R38, R21, R62, R30, R1	7	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R2, R15	2	330k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C5, C6	2	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R59	1	150k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	D7, D8, D2, D3, D12, D1, D5, D4, D6, D9, D11, D10	12	1N4148WS	D_SOD-323	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R55	1	330	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	Q2, Q10, Q7, Q1, Q6, Q9	6	BC857	SOT-23	3	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R25, R58, R54, R57	4	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C28, C18, C27, C30, C26, C17, C29, C21, C22, C31, C25	11	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R56, R24	2	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	U3	1	4070	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R16	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R63, R61, R44, R9, R53	5	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C11	1	6n8	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R19, R14, R6, R11	4	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C32, C12, C7, C24	4	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	G***	1			0	0			not in BOM	top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C3	1	2n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C8	1	3n3	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	U1, U2	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C16, C13, C2	3	33n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R32	1	1k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R50, R41	2	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	J4	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C1	1	68n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R60	1	12k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	J5	1	AUX NOISE OUT	PinHeader_2x02_P2.54mm_Vertical	0	4				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C23	1	4u7/50V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R39	1	39k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	R68	1	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C19, C20	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	C9	1	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV4	1	A100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV2	1	B47k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV1	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV6	1	B1K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV5	1	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	J1	1	TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	J3	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	RV3	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-kick/ibom/909_kick_ibom_v2.html	iBOM	J2	1	KICK OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C1	1	330nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C10, C15, C20, C21, C23	5	10nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C11, C16	2	27nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C12, C17	2	4n7	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C13, C14, C18, C19, C8, C9	6	100nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C2, C3	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C22	1	220pF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C4	1	100pF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C5, C6	2	18nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	C7	1	47nF	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	D1, D2, D3, D4, D5, D6	6	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	J1	1	VEL_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	J4	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	Q1, Q3	2	BC849	SOT-23																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	Q2	1	BC859	SOT-23																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R1, R15	2	2k2	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R10, R25	2	1M	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R11	1	47k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R12, R26, R6, R8	4	22k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R13	1	2k7	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R14, R17	2	470k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R16	1	330k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R18, R19	2	100	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R2, R27, R4	3	100k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R20, R21, R23	3	12k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R22	1	3k3	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R24	1	680	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R28	1	220k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R29, R30, R5	3	4k7	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R3, R7, R9	3	10k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	R31	1	1k	0805																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	RV1, RV2	2	B5K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	SW1	1	SW_Push	CherryMX_1.00u																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!bom.csv	BOM	U1, U2, U3	3	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C3, C4, C5, C6, C7, C8, C9, D1, D2, D3, D4, D5, D6, J3, Q1, Q2, Q3, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R4, R5, R6, R7, R8, R9, U1, U2, U3	69								top														
+tkilla64/eurorack	909-rimshot/Gerber_909rs_v1.zip!positions.csv	placement file	J1, J2, J4, RV1, RV2, SW1	6								bottom														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	G***	1	LOGO	MeeBilt_small	0	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R22	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R24	1	680	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R16	1	330k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C5, C6	2	18nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C23, C15, C10, C20, C21	5	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R2, R27, R4	3	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	U2, U1, U3	3	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	Q1, Q3	2	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C13, C9, C8, C14, C19, C18	6	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C1	1	330nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C11, C16	2	27nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R13	1	2k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	D6, D1, D4, D3, D5, D2	6	1N4148WS	D_SOD-323	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R18, R19	2	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R8, R12, R26, R6	4	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R30, R5, R29	3	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C12, C17	2	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	Q2	1	BC859	SOT-23	3	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R20, R21, R23	3	12k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R9, R3, R7	3	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R1, R15	2	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R31	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R28	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R25, R10	2	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R14, R17	2	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	R11	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C25, C24	2			2	0			not in BOM	top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C22	1	220pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C2, C3	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C7	1	47nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	C4	1	100pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	J4	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	RV2, RV1	2	B5K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	SW1	1	SW_Push	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-rimshot/bom/ibom.html	iBOM	J1	1	VEL_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D17	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D3	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R42	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R50	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R6	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R7	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R15	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R67	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D6	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R12	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R49	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C19	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R33	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R43	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R61	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q15	1	ZTX1051A	TO-92E_Inline																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R53	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C6	1	22n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R16	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q13	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D7	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C20	1	6n8	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R37	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R64	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C2	1	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J4	1	Conn_01x04	PinSocket_1x04_P2.54mm_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C21	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R24	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R14	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R36	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C27	1	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q2	1	MMBT5089L	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q12	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	U3	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R11	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D14	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C4	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C11	1	220p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C14	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R5	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R30	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C17	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q6	1	BC857	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R35	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C22	1	47n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D15	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C16	1	10u/50V	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R29	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R34	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R46	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q11	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C30	1	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q9	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R32	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q1	1	MMBT5089L	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D18	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R39	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D16	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C1	1	10p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C7	1	2n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C26	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D2	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q3	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R58	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R41	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C3	1	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R17	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R2	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	U2	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R21	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R59	1	1k5	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C24	1	6n8	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R18	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q5	1	BC857	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R40	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D1	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q8	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C25	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C10	1	3n3	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R69	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R51	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C15	1	10u/50V	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R63	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R48	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R4	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R68	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R31	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R9	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D5	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C8	1	2n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D10	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C28	1	47n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q10	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R19	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	U7	1	4069UB	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R8	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R13	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D4	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R70	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R73	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q4	1	BC857	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D11	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R10	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q7	1	BC847	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D13	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R55	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J5	1	Conn_01x04	PinSocket_1x04_P2.54mm_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R22	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	Q14	1	ZTX1051A	TO-92E_Inline																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C12	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R71	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R62	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R65	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C13	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C31	1	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R60	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R28	1	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R47	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R44	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R1	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R23	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R25	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R57	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J6	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C23	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R38	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D8	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R56	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C18	1	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C9	1	15n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R45	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D9	1	BZX84C18V	SOT-23																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R26	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R52	1	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R66	1	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C5	1	470p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R27	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	C29	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	D12	1	1N4148WS	D_SOD-323																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R20	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R54	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	R3	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J1	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	SW1	1	SW_Push	CherryMX_1.00u																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	RV2	1	B470K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!bom.csv	BOM	RV3	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!positions.csv	placement file	D17, D3, R42, R50, R6, R7, R15, R67, D6, R12, R49, C19, R33, R43, R61, Q15, R53, C6, R16, Q13, D7, C20, R37, R64, C2, J4, C21, R24, R14, R36, C27, Q2, Q12, U3, R11, D14, C4, C11, C14, R5, R30, C17, Q6, R35, C22, D15, C16, R29, R34, R46, Q11, C30, Q9, R32, Q1, D18, R39, D16, C1, C7, C26, D2, Q3, R58, R41, C3, R17, R2, U2, R21, R59, C24, R18, Q5, R40, D1, Q8, C25, C10, R69, R51, C15, R63, R48, R4, R68, R31, R9, D5, C8, D10, C28, Q10, R19, U7, R8, R13, D4, R70, R73, Q4, D11, R10, Q7, D13, R55, J5, R22, Q14, C12, U1, R71, R62, R65, C13, C31, R60, R28, R47, R44, R1, R23, R25, R57, J6, C23, R38, D8, R56, C18, C9, R45, D9, R26, R52, R66, C5, R27, C29, D12, R20, R54, R3	143								top														
+tkilla64/eurorack	909-snare/Gerber-909-snare_v2.zip!positions.csv	placement file	J2, J1, SW1, J3, RV1, RV2, RV3	7								bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	D3, D17, D6, D7, D14, D15, D18, D16, D2, D1, D5, D10, D4, D11, D13, D8, D12	17	1N4148WS	D_SOD-323	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R42, R43, R14, R35, R34, R32, R58, R73, R22, R65, R23, R25, R56, R27	14	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R50, R6, R57	3	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R7, R67, R4, R60	4	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R15, R61, R16, R64, R11, R30, R29, R71	8	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R12	1	6k8	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R49, R24, R36, R46, R39, R21, R40, R51, R63, R48, R31, R19, R70, R10, R55, R47, R44, R38, R26, R52	20	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C19, C14, C17, C26, C12, C13, C18	7	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R33, R41, R20	3	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	Q15, Q14	2	ZTX1051A	TO-92E_Inline	0	3				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R53	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C6	1	22n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	Q13, Q12, Q11, Q9, Q3, Q8, Q10, Q7	8	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C20, C24	2	6n8	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R37, R2, R13, R45, R54, R3	6	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C2, C3	2	470n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	J4, J5	2	Conn_01x04	PinSocket_1x04_P2.54mm_Vertical	0	4				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C21	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C27	1	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	Q2, Q1	2	MMBT5089L	SOT-23	3	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	U3, U2, U1	3	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C4, C25, C23, C29	4	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C11	1	220p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R5	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	Q6, Q5, Q4	3	BC857	SOT-23	3	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C22, C28	2	47n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C16, C15	2	10u/50V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C30, C31	2	1u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	G***	1	LOGO	MeeBilt_small	0	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C1	1	10p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C7, C8	2	2n2	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R17	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R59	1	1k5	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R18, R69, R68, R9, R62, R1	6	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C10	1	3n3	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	U7	1	4069UB	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R8, R66	2	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	R28	1	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	J6	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C9	1	15n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	D9	1	BZX84C18V	SOT-23	3	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	C5	1	470p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	J1	1	VEL	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	SW1	1	SW_Push	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	RV2	1	B470K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-snare/ibom/ibom_909_snare_v1.html	iBOM	RV3	1	B10k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	C1, C2, C24, C25, C3, C4, C5, C6, C7, C8, C9	11	100n	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	C10, C11, C12, C16, C17, C18	6	10n	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	C13, C14, C15	3	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	C19, C20, C21, C22	4	4n7	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	C23	1	47n	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	D1, D13, D14, D15, D16, D17, D18, D2, D3, D4, D5, D6, D7, D8, D9	15	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	D10, D11	2	RED RED	LED_D3.0mm_Red																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	D12	1	RED LED	LED_D3.0mm_Red																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J1	1	ACC_IN_MID	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J10, J8, J9	3	B2B_A	PinSocket_1x06_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J11, J12, J13	3	B2B_B	PinSocket_1x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J14	1	OUT_HI_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J15	1	OUT_MID_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J16	1	OUT_LOW_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J17, J18	2	NOISE_B2B	PinSocket_1x04_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J2	1	ACC_IN_LOW	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J3	1	TRIG_IN_HIGH	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J4	1	TRIG_IN_MID	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J5	1	TRIG_IN_LOW	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J6	1	ACC_IN_HIGH	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	J7	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	Q1, Q2, Q3, Q4, Q5	5	BC849	SOT-23																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R1, R22, R3, R45, R46, R55	6	22k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R10, R2, R20, R21, R23, R34, R36, R38, R4, R50, R51, R54, R6, R8	14	100k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R11, R12, R13, R24, R25, R26	6	4k7	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R14, R15, R16, R17, R18, R19, R27, R28, R29, R47, R49, R5, R7, R9	14	10k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R30, R31, R32, R42, R43, R44, R52	7	1k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R33, R35, R37	3	680k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R39, R40, R41	3	56k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R48	1	220k	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	R53	1	47	0805																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	RV1, RV2, RV3	3	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	RV4, RV5, RV6	3	B500K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	RV7, RV8, RV9	3	B100k	Potentiometer_SH_RK0904N_Short_Trimmer																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	SW1	1	H_TRIG	CherryMX_1.00u																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	SW2	1	M_TRIG	CherryMX_1.00u																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	SW3	1	L_TRIG	CherryMX_1.00u																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	U1	1	LM339	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	U2	1	L78L05_SOT89	SOT-89-3																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!bom.csv	BOM	U3	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C3, C4, C5, C6, C7, C8, C9, D1, D13, D14, D15, D16, D17, D18, D2, D3, D4, D5, D6, D7, D8, D9, J10, J11, J12, J13, J17, J18, J7, J8, J9, Q1, Q2, Q3, Q4, Q5, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R5, R50, R51, R52, R53, R54, R55, R6, R7, R8, R9, U1, U2, U3	112								top														
+tkilla64/eurorack	909-toms/Gerber_main_board_v1.zip!positions.csv	placement file	D10, D11, D12, J1, J14, J15, J16, J2, J3, J4, J5, J6, RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, SW1, SW2, SW3	24								bottom														
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	C1, C10, C11, C13, C14, C6, C7	7	100n	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	C12, C15, C16, C18, C19, C3, C4, C5	8	TABLE	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	C17	1	1n	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	C2	1	47n	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	C8, C9	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	D1, D10, D11, D12, D13, D14, D15, D16, D17, D2, D3, D4, D5, D7, D8, D9	16	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	D6	1	18V	SOT-23																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	J1	1	B2B_A	PinHeader_1x06_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	J2	1	B2B_B	PinHeader_1x05_P2.54mm_Vertical																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8	8	BC849	SOT-23																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	Q10, Q9	2	BC859	SOT-23																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R1, R28, R29, R3, R30, R32, R33, R35, R49, R5, R51, R57	12	10k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R10, R11, R12, R15, R16, R17, R18, R19, R2, R4, R52, R54, R56, R58, R6, R7, R8, R9	18	100k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R13	1	2M2	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R14, R43, R45	3	470k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R20, R21, R31	3	1k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R22, R23, R24	3	47k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R25, R26, R27, R34	4	1M	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R36, R37, R38, R39	4	2k2	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R40, R41, R42	3	47	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R44, R46, R48	3	220k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R47	1	4k7	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R50, R55	2	22k	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	R53, R59	2	100	0805																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	U1	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	U2, U3	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!bom.csv	BOM	U4	1	4069UB	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	909-toms/Gerber_voice_board_v2.zip!positions.csv	placement file	C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C3, C4, C5, C6, C7, C8, C9, D1, D10, D11, D12, D13, D14, D15, D16, D17, D2, D3, D4, D5, D6, D7, D8, D9, J1, J2, Q1, Q10, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R45, R46, R47, R48, R49, R5, R50, R51, R52, R53, R54, R55, R56, R57, R58, R59, R6, R7, R8, R9, U1, U2, U3, U4	111								top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	C23	1	47n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R19, R9, R18, R28, R47, R7, R14, R15, R17, R49, R29, R16, R5, R27	14	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	C5, C1, C8, C2, C25, C6, C7, C4, C24, C9, C3	11	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	C15, C13, C14	3	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J10, J9, J8	3	B2B_A	PinSocket_1x06_P2.54mm_Vertical	0	6				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R2, R10, R23, R38, R20, R36, R4, R50, R34, R21, R8, R54, R6, R51	14	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	D4, D14, D13, D15, D9, D6, D1, D3, D17, D16, D18, D2, D8, D5, D7	15	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R42, R43, R32, R44, R52, R30, R31	7	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R11, R25, R13, R12, R24, R26	6	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	C17, C18, C16, C11, C10, C12	6	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R33, R37, R35	3	680k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J17, J18	2	NOISE_B2B	PinSocket_1x04_P2.54mm_Vertical	0	4				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	Q2, Q3, Q4, Q5, Q1	5	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R1, R46, R45, R22, R55, R3	6	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	C22, C19, C20, C21	4	4n7	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J12, J11, J13	3	B2B_B	PinSocket_1x05_P2.54mm_Vertical	0	5				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	G***	1			0	0			not in BOM	top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	U2	1	L78L05_SOT89	SOT-89-3	3	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J7	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	U3	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R40, R39, R41	3	56k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R48	1	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	R53	1	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	U1	1	LM339	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	RV6, RV4, RV5	3	B500K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J2	1	ACC_IN_LOW	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	RV3, RV1, RV2	3	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J14	1	OUT_HI_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J16	1	OUT_LOW_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	SW3	1	L_TRIG	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	SW1	1	H_TRIG	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J4	1	TRIG_IN_MID	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	D10, D11	2	RED RED	LED_D3.0mm_Red	0	2				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	RV7, RV9, RV8	3	B100k	Potentiometer_SH_RK0904N_Short_Trimmer	0	5				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	SW2	1	M_TRIG	CherryMX_1.00u	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J6	1	ACC_IN_HIGH	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	D12	1	RED LED	LED_D3.0mm_Red	0	2				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J1	1	ACC_IN_MID	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J3	1	TRIG_IN_HIGH	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J15	1	OUT_MID_TOM	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_main_board.html	iBOM	J5	1	TRIG_IN_LOW	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	Q5, Q1, Q7, Q8, Q4, Q2, Q6, Q3	8	BC849	SOT-23	3	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R58, R15, R56, R8, R18, R6, R9, R4, R2, R16, R10, R11, R52, R19, R12, R54, R17, R7	18	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	U2, U3	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	Q10, Q9	2	BC859	SOT-23	3	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R33, R30, R51, R32, R3, R29, R5, R35, R49, R1, R28, R57	12	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R50, R55	2	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R45, R14, R43	3	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	C10, C11, C7, C14, C1, C6, C13	7	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R36, R37, R38, R39	4	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	C18, C4, C15, C19, C5, C16, C12, C3	8	TABLE	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	D12, D14, D15, D10, D2, D3, D1, D17, D9, D16, D13, D11, D8, D4, D7, D5	16	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R13	1	2M2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R46, R44, R48	3	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	D6	1	18V	SOT-23	3	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	U1	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	C2	1	47n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R53, R59	2	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	C17	1	1n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R40, R42, R41	3	47	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R24, R22, R23	3	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R26, R34, R25, R27	4	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R20, R31, R21	3	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	U4	1	4069UB	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	G***	1			0	0			not in BOM	bottom														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	R47	1	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	C8, C9	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	J1	1	B2B_A	PinHeader_1x06_P2.54mm_Vertical	0	6				top														
+tkilla64/eurorack	909-toms/bom/ibom_voice_board.html	iBOM	J2	1	B2B_B	PinHeader_1x05_P2.54mm_Vertical	0	5				top														
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	C1, C6, C8, C9, C10, C12	6	10uF/50V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	C2, C4, C11, C17	4	10nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	C3, C5, C7, C13, C18, C19	6	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	C14	1	220nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	C15, C16	2	1uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	D1, D2, D3, D4	4	1N4148WS	Diode_SMD:D_SOD-323															75V 0.15A Fast switching Diode, SOD-323					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	IC1	1	ArduinoProMini	mysensors_arduino:pro_mini															Arduino Pro Mini China variant, ATMEGA328, 16k Flash, 1kB SRAM, 512B EEPROM					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J1	1	OLED	Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical															Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J2	1	RESET_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J3	1	CLOCK_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J4	1	POWER	Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical															Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J5	1	ACCENT_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J6	1	GATE_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J7	1	1V_OCT_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	J8	1	VCF_CV_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	R1, R2	2	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	R3, R9, R10, R11, R12, R13	6	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	R4, R5, R14	3	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	R6	1	2k2	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	R7, R8	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	SW1	1	DATA	Eurorack_Library:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm															Rotary encoder, dual channel, incremental quadrate outputs, with switch					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	SW2	1	EDIT	Button_Switch_THT:SW_PUSH_6mm_H13mm															Push button switch, generic, two pins					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	SW3	1	MENU	Button_Switch_THT:SW_PUSH_6mm_H13mm															Push button switch, generic, two pins					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	U2	1	TS5A3160DBV	Package_TO_SOT_SMD:SOT-23-6															Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	U3	1	MCP4725xxx-xCH	Package_TO_SOT_SMD:SOT-23-6															12-bit Digital-to-Analog Converter, integrated EEPROM, I2C interface, SOT-23-6					
+tkilla64/eurorack	bassbuddy/bass_buddy_bom.html	BOM	U4	1	L78L05_SOT89	Package_TO_SOT_SMD:SOT-89-3															Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	J1 (OLED, 7 pin 128x64 White OLED SSD1306)																	Components	Geekcreit					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	J2, J3, J5, J6, J7, J8 (Thonkiconn)																	Components	PJ398SM					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	IC1 (Arduino Pro Mini 5V 16MHz)																	Components	Geekcreit					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	SW1 (Rotary encoder)																	Components	PEC11R-4215F-S0024					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	SW2, SW3 (6x6 tact switch, 13.5mm height)																	Components	TL1105KF160Q					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	U2 (Analog SPDT)																	Components	TS5A3160DBVT					
+tkilla64/eurorack	bassbuddy/build/README.md	BOM	U3 (DAC)																	Components	MCP4725A0T-E/CH					
+tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-bom.csv	BOM	C1,C2,C3,C4,C9,C10,C11,C12		100nF Unpolarized capacitor	C_0805_2012Metric									C49678											
+tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-bom.csv	BOM	R1,R2,R4,R5		470 Resistor	R_0805_2012Metric									C17710											
+tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-bom.csv	BOM	U1,U2,U4,U5		LM321 Low Power Single Operational Amplifier, SOT-23-5	SOT-23-5									C398143											
+tkilla64/eurorack	bmult/Mfg_bmult_v2.zip!Mfg_bmult_v2/bmult-top-cpl.csv	placement file	C1, C2, C3, C4, C9, C10, C11, C12, R1, R2, R4, R5, U1, U2, U4, U5	16								Top														
+tkilla64/eurorack	bmult/bmult.html	BOM	C1, C2, C3, C4, C9, C10, C11, C12	8	100nF	Capacitor_SMD:C_0805_2012Metric															Unpolarized capacitor					
+tkilla64/eurorack	bmult/bmult.html	BOM	C7, C8	2	10uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor					
+tkilla64/eurorack	bmult/bmult.html	BOM	J1	1	IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J2	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J3	1	OUT1	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J4	1	OUT2	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J5	1	IN2	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J6	1	OUT4	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	J7	1	OUT5	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	bmult/bmult.html	BOM	R1, R2, R4, R5	4	470	Resistor_SMD:R_0805_2012Metric															Resistor					
+tkilla64/eurorack	bmult/bmult.html	BOM	U1, U2, U4, U5	4	LM321	Package_TO_SOT_SMD:SOT-23-5															Low Power Single Operational Amplifier, SOT-23-5					
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	C1, C10, C2, C3, C4, C7, C8, C9	8	100n	0603																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	C5, C6	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J1	1	IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J2	1	OUT2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J3	1	OUT3	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J4	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J5	1	IN4	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J6	1	OUT5	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	J7	1	OUT6	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	R1, R4	2	100k	0603																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	R2, R3, R5, R6	4	1k	0603																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!bom.csv	BOM	U1, U2, U3, U4	4	OPA171	SOT-23-5																				
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!positions.csv	placement file	C1, C10, C2, C3, C4, C7, C8, C9, J4, R1, R2, R3, R4, R5, R6, U1, U2, U3, U4	19								top														
+tkilla64/eurorack	bmult2/Gerber_bmult2_v2.zip!positions.csv	placement file	C5, C6, J1, J2, J3, J5, J6, J7	8								bottom														
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	C1, C10, C2, C3, C4, C7, C8, C9	8	100n	0603									C14663											
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	C5, C6	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J1	1	IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J2	1	OUT2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J3	1	OUT3	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J4	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J5	1	IN4	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J6	1	OUT5	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	J7	1	OUT6	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	R1, R4	2	100k	0603									C25803											
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	R2, R3, R5, R6	4	1k	0603									C21190											
+tkilla64/eurorack	bmult2/bom_v1.csv	BOM	U1, U2, U3, U4	4	OPA171	SOT-23-5									C88036											
+tkilla64/eurorack	bmult2/ibom.html	iBOM	R6, R3, R2, R5	4	1k	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	R1, R4	2	100k	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	C4, C7, C9, C3, C1, C10, C8, C2	8	100n	C_0603_1608Metric	2	0				top														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	U3, U2, U1, U4	4	OPA171	SOT-23-5	5	0				top														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J4	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J3	1	OUT3	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J2	1	OUT2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J1	1	IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	C5, C6	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J7	1	OUT6	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J6	1	OUT5	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/ibom.html	iBOM	J5	1	IN4	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	bmult2/positions_v1.csv	placement file	C1, C10, C2, C3, C4, C7, C8, C9, J4, R1, R2, R3, R4, R5, R6, U1, U2, U3, U4	19								top														
+tkilla64/eurorack	bmult2/positions_v1.csv	placement file	C5, C6, J1, J2, J3, J5, J6, J7	8								bottom														
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	C1, C3, C7	3	100nF	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	C2	1	10uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	C4, C5, C6	3	22uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	D1	1	1N4006	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	D2	1	RED LED	LED_THT:LED_D3.0mm_Clear														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	D3	1	GREEN LED	LED_THT:LED_D3.0mm_Clear														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	D4	1	YELLOW LED	LED_THT:LED_D3.0mm_Clear														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10	Conn_02x08_Odd_Even	Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	J12, J14	2	Conn_01x02_Female	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	J15, J17	2	Screw_Terminal_01x04	TerminalBlock:TerminalBlock_Altech_AK300-4_P5.00mm														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	J16	1	Conn_02x02_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	R1, R2	2	3k3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	R3	1	4k7	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														Collated Components:						
+tkilla64/eurorack	busboard/BOM_busboard_v2.ods	BOM	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown														Collated Components:						
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	Q8, Q4, Q3, Q7	4	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	C10, C9	2	10u/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	R24, R30, R29, R40, R31, R35, R7, R12, R8, R15, R4, R2, R22, R14, R27, R25, R26, R5, R10, R1, R11, R6, R3, R34, R23, R41, R16, R33	28	10k	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	C5, C1, C2, C4, C7, C11, C8, C3, C6	9	100n	C_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	U4, U2, U1, U6, U5	5	LMV321	SOT-23-5	5	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J5	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	R32, R28, R13, R9	4	22k	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	Q5, Q2, Q6, Q1	4	BC857	SOT-23	3	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	R39, R19, R38, R20	4	3k3	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	R21	1	8k2	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	R18, R36, R17, R37	4	4k7	R_0603_1608Metric	2	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	U3	1	LM4040DBZ-5	SOT-23	3	0				top														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J8	1	UNI_OUT3	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	D1, D8, D15, D7, D16, D2, D13, D14	8	GLED	LED_D3.0mm_Green	0	2				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	D3, D4, D9, D10	4	RLED	LED_D3.0mm_Red	0	2				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	D5, D6, D12, D11	4	YLED	LED_D3.0mm_Yellow	0	2				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	SW1, SW4, SW3, SW2	4	RANGE	DPDT Momentary Pushbutton 6x6mm	0	6				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J4	1	BIP_IN4	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J7	1	BIP_OUT2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J1	1	UNI_IN1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J2	1	UNI_IN2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J9	1	UNI_OUT4	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J6	1	BIP_OUT1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	J3	1	BIP_IN3	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	cvc/bom/ibom.html	iBOM	G***	1			0	0			not in BOM	bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	RV4, RV3, RV2	3	B100K	Potentiometer_SH_RK0904N_Short_Trimmer	0	5				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	RV1	1	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	J5	1	AUDIO_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	J3	1	CV2_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	J2	1	CV1_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	J1	1	AUDIO_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	C1	1	1uF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	C2, C3	2	10uF/50V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	C4, C5, C9, C10	4	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	C6, C7, C8, C11, C12	5	1nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	12	1N4148WS	D_SOD-323	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	J4	1	POWER	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R1, R2, R3, R4, R6, R8	6	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R5, R20	2	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R7, R9, R19, R23	4	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R10, R11, R12, R13, R14, R15, R16	7	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R17, R18	2	2k2	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R21	1	2k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	R22	1	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	diode-vcf/bom/ibom.html	iBOM	U1, U2	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	C1, C2	2	10uF/25V	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	C3, C4	2	10pF	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	C5, C6, C7, C8	4	100nF	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J1	1	CV_IN_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J2	1	SIGNAL_IN_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J3	1	CV_IN_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J4	1	SIGNAL_IN_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J5	1	POWER	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J6	1	SIGNAL_OUT_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	J7	1	SIGNAL_OUT_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	Q1, Q2	2	BC847	SOT-23																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	Q3, Q4	2	BC857	SOT-23																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R1, R15, R16, R19, R2, R20, R27, R28, R3, R4, R5, R6	12	100k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R10, R11, R13, R7, R8, R9	6	2k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R12, R14	2	120k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R17, R18	2	470	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R21, R22, R24, R26	4	20k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R23, R25	2	30k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R29, R30	2	150	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R31, R33	2	470k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R32, R34	2	2M	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R35, R36	2	47k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R37, R39	2	1k	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	R38, R40	2	4k7	0805																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	RV1, RV2, RV3, RV4	4	B100K	Potentiometer_SH_RK0904N_Short_Trimmer																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	RV5, RV6	2	2K	Potentiometer_Bourns_3266Y_Vertical																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	RV7, RV8	2	100K	Potentiometer_Bourns_3266Y_Vertical																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	SW1, SW2	2	SW_SPDT	SW_SMTS-102_SPDT_Toggle_Switch																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!bom.csv	BOM	U2	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm																				
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!positions.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, J5, Q1, Q2, Q3, Q4, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R5, R6, R7, R8, R9, RV5, RV6, RV7, RV8, U1, U2	59								top														
+tkilla64/eurorack	dvca/Gerber_dvca_v3.zip!positions.csv	placement file	J1, J2, J3, J4, J6, J7, RV1, RV2, RV3, RV4, SW1, SW2	12								bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	U2	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm	16	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	RV5, RV6	2	2K	Potentiometer_Bourns_3266Y_Vertical	0	3				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	RV7, RV8	2	100K	Potentiometer_Bourns_3266Y_Vertical	0	3				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R1, R2, R3, R4, R5, R6, R15, R16, R19, R20, R27, R28	12	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R7, R8, R9, R10, R11, R13	6	2k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R12, R14	2	120k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R17, R18	2	470	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R21, R22, R24, R26	4	20k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R23, R25	2	30k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R29, R30	2	150	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R31, R33	2	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R32, R34	2	2M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R35, R36	2	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R37, R39	2	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	R38, R40	2	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	Q1, Q2	2	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	Q3, Q4	2	BC857	SOT-23	3	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J5	1	POWER	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	C3, C4	2	10pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	C5, C6, C7, C8	4	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	C2, C1	2	10uF/25V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	SW2, SW1	2	SW_SPDT	SW_SMTS-102_SPDT_Toggle_Switch	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	RV4, RV3, RV2, RV1	4	B100K	Potentiometer_SH_RK0904N_Short_Trimmer	0	5				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J7	1	SIGNAL_OUT_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J6	1	SIGNAL_OUT_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J4	1	SIGNAL_IN_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J3	1	CV_IN_2	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J2	1	SIGNAL_IN_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	dvca/bom/ibom.html	iBOM	J1	1	CV_IN_1	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	feitw/bom.csv	BOM	C1, C3	2	10nF	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	C2, C4	2	100nF	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	C5	1	10uF/25V	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	feitw/bom.csv	BOM	C6	1	4.7uF/25V	CP_Radial_D4.0mm_P2.00mm																				
+tkilla64/eurorack	feitw/bom.csv	BOM	D1, D3, D4, D5, D6	5	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	feitw/bom.csv	BOM	D2	1	GREEN LED	LED_D3.0mm_Blue																				
+tkilla64/eurorack	feitw/bom.csv	BOM	J1	1	IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	feitw/bom.csv	BOM	J2	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	feitw/bom.csv	BOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	feitw/bom.csv	BOM	Q1, Q2, Q3	3	BC847	SOT-23																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R1, R7	2	10k	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R10, R11, R12	3	120	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R13	1	1k	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R2	1	3k3	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R3	1	1M	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R4, R6, R8, R9	4	4k7	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	R5	1	22k	0805																				
+tkilla64/eurorack	feitw/bom.csv	BOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	feitw/bom.csv	BOM	RV2, RV3, RV4	3	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+tkilla64/eurorack	feitw/bom.csv	BOM	U1	1	LM358	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	feitw/bom.csv	BOM	U2	1	TLC555xD	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	U2	1	TLC555xD	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	U1	1	LM358	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	RV1	1	B10K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	RV2, RV3, RV4	3	A1M	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R1, R7	2	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R2	1	3k3	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R3	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R4, R6, R8, R9	4	4k7	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R5	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R10, R11, R12	3	120	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	R13	1	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	Q1, Q2, Q3	3	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	J2	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	D2	1	GREEN LED	LED_D3.0mm_Blue	0	2				bottom														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	C6	1	4.7uF/25V	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	C5	1	10uF/25V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	C1, C3	2	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	C2, C4	2	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	D6, D5, D4, D3, D1	5	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	G***	1			0	0			not in BOM	bottom														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	J1	1	IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	feitw/bom/ibom.html	iBOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	feitw/positions.csv	placement file	C1, C2, C3, C4, C5, C6, D1, D3, D4, D5, D6, J2, Q1, Q2, Q3, R1, R10, R11, R12, R13, R2, R3, R4, R5, R6, R7, R8, R9, U1, U2	30								top														
+tkilla64/eurorack	feitw/positions.csv	placement file	D2, J1, J3, RV1, RV2, RV3, RV4	7								bottom														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	J7, J1, J4, J9, J20, J6, J2, J16, J3, J5, J13, J14, J21, J10, J12, J11, J18, J17, J15, J8, J19	21	PWR	IDC-Header_2x08_P2.54mm_Vertical	0	16				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	R2, R1	2	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	14			0	9			not in BOM	top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	D1	1	RLED	LED_D3.0mm_Red	0	2				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	D2	1	GLED	LED_D3.0mm_Green	0	2				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	J29	1	POWER_IN	TerminalBlock_RND_205-00003_1x04_P5.00mm_Horizontal	0	4				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	C3, C2, C1	3	100uF/25V	CP_Radial_D6.3mm_P2.50mm	0	2				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	G***, G***	2			0	0			not in BOM	top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	R3	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	J30	1	POWER_OUT	TerminalBlock_RND_205-00003_1x04_P5.00mm_Horizontal	0	4				top														
+tkilla64/eurorack	long_busboard/ibom.html	iBOM	D3	1	YLED	LED_D3.0mm_Yellow	0	2				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	G***	1	LOGO	MeeBilt_small	0	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	AFF1, AFF2, AFF3	3	LTS-6980HR	7SegmentLED_LTS6760_LTS6780	0	10				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J4	1	POWER	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	C1, C4, C5	3	10uF/25V	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	C2, C3, C6, C7, C8, C9, C10	7	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	D1, D2, D3	3	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J1	1	MIDI IN	PinHeader_1x05_P2.54mm_Vertical	0	5				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J2	1	CLOCK_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J3	1	RESET_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J5	1	RESET_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J6	1	CLOCK_16_STEP	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J7	1	CLOCK_8_STEP	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J8	1	CLOCK_4_STEP	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J9	1	CLOCK_2_STEP	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	J10	1	CLOCK_1_STEP	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	Q1	1	FDN360P	SOT-23	3	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	Q2, Q3, Q4, Q5, Q6	5	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R1, R5, R6, R7, R8, R9, R23, R25, R34, R35, R36, R37, R38	13	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R2	1	220	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R3, R4	2	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R10, R11, R12, R13, R14, R15, R17, R18, R19, R20, R21, R22	12	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R16, R24	2	1k5	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	R26, R27, R28, R29, R30, R31, R32, R33	8	470	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	SW1	1	RESET	SW_PUSH_6mm_H5mm	0	4				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	SW2	1	SW_SPDT_MSM	SW_SMTS-102_SPDT_Toggle_Switch	0	3				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U1	1	L78L05_SOT89	SOT-89-3	3	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U2	1	Pico	RPi_Pico_SMD_TH	43	47				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U3	1	6N137	DIP-8_W7.62mm	0	8				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U4	1	74HCT04	SOIC-14_3.9x8.7mm_P1.27mm	14	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U5	1	START	CherryMX_1.00u_LED	0	5				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U6	1	STOP	CherryMX_1.00u_LED	0	5				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	U7, U8	2	74HC595	SOIC-16W_7.5x10.3mm_P1.27mm	16	0				top														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	D4, D11	2	RED LED	LED_D3.0mm	0	2				bottom														
+tkilla64/eurorack	midi-sync/bom/ibom.html	iBOM	D5, D6, D7, D8, D9, D10	6	GREEN_LED	LED_D3.0mm	0	2				bottom														
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	AFF1, AFF2, AFF3	3	LTS-6980HR	Display_7Segment:7SegmentLED_LTS6760_LTS6780															DISPLAY 7 SEGMENTS common K, high efficient red					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	C1, C4, C5	3	10uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	C2, C3, C6, C7, C8, C9, C10	7	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	D1, D2, D3	3	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal															100V 0.15A standard switching diode, DO-35					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	D4, D11	2	RED LED	Eurorack_Library:LED_D3.0mm															Light emitting diode					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	D5, D6, D7, D8, D9, D10	6	GREEN_LED	Eurorack_Library:LED_D3.0mm															Light emitting diode					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J1	1	MIDI IN	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical															5-pin DIN connector (5-pin DIN-5 stereo)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J2	1	CLOCK_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J3	1	RESET_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J4	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J5	1	RESET_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J6	1	CLOCK_16_STEP	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J7	1	CLOCK_8_STEP	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J8	1	CLOCK_4_STEP	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J9	1	CLOCK_2_STEP	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	J10	1	CLOCK_1_STEP	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	Q1	1	FDN360P	Package_TO_SOT_SMD:SOT-23															2A Id, 20V Vds, P-Channel MOSFET, 70mOhm Ron, SOT-23					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	Q2, Q3, Q4, Q5, Q6	5	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R1, R5, R6, R7, R8, R9, R23, R25, R34, R35, R36, R37, R38	13	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R2	1	220	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R3, R4	2	47k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R10, R11, R12, R13, R14, R15, R17, R18, R19, R20, R21	11	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R16	1	1k5	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R22	1	100	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R24	1	330	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	R26, R27, R28, R29, R30, R31, R32, R33	8	470	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	SW1	1	RESET	Button_Switch_THT:SW_PUSH_6mm_H5mm															Push button switch, generic, two pins					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	SW2	1	SW_SPDT_MSM	Eurorack_Library:SW_SMTS-102_SPDT_Toggle_Switch															Switch, single pole double throw, center OFF position					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U1	1	L78L05_SOT89	Package_TO_SOT_SMD:SOT-89-3															Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U2	1	Pico	MCU_RaspberryPi_and_Boards:RPi_Pico_SMD_TH																				
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U3	1	6N137	Package_DIP:DIP-8_W7.62mm															Single High Speed LSTTL/TTL Compatible Optocoupler with enable, dV/dt 1000/us, VCM 10, max 7V VCC, DIP-8					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U4	1	74HCT04	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Hex Inverter					
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U5	1	START	CherryMX_LED:CherryMX_1.00u_LED																				
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U6	1	STOP	CherryMX_LED:CherryMX_1.00u_LED																				
+tkilla64/eurorack	midi-sync/midi_sync.html	BOM	U7, U8	2	74HC595	Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm															8-bit serial in/out Shift Register 3-State Outputs					
+tkilla64/eurorack	pmult/BOM.ods	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	AudioJack2_SwitchT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles														Collated Components:						
+tkilla64/eurorack	pmult/BOM.ods	BOM		1	PCB															Thonkiconn						
+tkilla64/eurorack	pmult/BOM.ods	BOM		1	PCB Panel															Thonkiconn						
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	C1, C9	2	1uF	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	C10, C4, C5, C7, C8	5	100nF	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	C11	1	220nF	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	C2, C3	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	C6	1	220nF	C_Rect_L11.0mm_W2.8mm_P10.00mm_MKT																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	D1, D2	2	1N4148WS	D_SOD-323_HandSoldering																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	D3	1	RED LED	LED_D3.0mm_Red																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	J1	1	SIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	J4	1	SH_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	J5	1	WHT_NOISE	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	Q1	1	MMBFJ113	SOT-23																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	Q2, Q3	2	BC847	SOT-23																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R1, R2, R3, R6, R7, R9	6	100k	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R10, R11, R13	3	1k	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R12	1	10k	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R4	1	33k	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R5	1	1M	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	R8	1	680	0805																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	RV1	1	B100K	Potentiometer_SH_RK0904N_Short_Trimmer																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!bom.csv	BOM	U1, U2	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!positions.csv	placement file	C1, C10, C11, C2, C3, C4, C5, C6, C7, C8, C9, D1, D2, J3, Q1, Q2, Q3, R1, R10, R11, R12, R13, R2, R3, R4, R5, R6, R7, R8, R9, U1, U2	32								top														
+tkilla64/eurorack	snh_noise/Gerber_snh_noise_v1.zip!positions.csv	placement file	D3, J1, J2, J4, J5, RV1	6								bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C10	1	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C9	1	1uF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	Q1	1	MMBFJ113	SOT-23	3	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C11	1	220nF	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	R6, R9, R7, R2, R1, R3	6	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C8, C7, C5, C4	4	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	D1, D2	2	1N4148WS	D_SOD-323_HandSoldering	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	R5	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	U2, U1	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	Q3, Q2	2	BC847	SOT-23	3	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C3, C2	2	10uF/50V LP	CP_Radial_D5.0mm_P2.00mm	0	2				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	J3	1	PWR	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	R12	1	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C6	1	220nF	C_Rect_L11.0mm_W2.8mm_P10.00mm_MKT	0	2				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	R13, R11, R10, R8	4	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	C1	1	1nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	R4	1	33k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				top														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	J4	1	SH_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	RV1	1	B100K	Potentiometer_SH_RK0904N_Short_Trimmer	0	5				bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	D3	1	RED LED	LED_D3.0mm_Red	0	2				bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	J2	1	TRIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	J5	1	WHT_NOISE	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	snh_noise/bom/ibom.html	iBOM	J1	1	SIG_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+tkilla64/eurorack	umix/umix_bom.html	BOM	C1, C2	2	10u/25V																Polarized capacitor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	C3, C4, C5, C6	4	100n																Unpolarized capacitor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	C7	1	1uF																Unpolarized capacitor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	D1, D2	2	1N4148WS																75V 0.15A Fast switching Diode, SOD-323 docs 85751 1n4148ws pdf					
+tkilla64/eurorack	umix/umix_bom.html	BOM	D3	1	JSL-321RGW																Dual LED, common cathode on pin 2					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J1	1	IN_1																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J2	1	IN_2																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J3	1	IN_3																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J4	1	IN_4																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J5	1	POWER																Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J6	1	INV_OUT																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	J7	1	NON_INV_OUT																Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R19, R20	16	100k 1%																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R15	1	47k 1%																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R16	1	120k 1%																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R17	1	1M																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R18, R23, R24	3	1k																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R21	1	820																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R22	1	1k2																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	R25	1	7k5 1%																Resistor					
+tkilla64/eurorack	umix/umix_bom.html	BOM	RV1, RV2, RV3, RV4	4	B100k																Potentiometer					
+tkilla64/eurorack	umix/umix_bom.html	BOM	U1, U2	2	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14 lit ds symlink tl071 pdf					
+tkilla64/eurorack	umix/umix_bom.html	BOM	U3	1	LM4040DBZ-5																5.000V Precision Micropower Shunt Voltage Reference, SOT-23 lit ds symlink lm4040 n pdf					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C1	1	10nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C2, C3	2	10uF/25V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm															Polarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C4	1	100nF	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2															Unpolarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C5	1	1 uF	Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2															Unpolarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C6, C7, C8, C9	4	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	C10	1	100pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	D1	1	GREEN LED	LED_THT:LED_D3.0mm															Light emitting diode					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	D2	1	YELLOW LED	LED_THT:LED_D3.0mm															Light emitting diode					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	D3, D4, D5, D6, D7, D8, D9, D10	8	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal															100V 0.15A standard switching diode, DO-35					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J1	1	CV_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J2	1	RESET_IN	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J3	1	Bus Power	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J4	1	TRI_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J5	1	RAMP_DWN_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J6	1	RAMP_UP_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J7	1	SQR_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	J8	1	SIN_OUT	Eurorack_Library:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	Q1, Q3, Q5	3	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	Q2	1	BC857	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	Q4	1	BSS138	Package_TO_SOT_SMD:SOT-23															50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R1	1	270	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R2, R3, R11, R18, R19, R20, R33, R34, R36	9	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R4, R22	2	47k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R5	1	3k3	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R6	1	4k7	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R7, R8, R9, R10, R12, R13, R21, R24, R27, R31, R32	11	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R14, R15, R16	3	51k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R17	1	3k9	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R23, R28, R37, R38, R39, R40, R41	7	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R25, R26	2	22k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R29, R30	2	560	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	R35	1	82k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	RV1, RV2	2	B100k	Eurorack_Library:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical															Potentiometer					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	RV3	1	B10K	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical															Trim-potentiometer					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	SW1	1	SW_SPDT	Eurorack_Library:SW_SMTS-102_SPDT_Toggle_Switch															Switch, single pole double throw					
+tkilla64/eurorack	vc-lfo/vc-LFO.html	BOM	U1, U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					

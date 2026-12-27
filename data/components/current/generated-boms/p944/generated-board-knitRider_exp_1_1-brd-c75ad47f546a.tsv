@@ -1,0 +1,9 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p944	_eagle files/knitRider_exp_1_1.brd	board	1	JP1		1X06_LOCK	panel hardware	THT			0	6	yes			bottom																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	6	J6, J2, J3, J5, J1, J4		JACK_MONO	panel hardware	THT			0	4	yes			top																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	1	IC1	MCP6004	SO14	chip	SMD			14	0	yes			top		MCP6004T-I/SL															no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	4	R2, R9, R5, R4	1k	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	5	R1, R7, R6, R8, R3	100k	RESISTOR0603	other	SMD			2	0	yes			top																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	1	LD1	+	LEDSMALLHOLES	unknown	THT			0	2	yes			top																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	1	C1	100n	CAPACITOR0603	other	SMD			2	0	yes			top																	no			
+p944	_eagle files/knitRider_exp_1_1.brd	board	1	Q1	2N3904	SOT23	transistor	SMD			3	0	yes			top	ON Semiconductor	MMBT3904LT1G															no			

@@ -1,0 +1,46 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p928	QuadFM/schematics/QuadFM.brd	board	3	USB_D, TGP1-4, LGP1-5		1X05	panel hardware	THT			0	5	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	ADC, EXTSPI		1X04	panel hardware	THT			0	4	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	20	R300, R501, R500, R601, R600, R701, R700, R801, R800, R13, R4, R5, R25, R26, R30, R31, R35, R36, R40, R41	100k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	5	R404, R7, R12, R20, R21	10k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	14	R406, R504, R604, R704, R804, R14, R24, R28, R33, R38, R43, R45, R46, R47	1k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	4	R400, R402, R16, R17	5k6	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	PWR		1X03	panel hardware	THT			0	3	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	LGP6-7		1X02	panel hardware	THT			0	2	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	16	IN_L, IN_R, OUT_L, OUT_R, CV_A, CV_B, CV_C, CV_D, ENV_A, TUNEIN_D, TUNEIN_C, TUNEIN_B, TUNEIN_A, ENV_B, ENV_C, ENV_D	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	8	MOD_A, MOD_B, MOD_C, MOD_D, TUNE_D, TUNE_C, TUNE_B, TUNE_A	POT-ALPS-RK09L1140	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	IC2, IC6	QUAD_OPAMPD	SO14	chip	SMD			14	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	8	R503, R603, R703, R803, R27, R32, R37, R42	33k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	8	R505, R605, R705, R805, R29, R34, R39, R44	100R	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	11	C500, C501, C1, C2, C5, C12, C13, C102, C18, C19, C20	100n	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	8	D500, D600, D700, D800, D1, D2, D3, D4	BAT54S	SOT23	other	SMD			3	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	C105, C17	10u	153CLV-0405	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	IC3, IC5	NE5532D	SO08	chip	SMD			8	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	BOOT		1X03	panel hardware	THT			0	3	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	R8, R6	20k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	R9, R3	22k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	R10, R11	91R	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	IC4	LM4040B10	DBZ_R-PDSO-G3	chip	SMD			3	0	yes			bottom	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT					OC_NEWARK: 43K3376 | OC_FARNELL: 1771733										no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	R15	220R	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	4	R1, R2, R18, R19	4k7	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	C3, C4	2n7	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	ANG1, ANG2		1X06	panel hardware	THT			0	6	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	C6, C9	100p	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	4	C7, C8, C10, C11	1n	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	JP8	M05X2PTH	AVR_ICSP	panel hardware	THT			0	10	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	Q1	SI2309CDS	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1779264										no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	Q2	BSS123	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1843725										no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	C15	100n 16v	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	C14	47u	CPOL-5	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	4	LED1, LED2, LED3, LED4	MULTICOMP_703-1028	RGB-LED-703-1028	panel hardware	SMD			4	0	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	U1	TLC5971	TSSOP20-TE	chip	SMD			21	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	R57	2.7k	0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	C16	1uF	C0603	other	SMD			2	0	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	6	SW1, SW2, SW3, SW4, SW5, SW6	SUB-MIN-SPDT	SUB-MIN-SPDT	panel hardware	THT			0	3	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	X3	KUSBVX	KUSBVX	unknown	THT			0	6	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	D5	B130LAW-7-F	SOD123	other	SMD			2	0	yes			bottom							OC_FARNELL: 1858617										no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	JP12		1X06	panel hardware	THT			0	6	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	U$1	REG_S9V11F5	REG_S9V11F5	other	THT			0	3	yes			bottom																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	U3	MIC2005	SOT23-6	chip	SMD			6	0	yes			bottom							OC_FARNELL: 2509882										no			
+p928	QuadFM/schematics/QuadFM.brd	board	1	USB_H		1X04	panel hardware	THT			0	4	yes			top																	no			
+p928	QuadFM/schematics/QuadFM.brd	board	2	C21, C22	10u	C0603	other	SMD			2	0	yes			bottom																	no			

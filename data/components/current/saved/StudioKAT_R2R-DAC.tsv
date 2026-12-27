@@ -1,0 +1,79 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	C1, C2	2	22uF	0805									C45783											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	C3, C4, C5, C6, C7, C8	6	100nF	0603									C14663											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	D1, D2	2	1N5819WS	D_SOD-323									C64886											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	J1	1	POWER	PinHeader_2x05_2.54mm_Europower																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	J12, J13	2	Conn_01x01_Socket	PinSocket_1x01_P2.54mm_Vertical																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	J14, J15	2	Conn_01x02_Socket	PinSocket_1x02_P2.54mm_Vertical																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	R11, R12	2	100K	0603									C25803											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	R13	1	1K	0603									C21190											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	R14	1	4.7K	0603									C23162											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/bom.csv	BOM	U1, U2	2	TL072CDT	SOIC-8_3.9x4.9mm_P1.27mm									C6961											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/positions.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, D1, D2, J12, J13, J14, J15, R11, R12, R13, R14, U1, U2	20								bottom														
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Bottom/positions.csv	placement file	J1	1								top														
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	D3	1	LED_Dual_Bidirectional	LED_D3.0mm_Clear																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J10, J11	2	Conn_01x02_Pin	PinHeader_1x02_P2.54mm_Vertical																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J2	1	IN_1/2	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J3	1	IN_1/4	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J4	1	IN_1/8	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J5	1	IN_1/16	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J6	1	IN_1/32	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J7	1	CV OUT	AudioJack_PJ301M-12																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	J8, J9	2	Conn_01x01_Pin	PinHeader_1x01_P2.54mm_Vertical																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	R1, R10, R2, R3, R4, R5	6	30K	0603									C22984											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	R6, R7, R8, R9	4	15K	0603									C22809											
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/bom.csv	BOM	RV1	1	B100K	Potentiometer_RV09																				
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/positions.csv	placement file	D3, J2, J3, J4, J5, J6, J7, RV1	8								top														
+StudioKAT/R2R-DAC	v2.0/Gerber_for_JLCPCB/Main/Top/positions.csv	placement file	J10, J11, J8, J9, R1, R10, R2, R3, R4, R5, R6, R7, R8, R9	14								bottom														
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J6	1	IN_1/32	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	H9	1	PH_Pot	kat_eurorack:PH_RV09	0	1	yes	THT	not in BOM	top									Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	H5, H4, H6, H7, H3, H2	6	PH_Audio	kat_eurorack:PH_AudioJack_3.5mm_Pad	0	1	yes		not in BOM	top									Mounting Hole 6.4mm, M6					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J4	1	IN_1/8	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	H8	1	PH_LED	kat_eurorack:PH_LED_3.0mm_Pad	0	1	yes	THT	not in BOM	top									Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	RV1	1	B100K	kat_eurorack:Potentiometer_RV09	0	4	yes	THT		top									Potentiometer					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J1	1	POWER	kat_eurorack:PinHeader_2x05_2.54mm_Europower	0	10	yes	THT		top									Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	D3	1	LED_Dual_Bidirectional	LED_THT:LED_D3.0mm_Clear	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, clear, generated by kicad-footprint-generator					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J5	1	IN_1/16	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J3	1	IN_1/4	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	H1	1	Panel_2HP	kat_eurorack:Panel_2HP	0	1	yes	THT	not in BOM	top									Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J2	1	IN_1/2	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J7	1	CV OUT	kat_eurorack:AudioJack_PJ301M-12	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J11, J10	2	Conn_01x02_Pin	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	C5, C6, C3, C8, C4, C7	6	100nF	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom			C14663						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	R1, R2, R10, R5, R3, R4	6	30K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom			C22984						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	D1, D2	2	1N5819WS	Diode_SMD:D_SOD-323	2	0	yes	SMD		bottom			C64886						SOD-323					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	R9, R7, R8, R6	4	15K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom			C22809						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J13, J12	2	Conn_01x01_Socket	Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical	0	1	yes	THT		bottom									Through hole straight socket strip, 1x01, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	R14	1	4.7K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom			C23162						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	R11, R12	2	100K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom			C25803						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	C2, C1	2	22uF	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom			C45783						Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J15, J14	2	Conn_01x02_Socket	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	J8, J9	2	Conn_01x01_Pin	Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical	0	1	yes	THT		bottom									Through hole straight pin header, 1x01, 2.54mm pitch, single row					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	U2, U1	2	TL072CDT	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom			C6961						SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_pcb	board	R13	1	1K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom			C21190						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	D2, D1	2	1N5819WS	Diode_SMD:D_SOD-323									C64886						40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	H9	1	PH_Pot	kat_eurorack:PH_RV09					not in BOM										Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J4	1	IN_1/8	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	H6, H2, H3, H5, H4, H7	6	PH_Audio	kat_eurorack:PH_AudioJack_3.5mm_Pad					not in BOM										Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J6	1	IN_1/32	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	U2, U1	2	TL072CDT	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C6961						Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	R8, R6, R9, R7	4	15K	Resistor_SMD:R_0603_1608Metric									C22809						Resistor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	R14	1	4.7K	Resistor_SMD:R_0603_1608Metric									C23162						Resistor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	RV1	1	B100K	kat_eurorack:Potentiometer_RV09															Potentiometer					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	C3, C4, C7, C8, C5, C6	6	100nF	Capacitor_SMD:C_0603_1608Metric									C14663						Unpolarized capacitor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J12, J13	2	Conn_01x01_Socket	Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical															Generic connector, single row, 01x01, script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	R10, R3, R4, R2, R5, R1	6	30K	Resistor_SMD:R_0603_1608Metric									C22984						Resistor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J2	1	IN_1/2	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J9, J8	2	Conn_01x01_Pin	Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical															Generic connector, single row, 01x01, script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J1	1	POWER	kat_eurorack:PinHeader_2x05_2.54mm_Europower															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	H1	1	Panel_2HP	kat_eurorack:Panel_2HP					not in BOM										Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J5	1	IN_1/16	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	R13	1	1K	Resistor_SMD:R_0603_1608Metric									C21190						Resistor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J3	1	IN_1/4	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J14, J15	2	Conn_01x02_Socket	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical															Generic connector, single row, 01x02, script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	R12, R11	2	100K	Resistor_SMD:R_0603_1608Metric									C25803						Resistor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J10, J11	2	Conn_01x02_Pin	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical															Generic connector, single row, 01x02, script generated					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	C1, C2	2	22uF	Capacitor_SMD:C_0805_2012Metric									C45783						Unpolarized capacitor					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	H8	1	PH_LED	kat_eurorack:PH_LED_3.0mm_Pad					not in BOM										Mounting Hole with connection					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	J7	1	CV OUT	kat_eurorack:AudioJack_PJ301M-12															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+StudioKAT/R2R-DAC	v2.0/KiCAD/R2R DAC v2/R2R DAC v2.kicad_sch	schematic	D3	1	LED_Dual_Bidirectional	LED_THT:LED_D3.0mm_Clear															Dual LED, bidirectional					

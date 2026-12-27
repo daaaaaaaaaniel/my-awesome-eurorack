@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p794	Quad VCA CTRL v1.brd	board	12	CV.1, CV.2, CV.3, CV.4, IN1, IN2, IN3, IN4, OUT1, OUT2, OUT3, OUT4		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p794	Quad VCA CTRL v1.brd	board	4	R13, R24, R35, R46	1K	0805	other	SMD			2	0	yes			top																	no			
+p794	Quad VCA CTRL v1.brd	board	4	R14, R25, R3, R36	4.7K	0805	other	SMD			2	0	yes			top																	no			
+p794	Quad VCA CTRL v1.brd	board	4	R18, R29, R40, R7	220K	0805	other	SMD			2	0	yes			top																	no			
+p794	Quad VCA CTRL v1.brd	board	4	R47, R48, R49, R50	127K	0805	other	SMD			2	0	yes			top																	no			
+p794	Quad VCA CTRL v1.brd	board	4	RV1, RV2, RV3, RV4		ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p794	Quad VCA CTRL v1.brd	board	2	C17, C18		0805	other	SMD			2	0	yes			top																	no			

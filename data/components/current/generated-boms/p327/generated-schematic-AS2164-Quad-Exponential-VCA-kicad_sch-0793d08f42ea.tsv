@@ -1,0 +1,37 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	9	D14, D11, D9, D10, D12, D8, D5, D13, D15	BAT42		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	3	U1, U4, U2	TL074		chip	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	R30, R20, R40, R10	470R		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	8	R34, R15, R25, R5, R24, R4, R35, R14	1M		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	U3	AS2164		chip	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	R33, R13, R23, R3	68K		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J1	CV1	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	2	R48, R47	10K		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	17	R8, R43, R44, R27, R2, R38, R46, R17, R42, R45, R18, R37, R7, R32, R12, R28, R22	100K		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	RV3, RV7, RV1, RV5	100K		panel hardware	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J6	Audio_out_2	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	10	C5, C22, C11, C21, C4, C2, C10, C7, C1, C8	100pF		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	U5	TL072		chip	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	D2, D1, D3, D4	LED_Bi		panel hardware	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J11	Audio_in_4	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J9	Audio_out_3	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	2	D7, D6		DIYSynthMNL:D_DO-41_SOD81_P7.62mm_Horizontal_BigPads	other	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J7	CV3	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	R41	7K5		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	R29, R19, R9, R39	1K		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J8	Audio_in_3	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	R36, R16, R26, R6	240K		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	6	C18, C14, C13, C16, C17, C20	100nF		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J4	CV2	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J5	Audio_in_2	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	RV2, RV4, RV6, RV8	50K		panel hardware	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	2	C15, C19	22uF	DIYSynthMNL:CP_Radial_D4.0mm_P1.50mm	other	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	C12, C6, C9, C3	470pF		other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J14	EURO_PWR_16P	DIYSynthMNL:IDC-Header_2x08_P2.54mm_Vertical	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J12	Audio_out_4	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	4	R21, R31, R1, R11			other	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J2	Audio_in_1	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J10	CV4	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J13	EuroPower_JST_3P	DIYSynthMNL:Eurorack_power_jst_3P	panel hardware	unknown																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	J3	Audio_out_1	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p327	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	1	JP1	Mix/VCA4		panel hardware	unknown																									no			

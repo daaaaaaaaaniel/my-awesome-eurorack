@@ -1,0 +1,4 @@
+board	qty	references	value	footprint
+Euro5VDCDC	2	C1, C2	1u	rcl:C1206K
+Euro5VDCDC	1	DCDC1	MEANWELL SPA02A-05	L71_devices:MEANWELL_SPA02
+Euro5VDCDC	1	JP1		pinhead:2X08

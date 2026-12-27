@@ -1,0 +1,23 @@
+board	qty	references	value	footprint
+Klasmata	3	C1, C2, C5	100n	rcl:C050-024X044
+Klasmata	1	C3	10u	resistor:E2,5-6
+Klasmata	1	C4	10u	rcl:E5-6
+Klasmata	5	CLKIN, DIVOUT, FILL, RSTIN, STEP	THONKICONN	Rebel:THONKICONN
+Klasmata	2	D1, D2	1N4001	Rebel:DIODE-1N4001
+Klasmata	5	FILLCV, FILLMAN, ROTMAN, STEPCV, STEPMAN	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140
+Klasmata	1	IC1	MEGA168	atmel:DIL28-3
+Klasmata	1	IC2	TL072P	linear:DIL08
+Klasmata	1	IC3	7805L	linear:TO92
+Klasmata	2	JP1, JP2		SparkFun:1X06
+Klasmata	2	LED1, LED2		Rebel:LED3MM
+Klasmata	1	PWR		Rebel:MA05-2
+Klasmata	3	Q1, Q2, Q3		transistor-neu-to92:TO92-EBC
+Klasmata	3	R1, R2, R13	10K	Rebel:0204/7
+Klasmata	2	R3, R21	1M	Rebel:0204/7
+Klasmata	2	R4, R23	100K	Rebel:0204/7
+Klasmata	6	R5, R6, R7, R14, R15, R16	51K	Rebel:0204/7
+Klasmata	4	R8, R9, R10, R11	120K	Rebel:0204/7
+Klasmata	5	R12, R17, R18, R20, R22	1K	Rebel:0204/7
+Klasmata	1	R19	100	Rebel:0204/7
+Klasmata	1	S1		Rebel:SWITCH-SPDT-SALECOM-T8014
+Klasmata	1	Y1	16Mhz	SparkFun:RESONATOR-PTH

@@ -1,0 +1,1008 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R1, R2, R30, R31	4	6.2k	0402										667-ERJ-2RKF6201X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R3, R9, R26, R27, R38, R41, R88, R90	8	5.1k	0402										667-ERJ-2RKF5101X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R4, R10, R11, R13, R44, R46, R57, R68, R69, R70, R71, R72, R73, R79, R96, R97, R98, R99, R111, R112, R118, R119, R140, R173, R174, R197	26	62k	0402										667-ERA-2AEB623X				SMT parts	Resistor	<=0.1%, 62.5mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R5, R6, R52, R92, R93, R108, R109, R145, R146	9	200k	0402										603-RT0402BRD07200KL				SMT parts	Resistor	<=0.1%, 62.5mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R7, R8, R24, R25, R33, R34, R56, R58, R89, R91, R110, R113, R114, R115, R117, R121, R126, R129, R131, R132	20	30k	0402										667-ERJ-2RKF3002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R12, R16, R23, R42, R43, R53, R143, R144, R151, R152, R159, R160, R161, R162, R175, R176, R183, R186, R189	19	100k	0402										667-ERA-2AEB104X				SMT parts	Resistor	<=0.1%, 62.5mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R19, R22, R32, R35, R50, R51, R55, R59, R60, R61, R63, R64, R65, R66, R67, R155, R157, R185, R187	19	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R20, R21, R169, R170	5	10M	0402										603-AC0402FR-0710ML				SMT parts	Resistor	<=1%, 100mW				the quantity is 5, but there are 4 references
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R28	1	3.9M	0402										603-AC0402FR-073M9L				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R29	1	95.3k	0402										667-ERJ-2RKF9532X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R36, R37, R39, R40, R45, R47, R48, R49, R75, R94, R95, R100, R101, R102, R103, R105, R107, R133, R134, R135, R136, R137, R138	23	510	0402										667-ERJ-2RKF5100X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R54	1	88.7k	0402										667-ERJ-2RKF8872X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R62, R74, R76, R77, R78, R104, R106, R116, R120, R147, R149, R163, R165, R166, R172	15	30k	0402										667-ERA-2AEB303X				SMT parts	Resistor	<=0.1%, 62.5mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R82, R83	2	1.8k	0402										667-ERJ-2RKF1801X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R84, R85, R124, R125	4	680k	0402										667-ERJ-2RKF6803X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R122, R123, R199, R200	4	300k	0402										667-ERJ-2RKF3003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R141, R142	2	15k	0402										667-ERJ-2RKF1502X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R148, R150, R164, R167, R168, R171	6	20k	0402										667-ERJ-2RKF2002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R153, R154, R182, R190	4	120k	0402										667-ERJ-2RKF1203X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R156, R158	2	44.2k	0402										667-ERJ-2RKF4422X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R184, R188	2							not fitted									SMT parts	Resistor	DNP				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R191, R192, R193, R194	4	1.0k	0603										667-ERJ-PA3F1001V				SMT parts	Resistor	<= 1%, >= 250mW				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C1, C2, C3, C4, C7, C8, C14, C15, C16, C17, C27, C29, C30, C31, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C46, C47, C58, C59, C66, C67, C68, C69, C70, C71, C79, C80, C84, C85, C92, C93, C94, C95, C96, C97, C98, C99	46	100n	0402										710-885012105018				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C5, C6, C12, C13, C32, C33, C86, C87	8	18p	0402										81-GCM1555C1H180FA6J				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 1%				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C9, C10, C11, C23, C24, C62, C63, C64, C65, C82, C83, C88, C89, C90, C91, C100, C101	17	220p	0402										81-GCM1555C1H221FA6D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 1%				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C18, C19, C20, C21, C22, C25, C26, C28, C48, C49, C50, C51, C56, C57, C60, C61, C74, C75, C76, C77, C78, C81	22	560p	0402										81-GCM1555C1H561FA6D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 1%				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C44, C45, C52, C53	4	22u	1206										81-GRM31CC81E226KE1L				SMT parts	Capacitor, ceramic	>= 25V, X5R or X6S				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C54, C55	2	22u	Panasonic B (4mm)										667-EEE-FT1V220AR				SMT parts	Capacitor, electrolytic	>= 35V				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	C72, C73	DNP							not fitted									SMT parts						
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	D1, D2, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D45, D46, D47, D48	30		SOD523										512-1N4148WT				SMT parts	1N4148 silicon diode					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	D3, D4, D5, D6, D21, D22, D23, D24, D37, D38, D39, D40, D41, D42, D43, D44	16	5.1V	SOD523										621-BZT585B5V1TQ-7				SMT parts	BZT585B5V1T Zener Diode					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	D19, D20	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60, D61	13		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	P1	1	> 0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	IC1, IC2, IC8, IC14, IC15, IC18, IC21	7		TSSOP14										595-OPA1679IPWR				SMT parts	OPA1679 Quad op-amp					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	IC3, IC19, IC20	3		TSSOP14										595-TL074CPWR				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	IC4, IC5, IC12, IC13, IC16, IC17	6		SOIC16														SMT parts	V2164 Quad VCA					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	IC6, IC7, IC9	3		VSSOP8										595-OPA1678IDGKT				SMT parts	OPA1678 Dual op-amp					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	IC10, IC11	2	5V	SOT23										595-LM4040C50IDBZR				SMT parts	LM4040 Shunt Vref	C Grade, 0.5%				
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16	16																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	LED1	1																PTH parts, top side	LED 3mm, baby pink					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	LED2	1																PTH parts, top side	LED 3mm, mint green					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R14, R15, R17, R18, R86, R87, R127, R128, R130	9	10kB															PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R80, R81	2	10kA															PTH parts, top side	10k audio pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R177, R178, R179, R180, R181	5	10kB															PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	SW1	1												612-LP4EE1PBCTG				PTH parts, top side	Switch, On-mom, Green LED					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	JP1	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	blades/hardware_design/Blades.xlsx	BOM	R139, R195, R196, R198	4	2k											81-PV36W202C01B00				PTH parts, bottom side	Trimmer resistor, 25 turns, vertical adjust.					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R25, R86	2	DNP	0603					not fitted									SMT parts	DNP					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R17, R55, R84, R116	4	402	0603										667-ERJ3EKF4020V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R26, R27, R32, R33, R87, R88, R93, R94	8	510	0603										667-ERJ3EKF5100V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R15, R21, R48, R53, R59, R60, R75, R80, R108, R113	10	1.2k	0603										667-ERJ-3EKF1201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R10, R44, R70	3	3.9k	0603										667-ERA-3AEB392V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R7, R8, R13, R40, R41, R46, R67, R68, R73, R99, R100	11	4.3k	0603										667-ERA-3AEB432V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R23, R29, R30, R54, R83, R90, R91, R103	8	33.2k	0603										667-ERA-3AEB3322V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R14, R47, R56, R74, R82, R107, R114	7	66.5k	0603										667-ERA-3AEB6652V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R3, R16, R19, R20, R28, R31, R34, R38, R39, R49, R63, R76, R78, R79, R89, R92, R95, R101, R102, R109	20	100k	0603										667-ERA-3AEB104V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R2, R6, R9, R11, R43, R45, R50, R51, R62, R66, R69, R71, R105, R106, R111, R112	16	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R1, R57, R61, R117	4	205k	0603										667-ERA-3AEB2053V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R12, R18, R22, R24, R35, R42, R52, R58, R72, R77, R81, R85, R96, R104, R110, R115	16	1.0M	0603										667-ERJ-3EKF1004V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	C6, C9, C10, C19, C20, C23, C31, C34, C35, C44, C45, C48	12	47p	0603										81-GRM185C1H470JA01J				SMT parts	Capacitor, ceramic, C0G	>= 50V, 1%				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	C12, C13, C14, C15, C37, C38, C39, C40	8	560p	0603										81-GRM185C1E561JA01D				SMT parts	Capacitor, ceramic, C0G	>= 25V, 5%				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	C3, C4, C5, C7, C8, C11, C16, C17, C18, C21, C22, C24, C25, C26, C27, C28, C29, C30, C32, C33, C36, C41, C42, C43, C46, C47	26	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	C1, C2	2	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	P1	1	>0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	IC3, IC10	2		SOIC16														SMT parts	V2164 quad VCA					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	IC1, IC2, IC4, IC5, IC8, IC9, IC11, IC12	8		TSSOP14										595-OPA4171AIPWR				SMT parts	OPA4171 Quad op-amp					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	IC6, IC7	2	10V	SOT23										595-LM4040B10IDBZR				SMT parts	LM4040 Shunt Vref	0.2%				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm@100MHz 300mA				
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																SMT parts	Vertical jack connector					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	LED1, LED3, LED5, LED7	4												604-WP7113SRSGW				SMT parts	LED 5mm, 2-leaded, R/G					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	LED2, LED4, LED6, LED8	4												604-WP937EGW				SMT parts	LED 3mm, 2-leaded, R/G					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	LED2, LED4, LED6, LED8	4																SMT parts	LED holder 10mm					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R5, R37, R65, R98	4																SMT parts	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	R4, R36, R64, R97	4																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	blinds/hardware_design/Blinds.xlsx	BOM	JP5 ("Red stripe")	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R49	1	4.7	1206										667-ERJ-8GEYJ4R7V				SMT parts	Resistor, 5%, 250mW					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R4, R5, R6, R7, R8, R9, R10, R12, R13, R14, R15, R16, R17, R18	14	100	0603										667-ERJ3EKF1000V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R51	1	330	0603										667-ERJ3EKF3300V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R1, R2, R3, R11, R23, R55	6	1k	0603										667-ERJ3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R22, R27, R33	3	10k	0603										667-ERJ3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R30, R31, R34, R35, R41, R42, R43, R44, R50, R52, R53	11	24.9k	0603										667-ERJ3EKF2492V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R45, R46	2	39k	0603										667-ERJ3EKF3902V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R25, R26	2	49.9k	0603										667-ERJ3EKF4992V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R24, R29, R47, R48, R54, R56	6	100k	0603										667-ERJ3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R39	1	120k	0603										667-ERJ3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R28, R32, R40	3	200k	0603										667-ERJ3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C9, C10	2	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C29	1	47p	0603										81-GRM185C1H470GA01J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C21, C22	2	100p	0603										81-GRM1885C1H101GA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C13, C14, C16, C17	4	1n	0603										81-GRM1885C1H102FA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C1, C2, C3, C4, C5, C7, C11, C18, C20, C23, C26, C27, C28, C31	14	100n	0603										81-GRM188R61C104KA1D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C8	1	470n	0603										81-GRM18F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C6, C12	2	1u	0603										81-GRM18R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C24	1	10u	Panasonic B										647-UWP1A100MCL				SMT parts	Capacitor, electrolytic NP	>= 6.3V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C15, C19	2	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	C25, C30	2	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC1, IC2	2		SOIC16										595-CD74HC595M				SMT parts	74hc595 SIPO shift register					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC3	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC4	1		SOIC14										579-MCP3204-BI/SL				SMT parts	MCP3204 quad 12-bit DAC					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC5	1		MSOP8										595-DAC8551IADGKT				SMT parts	DAC8551 single 16-bit DAC					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC6	1	3.3V	TO252										926-LM1117DT-3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC7	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 dual op-amp R2R IO					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC8	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC9	1		SOIC14										595-TL074CD				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	IC10	1		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	Q5	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	SW2, SW3	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	Q1, Q2, Q3, Q4, Q6	5		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	DISP1, DISP2	2												604-PDC54-11GWA				PTH parts, top side	14 segments 2 characters LED module	Green, comm. cathode				
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	J1, J2, J3, J4, J5, J6	6																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	R19, R20, R21, R36, R37, R38	6																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	SW1	1																PTH parts, top side	Encoder, 24 steps w/ clicks, w/ switch					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	JP1	1												649-67996-416HLF				PTH parts, bottom side	2x5, 2.54mm pitch male header					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	JP2	1												649-221111-00010T4LF				PTH parts, bottom side	2x5, 1.27mm pitch male header					
+pichenettes/eurorack	braids/hardware_design/Braids.xlsx	BOM	JP3	1												649-68002-106HLF				PTH parts, bottom side	1x6, 2.54mm pitch male header					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	R11, R19	2	220	0603										667-ERJ-3EKF2200V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	R12, R13, R16, R17	4	1k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	R1, R2, R14	3	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	R3, R4, R5, R7, R8, R9, R10, R18	8	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	C2, C5	2	1n	0603										81-GRM1885C1H102FA1J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	C1, C4, C6, C7, C8	5	100n	0603										81-GRM188R61C104KA1D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	C3, C9	2	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	L1	1		0603										710-742792642				SMT parts	Ferrite bead	Z@100M > 200				
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	IC4	1		TQFP32										556-ATMEGA88PA-AU				SMT parts	ATMega88p					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	IC1	1	5.0V	SOT23										595-LM4040C50IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	IC3	1		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	IC2	1	5.0V	SO223										926-LM1117MPX5.0NOPB				SMT parts	LM1117-5.0V LDO Vreg					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	D1	1		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	Q1, Q2	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	LED1, LED2	2		2 terminals										604-WP937EGW				PTH parts, top side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	- LED1, LED2	2																PTH parts, top side	LED holder	Ø 3mm, 10mm high				
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	SW1, SW2	2												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	- SW1, SW2	2												612-1R-BK				PTH parts, top side	Cap for switch, black					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	R6, R15	2																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	J10	1												649-67996-410HLF				PTH parts, bottom side	2x5, 2.54mm pitch male header					
+pichenettes/eurorack	branches/hardware_design/Branches.xlsx	BOM	J9	1												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R11	1	4.7	1206										667-ERJ-8GEYJ4R7V				SMT parts	Resistor, 5%, 250mW					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10	10	68.1	0603										667-ERJ-3EKF68R1V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R30	1	470	0603										667-ERJ-3EKF4700V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R61, R62	2	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R40, R41	2	2.2k	0603										667-ERJ-3EKF2201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R46, R47	2	3.3k	0603										667-ERJ-3EKF3301V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R51, R52, R53, R54, R55, R56	6	5.6k	0603										667-ERJ-3EKF5601V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R13, R14, R16, R17	4	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R57, R58	2	22k	0603										667-ERJ-3EKF2202V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R25, R26, R35	3	33k	0603										667-ERJ-3EKF3302V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R48, R49, R50, R59	4	39k	0603										667-ERJ-3EKF3902V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R34	1	47k	0603										667-ERJ-3EKF4702V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R27, R31	2	66.5k	0603										667-ERJ-3EKF6652V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R12, R15, R21, R24, R29, R32, R38, R39	8	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R36	1	180k	0603										667-ERJ-3EKF1803V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R22, R23, R28, R33, R37	5	200k	0603										667-ERJ-3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C6, C7, C40, C42, C47, C48	6	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C43, C44	2	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C9, C10, C11, C20, C21, C22	6	1n	0603										81-GRM1885C1H102FA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C3, C5, C8, C14, C15, C16, C17, C18, C23, C25, C26, C29, C30, C32, C34, C38, C39, C45, C46	19	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C12, C50	2	1u	0603										81-GRM18R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C19, C24	2	2.2u	0805										810-C2012X5R1A225K-2				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C31, C33, C35, C36, C37, C41	6	10u	Panasonic B										598-AVE106M16B12T-F				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C28, C49	2	10u	Panasonic A										647-UWX1C100MCL2				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	C1, C2, C4, C13, C27	5	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC1	1		SOIC16										595-CD74HC595M				SMT parts	74hc595 SIPO shift register					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC2	1	3.3V	TO252										926-LM1117DT-3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC3	1		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC4	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 dual op-amp R2R IO					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC5	1		TQFP64										511-STM32F405RGT6				SMT parts	STM32F405RGT6					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC6	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC7	1	3.3V	SOT223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC8	1		SSOP28										238-WM8731SEDS/V				SMT parts	WM8731 audio codec					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	IC9, IC10	2		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	Q1, Q2	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	Q3	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	Q4	1		HC49										815-ABLS2-12.2-D4Y-T				SMT parts	12.288 MHz quartz					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	SW4, SW5	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																SMT parts	Vertical jack connector					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R18, R19, R20, R43, R44, R45	6																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	R42	1																SMT parts	50k audio pot, dual gang					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	LED1, LED2, LED3, LED4	4												604-WP59EGW				SMT parts	LED 5mm, red & green, diffused, common K					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	SW1	1																SMT parts	Switch, On-mom, Green LED					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	SW2, SW3	2												612-TL1105SP-250				SMT parts	Switch, 6mm					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	SW2, SW3	2												612-1R-BK				SMT parts	Cap for switch					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	JP1 ("FTDI Dongle")	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	JP2 ("JTAG")	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	clouds/hardware_design/Clouds.xlsx	BOM	JP3 (Power, "Red stripe")	1												649-221111-00010T4LF				PTH parts, bottom side	2x5 male header, 1.27mm pitch					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R25	1	2.7k	0402										667-ERJ-2RKF2701X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R4, R6, R10, R11, R24	5	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R12, R19, R20, R21, R23, R29, R33, R34, R35	9	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R13, R14, R15, R16, R17, R30, R31, R32	8	200k	0402										667-ERJ-2RKF2003X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R9, R18, R22, R26	4	20k	0402										667-ERJ-2RKF2002X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R28	1	430k	0402										667-ERJ-2RKF4303X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R5, R27	2	1.0M	0402										667-ERJ-2RKF1004X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R1, R2, R3, R8	4	510	0402										667-ERJ-2RKF5100X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C7	1	22p	0402										81-GRM1555C1H220JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%, C0G				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C3, C10	2	68p	0402										81-GRM1555C1H680JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%, C0G				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C14	1	1.0n	0402										81-GRM1555C1H102JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%, C0G				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C4, C6, C9, C12, C13	5	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C8, C11	2	1u	0402										81-GRM155C81E105ME1D				SMT parts	Capacitor, ceramic	>= 25V, <= 20%				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C5, C15, C16	3	4.7u	0603										81-GRM188R6YA475KE5D				SMT parts	Capacitor, ceramic	>= 35V				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	C1, C2	2	22u	1206										81-GRM31CR61E226ME5L				SMT parts	Capacitor, ceramic	>= 35V				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	D1, D2	2		SOD523										771-PMEG2010AEBT/R				SMT parts	Schottky diode PMEG2010AEB	Vf <= 0.5V @ 20mA				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	D3	DNP		SOT23					not fitted					863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	D4, D5, D6, D7, D8	5		SOD523										512-1N4148WT				SMT parts	Silicon diode 1N4148					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	IC1	1		MSOP-8										595-OPA1641AIDGKR				SMT parts	OPA1641 op-amp					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	IC2, IC3	2		TSSOP14										595-LM324PWR				SMT parts	LM324 quad op-amp					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	J1, J2, J3, J4	4																PTH parts, top side	Vertical jack connector shop 3 5mm jacks					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	LED1	1												604-WP710A10SEC/J3				PTH parts, top side	LED 3mm red, high intensity	>= 5000 mcd				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	LED2	1												593-VAOL-3MWY4				PTH parts, top side	LED 3mm white high intensity	>= 2500 mcd				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	LED3	1												604-WP710A10SECJ4				PTH parts, top side	LED 3mm orange, high intensity	>= 5000 mcd				
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	LED1, LED2, LED3	3																PTH parts, top side	Led holder 5mm					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM		1												81-7BB-20-6L0				PTH parts, top side	Piezo sensor, 20mm					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	R7	1																PTH parts, top side	50k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	JP1+JP3	1												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	JP2	1												649-77311-118-03LF				PTH parts, bottom side	1x3 male header, 2.54mm pitch					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	JP1, JP2, JP3	3												969102-0000-DA				PTH parts, bottom side	2.54 Shunt jumper					
+pichenettes/eurorack	ears/hardware_design/Ears.xlsx	BOM	JP4	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R71, R72, R73, R74	4	100	0603										667-ERJ3EKF1000V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R3	1	300	0603										667-ERJ-3EKF3000V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R6, R7, R20, R33, R43, R49, R62	7	1k	0603										667-ERJ3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R1	1	2k	0603										667-ERJ3EKF2001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R2, R9, R10, R15, R18, R45, R46, R53, R60	9	10k	0603										667-ERJ3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R8, R12, R17, R23, R44, R47, R52, R58	8	24.9k	0603										667-ERJ3EKF2492V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R11, R13, R35, R48	4	33k	0603										667-ERJ3EKF3302V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R39, R70	2	39k	0603										667-ERJ3EKF3902V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R54	1	82k	0603										652-CR0603FX-8202ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R14, R21, R22, R24, R29, R30, R34, R36, R37, R38, R40, R50, R56, R57, R59, R66, R67	17	100k	0603										667-ERJ3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R16, R19, R25, R26, R27, R28, R51, R55, R61, R63, R64, R65	12	200k	0603										667-ERJ3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C16, C17, C42, C44	4	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C4, C6, C10, C12, C23, C26, C29, C31	8	100p	0603										81-GRM1885C1H101GA01J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C3, C5, C7, C11, C13, C14, C15, C20, C21, C22, C24, C27, C30, C34, C36, C37, C40, C41, C43, C45	20	100n	0603										81-GRM188R61C104KA01D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C1, C2, C32	3	470n	0603										81-GRM188F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C33, C35	2	1u	0603										81-GRM188R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C8, C9, C25, C28	4	10u	Panasonic B										647-UWP1A100MCL				SMT parts	Capacitor, electrolytic NP	>= 6.3V				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	C18, C19, C38, C39	4	47u	Panasonic D										667-EEE-HC1E470XP				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	D1, D2, D3	3		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	L1	1		0603										710-742792642				SMT parts	Ferrite bead	Z@100M > 200				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC11	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC1	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC13	1		SOIC16										579-MCP3208-BI/SL				SMT parts	MCP3208 octal 12-bit ADC					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC15	1		SOIC8										579-MCP4822-E/SN				SMT parts	MCP4822 dual 12-bit DAC					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC14	1	3.3V	SO223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC5	1		SOT23-5										595-SN74AHC1G125DBVR				SMT parts	74AHC1G125 buffer, single gate					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC6, IC8	2		SOT23-5										595-SN74AHC1G86DBVR				SMT parts	74AHC1G86 XOR, single gate					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC3, IC4, IC10, IC12	4		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC2, IC7, IC9	3		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	IC16	1		TQFP44										556-ATXMEGA32A4U-AU				SMT parts	ATXMega32A4U-AU					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	Q1, Q2, Q3, Q4	4		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	LED1, LED2, LED3, LED4	4												604-WP710A10GD				PTH parts, top side	LED 3mm, green					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM		4																PTH parts, top side	Support LED 10mm	Ø 3mm, 10mm haut.				
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17	17																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	Q5	1		HC49										815-ABL-8-B2				PTH parts, top side	8 MHz quartz					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	R4, R5, R31, R32, R41, R42, R68, R69	8																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	SW1, SW2, SW3	3												633-CS12ANW03				PTH parts, top side	Toggle switch, SPDT					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	SW4, SW5, SW6, SW7	4												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM		4												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	J19	1												649-67996-410HLF				PTH parts, bottom side	2x5, 2.54mm pitch male header					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	J20 (ISP)	1												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					
+pichenettes/eurorack	edges/hardware_design/Edges.xlsx	BOM	J18 (no label)	0												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					the quantity is 0, but there are 1 references
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R10	1	33	0603										667-ERJ-3EKF33R0V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R1, R2, R88, R89	4	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R44, R47, R52, R53	4	2.2k	0603										667-ERJ-3EKF2201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R58, R68, R74, R87	4	6.8k	0603										667-ERJ-3EKF6801V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R45, R50, R60	3	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R11, R12, R17, R18, R28, R29, R35, R46, R48, R49, R73	11	20k	0603										667-ERJ-3EKF2002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R34	1	33k	0603										667-ERJ-3EKF3302V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R75, R86	2	36k	0603										667-ERJ-3EKF3602V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R27, R51, R59, R69, R72	5	47k	0603										667-ERJ-3EKF4702V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R13, R16, R19, R22, R30, R33, R36, R39, R40, R43, R54, R57, R67, R71	14	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R14, R15, R20, R21, R32, R38, R41, R42, R55, R56, R70	11	120k	0603										667-ERJ-3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R37	1	180k	0603										667-ERJ-3EKF1803V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R31	1	200k	0603										667-ERJ-3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C11, C12, C43, C49	4	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C54, C57	2	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C14, C15, C19, C20, C24, C25, C26, C27, C28, C30, C41, C42, C50	13	3.3n	0603										81-GRM1885C1H332JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C2, C4, C5, C6, C7, C8, C13, C16, C18, C21, C22, C23, C29, C32, C33, C34, C37, C38, C39, C44, C45, C46, C47, C51	24	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C17, C36, C48	3	1u	0603										81-GRM18R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C31, C35	2	2.2u	0805										810-C2012X5R1A225K-2				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C40, C52, C53, C55, C56	5	10u	Panasonic B										598-AVE106M16B12T-F				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	C1, C3, C9, C10	4	22u	Panasonic D										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC2, IC4	2	3.3V	SOT223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC3, IC5, IC8, IC11	4		TSSOP16										595-CD4051BPWR				SMT parts	CD4051 8-1 multiplexer					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC9	1		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC6, IC7, IC13	3		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 dual op-amp R2R IO					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC10	1		TQFP64										511-STM32F405RGT6				SMT parts	STM32F405RGT6					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC12	1		SSOP28										238-WM8731SEDS/V				SMT parts	WM8731 audio codec					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC1	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	IC14	1		SOIC8										926-LME49720MA/NOPB				SMT parts	LME49720 dual op-amp					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	L1, L2	2		0603										710-742792693				SMT parts	EMI Filter Bead	>= 2200 ohm				
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	Q2	1		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	SW2, SW3	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18	18																SMT parts	Vertical jack connector					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R76, R77, R78, R79, R80, R81, R82, R83, R84, R85	10																SMT parts	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	R3, R4, R5, R6, R7, R8, R9, R23, R24, R25, R26, R61, R62, R63, R64, R65, R66	17																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	LED1	1												696-SSL-LX5093TC				SMT parts	LED, turquoise					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	LED2	1												696-SSL-LX5093PC				SMT parts	LED, rose fuschia					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	SW1	1																SMT parts	Switch, On-mom, Green LED					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	JP1 (“JTAG”)	1												649-221111-00010T4LF				PTH parts, bottom side	2x5 male header, 1.27mm pitch					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	JP3 (“Power / Red stripe”)	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	elements/hardware_design/Elements.xlsx	BOM	JP2 (“Serial”)	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R6, R7, R8, R9, R11, R12, R13, R16, R19, R20, R21, R22	12	100	0603										652-CR0603FX-1000ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R17, R34, R35, R55, R56	5	510	0603										652-CR0603FX-5100ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R28, R39, R48, R51, R58, R61	6	1.0k	0603										652-CR0603FX-1001ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R24	1	3.3k	0603										652-CR0603-FX3301ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R25, R26	2	4.7k	0603										652-CR0603FX-4701ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R1, R10, R23	3	10k	0603										652-CR0603-FX-1002GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R40	1	33k	0603										652-CR0603FX-3302ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R43	1	49.9k	0603										652-CR0603FX-4992ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R18, R27, R29, R30, R31, R32, R33, R36, R37, R38, R41, R44, R45, R46, R47, R49, R50, R52, R53, R54, R57, R59, R60, R62, R63, R64, R65	27	100k	0603										652-CR0603-FX-1003GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R42	1	240k	0603										652-CR0603FX-2403ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C1, C9, C23, C38, C39, C40, C44, C46	8	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C22, C27, C31, C42, C43	5	560p	0603										81-GRM185C1E561JA01D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C2, C3, C6, C7, C10, C13, C16, C24, C25, C26, C28, C29, C30, C34, C35, C36, C37, C41, C45, C47, C48	21	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C12	1	470n	0603										81-GRM18F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C17, C18, C19, C20	4	1u	0603										81-GRM185C81A105KE6D				SMT parts	Capacitor, ceramic	>= 6.3V, <= 10%				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C8, C14	2	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C5, C11, C15	3	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	C4, C21	2	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	D3	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC1, IC4	2	3.3V	SO223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC2	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC3	1		MSOP10										926-DAC124S085CIMMNO				SMT parts	DAC124S085C DAC	A, B or C grade				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC5	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC6, IC7, IC8, IC9, IC11, IC12, IC13	6		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					the quantity is 6, but there are 7 references
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	IC10	1		SOIC16														SMT parts	V2164 quad VCA					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	P1, P2	2	>0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	Q2	1		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	SW1, SW2	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																SMT parts	Vertical jack connector					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R15	1																SMT parts	10k linear pot, 15mm shaft, center detent shop alpha 9mm pots					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	R2, R3, R4, R5, R14	5																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	LED1, LED2, LED3, LED4	4												604-WP710A10GD				SMT parts	LED 3mm, green					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	LED5	1												604-WP154A4SUREQBFZGC				SMT parts	LED 5mm RGB					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	LED6	1												604-WP7113SGD				SMT parts	LED 5mm, green					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	SW3, SW4	2												611-D6R90LFS				SMT parts	Push-button, round cap, black					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	SW5	1												633-CS12ANW03				SMT parts	Toggle switch, SPDT					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	JP1	1												649-77311-118-03LF				PTH parts, bottom side	1x3 male header, 2.54mm pitch					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	JP2	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	JP3	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	JP4	1												649-221111-00010T4LF				PTH parts, bottom side	2x5, 1.27mm pitch male header					
+pichenettes/eurorack	frames/hardware_design/Frames.xlsx	BOM	Jumper	1												517-9691020000DA				PTH parts, bottom side	2.54 Shunt jumper					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R4, R39, R40, R41	4	100	0603										667-ERJ3EKF1000V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R43, R44, R45, R47, R48, R49	6	1k	0603										667-ERJ3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R3, R6, R7, R8	4	10k	0603										667-ERJ3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R9, R11, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38	26	100k	0603										667-ERJ3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R10, R12	2	1M	0603										667-ERJ3EKF1004V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	C2, C7	2	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	C10, C12, C14, C15, C16, C17	6	10n	0603										81-GRM18R71H103JA01D				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	C3, C4, C5, C6, C9, C11, C13, C18	8	100n	0603										81-GRM188R61C104KA1D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	C8	1	470n	0603										81-GRM18F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	C1, C19	2	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	L1	1		0603										710-742792642				SMT parts	Ferrite bead	Z@100M > 200				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	IC1	1		TQFP32										556-ATMEGA328P-AU				SMT parts	ATMega328p					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	IC2	1	5.0V	SOT23										595-LM4040C50IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	IC3, IC4, IC5	3		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	IC6	1		SOIC16										595-CD74HC595M				SMT parts	74hc595 SIPO shift register					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	IC7	1	5.0V	SO223										926-LM1117MPX5.0NOPB				SMT parts	LM1117-5.0V LDO Vreg					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	D1	1		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	Q1	1		HC49										815-ABLS2-20-D4Y-T				SMT parts	Quartz, 20 MHz					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	Q2, Q3	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	LED2, LED3, LED4	3												604-WP424GDT				PTH parts, top side	LED 3mm, green, flat top					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM		3																PTH parts, top side	LED holder	Ø 3mm, 10mm				
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	R1, R2, R5, R25, R26, R42, R46	7																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	SW1 + LED1	1																PTH parts, top side	Switch, On-mom, Green LED					the quantity is 1, but there are 2 references
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14	14																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	J16	1												649-67996-410HLF				PTH parts, bottom side	2x5, 2.54mm pitch male header					
+pichenettes/eurorack	grids/hardware_design/Grids.xlsx	BOM	J15	1												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R12, R13, R14, R22, R23, R34, R35	7	180	0402										667-ERJ-2RKF1800X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R10, R19, R31	3	1.0k	0402										667-ERJ-2RKF1001X				SMT parts	Resistor, 1%	>= 100mW				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R24	1	4.7k	0402										667-ERJ-2RKF4701X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R26, R30	2	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R1, R2, R6, R7, R9, R11	6	200k	0402										279-CPF0402B200KE1				SMT parts	Resistor, 0.1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R15, R16, R17, R18	4	220k	0402										667-ERJ-2RKF2203X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R3, R4, R5, R8, R28, R29, R36	7	100k	0402										667-ERA-2AEB104X				SMT parts	Resistor, 0.1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R33	1	470k	0402										667-ERJ-2RKF4703X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R20, R21, R25, R32, R37	5	1M	0402										667-ERJ-2RKF1004X				SMT parts	Resistor, 1%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	R27	1	1.5M	0402										667-ERJ-2GEJ155X				SMT parts	Resistor, 5%					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	C12	1	100p	0402										81-GRM1555C1H101JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%, C0G				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	C11	1	10n	0603										810-CGA3E1C0G2A103J8				SMT parts	Capacitor, ceramic	>= 25V, <= 5%, C0G				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	C3, C4, C7, C8, C10	5	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	C9, C13	2	4.7u	0603										647-F981C475MMA				SMT parts	Capacitor, tantalum	>= 16V				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	C1, C2, C5, C6	4	22u	0805										81-GRM21BR61E226ME4L				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	D1, D2	2		SOD523										771-PMEG2010AEBT/R				SMT parts	Schottky diode PMEG2010AEB	Vf <= 0.5V @ 20mA				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	10		SOD523										512-1N4148WT				SMT parts	Silicon diode 1N4148					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	IC1, IC3	2		TSSOP14										595-TL074CPWR				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	IC2, IC5	2		SOT23-5										926-LM321MFX/NOPB				SMT parts	LM321 single op-amp					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	IC4	1		TSSOP14										595-OPA4171AIPW				SMT parts	OPA4171 quad op-amp					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	Q1, Q2	2		SOT23-3										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	Q3	1		SOT23-3										512-MMBFJ309				SMT parts	N-channel JFET MMBFJ309					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	LED1, LED2, LED3	3		2 terminals										604-WP937EGW				PTH parts, top side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	kinks/hardware_design/Kinks.xlsx	BOM	JP1	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	R2, R4, R5, R12, R13, R21	6	51	0603										667-ERJ-3EKF51R0V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	R3, R11, R19	3	1.0k	0603										667-ERJ3-EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	R15	1	33k	0603										667-ERJ-3EKF3302V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	R6, R7, R8, R9, R10, R14, R16, R17, R18, R20	10	100k	0603										667-ERA-3AEB104V				SMT parts	Resistor, 0.1%, Thin film					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	R1	1	10M	0603										603-RC0603FR-0710ML				SMT parts	Resistor, 1%					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	C6, C9	2	10p	0603										81-GRM185C1H100JA01J				SMT parts	Capacitor, ceramic	>= 16V, <= 5%, C0G				
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	C3, C4, C5, C7, C8, C10	6	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	C1, C2	2	4.7u	Panasonic A (3mm dia)										647-UWX1E4R7MCL2				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	IC2, IC4	2		TSSOP8										595-TL072CPWR				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	IC1	1		TSSOP14										595-OPA4171AIPW				SMT parts	OPA4171 quad op-amp					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	IC3, IC5	2		SOT23-5										926-LM321MFX/NOPB				SMT parts	LM321 single op-amp					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	LED1, LED2, LED3	3		2 terminals										604-WP937EGW				PTH parts, top side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	- LED1, LED2, LED3	3																PTH parts, top side	LED holder, 3mm LED, 10mm height					
+pichenettes/eurorack	links/hardware_design/Links.xlsx	BOM	JP1	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R1, R5	2	39	0402										667-ERJ-2RKF39R0X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R2, R3, R7, R8	4	100	0402										667-ERJ-2RKF1000X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R6, R22, R23, R55, R56, R67	6	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R10, R12, R17, R18, R36	5	1.5k	0402										667-ERJ-2RKF1501X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R9, R11, R15, R19	4	2.2k	0402										667-ERJ-2RKF2201X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R24, R25, R26, R27, R32, R33, R34, R35, R43, R44, R60, R61, R64, R65, R66, R73, R76, R77	18	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R28, R29, R30, R31, R70, R71, R72	7	200k	0402										667-ERJ-2RKF2003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R39, R40, R41, R42, R57, R58, R59	7	33k	0402										667-ERJ-2RKF3302X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R45, R46, R62, R63, R85, R86, R87	7	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R47, R48, R53, R54	4	23.7k	0402										667-ERJ-2RKF2372X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R49, R50, R75	3	39k	0402										667-ERJ-2RKF3902X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R51, R52, R69	3	56k	0402										667-ERJ-2RKF5602X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R68	1	1.0k	0402										667-ERJ-2RKF1001X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R74	1	150k	0402										667-ERJ-2RKF1503X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R78, R79, R80, R81	4	680	0402										667-ERJ-2RKF6800X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R82, R83, R84	3	180	0402										667-ERJ-2RKF1800X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C1, C7, C8, C9, C12, C13, C16, C17, C18, C19, C21, C24, C26, C28, C29, C36, C37, C38, C39, C46, C47, C48, C49, C50	24	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C2, C11, C22, C23, C27	5	22u	Panasonic C (5mm)										667-EEE-FP1V220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C3, C5, C14	3	22u	1206										81-GRM31CR61E226ME5L				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C4, C6	2	20p	0402										81-GRM1555C1E200JA1D				SMT parts	Capacitor, ceramic	>=25V, C0G, <= 5%				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C10, C15, C20	3	2.2u	0805										810-C2012X5R1E225K				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C25, C51, C52	3	470n	0402										81-GRM155R61E474KA2D				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C30, C32, C33, C40, C42	5	4.7n	0402										81-GRM155R71H472KA01				SMT parts	Capacitor, ceramic	>= 50V, X7R, <= 10%				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C31, C41	2	470p	0402										81-GRM1555C1E471JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C34, C35, C43, C44	4	47p	0402										81-GRM1555C1E470JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	C45, C53, C54, C55, C56, C57, C58	7		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	L1	1	33u	0805										810-MLZ2012M330WT000				SMT parts	Inductor					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	L2, L3, L4	3		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	D3	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	D4, D5	2		SOD523										512-1N4148WT				SMT parts	1N4148 silicon diode					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC2	1		TQFP64										511-STM32F405RGT6				SMT parts	STM32F405RGT6, Cortex M4 1024k flash					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC3	1		SOT89-3										511-LD2981ABU33				SMT parts	LD2981ABU33 LDO regulator	3.3V				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC4	1		TSSOP16										595-DAC8164ICPW				SMT parts	DAC8164ICPW					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC5, IC6	2		TSSOP14										579-MCP6004-I/ST				SMT parts	MCP6004 quad op-amp R2R IO					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC7	1		TSSOP14										595-OPA4171AIPW				SMT parts	OPA4171 quad op-amp R2R IO					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC8	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	C grade (0.5%, 100ppm)				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC9	1		TSSOP14										595-LM324PWR				SMT parts	LM324 quad op-amp					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC10	1		TSSOP14										595-TL074CPWR				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	Q1	1	8MHz	6mm x 3.6mm										815-ABMM2-8-E2T				SMT parts	Crystal	<= 20ppm				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	Q2, Q3	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	IC1	1												919-R-78E3.3-0.5				PTH parts, top side	DC-DC converter R-78E3.3-0.5	3.3V, 500mA				
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16	16																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	LED1, LED2, LED3, LED4, LED5	5		3 terminals										604-W115WSURKMGKW				PTH parts, top side	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM		5												749-ERM1-300				PTH parts, top side	LED holder, 0.3in					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	LED6, LED7, LED8, LED9, LED10, LED11, LED12	7		2 terminals										604-WP937EGW				PTH parts, top side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM		7																PTH parts, top side	LED holder, 10mm					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	R4, R13, R14, R16, R20, R21, R37, R38	8																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	SW1, SW2	2												612-LP4OA1PBCTG				PTH parts, top side	Switch, On-mom, Green LED					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	SW3, SW4, SW5, SW6, SW7	5												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM		5												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	marbles/hardware_design/Marbles.xlsx	BOM	JP4	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R10, R23	2	33	0603										652-CR0603FX-33R0ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R2, R4, R6, R7, R8	5	100	0603										652-CR0603FX-1000ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R20, R31	2	1.0k	0603										652-CR0603FX-1001ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R9, R25	2	3.3k	0603										652-CR0603-FX3301ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R3, R13, R16, R28	4	10k	0603										652-CR0603-FX-1002GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R12, R14, R17, R22, R24, R26	6	39k	0603										652-CR0603FX-3902ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R15, R27	2	100k	0603										652-CR0603-FX-1003GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R18, R29	2	249k	0603										652-CR0603FX-2493ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R19, R30	2	309k	0603										667-ERJ-3EKF3093V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C6, C7, C17, C23	4	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C14, C15, C19, C20	4	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%, C0G				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C3, C5, C8, C9, C10, C12, C16, C18, C21, C24	10	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C11, C22	2	470n	0603										81-GRM18F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C13	1	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	C1, C2, C4	3	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	L1	1		0603										710-742792693				SMT parts	EMI Filter Bead	>= 2200 ohm				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	IC1	1	3.3V	SO223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	IC2	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	IC6	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	IC3	1		MSOP8										595-DAC8552IDGKT				SMT parts	DAC8552 dual 16-bit DAC					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	IC4, IC5	2		SOIC8										595-OPA2171AID				SMT parts	OPA2171 dual op-amp					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	Q2, Q3	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	SW3, SW5	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	J1, J2, J3, J4	4																SMT parts	Vertical jack connector					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	LED1, LED2, LED3, LED4, LED5	5												604-WP710A10GD				SMT parts	LED 3mm, green, round					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	- LED1, LED2, LED3, LED4, LED5	5																SMT parts	LED holder	10mm				
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	R1, R5, R11, R21	4																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	SW4, SW6	2																SMT parts	Switch, On-mom, Green LED					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	SW1, SW2	2												612-TL1105SP-250				SMT parts	Switch, 6mm					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM		2												612-1R-BK				SMT parts	Cap for switch, black					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	JP3	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	JP2	1												649-221111-00010T4LF				PTH parts, bottom side	2x5, 1.27mm pitch male header					
+pichenettes/eurorack	peaks/hardware_design/Peaks.xlsx	BOM	JP1	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R3, R4, R16, R21, R45, R48, R49, R50, R51	9	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R5, R6, R9, R10	4	100	0402										667-ERJ-2RKF1000X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R11, R12, R37	3	2.2k	0402										667-ERJ-2RKF2201X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R13, R14, R15, R24, R38, R39, R40, R41	8	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R17	1	56k	0402										667-ERJ-2RKF5602X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R18, R20, R22, R28, R31, R34	6	33k	0402										667-ERJ-2RKF3302X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R19, R32, R35	3	20k	0402										667-ERJ-2RKF2002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R23, R33, R36	3	120k	0402										667-ERJ-2RKF1203X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R25, R27, R30	3	200k	0402										667-ERJ-2RKF2003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R26	1	110k	0402										667-ERJ-2RKF1103X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R29	1	140k	0402										667-ERJ-2RKF1403X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R46, R47	2	1.0k	0603										667-ERJ-PA3D1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C1, C2, C13	3	22u	1206										81-GRM31CR61E226ME5L				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C3, C7, C16, C22, C30	5	10u	Panasonic A (3mm)										647-UWX1C100MCL2				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C4, C5	2	22u	Panasonic B (4mm)										647-UCM1V220MCL1GS				SMT parts	Capacitor, electrolytic	>= 35V				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C6, C8, C10, C11, C12, C15, C17, C18, C20, C23, C26, C27, C28, C32, C34, C36, C37, C44, C45, C51, C52, C53	22	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C9, C19, C24, C25, C50	5	1u	0402										81-GRM155C81E105ME1D				SMT parts	Capacitor, ceramic	>= 25V, X6S				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C14, C21	2	20p	0402										81-GRM1555C1E200JA1D				SMT parts	Capacitor, ceramic	>=25V, C0G, <= 5%				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C29, C31	2	2.2u	0805										810-C2012X5R1E225K				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C33, C35, C39, C40, C41, C47, C48, C49	8	1n	0402										81-GRM1555C1H102JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C38, C42, C43, C46	4	100p	0402										81-GRM1555C1H101JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	C54, C55, C56, C57, C58, C59, C60, C61	8		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	L1	1	33u	0805										810-MLZ2012M330WT000				SMT parts	Inductor					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	L2, L3, L4, L5	4		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	D3	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC2	1		TSSOP24										595-TLC59281DBQR				SMT parts	TLC59281DBQ 16ch LED driver					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC3	1		SOT89-3										511-LD2981ABU33				SMT parts	LD2981ABU33 LDO regulator	3.3V				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC4	1		LQFP48										511-STM32F373CCT6				SMT parts	STM32F373CCT6, Cortex M4 256k flash					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC5	1		SSOP20										595-PCM5100APWR				SMT parts	PCM5100APW Audio DAC					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC6, IC7	2		TSSOP14										579-MCP6004-I/ST				SMT parts	MCP6004 quad op-amp R2R IO					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC8	1		TSSOP8										595-TL072CPWR				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC9	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	C grade (0.5%, 100ppm)				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	Q1	1	8MHz	6mm x 3.6mm										815-ABMM2-8-E2T				SMT parts	Crystal	<= 20ppm				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	IC1	1												919-R-78E3.3-0.5				PTH parts, top side	DC-DC converter R-78E3.3-0.5	3.3V, 500mA				
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8												696-SSLLX3059IGWCA				PTH parts, top side	LED 3mm red/green common anode					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM		8												749-ERM1-300				PTH parts, top side	LED holder, 0.3in					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R1, R2, R7, R8	4																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	R42, R43, R44	3																PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	SW1, SW2	2												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM		2												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	plaits/hardware_design/Plaits.xlsx	BOM	JP8	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R2	1	4.7	1206										667-ERJ-8GEYJ4R7V				SMT parts	Resistor, 5%, 250mW					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R1, R3, R4, R5	4	180	0603										667-ERJ-3EKF1800V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R55, R56	2	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R12, R16, R17	3	2.2k	0603										667-ERJ-3EKF2201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R40, R43, R51	3	6.8k	0603										667-ERJ-3EKF6801V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R6, R7, R8	3	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R18, R25, R26, R31, R32	5	20k	0603										667-ERJ-3EKF2002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R27, R54	2	36k	0603										667-ERJ-3EKF3602V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R13, R33, R38, R39, R41, R42, R44	7	47k	0603										667-ERJ-3EKF4702V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R11, R14, R19, R21, R22, R34, R35, R52	8	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R20, R23, R24, R36, R37	5	120k	0603										667-ERJ-3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R15	1	180k	0603										667-ERJ-3EKF1803V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R57	1	470k	0603										667-ERJ-3EKF4703V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R53	1	1.0M	0603										667-ERJ-3EKF1004V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R50	1	3.3M	0603										667-ERJ-3GEYJ335V				SMT parts	Resistor, <=5%					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C4, C5, C23, C24, C42, C43	6	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C49	1	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C14, C29	2	2.2n	0603										81-GRM1885C1H222JA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 5%				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C26, C28, C36, C38	4	10n	0603										81-GRM18R71H103JA01D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C6, C9, C10, C11, C13, C15, C17, C19, C20, C25, C27, C31, C35, C37, C39, C44, C45, C47, C48	19	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C7, C18, C30	3	1u	0603										81-GRM18R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C16, C22	2	2.2u	0805										810-C2012X5R1A225K-2				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C12, C21, C32, C33, C34, C40, C41, C46	8	10u	Panasonic A										647-UWX1C100MCL2				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C1	1	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	C2, C3, C8	3	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	D3	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC1	1	3.3V	TO252										926-LM1117DT-3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC2	1		TQFP64										511-STM32F405RGT6				SMT parts	STM32F405RGT6					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC3	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC4	1		TSSOP16										595-CD4051BPWR				SMT parts	CD4051 8-1 multiplexer					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC5	1		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC6	1		SSOP28										238-WM8731SEDS/V				SMT parts	WM8731 audio codec					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC7	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 quad op-amp R2R IO					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	IC8	1		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz	Capa 18pF				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	Q2	1		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	Q3	1		HC49										815-ABLS2-12.2-D4Y-T				SMT parts	12.288 MHz quartz	Capa 18pF				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	L1, L2, L3	3		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	SW3, SW4	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10	10																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R45, R46, R47, R48, R49	5																PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	R9, R10, R28, R29, R30	5																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	LED1, LED2	2		3 terminals										604-WP115VEGW				PTH parts, top side	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	SW1, SW2	2												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	SW1, SW2	2												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	JP1 / JTAG	1												649-221111-00010T4LF				PTH parts, bottom side	2x5 male header, 1.27mm pitch					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	JP3	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	rings/hardware_design/Rings.xlsx	BOM	JP2 / FTDI	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R1, R2, R5, R7, R8, R13, R15, R17, R18, R20, R25, R26, R42, R44, R45, R46	16	33.2k	0402										667-ERA-2AEB3322X				SMT parts	Resistor, thin film	<= 0.1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R3, R4, R6, R11	4	510	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R9, R10, R12, R14, R38, R63	6	16.2k	0402										667-ERA-2AEB1622X				SMT parts	Resistor, thin film	<= 0.1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R19, R21	2	820	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R22, R23, R27, R28, R61	5	1.50k	0402										667-ERA-2AEB152X				SMT parts	Resistor, thin film	<= 0.1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R24, R36, R37, R39, R40, R49, R54, R58, R59	9	100k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R30, R34	2	39k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R31, R69	2	22k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R32, R33, R43, R68	4	51k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R35, R70	2	10M	0402										603-AC0402FR-0710ML				SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R47, R64	2	68k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R48, R50, R56, R57, R60	5	30k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R53, R62	2	6.8k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R55	1	0	0402										603-RC0402JR-070RL				SMT parts	Resistor, jumper/shunt	<= 1%, 62.5mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R65, R66, R67	3	1.0k	0603										667-ERJ-PA3D1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C1, C3, C4, C5, C21, C22, C25	7	560p	0402										810-CGJ2B2C0G1H561J				SMT parts	Capacitor, ceramic	>= 50V, C0G, <= 5%				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C2, C7, C11, C12, C15, C18, C19, C20, C23, C24, C28, C29, C32, C33	14	100n	0402										710-885012105018				SMT parts	Capacitor, ceramic	>= 25V, X5R, <= 20%				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C6, C10	2	22u	Panasonic B (4mm)										667-EEE-FT1V220AR				SMT parts	Capacitor, electrolytic	>= 35V				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C8, C9, C13, C14	4	220p	0603										77-VJ0603A221GXACBC				SMT parts	Capacitor, ceramic	>= 50V, C0G, <= 2%				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C16, C17	2	4.7u	1206										810-C3216X5R1V475K0B				SMT parts	Capacitor, ceramic	>= 35V, X5R, <= 20%				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	C26, C27, C30, C31	4	22p	0402										81-GCM1555C1H220JA6D				SMT parts	Capacitor, ceramic	>= 50V, C0G, <= 5%				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	D3, D4, D7, D8	4		SOD523										512-1N4148WT				SMT parts	1N4148 diode					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	D5, D6	2		SOD523										621-BZT585B3V3T-7				SMT parts	BZT585B3V3T Zener diode					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	D9, D10, D11, D12, D13, D14	6		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	IC1	1		SOIC16														SMT parts	V2164 quad VCA					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	IC2, IC7, IC8	3		TSSOP14										595-OPA1679IPWR				SMT parts	OPA1679 quad op-amp					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	IC3, IC4	2	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	C grade (0.5%, 100ppm)				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	IC5	1		SOIC16										926-LM13700M/NOPB				SMT parts	LM13700 dual OTA					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	IC6	1		TSSOP14										595-TL074CPWR				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	P1	1		1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V, >= 0.1A				
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	Q1, Q2	2		SOT23-BEC										621-MMBT3906-F				SMT parts	PNP transistor MMBT3906					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9	9																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	LED1	1																PTH parts, top side	LED 3mm, baby pink					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	LED2	1																PTH parts, top side	LED 3mm, mint green					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	- LED1, LED2	2												749-ELM-4-350				PTH parts, top side	Led holder					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R16, R29	2																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R51, R52	2																PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	R41	1	5k											81-PV36X502C01B00				PTH parts, top side	Trimmer resistor, 25 turns, horizontal adjust.					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	SW1	1																PTH parts, top side	Slide switch DPDT					
+pichenettes/eurorack	ripples/hardware_design/Ripples.xlsx	BOM	JP1	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	R1, R2, R5, R6, R7, R8, R11, R12, R13, R14, R15, R16, R17, R18, R19, R22, R23, R24, R25, R27, R29	21	100k	0402										667-ERA-2AEB104X				SMT parts	Resistor, thin film	<= 0.1%, 62.5mW				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	R4, R10, R21	3	1.0k	0603										667-ERJ-PA3D1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	R26, R30, R31	3	39k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	R28	1	3.3k	0402														SMT parts	Resistor	<= 1%, 62.5mW				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	C1, C5	2	10u	1210										963-GMK325AB7106MM-T				SMT parts	Capacitor, ceramic	>= 35V, X?R, <= 20%				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	C2, C3, C6, C7, C9, C10, C11, C12, C14, C15, C16	11	100n	0402										710-885012105018				SMT parts	Capacitor, ceramic	>= 25V, X5R, <= 20%				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	C4, C8, C13	3	22p	0402										81-GCM1555C1H220JA6D				SMT parts	Capacitor, ceramic	>= 50V, C0G, <= 5%				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	D3, D4, D5, D6, D7, D8	6		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	IC1, IC2, IC3, IC4	4		VSSOP8										595-OPA1678IDGKT				SMT parts	OPA1678 dual op-amp					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	IC5	1	10V	SOT23										595-LM4040B10IDBZR				SMT parts	LM4040 Shunt Vref	B grade (0.2%, 100ppm)				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	IC6	1		TSSOP14										595-LM324PWR				SMT parts	LM324 quad op-amp					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	J1, J2, J3, J4, J5, J6	6																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	LED1, LED3, LED5	3																PTH parts, top side	LED 3mm, mint green					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	LED2, LED4, LED6	3																PTH parts, top side	LED 3mm, baby pink					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	- LED1, LED2, LED3, LED4, LED5, LED6	6												749-ELM-4-350				PTH parts, top side	Led holder					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	R3, R9, R20	3																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	SW1, SW2, SW3	3																PTH parts, top side	Slide switch, DPDT					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	JP4	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	JP1, JP2, JP3	3												649-77311-118-03LF				PTH parts, bottom side	1x3 male header, 2.54mm pitch					
+pichenettes/eurorack	shades/hardware_design/Shades.xlsx	BOM	- JP1, JP2, JP3	3												855-M7582-46				PTH parts, bottom side	2.54 Shunt jumper					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R20, R21, R24, R25, R56, R57, R61, R64, R89, R90, R94, R97	12	510	0603										667-ERJ3EKF5100V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R2, R111, R112	3	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R1	1	3.3k	0603										667-ERJ-3EKF3301V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R22, R23, R50, R84, R113	5	12k	0603										667-ERJ-3EKF1202V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R13, R14, R51, R85	4	18k	0603										667-ERJ-3EKF1802V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R60, R93, R116	3	22k	0603										667-ERJ-3EKF2202V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R5, R6, R7, R8, R9, R10, R11, R12, R15, R16, R17, R18, R19, R32, R33, R35, R37, R38, R39, R40, R41, R43, R47, R48, R49, R52, R53, R55, R58, R59, R66, R67, R71, R72, R73, R74, R75, R76, R77, R81, R82, R83, R86, R87, R88, R91, R92, R98, R99, R102, R103, R104, R105, R108, R109, R110, R114, R115, R117, R118, R120, R121, R122	63	100k	0603										667-ERA-3AEB104V				SMT parts	Resistor, 0.1%, thin film					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R26, R27, R30, R31, R44, R45, R78, R79	8	120k	0603										667-ERJ-3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R62, R95	2	150k	0603										667-ERJ-3EKF1503V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R28, R29, R46, R54, R70, R80, R106, R107	8	200k	0603										667-ERJ-3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R119	1	220k	0603										667-ERJ-3EKF2203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R63, R96	2	1.5M	0603										667-ERJ-3EKF1504V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	C6, C7, C25, C26, C40, C41	6	68p	0603										81-GRM185C1H680FA01J				SMT parts	Capacitor, ceramic	>= 50V, 1%				
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	C10, C11, C14, C15, C16, C17, C18, C19, C23, C24, C29, C30, C32, C33, C34, C38, C39, C45, C46, C47, C48, C49	22	560p	0603										81-GRM185C1E561JA01D				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	C3, C4, C5, C8, C9, C12, C13, C20, C21, C22, C27, C28, C31, C35, C36, C37, C42, C43, C44, C50, C51, C52, C53, C54, C55, C56, C57	27	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	C1, C2, C58	3	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	14		SOD323										512-1N4148WS				SMT parts	1N4148 diode					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	P1	1	>0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	Q1	1		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	IC5, IC8, IC11	3		SOIC16														SMT parts	V2164 quad VCA					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	IC3, IC12, IC13, IC14	4		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	IC4, IC6, IC7, IC9, IC10	5		SOIC14										595-TL074CD				SMT parts	TL074 quad op-amp					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	IC1, IC2	2	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14	14																SMT parts	Vertical jack connector					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	LED1	1												604-WP710A10ID				SMT parts	LED 3mm, red					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R42, R65	2												652-PTV09A-4025UB103				SMT parts	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	R3, R4, R34, R36, R68, R69, R100, R101	8																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	JP11	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	JP5+JP7, JP6+JP13	2												649-67996-406HLF				PTH parts, bottom side	2x3 male header, 2.54mm pitch					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	Jumper	1												517-9691020000DA				PTH parts, bottom side	2.54 Shunt jumper					
+pichenettes/eurorack	shelves/hardware_design/Shelves.xlsx	BOM	JP2	1												649-77311-118-03LF				PTH parts, bottom side	1x3 male header, 2.54mm pitch					
+pichenettes/eurorack	shelves/hardware_design/ShelvesExpander.xlsx	BOM	R1, R2, R3, R4, R5, R6	6	1.0k	0603										667-ERJ3-EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	shelves/hardware_design/ShelvesExpander.xlsx	BOM	J1, J2, J3, J4, J5, J6	6																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	shelves/hardware_design/ShelvesExpander.xlsx	BOM		2												649-67996-406HLF				PTH parts, bottom side	2x3, 2.54mm pitch male header					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R1, R2, R3, R4, R17, R18	6	15k	0402										667-ERJ-2RKF1502X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R5, R7, R8, R9, R10, R11	6	100	0402										667-ERJ-2RKF1000X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R6, R12, R33, R60, R61, R62, R63, R64, R65	9	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R13, R14, R15, R16, R19, R20, R47, R49, R50, R51, R52, R53	12	20k	0402										667-ERJ-2RKF2002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R21, R22, R23, R24, R26, R29	6	30k	0402										667-ERJ-2RKF3002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R25, R27, R28, R30, R31, R32, R48, R66, R67, R68, R69, R70, R71, R72, R73, R74, R75, R76, R77	19	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R34, R35, R36, R37, R38, R39	6	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R40, R41, R42, R43, R44, R45, R46	7	130k	0402										667-ERJ-2RKF1303X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R54, R55, R56, R57, R58, R59	6	1.0k	0402										667-ERJ-2RKF1001X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	L1, L2, L4, L5	4		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	L3	1	33u	0805										810-MLZ2012M330WT000				SMT parts	Inductor					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C1, C2, C5, C6, C9, C10, C17, C19, C20, C21, C22, C23, C25	13	22u	1206										81-GRM31CR61E226ME5L				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C3, C4	2	20p	0402										81-GRM1555C1E200JA1D				SMT parts	Capacitor, ceramic	>=25V, C0G, <= 5%				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C7, C8, C11, C13, C14, C15, C16, C24, C30, C33, C34, C50, C51, C52, C53, C54, C55	17	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C12, C18, C26, C41, C43	5	1u	0402										81-GRM155C81E105ME1D				SMT parts	Capacitor, ceramic	>= 25V, X6S				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C27, C29, C31, C32, C35	5	2.2n	0402										81-GRM155R71H222JA1J				SMT parts	Capacitor, ceramic	>= 25V, X7R, <= 5%				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C28	1	470p	0402										81-GRM1555C1E471JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C36, C37, C38, C39, C40, C42	6		603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	C44, C45, C46, C47, C48, C49	6	100p	0402										81-GRM1555C1H101JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	D3, D4, D5, D6, D7, D8	6		SOD523										512-1N4148WT				SMT parts	1N4148 silicon diode					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	D9	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC1	1		TSSOP24										595-TLC59281DBQR				SMT parts	TLC59281DBQ 16ch LED driver					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC2	1		12.5mm x 13.5mm										919-ROF78E3.3-.5SMDR				SMT parts	ROF-78E3.3-0.5SMD-R 3.3V DC/DC converter					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC3, IC6	2		TSSOP16										595-CD4051BPWR				SMT parts	CD4051 8-1 multiplexer					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC4	1		TSSOP14										595-DAC8168IAPW				SMT parts	DAC8168 octal DAC 14-bit					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC5	1		LQFP64										511-STM32F373RBT6				SMT parts	STM32F373RBT6, Cortex M4 128k flash					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC7	1		SOT89-3										511-LD2981ABU33				SMT parts	LD2981ABU33 LDO regulator	3.3V				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC8, IC9, IC10	3		MSOP8										579-MCP6002T-I/MS				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC11	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	C Grade				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	IC12, IC13, IC14	3		TSSOP14										595-TL074CPWR				SMT parts	TL074 Quad op-amp					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	Q1	1	8MHz	6mm x 3.6mm										815-ABMM2-8-E2T				SMT parts	Crystal	<= 20ppm				
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	Q2, Q3, Q4, Q5, Q6, Q7	6		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	JP5	1												571-5-146135-4				SMT parts (hand-soldered)	2x5 Header, 2.54 pitch					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	JP3, JP4	2												649-77311-118-03LF				PTH parts, top side	1x3 male header, 2.54mm pitch					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18	18																PTH parts, bottom side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6	6		2 terminals										604-WP937EGW				PTH parts, bottom side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM		6																PTH parts, bottom side	LED holder, 10mm					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	LED7, LED8, LED9, LED10, LED11, LED12	6												696-SSLLX3059IGWCA				PTH parts, bottom side	LED 3mm red/green common anode					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM		6												749-ERM1-300				PTH parts, bottom side	LED holder, 0.3in					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R78, R79, R80, R81, R82, R83	6												652-PTL20-15G1-203B2				PTH parts, bottom side	20k linear slide pot, green LED					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	R84, R85, R86, R87, R88, R89	6																PTH parts, bottom side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM	SW1, SW2, SW3, SW4, SW5, SW6	6												612-TL1105SP-250				PTH parts, bottom side	Switch, 6mm					
+pichenettes/eurorack	stages/hardware_design/Stages.xlsx	BOM		6												612-1R-BK				PTH parts, bottom side	Cap for switch					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R11	1	4.7	1206										667-ERJ-8GEYJ4R7V				SMT parts	Resistor, 5%, 250mW					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R31, R38, R40, R41, R43, R45, R47, R48, R50, R55	10	510	0603										667-ERJ-3EKF5100V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R6, R7, R16, R17, R46, R61, R62	7	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R4, R5	2	1.2k	0603										667-ERJ-3EKF1201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R8, R57	2	3.3k	0603										667-ERJ-3EKF3301V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R1, R20, R21	3	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R29, R30	2	14k	0603										667-ERJ-3EKF1402V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R18, R19, R22, R23	4	20k	0603										667-ERJ-3EKF2002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R60, R63	2	24.9k	0603										667-ERJ-3EKF2492V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R12, R13, R25, R28, R34, R35, R39, R42, R49, R51, R52, R53, R54, R56, R58, R59	16	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R9, R10, R24, R26	4	120k	0603										667-ERJ-3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R37, R44	2	200k	0603										667-ERJ-3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R64, R65	2	10M	0603										71-CRCW0603-10M-E3				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C5, C12	2	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C30, C31, C40, C43, C52, C53	6	33p	0603										81-GRM39C330G50				SMT parts	Capacitor, ceramic	>= 50V, <= 2%				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C36, C37, C38, C42, C50, C51, C54, C55	8	560p	0603										81-GRM185C1E561JA01D				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C18, C19, C22, C23, C26, C27	6	1n	0603										81-GRM1885C1H102FA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C20, C21	2	10n	0603										81-GRM18R71E103JA01D				SMT parts	Capacitor, ceramic	>= 25V, <= 5%				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C1, C3, C4, C8, C10, C13, C14, C17, C25, C29, C32, C33, C34, C35, C39, C41, C44, C45, C46, C47, C48, C49, C56	23	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C6, C7	2	680n	0603										81-GRM188R71A684KA1D				SMT parts	Capacitor, ceramic	<= 10%, X5R				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C9, C15	2	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C24, C28	4	10u	Panasonic B										667-EEE-1EA100WR				SMT parts	Capacitor, electrolytic	>= 25V				the quantity is 4, but there are 2 references
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C2, C11	2	22u	Panasonic B										667-EEE-HA1C220WR				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C16	1	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	D1, D2	2		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	D3, D6	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	D4, D5	2		SOD323										512-1N4148WS				SMT parts	1N4148 diode					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC1	1		MSOP8										595-DAC8552IDGKT				SMT parts	DAC8552 dual 16-bit DAC					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC2	1	3.3V	SOT223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC4	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 dual op-amp R2R IO					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC3	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC5, IC6	2		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC7, IC10	2		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC8, IC9	2		SOIC16														SMT parts	V2164 quad VCA					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC11, IC12	2	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	L1	1		0603										710-742792693				SMT parts	EMI Filter Bead	>= 2200 ohm				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	P1	1	>0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	JP3	1												517-9662062000ARPR				SMT parts	2x3 female header, 2.54mm pitch, bottom entry					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8																SMT parts	Vertical jack connector					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R27, R36	2																SMT parts	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R2, R3, R14, R15	4																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R32, R33	2																SMT parts	50k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	SW1, SW2, SW3	3												612-TL1105SP-250				SMT parts	Switch, 6mm					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	SW1, SW2, SW3	3												612-1R-BK				SMT parts	Cap for switch					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	JP6	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	JP7	1												649-221111-00010T4LF				PTH parts, bottom side	2x5 male header, 1.27mm pitch					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16	16	150	0603										667-ERJ3EKF1500V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	IC1	1		SSOP28										579-MCP23S17-E/SS				SMT parts	MCP23S17E/SS I/O expander					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C1	1	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	C2, C3, C4	3	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		3 terminals										604-WP115VEGW				SMT parts	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	streams/hardware_design/Streams.xlsx	BOM	JP1	1												649-67996-406HLF				PTH parts, bottom side	2x3 male header, 2.54mm pitch					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R2, R3, R4, R7, R9, R10, R22, R24	8	100	0603										652-CR0603FX-1000ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R27	1	270	0603										652-CR0603FX-2700ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R8	1	2.49k	0603										652-CR0603FX-2491ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R60	1	2.49k	0805										652-CR0805FX-2491ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R12, R50, R52	3	3.3k	0603										652-CR0603-FX3301ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R51, R53	2	4.7k	0603										652-CR0603FX-4701ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R1, R11, R47, R48, R49, R57, R58	7	10k	0603										652-CR0603-FX-1002GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R34	1	20k	0603										652-CR0603FX-2002ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R37	1	27k	0603										652-CR0603FX-2702ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R20	1	30k	0603										652-CR0603FX-3002ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R13, R15, R28, R33, R40	5	33k	0603										652-CR0603FX-3302ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R45	1	39k	0603										652-CR0603FX-3902ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R14, R16, R26, R29, R30, R31, R32, R36, R38, R39, R41, R42, R44, R54, R55, R56	16	100k	0603										652-CR0603-FX-1003GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R23, R35, R43	3	120k	0603										652-CR0603FX-1203ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R21, R25	2	220k	0603										652-CR0603FX-2203ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R46	1	3.3M	0603										71-CRCW06033M30FKEA				SMT parts	Resistor, 1%					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C2, C17	2	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C19, C21, C22, C23	4	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%, C0G				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C27, C31, C34	3	1n	0603										81-GRM1885C1H102FA1J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C28, C29, C32	3	10n	0603										81-GRM18R71H103JA01D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C4, C5, C6, C7, C12, C14, C16, C18, C20, C24, C25, C30, C33	13	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C13, C26	2	470n	0603										81-GRM18F51C474ZA01J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C11, C15	2	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 6.3V				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C1, C8, C9	3	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	C3, C10	2	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC1, IC3	2	3.3V	SO223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC2	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC7	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC4	1		MSOP8										595-DAC8552IDGKT				SMT parts	DAC8552 dual 16-bit DAC					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC5, IC6	2		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC8	1		SOIC8										579-MCP6002-I/SN				SMT parts	MCP6002 dual op-amp R2R IO					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	IC9	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 dual op-amp R2R IO					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	Q2, Q3, Q4, Q5, Q6	5		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	SW1, SW2	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13	13																SMT parts	Vertical jack connector					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	LED1, LED2, LED3	3		3 terminals										604-WP115VEGW				SMT parts	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	SW3, SW4	2												611-D6R90LFS				SMT parts	Push-button, round cap, black					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R5, R17, R18, R19	4																SMT parts	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R6	1																SMT parts	10k linear pot, 15mm shaft, center detent shop alpha 9mm pots					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	R59	1	50k											81-PV36X503C01B00				SMT parts	Trimmer resistor, 25 turns, side adjust.					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	JP1	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	JP2	1												649-221111-00010T4LF				PTH parts, bottom side	2x5, 1.27mm pitch male header					
+pichenettes/eurorack	tides/hardware_design/Tides.xlsx	BOM	JP3	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R2, R6, R10, R46	4	1.5k	0402										667-ERJ-2RKF1501X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R1, R7, R13	3	2.2k	0402										667-ERJ-2RKF2201X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R3, R61, R62, R63	4	10k	0402										667-ERJ-2RKF1002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R4, R5, R8, R9	4	100	0402										667-ERJ-2RKF1000X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R14, R28, R37, R38, R39, R40, R42	7	130k	0402										667-ERJ-2RKF1303X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R15, R16, R17, R29, R30, R35, R36, R54, R55	9	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R18, R19, R27, R31, R32, R33, R34, R41, R52	9	20k	0402										667-ERJ-2RKF2002X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R20, R21, R25, R43, R51	5	120k	0402										667-ERJ-2RKF1203X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R26, R44	2	390k	0402										667-ERJ-2RKF3903X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R45, R47, R48, R49	4	1.0k	0603										667-ERJ-PA3D1001V				SMT parts	Resistor	<= 1%, >= 200mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R50	1	140k	0402										667-ERJ-2RKF1403X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R53	1	33k	0402										667-ERJ-2RKF3302X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R64, R65, R66, R67	4	1.0k	0402										667-ERJ-2RKF1001X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C1, C12, C13, C16, C18, C21, C42	7	1u	0402										81-GRM155C81E105ME1D				SMT parts	Capacitor, ceramic	>= 25V, X6S				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C2, C3, C5, C6, C7, C8, C14, C15, C17, C22, C23, C30, C33, C34, C35, C43, C44, C45, C48, C49, C51, C52, C53, C54, C55	25	100n	0402										81-GRM155R61E104KA7D				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C4, C11	2	20p	0402										81-GRM1555C1E200JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C9, C10, C29, C50	4	10u	Panasonic A (3mm)										647-UWX1C100MCL2				SMT parts	Capacitor, electrolytic	>= 16V				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C19, C20, C25	3	22u	1206										81-GRM31CR61E226ME5L				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C24, C26	2	22u	Panasonic B (4mm)										647-UCM1V220MCL1GS				SMT parts	Capacitor, electrolytic	>= 35V				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C27, C31, C36	3	100p	0402										81-GRM1555C1H101JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C28, C32, C41, C46, C47, C56	6	1n	0402										81-GRM1555C1H102JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	C37, C38, C39, C40	4	47p	0402										81-GRM1555C1E470JA1D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	L1	1	33u	0805										810-MLZ2012M330WT000				SMT parts	Inductor					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	L2, L3, L4	3		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	D1, D3	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	D2	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	D4, D5, D6, D7, D8, D9, D10, D11	8		0603										871-B72500D160H60				SMT parts	Ceradiode					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC1	1		LQFP48										511-STM32F373CCT6				SMT parts	STM32F373CCT6, Cortex M4 256k flash					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC2	1		TSSOP16										595-CD4051BPWR				SMT parts	CD4051 8-1 multiplexer					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC4	1		TSSOP16										595-DAC8164ICPW				SMT parts	DAC8164ICPW					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC5	1		SOT89-3										511-LD2981ABU33				SMT parts	LD2981ABU33 LDO regulator	3.3V				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC6, IC7	2		TSSOP14										579-MCP6004-I/ST				SMT parts	MCP6004 quad op-amp R2R IO					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC8, IC9	2		TSSOP14										595-TLV4172IPWR				SMT parts	TLV4172 quad op-amp R2R O					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC10	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	C grade (0.5%, 100ppm)				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	Q1	1	8MHz	6mm x 3.6mm										815-ABMM2-8-E2T				SMT parts	Crystal	<= 20ppm				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	IC3	1												919-R-78E3.3-0.5				PTH parts, top side	DC-DC converter R-78E3.3-0.5	3.3V, 500mA				
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																PTH parts, top side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	LED1, LED2, LED3	3		3 terminals										604-W115WSURKMGKW				PTH parts, top side	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM		3												749-ERM1-300				PTH parts, top side	LED holder, 0.3in					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	LED4, LED5, LED6, LED7	4		2 terminals										604-WP937EGW				PTH parts, top side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM		4																PTH parts, top side	LED holder, 10mm					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R11, R12, R22, R23, R24	5																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	R56, R57, R58, R59, R60	5																PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	SW1, SW2, SW3	3												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM		3												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	tides2/hardware_design/Tides2.xlsx	BOM	JP5	1												710-61201021621				PTH parts, bottom side	2x5 male boxed header, 2.54mm pitch					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R1, R2, R3, R4	4	2.0k	0402										667-ERJ-2RKF2001X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R5, R10, R11, R12, R13, R61, R62, R63, R64, R78, R79, R80, R81	13	24.9k	0402										667-ERJ-2RKF2492X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R6, R7, R8, R9	4	100k	0402										667-ERJ-2RKF1003X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R14, R15, R16, R17	4	120k	0402										667-ERJ-2RKF1203X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R18, R19, R20, R21	4	20M	0402										603-RC0402JR-0720ML				SMT parts	Resistor	<=5%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R22, R23, R56	3	5.6k	0402										667-ERJ-2RKF5601X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R24, R25, R26, R27, R28, R29, R30, R53, R54, R55, R57, R58, R59, R60	14	5.1k	0402										667-ERJ-2RKF5101X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R31, R32, R35, R36, R37, R38, R45, R46, R47, R48, R51, R52	12	49.9k	0402										667-ERJ-2RKF4992X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R33, R34	2	680k	0402										667-ERJ-2RKF6803X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R39, R40, R41, R42, R43, R44, R49, R50, R69	9	510	0402										667-ERJ-2RKF5100X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R65, R66, R67, R68, R70, R71, R72, R73, R74, R75, R76, R77, R82, R83, R84, R85, R86, R87, R88, R89	20	1.0M	0402										603-RC0402FR-071ML				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R90, R91, R92, R93	4	1.2k	0402										667-ERJ-2RKF1201X				SMT parts	Resistor	<=1%, 100mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R94, R95, R96, R97	4	510	0603										667-ERJ-PA3J511V				SMT parts	Resistor	<=5%, 250mW				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	L1, L2	2		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	C1, C42, C43, C44, C45, C46	6	2.2u	0603										81-GRM188R6YA225MA2D				SMT parts	Capacitor, ceramic	>= 35V, X5R				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	C2, C3, C4, C5, C10, C11, C12, C13, C18, C19, C26, C29, C34, C37, C38, C39, C47, C48, C49, C50	20	100n	0402										710-885012105018				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	C6, C7, C35, C36	4	22u	1206										81-GRM31CC81E226KE1L				SMT parts	Capacitor, ceramic	>= 25V, X5R				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	C8, C9, C14, C15, C16, C17, C30, C31, C32, C33, C40, C41	12	100p	0402										81-GCM1555C1H101FA6D				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	C20, C21, C22, C23, C24, C25, C27, C28	8	560p	0402										810-CGJ2B2C0G1H561J				SMT parts	Capacitor, ceramic	>= 25V, C0G, <= 5%				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	D3, D4, D5, D6	4		SOD523										512-1N4148WT				SMT parts	1N4148 silicon diode					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	P1	1	> 0.1A	1206										576-1206L035/16YR				SMT parts	Resettable fuse	>= 15V				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	IC1	1	2.5V	SOT23										595-LM4040C25IDBZR				SMT parts	LM4040 Shunt Vref	C Grade, 0.5%				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	IC2, IC3, IC6, IC7	4		TSSOP14										595-OPA1679IPWR				SMT parts	OPA1679 Quad op-amp					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	IC4, IC5	2		SOIC16														SMT parts	V2164 Quad VCA					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	IC8	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	C Grade, 0.5%				
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	IC9, IC10	2		TSSOP14										595-LM324PWR				SMT parts	LM324 Quad op-amp					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	JP1	1												571-5-146135-4				SMT parts (hand-soldered)	2x5 Header, 2.54 pitch					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12																PTH parts, bottom side	Vertical jack connector shop thonkiconn					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	LED1, LED2, LED3, LED4	4		2 terminals										749-3BC-F				PTH parts, bottom side	LED, Red/Green, 2 terminals					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM		4												749-ELM-4-350				PTH parts, bottom side	LED holder, 8.89mm					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R98, R99, R100, R101	4												652-PTL20-15G1-203B2				PTH parts, bottom side	20k linear slide pot, green LED shop alpha sliders					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R102, R103, R104, R105	4																PTH parts, bottom side	50k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	veils/hardware_design/Veils.xlsx	BOM	R106, R107, R108, R109	4																PTH parts, bottom side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R1	1	4.7	1206										667-ERJ-8GEYJ4R7V				SMT parts	Resistor, 5%, 250mW					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R3, R4, R5	3	100	0603										667-ERJ-3EKF1000V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R21, R22	2	180	0603										667-ERJ-3EKF1800V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R42, R43	2	1.0k	0603										667-ERJ-3EKF1001V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R24, R25	2	2.2k	0603										667-ERJ-3EKF2201V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R6	1	4.7k	0603										667-ERJ-3EKF4701V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R29, R34, R36, R39	4	6.8k	0603										667-ERJ-3EKF6801V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R2, R14	2	10k	0603										667-ERJ-3EKF1002V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R15, R16	2	33k	0603										667-ERJ-3EKF3302V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R12, R13, R37, R38	4	36k	0603										667-ERJ-3EKF3602V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R28, R30, R31, R33	4	47k	0603										667-ERJ-3EKF4702V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R8, R9, R17, R18	4	100k	0603										667-ERJ-3EKF1003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R10, R11	2	120k	0603										667-ERJ-3EKF1203V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R19, R20, R32, R35	4	200k	0603										667-ERJ-3EKF2003V				SMT parts	Resistor, 1%					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R40, R41	2							not fitted									SMT parts	DNP					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C10, C11, C26, C35, C38, C41	6	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C44, C45	2	220p	0603										81-GRM185C1H221GA01D				SMT parts	Capacitor, ceramic	>= 16V, <= 2%				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C7, C8, C12, C14	4	4.7n	0603										81-GRM1885C1H472JA1D				SMT parts	Capacitor, ceramic	>= 50V, <= 5%				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C5, C6, C9, C13, C16, C17, C18, C20, C21, C24, C25, C28, C30, C31, C33, C34, C40, C42	18	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C15, C27	2	1u	0603										81-GRM18R61A105KA61J				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C19, C22	2	2.2u	0603										810-C2012X5R1A225K-2				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C23, C29, C32, C36, C37, C39, C43	7	10u	Panasonic A										647-UWX1C100MCL2				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	C1, C2, C3, C4	4	47u	Panasonic D										667-EEE-FK1V470P				SMT parts	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	D3	1		SOT23										863-BAT54SLT1G				SMT parts	BAT54SLT1G diode					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC1	1	3.3V	TO252										926-LM1117DT-3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC2	1	10V	SOT23										595-LM4040C10IDBZR				SMT parts	LM4040 Shunt Vref	A, B or C grade				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC3	1		SOIC14										579-MCP6004-I/SL				SMT parts	MCP6004 quad op-amp R2R IO					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC4	1		TQFP64										511-STM32F405RGT6				SMT parts	STM32F405RGT6					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC5	1		SSOP28										238-WM8731SEDS/V				SMT parts	WM8731 audio codec					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	IC6	1		SOIC8										595-TL072CD				SMT parts	TL072 dual op-amp					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	Q1	1		HC49										815-ABLS2-8-D4Y-T				SMT parts	8 MHz quartz	Capa 18pF				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	Q2	1		HC49										815-ABLS2-12.2-D4Y-T				SMT parts	12.288 MHz quartz	Capa 18pF				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	L1, L2, L3	3		0603										710-742792664				SMT parts	EMI Filter Bead	>= 1k ohm, 300mA				
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	SW1, SW2	2		6mm x 6mm										667-EVQ-Q2K01W				SMT parts	Switch, 6mm, SMT					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8																PTH parts, top side	Vertical jack connector					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R26, R27	2																PTH parts, top side	10k linear pot, 25mm shaft with marker shop ttpots					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	R7, R23	2																PTH parts, top side	10k linear pot, 15mm shaft shop alpha 9mm pots					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	LED1	1												604-WP154A4SUREQBFZG				PTH parts, top side	LED 5mm RGB					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	LED2	1		3 terminals										604-WP115VEGW				PTH parts, top side	LED, Red/Green, 3 terminals, common K					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	SW3	1												612-TL1105SP-250				PTH parts, top side	Switch, 6mm					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	SW3	1												612-1R-BK				PTH parts, top side	Cap for switch					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	JP1	1												649-221111-00010T4LF				PTH parts, bottom side	2x5 male header, 1.27mm pitch					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	JP3	1												649-67996-410HLF				PTH parts, bottom side	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	warps/hardware_design/Warps.xlsx	BOM	JP2	1												649-68002-106HLF				PTH parts, bottom side	1x6 male header, 2.54mm pitch					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R39, R40	2	51	0603										652-CR0603FX-51R0ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R2, R3, R4, R5, R6, R7, R8, R10, R11, R12, R13, R14, R15, R16, R33, R36, R41, R42	18	100	0603										652-CR0603FX-1000ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R1, R9, R24, R25, R30, R31, R32, R34, R38, R43	10	1.0k	0603										652-CR0603FX-1001ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R17	1	10k	0603										652-CR0603-FX-1002GLF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R18, R19, R20, R21, R22, R23	6	47k	0603										652-CR0603FX-4702ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R26, R27, R28, R29	4	240k	0603										652-CR0603FX-2403ELF				SMT parts	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C7, C10	2	18p	0603										81-GRM185C1H180JA01J				SMT parts	Capacitor, ceramic					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C14, C16, C21, C22	4	18p	0603										81-GRM1885C1H180FA01J				SMT parts	Capacitor, ceramic	>= 50V, <= 2%, C0G				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C2, C5, C6, C8, C9, C11, C13, C18, C19, C20, C23, C27	12	100n	0603										81-GRM188R71E104JA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C17	1	220n	603										81-GRM188R71C224KA1J				SMT parts	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C25, C26	2	1u	0603										81-GRM188R61E105KA2J				SMT parts	Capacitor, ceramic	>= 25V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C15	1	3.3u	0603										81-GRM188R61A335KE5D				SMT parts	Capacitor, ceramic	>= 10V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	D1, D2	2		SOD123										621-1N5819HW-F				SMT parts	1N5819HW diode					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC1	1	3.3V	SO223										926-LM1117MPX3.3NOPB				SMT parts	LM1117-3.3V LDO Vreg					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC2, IC3	2		SOIC16										595-CD74HC595M				SMT parts	74hc595 SIPO shift register					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC4	1		TSSOP16										595-DAC8564IDPW				SMT parts	DAC8564 quad 16-bit DAC					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC5	1	5V	SOIC8										595-REF02AU				SMT parts	REF02 5V reference					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC6	1		SOIC14										595-OPA4171AIDR				SMT parts	OPA4171 quad op-amp, low offset					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC7, IC8, IC10, IC11	4		SOT23-5										595-SNAHCT1G125DBVR				SMT parts	74AHCT1G125 buffer, single gate AHCT family					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	IC9	1	3.3V	SOT23										579-MCP1703T-5002ECB				SMT parts	MCP1703 LDO Vref					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	Q1, Q2	2		SOT23										863-MMBT3904LT1G				SMT parts	NPN transistor MMBT3904					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	UC1	1		LQFP48										511-STM32F103CBT6				SMT parts	STM32F103CBT6 MCU					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	JP2	1												649-67996-410HLF				SMT parts	2x5 male header, 2.54mm pitch					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	JP4	1												649-221111-00010T4LF				SMT parts	2x5, 1.27mm pitch male header					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R35	1	220	0603										652-CR0603FX-2200ELF				SMT parts, bottom side	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	R37	1	10k	0603										652-CR0603-FX-1002GLF				SMT parts, bottom side	Resistor, 1%					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C24	1	100n	0603										81-GRM188R71E104JA1J				SMT parts, bottom side	Capacitor, ceramic	>= 16V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C3, C12	2	4.7u	Panasonic A														SMT parts, bottom side	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	C1, C4	2	22u	Panasonic C										667-EEE-FP1E220AR				SMT parts, bottom side	Capacitor, electrolytic	>= 25V				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	D3	1		SOD323										512-1N4148WS				SMT parts, bottom side	1N4148 diode					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	Q3	1		HC49										815-ABLS2-8-D4Y-T				SMT parts, bottom side	8 MHz quartz					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	OK1	1		SMD-8										512-6N137SDM				SMT parts, bottom side	6N137 Optocoupler					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	DISP1	1												604-PDC54-11GWA				PTH parts, bottom side	14 segments 2 characters LED module	Green, comm. cathode				
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	SW1	1																PTH parts, bottom side	Encoder, 24 steps w/ clicks, w/ switch					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	SW2	1												611-D6R00F1LFS				PTH parts, bottom side	Push-button, round cap, white					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	SW3, SW4	2												611-D6R90LFS				PTH parts, bottom side	Push-button, round cap, black					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8																PTH parts, bottom side	Vertical jack connector					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	LED1, LED2, LED3, LED4	4												604-WP424GDT				PTH parts, bottom side	LED 3mm, green, flat top					
+pichenettes/eurorack	yarns/hardware_design/Yarns.xlsx	BOM	X1, X2	2												737-DJN-005-B				PTH parts, bottom side	DIN Connector, vertical					

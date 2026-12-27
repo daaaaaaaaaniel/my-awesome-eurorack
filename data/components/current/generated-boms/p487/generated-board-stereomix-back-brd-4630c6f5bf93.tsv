@@ -1,0 +1,11 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	8	C1, C2, C3, C4, C5, C6, C7, C8	100n	C050-024X044	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	1	IC1	TL082P	DIL08	chip	THT			0	8	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	8	R1, R2, R3, R4, R5, R6, R7, R8	10k	0204/7	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	2	R10, R9	47k	0204/7	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	2	R11, R12	1k	0204/7	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	1	SV1		MA03-1	panel hardware	THT			0	3	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	1	SV3		MA05-2	panel hardware	THT			0	10	yes			bottom																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	1	C9	100µ	E2,5-6	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	1	C10	100µ	E2,5-6E	other	THT			0	2	yes			top																	no			
+p487	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	2	SV4, SV5		MA04-1	panel hardware	THT			0	4	yes			top																	no			

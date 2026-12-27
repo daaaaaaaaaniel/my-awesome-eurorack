@@ -1,0 +1,112 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R1, R2, R3, R4	4	220k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	C27, C1, C2, C6	4	47uF	Capacitors_SMD:c_elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	JOUT1, JOUT2, JOUT3, JOUT4, JPING1, JPING2, JPING3, JPING4, JRESET1, JRESET2, JRESET3, JRESET4, JSKEW1, JSKEW2, JSKEW3, JSKEW4	16	PJ301M-12	4ms-main-parts:PJ301M-12-FIX	0	3	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P4	1	HEADER-MALE-1X3-TH	Pin_Headers:Pin_Header_Straight_1x03	0	3	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	RV1, RV2, RV3, RV4	4	10k C-Det	4ms-main-parts:16MM-RV16AF-4A	0	3	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	RV5, RV6	2	10k	Potentiometers:Potentiometer_VishaySpectrol-Econtrim-Type36M	0	3	yes			top									Potentiometer, Trimmer, Spectrol Type 36M, Econtrim, Rev A, 02 Aug 2010,					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D3, D4, D5, D6, D9, D10, D11, D12, D17, D18, D19, D20	12	BAT54S	4ms-footprints:SOT23	3	0	yes	SMD		top									SOT-23					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D1, D2	2	B140	Diodes_SMD:Diode-SMA_Standard	2	0	yes	SMD		top									Diode SMA					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	U1	1	KA78L05	Housings_SOT-89:SOT89-3_Housing	3	0	yes	SMD		top									SOT89-3, Housing,					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	U2	1	STM32F030K6	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm	32	0	yes	SMD		top									LQFP32: plastic low profile quad flat package; 32 leads; body 7 x 7 x 1.4 mm (see NXP sot358-1_po.pdf and sot358-1_fr.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C22, C23, C4, C5, C28, C29	16	10nF	4ms-footprints:C0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	C17, C18, C19, C20, C21, C24, C25, C26, C30, C31, C32, C33, C3, C34, C35	15	0.1uF	4ms-footprints:C0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R5, R6, R7, R8, R35, R36, R37, R38, R49, R50, R53, R54, R57, R58, R67, R68, R69, R70, R74, R75, R84	21	1k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R9, R10, R11, R12, R27, R28, R29, R30, R47, R48, R71, R72	12	1M	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R13, R14, R15, R16, R23, R24, R25, R26, R31, R32, R33, R34, R51, R56, R83, R86, R87, R88, R89	19	10k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R17	1	13k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R18, R55	2	4k7	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R19, R20, R21, R22	4	470k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R39, R40, R41, R42, R52, R65, R66, R81, R82	9	49k9	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R43, R44, R45, R46, R63, R64, R79, R80	8	100k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R59, R60, R61, R62	4	1k5	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R73, R76, R77, R78	4	330	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	R85	1	100	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	S1, S2, S3, S4	4	ORANGE-LAT	4ms-footprints:BUTTON-LED-PB61303	0	8	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	S5, S6, S7, S8	4	WHITE-MOM	4ms-footprints:BUTTON-LED-PB61303	0	8	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	U3	1	LD1117S33TR	TO_SOT_Packages_SMD:SOT-223	4	0	yes	SMD		top									module CMS SOT223 4 pins					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	U17, U15, U14, U13, U12, U11, U10, U16, U9	9	TL082	4ms-footprints:TSSOP-8_4.4x3mm_Pitch0.65mm	8	0	yes	SMD		top									8-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D13	1	blue	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D14	1	green	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D15	1	red	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	D16	1	white	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05	0	10	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P2	1	SWD	Pin_Headers:Pin_Header_Straight_1x06	0	6	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P5	1	FIRE	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P6	1	PINGS	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	P7	1	OUTS	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb	board	SW1	1	RESET	4ms-footprints:BUTTON-TACT-SKQG	4	0	yes	SMD		top														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R1, R2, R3, R4	4	220k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	C27, C1, C2, C6	4	47uF	Capacitors_SMD:c_elec_5x5.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	JOUT1, JOUT2, JOUT3, JOUT4, JPING1, JPING2, JPING3, JPING4, JRESET1, JRESET2, JRESET3, JRESET4, JSKEW1, JSKEW2, JSKEW3, JSKEW4	16	PJ301M-12	4ms-main-parts:PJ301M-12-FIX	0	3	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P4	1	HEADER-MALE-1X3-TH	Pin_Headers:Pin_Header_Straight_1x03	0	3	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	RV1, RV2, RV3, RV4	4	10k C-Det	4ms-main-parts:16MM-RV16AF-4A	0	3	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	RV5, RV6	2	10k	Potentiometers:Potentiometer_VishaySpectrol-Econtrim-Type36M	0	3	yes			top									Potentiometer, Trimmer, Spectrol Type 36M, Econtrim, Rev A, 02 Aug 2010,					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D3, D4, D5, D6, D9, D10, D11, D12, D17, D18, D19, D20	12	BAT54S	4ms-footprints:SOT23	3	0	yes	SMD		top									SOT-23					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D1, D2	2	B140	Diodes_SMD:Diode-SMA_Standard	2	0	yes	SMD		top									Diode SMA					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	U1	1	KA78L05	Housings_SOT-89:SOT89-3_Housing	3	0	yes	SMD		top									SOT89-3, Housing,					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	U2	1	STM32F030K6	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm	32	0	yes	SMD		top									LQFP32: plastic low profile quad flat package; 32 leads; body 7 x 7 x 1.4 mm (see NXP sot358-1_po.pdf and sot358-1_fr.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C22, C23, C4, C5, C28, C29	16	10nF	4ms-footprints:C0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	C17, C18, C19, C20, C21, C24, C25, C26, C30, C31, C32, C33, C3, C34, C35	15	0.1uF	4ms-footprints:C0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R5, R6, R7, R8, R35, R36, R37, R38, R49, R50, R53, R54, R57, R58, R67, R68, R69, R70, R74, R75, R84	21	1k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R9, R10, R11, R12, R27, R28, R29, R30, R47, R48, R71, R72	12	1M	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R13, R14, R15, R16, R23, R24, R25, R26, R31, R32, R33, R34, R51, R56, R83, R86, R87, R88, R89	19	10k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R17	1	13k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R18, R55	2	4k7	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R19, R20, R21, R22	4	470k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R39, R40, R41, R42, R52, R65, R66, R81, R82	9	49k9	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R43, R44, R45, R46, R63, R64, R79, R80	8	100k	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R59, R60, R61, R62	4	1k5	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R73, R76, R77, R78	4	330	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	R85	1	100	4ms-footprints:R0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	S1, S2, S3, S4	4	ORANGE-LAT	4ms-footprints:BUTTON-LED-PB61303	0	8	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	S5, S6, S7, S8	4	WHITE-MOM	4ms-footprints:BUTTON-LED-PB61303	0	8	yes			bottom														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	U3	1	LD1117S33TR	TO_SOT_Packages_SMD:SOT-223	4	0	yes	SMD		top									module CMS SOT223 4 pins					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	U17, U15, U14, U13, U12, U11, U10, U16, U9	9	TL082	4ms-footprints:TSSOP-8_4.4x3mm_Pitch0.65mm	8	0	yes	SMD		top									8-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D13	1	blue	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D14	1	green	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D15	1	red	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	D16	1	white	4ms-footprints:LED-3MM-SQUARE-ANODE	0	2	yes			bottom									LED 3mm round vertical					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05	0	10	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P2	1	SWD	Pin_Headers:Pin_Header_Straight_1x06	0	6	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P5	1	FIRE	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P6	1	PINGS	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	P7	1	OUTS	Pin_Headers:Pin_Header_Straight_2x04	0	8	yes			top									Through hole pin header					
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.kicad_pcb-bak	board	SW1	1	RESET	4ms-footprints:BUTTON-TACT-SKQG	4	0	yes	SMD		top														
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	U9, U11, U13, U15, U17, U10, U12, U14, U16	9	TL082	4ms-footprints:TSSOP-8_4.4x3mm_Pitch0.65mm																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D1, D2	2	B140	Diodes_SMD:Diode-SMA_Standard																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	C2, C1, C6, C27	4	47uF	Capacitors_SMD:c_elec_5x5.3																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	RV5, RV6	2	10k	Potentiometers:Potentiometer_VishaySpectrol-Econtrim-Type36M																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	C21, C17, C18, C19, C20, C24, C25, C26, C32, C33, C30, C31, C3, C34, C35	15	0.1uF	4ms-footprints:C0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P4	1	HEADER-MALE-1X3-TH	Pin_Headers:Pin_Header_Straight_1x03																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R37, R57, R38, R58, R35, R53, R36, R54, R67, R68, R69, R70, R8, R5, R6, R7, R49, R50, R74, R75, R84	21	1k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R45, R46, R43, R44, R63, R64, R79, R80	8	100k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R41, R42, R39, R40, R52, R65, R66, R81, R82	9	49k9	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	C9, C13, C10, C14, C7, C11, C8, C12, C15, C16, C22, C23, C29, C28, C4, C5	16	10nF	4ms-footprints:C0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	S3, S4, S1, S2	4	ORANGE-LAT	4ms-footprints:BUTTON-LED-PB61303																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R55, R18	2	4k7	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D15	1	red	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	JOUT1, JOUT2, JOUT3, JOUT4, JPING1, JRESET1, JPING2, JRESET2, JPING3, JRESET3, JPING4, JRESET4, JSKEW1, JSKEW2, JSKEW3, JSKEW4	16	PJ301M-12	4ms-main-parts:PJ301M-12-FIX																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R59, R60, R61, R62	4	1k5	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R56, R51, R16, R26, R34, R13, R23, R31, R14, R24, R32, R15, R25, R33, R83, R88, R89, R86, R87	19	10k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D16	1	white	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D13	1	blue	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D14	1	green	4ms-footprints:LED-3MM-SQUARE-ANODE																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	S5, S6, S7, S8	4	WHITE-MOM	4ms-footprints:BUTTON-LED-PB61303																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R73, R76, R77, R78	4	330	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R4, R1, R2, R3	4	220k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R12, R30, R9, R27, R10, R28, R11, R29, R47, R48, R71, R72	12	1M	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	D6, D12, D3, D9, D4, D10, D5, D11, D17, D18, D19, D20	12	BAT54S	4ms-footprints:SOT23																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R22, R19, R20, R21	4	470k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P5	1	FIRE	Pin_Headers:Pin_Header_Straight_2x04																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P6	1	PINGS	Pin_Headers:Pin_Header_Straight_2x04																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P7	1	OUTS	Pin_Headers:Pin_Header_Straight_2x04																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	RV1, RV2, RV3, RV4	4	10k C-Det	4ms-main-parts:16MM-RV16AF-4A																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	U3	1	LD1117S33TR	TO_SOT_Packages_SMD:SOT-223																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	U1	1	KA78L05	Housings_SOT-89:SOT89-3_Housing																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R17	1	13k	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	R85	1	100	4ms-footprints:R0603																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P2	1	SWD	Pin_Headers:Pin_Header_Straight_1x06																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	U2	1	STM32F030K6	Housings_QFP:LQFP-32_7x7mm_Pitch0.8mm																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05																				
+4ms/QPLFO-v22	hardware/kicad v5/qplfo_v22.sch	schematic	SW1	1	RESET	4ms-footprints:BUTTON-TACT-SKQG																				

@@ -31,7 +31,8 @@ then all entries are checked. It ends with --check. The backup is private (licen
 import collections, concurrent.futures as cf, csv, hashlib, json, os, posixpath, re, shutil, subprocess, sys, time, unicodedata
 from urllib.parse import unquote, urlsplit
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import repofile as RF, scope
+sys.path.insert(1, os.path.join(sys.path[0], "components"))
+import repofile as RF, scope, component_results as results, by_hand, fill_input
 csv.field_size_limit(10**9); HERE = RF.HERE
 
 SKIP = re.compile(r"(^|/)(\.git|node_modules|__pycache__|[^/]*[-_]?backups?([-_][^/]*)?|firmware|software|releases|build|\.pio|vendor|examples|tests?|"
@@ -75,8 +76,9 @@ def tsv(name):
     p = os.path.join(HERE, name)
     if not os.path.exists(p): return []
     with open(p, encoding="utf-8", newline="") as f: return list(csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t", quoting=csv.QUOTE_NONE))
-def modules():
-    with open(os.path.join(HERE, "modules.tsv"), encoding="utf-8", newline="") as f: return [r for r in csv.DictReader(f, delimiter="\t") if not r["sha"].startswith("sha256")]
+def all_modules():
+    with open(os.path.join(HERE, "modules.tsv"), encoding="utf-8", newline="") as f: return list(csv.DictReader(f, delimiter="\t"))
+def modules(): return [r for r in all_modules() if not r["sha"].startswith("sha256")]   # without the modules from web pages: they have no repo
 def under(p, d): return d in ("", ".") or p == d or p.startswith(d.rstrip("/") + "/")
 
 # ---------- the makers' file lists: path -> (size, git hash, mode). GitHub's listing only, no contents ----------
@@ -124,8 +126,9 @@ def evidence(rows, trees, companions):
     for r, t in trees.items():
         for p in t or (): low[r][p.rsplit("/", 1)[-1]].append(p)
     def path(repo, p, i, what):
-        p = p.split("!")[0].strip(); t = trees.get(repo)
-        if not p or t is None or what in ("licence", "placement") and COPY.search(p): return   # the board itself says the same
+        t = trees.get(repo); p = p.strip()
+        if t is None or p not in t: p = p.split("!")[0].strip()     # a file inside an archive: archive.zip!file
+        if not p or t is None or what == "licence" and COPY.search(p): return   # the board itself says the same
         if p in t: E[repo, p].add(i); named[i].add(p.rsplit("/", 1)[-1]); return
         if p in named[i]: return                      # a bare name whose full path another record gives
         for r in [repo] + sorted(companions.get(i, ())):
@@ -144,9 +147,25 @@ def evidence(rows, trees, companions):
             return
         if folder: [E[repo, q].add(i) for q in trees[repo] if q.startswith(p.rstrip("/") + "/")]
         else: path(repo, p, i, what)
-    for l in tsv("part-observations.tsv"): path(l["repo"], l["source_file"], l["row_id"], "part list")
-    for l in tsv("html-boms.tsv"): path(l["repo"], l["path"], l["id"], "BOM")
-    for l in tsv("cpl-shipped.tsv"): [path(l["repo"], f, l["id"], "placement") for k in ("placement_files", "bom_files") for f in re.split(r"; |, ", l[k] or "") if not f.startswith("(")]
+    types = fill_input.Types(); gerber = lambda p: "gerbers" in types.rows.get(fill_input.extension(p), ("", []))[1]   # the program's own list of file types
+    # The documents of each module that the component program knows, also older versions that it ruled out, because somebody may want
+    # to compare them. No answer rests on automatic copies, files without components (such as most panels) and files that the
+    # program could not open or use ('unknown', 'archive'). The rule below judges these by their type
+    for i, L in results.documents().items():
+        for l in L:
+            if l["kind"] in ("unknown", "archive") or l["used"] == "no" and re.search(r"^backup$|no components$", l["why"]): continue
+            if l["local_repo"] not in trees: lost.append((i, l["local_repo"], l["document"], "document, and its repo is not one of ours")); continue
+            repo, f = l["local_repo"], l["document"]; other = "/".join(f.split("/")[:2])
+            if f not in (trees[repo] or ()) and other in trees: repo, f = other, f[len(other) + 1:]     # p29: its boards are in repos of their own
+            if f.endswith("/") and "!" not in f:      # gerbers: the program names their folder
+                L2 = [p for p in trees[repo] or () if posixpath.dirname(p) + "/" == f and gerber(p)]
+                for p in L2: path(repo, p, i, "gerbers")
+                if not L2: lost.append((i, repo, f, "gerbers"))
+            else: path(repo, f, i, "document")
+    # The documents that answers worked out by hand rest on: the program doesn't know all of them (p1267's drawing)
+    for e in by_hand.read():
+        if e["module"] in R and not R[e["module"]]["sha"].startswith("sha256"):
+            for d in by_hand.parts(e["documents"]): path(R[e["module"]]["repo"], d, e["module"], "answer by hand") if "://" not in d else url(d, e["module"], "photos")
     for l in tsv("design-licences.tsv"): [path(R[l["id"]]["repo"], f, l["id"], "licence") for f in l["files"].split("; ") if l["id"] in R]
     for l in tsv("bom-links.tsv"): url(l["url"], l["id"], "BOM link")
     for l in tsv("photo-includes.tsv"):
@@ -154,8 +173,6 @@ def evidence(rows, trees, companions):
     for l in tsv("panel-includes.tsv"): path(l["repo"], l["file"], l["id"] or "", "panel")
     for r in rows:
         for k in ("schematic", "photos", "build"): [url(u, r["id"], k) for u in URL.findall(r[k])]
-        m = re.search(r"\(files=\d+: (.*?)\): smd=", r["comp_basis"]) or re.search(r"\(files=\d+: ([^)]*)\)", r["comp_basis"])
-        for f in m.group(1).split(", ") if m else (): path(r["repo"], f, r["id"], "components")
         m = re.search(r"panel files \(\d+\): (.*)", r["panel_basis"])
         for f in m.group(1).split(" | ")[0].removesuffix(" ...").split(", ") if m else (): path(r["repo"], f, r["id"], "panel")
     return E, W, lost
@@ -242,7 +259,7 @@ class Repo:
 
 ORDER = ["evidence", "credits", "design", "gerbers", "archive", "library", "partslist", "json", "document", "picture", "referenced", "neighbours", "othermodules"]
 WHY = {"evidence": "read for or linked from the table", "credits": "licences and READMEs", "design": "boards, schematics, projects, stripboard drawings", "gerbers": "gerber, drill and placement files",
-       "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "parts lists and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides",
+       "archive": "zips", "library": "symbols an old KiCad schematic cannot be drawn without", "partslist": "BOMs and iBOMs", "json": "possible EasyEDA designs, opened while adding", "document": "PDFs and build guides",
        "picture": "pictures of schematics, layouts, wiring", "referenced": "pictures in READMEs, sheets of schematics", "neighbours": "designs beside a table module: second boards, other versions",
        "othermodules": "designs of modules that are not in the table"}
 
@@ -274,7 +291,7 @@ def companion_repos(rows):
     def add(repo, i):
         if repo in inv and repo not in table and RF._pinned(inv[repo]["head_sha"] or ""): pins[repo] = inv[repo]["head_sha"]; by[i].add(repo)
     for r in rows:
-        for u in re.findall(r"github\.com/([\w.-]+/[\w.-]*\w)", r["notes"] + " " + r["comp_basis"]):
+        for u in re.findall(r"github\.com/([\w.-]+/[\w.-]*\w)", r["notes"]):
             if u not in out: add(u, r["id"])
         for x, l in inv.items():
             if l["description"] == "git submodule of " + r["repo"]: add(x, r["id"])
@@ -295,7 +312,9 @@ def wanted(p, b):
 
 def survey():
     if not RF.BACK: sys.exit("the backup is not here: " + RF.BACKUP)
-    rows = modules(); pins = {r["repo"]: r["sha"] for r in rows}; more, companions = companion_repos(rows); pins.update(more); have, web = backup()
+    rows = modules(); bad = results.problems(all_modules(), hand=False)
+    if bad: sys.exit(f"STOPPED: the results of the component program don't fit data/modules.tsv ({len(bad)}), so {results.RUN}\n  " + "\n  ".join(bad[:10]))
+    pins = {r["repo"]: r["sha"] for r in rows}; more, companions = companion_repos(rows); pins.update(more); have, web = backup()
     with cf.ThreadPoolExecutor(8) as ex: trees = dict(zip(pins, ex.map(lambda k: listing(*k), pins.items())))
     gone = [r for r, t in trees.items() if t is None]
     dirs = collections.defaultdict(set); [dirs[r["repo"]].add(r["module_dir"] or ".") for r in rows]; [dirs[r].add(".") for r in more]

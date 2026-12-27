@@ -1,0 +1,183 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	Ref**	1	Val**	logo_18																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	RV16,RV24,RV1,RV2,RV3,RV5,RV6,RV7,RV10,RV11,RV12,RV13,RV14,RV15,RV17,RV18,RV19,RV20,RV21,RV22,RV23,RV26,RV4,RV25,RV9,RV8	26	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	D20,D19,D10,D9,D4,D3,D2,D1	8	BAT42	D_SOD-123																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	C6,C7,C8,C9,C10,C11,C12,C15,C16,C17,C18,C19,C25,C26,C27,C28,C29,C30,C31,C14	20	100n	C_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R62,R61,R3,R4,R11,R12,R17,R18,R21,R22,R23,R24,R35,R36,R39,R40,R44,R45,R48,R49,R52,R53,R57,R58,R60	25	1K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	J17	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	D35,D34,D33,D32,D31,D30,D29,D28,D27,D25,D24,D22,D21,D18,D17,D16,D15,D14,D13,D12,D11,D8,D7,D6,D5	25	LED	CENTERED_FLAT_LED																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	D26,D23	2	1N4148W	D_SOD-123																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	C1,C2,C3,C4,C5	5	470n	C_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	C13,C20	2	22u	CP_Elec_5x5.8																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	C21,C22	2	18p	C_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	C23,C24	2	1u	C_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	CON1	1	POWER	IDC-Header_2x05_P2.54mm_Vertical																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	D36,D37	2	SM4001	D_SOD-123F																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	J1,J2,J3,J4,J5,J7,J8,J9,J10,J11,J12,J13,J14,J15,J6	15	THONKICONN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	J16	1	ICSP	PinHeader_2x03_P2.54mm_Vertical																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	Q1,Q2	2	MMBT3904	SOT-23																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R1,R2,R7,R8,R15,R16,R25,R26,R29,R30,R37,R38	12	68K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R5,R6,R9,R10,R13,R14,R27,R28,R31,R32,R33,R34,R51,R59	14	10K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R19,R20,R41,R42,R43	5	33K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R46,R50	2	100K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R47	1	220K	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	R54,R55,R56	3	1M	R_0603_1608Metric																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	U3,U4,U8,U9	4	CD4052B	SOP-16_4.55x10.3mm_P1.27mm																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	U12	1	ATmega328P-AU	TQFP-32_7x7mm_P0.8mm																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	Y1	1	16MHz	Crystal_SMD_HC49-SD																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	SW1	1	SW_DIP_x01	SW_PUSH_6mm																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	U11	1	LM1117-5.0	SOT-223-3_TabPin2																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	U1,U2,U5,U6,U10	5	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+mzourack/QUAAD	BOM/QUAAD_V1_1.csv	BOM	U7	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+mzourack/QUAAD	BOM/ibom.html	iBOM	Ref**	1	Val**	logo_18	0	0				top														
+mzourack/QUAAD	BOM/ibom.html	iBOM	RV16, RV24, RV1, RV2, RV3, RV5, RV6, RV7, RV10, RV11, RV12, RV13, RV14, RV15, RV17, RV18, RV19, RV20, RV21, RV22, RV23, RV26, RV4, RV25, RV9, RV8	26	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+mzourack/QUAAD	BOM/ibom.html	iBOM	D20, D19, D10, D9, D4, D3, D2, D1	8	BAT42	D_SOD-123	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	C6, C7, C8, C9, C10, C11, C12, C15, C16, C17, C18, C19, C25, C26, C27, C28, C29, C30, C31, C14	20	100n	C_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R62, R61, R3, R4, R11, R12, R17, R18, R21, R22, R23, R24, R35, R36, R39, R40, R44, R45, R48, R49, R52, R53, R57, R58, R60	25	1K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	J17	1	Conn_01x02	PinHeader_1x02_P2.54mm_Vertical	0	2				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	D35, D34, D33, D32, D31, D30, D29, D28, D27, D25, D24, D22, D21, D18, D17, D16, D15, D14, D13, D12, D11, D8, D7, D6, D5	25	LED	CENTERED_FLAT_LED	0	2				top														
+mzourack/QUAAD	BOM/ibom.html	iBOM	D26, D23	2	1N4148W	D_SOD-123	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	C1, C2, C3, C4, C5	5	470n	C_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	C13, C20	2	22u	CP_Elec_5x5.8	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	C21, C22	2	18p	C_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	C23, C24	2	1u	C_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	CON1	1	POWER	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	D36, D37	2	SM4001	D_SOD-123F	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	J1, J2, J3, J4, J5, J7, J8, J9, J10, J11, J12, J13, J14, J15, J6	15	THONKICONN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3				top														
+mzourack/QUAAD	BOM/ibom.html	iBOM	J16	1	ICSP	PinHeader_2x03_P2.54mm_Vertical	0	6				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	Q1, Q2	2	MMBT3904	SOT-23	3	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R1, R2, R7, R8, R15, R16, R25, R26, R29, R30, R37, R38	12	68K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R5, R6, R9, R10, R13, R14, R27, R28, R31, R32, R33, R34, R51, R59	14	10K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R19, R20, R41, R42, R43	5	33K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R46, R50	2	100K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R47	1	220K	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	R54, R55, R56	3	1M	R_0603_1608Metric	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	U3, U4, U8, U9	4	CD4052B	SOP-16_4.55x10.3mm_P1.27mm	16	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	U12	1	ATmega328P-AU	TQFP-32_7x7mm_P0.8mm	32	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	Y1	1	16MHz	Crystal_SMD_HC49-SD	2	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	SW1	1	SW_DIP_x01	SW_PUSH_6mm	0	4				top														
+mzourack/QUAAD	BOM/ibom.html	iBOM	U11	1	LM1117-5.0	SOT-223-3_TabPin2	4	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	U1, U2, U5, U6, U10	5	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				bottom														
+mzourack/QUAAD	BOM/ibom.html	iBOM	U7	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				bottom														
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	Ref**	1	Val**	logo:logo_18	0	0	no			top														
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	RV16, RV24, RV1, RV2, RV3, RV5, RV6, RV7, RV10, RV11, RV12, RV13, RV14, RV15, RV17, RV18, RV19, RV20, RV21, RV22, RV23, RV26, RV4, RV25, RV9, RV8	26	B100K	AlphaPots:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	D20, D19, D10, D9, D4, D3, D2, D1	8	BAT42	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	C6, C7, C8, C9, C10, C11, C12, C15, C16, C17, C18, C19, C25, C26, C27, C28, C29, C30, C31, C14	20	100n	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R62, R61, R3, R4, R11, R12, R17, R18, R21, R22, R23, R24, R35, R36, R39, R40, R44, R45, R48, R49, R52, R53, R57, R58, R60	25	1K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	J17	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes			bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	D35, D34, D33, D32, D31, D30, D29, D28, D27, D25, D24, D22, D21, D18, D17, D16, D15, D14, D13, D12, D11, D8, D7, D6, D5	25	LED	custom_footprints_QUAAD:CENTERED_FLAT_LED	0	2	yes			top									LED, Round, FlatTop, diameter 3.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-47XEC(Ver.9A).pdf					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	D26, D23	2	1N4148W	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	C1, C2, C3, C4, C5	5	470n	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	C13, C20	2	22u	Capacitor_SMD:CP_Elec_5x5.8	2	0	yes	SMD		bottom									SMD capacitor, aluminum electrolytic, Panasonic, 5.0x5.8mm					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	C21, C22	2	18p	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	C23, C24	2	1u	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	CON1	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	D36, D37	2	SM4001	Diode_SMD:D_SOD-123F	2	0	yes	SMD		bottom									D_SOD-123F					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	J1, J2, J3, J4, J5, J7, J8, J9, J10, J11, J12, J13, J14, J15, J6	15	THONKICONN	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes			top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	J16	1	ICSP	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	Q1, Q2	2	MMBT3904	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R1, R2, R7, R8, R15, R16, R25, R26, R29, R30, R37, R38	12	68K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R5, R6, R9, R10, R13, R14, R27, R28, R31, R32, R33, R34, R51, R59	14	10K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R19, R20, R41, R42, R43	5	33K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R46, R50	2	100K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R47	1	220K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	R54, R55, R56	3	1M	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	U3, U4, U8, U9	4	CD4052B	Package_SO:SOP-16_4.55x10.3mm_P1.27mm	16	0	yes	SMD		bottom									SOP, 16 Pin (https://toshiba.semicon-storage.com/info/docget.jsp?did=12855&prodName=TLP290-4), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	U12	1	ATmega328P-AU	Package_QFP:TQFP-32_7x7mm_P0.8mm	32	0	yes	SMD		bottom									32-Lead Plastic Thin Quad Flatpack (PT) - 7x7x1.0 mm Body, 2.00 mm [TQFP] (see Microchip Packaging Specification 00000049BS.pdf)					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	Y1	1	16MHz	Crystal:Crystal_SMD_HC49-SD	2	0	yes	SMD		bottom									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, 11.4x4.7mm^2 package					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	SW1	1	SW_DIP_x01	Button_Switch_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	U11	1	LM1117-5.0	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	U1, U2, U5, U6, U10	5	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb	board	U7	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	Ref**	1	Val**	logo:logo_18	0	0	no			top														
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	RV16, RV24, RV1, RV2, RV3, RV5, RV6, RV7, RV10, RV11, RV12, RV13, RV14, RV15, RV17, RV18, RV19, RV20, RV21, RV22, RV23, RV26, RV4, RV25, RV9, RV8	26	B100K	AlphaPots:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	D20, D19, D10, D9, D4, D3, D2, D1	8	BAT42	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	C6, C7, C8, C9, C10, C11, C12, C15, C16, C17, C18, C19, C25, C26, C27, C28, C29, C30, C31, C14	20	100n	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R62, R61, R3, R4, R11, R12, R17, R18, R21, R22, R23, R24, R35, R36, R39, R40, R44, R45, R48, R49, R52, R53, R57, R58, R60	25	1K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	J17	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes			bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	D35, D34, D33, D32, D31, D30, D29, D28, D27, D25, D24, D22, D21, D18, D17, D16, D15, D14, D13, D12, D11, D8, D7, D6, D5	25	LED	custom_footprints_QUAAD:CENTERED_FLAT_LED	0	2	yes			top									LED, Round, FlatTop, diameter 3.0mm, 2 pins, http://www.kingbright.com/attachments/file/psearch/000/00/00/L-47XEC(Ver.9A).pdf					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	D26, D23	2	1N4148W	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	C1, C2, C3, C4, C5	5	470n	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	C13, C20	2	22u	Capacitor_SMD:CP_Elec_5x5.8	2	0	yes	SMD		bottom									SMD capacitor, aluminum electrolytic, Panasonic, 5.0x5.8mm					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	C21, C22	2	18p	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	C23, C24	2	1u	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	CON1	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	D36, D37	2	SM4001	Diode_SMD:D_SOD-123F	2	0	yes	SMD		bottom									D_SOD-123F					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	J1, J2, J3, J4, J5, J7, J8, J9, J10, J11, J12, J13, J14, J15, J6	15	THONKICONN	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical	0	3	yes			top									T-S-SN Vertical mount jack AKA WQP-WQP518MA or Thonkiconn					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	J16	1	ICSP	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	Q1, Q2	2	MMBT3904	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R1, R2, R7, R8, R15, R16, R25, R26, R29, R30, R37, R38	12	68K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R5, R6, R9, R10, R13, R14, R27, R28, R31, R32, R33, R34, R51, R59	14	10K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R19, R20, R41, R42, R43	5	33K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R46, R50	2	100K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R47	1	220K	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	R54, R55, R56	3	1M	Resistor_SMD:R_0603_1608Metric	2	0	yes	SMD		bottom									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	U3, U4, U8, U9	4	CD4052B	Package_SO:SOP-16_4.55x10.3mm_P1.27mm	16	0	yes	SMD		bottom									SOP, 16 Pin (https://toshiba.semicon-storage.com/info/docget.jsp?did=12855&prodName=TLP290-4), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	U12	1	ATmega328P-AU	Package_QFP:TQFP-32_7x7mm_P0.8mm	32	0	yes	SMD		bottom									32-Lead Plastic Thin Quad Flatpack (PT) - 7x7x1.0 mm Body, 2.00 mm [TQFP] (see Microchip Packaging Specification 00000049BS.pdf)					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	Y1	1	16MHz	Crystal:Crystal_SMD_HC49-SD	2	0	yes	SMD		bottom									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, 11.4x4.7mm^2 package					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	SW1	1	SW_DIP_x01	Button_Switch_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	U11	1	LM1117-5.0	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	U1, U2, U5, U6, U10	5	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.kicad_pcb-bak	board	U7	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	U2, U5, U10, U6, U1	5	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	C14, C25, C28, C27, C26, C8, C15, C9, C16, C10, C17, C11, C18, C31, C30, C29, C12, C19, C7, C6	20	100n	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	U12	1	ATmega328P-AU	Package_QFP:TQFP-32_7x7mm_P0.8mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	Y1	1	16MHz	Crystal:Crystal_SMD_HC49-SD																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R60, R11, R49, R48, R22, R21, R58, R57, R40, R12, R39, R3, R17, R23, R4, R18, R24, R35, R44, R52, R36, R45, R53, R61, R62	25	1K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	C22, C21	2	18p	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	J16	1	ICSP	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	C23, C24	2	1u	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	U11	1	LM1117-5.0	Package_TO_SOT_SMD:SOT-223-3_TabPin2																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	RV21, RV19, RV16, RV14, RV20, RV18, RV15, RV13, RV10, RV8, RV6, RV2, RV9, RV7, RV5, RV1, RV3, RV22, RV17, RV12, RV11, RV4, RV26, RV25, RV24, RV23	26	B100K	AlphaPots:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	C4, C2, C3, C1, C5	5	470n	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	D25, D24, D8, D7, D35, D22, D6, D5, D21, D14, D13, D12, D11, D18, D17, D16, D15, D30, D29, D28, D27, D34, D33, D32, D31	25	LED	custom_footprints_QUAAD:CENTERED_FLAT_LED																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	U7	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	SW1	1	SW_DIP_x01	Button_Switch_THT:SW_PUSH_6mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R59, R51, R28, R34, R32, R27, R33, R31, R6, R14, R10, R5, R13, R9	14	10K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	J15, J13, J9, J14, J1, J5, J2, J6, J7, J11, J8, J12, J10, J4, J3	15	THONKICONN	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	U3, U4, U8, U9	4	CD4052B	Package_SO:SOP-16_4.55x10.3mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R1, R38, R30, R26, R37, R29, R25, R16, R8, R2, R15, R7	12	68K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	D37, D36	2	SM4001	Diode_SMD:D_SOD-123F																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R54, R55, R56	3	1M	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R47	1	220K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R50, R46	2	100K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	Q2, Q1	2	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	C20, C13	2	22u	Capacitor_SMD:CP_Elec_5x5.8																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	CON1	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	D23, D26	2	1N4148W	Diode_SMD:D_SOD-123																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	R42, R41, R20, R19, R43	5	33K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	J17	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch	schematic	D1, D3, D2, D4, D9, D19, D10, D20	8	BAT42	Diode_SMD:D_SOD-123																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	U2, U5, U10, U6, U1	5	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	C13, C24, C27, C26, C25, C7, C14, C8, C15, C9, C16, C10, C17, C30, C29, C28, C11, C18, C6, C?	20	100n	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	U12	1	ATmega328P-AU	Package_QFP:TQFP-32_7x7mm_P0.8mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	Y1	1	16MHz	Crystal:Crystal_SMD_HC49-SD																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R60, R11, R49, R48, R22, R21, R58, R57, R40, R12, R39, R3, R17, R23, R4, R18, R24, R35, R44, R52, R36, R45, R53, R61, R62	25	1K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	C21, C20	2	18p	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	J16	1	ICSP	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	C22, C23	2	1u	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	U11	1	LM1117-5.0	Package_TO_SOT_SMD:SOT-223-3_TabPin2																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	RV21, RV19, RV16, RV14, RV20, RV18, RV15, RV13, RV10, RV8, RV6, RV2, RV9, RV7, RV5, RV1, RV3, RV22, RV17, RV12, RV11, RV4, RV26, RV25, RV24, RV23	26	B100K	AlphaPots:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	C4, C2, C3, C1, C5	5	470n	Capacitor_SMD:C_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	D17, D16, D4, D3, D27, D14, D2, D1, D13, D8, D7, D6, D5, D12, D11, D10, D9, D22, D21, D20, D19, D26, D25, D24, D23	25	LED	custom_footprints_QUAAD:CENTERED_FLAT_LED																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	U7	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	SW1	1	SW_DIP_x01	Button_Switch_THT:SW_PUSH_6mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R59, R51, R28, R34, R32, R27, R33, R31, R6, R14, R10, R5, R13, R9	14	10K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	J15, J13, J9, J14, J1, J5, J2, J6, J7, J11, J8, J12, J10, J4, J3	15	THONKICONN	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	U3, U4, U8, U9	4	CD4052B	Package_SO:SOP-16_4.55x10.3mm_P1.27mm																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R1, R38, R30, R26, R37, R29, R25, R16, R8, R2, R15, R7	12	68K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	D29, D28	2	SM4001	Diode_SMD:D_SOD-123F																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R54, R55, R56	3	1M	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R47	1	220K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R50, R46	2	100K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	Q2, Q1	2	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	C19, C12	2	22u	Capacitor_SMD:CP_Elec_5x5.8																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	CON1	1	POWER	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	D15, D18	2	1N4148W	Diode_SMD:D_SOD-123																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	R42, R41, R20, R19, R43	5	33K	Resistor_SMD:R_0603_1608Metric																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	J17	1	Conn_01x02	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+mzourack/QUAAD	PCB/QUAAD_V1_1.sch-bak	schematic	D?, D?, D?, D?, D?, D?, D?, D?	8	BAT42	Diode_SMD:D_SOD-123																				
+mzourack/QUAAD	panel/Quaad_panel_V1_1.kicad_pcb	board	, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 	67			0	1	yes			top														
+mzourack/QUAAD	panel/Quaad_panel_V1_1.kicad_pcb	board	G***, G***	2	LOGO	LOGO	0	0	no		board only | not in BOM | not in placement file	top														
+mzourack/QUAAD	panel/Quaad_panel_V1_1.kicad_pcb	board	REF**, REF**	2	M3 front panel hole	panel_holes:M3 front panel hole	0	1	yes	THT		top														
+mzourack/QUAAD	panel/Quaad_panel_V1_1.kicad_pcb	board	REF**, REF**	2	alpha_pot_hole_7_2	panel_holes:alpha_pot_hole_7_2	0	1	yes	THT		top														

@@ -1,0 +1,157 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	U1	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	R8	1	10K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	R4, R6, R3, R2	4	51K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	RV3, RV1, RV2	3	100K																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	R1, R5, R7	3	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	C1	1	10uF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	attenuverter/_autosave-attenuverter.kicad_sch	schematic	SW1	1	Coupling Capacitor Switch	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	U1	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	R8	1	10K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	R4, R6, R3, R2	4	51K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	RV3, RV1, RV2	3	100K																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	R1, R5, R7	3	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	C1	1	10uF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	attenuverter/attenuverter.kicad_sch	schematic	SW1	1	Coupling Capacitor Switch	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	RV1	1	10K - Skip																Potentiometer, US symbol					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	SW1	1	Speed (gang 1)	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	C1	1	100nF																Unpolarized capacitor					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	R1, R3	2	220																Resistor, US symbol					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	SW2	1	Speed (gang 2)	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	RV3	1	10K - Gate1 Duty																Potentiometer, US symbol					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	RV4	1	10K - Period																Potentiometer, US symbol					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	D2, D1	2	LED																Light emitting diode					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	SW3	1	Random	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	A1	1	Arduino_Nano_v3_custom	Module:Arduino_Nano															Arduino Nano					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	U1	1	L78L05_TO92	Package_TO_SOT_THT:TO-92_Inline															Positive 100mA 30V Linear Regulator, Fixed Output 5V, TO-92					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	R4, R2	2	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	clock/schematic/schematic.kicad_sch	schematic	RV2	1	10K - Gate2 Duty																Potentiometer, US symbol					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	J1, J2	2	Audio Output																Audio Jack, 2 Poles (Mono / TS)					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	RV7, RV3, RV6, RV4, RV8, RV2, RV1, RV5	8	100K																Potentiometer, US symbol					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	R3, R6, R5, R2, R1, R4	6	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	C1, C6, C2, C3, C4, C5	6	10uF																Unpolarized capacitor					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	U1	1	TL072																Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	R5, R9, R7, R8	4	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	dual-mixer/dual-mixer.kicad_sch	schematic	SW1	1	 Merge/Split	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	D3, D2, D1, D4, D6	5																	Diode					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	SW2, SW3	2	AR/D Switch																Switch, dual pole double throw, separate symbols					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	RV1	1	250K																Potentiometer, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	R5, R4, R3, R1	4	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	U1	1	TL072																Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	R2, R6	2	47K																Resistor, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	RV2	1	1M																Potentiometer, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	R7	1	5.1K																Resistor, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	SW1	1	Gate Button																Push button switch, generic, two pins					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	R8, R9	2	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	D5	1	LED																Light emitting diode					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	C2	1	10uF																Unpolarized capacitor					
+gridbugs/briefcase-synth	envelope-generator/envelope-generator.kicad_sch	schematic	C1	1	47nF																Unpolarized capacitor					
+gridbugs/briefcase-synth	low-frequency-mixer/low-frequency-mixer.kicad_sch	schematic	R3, R5, R1, R2, R6	5	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	low-frequency-mixer/low-frequency-mixer.kicad_sch	schematic	RV4, RV3, RV1, RV2	4	100K																Potentiometer, US symbol					
+gridbugs/briefcase-synth	low-frequency-mixer/low-frequency-mixer.kicad_sch	schematic	U1	1	TL072																Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	low-frequency-mixer/low-frequency-mixer.kicad_sch	schematic	R4	1	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	C5	1	4.7nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R8, R1, R12, R6, R7, R2, R10	7	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	U2	1	TL074	Package_DIP:DIP-14_W7.62mm	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R21, R19, R20, R18	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	C1, C2	2	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	D2, D1	2	LED	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R3, R11, R5, R9	4	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R4, R15	2	1k8	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R14	1	470k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	C6, C3	2	1nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R16	1	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=15.24mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	U1	1	LM13700	Package_DIP:DIP-16_W7.62mm	0	16	yes	THT		top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	C4	1	470nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	U3	1	TL072	Package_DIP:DIP-8_W7.62mm	0	8	yes	THT		top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	R13	1	4k7	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_pcb	board	Q2, Q1	2	PNP	Package_TO_SOT_THT:TO-92	0	3	yes	THT		top									TO-92 leads molded, narrow, drill 0.75mm (see NXP sot054_po.pdf)					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R5, R3, R9, R11	4	220R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	Q2, Q1	2	PNP	Package_TO_SOT_THT:TO-92																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R6, R1, R12, R7, R2, R10, R8	7	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	C1, C2	2	100nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	U1	1	LM13700	Package_DIP:DIP-16_W7.62mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	U3	1	TL072	Package_DIP:DIP-8_W7.62mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	Resonance1	1	100K	Potentiometer_THT:Potentiometer_Piher_T-16L_Single_Vertical_Hole																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R14	1	470k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	C5	1	4.7nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	C6, C3	2	1nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	D2, D1	2	LED	LED_THT:LED_D5.0mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R21, R16	2	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	U2	1	TL074	Package_DIP:DIP-14_W7.62mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R13	1	4k7	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	CVLevel1	1	100K	Potentiometer_THT:Potentiometer_Piher_T-16H_Single_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	C4	1	470nf	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	Cutoff1	1	5k	Potentiometer_THT:Potentiometer_Piher_T-16H_Single_Horizontal																				
+gridbugs/briefcase-synth	low-pass-filter/low-pass-filter.kicad_sch	schematic	R15, R4	2	1k8	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	R3, R1, R2	3	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	RV4, RV3, RV1, RV2	4	100K																Potentiometer, US symbol					
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	U1	1	TL072																Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	C1, C2, C3	3	100nF																Unpolarized capacitor					
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	R5, R4	2	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	mixer/mixer.kicad_sch	schematic	J1	1	Audio Output																Audio Jack, 2 Poles (Mono / TS)					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	RV2, RV4, RV3	3	100K																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R5, R16, R6, R9, R8	5	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R7	1	470K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R1, R15	2	24K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R13, R10	2	470																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R11	1	1.8K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R20, R19, R21	3	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R3	1	620																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	SW1	1	LFO Switch	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	U2	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R4	1	51K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	RV1	1	10K																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	C1	1	10nF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R18	1	13K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	U1	1	AS3340-custom																Voltage Controlled Oscillator (VCO), DIP-16/SOIC-16					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	C3	1	4.7nF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	C4	1	470nF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R12	1	1.5M																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R2	1	5.6K																Resistor, US symbol					
+gridbugs/briefcase-synth	oscillator/oscillator.kicad_sch	schematic	R17	1	20K																Resistor, US symbol					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	C1, C5, C4, C6, C3, C2	6	4700uF																Polarized capacitor, US symbol					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	C10, C9, C8, C7	4	1uF																Polarized capacitor, US symbol					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	D3, D1, D2	3	Rectifier Diode																Diode					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	R2	1	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	U2	1	L7912	Package_TO_SOT_SMD:SOT-89-3															Negative 100mA -30V Linear Regulator, Fixed Output -5V, SOT-89					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	D5	1	LED (Blue, negative output status)																Light emitting diode					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	R1	1	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	D4	1	LED (Red, positive output status)																Light emitting diode					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	U1	1	L7812	Package_TO_SOT_SMD:SOT-89-3															Positive 100mA 30V Linear Regulator, Fixed Output 12V, SOT-89					
+gridbugs/briefcase-synth	power-supply/power-supply.kicad_sch	schematic	SW1	1	On/Off switch																Single Pole Single Throw (SPST) switch, separate symbol					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	U1	1	MCP4725xxx-xCH	Package_TO_SOT_SMD:SOT-23-6															12-bit Digital-to-Analog Converter, integrated EEPROM, I2C interface, SOT-23-6					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	A1	1	Arduino_Nano_v3_custom	Module:Arduino_Nano															Arduino Nano					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	SW2	1	Scale (bit 1)	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	U3	1	TL072																Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	SW3	1	Scale (bit 2)	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	R1	1	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	U2	1	MAX4238ASA	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Ultra-Low Offset/Drift, Low-Noise, Precision Amplifiers, SOIC-8					
+gridbugs/briefcase-synth	quantizer/schematic/quantizer.kicad_sch	schematic	SW1	1	Scale (bit 0)	Button_Switch_SMD:Nidec_Copal_CAS-120A															Switch, single pole double throw					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	C3	1	10uF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	RV3	1	100k																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	C2, C1	2	22nF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	RV2	1	50k																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R14	1	1k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	C6	1	1nf																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	U1	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R7, R8	2	2k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R11, R10	2	6.8k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R12, R13	2	100k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	C4	1	10nF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R5, R3	2	10k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R1	1	1M																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R4, R2	2	2.2k																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	RV1	1	25k																Trim-potentiometer, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R9	1	68R																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	R6	1	660R																Resistor, US symbol					
+gridbugs/briefcase-synth	reverb/reverb.kicad_sch	schematic	C5	1	22uF																Unpolarized capacitor, small symbol					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	U1	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	R1, R6, R3	3	100K																Resistor, US symbol					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	D1	1	LED																Light emitting diode					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	Q1, Q2	2	IRF3205	Package_TO_SOT_THT:TO-220-3_Vertical															110A Id, 55V Vds, Single N-Channel HEXFET Power MOSFET, 8mOhm Ron, TO-220AB					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	R4	1	1K																Resistor, US symbol					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	R2	1	10K																Resistor, US symbol					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	SW1	1	Trigger Button																Push button switch, generic, two pins					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	R5	1	220																Resistor, US symbol					
+gridbugs/briefcase-synth	sample-and-hold/sample-and-hold.kicad_sch	schematic	C1	1	100nF																Unpolarized capacitor					

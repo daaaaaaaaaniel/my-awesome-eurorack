@@ -1,0 +1,6 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p52	src/digital/mount/mount.kicad_sch	schematic	7	J1, J2, J3, J5, J6, J7, J8	PJ398SM		panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p52	src/digital/mount/mount.kicad_sch	schematic	3	RV1, RV2, RV4	100k		panel hardware	THT																	Potentiometer								no			
+p52	src/digital/mount/mount.kicad_sch	schematic	1	RV3	Encoder		panel hardware	THT																	Rotary encoder, dual channel, incremental quadrate outputs, with switch								no			
+p52	src/digital/mount/mount.kicad_sch	schematic	5	R4, R1, R3, R2, R5	10k		other	unknown																	Resistor								no			
+p52	src/digital/mount/mount.kicad_sch	schematic	2	C2, C1	100n		other	unknown																	Unpolarized capacitor								no			

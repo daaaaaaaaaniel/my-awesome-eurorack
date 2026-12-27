@@ -1,0 +1,11 @@
+board	qty	references	value	footprint
+quad_probability_gate	2	C1, C2		rcl:C025-024X044
+quad_probability_gate	1	C4		rcl:E1,8-4
+quad_probability_gate	6	CON1, CON2, CON3, CON4, CON5, CON6		pj302m:PJ302M
+quad_probability_gate	4	D1, D2, D3, D4		MusicThingModular:DO35-7
+quad_probability_gate	6	LED1, LED2, LED3, LED4, LED5, LED6		led:LED3MM_H7,5MM
+quad_probability_gate	1	MCU1		ic-package:DIL28-3
+quad_probability_gate	1	PSU		pinhead:2X05
+quad_probability_gate	7	R1, R2, R3, R4, R5, R6, R9		rcl:0204/7
+quad_probability_gate	1	REG		national-semiconductor:TO92
+quad_probability_gate	1	X2		SparkFun-Clocks:RESONATOR-PTH-7.6X3.8

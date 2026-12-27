@@ -1,0 +1,73 @@
+board	qty	references	value	footprint	OC_FARNELL	MPN	OC_NEWARK	MF
+GeniusBottom	1	BUS		Rebel:JST-B3B-PH-KL				
+GeniusBottom	3	C1, C10, C37	47u	Rebel:CPOL-5				
+GeniusBottom	1	C2	4u7 16V Tantalum	smartplug:EIA3216				
+GeniusBottom	34	C3, C7, C8, C9, C11, C12, C13, C16, C17, C18, C20, C21, C22, C23, C24, C26, C27, C30, C31, C32, C33, C35, C36, C42, C43, C44, C47, C49, C55, C58, C59, C60, C63, C64	100n	Rebel:C0603				
+GeniusBottom	4	C4, C6, C34, C48	10u	Rebel:C1206				
+GeniusBottom	1	C5	10n	Rebel:C0603				
+GeniusBottom	2	C14, C15	20p	Rebel:C0603				
+GeniusBottom	2	C19, C25	4u7	Rebel:C0603				
+GeniusBottom	4	C28, C29, C38, C46	1u	Rebel:C0603				
+GeniusBottom	2	C39, C50	47n	Rebel:C0603				
+GeniusBottom	2	C40, C41	39p C0G	Rebel:C0603				
+GeniusBottom	1	C45	10u	Rebel:CPOL-5				
+GeniusBottom	2	C51, C56	2n7 C0G	Rebel:C0603				
+GeniusBottom	4	C52, C53, C66, C67	10n C0G	Rebel:C0603				
+GeniusBottom	2	C54, C69	470p C0G	Rebel:C0603				
+GeniusBottom	6	C57, C61, C62, C65, C68, C70	100p C0G	Rebel:C0603				
+GeniusBottom	2	D1, D2	BAT54S	diode:SOT23				
+GeniusBottom	1	I2C		SparkFun:1X03				
+GeniusBottom	1	IC1	MIC2005A-1YM6	James:SOT23-6	2509882			
+GeniusBottom	1	IC2	N25Q128A13	Rebel:SO8W	2253682			
+GeniusBottom	1	IC3	USBLC6-2SC6	usblc6:SOT-23-6L				
+GeniusBottom	1	IC4	STM32H743ZGTx	Rebel:QFP50P2200X2200X160-144N	2484975			
+GeniusBottom	1	IC5	IS42S16400J	James:TSOP54-400	2253831			
+GeniusBottom	1	IC6	CS4271	Rebel:TSSOP28-0.65-9.7X4.4MM				
+GeniusBottom	1	IC7	LM321MF	linear:SOT23-5				
+GeniusBottom	2	IC8, IC10	OPA1678IDR	linear:SO08				
+GeniusBottom	1	IC9	TL074D	linear:SO14				
+GeniusBottom	2	JP1, JP2	M09	SparkFun:1X09				
+GeniusBottom	2	JP3, JP4		SparkFun:1X08				
+GeniusBottom	2	L1, L2	10uH	Rebel:0603	2288736			
+GeniusBottom	1	PWR	M05X2PTH	SparkFun:AVR_ICSP				
+GeniusBottom	1	Q1	SI2309CDS	transistor-small-signal:SOT23	1779264			
+GeniusBottom	1	Q2	2N7002P	transistor-small-signal:SOT23	1843725			
+GeniusBottom	4	Q3, Q4, Q5, Q6	BC846	transistor:SOT23				
+GeniusBottom	1	R1	560k	Rebel:0603				
+GeniusBottom	15	R2, R3, R5, R6, R9, R10, R11, R20, R23, R25, R41, R48, R53, R54, R59	10k	Rebel:0603				
+GeniusBottom	1	R4	5R1	Rebel:0603				
+GeniusBottom	2	R7, R12	1M	Rebel:0603				
+GeniusBottom	8	R8, R13, R28, R30, R34, R35, R42, R44	100k	Rebel:0603				
+GeniusBottom	10	R14, R17, R18, R22, R24, R31, R36, R38, R46, R49	100R	Rebel:0603				
+GeniusBottom	2	R15, R19	1k	Rebel:0603				
+GeniusBottom	6	R16, R21, R33, R37, R50, R51	2k	Rebel:0603				
+GeniusBottom	8	R26, R27, R39, R40, R55, R56, R57, R58	4k7	Rebel:0603				
+GeniusBottom	4	R29, R32, R43, R45	22k	Rebel:0603				
+GeniusBottom	2	R47, R52	20k	Rebel:0603				
+GeniusBottom	1	U1	TLV1117LV33	v-reg:SOT223	1469104			
+GeniusBottom	1	X1	FH12-24S-0.5SH	con-hirose:FH12-24S-0.5SH	1324552	FH12-24S-0.5SH(55)	34M6170	
+GeniusBottom	1	X2	53048-05	con-molex:53048-05	9732926	53048-0510	57H4722	MOLEX
+GeniusBottom	1	Y1	25MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P		
+GeniusBottom	1	Y2	24.576MHz	Seeed-OPL-crystal-osctllator:X2-SMD-5.0X3.2X1.3MM		5032/2P		
+GeniusScreenHolder	1	HLD2	SCREEN_HOLDER	Rebel:OLED_128X64_1_54				
+GeniusTop	4	C1, C3, C6, C11	100n	Rebel:C0603				
+GeniusTop	2	C2, C4	47u	Rebel:CPOL-5				
+GeniusTop	1	C5	10u	Rebel:C1206				
+GeniusTop	4	C7, C8, C9, C10	10n	Rebel:C0603				
+GeniusTop	12	CVINA, CVINB, CVOUTA, CVOUTB, INL, INR, OUTL, OUTR, TRINA, TRINB, TROUTA, TROUTB	THONKICONN	Rebel:THONKICONN				
+GeniusTop	1	D1		adafruit:SOD-123				
+GeniusTop	2	ENC1, ENC2	EC12E2424407	Rebel:EC12E2424407				
+GeniusTop	1	HLD1	SCREEN_HOLDER	Rebel:OLED_128X64_1_54@1				
+GeniusTop	1	IC1	6N137S	optocoupler:DIL8-SMD				
+GeniusTop	2	JP2, JP3	M09	SparkFun:1X09				
+GeniusTop	2	JP5, JP6		SparkFun:1X08				
+GeniusTop	2	MIDI_IN, MIDI_OUT	THONKICONN_STEREO	Rebel:THONKICONN_STEREO				
+GeniusTop	1	Q1		transistor:SOT23-BEC				
+GeniusTop	3	R1, R3, R6	220R	Rebel:0603				
+GeniusTop	1	R2	10k	Rebel:0603				
+GeniusTop	1	R4	6k8	Rebel:0603				
+GeniusTop	1	R5	2k7	Rebel:0603				
+GeniusTop	2	SW1, SW2		switch-omron:B3F-10XX	176432	B3F-1000	36M3542	
+GeniusTop	1	U2	VXO7805-1000	Hangar:TSR-1-2450				
+GeniusTop	1	X1	KUSBVX	con-kycon:KUSBVX				
+GeniusTop	1	X2	USBPTH-VERTICAL	SparkFun:USB-B-PTH-VERTICAL				

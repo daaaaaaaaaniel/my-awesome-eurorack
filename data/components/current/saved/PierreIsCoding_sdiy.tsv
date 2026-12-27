@@ -1,0 +1,839 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C1, C2, C5, C6, C7, C8, C9, C10, C11, C12, C19, C20, C21, C24, C25, C26, C27, C28, C29, C32, C33, C34, C35	23	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C3, C14	2	1nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C4	1	100nF_FILM	Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C13	1	10nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C15, C16	2	3.3nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C17	1	47nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C18, C22, C23	3	470pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C30, C31	2	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	C36	1	1uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	D1, D2, D3, D4, D5, D8	6	1N4148	Diode_SMD:D_SOD-323_HandSoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	D6	1	1n4148	Diode_SMD:D_SOD-323_HandSoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	D7	1	LED	LP_Footprint_Lib_2024:LP_LED														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	D9, D10	2	1N5817	Diode_SMD:D_SOD-123														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	Q1	1	MMBFJ202 	Package_TO_SOT_SMD:SOT-23_Handsoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	Q2	1	BC857B	Package_TO_SOT_SMD:SOT-23_Handsoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	Q3, Q4, Q5	3	BC847B	Package_TO_SOT_SMD:SOT-23_Handsoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	Q6	1	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	Q7, Q8	2	MMBT3906	Package_TO_SOT_SMD:SOT-23_Handsoldering														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R1, R2, R13, R15, R28	5	1M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R3, R4, R6, R9, R11, R17, R24, R25, R26, R27, R29, R38, R45, R46, R55, R63, R71	17	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R5, R16, R18, R70	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R7, R12, R32, R56, R64, R69	6	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R8, R23	2	68k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R10, R14, R37	3	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R19	1	200	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R20	1	18k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R21	1	24k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R22	1	43k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R31, R36	2	2.2M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R33	1	22k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R34	1	82k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R35	1	330	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R39	1	390k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R40	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R41	1	270k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R42, R43, R48	3	47k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R44, R60, R65, R68	4	20k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R47, R53	2	2k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R54	1	470	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R57	1	120k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R59, R66	2	39k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	R62, R67	2	150k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	RV1, RV2, RV6, RV8	4	100k	LP_Footprint_Lib_2024:RD901F4015R1B100K00DL1														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	RV3, RV4, RV7	3	100k	LP_Footprint_Lib_2024:ALPS-RK09K														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	RV5, RV9	2	1k	LP_Footprint_Lib_2024:Tayda_Trimpot_6mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	SW1, SW3	2	ON_OFF_ON	LP_Footprint_Lib_2024:THONK_SUB_MINI_SPDT														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	TP1, TP2	2	TestPoint	TestPoint:TestPoint_Pad_D2.0mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	TP3, TP4, TP5	3	TestPoint	TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U1	1	DECAY_CV_IN	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U2	1	IDC_10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U3, U5, U10, U13, U18, U19	6	TL072	LP_Footprint_Lib_2024:SO-8_3.9x4.9mm_P1.27mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U4	1	40106	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U6	1	TRIGGER_IN	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U7	1	TL074	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U9	1	SLOPE_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U11	1	NOISE_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U12	1	CV_VCA_IN	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U14	1	FILTER_IN	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U15	1	FILTER_CV_IN	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U16	1	LM13700	LP_Footprint_Lib_2024:SO-16_3.9x9.9mm_P1.27mm														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/HI_HAT_2024_V2.xlsx	BOM	U17	1	HI_HAT_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														Version 1						
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C36	1	1uF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	RV3, RV4, RV7	3	100k	ALPS-RK09K	0	5	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U17	1	HI_HAT_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U15	1	FILTER_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	D7	1	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U14	1	FILTER_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U6	1	TRIGGER_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	RV8, RV2, RV6, RV1, RV6	5	100k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C31, C30	2	10uF	CP_Radial_D5.0mm_P2.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	-12V, +12V	2	TestPoint	TestPoint_THTPad_D2.0mm_Drill1.0mm	0	1	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	RV9, RV5	2	1k	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U9	1	SLOPE_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	SW1, SW3	2	ON_OFF_ON	THONK_SUB_MINI_SPDT	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U12	1	CV_VCA_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C4	1	100nF_FILM	C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U11	1	NOISE_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U1	1	DECAY_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	REF**	1	Eurorack_10HP	Eurorack_10HP	0	4	no			top														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C33, C8, C7, C25, C1, C5, C10, C12, C19, C26, C11, C29, C32, C34, C27, C20, C24, C21, C28, C35, C9, C6, C2	23	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R11, R3, R55, R29, R4, R25, R9, R45, R38, R17, R46, R63, R27, R6, R26, R71, R24	17	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	Q5, Q3, Q4	3	BC847B	SOT-23_Handsoldering	3	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	Q6	1	MMBT3904	SOT-23_Handsoldering	3	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R43, R42, R48	3	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R40	1	4.7k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R37, R10, R14	3	200k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R39	1	390k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R19	1	200	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R62, R67	2	150k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R36, R31	2	2.2M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U3, U5, U10, U18, U13, U19	6	TL072	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	D10, D9	2	1N5817	D_SOD-123	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R47, R53	2	2k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	D1, D3, D2, D4, D6, D8, D5	7	1N4148	D_SOD-323_HandSoldering	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R66, R59	2	39k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	Q2	1	BC857B	SOT-23_Handsoldering	3	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R7, R69, R64, R56, R32, R12	6	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R54	1	470	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	TP1, TP2	2	TestPoint	TestPoint_Pad_D2.0mm	1	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R35	1	330	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R15, R2, R28, R1, R13	5	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R41	1	270k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C14, C3	2	1nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R44, R65, R68, R60	4	20k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R18, R5, R16, R70	4	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	Q7, Q8	2	MMBT3906	SOT-23_Handsoldering	3	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R57	1	120k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R8, R23	2	68k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U4	1	40106	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C22, C23, C18	3	470pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C16, C15	2	3.3nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R33	1	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U2	1	IDC_10	PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C13	1	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	Q1	1	MMBFJ202 	SOT-23_Handsoldering	3	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R22	1	43k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U16	1	LM13700	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	C17	1	47nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R21	1	24k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R20	1	18k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	U7	1	TL074	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Alter_Normal/ibom.html	iBOM	R34	1	82k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R8	1	1.5M	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R9, R19	2	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R11, R40, R26, R39	4	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R1	1	4.7k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C2, C4, C3, C6	4	10nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R2	1	20K	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	SW1	1	SW_SPDT	Simple_SPST_Switch	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U4	1	FM_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U6	1	PWM_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U12	1	TRIANGLE	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U10	1	SINE	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U11	1	SAW	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U3	1	SYNC_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U13	1	PULSE	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	J3, J1, J2, J4	4	Conn_01x01	PinHeader_1x01_P2.54mm_Vertical	0	1				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R10	1	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	D2, D1, D3	3	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R22	1	1.5M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R16, R23	2	470	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R17, R20, R7, R5, R4	5	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	RV3, RV6	2	100k	RD901F4015R1B100K00DL1	0	5				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U2	1	1V/OCT	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R21	1	200k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	RV2	1	10k	RD901F4015R1B100K00DL1	0	5				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R41, R42, R43, R27	4	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U16, U17, U18, U20	4	Board_Convert_3x	Board_Convert_4x	0	8				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U14, U1, U19, U21	4	Board_Convert_3x	Board_Convert_2x	0	4				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R30	1	390	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R32, R31, R29, R38	4	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R36, R34	2	240k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R12	1	5.6k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U8	1	TL074	DIP-14_W7.62mm_LongPads	0	14				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C5	1	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C8	1	1nF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C9, C11	2	10pF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U9	1	L79L05_TO92	TO-92_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	RV10, RV7	2	100k	3296Y1104LF	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U7	1	L78L05_TO92	TO-92_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U5	1	CEM3340	DIP-16_W7.62mm	0	16				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	Q2, Q1	2	2N3904	TO-92_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R14	1	220k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R6	1	180k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C13, C12	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C10, C7	2	1uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	C1	1	100nF	R82_7.2X2.5_	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	U23	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R45	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	RV4, RV5	2	10k	3296Y1104LF	0	3				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R33, R28	2	2.2k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R24	1	240k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R25, R35, R37	3	91k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R18	1	1.8k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R13	1	24k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	CEM3340_VCO/bom/ibom.html	iBOM	R15	1	470k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	C1	1	10nF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	C2, C3, C4, C7, C8, C9, C10, C11, C12	9	100nF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	C5, C6	2	10uF	Capacitor_SMD:C_Elec_5x5.4												A-1677		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	D1, D2, D3, D4	4	1n4148	Diode_SMD:D_SOD-323_HandSoldering												A-3291		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	D5, D6, D7, D8	4	3mm LED's bright	LP_LED												A-261		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	D9, D10	2	1N5817 or 1N5819, etc	Diode_SMD:D_SOD-123														PCB version: 1.0		Any with 30V+ and 0.25A+ ratings will do.				
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	Q1	1	2N3904 (noisy)	Package_TO_SOT_THT:TO-92_Inline_Wide														PCB version: 1.0		Use the one from kit, or test several to see which produces a nice white noise				
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R1, R6, R8, R11	4	1M	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R2, R3, R4, R5, R15, R16, R19, R20, R21, R22, R23, R24, R25, R26	14	10k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R7, R10	2	470k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R9, R12	2	2M	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R13, R14	2	820k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R17, R18	2	22k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	R27, R28, R29, R30	4	1k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	RV3	1	100K	Tayda_Trimpot_6mm												A-2506		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U3	1	TL072	SO-8_3.9x4.9mm_P1.27mm												A-1136		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U6, U7	2	TL074	SO-14_3.9x8.65mm_P1.27mm												A-1137		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U8, U9	2	HEF4093	SO-14_3.9x8.65mm_P1.27mm														PCB version: 1.0		Must be HEF4093. The CD… version has different thresholds for schmitt trigger				
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U10	1	HEF4013	SO-14_3.9x8.65mm_P1.27mm														PCB version: 1.0		Can alsobe CD4013 (not tested)				
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	RV1, RV2	2	100k	SamacSys_Parts:RD901F4015R1B100K00DL1												A-5623		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U11	1	POWER	Male Pin headers 2x05_P2.54mm_Vertical												A-2939		PCB version: 1.0		Shrouded IDC doesn't really fit				
+PierreIsCoding/sdiy	Chit_Chat/Probability_Gate_2022_BOM.xlsx	BOM	U1, U2, U4, U5, U12, U13, U14, U15	8	Mono Jacks	THONKICON_Jack												A-2563		PCB version: 1.0						
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U2	1	CV_IN_RIGHT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U4	1	GATE_IN_LEFT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U14	1	GATE_OUT_RIGHT_1	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U12	1	GATE_OUT_LEFT_1	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	C6, C5	2	10uF	C_Elec_5x5.4	2	0	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	TP2, TP1, TP3	3	TestPoint	TestPoint_THTPad_D2.0mm_Drill1.0mm	0	1	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	RV3	1	100K	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U13	1	GATE_OUT_LEFT_2	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	REF**	1	Eurorack_6HP	Eurorack_6HP	0	2	no			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	D5, D8, D6, D7	4	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	Q1	1	2N3904 (noisy)	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	RV1, RV2	2	100k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U5	1	GATE_IN_RIGHT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U1	1	CV_IN_LEFT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U15	1	GATE_OUT_RIGHT_2	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	C8, C10, C11, C3, C2, C4, C7, C9, C12	9	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R21, R23, R24, R26, R5, R19, R25, R16, R2, R22, R4, R15, R20, R3	14	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R8, R6, R1, R11	4	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	C1	1	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R14, R13	2	820k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U7, U6	2	TL074	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R17, R18	2	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	D2, D4, D3, D1	4	1n4148	D_SOD-323_HandSoldering	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	D10, D9	2	1N5817	D_SOD-123	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R10, R7	2	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R28, R30, R29, R27	4	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U11	1	POWER	PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U3	1	TL072	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	R12, R9	2	2M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U8, U9	2	HEF4093	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Chit_Chat/ibom.html	iBOM	U10	1	HEF4013	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	TP5	1	TestPoint	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	J12, J9, J3, J11, J4, J17, J15, J2, J8, J14, J13, J10, J7, J6, J5, J16	16	Conn_01x01	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	Q2	1	2N3904	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	SW4	1	SW_DPDT_x2	THONK_SUB_MINI_DPDT	0	6	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	SW3, SW2	2	SW_SPDT	THONK_SUB_MINI_SPDT	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R17, R22, R23	3	100	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R24	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U7	1	BUFFERED_THRU	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R5	1	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U9	1	SIGNAL_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U8	1	GATE_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U2	1	SIGNAL_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U11	1	L78L05_TO92	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	RV2	1	1M LOG	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	RV1	1	10k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	D2, D1, D8	3	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C6, C15	2	1uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	Q1	1	2N3906	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R4	1	4.7M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R6	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R8	1	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	SW1	1	SW_Push	SW_PUSH_6mm_H13mm	0	4	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	D7	1	LED_Dual_Bidirectional	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U1	1	CLOCK_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R3	1	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	Y1	1	16Mhz	Crystal_HC49-4H_Vertical	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C7, C9, C8	3	10uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C3, C11, C14, C13, C10	5	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U3, U6	2	TL074	DIP-14_W7.62mm_Socket	0	14	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R7, R14	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R29, R26, R27, R28	4	330	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	D5, D4, D3, D6	4	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R20, R9, R10, R13, R21, R16	6	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	J20, J19, J23, J28, J27, J33, J30, J22, J31, J26, J25, J21, J24, J29, J18, J32	16	Conn_01x01	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	J1	1	Conn_02x03_Odd_Even	PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C5	1	47nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R15	1	27k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R1, R2	2	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C12	1	1uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R12	1	3.9k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U4	1	CD4053B	DIP-16_W7.62mm_Socket	0	16	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U12	1	L78L05_TO92	TO-92_Inline_Wide	0	3	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U5	1	ATTINY_84	DIP-14_W7.62mm_Socket	0	14	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	TP1, TP4, TP3, TP2	4	TestPoint	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R18	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C2, C1	2	18pF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	U10	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R19	1	240k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R25	1	4.7k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	C4	1	4.7nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	R11	1	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			bottom														
+PierreIsCoding/sdiy	Digital_Sample_And_Hold/BOM/ibom.html	iBOM	Q3	1	2N3904	TO-92_Inline_Wide	0	3	yes			bottom														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	C4, C2	2	1uF	C_Rect_L7.0mm_W4.5mm_P5.00mm	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	C3, C1	2	10nF	C_Rect_L7.0mm_W4.5mm_P5.00mm	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	R8, R7, R5, R4, R20, R6, R19, R22, R3	9	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U2, U1	2	TL074	DIP-14_W7.62mm_Socket_LongPads	0	14				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	R9, R21, R24, R16, R13, R11, R15, R14	8	4,7k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	C7, C11, C5, C6, C8, C12	6	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	RV2, RV3, RV1, RV4	4	100k	Simple_Horizontal_Potmeter	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	C9, C10	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	R12, R10	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	D1, D2, D3	3	Bi_Color_LED	LED_D3.0mm	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U3	1	LFO_1	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	J12, J17, J10, J11, J9, J13, J16	7	01x01	PinHeader_1x01_P2.54mm_Vertical	0	1				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	R2, R1	2	470	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	R18, R17, R23	3	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U5	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	SW2, SW1	2	SW_SPDT	PinHeader_1x03_P2.54mm_Vertical	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U6	1	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U7	1	MIX	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	J3	1	01x03	PinHeader_1x03_P2.54mm_Vertical	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	U4	1	LFO_2	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Dual_LFO/bom/ibom.html	iBOM	J1, J7, J15, J18, J2, J8, J6, J5, J14, J4	10	01x01	Small_Pad	1	0				bottom														
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	BAR1, 	1	HDSP-4830_2	Display:HDSP-4830														PCB version: 1.0		BAR GRAPH 10 segment block, high efficiency red				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	C1, C2, 	2	22pF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	C4, C5, C8, C9, C10, 	5	100nF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	C6, 	1	10uF	Capacitor_SMD:C_Elec_4x5.8												A-1822		PCB version: 1.0		4x5.4				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	C7, 	1	1uF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	D1, D2, D3, D4, D5, D8, D9, D13, 	8	1N4148	Diode_SMD:D_SOD-323_HandSoldering														PCB version: 1.0		100V 0.15A standard switching diode, DO-35				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	D6, D7, D10, D11, D12, 	5	3mm LED's bright	LP_LED												A-261		PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	D14, 	1	1N5817	Diode_SMD:D_SOD-123													Reichelt: BAT 42W	PCB version: 1.0		Any with 30V+ and 0.25A+ ratings will do.				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	J1, 	1	Conn_02x03_Odd_Even	Male Pin headers 2x03_P2.54mm_Vertical														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	Q1, 	1	MMBT3906	Package_TO_SOT_SMD:SOT-23												A-4666		PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	R1, R2, R3, R4, 	4	100k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	R5, R6, R11, R12, R13, 	5	22k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	R7, R8, R14, R15, R16, 	5	1k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	R9, 	1	680	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	R10, 	1	6,8k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	SW1, SW2, SW3, SW4, SW5, 	5	SW_Push	Tactile switch 6*6*13mm												A-5156		PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	SW6, 	1	Rotary_Encoder	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U1, U2, 	2	74HC595	SO-16_3.9x9.9mm_P1.27mm													Reichelt: SMD HC 595	PCB version: 1.0		8-bit serial in/out Shift Register 3-State Outputs				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U4, 	1	40106	SO-14_3.9x8.65mm_P1.27mm													Reichelt: SMD 40106	PCB version: 1.0		Hex Schmitt trigger inverter				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U5, 	1	4028	SO-16_3.9x9.9mm_P1.27mm													Reichelt: SMD 4028	PCB version: 1.0		Decoder 4 to 10 lines				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U11, 	1	ATTINY_84	SO-14_3.9x8.65mm_P1.27mm													Reichelt: ATTINY 84A-SSU	PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U12, 	1	L78L05_SOT89	Package_TO_SOT_SMD:SOT-89-3														PCB version: 1.0		Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U13, 	1	POWER	Male Pin headers 2x05_P2.54mm_Vertical														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	Y1, 	1	20Mhz	SMD_HC49-SD													Reichelt: 20,0000-HC49-SMD	PCB version: 1.0		Two pin crystal				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM	U3, U6, U7, U8, U9, U10	6	Mono Jacks	THONKICON_Jack												A-2563		PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM		1		10 millimeter spacer														PCB version: 1.0		I added a .stl file for 3D printing a simple spacer.				
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM		1		M3 screws or M3 x 16mm bolt														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/Knock_Knock_BOM.xlsx	BOM		1		M3 nut														PCB version: 1.0						
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	SW6	1	Rotary_Encoder	RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm	0	7	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	SW5, SW4, SW1, SW3, SW2	5	SW_Push	SW_PUSH_6mm_H13mm	0	4	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	REF**	1	Eurorack_6HP	Eurorack_6HP	0	2	no			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U7	1	CLOCK_OUT_1	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	D6, D11, D7, D10, D12	5	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	Y1	1	20Mhz	Crystal_SMD_HC49-SD	2	0	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U8	1	CLOCK_OUT_5	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	REF**	1			0	1	no		not in BOM	top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U3	1	CLOCK_IN_A	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U6	1	CLOCK_OUT_2	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	BAR1	1	HDSP-4830_2	HDSP-4830	0	20	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U9	1	CLOCK_OUT_4	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U10	1	CLOCK_OUT_3	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	R1, R3, R2, R4	4	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	C8, C4, C10, C5, C9	5	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	R13, R6, R5, R12, R11	5	22k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	R16, R8, R15, R14, R7	5	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	D5, D3, D13, D9, D1, D8, D2, D4	8	1N4148	D_SOD-323_HandSoldering	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	C6	1	10uF	C_Elec_4x5.8	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	C2, C1	2	22pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	D14	1	1N5817	D_SOD-123	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U2, U1	2	74HC595	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U4	1	40106	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	R9	1	680	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	R10	1	6,8k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U12	1	L78L05_SOT89	SOT-89-3	3	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	J1	1	Conn_02x03_Odd_Even	PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U5	1	4028	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	TP2, TP1	2	TestPoint	TestPoint_Pad_D2.0mm	1	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	C7	1	1uF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U11	1	ATTINY_84	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	U13	1	POWER	PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Knock_Knock/ibom.html	iBOM	Q1	1	MMBT3906	SOT-23	3	0	yes			bottom														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	D8, D9, D16, D18, D1, D19, D10, D13, D14, D12, D17, D15, D11	13	LED	LP_LED	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R8	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R7, R2, R1	3	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	C6, C3, C4	3	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	D5	1	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	SW2	1	DOWN	SW_PUSH_6mm_H13mm	0	4				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	C2, C1	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R5, R3	2	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R9, R4, R10, R11, R16	5	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	Q1	1	2N3904	TO-92_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U4	1	SIGNAL_OUT_2	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R12, R6	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	SW3	1	SCALE	SW_PUSH_6mm_H13mm	0	4				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	D6, D7, D3	3	1N5817	D_A-405_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	SW1	1	UP	SW_PUSH_6mm_H13mm	0	4				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	D4	1	1N4148	D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	D2	1	1N5817	D_A-405_P5.08mm_Vertical_AnodeUp	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U2	1	SOURCE_IN	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U3	1	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	C5	1	4.7nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	REF**	1			0	1			not in BOM	top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	SW4	1	TRANSPOSE	SW_PUSH_6mm_H13mm	0	4				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U7	1	SIGNAL_OUT_1	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R13	1	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R14	1	3.9k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	R15	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U1	1	CLOCK_IN	THONKICON_Jack	0	3				top														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U6	1	Arduino_Nano_LP_EDIT	LP_Arduino_Nano_THT	0	30				bottom														
+PierreIsCoding/sdiy	Quantizer/bom/ibom.html	iBOM	U5	1	IDC_10	PinHeader_2x05_P2.54mm_Vertical_SMD	10	0				bottom														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	SW5, SW4, SW3, SW2	4	SW_Push	PUSH_BTN_D6R10F1LFS	0	4				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	SW1	1	SW_SPDT	Simple_SPST_Switch	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U8	1	SEQUENCER_OUT_A	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U7	1	SEQUENTIAL_OUT	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U6	1	D_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U4	1	COMMON_GATE_OUT	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U3	1	B_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U2	1	A_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U5	1	C_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U1	1	CLOCK_IN	Jack_3.5mm	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	D10, D8, D7, D4, D5, D9, D22, D21, D17, D16, D15, D23, D24, D18, D19, D2, D3, D6, D1	19	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	RV2, RV3, RV1, RV4, RV5	5	10K	LP_Pot_10K_RV09	0	5				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	D14, D20, D13, D12, D11	5	LED	LED_D3.0mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	J11, J12, J9, J8, J10, J1, J6, J3, J4, J5	10	Conn_01x03	PinHeader_1x03_P2.54mm_Vertical	0	3				bottom														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	J7, J2	2	Conn_01x04	PinHeader_1x04_P2.54mm_Vertical	0	4				bottom														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R9, R3	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R2	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U12	1	CD4052B	DIP-16_W7.62mm_Socket_LongPads	0	16				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U13	1	CD40193	DIP-16_W7.62mm_Socket_LongPads	0	16				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U10	1	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U9	1	TL074	DIP-14_W7.62mm_Socket_LongPads	0	14				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R22, R19, R24, R21, R13, R25, R16, R10, R5, R6, R7, R8, R23	13	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R14	1	39k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C5, C6	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C7	1	0.01uF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R17, R11	2	330	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R12, R4	2	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R15	1	5.6k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C8	1	1nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C3, C10, C4	3	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C2, C1	2	47pF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R18	1	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	Q1	1	2N3904	TO-92L_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	Q2	1	2N3906	TO-92L_Inline_Wide	0	3				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R1	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R20	1	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	U11	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	R26	1	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+PierreIsCoding/sdiy	Sequential_Switch/bom/ibom.html	iBOM	C9	1	100nF	C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2				top														
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C1, C8, C9, C12, C13, C16, C17, C18, C19, 	9	100nF	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm												A-5459		By L.Geerinckx	Ceramic Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C2, C3, C5, C15, 	4	100nF	Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm												A-951		By L.Geerinckx	Film Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C4, 	1	1nF	Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm												A-1987		By L.Geerinckx	Film Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C10, 	1	10nF	Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm												A-4407		By L.Geerinckx	Film Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C11, C14, 	2	1uF	Capacitor_THT:C_Rect_L7.0mm_W4.5mm_P5.00mm												A-4755		By L.Geerinckx	Film Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	C6, C7, 	2	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm												A-4534		By L.Geerinckx	Electrolytic Capacitor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	D1, D2, D3, D4, D5, D6, D8, D10, D11, D20, D21, 	11	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal												A-157		By L.Geerinckx	Generic switching diode, DO-35					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	D7, D9, D12, D13, D14, D15, D16, D17, D18, D19, D22, D23, 	12	LED	LP_LED												A-261		By L.Geerinckx	3mm LED's bright					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Q1, Q5, 	2	2N3904	Package_TO_SOT_THT:TO-92_Inline_Wide												A-111		By L.Geerinckx	Generic NPN Transistor, TO-92					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Q2, 	1	J113 or J112	Package_TO_SOT_THT:TO-92_Inline_Wide												A-3967		By L.Geerinckx	N-Channel JFET, TO-92					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Q3, 	1	BC559	Package_TO_SOT_THT:TO-92_Inline_Wide												A-075		By L.Geerinckx	PNP Small Signal Transistor, TO-92					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Q4, 	1	BC548	Package_TO_SOT_THT:TO-92_Inline_Wide												A-141		By L.Geerinckx	Small Signal NPN Transistor, TO-92					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R1, R4, R8, R24, R30, R37, 	6	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R2, R17, R18, R25, R29, R31, R33, R34, 	8	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R3, 	1	200k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R7, R10, R15, R16, R19, R38, R39, R40, R41, 	8	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					the quantity is 8, but there are 9 references
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R5, R20, R21, R22, R23, R43, 	6	47k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R6, 	1	68k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R9, R11, R14, 	4	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					the quantity is 4, but there are 3 references
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R12, 	1	39k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R13, 	1	5.6k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R26, 	1	30k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R27, R42, R45, 	3	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R28, 	1	200 ohm	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R32, 	1	200 ohm	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R35, 	1	22k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R36, 	1	22k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	R44, R46, 	2	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														By L.Geerinckx	Resistor					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	RV3, 	1	100k	Tayda_Trimpot_6mm												A-2506		By L.Geerinckx	Trim-potentiometer, 6mm					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	RV6, 	1	50k	Tayda_Trimpot_6mm												A-2500		By L.Geerinckx	Trim-potentiometer, 6mm					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	RV1, RV7, 	2	100k	ALPS-RK09K												A-1851		By L.Geerinckx	Alps Potentiometer, plastic shaft					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	RV2, RV4, RV8, 	3	100k	SamacSys_Parts:RD901F4015R1B100K00DL1												A-5623		By L.Geerinckx	Alps Potentiometer					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	RV5, 	1	1M (log)	SamacSys_Parts:RD901F4015R1B100K00DL1													Thonk: A1M - T18 shaft	By L.Geerinckx	Alps Potentiometer. Preferably logarithmic, but lineair works as well.					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	SW1, 	1	ON_OFF_ON	THONK_SUB_MINI_SPDT													Thonk: DW2 - SPDT ON-OFF-ON	By L.Geerinckx	ON-OFF-ON Switch. THONK-SUB-MINI-SPDT					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	SW2, 	1	SW_Push	Use Tayda A-5156: or Mouser:  612-TL1105SP with Mouser: 612-1R-DGR												A-5156		By L.Geerinckx	Push button switch, 6x6m					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	U1, U2, U5, U7, U8, U10, U12, U14	8	Mono Jacks	PJ398SM												A-2563	Thonk: PJ398SM	By L.Geerinckx	THONKICON_Jack					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	U9, 	1	CD4017	Package_DIP:DIP-16_W7.62mm_Socket												A-020		By L.Geerinckx	Johnson Counter ( 10 outputs )					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	U13, 	1	CD4046	Package_DIP:DIP-16_W7.62mm_Socket												A-006		By L.Geerinckx	Phase Comp & VCO					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	U3, U6, U11, 	3	TL074	Package_DIP:DIP-14_W7.62mm_Socket												A-1138		By L.Geerinckx	Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	U4, 	1	IDC_10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical												A-2939		By L.Geerinckx	IDC Shrouded Box Header					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Diverse	22	Conn_01x01	pitch 2.54mm												A-196		By L.Geerinckx	Female pin headers					
+PierreIsCoding/sdiy	Spark/Spark_Part_List.xlsx	BOM	Diverse	22	Conn_01x01	pitch 2.54mm												A-197		By L.Geerinckx	Male pin headers					
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C16, C1, C9, C18, C17, C8, C13, C12, C19	9	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	Q4	1	BC548	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R5, R22, R20, R23, R43, R21	6	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	D2, D5, D3, D1, D20, D4, D10, D11, D6, D21, D8	11	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R9, R11, R14	3	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	TP7, TP2, TP6, TP5, TP4, TP1, TP3	7	TestPoint	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R17, R34, R18, R31, R25, R29, R2, R33	8	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	SW2	1	SW_Push	SW_PUSH_6mm_H13mm	0	4	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R28	1	200	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R1, R4, R24, R8, R37, R30	6	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U5	1	EXTERNAL_CLOCK_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R39, R40, R41, R7, R16, R10, R19, R15, R38	9	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R46, R44	2	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U11, U3, U6	3	TL074	DIP-14_W7.62mm_Socket	0	14	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U14	1	GATE_BURST_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	D9, D14, D7, D15, D17, D22, D16, D23, D13, D12, D19, D18	12	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	RV6	1	50k	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R12	1	39k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U1	1	DURATION_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R26	1	30k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R6	1	68k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U8	1	ENVELOPE_BURST_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	Q2	1	MMBFJ113	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	RV4, RV2, RV8	3	100k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U10	1	RATE_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	REF**, REF**	2			0	1	no		not in BOM	top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R32	1	200	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C5, C2, C15, C3	4	100nF	C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C7, C6	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R27, R45, R42	3	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U13	1	CD4046	DIP-16_W7.62mm_Socket	0	16	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	RV1, RV7	2	100k	ALPS-RK09K	0	5	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R13	1	5.6k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U4	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R3	1	200k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C10	1	10nF	C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	REF**	1	Eurorack_10HP	Eurorack_10HP	0	4	no			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	RV3	1	100k	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U9	1	CD4017	DIP-16_W7.62mm_Socket	0	16	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R35	1	22k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	RV5	1	1M_LOG	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	SW1	1	ON_OFF_ON	THONK_SUB_MINI_SPDT	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	Q3	1	BC559	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C11, C14	2	1uF	C_Rect_L7.0mm_W4.5mm_P5.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U7	1	SLOPE_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	C4	1	1nF	C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U12	1	EOC_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	R36	1	22k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	U2	1	TRIGGER_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	Q1, Q5	2	2N3904	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Spark/ibom.html	iBOM	J18, J39, J24, J35, J32, J17, J6, J5, J13, J21, J23, J1, J33, J31, J29, J19, J14, J40, J10, J43, J37, J11, J25, J30, J20, J12, J27, J44, J3, J42, J22, J26, J36, J41, J9, J28, J34, J2, J4, J7, J16, J8, J15, J38	44	Conn_01x01	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	C1, C2, 	2	10uF	Capacitor_SMD:C_Elec_4x5.8												A-1822	Reichelt: S-V 10U 25-2	PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	C5, 	1	10uF	Capacitor_SMD:C_0805													Reichelt: KEM X5R0805 10U	PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	C6, C7, C8, C9, C10, C11, C12, 	7	100nF	Capacitor_SMD:C_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	D1, D2, D3, D4, 	4	LED	3mm red led												A-261		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	D5, D6, D7, 	3	1N4148	Diode_SMD:D_SOD-323												A-3291		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	D8, D9, 	2	1N5817	Diode_SMD:D_SOD-123													Reichelt: BAT 42W	PCB version: 1.0		Any with 30V+ and 0.25A+ ratings will do.				
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R1, R2, R6, R9, R12, R13, R17, R22, 	8	100k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R3, R5, R7, R10, R11, 	5	10k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R4, R8, R14, R15, R16, 	5	47k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R18, 	1	4,7k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R19, R20, 	2	1k	Resistor_SMD:R_0805														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	RV1, 	1	100k	Alps Potentiometer, plastic shaft (ALPS-RK09K)												A-1851		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	RV2, RV4, 	2	100k	SamacSys_Parts:RD901F4015R1B100K00DL1												A-5623		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	SW1, 	1	SW_Push	Button_Switch_THT:SW_PUSH_6mm_H13mm												A-5156		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U3, 	1	TL072	LP_Footprint_Library:SO-8_3.9x4.9mm_P1.27mm														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U4, 	1	TL074	LP_Footprint_Library:SO-14_3.9x8.65mm_P1.27mm														PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U5, 	1	HEF40106	LP_Footprint_Library:SO-14_3.9x8.65mm_P1.27mm													Reichelt: SMD 40106	PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U6, 	1	CD4024	LP_Footprint_Library:SO-14_3.9x8.65mm_P1.27mm													Reichelt: SMD 4024	PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U7, 	1	CD4052B	LP_Footprint_Library:SO-16_3.9x9.9mm_P1.27mm												A-4797	Reichelt: SMD HC 4052	PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U8, 	1	POWER	Male Pin headers 2x05_P2.54mm_Vertical														PCB version: 1.0		Shrouded IDC doesn't really fit				
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	U1, U2, U9, U10	4	Mono Jacks	THONKICON_Jack												A-2563		PCB version: 1.0						
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	RV3, 	1	100k	23B-100K SMD cermet-trimmer, 100 kOhm													Reichelt: 23B-100K	CHOOSE ONE OF THESE! NOT BOTH		Trim-potentiometer				
+PierreIsCoding/sdiy	Sub&Div/SUB_&_DIV_BOM.xlsx	BOM	R21, 	1	68k	Resistor_SMD:R_0805														CHOOSE ONE OF THESE! NOT BOTH						
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	RV1	1	100k	ALPS-RK09K	0	5	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U10	1	MIX_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U2	1	DURATION_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	D3, D2, D1, D4	4	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U9	1	CLOCK_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	RV4, RV2	2	100k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	SW1	1	SW_Push	SW_PUSH_6mm_H13mm	0	4	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	REF**	1	Eurorack_4HP	Eurorack_4HP	0	2	no			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	G***	1			0	0			not in BOM	top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U1	1	CLOCK_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	RV3	1	100k**	SMD cermet-trimmer	3	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U6	1	CD4024	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R5, R3, R7, R10, R11	5	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U4	1	TL074	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R2, R12, R13, R17, R1, R9, R22, R6	8	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R4, R15, R8, R14, R16	5	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	C10, C7, C9, C12, C11, C6, C8	7	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	D7, D6, D5	3	1N4148	D_SOD-323_HandSoldering	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R21	1	68k**	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U8	1	IDC_10	PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R20, R19	2	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	D9, D8	2	1N5817	D_SOD-123	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	R18	1	4,7k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U3	1	TL072	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	C2, C1	2	10uF	C_Elec_4x5.8	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	C5	1	10uF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U7	1	CD4052B	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			bottom														
+PierreIsCoding/sdiy	Sub&Div/ibom.html	iBOM	U5	1	HEF40106	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	C7, C6	2	10uF	CP_Radial_D5.0mm_P2.00mm	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U3	1	COMP_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	SW2	1	SW_ON_OFF	THONK_SUB_MINI_SPDT	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	RV2, RV3	2	100k	LP_MultiTurn_Trimpot_Vertical	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U1	1	SIG_A_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U4	1	CLOCK_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U12	1	SIG_B_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R9, R6	2	100k**	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R20, R22, R15, R14	4	100k***	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	SW1	1	SW_Push	PUSH_BTN_D6R10F1LFS	0	4	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	D9	1	LED_A	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R3, R8	2	100k*	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U2	1	SIG_B_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	D8	1	LED_B	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U15	1	GATE_A_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	RV1	1	100K	ALPS-RK09K	0	5	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	REF**	1	Eurorack_6HP	Eurorack_6HP	0	2	no			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U14	1	GATE_B_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U13	1	SIG_A_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	D10, D11	2	1N5817	D_SOD-123	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	C19, C11, C16, C3, C17, C15, C18, C13, C12, C20, C14, C10, C5	13	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R11, R10	2	1.5k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R2, R1	2	18k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	C1, C4, C8, C9, C2	5	47pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U6, U5	2	TL071	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U11, U16, U7	3	TL072	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R21, R23	2	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	TP2, TP4, TP6, TP1, TP8, TP7, TP9, TP3, TP5, TP10	10	TestPoint	TestPoint_Pad_D2.0mm	1	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R28, R13, R17, R24, R25	5	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R16	1	1M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U9	1	CD4053B	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R18, R7, R12, R5, R4	5	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	D5, D4, D7, D3, D6, D1, D2	7	1N4148	D_SOD-323_HandSoldering	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R27, R26	2	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	R19	1	20k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U10	1	IDC_10	PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom														
+PierreIsCoding/sdiy	Swoop/ibom.html	iBOM	U8	1	4013	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			bottom														
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	C1, C2, C4, C8, C9	5	47pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	C3, C5, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20	13	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	C6, C7	2	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	D1, D2, D5	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	D3, D4, D6, D7	4	1N4148	Diode_SMD:D_SOD-323_HandSoldering														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	D8	1	LED_B	LP_Footprint_Lib_2024:LP_LED														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	D9	1	LED_A	LP_Footprint_Lib_2024:LP_LED														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	D10, D11	2	1N5817	Diode_SMD:D_SOD-123														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R1, R2	2	18k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R3, R8	2	100k*	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R4, R5, R7, R12, R18	5	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R6, R9	2	100k**	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R10, R11	2	1.5k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R13, R17, R24, R25, R28	5	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R14, R15, R20, R22	4	100k***	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R16	1	1M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R19	1	20k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R21, R23	2	100	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	R26, R27	2	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	RV1	1	100K	LP_Footprint_Lib_2024:ALPS-RK09K														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	RV2, RV3	2	100k	LP_Footprint_Lib_2024:LP_MultiTurn_Trimpot_Vertical														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	SW1	1	SW_Push	LP_Footprint_Lib_2024:PUSH_BTN_D6R10F1LFS														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	SW2	1	SW_ON_OFF	LP_Footprint_Lib_2024:THONK_SUB_MINI_SPDT														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9, TP10	10	TestPoint	TestPoint:TestPoint_Pad_D2.0mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U1	1	SIG_A_IN	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U2	1	SIG_B_IN	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U3	1	COMP_IN	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U4	1	CLOCK_IN	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U5, U6	2	TL071	LP_Footprint_Lib_2024:SO-8_3.9x4.9mm_P1.27mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U7, U11, U16	3	TL072	LP_Footprint_Lib_2024:SO-8_3.9x4.9mm_P1.27mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U8	1	4013	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U9	1	CD4053B	LP_Footprint_Lib_2024:SO-16_3.9x9.9mm_P1.27mm														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U10	1	IDC_10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U12	1	SIG_B_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U13	1	SIG_A_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U14	1	GATE_B_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	Swoop/swapperBOM.xlsx	BOM	U15	1	GATE_A_OUT	LP_Footprint_Lib_2024:THONKICON_Jack														performance:						
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	C1, C5,	2	1uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm															Polarized capacitor, small symbol					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	C2,	1	10nF	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor, small symbol					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	C3, C4,	2	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	C6, C7, C8, C9,	4	100nF	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm															Unpolarized capacitor, small symbol					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	D1, D2, D4,	3	1n4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal															Diode					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	D3,	1	LED	LP_Footprint_Library:LP_LED															Light emitting diode					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	J1, J2, J3, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18, J20, J21, J22, J23, J24, J25, J26, J27, J28, J29, J30,	28	Conn_01x01	Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical															Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	Q1, Q2,	2	BC548	Package_TO_SOT_THT:TO-92L_Inline_Wide															0.1A Ic, 30V Vce, Small Signal NPN Transistor, TO-92					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R1, R2, R5, R12, R13, R16, R19, R20,	8	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R3,	1	120k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R4,	1	200k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R6,	1	180k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R7, R11,	2	100	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R8, R10,	2	20k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R9, R17, R18, R22, R25,	5	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R14,	1	39k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R15,	1	5.6k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R21, R30, R31,	3	24k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R23, R26, R27,	3	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	R24,	1	56k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal															Resistor					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	RV1, RV2,	2	100k	SamacSys_Parts:RD901F4015R1B100K00DL1															Potentiometer					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	RV3,	1	1M	LP_Footprint_Library:Tayda_Trimpot_6mm															Trim-potentiometer					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	RV4,	1	100k	LP_Footprint_Library:Tayda_Trimpot_6mm															Trim-potentiometer					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	RV5,	1	10k	SamacSys_Parts:RD901F4015R1B100K00DL1															Potentiometer					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	RV6,	1	1M_LOG	SamacSys_Parts:RD901F4015R1B100K00DL1															Potentiometer					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	SW1,	1	ON-ON	LP_Footprint_Library:Simple_SPST_Switch															Switch, single pole double throw					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	SW2,	1	ON-OFF-ON	LP_Footprint_Library:Simple_SPST_Switch															Switch, single pole double throw					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	TP1, TP2, TP3,	3	TestPoint	Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical															test point					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U1,	1	EXT_CV_IN	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U2,	1	KICK_IN	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U3,	1	GATE_IN	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U4, U5,	2	TL074	Package_DIP:DIP-14_W7.62mm_Socket															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U6,	1	SIGNAL_IN	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U7,	1	IDC_10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U8,	1	MIX_OUT	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/Ducker_VCA_BOM.xlsx	BOM	U9,	1	ENVELOPE_OUT	LP_Footprint_Library:THONKICON_Jack																				
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	D4, D2, D1	3	1n4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	TP2, TP1, TP3	3	TestPoint	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U6	1	SIGNAL_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R30, R31, R21	3	24k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R2, R16, R1, R13, R19, R12, R5, R20	8	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	RV4	1	100k	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U4, U5	2	TL074	DIP-14_W7.62mm_Socket	0	14	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	RV1, RV2	2	100k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R15	1	5.6k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R26, R23, R27	3	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U7	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	C8, C6, C7, C9	4	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	RV5	1	10k	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R24	1	56k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R14	1	39k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	C2	1	10nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	SW1	1	ON-ON	Simple_SPST_Switch	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	D3	1	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U2	1	KICK_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R11, R7	2	100	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R22, R17, R25, R18, R9	5	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U3	1	GATE_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R4	1	200k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U8	1	MIX_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R3	1	120k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U9	1	ENVELOPE_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R6	1	180k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	C5, C1	2	1uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	Q1, Q2	2	BC548	TO-92L_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	R10, R8	2	20k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	U1	1	EXT_CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	C4, C3	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	RV6	1	1M_LOG	RD901F4015R1B100K00DL1	0	5	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	SW2	1	ON-OFF-ON	Simple_SPST_Switch	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	RV3	1	1M	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	VCA_Ducker/bom/ibom.html	iBOM	J25, J13, J11, J24, J28, J1, J10, J22, J26, J5, J3, J15, J14, J8, J18, J29, J30, J9, J2, J21, J17, J27, J23, J16, J12, J20, J6, J7	28	Conn_01x01	PinHeader_1x01_P2.54mm_Vertical	0	1	yes			bottom														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	RV3, RV1, RV2	3	100k	Simple_Horizontal_Potmeter	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R4, R38	2	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	Q2	1	j112	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R6, R3, R26	3	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R7, R17	2	68k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C10, C4, C5, C12, C9, C11	6	100nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	D2, D1	2	1N4148	D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	Q1	1	2N3906	TO-92_Inline_Wide	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R1	1	120k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C2	1	10uF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C1	1	10nF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C13, C8	2	47pF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C3	1	100pF	C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	C7, C6	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R2	1	39k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	J4, J8, J3, J5	4	PAD	PinHeader_1x01_P1.00mm_Vertical	0	1	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R31	1	75k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R28, R37	2	470k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R16	1	30k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R10, R13	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R20	1	240k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R30	1	1M5	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R15	1	91k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R19	1	4k7	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R27	1	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R14	1	49k9	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R11	1	6k8	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R36, R34	2	51k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R9	1	680k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R8	1	3k3	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R35	1	22k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R29	1	18k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R18	1	2k2	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R32, R5, R12	3	33k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	RV4	1	100k	Tayda_Trimpot_6mm	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	TP1	1			0	1	yes		not in BOM	top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U7	1	IDC_10	IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	R23, R24, R25, R21, R22, R33	6	150k	R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U4, U5	2	TL074	DIP-14_W7.62mm_Socket_LongPads	0	14	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U3	1	TL072	DIP-8_W7.62mm_Socket_LongPads	0	8	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	J7, J2, J1, J6	4	PAD	Solder_Pad	1	0	yes			bottom														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U2	1	CV_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U6	1	SIGNAL_OUT	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	Wavefolder/BOM/ibom.html	iBOM	U1	1	SIGNAL_IN	THONKICON_Jack	0	3	yes			top														
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	C1, C2, C7, C8, C26, C27	6	47pF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	C3, C4, C5, C6, C9, C10, C11, C12, C14, C15	10	10nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	C13, C16, C17, C18, C19, C20, C21, C22, C25, C28, C29	11	100nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	C23, C24	2	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D15	13	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	D13, D14	2	LED	LP_Footprint_Lib_2024:LP_LED																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	J1	1	Conn_01x12	Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical_SMD_Pin1Left																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	J2	1	Conn_01x12	Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	J3	1	Conn_01x04	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	J5	1	Conn_01x07	Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Horizontal																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	J17	1	Conn_01x03	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R1, R2, R3, R4, R29, R30, R31, R32, R53, R54	10	4.7M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R5, R6, R15, R16, R17, R18, R27, R28, R41, R42, R43, R44, R59, R63, R77	15	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R7, R8, R9, R10, R11, R12, R13, R14, R19, R20, R21, R22, R33, R34, R35, R36, R37, R38, R39, R40, R45, R46, R47, R48, R55, R56, R57, R58, R65, R67	30	47k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R23, R24, R25, R26, R49, R50, R51, R52, R61, R62, R66	11	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R60, R64	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R68, R69, R70, R71, R75	5	20k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R72, R73, R74	3	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R76	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R78	1	15k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	R79	1	100	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	RV1	1	10k	LP_Footprint_Lib_2024:LP_MultiTurn_Trimpot_Vertical																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U1	1	Touch_1	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U2	1	Touch_2	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U3	1	Touch_3	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U4	1	Touch_4	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U5	1	Touch_5	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U6	1	Touch_6	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U7	1	Touch_7	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U8	1	Touch_8	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U9, U12	2	Touch_PITCH_BEND	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U10	1	4029	LP_Footprint_Lib_2024:SO-16_3.9x9.9mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U11, U50	2	LM339	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U13, U14	2	Touch_SHIFT	LP_Footprint_Lib_2024:Touch_Plate_1																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U15	1	TL074	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U16, U17	2	4081	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U18	1	LM393	LP_Footprint_Lib_2024:SO-8_3.9x4.9mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U19, U20	2	CD4532BE	LP_Footprint_Lib_2024:SO-16_3.9x9.9mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U21	1	4071	LP_Footprint_Lib_2024:SO-14_3.9x8.65mm_P1.27mm																				
+PierreIsCoding/sdiy	drumpad/BOM.xlsx	BOM	U22	1	IDC_16	Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical																				
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	C15, C14, C5, C4, C6, C3, C10, C11, C9, C12	10	10nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	D11, D15, D10, D7, D6, D9, D2, D12, D1, D5, D3, D8, D4	13	1N4148	D_SOD-323_HandSoldering	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R60, R64	2	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	J3	1	Conn_01x04	PinSocket_1x04_P2.54mm_Horizontal	0	4	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R69, R71, R68, R75, R70	5	20k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R16, R77, R17, R63, R18, R28, R43, R15, R41, R44, R27, R6, R5, R59, R42	15	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R40, R45, R10, R7, R13, R35, R19, R11, R67, R36, R14, R9, R57, R38, R37, R8, R48, R21, R47, R55, R56, R46, R58, R12, R65, R20, R39, R22, R33, R34	30	47k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	RV1	1	10k	LP_MultiTurn_Trimpot_Vertical	0	3	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	REF**, REF**, REF**, REF**	4			0	1	no		not in BOM	top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R32, R2, R54, R3, R53, R1, R31, R30, R4, R29	10	4.7M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	C22, C25, C20, C18, C28, C17, C21, C19, C13, C29, C16	11	100nF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	C24, C23	2	10uF	CP_Radial_D5.0mm_P2.50mm	0	2	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R62, R50, R49, R25, R52, R26, R66, R51, R23, R61, R24	11	1k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	J5	1	Conn_01x07	PinSocket_1x07_P2.54mm_Horizontal	0	7	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U22	1	IDC_16	IDC-Header_2x08_P2.54mm_Vertical	0	16	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	C1, C8, C2, C26, C7, C27	6	47pF	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U18	1	LM393	SO-8_3.9x4.9mm_P1.27mm	8	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R72, R74, R73	3	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U15	1	TL074	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U11, U50	2	LM339	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U20, U19	2	CD4532BE	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R79	1	100	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U21	1	4071	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	J2	1	Conn_01x12	PinSocket_1x12_P2.54mm_Vertical	0	12	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U10	1	4029	SO-16_3.9x9.9mm_P1.27mm	16	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	U17, U16	2	4081	SO-14_3.9x8.65mm_P1.27mm	14	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	D14, D13	2	LED	LP_LED	0	2	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R78	1	15k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	J17	1	Conn_01x03	PinSocket_1x03_P2.54mm_Horizontal	0	3	yes			top														
+PierreIsCoding/sdiy	drumpad/ibom.html	iBOM	R76	1	4.7k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes			top														

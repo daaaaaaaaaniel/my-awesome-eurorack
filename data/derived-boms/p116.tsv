@@ -1,0 +1,29 @@
+board	qty	references	value	footprint	Supplier	Manufacturer	Manufacturer Part	Supplier Part	JLCPCB Part Class	Resistance(Ohms)	SMT Type	JLCPCB SMD
+schematics	1	C1	10uF	CAP-TH_BD5.0-P2.00-D0.8-FD	LCSC	ValuePro	47uF 25V 5*11	C43350				
+schematics	5	C2, C3, C4, C5, C6	100nF	C0603	LCSC	YAGEO(国巨)	CC0603KRX7R9BB104	C14663	Basic Part			
+schematics	2	D1, D2	SS14	SMA_L4.2-W2.6-LS5.3-RD	LCSC	MDD	SS14	C2480	Basic Part			
+schematics	1	D3	1N4148WS T4	SOD-323_L1.8-W1.3-LS2.5-RD	LCSC	CJ(江苏长电/长晶)	1N4148WS	C2128	Basic Part			
+schematics	1	H1	Female Connector	JST-XH2.54 2P								
+schematics	2	H2, H3	HEADER 1X9P	HEADER 1X9P								
+schematics	7	J1, J2, J3, J4, J5, J6, J7	PJ301M	PJ301M		thonk	PJ301M	PJ301M				
+schematics	1	L1	LED-0603_R	3MM LED LABELED	LCSC	EVERLIGHT(台湾亿光)	19-217/R6C-AL1M2VY/3T	C72044				
+schematics	1	P1	Eurorack Power Plug	IDC-TH_16P-P2.54_C3406	LCSC	BOOMELE	IDC Box 2.54mm 16P　Straight	C3406				
+schematics	1	R1	100Ω	R1206	LCSC	UNI-ROYAL(厚声)	1206W4F1000T5E	C17901	Basic Part			
+schematics	2	R2, R3	220Ω	R_RADIAL_P_2.54								
+schematics	1	R4	10kΩ	R0402	LCSC	UNI-ROYAL(厚声)	0402WGF1002TCE	C25744	Basic Part			
+schematics	1	R5	3kΩ	R0603	LCSC	UNI-ROYAL(厚声)	0603WAF3001T5E	C4211	Basic Part			
+schematics	1	R6	4.7kΩ	R0603	LCSC	UNI-ROYAL(厚声)	0603WAF4701T5E	C23162	Basic Part			
+schematics	7	R7, R8, R9, R10, R11, R12, R13	1kΩ	R0402	LCSC	UNI-ROYAL(厚声)	0402WGF1001TCE	C11702	Basic Part			
+schematics	1	R14	?Ω	R_RADIAL_P_2.54								
+schematics	1	R15	10kΩ	RES-ADJ-TH_3P-L10.0-W10.0-P2.50-L	LCSC	BOCHEN(博晨)	3296W-1-103	C118954	Extended Part	10K		
+schematics	1	R16	33kΩ	R0402	LCSC	UNI-ROYAL(厚声)	0402WGF3302TCE	C25779	Basic Part			
+schematics	1	SW1	DSWB04LHGET	SW-TH_DSWB04LHGET	LCSC	YE	DSWB04LHGET	C99418	Extended Part			
+schematics	1	SW2	DSWB02LHGET	SW-TH_DSWB02LHGET	LCSC	YE	DSWB02LHGET	C99421	Extended Part			
+schematics	1	SW3	MSS22D18G2	SW-TH_MSS22D18GX	LCSC	SHOU HAN(首韩)	MSS22D18G2	C431542	Extended Part			
+schematics	1	SW4	TS665CJ	SW-TH_4P-L6.0-W6.0-P4.50-LS6.5	LCSC	SHOU HAN(首韩)	TS665CJ	C393938	Extended Part			
+schematics	1	SW5	MHPS2273	MHPS2273								
+schematics	2	U1, U2	LM324DT	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL	LCSC	ST(意法半导体)	LM324DT	C71035	Basic Part		Basic	Yes
+schematics	2	U3, U4	MCP4822-E/SN	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL	LCSC	MICROCHIP(美国微芯)	MCP4822-E/SN	C16040	Extended Part			
+schematics	1	U5	6N138SM	SMD-8_L9.7-W6.5-P2.54-LS10.3-BL	LCSC	ISOCOM(英国安数光)	6N138SM	C255744	Extended Part			
+schematics	1	U6	L7805	TO-220-3_L10.0-W4.5-P2.54-L	LCSC	Youtai Semiconductor Co., Ltd.	L7805CV	C347289				
+schematics	1	U7	ARDUINO NANO V3	ARDUINO_NANO		Arduino	Arduino Nano					

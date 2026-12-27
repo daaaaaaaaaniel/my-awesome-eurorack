@@ -1,0 +1,33 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	R33	1	2K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	R10	1	100K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	C4, C3	2	100nF	Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm															Unpolarized capacitor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	J11	1	Eurorack_Power_10pin_Unshrouded	PCM_4ms_Connector:Pins_2x05_2.54mm_TH_Europower							TAD						Part Number: 1-1002FBV0T		HEADER 2x5 MALE PINS 0.100” 180deg					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	A1	1	RaspberryPi_Pico	Module:RaspberryPi_Pico_Common_Unspecified															Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	U5	1	MCP6004	Package_SO:TSSOP-14_4.4x5mm_P0.65mm									C50282						1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	C34	1	100nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	C2, C1	2	22uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm															Polarized capacitor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	D4, D3	2	1N5817	Diode_THT:D_DO-41_SOD81_P5.08mm_Vertical_AnodeUp									C727114						Diode					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	U7	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23									C2157085						10.00V Precision Micropower Shunt Voltage Reference, SOT-23					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	R9	1	120K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	J1	1	FRICTION_CV_IN	Library:EighthInch_PJ398SM_T_TN_S															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	C26	1	1nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor					
+fablabnk/CVADC	CVADC-backups/CVADC-2025-09-22_142809.zip!CVADC.kicad_sch	schematic	R17	1	20K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R34, R10	2	100K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R38	1	10K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R33	1	2K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	C4, C3	2	100nF	Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm															Unpolarized capacitor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	J11	1	Eurorack_Power_10pin_Unshrouded	PCM_4ms_Connector:Pins_2x05_2.54mm_TH_Europower							TAD						Part Number: 1-1002FBV0T		HEADER 2x5 MALE PINS 0.100” 180deg					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	A1	1	RaspberryPi_Pico	Module:RaspberryPi_Pico_Common_Unspecified															Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	U5	1	MCP6004	Package_SO:TSSOP-14_4.4x5mm_P0.65mm									C50282						1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	C34	1	100nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	C2, C1	2	22uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm															Polarized capacitor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R36	1	1M	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	D4, D3	2	1N5817	Diode_THT:D_DO-41_SOD81_P5.08mm_Vertical_AnodeUp									C727114						Diode					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	U7	1	LM4040DBZ-10	Package_TO_SOT_SMD:SOT-23									C2157085						10.00V Precision Micropower Shunt Voltage Reference, SOT-23					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R9	1	120K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	J1	1	FRICTION_CV_IN	Library:EighthInch_PJ398SM_T_TN_S															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R40	1	1K	Resistor_SMD:R_0603_1608Metric															Resistor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	C26	1	1nF	Capacitor_SMD:C_0603_1608Metric															Unpolarized capacitor					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	Q1	1	MMBT3904	Package_TO_SOT_SMD:SOT-23									C7420353						0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23					
+fablabnk/CVADC	CVADC.kicad_sch	schematic	R17	1	20K	Resistor_SMD:R_0603_1608Metric															Resistor					

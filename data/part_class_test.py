@@ -64,6 +64,8 @@ CASES = [   # name, ref, mount, pads, value, expected, row
     ("Eurorack:Mech-Potentiometer-Hole_level", "RV1", "tht", "2", "", "notpart", "p312"),
     ("og-header:AVR_ICSP", "POWER1", "tht", "6", "", "panel", "p330"),
     ("fm:I2S_PCM_5100_SOUNDCARD", "U$2", "tht", "15", "", "panel", "p1155 (a plug-in codec board, like a dev board)"),
+    ("MojaBiblioteka:ALUMINIJUMSKI HLADNJAK TO-220_25", "Heatsink", "tht", "2", "ALUMINIJUMSKI HLADNJAK TO-220/25", "mech", "p264 (only the reference is in English)"),
+    ("Package_TO_SOT_THT:TO-220-3_Vertical", "U1", "tht", "3", "L7812", "tht_to", "p264 (the regulator itself still counts)"),
 ]
 bad = [(c, g) for c in CASES if (g := classify(*c[:5])) != c[5]]
 for c, g in bad: print(f"FAIL {c[6]}: {c[0]} {c[1]} [{c[4]}] -> {g}, expected {c[5]}")

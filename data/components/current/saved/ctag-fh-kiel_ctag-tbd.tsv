@@ -1,0 +1,245 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	SW101	1	PUSHBTN	switches:TactilePB_6x6	4	0	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R104	1	10k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J301	1	USB_B_Mini	Connector_USB:USB_Mini-B_Tensility_54-00023_Vertical	0	6	yes	SMD		bottom									http://www.tensility.com/pdffiles/54-00023.pdf					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	D101	1	WP154A4SUREQBFZGW	LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins	0	4	yes			top									LED, diameter 5.0mm, 4 pins, WP154A4, http://webtest4.kingbright.com/attachments/file/psearch/000/00/00/L-154A4SUREQBFZGEW(Ver.9A).pdf					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U201	1	CN61C	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U402	1	LD2981ABU33TR	Package_TO_SOT_SMD:SOT-89-3	3	0	yes	SMD		bottom									SOT-89-3, http://ww1.microchip.com/downloads/en/DeviceDoc/3L_SOT-89_MB_C04-029C.pdf					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U202	1	ESP32-WROVER	esp32:ESP32-WROVER	39	0	yes	SMD		top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R305, R301	2	470R	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R304	1	4k7	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J101	1	EXT	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD	10	0	yes	SMD		bottom									surface-mounted straight pin header, 2x05, 2.54mm pitch, double rows					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	CV601, CV602	2	10k	esp32-eurorack-audio:THONK-SONG-HUEI-R0904N-L-25-KQ_RED	0	4	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U301	1	CP2102N-A01-GQFN28	Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm	29	0	yes	SMD		bottom									QFN, 28 Pin (http://ww1.microchip.com/downloads/en/PackagingSpec/00000049BQ.pdf#page=283), generated with kicad-footprint-generator ipc_dfn_qfn_generator.py					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J401	1	PWR	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U501	1	WM8978CGEFL_V	Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.65x3.65mm_ThermalVias	33	0	yes	SMD		bottom									QFN, 32 Pin (https://www.exar.com/ds/mxl7704.pdf (Page 35)), generated with kicad-footprint-generator ipc_dfn_qfn_generator.py					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	L501	1	10uH	Capacitor_SMD:C_0603_1608Metric	2	0	yes	SMD		bottom									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C523, C522, C520, C515, C514, C502, C611, C610, C607, C606, C605, C603, C602, C519, C518, C513, C512, C405, C302	19	100n	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C508, C507, C505, C503, C506	5	4.7u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	JP504, JP503, JP502, JP501	4		Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm	2	0	yes			bottom									SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	RV502, RV501	2	50k-log	esp32-eurorack-audio:THONK-SONG-HUEI-R0904N-L-25-KQ_RED	0	4	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U401	1	R-78E3.3-1.0	Package_SIP:SIP3_11.6x8.5mm	0	3	yes			bottom									RECOM,R78EXX,https://www.recom-power.com/pdf/Innoline/R-78Exx-0.5.pdf					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	H101	1	MountingHole	MountingHole:MountingHole_2.7mm_M2.5_ISO7380	0	0	no			top									Mounting Hole 2.7mm, no annular, M2.5, ISO7380					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	D402, D401	2		Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U601	1	MCP6002-xSN	Package_SO:SO-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SO, 8 Pin (https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	U503, U502	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	SW602, SW601	2	SW_Push_Dual	switches:5GTH935	0	4	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R616, R615	2	1.5k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R612, R611	2	33k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R610, R609, R608, R605, R604, R603	6	100k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R607, R602	2	15k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R606, R601, R303, R302, R201	5	10k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R516, R513, R512, R509	4	39k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R515, R511	2	1k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R514, R510, R508, R507, R504, R503	6	5k6	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R506, R502	2	22k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R505, R501	2	3k3	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R402	1	2k2	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R401	1	10	Resistor_SMD:R_2512_6332Metric	2	0	yes	SMD		top									Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	R103, R102, R101	3	680	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		bottom									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	Q602, Q601	2	SS8050	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	Q302, Q301	2	SS8050-G	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT-23, Standard					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	L402, L401	2	600	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J604	1	TRG1	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J603	1	CV1IN	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J602	1	TRG0	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J601	1	CV0IN	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J505	1	LOUT	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J504	1	ROUT	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J503	1	LIN	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	J502	1	RIN	connectors:THONKICONN	0	3	yes			top														
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	D403	1	LED	LED_SMD:LED_0805_2012Metric	2	0	yes	SMD		bottom									LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C604, C601	2	10n	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C524, C516, C509, C501, C407, C301, C201	7	10u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C517, C511	2	18p	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C510, C504	2	220p	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C406	1	10u	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C404, C402, C401	3	22u	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C403	1	1000u	Capacitor_SMD:CP_Elec_10x12.6	2	0	yes	SMD		bottom									SMD capacitor, aluminum electrolytic, Panasonic F12, 10.0x12.6mm					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.kicad_pcb	board	C202	1	1u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		bottom									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	H101	1	MountingHole	MountingHole:MountingHole_2.7mm_M2.5_ISO7380																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	D101	1	WP154A4SUREQBFZGW	LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R101, R102, R103	3	680	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J101	1	EXT	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R104, R201, R302, R303, R601, R606	6	10k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	SW101	1	PUSHBTN	switches:TactilePB_6x6																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C202	1	1u	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C201, C301, C407, C501, C509, C516, C524	7	10u	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U202	1	ESP32-WROVER	esp32:ESP32-WROVER																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U201	1	CN61C	Package_TO_SOT_SMD:SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	Q301, Q302	2	SS8050-G	Package_TO_SOT_SMD:SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C302, C405, C515, C522, C523, C512, C513, C518, C519, C502, C514, C520, C603, C606, C610, C611, C607, C602, C605	19	100n	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U301	1	CP2102N-A01-GQFN28	Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R301, R305	2	470R	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R304	1	4k7	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J301	1	USB_B_Mini	Connector_USB:USB_Mini-B_Tensility_54-00023_Vertical																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J401	1	PWR	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	D401, D402	2		Diode_SMD:D_SOD-123																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	L401, L402	2	600	Capacitor_SMD:C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C401, C402, C404	3	22u	Capacitor_SMD:C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U401	1	R-78E3.3-1.0	Package_SIP:SIP3_11.6x8.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R401	1	10	Resistor_SMD:R_2512_6332Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C403	1	1000u	Capacitor_SMD:CP_Elec_10x12.6																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C406	1	10u	Capacitor_SMD:C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R402	1	2k2	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	D403	1	LED	LED_SMD:LED_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U402	1	LD2981ABU33TR	Package_TO_SOT_SMD:SOT-89-3																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C507, C508, C506, C505, C503	5	4.7u	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R502, R506	2	22k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R501, R505	2	3k3	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R503, R504, R507, R508, R510, R514	6	5k6	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C504, C510	2	220p	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J502	1	RIN	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J503	1	LIN	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R512, R509, R516, R513	4	39k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C511, C517	2	18p	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R511, R515	2	1k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J504	1	ROUT	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J505	1	LOUT	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	RV501, RV502	2	50k-log	esp32-eurorack-audio:THONK-SONG-HUEI-R0904N-L-25-KQ_RED																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U502, U503	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	JP501, JP502, JP504, JP503	4		Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U501	1	WM8978CGEFL_V	Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.65x3.65mm_ThermalVias							Cirrus Logic	WM8978CGEFL/V		238-WM8978CGEFL/V					Interface - CODECs Stereo Codec w H/P SPKR					
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	L501	1	10uH	Capacitor_SMD:C_0603_1608Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	U601	1	MCP6002-xSN	Package_SO:SO-8_3.9x4.9mm_P1.27mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R602, R607	2	15k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	C601, C604	2	10n	Capacitor_SMD:C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R603, R605, R608, R610, R604, R609	6	100k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J601	1	CV0IN	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J603	1	CV1IN	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	CV601, CV602	2	10k	esp32-eurorack-audio:THONK-SONG-HUEI-R0904N-L-25-KQ_RED																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R611, R612	2	33k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	R615, R616	2	1.5k	Resistor_SMD:R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J602	1	TRG0	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	Q601, Q602	2	SS8050	Package_TO_SOT_SMD:SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	SW601, SW602	2	SW_Push_Dual	switches:5GTH935																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/ESP32-Eurorack-Audio.sch	schematic	J604	1	TRG1	connectors:THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U501		WM8978CGEFL_V	QFN-32-1EP_5x5mm_P0.5mm_EP3.65x3.65mm_ThermalVias									C323850											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	L501		10uH	C_0603_1608Metric									C1035											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C523,C522,C520,C515,C514,C502,C611,C610,C607,C606,C605,C603,C602,C519,C518,C513,C512,C405,C302		100n	C_0402_1005Metric									C1525											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C508,C507,C505,C503,C506		4.7u	C_0402_1005Metric									C23733											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	D402,D401		Schottky Diode	D_SOD-123									C8598											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U601		MCP6002-xSN	SO-8_3.9x4.9mm_P1.27mm									C7377											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U503,U502		TL072	SOIC-8_3.9x4.9mm_P1.27mm									C6961											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U301		CP2102N-A01-GQFN28	QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm									C6568											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R616,R615		1.5k	R_0402_1005Metric									C25867											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R612,R611		33k	R_0402_1005Metric									C25779											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R610,R609,R608,R605,R604,R603		100k	R_0402_1005Metric									C25741											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R607,R602		15k	R_0402_1005Metric									C25756											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R104,R606,R601,R303,R302,R201		10k	R_0402_1005Metric									C25744											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R516,R513,R512,R509		39k	R_0402_1005Metric									C25783											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R515,R511		1k	R_0402_1005Metric									C11702											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R514,R510,R508,R507,R504,R503		5k6	R_0402_1005Metric									C25908											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R506,R502		22k	R_0402_1005Metric									C25768											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R505,R501		3k3	R_0402_1005Metric									C25890											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R402		2k2	R_0402_1005Metric									C25879											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R301,R305		470R	R_0402_1005Metric									C25117											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R304		4k7	R_0402_1005Metric									C25900											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R103,R102,R101		680	R_0402_1005Metric									C25130											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	Q602,Q601		SS8050	SOT-23									C2150											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	Q302,Q301		SS8050-G	SOT-23									C2150											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	L402,L401		600	C_0805_2012Metric									C1017											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	D403		LED	LED_0805_2012Metric									C84256											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C604,C601		10n	C_0402_1005Metric									C15195											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C524,C516,C509,C501,C407,C301,C201		10u	C_0402_1005Metric									C15525											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C517,C511		18p	C_0402_1005Metric									C1549											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C510,C504		220p	C_0402_1005Metric									C1530											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C406		10u	C_0805_2012Metric									C15850											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C404,C402,C401		22u	C_0805_2012Metric									C45783											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C202		1u	C_0402_1005Metric									C52923											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J301		Mini USB B Vertical	MINI-USB-TH_C13453									C13453											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U402		LD2981ABU33TR	SOT-89									C221514											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U201		CN61CN33	SOT-23									C84113											
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	JP504,JP503,JP502,JP501	4		SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	D101	1	WP154A4SUREQBFZGW	LED_D5.0mm-4_RGB																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	RV502,RV501	2	50k-log	THONK-SONG-HUEI-R0904N-L-25-KQ_RED																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	CV602,CV601	2	10k	THONK-SONG-HUEI-R0904N-L-25-KQ_RED																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U401	1	R-78E3.3-1.0	SIP3_11.6x8.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	H101	1	MountingHole	MountingHole_2.7mm_M2.5_ISO7380																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	D402,D401	2		D_SOD-123																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U201	1	MIC803	SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	TP102,TP101	2		TestPoint_Keystone_5019_Minature																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	Y501	1	11.2896	Crystal_SMD_3225-4Pin_3.2x2.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U601	1	MCP6002-xSN	SO-8_3.9x4.9mm_P1.27mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U503,U502	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U501	1	WM8731	SSOP-28_5.3x10.2mm_P0.65mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U402	1	ADP7118	TSOT-23-5																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U301	1	CP2102N-A01-GQFN28	QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	U202	1	ESP32-WROVER	ESP32-WROVER																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	SW602,SW601	2	SW_Push_Dual	5GTH935																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R616,R615	2	1.5k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R612,R611	2	33k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R610,R609,R608,R605,R604,R603	6	100k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R607,R602	2	15k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R606,R601,R303,R302,R201	5	10k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R516,R513,R512,R509	4	39k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R515,R511	2	1k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R514,R510,R508,R507,R504,R503	6	5k6	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R506,R502	2	22k	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R505,R501	2	3k3	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R402	1	2k2	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R401	1	10	R_2512_6332Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R301	1	470R	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	R103,R102,R101	3	680	R_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	Q602,Q601	2	SS8050	SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	Q302,Q301	2	SS8050-G	SOT-23																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	L402,L401	2	600	C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	JP401	1	Jumper_2_Open	SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J604	1	TRG1	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J603	1	CV1IN	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J602	1	TRG0	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J601	1	CV0IN	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J505	1	LOUT	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J504	1	ROUT	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J503	1	LIN	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J502	1	RIN	THONKICONN																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J501	1	AUEXT	PinHeader_2x05_P2.54mm_Vertical_SMD																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J401	1	PWR	PinHeader_2x05_P2.54mm_Vertical																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	J301	1	USB_B_Micro	USB_Micro-B_Molex-105017-0001																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	FID103,FID102,FID101	3	Fiducial	Fiducial_1mm_Mask2mm																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	D403	1	LED	LED_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C611,C610,C607,C606,C605,C603,C602,C523,C522,C519,C518,C515,C513,C512,C508,C503,C405,C302	18	100n	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C604,C601	2	10n	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C524,C521,C520,C516,C514,C509,C507,C502,C501,C407,C301,C201	12	10u	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C517,C511,C506,C505	4	18p	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C510,C504	2	220p	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C406	1	10u	C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C404,C402,C401	3	22u	C_0805_2012Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C403	1	1000u	CP_Elec_10x12.6																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-BOM.xlsx	BOM	C202	1	1u	C_0402_1005Metric																				
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C201, C301, C407, C501, C509, C516, C524	7	10u	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C202	1	1u	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C302, C405, C502, C512, C513, C514, C515, C518, C519, C520, C522, C523, C602, C603, C605, C606, C607, C610, C611	19	100n	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C401, C402, C404	3	22u	C_0805_2012Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C406	1	10u	C_0805_2012Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C503, C505, C506, C507, C508	5	4.7u	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C504, C510	2	220p	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C511, C517	2	18p	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	C601, C604	2	10n	C_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	D401, D402	2		D_SOD-123						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	D403	1	LED	LED_0805_2012Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	L401, L402	2	600	C_0805_2012Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	L501	1	10uH	C_0603_1608Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	Q301, Q302	2	SS8050-G	SOT-23						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	Q601, Q602	2	SS8050	SOT-23						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R101, R102, R103	3	680	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R104, R201, R302, R303, R601, R606	6	10k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R301, R305	2	470R	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R304	1	4k7	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R402	1	2k2	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R501, R505	2	3k3	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R502, R506	2	22k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R503, R504, R507, R508, R510, R514	6	5k6	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R509, R512, R513, R516	4	39k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R511, R515	2	1k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R602, R607	2	15k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R603, R604, R605, R608, R609, R610	6	100k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R611, R612	2	33k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	R615, R616	2	1.5k	R_0402_1005Metric						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U201	1	CN61C	SOT-23						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U301	1	CP2102N-A01-GQFN28	QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U402	1	LD2981ABU33TR	SOT-89-3						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U501	1	WM8978CGEFL_V	QFN-32-1EP_5x5mm_P0.5mm_EP3.65x3.65mm_ThermalVias						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U502, U503	2	TL072	SOIC-8_3.9x4.9mm_P1.27mm						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	U601	1	MCP6002-xSN	SO-8_3.9x4.9mm_P1.27mm						bottom														
+ctag-fh-kiel/ctag-tbd	hw/pcb/JLC-POS.xlsx	placement file	J301	1	USB_B_Mini	USB_Mini-B_Tensility_54-00023_Vertical						bottom														

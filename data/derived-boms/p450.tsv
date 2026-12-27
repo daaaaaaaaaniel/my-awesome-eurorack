@@ -1,0 +1,35 @@
+board	qty	references	value	footprint	LABEL	DESCRIPTION	HEIGHT	MANUFACTURER_NAME	MANUFACTURER_PART_NUMBER	MOUSER_PART_NUMBER	MOUSER_PRICE-STOCK
+AJH_Wasp_1_0	3	C1, C2, C18	10u	rcl:PANASONIC_B							
+AJH_Wasp_1_0	6	C3, C7, C11, C14, C15, C20	100n	rcl:C0603							
+AJH_Wasp_1_0	2	C4, C5	22u	rcl:PANASONIC_C							
+AJH_Wasp_1_0	3	C6, C8, C13	220n	rcl:C0603							
+AJH_Wasp_1_0	4	C9, C12, C17, C19	1n	rcl:C0603							
+AJH_Wasp_1_0	1	C10	68p	rcl:C0603							
+AJH_Wasp_1_0	1	C16	18p	rcl:C0603							
+AJH_Wasp_1_0	2	D1, D2	1N5819HW	diode:SOD123							
+AJH_Wasp_1_0	3	D3, D5, D6	1N4148	diode:SOD523							
+AJH_Wasp_1_0	1	D4	BAT54S	diode:SOT23							
+AJH_Wasp_1_0	1	IC1	LM1117-5.0	og-vreg:SOT223							
+AJH_Wasp_1_0	1	IC2	4069D	40xx:SO14							
+AJH_Wasp_1_0	1	IC3	LM13700M	ota:SO16							
+AJH_Wasp_1_0	1	IC4	TL072D	linear:SO08							
+AJH_Wasp_1_0	1	J100	PJ301_THONKICONN8	og-pj301:WQP_PJ_301M8	CV						
+AJH_Wasp_1_0	1	J101	PJ301_THONKICONN8	og-pj301:WQP_PJ_301M8	In						
+AJH_Wasp_1_0	1	J102	PJ301_THONKICONN6	og-pj301:WQP_PJ_301M6							
+AJH_Wasp_1_0	1	JP1	M05X2PTH	og-header:AVR_ICSP							
+AJH_Wasp_1_0	5	R1, R2, R7, R15, R24	1k	rcl:R0603							
+AJH_Wasp_1_0	7	R3, R4, R6, R10, R11, R26, R28	100k	rcl:R0603							
+AJH_Wasp_1_0	3	R5, R13, R29	51k	rcl:R0603							
+AJH_Wasp_1_0	9	R8, R9, R12, R14, R16, R17, R18, R21, R25	33k	rcl:R0603							
+AJH_Wasp_1_0	2	R19, R20	4.7k	rcl:R0603							
+AJH_Wasp_1_0	1	R22	200k	rcl:R0603							
+AJH_Wasp_1_0	1	R23	10k	rcl:R0603							
+AJH_Wasp_1_0	1	R27	39k	rcl:R0603							
+AJH_Wasp_1_0	1	R30	1M	rcl:R0603							
+AJH_Wasp_1_0	1	R31	1.0k	rcl:R0603							
+AJH_Wasp_1_0	1	R100	10k	og-pots:ALPS_POT_VERTICAL_PS	cutoff						
+AJH_Wasp_1_0	1	R101	50k	og-pots:ALPS_POT_VERTICAL_PS	resonance						
+AJH_Wasp_1_0	1	R102	50k	og-pots:ALPS_POT_VERTICAL_PS	gain						
+AJH_Wasp_1_0	1	R103	10k	og-pots:ALPS_POT_VERTICAL_PS	cv						
+AJH_Wasp_1_0	1	S100	SS14D0839VG5PA	SS14D0839VG5PA:SS14D0839VG5PA		Slide Switches	6.7mm	C & K COMPONENTS	SS14D0839VG5PA	611-SS-14D0839-VG5PA	https://www.mouser.com/Search/Refine.aspx?Keyword=611-SS-14D0839-VG5PA
+AJH_Wasp_1_0	1	SW1	submini-2T	malekko main:SPDT-SUB							

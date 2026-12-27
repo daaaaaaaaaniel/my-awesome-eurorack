@@ -1,0 +1,45 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	IC1	1		SOT-89				SMD			Generic	L78L05ABUTR							78L05AB voltage regulator, +5 V, 100 mA					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	IC2 IC3 IC4	3		SOT-353				SMD			TI	INA199A2DCKT							INA199A2 current sense amplifier					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	IC5	1		SOT-23				SMD			Microchip	MCP6001T-I/OT							MCP6001 op-amp					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	IC6	1		TQFP-32				SMD			Atmel	ATmega328P-AU							ATmega328P microcontroller					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	T1 T2	2		SOT-23				SMD			Diodes Inc.	DMP3099L-7							DMP3099L P-channel enhancement MOSFET					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	T3	1		SOT-23				SMD			Diodes Inc.	DMN3404L-7							DMN3404L N-channel enhancement MOSFET					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	D1	1		SOD-80				SMD			Generic	LL4148							LL4148 silicon diode					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	LED1	1		LFD039xUE-102A				THT			Wenrun	LFD039BUE-102A							7-segment LED display, 4 digits, common anode, red					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	LED2 LED3 LED4	6		T-1				THT			Lite-On	LTW-42NDH8J							LED, white, diffused					the quantity is 6, but there are 3 references
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	LED5 LED6 LED7																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R3 R7 R13	3		RES_0805				SMD			Generic	CRL0805-FW-R050ELF							Resistor, thick film, 50 mΩ, 1 %					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R21 R22 R23 R24	8		RES_0805				SMD			Generic	RC0805FR-07680RL							Resistor, thick film, 680 Ω, 1 %					the quantity is 8, but there are 4 references
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R25 R26 R27 R28																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R2 R6 R10 R11	7		RES_0805				SMD			Generic	RC0805FR-072K2L							Resistor, thick film, 2.2 kΩ, 1 %					the quantity is 7, but there are 4 references
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R16 R17 R18																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R1 R4 R5 R8 R9	10		RES_0805				SMD			Generic	RC0805FR-076K8L							Resistor, thick film, 6.8 kΩ, 1 %					the quantity is 10, but there are 5 references
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R12 R14 R15 R19																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	R20																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	L4	1		IND_0805				SMD			Generic	LBR2012T100K							Inductor, 10 µH					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	L1 L2 L3	3		IND_0805				SMD			Generic	MI0805K601R-10							Ferrite chip bead, 600 Ω, 1.5 A					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	C1 C3 C4 C5 C6 C7	8		CAP_0805				SMD			Generic	08055C104KAT2A							Capacitor, X7R ceramic, 100 nF, 25 V					the quantity is 8, but there are 6 references
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	C8 C10																							
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	C9 C12 C13	3		CAPAE-				SMD			Panasonic	EEE-HBE100UAR							Capacitor, electrolytic, 10 µF, 25 V, 105 °C, long life					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	S1 S2	2		Tactile 6 mm (2.8 THT							TE	1825967-2							Tactile switch, 2.8 mm square stem					
+joranvg/test-3	hardware/test-3-bom.pdf	BOM	J1 J2	2		IDC16M				THT			Connfly	DS1013-16SSiB1-B-0							Shrouded header, 2x8 pins, pin spacing 2.54 mm, vertical PCB 21					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	IC1	1		SOT-89				SMD			Generic	L78L05ABUTR						2017-02-17 00:00:00	78L05AB voltage regulator, +5 V, 100 mA					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	IC2 IC3 IC4	3		SOT-353				SMD			TI	INA199A2DCKT						2017-02-17 00:00:00	INA199A2 current sense amplifier					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	IC5	1		SOT-23				SMD			Microchip	MCP6001T-I/OT						2017-02-17 00:00:00	MCP6001 op-amp					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	IC6	1		TQFP-32				SMD			Atmel	ATmega328P-AU						2017-02-17 00:00:00	ATmega328P microcontroller					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	T1 T2	2		SOT-23				SMD			Diodes Inc.	DMP3099L-7						2017-02-17 00:00:00	DMP3099L P-channel enhancement MOSFET					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	T3	1		SOT-23				SMD			Diodes Inc.	DMN3404L-7						2017-02-17 00:00:00	DMN3404L N-channel enhancement MOSFET					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	D1	1		SOD-80				SMD			Generic	LL4148						2017-02-17 00:00:00	LL4148 silicon diode					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	LED1	1		LFD039xUE-102A				THT			Wenrun	LFD039BUE-102A						2017-02-17 00:00:00	7-segment LED display, 4 digits, common anode, red					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	LED2 LED3 LED4 LED5 LED6 LED7	6		T-1				THT			Lite-On	LTW-42NDH8J						2017-02-17 00:00:00	LED, white, diffused					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	R3 R7 R13	3		RES_0805				SMD			Generic	CRL0805-FW-R050ELF						2017-02-17 00:00:00	Resistor, thick film, 50 mΩ, 1 %					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	R21 R22 R23 R24 R25 R26 R27 R28	8		RES_0805				SMD			Generic	RC0805FR-07680RL						2017-02-17 00:00:00	Resistor, thick film, 680 Ω, 1 %					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	R2 R6 R10 R11 R16 R17 R18	7		RES_0805				SMD			Generic	RC0805FR-072K2L						2017-02-17 00:00:00	Resistor, thick film, 2.2 kΩ, 1 %					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	R1 R4 R5 R8 R9 R12 R14 R15 R19 R20	10		RES_0805				SMD			Generic	RC0805FR-076K8L						2017-02-17 00:00:00	Resistor, thick film, 6.8 kΩ, 1 %					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	L4	1		IND_0805				SMD			Generic	LBR2012T100K						2017-02-17 00:00:00	Inductor, 10 µH					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	L1 L2 L3	3		IND_0805				SMD			Generic	MI0805K601R-10						2017-02-17 00:00:00	Ferrite chip bead, 600 Ω, 1.5 A					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	C1 C3 C4 C5 C6 C7 C8 C10	8		CAP_0805				SMD			Generic	08055C104KAT2A						2017-02-17 00:00:00	Capacitor, X7R ceramic, 100 nF, 25 V					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	C9 C12 C13	3		CAPAE-4.3x4.3h5.4				SMD			Panasonic	EEE-HBE100UAR						2017-02-17 00:00:00	Capacitor, electrolytic, 10 µF, 25 V, 105 °C, long life					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	S1 S2	2		Tactile 6 mm (2.8 mm square)				THT			TE	1825967-2						2017-02-17 00:00:00	Tactile switch, 2.8 mm square stem					
+joranvg/test-3	hardware/test-3-bom.xlsx	BOM	J1 J2	2		IDC16M				THT			Connfly	DS1013-16SSiB1-B-0						2017-02-17 00:00:00	Shrouded header, 2x8 pins, pin spacing 2.54 mm, vertical PCB mount, flash gold finish					

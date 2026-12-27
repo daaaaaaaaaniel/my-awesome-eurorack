@@ -53,6 +53,7 @@ def fetch(repo, sha, path):
 def classify(url, text, para):
     host = urllib.parse.urlparse(url).netloc.lower().split("@")[-1].split(":")[0]
     hp = host + urllib.parse.urlparse(url).path
+    if CART.search(url): return "cart", host   # first, so a cart on a host KNOWN doesn't list isn't dropped as an unknown link (Octopart, d 2026-12-22, issue 22)
     if host.endswith(("github.com", "githubusercontent.com", "github.io")) or host in ("img.youtube.com", "i.ytimg.com", "cdn.shopify.com") or host.endswith(("amazonaws.com", "digitaloceanspaces.com", "autodesk.com")): return None, host   # images / file hosting, not shops
     if re.search(r"\.(jpe?g|png|gif|webp|svg)(\?|$)", url, re.I): return None, host      # an embedded image, not a link to a shop
     for rx, k in KRE:
@@ -204,6 +205,8 @@ def one(job):
     except Gone: return [f"#GONE\t{repo}\t{path}\t{ids}"]
     except Unreachable as e: return [f"#FAILED\t{e}"]
     t = re.sub(r"<!--.*?-->", lambda m: re.sub(r"[^\n]", " ", m.group(0)), t, flags=re.S)   # commented-out text is not shown on GitHub: ignore it (d 00:13)
+    # nor is a '[name]: url' line that no '[name]' in the text uses (16nx's old Octopart list, copied into Sweet Sixteen; 2026-12-22)
+    t = re.sub(r"^ {0,3}(\[[^\]\n]+\]):[ \t]*\S+.*$", lambda m: m.group(0) if t.lower().count(m.group(1).lower()) > 1 else "", t, flags=re.M)
     lines = t.split("\n"); out = []
     for n, ln in enumerate(lines):
         for m in URL.finditer(ln):
@@ -212,9 +215,7 @@ def one(job):
             kind, host = classify(url, text, ln)
             if not kind or D_DROP.search(host) or D_DROP2.search(host) or bare_front(url): continue
             if kind == "possible-shop": kind = "shop" if (D_SHOP.search(host) or D_SHOP2.search(host)) else "shop-?"
-            # d 23:38: parts links go, except carts (a saved parts list you can order from): kind "cart"
-            if CART.search(url): kind = "cart"
-            elif kind == "parts": continue
+            if kind == "parts": continue   # d 23:38: parts links go, except carts (a saved parts list you can order from): kind "cart"
             host = D_NAME.get(host, host)
             # d 22:44: one name per community site, whatever the host spelling
             if re.search(r"(^|\.)modulargrid\.(net|org|com)$", host, re.I): host = "modulargrid"

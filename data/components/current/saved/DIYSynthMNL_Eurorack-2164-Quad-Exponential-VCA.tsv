@@ -1,0 +1,36 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	D14, D11, D9, D10, D12, D8, D5, D13, D15	9	BAT42																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	U1, U4, U2	3	TL074																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R30, R20, R40, R10	4	470R																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R34, R15, R25, R5, R24, R4, R35, R14	8	1M																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	U3	1	AS2164																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R33, R13, R23, R3	4	68K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J1	1	CV1	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R48, R47	2	10K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R8, RV3, R43, R44, R27, R2, RV7, R38, R46, RV1, R17, R42, R45, R18, RV5, R37, R7, R32, R12, R28, R22	21	100K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J6	1	Audio_out_2	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	C5, C22, C11, C21, C4, C2, C10, C7, C1, C8	10	100pF																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	U5	1	TL072																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	D2, D1, D3, D4	4	LED_Bi																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J11	1	Audio_in_4	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J9	1	Audio_out_3	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	D7, D6	2		DIYSynthMNL:D_DO-41_SOD81_P7.62mm_Horizontal_BigPads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J7	1	CV3	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R41	1	7K5																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R29, R19, R9, R39	4	1K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J8	1	Audio_in_3	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R36, R16, R26, R6	4	240K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	C18, C14, C13, C16, C17, C20	6	100nF																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J4	1	CV2	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J5	1	Audio_in_2	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	RV2, RV4, RV6, RV8	4	50K																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	C15, C19	2	22uF	DIYSynthMNL:CP_Radial_D4.0mm_P1.50mm																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	C12, C6, C9, C3	4	470pF																					
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J14	1	EURO_PWR_16P	DIYSynthMNL:IDC-Header_2x08_P2.54mm_Vertical																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J12	1	Audio_out_4	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	R21, R31, R1, R11	4																						
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J2	1	Audio_in_1	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J10	1	CV4	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J13	1	EuroPower_JST_3P	DIYSynthMNL:Eurorack_power_jst_3P																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	J3	1	Audio_out_1	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-2164-Quad-Exponential-VCA	kicad/AS2164-Quad-Exponential-VCA.kicad_sch	schematic	JP1	1	Mix/VCA4																					

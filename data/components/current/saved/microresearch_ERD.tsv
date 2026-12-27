@@ -1,0 +1,61 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+microresearch/ERD	ERDSIR.sch	schematic	U6, U5, U1, U2	4	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK																					
+microresearch/ERD	ERDSIR.sch	schematic	R11, R4, R3, R2	4	1K																					
+microresearch/ERD	ERDSIR.sch	schematic	D6, D5, D4, D3, D1, D2	6	ZENER																					
+microresearch/ERD	ERDSIR.sch	schematic	C9, C5, C6, C1	4	100N																					
+microresearch/ERD	ERDSIR.sch	schematic	R9, R8, R7	3	33K																					
+microresearch/ERD	ERDSIR.sch	schematic	C12	1	10N																					
+microresearch/ERD	ERDSIR.sch	schematic	R10	1	121K																					
+microresearch/ERD	ERDSIR.sch	schematic	C8, C7	2	47N																					
+microresearch/ERD	ERDSIR.sch	schematic	R5, R6	2	56K																					
+microresearch/ERD	ERDSIR.sch	schematic	U3	1	TL072																					
+microresearch/ERD	ERDSIR.sch	schematic	P2	1	CONN_5X2																					
+microresearch/ERD	ERDSIR.sch	schematic	D8, D7	2	DIODE																					
+microresearch/ERD	ERDSIR.sch	schematic	C10, C11	2	CP																					
+microresearch/ERD	ERDSIR.sch	schematic	RV1, RV2, RV3	3	POT																					
+microresearch/ERD	ERDSIR.sch	schematic	P1	1	CONN_5																					
+microresearch/ERD	ERDSIR.sch	schematic	R1	1	10K																					
+microresearch/ERD	ERDSIR.sch	schematic	C4	1	1 uF																					
+microresearch/ERD	ERDSIR.sch	schematic	C3, C2	2	22 pF																					
+microresearch/ERD	ERDSIR.sch	schematic	X1	1	16 MHz																					
+microresearch/ERD	ERDSIR.sch	schematic	C15	1	1uF																					
+microresearch/ERD	ERDSIR.sch	schematic	C14	1	10uF																					
+microresearch/ERD	ERDSIR.sch	schematic	U4	1	7805																					
+microresearch/ERD	ERDSIR.sch	schematic	C13	1	0.1uF																					
+microresearch/ERD	ERDSIR.sch	schematic	IC1	1	MEGA48/88/168-AU	avr-4-TQFP32-08																				
+microresearch/ERD	sir_parts_bom.pdf	BOM	C4		1uF 25V																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C13		100N 0805																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C1		100N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C5		100N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C6		100N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C9		100N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C12		10N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C2		22 pF 0805																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C3		22 pF																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C7		47N 0805																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C8		47N																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C11		10uF 25V																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	C14		10uF 25V																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R2		1K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R3		1K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R4		1K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R11		1K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R1		10K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R7		33K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R8		33K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R9		33K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R5		56K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	R6		56K																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	U4		7805																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	P1		CONN_5																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	U3		TL072																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D7		DIODE SMD																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D8		DIODE SMD																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D1		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D2		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D3		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D4		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D5		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	D6		ZENER																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	RV2		10K POT																					
+microresearch/ERD	sir_parts_bom.pdf	BOM	RV3		10K POT																					

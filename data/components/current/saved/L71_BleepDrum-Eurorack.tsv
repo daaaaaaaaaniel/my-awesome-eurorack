@@ -1,0 +1,45 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	C1, C2, C3, C7	4	100n	C025-025X050	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	QF1	1	Resonator 16MHz	UM1	0	3	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	POT_R, POT_L	2	10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	R10, R3, R8, R9, R13, R1, R2, R18, R19	9	10k	0204V	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	R4, R5, R6, R7, R12, R14, R15, R16, R17	9	100k	0204V	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	SW_G, SW_Y, SW_B, SW_R	4	D6R	D6R	0	4	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	IC4	1	MCP4921	DIL08	0	8	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	AVR_ISP	1	AVRISP	2X3	0	6	yes			bottom														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	IN_G, IN_Y, IN_B, IN_R, OUT_AUDIO, CV_L, CV_R	7	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	IC3	1	ATMEGA328	DIL28-3	0	28	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	SW_PL, SW_TA, SW_RE, SW_SH	4	SWITCH-MOMENTARY-2PTH	TACTILE-PTH	0	4	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	Q1, Q2, Q3, Q4	4	2N3904	TO92	0	3	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	R11	1	1k	0204V	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	POWER	1	EURORACK PSU	2X05	0	10	yes			bottom														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	IC2	1	78L05Z	TO92	0	3	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	D3	1	1N4004	D-2.5	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	S5	1	TL36PO	TL3XPO	0	3	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	LED2	1	pwr led	LED3MM	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	LED_RGB	1	RGBLED_CA-5MM	LED5MMRGB	0	4	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	C5, C6, C4	3	10u	E2,5-5	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	IC1	1	MCP6002	DIL08	0	8	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.brd	board	LED_R, LED_B, LED_Y, LED_G	4		LED3MM	0	2	yes			top														
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	IC3	1	ATMEGA328	DIL28-3	0	28																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	FRAME1	1			0	0																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	IC4	1	MCP4921	DIL08	0	8																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	AVR_ISP	1	AVRISP	2X3	0	6																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	QF1	1	Resonator 16MHz	UM1	0	3																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	C1, C2, C3, C7	4	100n	C025-025X050	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	POT_R, POT_L	2	10k	ALPS_POT_VERTICAL	0	5																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	R3, R8, R9, R10, R13, R1, R2, R18, R19	9	10k	0204V	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	SW_G, SW_Y, SW_B, SW_R	4		D6R	0	4																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	IN_G, IN_Y, IN_B, IN_R, OUT_AUDIO, CV_L, CV_R	7		WQP-PJ301M-12_JACK	0	3																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	R4, R5, R6, R7, R12, R14, R15, R16, R17	9	100k	0204V	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	SW_PL, SW_TA, SW_RE, SW_SH	4		TACTILE-PTH	0	4																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	Q1, Q2, Q3, Q4, IC2	5		TO92	0	3																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	R11	1	1k	0204V	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	POWER	1	EURORACK PSU	2X05	0	10																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	D3	1	1N4004	D-2.5	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	S5	1		TL3XPO	0	3																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	LED2	1	pwr led	LED3MM	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	LED_RGB	1		LED5MMRGB	0	4																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	C5, C6, C4	3	10u	E2,5-5	0	2																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	IC1	1	MCP6002	DIL08	0	8																		
+L71/BleepDrum-Eurorack	Bleep_Drum_Eurorack.sch	schematic	LED_R, LED_B, LED_Y, LED_G	4		LED3MM	0	2																		

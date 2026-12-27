@@ -1,0 +1,16 @@
+board	qty	references	value	footprint	PROD_ID	MF
+EXIST_1U_Intellijel_PCB	1	LIFT!		switch-misc:9450-2		
+EXIST_1U_Intellijel_PCB	1	LINK_HEADER_NO_POWER!!!		SparkFun-Connectors:2X8		
+EXIST_1U_Intellijel_PCB	2	L_IN, R_IN	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK		
+EXIST_1U_Intellijel_PCB	1	POT1		MusicThingModular:DUAL_9MM_SNAP-IN_POT		
+EXIST_1U_Pulplogic_PCB	1	J1		SparkFun-Connectors:2X8		
+EXIST_1U_Pulplogic_PCB	1	J2		SparkFun-Connectors:1X03		
+EXIST_1U_Pulplogic_PCB	1	LIFT!		switch-misc:9450-2		
+EXIST_1U_Pulplogic_PCB	2	L_IN, R_IN	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK		
+EXIST_1U_Pulplogic_PCB	1	POT		MusicThingModular:DUAL_9MM_SNAP-IN_POT		
+EXIST_Transformer_PCB	2	J1, J2		SparkFun-Connectors:1X02		
+EXIST_Transformer_PCB	1	J3		SparkFun-Connectors:2X3	CONN-09701	
+EXIST_Transformer_PCB	1	J4	22-27-2031-03	con-molex:6410-03		MOLEX
+EXIST_Transformer_PCB	2	J5, J6		SparkFun-Connectors:1X03_LONGPADS		
+EXIST_Transformer_PCB	1	LINK_HEADER		SparkFun-Connectors:2X8		
+EXIST_Transformer_PCB	2	T-LEFT, T-RIGHT	CINE-TRAFO	monome_modular:CIRC-TRAFO		

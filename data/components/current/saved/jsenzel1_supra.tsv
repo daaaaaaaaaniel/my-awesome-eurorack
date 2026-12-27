@@ -1,0 +1,440 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R29	1	0	Resistor_SMD:R_0402_1005Metric																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	C8,C9	2	27p	Capacitor_SMD:C_0402_1005Metric									C1557											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	C1,C15,C17,C18,C19,C20,C21,C22,C23,C24,C28,C30,C31	13	100n	Capacitor_SMD:C_0402_1005Metric									C1525							-- mixed values --				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	C2,C3,C4,C5	4	100nf	Capacitor_SMD:C_0402_1005Metric									C1525											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	L1	1	3.3u	RP2350_60QFN_minimal:L_pol_2016									C695126											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	C16,C25,C26,C27	4	4.7u	Capacitor_SMD:C_0402_1005Metric									C23733											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	C10,C11,C12,C29	4	10u	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R24,R25	2	27	Resistor_SMD:R_0402_1005Metric									C25100											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R23	1	33	Resistor_SMD:R_0402_1005Metric																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R32,R34,R43,R44,R46,R47	6	100r	Resistor_SMD:R_0402_1005Metric									C25076											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R35,R36,R39,R41	4	470	Capacitor_SMD:C_0402_1005Metric									C25117											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R1,R4,R5,R6,R9,R10,R13,R14,R17,R20,R28	11	1k	-- mixed values --									C11702											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R18,R19	2	5.1k	Capacitor_SMD:C_0402_1005Metric									C25905											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D1,D2	2	5819	Diode_SMD:D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R30,R31,R33	3	10K	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R21,R22	2	10k	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R2,R8,R12,R16	4	100k	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R37,R38,R40,R42	4	100K	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R3,R7,R11,R15	4	400k	Capacitor_SMD:C_0402_1005Metric																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J6,J7,J9,J10	4	AudioJack2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D10,D11,D12,D13,D14,D15,D16,D17	8	BAT43W-V	Diode_SMD:D_SOD-323									C134399						docs 85660 bat42 pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	BT1	1	Battery_Cell	Battery:BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	SW2	1	btnA	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	SW3	1	btnB	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	SW1	1	btnBOOT	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	SW4	1	btnHand	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J4	1	Conn_02x05	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	Y2	1	Crystal DST310S 32.768KHz	Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	R26,R27	2	DNF	Resistor_SMD:R_0402_1005Metric					not fitted															
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U4	1	ESP32-PICO-D4	RPi_Pico:RPi_Pico_SMD_TH															sites default files documentation esp32 pico d4 datasheet en pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	S1	1	JS5208	4ms_Connector:sw_nav_5way																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D5,D8	2	L1	LED_SMD:LED_PLCC_2835																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D6	1	L2	LED_SMD:LED_PLCC_2835																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U2	1	LD1117S33CTR	Package_TO_SOT_SMD:SOT-89-3									C81768						content ccc resource technical document datasheet 99 3b 7d 91 91 51 4b be CD00000544 pdf files CD00000544 pdf jcr:content translations en CD00000544 pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D18	1	Lselect	LED_SMD:LED_PLCC_2835																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	DAC1	1	MCP4728	Package_SO:MSOP-10_3x3mm_P0.5mm									C478093						downloads en DeviceDoc 22187E pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J5	1	OLED DISP	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U7	1	OPA1679	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															lit ds symlink opa1678 pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J14	1	out 1	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J2	1	out 2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J1	1	out 3	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J8	1	out 4	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U3	1	PCF8523T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C2651516						docs en data sheet PCF8523 pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D7	1	R2	LED_SMD:LED_PLCC_2835																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U6	1	RP2350_60QFN	RP2350_60QFN_minimal:RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D19	1	Rselect	LED_SMD:LED_PLCC_2835																				
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	D3,D4	2	SM4001	Diode_SMD:D_SOD-123									C151781						documents datenblatt A400 SMD1N400 23DIO pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	F1,F2	2	SMD0805P010TF polyfuse	Fuse:Fuse_0805_2012Metric									C20975											
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	J3	1	USB_C_Receptacle_USB2.0	Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369						sites default files documents usb type c zip					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	U5	1	W25Q128JVS	Package_SO:SOIC-8_5.23x5.23mm_P1.27mm									C2843335						resource files w25q128jv dtr 20revc 2003272018 20plus pdf					
+jsenzel1/supra	hardware/board final for public/out.csv	BOM	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm									C9002											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	BT1	1	Battery_Cell	BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	C1, C15, C17, C18, C19, C2, C20, C21, C22, C23, C24, C28, C3, C30, C31, C4, C5	17	100n	0402									C1525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	C10, C11, C12, C29	4	10u	0402									C15525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	C16, C25, C26, C27	4	4.7u	0402									C23733											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	C8, C9	2	27p	0402									C1557											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D1, D2	2	5819	D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	BAT43W-V	D_SOD-323									C134399											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D18	1	Lselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D19	1	Rselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D3, D4	2	SM4001	D_SOD-123									C151781											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D5, D7	2	R2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D6	1	L2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	D8	1	L1	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C108207											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	F1, F2	2	SMD0805P010TF polyfuse	0805									C20975											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J1	1	out 3	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J10, J6, J7, J9	4	AudioJack2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J14	1	out 1	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J2	1	out 2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J3	1	USB_C_Receptacle_USB2.0	USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J4	1	Conn_02x05	PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J5	1	OLED DISP	PinSocket_1x04_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	J8	1	out 4	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	L1	1	3.3u	L_pol_2016									C695126											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R1, R10, R13, R14, R17, R20, R28, R4, R5, R6, R9	11	1k	0402									C11702											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R11, R15, R3, R7	4	400k	0805																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R12, R16, R2, R37, R38, R40, R42, R8	8	100k	0402									C25741											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R18, R19	2	5.1k	0402									C25905											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R21, R22, R30, R31, R33	5	10k	0402									C25744											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R23	1	33	0402									C25105											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R24, R25	2	27	0402									C25100											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R26, R27	2	DNF	0402					not fitted															
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R29	1	1k	0402																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R32, R34, R43, R44	4	3.3k	0402									C25890											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R35, R36, R39, R41	4	470	0402									C25117											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	R46, R47	2	100r	0402									C25076											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	S1	1	JS5208	sw_nav_5way																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	SW1	1	btnBOOT	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	SW2	1	btnA	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	SW3	1	btnB	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	SW4	1	btnHand	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	U2	1	LD1117S33CTR	SOT-89-3									C81768											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	U3	1	PCF8523T	SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	U5	1	W25Q128JVS	SON50P300X200X60-9N									C2843335											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	U6	1	RP2350_60QFN	RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	U7	1	OPA1679	SOIC-14_3.9x8.7mm_P1.27mm									C2878631											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal_SMD_3225-4Pin_3.2x2.5mm									C20625731											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!bom.csv	BOM	Y2	1	Crystal DST310S 32.768KHz	Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!positions.csv	placement file	BT1, C1, C10, C11, C12, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C30, C31, C4, C5, C8, C9, D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D3, D4, D5, D6, D7, D8, DAC1, F1, F2, J1, J10, J14, J2, J3, J4, J5, J6, J7, J8, J9, L1, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R46, R47, R5, R6, R7, R8, R9, SW1, SW2, SW3, SW4, U2, U3, U5, U6, U7, Y1, Y2	118								top														
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-03-25_16-43-22.zip!positions.csv	placement file	S1	1								bottom														
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	BT1	1	Battery_Cell	BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	C1, C15, C17, C18, C19, C2, C20, C21, C22, C23, C24, C28, C3, C30, C31, C4, C5	17	100n	0402									C1525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	C10, C11, C12, C29	4	10u	0402									C15525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	C16, C25, C26, C27	4	4.7u	0402									C23733											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	C8, C9	2	27p	0402									C1557											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D1, D2	2	5819	D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	BAT43W-V	D_SOD-323									C134399											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D18	1	Lselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D19	1	Rselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D3, D4	2	SM4001	D_SOD-123									C151781											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D5, D7	2	R2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D6	1	L2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	D8	1	L1	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C108207											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	F1, F2	2	SMD0805P010TF polyfuse	0805									C20975											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J1	1	out 3	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J10, J6, J7, J9	4	AudioJack2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J14	1	out 1	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J2	1	out 2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J3	1	USB_C_Receptacle_USB2.0	USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J4	1	Conn_02x05	PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J5	1	OLED DISP	PinSocket_1x04_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	J8	1	out 4	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	L1	1	3.3u	L_pol_2016									C42411119											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R1, R10, R13, R14, R17, R20, R28, R4, R5, R6, R9	11	1k	0402									C11702											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R11, R15, R3, R7	4	400k	0805																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R12, R16, R2, R37, R38, R40, R42, R8	8	100k	0402									C25741											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R18, R19	2	5.1k	0402									C25905											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R21, R22, R30, R31, R33	5	10k	0402									C25744											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R23	1	33	0402									C25105											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R24, R25	2	27	0402									C25100											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R26, R27	2	DNF	0402					not fitted															
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R29	1	1k	0402																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R32, R34, R43, R44	4	3.3k	0402									C25890											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R35, R36, R39, R41	4	470	0402									C25117											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	R46, R47	2	100r	0402									C25076											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	S1	1	JS5208	sw_nav_5waySUPRA																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	SW1	1	btnBOOT	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	SW2	1	btnA	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	SW3	1	btnB	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	SW4	1	btnHand	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	U2	1	LD1117S33CTR	SOT-89-3									C81768											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	U3	1	PCF8523T	SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	U5	1	W25Q128JVS	SON50P300X200X60-9N									C2843335											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	U6	1	RP2350_60QFN	RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	U7	1	OPA1679	SOIC-14_3.9x8.7mm_P1.27mm									C2878631											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal_SMD_3225-4Pin_3.2x2.5mm									C20625731											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!bom.csv	BOM	Y2	1	Crystal DST310S 32.768KHz	Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!positions.csv	placement file	BT1, C1, C10, C11, C12, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C30, C31, C4, C5, C8, C9, D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D3, D4, D5, D6, D7, D8, DAC1, F1, F2, J1, J10, J14, J2, J3, J4, J5, J6, J7, J8, J9, L1, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R46, R47, R5, R6, R7, R8, R9, SW1, SW2, SW3, SW4, U2, U3, U5, U6, U7, Y1, Y2	118								top														
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-04.zip!positions.csv	placement file	S1	1								bottom														
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	BT1	1	Battery_Cell	BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	C1, C15, C17, C18, C19, C2, C20, C21, C22, C23, C24, C28, C3, C30, C31, C4, C5	17	100n	0402									C1525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	C10, C11, C12, C29	4	10u	0402									C15525											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	C16, C25, C26, C27	4	4.7u	0402									C23733											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	C8, C9	2	27p	0402									C1557											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D1, D2	2	5819	D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	BAT43W-V	D_SOD-323									C134399											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D18	1	Lselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D19	1	Rselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D3, D4	2	SM4001	D_SOD-123									C151781											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D5, D7	2	R2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D6	1	L2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	D8	1	L1	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C108207											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	F1, F2	2	SMD0805P010TF polyfuse	0805									C20975											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J1	1	out 3	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J10, J6, J7, J9	4	AudioJack2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J14	1	out 1	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J2	1	out 2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J3	1	USB_C_Receptacle_USB2.0	USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J4	1	Conn_02x05	PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J5	1	OLED DISP	PinSocket_1x04_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	J8	1	out 4	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	L1	1	3.3u	L_pol_2016									C42411119											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R1, R10, R13, R14, R17, R20, R28, R4, R5, R6, R9	11	1k	0402									C11702											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R11, R15, R3, R7	4	400k	0805																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R12, R16, R2, R37, R38, R40, R42, R8	8	100k	0402									C25741											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R18, R19	2	5.1k	0402									C25905											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R21, R22, R30, R31, R33	5	10k	0402									C25744											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R23	1	33	0402									C25105											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R24, R25	2	27	0402									C25100											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R26, R27	2	DNF	0402					not fitted															
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R29	1	1k	0402																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R32, R34, R43, R44	4	3.3k	0402									C25890											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R35, R36, R39, R41	4	470	0402									C25117											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	R46, R47	2	100r	0402									C25076											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	S1	1	JS5208	sw_nav_5waySUPRA																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	SW1	1	btnBOOT	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	SW2	1	btnA	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	SW3	1	btnB	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	SW4	1	btnHand	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	U2	1	LD1117S33CTR	SOT-89-3									C81768											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	U3	1	PCF8523T	SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	U5	1	W25Q128JVS	SON50P300X200X60-9N									C2843335											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	U6	1	RP2350_60QFN	RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	U7	1	OPA1679	SOIC-14_3.9x8.7mm_P1.27mm									C2878631											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal_SMD_3225-4Pin_3.2x2.5mm									C20625731											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!bom.csv	BOM	Y2	1	Crystal DST310S 32.768KHz	Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!positions.csv	placement file	BT1, C1, C10, C11, C12, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C30, C31, C4, C5, C8, C9, D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D3, D4, D5, D6, D7, D8, DAC1, F1, F2, J1, J10, J14, J2, J3, J4, J5, J6, J7, J8, J9, L1, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R46, R47, R5, R6, R7, R8, R9, SW1, SW2, SW3, SW4, U2, U3, U5, U6, U7, Y1, Y2	118								top														
+jsenzel1/supra	hardware/board final for public/production/backups/supra-export-1-BOARD_2025-06-02_15-17-45.zip!positions.csv	placement file	S1	1								bottom														
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	BT1	1	Battery_Cell	BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	C1, C15, C17, C18, C19, C2, C20, C21, C22, C23, C24, C28, C3, C30, C31, C4, C5	17	100n	0402									C1525											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	C10, C11, C12, C29	4	10u	0402									C15525											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	C16, C25, C26, C27	4	4.7u	0402									C23733											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	C8, C9	2	27p	0402									C1557											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D1, D2	2	5819	D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D10, D11, D12, D13, D14, D15, D16, D17	8	BAT43W-V	D_SOD-323									C134399											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D18	1	Lselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D19	1	Rselect	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D3, D4	2	SM4001	D_SOD-123									C151781											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D5, D7	2	R2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D6	1	L2	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	D8	1	L1	LED_PLCC_2835									C7500124											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C108207											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	F1, F2	2	SMD0805P010TF polyfuse	0805									C20975											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J1	1	out 3	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J10, J6, J7, J9	4	AudioJack2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J14	1	out 1	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J2	1	out 2	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J3	1	USB_C_Receptacle_USB2.0	USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J4	1	Conn_02x05	PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J5	1	OLED DISP	PinSocket_1x04_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	J8	1	out 4	_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	L1	1	3.3u	L_pol_2016									C42411119											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R1, R10, R13, R14, R17, R20, R28, R4, R5, R6, R9	11	1k	0402									C11702											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R11, R15, R3, R7	4	400k	0805																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R12, R16, R2, R37, R38, R40, R42, R8	8	100k	0402									C25741											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R18, R19	2	5.1k	0402									C25905											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R21, R22, R30, R31, R33	5	10k	0402									C25744											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R23	1	33	0402									C25105											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R24, R25	2	27	0402									C25100											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R26, R27	2	DNF	0402					not fitted															
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R29	1	1k	0402																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R32, R34, R43, R44	4	3.3k	0402									C25890											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R35, R36, R39, R41	4	470	0402									C25117											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	R46, R47	2	100r	0402									C25076											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	S1	1	JS5208	sw_nav_5waySUPRA																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	SW1	1	btnBOOT	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	SW2	1	btnA	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	SW3	1	btnB	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	SW4	1	btnHand	SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	U2	1	LD1117S33CTR	SOT-89-3									C81768											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	U3	1	PCF8523T	SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	U5	1	W25Q128JVS	SON50P300X200X60-9N									C2843335											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	U6	1	RP2350_60QFN	RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	U7	1	OPA1679	SOIC-14_3.9x8.7mm_P1.27mm									C2878631											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal_SMD_3225-4Pin_3.2x2.5mm									C20625731											
+jsenzel1/supra	hardware/board final for public/production/bom.csv	BOM	Y2	1	Crystal DST310S 32.768KHz	Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	C1, C6, C7	3	100n	0402									C1525											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	C2, C3, C4, C5	4	100p	0402									C1546											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C478093											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	J1, J2	2	Conn_01x06_Pin	PinHeader_1x06_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	R1, R10, R13, R14, R2, R5, R6, R9	8	100K	0402									C25741											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	R11, R15, R3, R7	4	270K	0402									C170277											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	R12, R16, R4, R8	4	1K	0402									C11702											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm									C6963											
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!positions.csv	placement file	C1, C2, C3, C4, C5, C6, C7, DAC1, R1, R10, R11, R12, R13, R14, R15, R16, R2, R3, R4, R5, R6, R7, R8, R9, U1	25								top														
+jsenzel1/supra	hardware/board final for public/production/gerber.zip!positions.csv	placement file	J1, J2	2								bottom														
+jsenzel1/supra	hardware/board final for public/production/positions.csv	placement file	BT1, C1, C10, C11, C12, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C3, C30, C31, C4, C5, C8, C9, D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D3, D4, D5, D6, D7, D8, DAC1, F1, F2, J1, J10, J14, J2, J3, J4, J5, J6, J7, J8, J9, L1, R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R4, R40, R41, R42, R43, R44, R46, R47, R5, R6, R7, R8, R9, SW1, SW2, SW3, SW4, U2, U3, U5, U6, U7, Y1, Y2	118								top														
+jsenzel1/supra	hardware/board final for public/production/positions.csv	placement file	S1	1								bottom														
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	C29	1	10u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C15525						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	C18, C17, C30, C4, C24, C15, C22, C2, C23, C19, C3, C28, C5, C20, C31, C1, C21	17	100n	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C1525						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D4, D3	2	SM4001	Diode_SMD:D_SOD-123	2	0	yes	SMD		top			C151781						SOD-123					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J9, J6, J10, J7	4	AudioJack2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D14, D13, D15, D10, D11, D16, D12, D17	8	BAT43W-V	Diode_SMD:D_SOD-323	2	0	yes	SMD		top									SOD-323					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R8, R12, R2, R16	4	100k	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25741						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R7, R3, R11, R15	4	400k	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm	4	0	yes	SMD		top									SMD Crystal SERIES SMD3225/4 http://www.txccrystal.com/images/pdf/7m-accuracy.pdf, 3.2x2.5mm^2 package					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	U6	1	RP2350_60QFN	RP2350_60QFN_minimal:RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias	61	0	yes	SMD		top			C42411118						Raspberry Pi RP2350 QFN-60					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	U5	1	W25Q128JVS	W25Q16JVUXIQ:SON50P300X200X60-9N	9	0	yes	SMD		top			C2843335						<b>USON 2x3x0.6-mm</b><br>					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R35, R41, R36, R39	4	470	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25117						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D5, D7	2	R2	LED_SMD:LED_PLCC_2835	2	0	yes	SMD		top			C7500124						https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	BT1	1	Battery_Cell	Battery:BatteryHolder_Keystone_3000_1x12mm	2	0	yes	SMD		top			C964818						http://www.keyelco.com/product-pdf.cfm?p=777					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	SW4	1	btnHand	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									Generic 6mm SW tactile push button					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	DAC1	1	MCP4728	Package_SO:MSOP-10_3x3mm_P0.5mm	10	0	yes	SMD		top									MSOP, 10 Pin (https://www.jedec.org/system/files/docs/mo-187F.pdf variant BA), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	C16, C25, C27, C26	4	4.7u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C23733						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R21, R22	2	10k	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25744						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R37, R40, R42, R38	4	100K	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25741						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R32, R34, R43, R44	4	3.3k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		top			C25890						Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	C12, C10, C11	3	10u	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top									Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R27, R26	2	DNF	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD	not fitted	top									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	C9, C8	2	27p	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C1557						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R29	1	1k	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		top									Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R1, R14, R9, R5, R10, R4, R6, R17, R28, R13, R20	11	1k	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C11702						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D1, D2	2	5819	Diode_SMD:D_SOD-123	2	0	yes	SMD		top			C8598						SOD-123					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R23	1	33	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		top			C25105						Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	SW2	1	btnA	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									Generic 6mm SW tactile push button					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J3	1	USB_C_Receptacle_USB2.0	Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV	16	1	yes	SMD		top			C2988369						USB Type C, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2204071530_G-Switch-GT-USB-7010ASV_C2988369.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J4	1	Conn_02x05	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes	THT		top									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D19	1	Rselect	LED_SMD:LED_PLCC_2835	2	0	yes	SMD		top			C7500124						https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R25, R24	2	27	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		top			C25100						Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	U3	1	PCF8523T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top			C2651516						SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R18, R19	2	5.1k	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25905						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J5	1	OLED DISP	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	SW1	1	btnBOOT	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									Generic 6mm SW tactile push button					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R31, R30, R33	3	10K	Capacitor_SMD:C_0402_1005Metric	2	0	yes	SMD		top			C25744						Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	F1, F2	2	SMD0805P010TF polyfuse	Fuse:Fuse_0805_2012Metric	2	0	yes	SMD		top									Fuse SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	U2	1	LD1117S33CTR	Package_TO_SOT_SMD:SOT-89-3	3	0	yes	SMD		top	STMicroelectronics	LD1117S33CTR	C81768		497-1241-1-ND				SOT-89-3, http://ww1.microchip.com/downloads/en/DeviceDoc/3L_SOT-89_MB_C04-029C.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	R47, R46	2	100r	Resistor_SMD:R_0402_1005Metric	2	0	yes	SMD		top			C25076						Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D6	1	L2	LED_SMD:LED_PLCC_2835	2	0	yes	SMD		top			C7500124						https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	U7	1	OPA1679	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top			C2878631						SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	SW3	1	btnB	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									Generic 6mm SW tactile push button					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J8	1	out 4	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J1	1	out 3	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	L1	1	3.3u	RP2350_60QFN_minimal:L_pol_2016	2	0	yes	SMD		top			C42411119						Inductor with Polarity Marking 2016					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J14	1	out 1	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	J2	1	out 2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	Y2	1	Crystal DST310S 32.768KHz	Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm	2	0	yes	SMD		top			C93232						SMD Crystal FC-135 https://support.epson.biz/td/api/doc_check.php?dl=brief_FC-135R_en.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D18	1	Lselect	LED_SMD:LED_PLCC_2835	2	0	yes	SMD		top			C7500124						https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	D8	1	L1	LED_SMD:LED_PLCC_2835	2	0	yes	SMD		top			C7500124						https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_pcb	board	S1	1	JS5208	sw_nav_5waySUPRA:sw_nav_5waySUPRA	0	6	yes	THT		bottom	E-Switch				EG4561-ND									
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C15, C31, C28, C18, C17, C23, C30, C19, C24, C22, C1, C20, C21	13	100n	Capacitor_SMD:C_0402_1005Metric									C1525											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R24, R25	2	27	Resistor_SMD:R_0402_1005Metric									C25100											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R29	1	1k	Resistor_SMD:R_0402_1005Metric																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R30, R33, R31	3	10K	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	SW4	1	btnHand	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J1	1	out 3	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C16, C25, C26, C27	4	4.7u	Capacitor_SMD:C_0402_1005Metric									C23733											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C8, C9	2	27p	Capacitor_SMD:C_0402_1005Metric									C1557											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D19	1	Rselect	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D17, D11, D13, D14, D16, D15, D12, D10	8	BAT43W-V	Diode_SMD:D_SOD-323																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R18, R19	2	5.1k	Capacitor_SMD:C_0402_1005Metric									C25905											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R34, R43, R44, R32	4	3.3k	Resistor_SMD:R_0402_1005Metric									C25890											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	S1	1	JS5208	sw_nav_5waySUPRA:sw_nav_5waySUPRA							E-Switch				EG4561-ND									
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J7, J9, J6, J10	4	AudioJack2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R11, R3, R15, R7	4	400k	Capacitor_SMD:C_0805_2012Metric															Resistor					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C10, C12, C11	3	10u	Capacitor_SMD:C_0402_1005Metric																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R28, R20, R17	3	1k	Capacitor_SMD:C_0402_1005Metric									C11702											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D5, D7	2	R2	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C3, C5, C4, C2	4	100n	Capacitor_SMD:C_0402_1005Metric									C1525						Unpolarized capacitor					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R2, R12, R16, R8	4	100k	Capacitor_SMD:C_0402_1005Metric									C25741						Resistor					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R47, R46	2	100r	Resistor_SMD:R_0402_1005Metric									C25076											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J4	1	Conn_02x05	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R9, R13, R5, R14, R4, R6, R1, R10	8	1k	Capacitor_SMD:C_0402_1005Metric									C11702						Resistor					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R40, R38, R42, R37	4	100K	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	U7	1	OPA1679	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm									C2878631						Low-Distortion Audio Operational Amplifiers, SOIC-14/TSSOP-14					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R22, R21	2	10k	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D4, D3	2	SM4001	Diode_SMD:D_SOD-123																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	F2, F1	2	SMD0805P010TF polyfuse	Fuse:Fuse_0805_2012Metric																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D1, D2	2	5819	Diode_SMD:D_SOD-123									C8598											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J5	1	OLED DISP	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical															Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R36, R41, R39, R35	4	470	Capacitor_SMD:C_0402_1005Metric									C25117											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R27, R26	2	DNF	Resistor_SMD:R_0402_1005Metric					not fitted															
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	SW3	1	btnB	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	DAC1	1	MCP4728	Package_SO:MSOP-10_3x3mm_P0.5mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	U5	1	W25Q128JVS	W25Q16JVUXIQ:SON50P300X200X60-9N									C2843335											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J3	1	USB_C_Receptacle_USB2.0	Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	U3	1	PCF8523T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J2	1	out 2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	SW1	1	btnBOOT	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	U2	1	LD1117S33CTR	Package_TO_SOT_SMD:SOT-89-3							STMicroelectronics	LD1117S33CTR	C81768		497-1241-1-ND				IC REG LINEAR 3.3V 800MA SOT223					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	Y2	1	Crystal DST310S 32.768KHz	Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	C29	1	10u	Capacitor_SMD:C_0402_1005Metric									C15525											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	R23	1	33	Resistor_SMD:R_0402_1005Metric									C25105											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D18	1	Lselect	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	SW2	1	btnA	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	BT1	1	Battery_Cell	Battery:BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J8	1	out 4	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D8	1	L1	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	J14	1	out 1	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	U6	1	RP2350_60QFN	RP2350_60QFN_minimal:RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	D6	1	L2	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/board final for public/supra_board.kicad_sch	schematic	L1	1	3.3u	RP2350_60QFN_minimal:L_pol_2016									C42411119											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	C1, C6, C7	3	100n	0402									C1525											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	C2, C3, C4, C5	4	100p	0402									C1546											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C478093											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	J1, J2	2	Conn_01x06_Pin	PinHeader_1x06_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	R1, R10, R13, R14, R2, R5, R6, R9	8	100K	0402									C25741											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	R11, R15, R3, R7	4	270K	0402									C170277											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	R12, R16, R4, R8	4	1K	0402									C11702											
+jsenzel1/supra	hardware/panel final for public/production/bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm									C6963											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	C1, C6, C7	3	100n	0402									C1525											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	C2, C3, C4, C5	4	100p	0402									C1546											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	DAC1	1	MCP4728	MSOP-10_3x3mm_P0.5mm									C478093											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	J1, J2	2	Conn_01x06_Pin	PinHeader_1x06_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	R1, R10, R13, R14, R2, R5, R6, R9	8	100K	0402									C25741											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	R11, R15, R3, R7	4	270K	0402									C170277											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	R12, R16, R4, R8	4	1K	0402									C11702											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!bom.csv	BOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm									C6963											
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!positions.csv	placement file	C1, C2, C3, C4, C5, C6, C7, DAC1, R1, R10, R11, R12, R13, R14, R15, R16, R2, R3, R4, R5, R6, R7, R8, R9, U1	25								top														
+jsenzel1/supra	hardware/panel final for public/production/gerber.zip!positions.csv	placement file	J1, J2	2								bottom														
+jsenzel1/supra	hardware/panel final for public/production/positions.csv	placement file	C1, C2, C3, C4, C5, C6, C7, DAC1, R1, R10, R11, R12, R13, R14, R15, R16, R2, R3, R4, R5, R6, R7, R8, R9, U1	25								top														
+jsenzel1/supra	hardware/panel final for public/production/positions.csv	placement file	J1, J2	2								bottom														
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C15, C31, C28, C18, C17, C23, C30, C19, C24, C22, C1, C20, C21	13	100n	Capacitor_SMD:C_0402_1005Metric									C1525											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R24, R25	2	27	Resistor_SMD:R_0402_1005Metric									C25100											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R29	1	0	Resistor_SMD:R_0402_1005Metric																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R30, R33, R31	3	10K	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	SW4	1	btnHand	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J1	1	out 3	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C16, C25, C26, C27	4	4.7u	Capacitor_SMD:C_0402_1005Metric									C23733											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C8, C9	2	27p	Capacitor_SMD:C_0402_1005Metric									C1557											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D19	1	Rselect	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D17, D11, D13, D14, D16, D15, D12, D10	8	BAT43W-V	Diode_SMD:D_SOD-323																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R18, R19	2	5.1k	Capacitor_SMD:C_0402_1005Metric									C25905											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R34, R47, R43, R44, R32, R46	6	100r	Resistor_SMD:R_0402_1005Metric									C25076											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	S1	1	JS5208	4ms_Connector:sw_nav_5way							E-Switch				EG4561-ND									
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J7, J9, J6, J10	4	AudioJack2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R11, R3, R15, R7	4	400k	Capacitor_SMD:C_0805_2012Metric															Resistor					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C10, C12, C11	3	10u	Capacitor_SMD:C_0402_1005Metric																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R28	1	1k	Resistor_SMD:R_0402_1005Metric									C11702											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D5, D8	2	L1	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C3, C5, C4, C2	4	100nf	Capacitor_SMD:C_0402_1005Metric									C1525						Unpolarized capacitor					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R2, R12, R16, R8	4	100k	Capacitor_SMD:C_0402_1005Metric									C25741						Resistor					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J4	1	Conn_02x05	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R9, R13, R5, R14, R4, R6, R1, R10	8	1k	Capacitor_SMD:C_0402_1005Metric									C11702						Resistor					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R40, R38, R42, R37	4	100K	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U7	1	OPA1679	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm									C2878631						Low-Distortion Audio Operational Amplifiers, SOIC-14/TSSOP-14					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R22, R21	2	10k	Capacitor_SMD:C_0402_1005Metric									C25744											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D4, D3	2	SM4001	Diode_SMD:D_SOD-123									C151781											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U4	1	ESP32-PICO-D4	RPi_Pico:RPi_Pico_SMD_TH															RF Module, ESP32 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, external antenna, QFN-48					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	F2, F1	2	SMD0805P010TF polyfuse	Fuse:Fuse_0805_2012Metric																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D1, D2	2	5819	Diode_SMD:D_SOD-123									C8598											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J5	1	OLED DISP	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical															Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D7	1	R2	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R36, R41, R39, R35	4	470	Capacitor_SMD:C_0402_1005Metric									C25117											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R27, R26	2	DNF	Resistor_SMD:R_0402_1005Metric					not fitted															
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	SW3	1	btnB	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	DAC1	1	MCP4728	Package_SO:MSOP-10_3x3mm_P0.5mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	Y1	1	X322512MSB4SI (mini 12MhZ crystal)	Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U5	1	W25Q128JVS	Package_SO:SOIC-8_5.23x5.23mm_P1.27mm									C2843335											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J3	1	USB_C_Receptacle_USB2.0	Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV									C2988369											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R20, R17	2	1k	Capacitor_SMD:C_0402_1005Metric									C11702											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U3	1	PCF8523T	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C2651516											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J2	1	out 2	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	SW1	1	btnBOOT	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U2	1	LD1117S33CTR	Package_TO_SOT_SMD:SOT-89-3							STMicroelectronics	LD1117S33CTR	C81768		497-1241-1-ND				IC REG LINEAR 3.3V 800MA SOT223					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	Y2	1	Crystal DST310S 32.768KHz	Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm									C93232											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	C29	1	10u	Capacitor_SMD:C_0402_1005Metric									C25741											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	R23	1	33	Resistor_SMD:R_0402_1005Metric									C25105											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D18	1	Lselect	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	SW2	1	btnA	Button_Switch_THT:SW_PUSH_6mm																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	BT1	1	Battery_Cell	Battery:BatteryHolder_Keystone_3000_1x12mm									C964818											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J8	1	out 4	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	J14	1	out 1	Connector_Audio:_Jack_3.5mm_QingPu_JACK_ANCHOR																				
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	U6	1	RP2350_60QFN	RP2350_60QFN_minimal:RP2350-QFN-60-1EP_7x7_P0.4mm_EP3.4x3.4mm_ThermalVias									C42411118											
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	D6	1	L2	LED_SMD:LED_PLCC_2835									C7500124						Light emitting diode					
+jsenzel1/supra	hardware/panel final for public/supra-expor-1-PANEL.kicad_sch	schematic	L1	1	3.3u	RP2350_60QFN_minimal:L_pol_2016									C695126											

@@ -1,0 +1,27 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1055	adsr_v3.brd	board	1	C1	10u 16V	C1206K	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	C11	4u7	C1206K	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	C12	4u7	C0603K	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	C7	470n	C0603K	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	4	C8, C9, C3, C2	100n	C0603K	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	D1	1N4004 equiv	DO214AA	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	2	D4, D5	1N4148	SOD-323F	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	4	GATE_IN, GATE_THRU, PEAK_OUT, CV_OUT	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p1055	adsr_v3.brd	board	1	IC1	LM324D	SO14	chip	SMD			14	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	JP1	EURORACK PSU	2X05	panel hardware	THT			0	10	yes			top																	no			
+p1055	adsr_v3.brd	board	1	LED4	GATE_LED	LED5MM	panel hardware	THT			0	2	yes			bottom																	no			
+p1055	adsr_v3.brd	board	5	R1, R13, R15, R22, R23	1k	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	2	R10, R24	27k	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	4	R11, R14, R29, R30	10k	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	R18	39k	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	3	R19, R9, R6	100k	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	R2	100k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			bottom																	no			
+p1055	adsr_v3.brd	board	3	R3, R4, R5	1M	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			bottom																	no			
+p1055	adsr_v3.brd	board	2	SW1_TIME, SW2_TRIG	TL2285 L	TL2285_PCB	panel hardware	THT			0	6	yes			bottom																	no			
+p1055	adsr_v3.brd	board	1	T1	BC847	SOT23	other	SMD			3	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	SW_MANUAL	TL2285 Mom.	TL2285_PCB	panel hardware	THT			0	6	yes			bottom																	no			
+p1055	adsr_v3.brd	board	2	R8, R26	4k7	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	2	R16, R27	3k3	R0603	other	SMD			2	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	LED1	PEAK_LED	LED5MM	panel hardware	THT			0	2	yes			bottom																	no			
+p1055	adsr_v3.brd	board	1	IC2	4052D	SO16	chip	SMD			16	0	yes			top																	no			
+p1055	adsr_v3.brd	board	1	IC3	40106D	SO14	chip	SMD			14	0	yes			top																	no			

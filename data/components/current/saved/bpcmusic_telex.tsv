@@ -1,0 +1,161 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	0805L010	0805L															Fuses					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	1x03 MALE	1X03M															1x3 Header, Male	i2c Connectors; Standard Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	1x06 FEMALE	1X06F															1x6 Header, Female	Board Interconnects; Safe to Substutite Machined Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	1x06 MALE	1X06M															1x6 Header, Male	Board Interconnects; Safe to Substutite Machined Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	1x14 FEMALE	1X14F															1x14 Header, Female	Teensy Interconnects; Safe to Substitute Machined Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	1x14 MALE	1X14M															1x14 Header, Male	Teensy Interconnects; Safe to Substitute Machined Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	2x03 MALE	2x03M															2x3 Header, Male	Jumpers; Standard Headers				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	2x05 MALE	2x05M															5x2 Europower, Male	Europower Connector				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	ALPHA-9MMF2A	EVUF															B10K Pot shop alpha 9mm pots vertical t18	B10K Linear Potentiometer; I use the T18 Shaft. Synthrotek also carries these in the USA				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	Knobs & Caps	Small Black Skirted															Selco Knob shop intellijel style knobs	Small Black Skirted T18 Knob and Small Grey Caps				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	BAS70-04	SOT23															Schottky Diodes					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		10	.1u	0603-CAP															Capacitor; >=16V; 5%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	.01u	0603-CAP															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	4,700p	0603-CAP															Capacitor; >=16V; 5%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	1u	0603-CAP															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		2	10uf	1206-CAP															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	EURO_JACKS-7	WQP_PJ_301M															Thonkiconn 3.5mm shop 3 5mm jacks	"Thonkiconn"; don't forget to get the nut style of your choice. Erthenvar carries these in the USA.				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	LM4040A10IDBZR	DBZ_R-PDSO-G3															10V Reference					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	MCP1703CB	SOT23															5V Regulator					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		8	200k	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		4	33k	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	470	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	TEENSY 3.2	TEENSY 3.2															Teensy 3.2 products teensy 3 1	OSH Park has the best price on Teensy 3.2. Plus, they are purple which makes the TELEX sound better.				
+bpcmusic/telex	hardware/TELEXi/board/TELEXi-BOM.xlsx	BOM		1	MCP6004	SO14															Op Amp					
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	ADDRESS	1	MP3x2POGO_PINS	2X3_POGO	0	6	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C100, C112, C113, C105, C102, C103, C101, C114	8	100n	0603-CAP	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C111, C116, C115	3	1u	0603-CAP	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C109, C110	2	10uf	1206	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C1, C2	2	100n	0603-CAP	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C3	1	10n	0603-CAP	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C4	1	1u	0603-CAP	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	C108, C107, C106, C104	4	4.7n	0603-CAP	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	CV2, CV1, CV4, CV3	4	EURO_JACKS-7	WQP_PJ_301M	0	3	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	D100	1	BAS70-04	SOT23	3	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	F100, F101	2	0805L020	0805L	2	0	yes			bottom	Littelfuse	0805L020					OC_NEWARK: 05M2226 | OC_FARNELL: 1832107							
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	IC101	1	MCP6004	SO14	14	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	IC102	1	MCP1703CB	SOT23	3	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	IC100	1	LM4040A10IDBZR	DBZ_R-PDSO-G3	3	0	yes			bottom		LM4041A12IDBZR					OC_NEWARK: 58K5875 | OC_FARNELL: 1407949							
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	II1, II2	2	MO3PTH	1X03	0	3	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	POT4, POT3, POT2, POT1	4	ALPHA-9MMF2A	EVUF	0	5	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	POWER	1	10-Pin	POWER_10	0	10	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	R103, R107, R111, R101, R109, R102, R100, R112	8	200k	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	R106, R105, R110, R108	4	33k	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	R104	1	470	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	T-LEFT-F, T-LEFT-M, T-RIGHT-F, T-RIGHT-M	4		1X14	0	14	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	U$1	1	TEENSY3.1_ALL	TEENSY3.1_ALL	15	37	yes			top														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	S-LEFT-F, S-LEFT-M, S-RIGHT-M, S-RIGHT-F	4		1X06	0	6	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.brd	board	S1M, S2M, S1F, S2F	4		1X02	0	2	yes			bottom														
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	U$1	1		TEENSY3.1_ALL	15	37																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	FRAME2	1	Power and IO		0	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	II2, II1	2	MO3PTH	1X03	0	3																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	CV2, CV1, CV4, CV3	4		WQP_PJ_301M	0	3																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	IC102, D100	2		SOT23	3	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	IC100	1	LM4040A10IDBZR	DBZ_R-PDSO-G3	3	0						LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	R104	1	470	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	POWER	1	10-Pin	POWER_10	0	10																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	C113, C112, C105, C100, C102, C103, C101, C114, C1, C2	10	100n	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	C115, C116, C111, C4	4	1u	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	C110, C109	2	10uf	1206	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	T-LEFT-M, T-LEFT-F, T-RIGHT-M, T-RIGHT-F	4		1X14	0	14																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	F101, F100	2		0805L	2	0					Littelfuse	0805L020					OC_FARNELL: 1832107 | OC_NEWARK: 05M2226							
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	ADDRESS	1	MP3x2POGO_PINS	2X3_POGO	0	6																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	POT4, POT3, POT2, POT1	4		EVUF	0	5																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	R103, R111, R101, R109, R102, R100, R112, R107	8	200k	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	C108, C107, C106, C104	4	4.7n	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	R110, R108, R106, R105	4	33k	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	IC101	1	MCP6004	SO14	14	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	C3	1	10n	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	S-LEFT-F, S-LEFT-M, S-RIGHT-M, S-RIGHT-F	4		1X06	0	6																		
+bpcmusic/telex	hardware/TELEXi/board/Telex-I.sch	schematic	S1M, S2M, S1F, S2F	4		1X02	0	2																		
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	0805L010	0805L															Polyfuse Resettable PTC					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1x03 MALE	1x03M															1x3 Header, Male	i2c Connectors; Standard Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1x10 FEMALE	1x10F															1x10 Header, Female	Board Interconnects; Safe to Substutite Machined Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1x10 MALE	1x10M															1x10 Header, Male	Board Interconnects; Safe to Substutite Machined Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1x14 FEMALE	1x14F															1x14 Header, Female	Teensy Interconnects; Safe to Substitute Machined Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1x14 MALE	1x14M															1x14 Header, Male	Teensy Interconnects; Safe to Substitute Machined Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	2x03 MALE	2x03M															2x3 Header, Male	Jumpers; Standard Headers				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	2x05 MALE	2x05M															Europower 2x5	Europower Connector				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		4	74AHCT1G125DBV	SOT23-5															Single Bus Buffer Gate					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	BAS70-04	SOT23															Schottky Diodes					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		8	.1u	0603-CAP															Capacitor; >=16V; 5%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	.22u	0603-CAP															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	1u	0603-CAP															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		2	10uf	1206															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		4	180p	1206															Capacitor; >=16V; 1%	Substitue 110p if you plan to use a Teensy 3.6; Mouser PN 80-C1206C111J1G				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	3.3u	1206															Capacitor; >=16V; 10%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	DAC8564	SOP65P640X120-16N															DAC					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		8	EURO_JACKS-7	WQP_PJ_301M															Thonkiconn 3.5mm shop 3 5mm jacks	"Thonkiconn"; don't forget to get the nut style of your choice. Erthenvar carries these in the USA.				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		4	LED3MM WHITE	LED3MM															3MM White LED leds round leds 3mm leds white led 3mm white water clear ultra bright html	Forward Voltage(V): 3.2-3.4; Current(MA): 20; Luminous intensity(MCD): 14,000 - 16,000				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		4	LED3MM YELLOW	LED3MM															3MM Yellow LED leds round leds 3mm leds yellow led 3mm yellow html	Forward voltage(V): 2.0-2.3; Current(mA): 20;  Luminous intensity(MCD): 2,000 - 3,000				
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	LM4040A10IDBZR	DBZ_R-PDSO-G3															10V Reference					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	MCP1703AT-5002E/CB	SOT23															5V Regulator					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	470	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		8	10k	R0603															Resistor 1%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		8	120k	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		4	15k	R0603															Resistor .05%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		8	1k	R0603															Resistor .1%					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	REF02AU	SOIC127P600X175-8N															5V Voltage Reference					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	TEENSY3.1_ALL	TEENSY3.1_ALL															Teensy 3.2					
+bpcmusic/telex	hardware/TELEXo/board/TELEXo-BOM.xlsx	BOM		1	OPA4171	SO14															Op Amp					
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	CV1, CV2, CV3, CV4, TRA, TRB, TRC, TRD	8	EURO_JACKS-7	WQP_PJ_301M	0	3	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	CV1_LED, CV2_LED, CV3_LED, CV4_LED, TRD_LED, TRA_LED, TRB_LED, TRC_LED	8		LED3MM	0	2	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	D100	1	BAS70-04	SOT23	3	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	II2, II1	2	MO3PTH	1X03	0	3	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	IC100	1	MCP1703CB	SOT23	3	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	IC1	1	OPA4171	SO14	14	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	IC105, IC104, IC103, IC102	4	74AHCT1G125DBV	SOT23-5	5	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	IC101	1	LM4040A10IDBZR	DBZ_R-PDSO-G3	3	0	yes			bottom		LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	POWER	1	10-Pin	POWER_10	0	10	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R1, R2, R3, R4, R5, R6, R7, R8	8	10k	R0603	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R9, R10, R11, R12	4	10k2	R0603	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R101	1	470	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R20, R17, R16, R14	4	1k	R0603	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R19, R18, R15, R13, R21, R23, R22	7	81k6	R0603	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R105, R104, R103, R102	4	1k	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	R100	1	81k6	R0603	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	U$1	1	TEENSY3.1_ALL	TEENSY3.1_ALL	15	37	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	U100	1	REF02AU	SOIC127P600X175-8N	8	0	yes			bottom		REF02AU					Texas Instruments: 1702825 | Texas Instruments: 80K6133							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	U1	1	DAC8564IAPW	SOP65P640X120-16N	16	0	yes			top		DAC8564IAPW					Texas Instruments: 1536691 | Texas Instruments: 65M0703							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C108, C106, C109, C113, C112, C111, C100, C104	8	100n	0603-CAP	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C110, C101	2	1u	0603-CAP	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C1	1	220n	0603-CAP	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C107, C105	2	10uf	1206	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C103	1	3.3u	1206	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	T-LEFT-M, T-LEFT-F, T-RIGHT-M, T-RIGHT-F	4		1X14	0	14	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	LHDR_F, SHDR_F, SHDR_M, LHDR_M	4		1X10	0	10	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	F101, F100	2	0805L020	0805L	2	0	yes			bottom	Littelfuse	0805L020					OC_FARNELL: 1832107 | OC_NEWARK: 05M2226							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	ADDRESS	1	MP3x2POGO_PINS	2X3_POGO	0	6	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C4, C3, C2	3	82p	1206	2	0	yes			top														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	C102	1	82p	1206	2	0	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.brd	board	BRACE1M, BRACE1F, BRACE2M, BRACE2F	4		1X02	0	2	yes			bottom														
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	U100	1		SOIC127P600X175-8N	8	0						REF02AU					Texas Instruments: 1702825 | Texas Instruments: 80K6133							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	U$1	1		TEENSY3.1_ALL	15	37																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	U1	1		SOP65P640X120-16N	16	0						DAC8564IAPW					Texas Instruments: 1536691 | Texas Instruments: 65M0703							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	TRA_LED, TRB_LED, TRC_LED, TRD_LED, CV1_LED, CV2_LED, CV3_LED, CV4_LED	8		LED3MM	0	2																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	FRAME1	1	Teensy and DAC		0	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	FRAME2	1	Power and IO		0	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	II2, II1	2	MO3PTH	1X03	0	3																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	CV1, CV2, CV3, CV4, TRA, TRB, TRC, TRD	8		WQP_PJ_301M	0	3																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	IC100, D100	2		SOT23	3	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	IC1	1	OPA4171	SO14	14	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	R9, R10, R11, R12	4	10k2	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	R20, R17, R16, R14, R105, R104, R103, R102	8	1k	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	R19, R18, R15, R13, R21, R23, R100, R22	8	81k6	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	IC105, IC104, IC103, IC102	4		SOT23-5	5	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	IC101	1	LM4040A10IDBZR	DBZ_R-PDSO-G3	3	0						LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	R101	1	470	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8	8	10k	R0603	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	POWER	1	10-Pin	POWER_10	0	10																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C108, C106, C109, C113, C112, C111, C100, C104	8	100n	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C110, C101	2	1u	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C1	1	220n	0603-CAP	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C107, C105	2	10uf	1206	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C103	1	3.3u	1206	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	T-LEFT-M, T-LEFT-F, T-RIGHT-M, T-RIGHT-F	4		1X14	0	14																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	LHDR_F, SHDR_F, SHDR_M, LHDR_M	4		1X10	0	10																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	F101, F100	2		0805L	2	0					Littelfuse	0805L020					OC_FARNELL: 1832107 | OC_NEWARK: 05M2226							
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	ADDRESS	1	MP3x2POGO_PINS	2X3_POGO	0	6																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	C4, C3, C2, C102	4	82p	1206	2	0																		
+bpcmusic/telex	hardware/TELEXo/board/Telex-O.sch	schematic	BRACE1M, BRACE1F, BRACE2M, BRACE2F	4		1X02	0	2																		

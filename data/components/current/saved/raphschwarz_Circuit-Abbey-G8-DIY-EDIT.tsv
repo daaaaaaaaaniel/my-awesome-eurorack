@@ -1,0 +1,142 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C1		18p	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C2		18p	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C3		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C4		1n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C5		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C6		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C7		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C8		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C9		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C10		22u 25V	PANASONIC_C															POLARIZED CAPACITOR, American symbol					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C11		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C12		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C13		22u 25V	PANASONIC_C															POLARIZED CAPACITOR, American symbol					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C14		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C15		100p	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C16		100p	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C17		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C18		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C19		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C20		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	C21		100n	C0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	D1		BAS40-04	SOT23															Silicon Schottky Diodes					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	D2		BAS40-04	SOT23															Silicon Schottky Diodes					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	D3		BAS40-04	SOT23															Silicon Schottky Diodes					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	D4		SS14	SMA-DO214AC															SS14 Schottky diode					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	D5		SS14	SMA-DO214AC															SS14 Schottky diode					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	J1		MA02-1-OCT	MA02-1-OCT																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	J3			MA05-2															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	JP1		AVR-ISP-6VERT	AVR-ISP-6															AVR ISP-6 Serial Programming Header					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	Q1		20M	TXC_7A										717-7A-20.000MAAJ-T					Crystal 5x3.2 SMD					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R1		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R2		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R3		0R0	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R4		0R0	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R5		0R0	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R6		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R7		2K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R8		2K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R9		2K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R10		100K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R11		30K1	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R12		1K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R13		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R14		20K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R15		20K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R16		2K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R17		1	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R18		1	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R19		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R20		10K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	R21		100K	R0603																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN1		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN2		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN3		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN4		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN5		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	RN6		1.8K	CTS742C083															Chip Resistor Array 4 Single Resistor					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	SV1			MA05-2															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	SV2			MA08-OCT															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	SV3			MA08-OCT															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	SV4			MA08-OCT															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	SV5			MA08-OCT															PIN HEADER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U1		74HC595	TSSOP16															8-bit SHIFT REGISTER, output latch					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U2		ATMEGA164-20M	MLF44															MICROCONTROLLER					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U3		74HC595	TSSOP16															8-bit SHIFT REGISTER, output latch					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U4		74HC595	TSSOP16															8-bit SHIFT REGISTER, output latch					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U5		74LVC1G14	SOT23-5L																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U6		74LVC2G14DBV	SOT23-6																				
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U7		OPA171	SOT23-5								AD8031ARTZ-REEL7					OC_FARNELL: 1660972 | OC_NEWARK: 84R8399		2.7 V, 800 ?A, 80 MHz Rail-to-Rail I/O Amplifiers					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U8		LM4040C25IDBZR	DBZ_R-PDSO-G3								LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875		PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U9		78L05F	SOT89															POSITOIV-VOLTAGE REGULATORS					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U10		74HC595	TSSOP16															8-bit SHIFT REGISTER, output latch					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8 BOM.xlsx	BOM	U11		74244	TSSOP20															Octal BUFFER and LINE DRIVER, 3-state					
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	WP115VEGW	WP115VEGW	0	3	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).brd	board	SV1, SV2, SV3, SV4	4		MA08-OCT	0	8	yes			bottom														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).brd	board	J-14, J-13, J-4, J-7, J-11, J-12, J-15, J-3, J-6, J-1, J-2	11	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).brd	board	S1	1		SPARKFUN_TACTILE-PTH	0	4	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).sch	schematic	FRAME1	1			0	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		WP115VEGW	0	3																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).sch	schematic	SV1, SV2, SV3, SV4	4		MA08-OCT	0	8																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).sch	schematic	J-14, J-13, J-4, J-7, J-11, J-12, J-15, J-3, J-6, J-1, J-2	11		WQP-PJ301M-12_JACK	0	3																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8CntlA (109,5x19).sch	schematic	S1	1		SPARKFUN_TACTILE-PTH	0	4																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U1, U3, U4, U10	4	74HC595	TSSOP16	16	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	RN1, RN2, RN3, RN4, RN5, RN6	6	1.8K	CTS742C083	8	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R9, R16, R7, R8	4	2K	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	D1, D3, D2	3	BAS40-04	SOT23	3	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R11	1	30K1	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R13, R2, R1, R6, R19, R20	6	10K	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R14, R15	2	20K	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R12	1	1K	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R10, R21	2	100K	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U7	1	OPA171	SOT23-5	5	0	yes			top		AD8031ARTZ-REEL7					OC_FARNELL: 1660972 | OC_NEWARK: 84R8399							
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	C4	1	1n	C0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	C2, C1	2	18p	C0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	C3, C7, C8, C9, C11, C14, C12, C5, C6, C17, C18, C19, C20, C21	14	100n	C0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R3, R5, R4	3	0R0	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	SV1, J3	2		MA05-2	0	10	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	C13, C10	2	22u 25V	PANASONIC_C	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	R18, R17	2	1	R0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	D5, D4	2	SS14	SMA-DO214AC	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U9	1	78L05F	SOT89	4	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U8	1	LM4040C25IDBZR	DBZ_R-PDSO-G3	3	0	yes			top		LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	J1	1	MA02-1-OCT	MA02-1-OCT	0	2	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U5	1	74LVC1G14	SOT23-5L	5	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	JP1	1	AVR-ISP-6VERT	AVR-ISP-6	0	6	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	SV2, SV3, SV4, SV5	4		MA08-OCT	0	8	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	C15, C16	2	100p	C0603	2	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U6	1	74LVC2G14DBV	SOT23-6	6	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	IC1	1	ATMEGA164	TQFP44	44	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	Y1	1		HC49U-V	0	2	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).brd	board	U11	1	TR-GATES_74244	TR-GATES_TSSOP20	20	0	yes			top														
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U1, U3, U4, U10	4	74HC595	TSSOP16	16	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	RN1, RN2, RN3, RN4, RN5, RN6	6	1.8K	CTS742C083	8	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R9, R16, R7, R8	4	2K	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	D1, D3, D2	3		SOT23	3	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R11	1	30K1	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R13, R2, R1, R6, R19, R20	6	10K	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R14, R15	2	20K	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R12	1	1K	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R10, R21	2	100K	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U7	1	OPA171	SOT23-5	5	0						AD8031ARTZ-REEL7					OC_FARNELL: 1660972 | OC_NEWARK: 84R8399							
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	C4	1	1n	C0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	FRAME2, FRAME1	2			0	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	C2, C1	2	18p	C0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	C3, C7, C8, C9, C11, C14, C12, C5, C6, C17, C18, C19, C20, C21	14	100n	C0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R3, R5, R4	3	0R0	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	SV1, J3	2		MA05-2	0	10																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	C13, C10	2	22u 25V	PANASONIC_C	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	R18, R17	2	1	R0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	D5, D4	2	SS14	SMA-DO214AC	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U9	1		SOT89	4	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U8	1	LM4040C25IDBZR	DBZ_R-PDSO-G3	3	0						LM4041A12IDBZR					OC_FARNELL: 1407949 | OC_NEWARK: 58K5875							
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	J1	1		MA02-1-OCT	0	2																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U5	1		SOT23-5L	5	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	JP1	1		AVR-ISP-6	0	6																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	SV2, SV3, SV4, SV5	4		MA08-OCT	0	8																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	C15, C16	2	100p	C0603	2	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U6	1		SOT23-6	6	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	IC1	1	ATMEGA164	TQFP44	44	0																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	Y1	1		HC49U-V	0	2																		
+raphschwarz/Circuit-Abbey-G8-DIY-EDIT	G8MainA (99,5x31).sch	schematic	U11	1		TR-GATES_TSSOP20	20	0																		

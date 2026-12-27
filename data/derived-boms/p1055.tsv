@@ -1,0 +1,27 @@
+board	qty	references	value	footprint
+adsr_v3	1	C1	10u 16V	rcl:C1206K
+adsr_v3	4	C2, C3, C8, C9	100n	rcl:C0603K
+adsr_v3	1	C7	470n	rcl:C0603K
+adsr_v3	1	C11	4u7	rcl:C1206K
+adsr_v3	1	C12	4u7	rcl:C0603K
+adsr_v3	4	CV_OUT, GATE_IN, GATE_THRU, PEAK_OUT	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK
+adsr_v3	1	D1	1N4004 equiv	diode:DO214AA
+adsr_v3	2	D4, D5	1N4148	adafruit:SOD-323F
+adsr_v3	1	IC1	LM324D	linear:SO14
+adsr_v3	1	IC2	4052D	40xx:SO16
+adsr_v3	1	IC3	40106D	40xx:SO14
+adsr_v3	1	JP1	EURORACK PSU	pinhead:2X05
+adsr_v3	1	LED1	PEAK_LED	led:LED5MM
+adsr_v3	1	LED4	GATE_LED	led:LED5MM
+adsr_v3	5	R1, R13, R15, R22, R23	1k	rcl:R0603
+adsr_v3	1	R2	100k	pot-alps:ALPS_POT_VERTICAL
+adsr_v3	3	R3, R4, R5	1M	pot-alps:ALPS_POT_VERTICAL
+adsr_v3	3	R6, R9, R19	100k	rcl:R0603
+adsr_v3	2	R8, R26	4k7	rcl:R0603
+adsr_v3	2	R10, R24	27k	rcl:R0603
+adsr_v3	4	R11, R14, R29, R30	10k	rcl:R0603
+adsr_v3	2	R16, R27	3k3	rcl:R0603
+adsr_v3	1	R18	39k	rcl:R0603
+adsr_v3	2	SW1_TIME, SW2_TRIG	TL2285 L	lb_devs:TL2285_PCB
+adsr_v3	1	SW_MANUAL	TL2285 Mom.	lb_devs:TL2285_PCB
+adsr_v3	1	T1	BC847	transistor:SOT23

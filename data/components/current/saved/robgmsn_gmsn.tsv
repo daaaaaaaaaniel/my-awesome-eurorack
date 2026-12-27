@@ -1,0 +1,121 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	C1, C6, C2	3	47nF	C025-024X044	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	C7	1	1uF	C050-024X044	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	CP1, CP2	2	10u	SANYO-OSCON_D	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	D1, D2	2	1N4001	DO-41	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	TONE	1	5k	POTENTIOMETER_9MM	0	5	yes			bottom														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	IC1	1	TL072	DIL08	0	8	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	OUT, IN	2	SOCKET_MONO_3.5MMPJ301M-12	PJ301M-12	0	3	yes			bottom														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	JP1	1	HEADER2X5SHD	2X5-SHROUDED	0	10	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R1	1	470R	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R10, R11, R12, R13	4	100k	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R3	1	1M	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R4	1	27	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R5, R6	2	12k	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R8, R9	2	470k	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	GAIN	1	10k	POTENTIOMETER_9MM	0	5	yes			bottom														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	V1	1	12AX7	12AX7	0	9	yes			bottom														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	VOLUME	1	100k	POTENTIOMETER_9MM	0	5	yes			bottom														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	C3, C4	2	100nF	C025-024X044	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	U$1	1		LMNC_LOGO	0	0	no			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	C5	1	100pF	C025-024X044	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R2	1	47k	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	V2	1	VTL5C-2	VTL5C-2	0	5	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	R7	1	1k	0207/10	0	2	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	Q1	1		SOT23	3	0	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.brd	board	GAIN_CV	1	SOCKET_MONO_3.5MMPJ301M-12	PJ301M-12	0	3	yes			top														
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R1	1	470R	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R3	1	1M	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R4	1	27	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R5, R6	2	12k	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	IC1	1	TL072	DIL08	0	8																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	OUT, IN, GAIN_CV	3		PJ301M-12	0	3																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	VOLUME	1	100k	POTENTIOMETER_9MM	0	5																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	GAIN	1	10k	POTENTIOMETER_9MM	0	5																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	TONE	1	5k	POTENTIOMETER_9MM	0	5																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	V1	1	12AX7	12AX7	0	9																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R8, R9	2	470k	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	C6, C1, C2	3	47nF	C025-024X044	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	C7	1	1uF	C050-024X044	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	D1, D2	2	1N4001	DO-41	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	CP1, CP2	2	10u	SANYO-OSCON_D	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R10, R11, R12, R13	4	100k	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	C3, C4	2	100nF	C025-024X044	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	C5	1	100pF	C025-024X044	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R2	1	47k	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	V2	1		VTL5C-2	0	5																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	R7	1	1k	0207/10	0	2																		
+robgmsn/gmsn	LMNC/safetyValve/Safety Valve.sch	schematic	Q1	1		SOT23	3	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	1, 10, 11, 12, 2, 3, 4, 5, 6, 7, 8	11	PB6149L-5	PB6149L	0	6	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	9	1	PB6149L-5	PB6149L	0	6	yes			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	TRIG_OUT, CV_IN, CV_OUT	3	S_JACK	S_JACK	0	3	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	GLIDE	1	100K	POT	0	5	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	LED1	1		LED5MM	0	2	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	U$1	1		GMSN!_LOGO	0	0	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser Panel.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	1, 10, 11, 12, 2, 3, 4, 5, 6, 7, 8, 9	12	PB6149L-5	PB6149L	0	6	yes			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	C1, C2	2	22p	C0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	C10, C11, C12, C13, C14, C15, C3, C7, C8	9	100nF	C0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	C26, C4, C5	3	10uF	153CLV-0505	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	C6	1	47p	C0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	C9	1	10nF	C0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	D1, D2	2	STTH102A	SMADIODE	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	D10, D11, D12, D13, D14, D3, D4, D5, D6, D7, D8, D9	12	1N914	DO-41	0	2	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	TRIG_OUT, CV_IN, CV_OUT	3	PJ301M-12	PJ301M-12	0	3	yes			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	GLIDE	1	100k	POTENTIOMETER_9MM	0	5	yes			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	ISP1	1	HEADER2X3-6	AVRISP	0	6	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	JP1	1	HEADER2X5SHD	2X5-SHROUDED	0	10	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	JP2	1	HEADER1X2PTH	1X02	0	2	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	LED1	1	5mm	LED5MM	0	2	yes			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	Q1	1	20MHz	HC49UP	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R1	1	200R	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R10, R11, R14, R9	4	100k	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R12, R13	2	49k9	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R15, R16, R17, R18, R2, R3	6	10k	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R19, R20, R21	3	100R	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R4	1	0R	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R5	1	1k5	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R6, R7	2	1M	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	R8	1	1k	R0805	2	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	TR1	1	10k	TRIMMER_TH	0	3	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC6	1	MCP4921	SOIC8	8	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC5	1	MCP3202	SOIC--8	8	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC4	1	ATMEGA328P	TQFP32-08	32	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	U$1	1		GMSN!_LOGO	0	0	no			bottom														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC1	1	BA178M05FP	TO252	3	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC2	1	TL072	SO08	8	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.brd	board	IC3	1	TL074	SO14	14	0	yes			top														
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC4	1	ATMEGA328P	TQFP32-08	32	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	Q1	1	20MHz	HC49UP	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	C1, C2	2	22p	C0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	ISP1	1		AVRISP	0	6																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	D1, D2	2	STTH102A	SMADIODE	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	C4, C5, C26	3	10uF	153CLV-0505	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC6	1	MCP4921	SOIC8	8	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC5	1	MCP3202	SOIC--8	8	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R1	1	200R	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	GLIDE	1	100k	POTENTIOMETER_9MM	0	5																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	C3, C7, C8, C10, C11, C12, C13, C14, C15	9	100nF	C0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R2, R3, R15, R16, R17, R18	6	10k	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	C6	1	47p	C0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	TR1	1	10k	TRIMMER_TH	0	3																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R4	1	0R	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	CV_OUT, TRIG_OUT, CV_IN	3	PJ301M-12	PJ301M-12	0	3																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	LED1	1	5mm	LED5MM	0	2																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R5	1	1k5	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R6, R7	2	1M	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R8	1	1k	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R9, R10, R11, R14	4	100k	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	C9	1	10nF	C0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R12, R13	2	49k9	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	JP2	1	HEADER1X2PTH	1X02	0	2																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12	12	PB6149L-5	PB6149L	0	6																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	12	1N914	DO-41	0	2																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	R19, R20, R21	3	100R	R0805	2	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC1	1	BA178M05FP	TO252	3	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC2	1	TL072	SO08	8	0																		
+robgmsn/gmsn	pureModular/pureQuantiser/Pure Quantiser.sch	schematic	IC3	1	TL074	SO14	14	0																		

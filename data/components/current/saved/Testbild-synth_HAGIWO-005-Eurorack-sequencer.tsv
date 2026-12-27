@@ -1,0 +1,52 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	C1	1																	10u					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	C2,C3	2																	220p					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	D1,D2	2																	BAT43					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	J3,J4,J11	3																	CLOCK_IN, GATE_OUT, V_OUT					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	LED1,LED2	2																	GATE_LED, OUT_ELD					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	MAIN,SUB	2																	100k					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	P1	1																	PWR					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	R1,R2,R3,R4,R11	5																	470					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	R5,R6	2																	330					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	U1	1																	ARDUINO_NANO					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	U2	1																	MCP4911-EP					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	BOM.csv	BOM	U3	1																	Switch					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/panel/hagiwo_genseq.kicad_pcb	board	G***, G***, G***, G***	4	LOGO	LOGO	0	0				top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/panel/hagiwo_genseq.kicad_pcb-bak	board	G***, G***, G***, G***	4	LOGO	LOGO	0	0				top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	R7	1	100k	R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	D1, D2	2	BAT43	D_DO-35_SOD27_P7.62MM_HORIZONTAL	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	R11, R1	2	470	R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	C2, C3	2	220p	RAD-0.1	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	U2	1	MCP4911-EP	DIP8	0	8	yes			top									10-Bit DAC with SPI Interface, 8-Pin PDIP, Extended Temperature					
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	J11	1	V_OUT	THONKICONN_1	0	3	yes			top										Thonk				
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	J3	1	CLOCK_IN	THONKICONN_1	0	3	yes			top										Thonk				
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	J4	1	GATE_OUT	THONKICONN_1	0	3	yes			top										Thonk				
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	LED1	1	GATE_LED	LED 5MM	0	2	yes			top		LED 5MM												
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	C1	1	10u	CAP-D4.0×F1.5	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	SUB, MAIN	2	100k	R09-5KΩ	0	5	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	U3	1	Switch	SWITCH	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	LED2	1	OUT_LED	LED 5MM	0	2	yes			top		LED 5MM												
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	R3	1	470	R_AXIAL-0.3	0	2	yes			bottom														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	5V	1	HDR-F-2.54_1x3	HDR-F-2.54_1X3	0	3	yes			bottom			C146690											
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	P18	1	PWR	HDR-IDC-2.54-2X8P	0	16	yes			bottom	BOOMELE	IDC Box 2.54mm 2X5P	C5665											
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	R2, R4	2	1k	R_AXIAL-0.3	0	2	yes			bottom														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	U1	1	ARDUINO_NANO	ARDUINO_NANO_WITHMOUNTINGHOLES	0	30	yes			bottom														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_easyedav1_1.json	board	R5, R6	2	2.2k	R_AXIAL-0.3	0	2	yes			bottom														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	R7	1	100k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	D1, D2	2	BAT43	easyeda:D_DO-35_SOD27_P7.62MM_HORIZONTAL	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	R11, R1, R3	3	470	easyeda:R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	C2, C3	2	220p	easyeda:RAD-0.1	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	U2	1	MCP4911-EP	easyeda:DIP8	0	8	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	J11	1	V_OUT	easyeda:THONKICONN_1	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	J3	1	CLOCK_IN	easyeda:THONKICONN_1	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	J4	1	GATE_OUT	easyeda:THONKICONN_1	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	LED1	1	GATE_LED	easyeda:LED 5MM	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	C1	1	10u	easyeda:CAP-D4.0×F1.5	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	SUB, MAIN	2	100k	easyeda:R09-5KΩ	0	5	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	U3	1	Switch	easyeda:SWITCH	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	LED2	1	OUT_LED	easyeda:LED 5MM	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	5V	1	HDR-F-2.54_1x3	easyeda:HDR-F-2.54_1X3	0	3	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	P18	1	PWR	easyeda:HDR-IDC-2.54-2X8P	0	16	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	R2, R4	2	1k	easyeda:R_AXIAL-0.3	0	2	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	U1	1	ARDUINO_NANO	easyeda:ARDUINO_NANO_WITHMOUNTINGHOLES	0	31	yes			top														
+Testbild-synth/HAGIWO-005-Eurorack-sequencer	design files/pcb/main_pcb_v1_1.kicad_pcb	board	R5, R6	2	2.2k	easyeda:R_AXIAL-0.3	0	2	yes			top														

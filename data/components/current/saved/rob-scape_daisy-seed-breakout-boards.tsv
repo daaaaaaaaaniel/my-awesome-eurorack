@@ -1,0 +1,27 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	J1,J3,J4,J5	4	HDR-M-2.54_1x4	HDR-M-2.54_1X4									C124378											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	C9,C18	2	100uF	CAP-TH_BD8.0-P3.50-D1.0-FD							ValuePro	50V 100uF 8X12	C2749											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	U3	1	B2405S-1WR2	PWRM-TH_B2405S-1WR2							MORNSUN	B2405S-1WR2	C91808											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	J2	1	HDR-M-2.54_2x5	HDR-M-2.54_2X5									C178292											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	C1,C5,C10,C11,C16,C17	6	47pF	C0603_MINIMAL							SAMSUNG	CL10C470JB8NNNC	C1671											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	C2,C6	2	560pF	C0603_MINIMAL							SAMSUNG	CL10C561JB8NNNC	C55393											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	C3,C4,C13,C15	4	100nF	C0603_MINIMAL							YAGEO	CC0603KRX7R9BB104	C14663											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	C7,C20,C21,C23,C24	5	10uF	C1206_MINIMAL							Samsung Electro-Mechanics	CL31A106KBHNNNE	C13585											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	D2,D3	2	B5819W_C8598	SOD-123_L2.8-W1.8-LS3.7-RD							CJ	B5819W	C8598											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	L1,L2	2	2.2uH	L0603_MINIMAL							TDK	MLZ1608A2R2WT000	C76797											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	R1,R3,R4,R6,R8,R9,R11,R14,R18,R22,R24,R26	12	100K	R0603_MINIMAL							UniOhm	0603WAF1003T5E	C25803											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	R2,R7,R15,R25	4	10K	R0603_MINIMAL							Uniroyal Elec	0603WAF1002T5E	C25804											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	R5,R10,R21,R27	4	1K	R0603_MINIMAL							UniOhm	0603WAF1001T5E	C21190											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-dcdc-opamps/BOM_seed_power_opamps_2025-08-29.csv	BOM	U2,U5	2	TL084CPWR	TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL							TL074CPWR		C96507							TI				
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	J4,J2	2	HDR-M-2.54_1x4	HDR-M-2.54_1X4									C124378											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	J3,J1	2	HDR-M-2.54_1x8	HDR-M-2.54_1X8									C190820											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	J5	1	HDR-M-2.54_1x3	HDR-M-2.54_1X3									C180248											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	J7	1	HDR-M-2.54_1x2	HDR-M-2.54_1X2									C124375											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	C1,C2,C3,C4,C5,C6,C8,C9,C10,C11,C12,C7	12	100nF	C0603_MINIMAL							YAGEO	CC0603KRX7R9BB104	C14663											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	R1,R2,R3,R4,R13,R14,R15,R16	8	33K	R0603_MINIMAL							UniOhm	0603WAF3302T5E	C4216											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	R5,R7,R10,R12,R17,R19,R22,R24	8	200K	R0603_MINIMAL							Uniroyal Elec	0603WAF2003T5E	C25811											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	R6,R8,R9,R11,R18,R20,R21,R23	8	100K	R0603_MINIMAL							UniOhm	0603WAF1003T5E	C25803											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	R25	1	2.2K	R0603_MINIMAL							Uniroyal Elec	0603WAF2201T5E	C4190											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	U1,U2	2	MCP6004-I/SL	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL							MICROCHIP(美国微芯)	MCP6004-I/SL	C1346056											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	U3	1	CD74HC4051M96	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL							TI(德州仪器)	CD74HC4051M96	C132065											
+rob-scape/daisy-seed-breakout-boards	daisy-seed-mcp6004-mux/BOM_8Mux_8cvins_0-3.3V_2025-08-29.csv	BOM	U4	1	LM4040C10IDBZR	SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR							Texas Instruments	LM4040C10IDBZR	C201738											

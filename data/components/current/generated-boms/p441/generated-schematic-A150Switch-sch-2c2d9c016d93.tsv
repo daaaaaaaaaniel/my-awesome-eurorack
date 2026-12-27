@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	8	J?, J?, J?, J?, J?, J?, J?, J?	AudioJack2_Dual_Switch		panel hardware	THT																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	2	C?, C?	100n		other	unknown																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	2	C?, C?	10uf		other	unknown																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	2	D?, D?	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	other	THT																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	4	D?, D?, D?, D?	LED		panel hardware	unknown																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	10	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?			other	unknown																									no			
+p441	LearningCircuits/A150Switch/A150Switch.sch	schematic	1	J?	Conn_02x05_Odd_Even		panel hardware	unknown																									no			

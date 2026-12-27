@@ -1,0 +1,58 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	D1, D2, D3, D4, D6, D7, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18	16	1N4148	SOD-80_L3.5-W1.5-FD																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	H1, H2, H3, H4, H5, H6, H7, H8, H9	9	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M															connectors sockets pin headers 5 pin 2 00 mm single row female pin header html					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	EVENS-OUT, HALFCLK-OUT, MAIN-OUT, ODDS-OUT, CLK1	5	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	HOLD, OCT	2	SUBMINI_SPDT	SUBMINI_TOGGLE ON-ON																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	Q1	1	2N3904(TO-92)	TO92																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	R2, R4, R6, R8, R9, R11, R13, R15	8	3.3k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	R1, R3, R5, R7, R10, R12, R14, R16	8	4.7k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	R56	1	10k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	R57	1	100k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	S1, S2, S3, S4, S5, S6, S7, S8	8	DPDT-LED-PUSHBUTTON	DPDT-LED-PUSHBUTTON															ProductDetail Well Buying PS004 L22NPR1AXTURXX qs QTW8DiaQKovyZsGb58sYPQ 3D 3D					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	UPDOWN	1	Submini DPDT On-Off-On	SUBMINI TOGGLE SWITCH DPDT ON-OFF-ON																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	B100k	9MM_SNAP-IN_POT T-18																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v3-pushbuttons.csv	BOM		8	knobs	Slim T-18 Knob															shop tall trimmer toppers					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	H1, H2, H3, H4, H5, H6, H7, H8, H9	9	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-M															connectors sockets pin headers 5 pin 2 00 mm single row female pin header html					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	HOLD, OCT	2	SUBMINI_SPDT	SUBMINI_TOGGLE ON-ON																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	LED_2X5MM_BICOLOR-CMN-CAT	KINGBRIGHT-WP119EGWT-2X5-BICOLOR-LED															ProductDetail Kingbright WP119EGWT qs DkZGzo4b 252BTL9k4hr3wAL0g 3D 3D					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	EVENS-OUT, HALFCLK-OUT, MAIN-OUT, ODDS-OUT, CLK1	5	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	Q1	1	2N3904(TO-92)	TO92																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16	16	1k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	R56	1	10k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	R57	1	100k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	S1, S2, S3, S4, S5, S6, S7, S8	8	Submini DPDT On-On	SUBMINI TOGGLE SWITCH DPDT ON-ON																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	UPDOWN	1	Submini DPDT On-Off-On	SUBMINI TOGGLE SWITCH DPDT ON-OFF-ON																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	B100k	9MM_SNAP-IN_POT T-18																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-io-v4-toggles.csv	BOM		8	knobs	Slim T-18 Knob															shop tall trimmer toppers					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C2	1	56nF	C0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C32	1	0.33uF	C0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C33	1	0.01uF	C0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C47, C48	2	10uF	CAP-D5.0XF2.0																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C49, C54	2	100pF	C0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	C1, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C25, C26, C42, C43, C44, C59	21	0.1uF	C0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	D5, D8	2	1N5819	DO-41																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	D19, D20, D21, D22, D23, D24, D25, D26, D27	9	1N4148	SOD-80_L3.5-W1.5-FD																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	F7, F8	2	Ferrite	7MM_RESISTOR																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	H1, H2, H3, H4, H5, H6, H7, H8, H9	9	X4611WV-05I-C28D40	HDR-TH_5P-P2.00-V-F															connectors sockets pin headers 5 pin 2 00 mm single row female pin header html					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	P1	1	HDR-IDC-2.54-2X4P	IDC-TH_8P-P2.54-V-R2-C4-S2.54																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	P2	1	HDR-IDC-2.54-2X3P	IDC-TH_6P-P2.54_C11214																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	P4	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	R17, R18, R19, R20, R21, R23, R24, R25, R26, R27, R28, R30, R46	13	100k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	R22	1	47k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	R29, R45	2	150k	R0805																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U1, U2	2	CD4070BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U1D, U2D, U9D	3	TL074_SMD	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U11	1	CD4042BM96	SOP-16_L10.0-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U13	1	CD4081BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U14	1	L78L05ACZTR	TO-92-3_L4.8-W3.7-P2.54-L																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U16	1	TL072IDT	SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U17	1	DG408DY-E3	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U15, U18	2	CD40106BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U19	1	DG409DY-E3	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U12, U25	2	CD4013BM96	SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U26	1	CD4532BM96	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U27	1	CD4028BM96	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	U28	1	CD4029BM96	SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM	VR1, VR5	2	10k	PV36W-MULTITURN-TRIMMER																				
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM		1	Standoff	1/4” 4-40															ProductDetail 761 2053 440 AL 7					
+508-loop-detected/bounce-sequencer	fixed-BOM_bounce-sequencer-v2-mainboard.csv	BOM		2	Screw	3/16” 4-40																				

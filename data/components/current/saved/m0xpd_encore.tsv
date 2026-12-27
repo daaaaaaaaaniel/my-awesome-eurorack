@@ -1,0 +1,220 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+m0xpd/encore	FrontPanel/encore.kicad_pcb	board	G***, G***, G***	3	LOGO	Graphics:pot_scale_centre	0	0			board only | not in BOM | not in placement file	top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	R4, R5, R6, R7	4	470	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	SK4, SK5, SK6, SK7, SK8, SK9, SK10, SK1, SK2, SK3	10	THONKICONN_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+m0xpd/encore	PCBs/encore Control Board.brd	board	VR5	1	A100k	9MM_SNAP-IN_POT	0	5	yes			bottom														
+m0xpd/encore	PCBs/encore Control Board.brd	board	VR3, VR4, VR2	3	B50k	9MM_SNAP-IN_POT	0	5	yes			bottom														
+m0xpd/encore	PCBs/encore Control Board.brd	board	VR1	1	A1M	9MM_SNAP-IN_POT	0	5	yes			bottom														
+m0xpd/encore	PCBs/encore Control Board.brd	board	IC1	1		78LXX	0	3	yes			top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	C1, C2	2	1u	E2,5-5	0	2	yes			top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	JP1, JP2	2		1X20	0	20	yes			top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	R1, R2, R3	3	1k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Control Board.brd	board	D1, D2, D3, D4, D5, D6	6	BAT42	DO35-10	0	2	yes			top														
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	SK4, SK5, SK6, SK7, SK8, SK9, SK10, SK1, SK2, SK3	10		WQP-PJ301M-12_JACK	0	3																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	R4, R5, R6, R7	4	470	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	VR5	1	A100k	9MM_SNAP-IN_POT	0	5																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	VR3, VR4, VR2	3	B50k	9MM_SNAP-IN_POT	0	5																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	VR1	1	B1M	9MM_SNAP-IN_POT	0	5																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	IC1	1		78LXX	0	3																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	C1, C2	2	1u	E2,5-5	0	2																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	JP1, JP2	2		1X20	0	20																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	R1, R2, R3	3	1k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Control Board.sch	schematic	D1, D2, D3, D4, D5, D6	6		DO35-10	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C1		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C2		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C3		22u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C4		22u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C5		100p	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C7		220n	C050-024X044															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C8		220n	C050-024X044															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C9		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C10		1u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C11		10u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C12		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C13		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C14		100n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C15		10n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C16		100n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C17		10n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C18		100n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C19		10n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C20		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C21		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C22		10u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C23		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C24		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C25		560p	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C26		1u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C27		4n7	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C28		560p	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C29		1u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C30		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C31		10n	C025-025X050															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C32		0.1u	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	C33		5n6	C050-025X075															CAPACITOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	D1		1N5817	DO35-7															Schottky Diode					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	D2		1N5817	DO35-7															Schottky Diode					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	D3		1N4148DO35-7	DO35-7															DIODE					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	D4		1N4148DO35-7	DO35-7															DIODE					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC1		TL074_	DIL14															Generic Quad Op Amp					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC2		TL074_	DIL14															Generic Quad Op Amp					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC3		TL074_	DIL14															Generic Quad Op Amp					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC4		TL074_	DIL14															Generic Quad Op Amp					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC5		PT2399	DIP-16																				
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC6		LM13700N	DIL16															Dual OTA with buffers					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	IC7		78L05	78LXX															VOLTAGE REGULATOR					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	JP1			1X20															PIN HEADER					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	JP2			1X20															PIN HEADER					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	Q1		2N3904	TO92															NPN Transistor					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	Q2		2N3904	TO92															NPN Transistor					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	Q3		2N3906	TO92															PNP Transistor					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	Q4		2N3906	TO92															PNP Transistor					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R1		10	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R2		10	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R3		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R4		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R5		220k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R6		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R7		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R8		1M	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R9		2k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R10		1M	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R11		2k7	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R12		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R13		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R14		2k2	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R15		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R16		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R17		1M	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R18		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R19		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R20		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R21		1M	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R22		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R23		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R24		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R25		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R26		270k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R27		33k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R28		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R29		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R30		82k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R31		15k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R32		220k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R33		1k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R34		470k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R35		47k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R36		4k7	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R37		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R38		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R39		82k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R40		15k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R41		220k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R42		1k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R43		470k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R44		47k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R45		4k7	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R46		1k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R47		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R48		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R49		19k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R50		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R51		2k2	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R52		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R53		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R54		10k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R55		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R56		2k7	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R57		150	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R58		33k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R59		100k	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R60		3k6	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R61		110	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R62		1k2	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	R63		330	0204/7															RESISTOR, European symbol					
+m0xpd/encore	PCBs/encore Main Board v2 BoM.txt	BOM	X2		2510-	PAK100/2500-10							3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725		3M (TM) Pak 100 4-Wall Header					
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C14, C16, C18	3	100n	C025-025X050	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C17, C19, C15, C31	4	10n	C025-025X050	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C7, C8	2	220n	C050-024X044	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C5	1	100p	C025-025X050	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C22, C11	2	10u	E2,5-5	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C20, C21, C23, C24, C32, C30, C1, C2, C9, C12, C13	11	0.1u	C050-025X075	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C25, C28	2	560p	C025-025X050	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C26, C29, C10	3	1u	E2,5-5	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C27	1	4n7	C050-025X075	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C33	1	5n6	C050-025X075	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	C3, C4	2	22u	E2,5-5	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	D1, D2	2	1N5817	DO35-7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	D3, D4	2	1N4148DO35-7	DO35-7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	IC5	1	PT2399	DIP-16	0	16	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	IC6	1	LM13700N	DIL16	0	16	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	IC7	1	78L05	78LXX	0	3	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	JP1, JP2	2		1X20	0	20	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	Q3, Q4	2	2N3906	TO92	0	3	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	Q1, Q2	2	2N3904	TO92	0	3	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R56, R11	2	2k7	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R13, R19, R18, R50, R47, R52, R54, R53, R23, R22, R20, R15, R16, R48	14	10k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R14, R51	2	2k2	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R17, R10, R8, R21	4	1M	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R33, R42, R46	3	1k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R36, R45	2	4k7	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R35, R44	2	47k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R34, R43	2	470k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R57	1	150	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R32, R41, R5	3	220k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R31, R40	2	15k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R30, R39	2	82k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R29, R28, R38, R37, R7, R6, R4, R3, R55, R59, R24, R25, R12	13	100k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R1, R2	2	10	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R9	1	2k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R49	1	19k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R60	1	3k6	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R61	1	110	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R58, R27	2	33k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R26	1	270k	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R62	1	1k2	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	R63	1	330	0204/7	0	2	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	IC1, IC2, IC4, IC3	4	TL074_	DIL14	0	14	yes			top														
+m0xpd/encore	PCBs/encore Main Board v2.brd	board	X2	1	2510-	PAK100/2500-10	0	10	yes			top	3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	IC5	1		DIP-16	0	16																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	IC1, IC2, IC4, IC3	4		DIL14	0	14																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R56, R11	2	2k7	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R57	1	150	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C14, C16, C18	3	100n	C025-025X050	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C15, C17, C19, C31	4	10n	C025-025X050	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	X2	1		PAK100/2500-10	0	10					3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	D1, D2	2	1N5817	DO35-7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R1, R2	2	10	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C3, C4	2	22u	E2,5-5	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C1, C2, C9, C20, C21, C23, C24, C32, C30, C12, C13	11	0.1u	C050-025X075	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C11, C22	2	10u	E2,5-5	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C10, C26, C29	3	1u	E2,5-5	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	IC7	1	78L05	78LXX	0	3																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R60	1	3k6	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R61	1	110	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R62	1	1k2	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R63	1	330	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R12, R29, R28, R38, R37, R7, R6, R4, R3, R55, R59, R24, R25	13	100k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R13, R19, R18, R50, R47, R52, R54, R53, R23, R22, R20, R15, R16, R48	14	10k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R14, R51	2	2k2	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R17, R10, R8, R21	4	1M	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C7, C8	2	220n	C050-024X044	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	IC6	1		DIL16	0	16																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R33, R42, R46	3	1k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R36, R45	2	4k7	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R35, R44	2	47k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R34, R43	2	470k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R32, R41, R5	3	220k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	Q3, Q4, Q1, Q2	4		TO92	0	3																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	D3, D4	2		DO35-7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R31, R40	2	15k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R30, R39	2	82k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C5	1	100p	C025-025X050	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R9	1	2k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C25, C28	2	560p	C025-025X050	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C27	1	4n7	C050-025X075	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R49	1	19k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	C33	1	5n6	C050-025X075	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R58, R27	2	33k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	R26	1	270k	0204/7	0	2																		
+m0xpd/encore	PCBs/encore Main Board v2.sch	schematic	JP1, JP2	2		1X20	0	20																		

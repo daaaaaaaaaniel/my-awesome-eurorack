@@ -1,0 +1,109 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	C5,C8	2																	10uF Capacitor Electrolytic 25V, 7mm height					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	C133,C134	2																	22uF Capacitor Electrolytic 25V, 7mm height					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	D3,D2	2		SOD-123-2 										621-1N5819HW-F 					1N5819HW					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	L2,L1	2		0603										710-742792664					Ferrite Beads 1 kohm, 300mA					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	IC1,IC2	2		SOIC-14															TL074					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	C2,C1	2		0603										581-06033A470FAT2A 					47p Capacitor Ceramic					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	C4,C3,C7,C6	4		0603										581-06033A100J4T2A 					10p Capacitor Ceramic					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	C135,C136,C137,C138	4		0603										80-C0603C104K3R 					100n Capacitor Ceramic					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R1,R14	2		0603															220K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R3,R12,R28,R19,R18,R29	6		0603															10K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R15,R31,R16,R22,R24,R32	6		0603															100K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R9,R6	2		0603															22K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R8,R7,R20,R27,R4,R11,R2,R13,R25,R21	10		0603															1K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R5,R10	2		0603															470 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	Q2,Q1,Q4,Q3	4		SOT-23										863-MMBT3904LT1G 					MMBT3904LT1G					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	R17,R30	2		0603															39K 1%					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	B100K ALPHA	1																	B100K DUAL GANG T18 Alpha 9mm shop alpha 9mm pots vertical t18					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	B10K ALPHA	1																	B10K DUAL GANG T18 Alpha 9mm shop alpha 9mm pots vertical t18					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	LED1,LED2,LED3,LED4	4																	LED 3mm green					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM	IN_L,IN_R,OUT_L,OUT_R	4																	Jack 3.5mm  shop thonkiconn					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		1												710-61200621621 					Header WR-BHD 2.54mm Male 6P					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		1												649-67996-410HLF					2x5 male header, 2.54mm pitch					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		3																	1x5 male header, 2.54mm pitch gp product B07DBY753C ref ppx yo dt b asin title o00 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		2																	1x4 male header, 2.54mm pitch gp product B07DBY753C ref ppx yo dt b asin title o00 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		3																	1x5 female header, 2.54mm pitch gp product B07DBY753C ref ppx yo dt b asin title o00 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		2																	1x4 female header, 2.54mm pitch gp product B07DBY753C ref ppx yo dt b asin title o00 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MF-X1/BOM_mf-x1_v1.0revB.csv	BOM		2		Silver - With Line (T18-Shaft) 															BASTL Style Aluminium Knobs shop bastl knobs					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C20,C13	2	22uF Capacitor Electrolytic 25V, 7mm height 																					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C666,C21	2	10uF Capacitor Electrolytic 25V, 7mm height 																					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C4,C3	2	1uF Capacitor Ceramic	C0603										603-AC0603KRX7R8BB10 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C11,C9,C42,C43	2	470n Capacitor Ceramic	C0603										81-GCM188R71C474KA5D 										the quantity is 2, but there are 4 references
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C41,C40,C49,C8,C10,C12,C122,C19,C18,C1,C36,C35,C22,C23,C25,C24	16	100n Capacitor Ceramic	C0603										603-CC603KRX7R8BB104 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C222,C5	2	10uF	1206										710-885012108021 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C38,C37,C2,C6	4	330p-560p  Capacitor Ceramic	C0603										581-06033C561K 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	C34,C7,C32,C33	4	22p  Capacitor Ceramic	C0603										603-CC603JRNPO8BN220 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R999	1	2K	R0603										71-CRCW06032K00FKEAC 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R67,R66	2	510R	R0603										667-ERJ-3EKF5100V 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R69	1	10k	R0603										279-CRGP0603F10K 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R17,R2,R150,R3,R16,R4,R14,R5,R30,R1,R310,R8	12	1K	R0603										71-CRCW06031K00FKEAC 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R20,R25,R27,R29,R74,R13,R39,R35,R42,R499,R78,R455,R31	13	100K	R0603										667-ERJ-3EKF1003V 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R24,R26,R28,R75,R21,R52,R48,R11,R45	9	33K	R0603										667-ERJ-3EKF3302V 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R18,R34	2	47K	R0603										71-CRCW060347K0FKEAC 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R51,R49,R80,R15	4	100R	R0603										667-ERJ-3EKF1000V 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R50,R47,R9,R71	4	75K	R0603										603-AC0603FR-1375KL 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R33,R37,R41,R44	4	220R	R0603										652-CR0603FX-2200ELF 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	R32,R12,R36,R40	4	24K9	R0603										652-CR0603FX-2492ELF 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	CN1,CN2	2	2.54MM 2*5P SMD PIN HEADER COPY	2.54MM 2*5P SMD PIN HEADER																				
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	U7	1	DAC8565IAPW	SOP65P640X120-16N										595-DAC8565IAPW 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	U10	1	LD1117S50TR	SOT223										511-LD1117S50 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	U3	1	ADP150AUJZ-3.3-R7	SOT95P280X100-5N																				
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	D3,D2	2	1N5819HW	SOD-123-2 										621-1N5819HW-F 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	L1,L2	2	Ferrite Beads 1 kohm, 300mA 	0603										710-742792664 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	IC4	1	74HC4050	SOIC-16																				
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	IC1,IC2	2	MCP6002SMT	SOIC8																				
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	OLED	1	1.3 Zoll 7P SPI 128x64 SSH1106 OLED																gp product B07QJXDWG7 ref ppx yo dt b asin title o01 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	SW7,SW8	2	Encoders 20mm SHAFT w/SWITCH 											652-PEC11R-4220F-S24 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	LED4,LED3,LED2,LED1,LED6,LED5	6	LED 3mm green 	LED3MM																				
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	SW2,SW1	2	Tactile Switches 											612-TL1105SP-250 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM		2	Switch Caps 											612-1R-BK 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	L3	1	10uH	1207										963-LB3218T100K 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	IC100,IC101	2	OPA2172 	SOIC-8 										595-OPA2172ID 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	U1	1	LM4040-5V	SOT-23-3 										926-LM4040DIM350NOPB 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	Q1,Q2,Q3,Q4,Q5	5	MMBT3904LT1G	SOT-23										757-TMBT3904LM 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	TEENSY	1	teensy 3.2																					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM	GATE3,GATE4,CVIN1,CVIN2,TRIG1,TRIG2,TRIG3,TRIG4,GATE6,CVOUT4,CVOUT3,CVOUT2,CVOUT1,GATE5,GATE2,GATE1,CVIN3,CVIN4	18	Jack 3.5mm 																					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM		2	BASTL Style Aluminium Knobs 	Silver - With Line (D-Shaft) 															shop bastl knobs					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM		1	1x8 Male Pin Header																					
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM		1	LOW PRO HDR 6P VERT HT BLACK 											571-1761681-1 										
+maasijam/MONOFA	MF-X2/BOM_mfx2_front_v1.1_revB_2022-04-13.csv	BOM		1	2x14 Socket																					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R20	1	0	0603										71-CRCW06030000Z0EAH 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C14,C15,C12,C13	4	1uF Electrolytic 	7mm										232-63MS71MEFC4X7 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C17,C16	2	220uF Electrolytic	11mm										80-ESH227M016AE3AA 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C20,C18,C19	3	10uF Electrolytic	7mm										667-ECE-A1EKA100B 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C1,C21	2	18p	0603										80-C0603C180K4RACTU 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R4,R5	2	2K2	0603										279-CRGH0603F2K2 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R6,R7,R13,R15	4	47K	0603										71-CRCW060347K0FKEAC 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R8,R9,R10,R11	4	220	0603										279-CRGH0603F220R 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R12,R14	2	100	0603										652-CR0603AFX1000ELF 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R16,R17,R18,R19	4	5K6	0603										279-CRGH0603F5K6 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C22,C23,C25,C26,C27	5	100n	0603										80-C603C104K5RAC3121 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C24,C28	2	220p	0603										80-C0603C221J3RAUTO 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	IC6	1	WM8731	SSOP28										238-WM8731SEDS/RV 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	Q3	1	12.288MHz	HC-49/US 										815-ABLS2-12.2-D4Y-T 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	ALT J1,J2,J3,J4	0	15mm Flatted shaft 											652-PEC11R-4015F-N24 										the quantity is 0, but there are 4 references
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	J1,J2,J3,J4	4	15mm Knurled shaft (tested) 											652-PEC11R-4015K-N24 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	S4	1	SS 13ASP	Tested															schiebeschalter 1x um stehend print rm 4 7 ss 13asp p112182 html trstct pol 12 nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	ALT S4		C&K Slide Switch 	Not tested - May not fit perfectly										611-1101M2S2ABE2 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	S1,S2,S3	3	C&K SWITCH	C&K SWITCH										611-D6L90F2LFS 					shop radio music switch					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	USB1,USB2,USB3	3	USB2.0 A																usb einbaubuchse serie a gerade 180 vers usb ag p22183 html nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	ALT USB1,USB2,USB3		USB2.0 A											523-GSB11111ALF 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	HEADPHONE	1	STEREOJACK Headphone 																shop thonkiconn					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	C7,C6	2	100n	0805										80-C0805C104K5RACLR 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	R1,R2,R3	3	10K	0805										71-CRCW080510K0FKEAC 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM	IC1	1	ADP150AUJZ-3.3-R7 											ADP150AUJZ-3.3-R7 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	NHD-2.7-12864WDW3 OLED Display 											NHD-2.7-12864WDW3 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	RPI3 b+ 											358-RPI3-MODBP-BULK 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	RPI Power supply 5 V, 2,5 A																raspberry pi netzteil 5 v 2 5 a micro usb schwarz nt musb 25 sw p167078 html nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	Adafruit 1979 Header for RaspberryPi											485-1979 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	1x20 low profile female header for disp 											517-929984-01-20-RK 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		4	Spacer Stud M3x10mm											710-970100327 					distanzhuelsen metall 6 kant m3 10mm di 10mm p7119 html nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		2	Spacer Stud M2.5x17mm											710-970170155 					distanzbolzen 15 mm m2 5 dii 15 m2 5 p236294 html trstct pol 11 nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		4	WA-SBRII M2.5x5mm											710-970050154 					distanzbolzen 5 mm m2 5 dii 5 m2 5 p236290 html trstct pol 5 nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		4	Screws 8mm / M2,5																zylinderkopfschrauben schlitz m2 5 8 mm 200 stueck szk m2 5x8 200 p65690 html trstct pos 5 nbc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		8	Screws 6mm / M3																itm 253379729102 var 552543230198					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		4	BASTL Style Aluminium Knobs Silver	Encoder D-Shaft															shop bastl knobs					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		1	Micro USB Typ B																gp product B07PGY1TQW ref ppx yo dt b asin title o09 s00 ie UTF8 psc 1					
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		2	LOW PRO HDR 6P VERT HT BLACK 											571-1761681-1 										
+maasijam/MONOFA	MONOFA/BOM_monofa_v1.0_revE.csv	BOM		4	USB Connectors USB 2.0 type A											490-UP2-AH-1-TH 										

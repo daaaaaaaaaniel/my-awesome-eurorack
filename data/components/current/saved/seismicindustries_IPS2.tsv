@@ -1,0 +1,117 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+seismicindustries/IPS2	IPS2.kicad_pcb	board	REF**, REF**, REF**, REF**	4	break_tab	raffilibkicad:break_tab	0	0	no			top														
+seismicindustries/IPS2	IPS2.kicad_pcb	board	T1, T2, T3, T4, T5, T6	6	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR	1	0	yes			bottom														
+seismicindustries/IPS2	IPS2.kicad_pcb	board	T7, T8	2	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR	1	0	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb	board	J1, J4	2	USB_C_Receptacle	raffilibkicad:USB_TYPE_C_WUERTH_632723300011	13	15	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R1	1	100	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C3	1	100n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C1	1	22u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C4	1	10n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C5	1	4n7	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C7	1	220n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	L1, L2	2	4u7	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	D1, D2	2	NRVTS245	raffilibkicad:D_SOD-123F	2	0	yes	SMD		top									D_SOD-123F					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R6, R7, R8, R9, R10, R11	6	1k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	Q1, Q2	2	Q_NPN_BEC	raffilibkicad:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	U1	1	TPS65131	raffilibkicad:QFN-24-4x4mm_Pitch0.5mm_handsolder_big_thermal_hole	25	0	yes	SMD		top									24-Lead Plastic Quad Flat, No Lead Package (MJ) - 4x4x0.9 mm Body [QFN]; (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	J5, J6	2	GS2	Connectors:GS2	2	0	yes			top									Pontet Goute de soudure					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	SHUT_M1, SHUT_P1	2	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C12, C13, C14, C15, C16, C17, C18, C19	8	6u8	raffilibkicad:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	J2	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_1x02_Pitch2.54mm	0	2	yes			bottom									Through hole angled pin header, 1x02, 2.54mm pitch, 6mm pin length, single row					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	J3	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_2x01_Pitch2.54mm	0	2	yes			top									Through hole angled pin header, 2x01, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C2, C11	2	4u7	raffilibkicad:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C6	1	7p5	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	C8	1	6p8	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R2	1	100k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R3, R4	2	1M	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R5	1	110k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	R12	1	51k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	D3, D4	2	LED	raffilibkicad:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb	board	T9, T10, T11	3	TESTPIN	raffilibkicad:VIA_M3_mounting_hole	0	1	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	REF**, REF**, REF**, REF**	4	break_tab	raffilibkicad:break_tab	0	0	no			top														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	T1, T2, T3, T4, T5, T6	6	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR	1	0	yes			bottom														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	T7, T8	2	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR	1	0	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	J1, J4	2	USB_C_Receptacle	raffilibkicad:USB_TYPE_C_WUERTH_632723300011	13	15	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R1	1	100	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C3	1	100n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con	0	10	yes			top									Through hole angled pin header, 2x05, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C1	1	22u	raffilibkicad:CP_Elec_7.3x4.3	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.3					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C4	1	10n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C5	1	4n7	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C7	1	220n	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	L1, L2	2	4u7	raffilibkicad:Inductor_SRN4018TA_bourns	2	0	yes	SMD		top									Inductor, Taiyo Yuden, MD series, Taiyo-Yuden_MD-3030, 3.0mmx3.0mm					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	D1, D2	2	NRVTS245	raffilibkicad:D_SOD-123F	2	0	yes	SMD		top									D_SOD-123F					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R6, R7, R8, R9, R10, R11	6	1k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	Q1, Q2	2	Q_NPN_BEC	raffilibkicad:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	U1	1	TPS65131	raffilibkicad:QFN-24-4x4mm_Pitch0.5mm_handsolder_big_thermal_hole	25	0	yes	SMD		top									24-Lead Plastic Quad Flat, No Lead Package (MJ) - 4x4x0.9 mm Body [QFN]; (see Microchip Packaging Specification 00000049BS.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	J5, J6	2	GS2	Connectors:GS2	2	0	yes			top									Pontet Goute de soudure					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	SHUT_M1, SHUT_P1	2	JACK_QINGPU	raffilibkicad:jack_qingpu	0	3	yes			top														
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C12, C13, C14, C15, C16, C17, C18, C19	8	6u8	raffilibkicad:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	J2	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_1x02_Pitch2.54mm	0	2	yes			bottom									Through hole angled pin header, 1x02, 2.54mm pitch, 6mm pin length, single row					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	J3	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_2x01_Pitch2.54mm	0	2	yes			top									Through hole angled pin header, 2x01, 2.54mm pitch, 6mm pin length, double rows					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C2, C11	2	4u7	raffilibkicad:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C6	1	7p5	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	C8	1	6p8	raffilibkicad:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R2	1	100k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R3, R4	2	1M	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R5	1	110k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	R12	1	51k	raffilibkicad:R_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	D3, D4	2	LED	raffilibkicad:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+seismicindustries/IPS2	IPS2.kicad_pcb-bak	board	T9, T10, T11	3	TESTPIN	raffilibkicad:VIA_M3_mounting_hole	0	1	yes			top														
+seismicindustries/IPS2	IPS2.sch	schematic	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Amphenol FCI	649-68020-110HLF												
+seismicindustries/IPS2	IPS2.sch	schematic	C3	1	100n	raffilibkicad:C_0603							Kemet	C0603C104Z3VACTU												
+seismicindustries/IPS2	IPS2.sch	schematic	R1	1	100	raffilibkicad:R_0603							Vishay	CRCW0603100RFKEAC												
+seismicindustries/IPS2	IPS2.sch	schematic	U1	1	TPS65131	raffilibkicad:QFN-24-4x4mm_Pitch0.5mm_handsolder_big_thermal_hole							Texas	TPS65131RGER												
+seismicindustries/IPS2	IPS2.sch	schematic	L1, L2	2	4u7	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-4R7M												
+seismicindustries/IPS2	IPS2.sch	schematic	C1	1	22u	raffilibkicad:CP_Elec_7.3x4.3							Panasonic	EEF-CX1D220R												
+seismicindustries/IPS2	IPS2.sch	schematic	D1, D2	2	NRVTS245	raffilibkicad:D_SOD-123F							ON Semiconductor	NRVTS245ESFT3G												
+seismicindustries/IPS2	IPS2.sch	schematic	R4, R3	2	1M	raffilibkicad:R_0603							Yageo	RC0603FR-071ML												
+seismicindustries/IPS2	IPS2.sch	schematic	R5	1	110k	raffilibkicad:R_0603							Bourns	CR0603-FX-1103ELF												
+seismicindustries/IPS2	IPS2.sch	schematic	C8	1	6p8	raffilibkicad:C_0603							Wuerth	885012006050												
+seismicindustries/IPS2	IPS2.sch	schematic	C4	1	10n	raffilibkicad:C_0603							Wuerth	885012206065												
+seismicindustries/IPS2	IPS2.sch	schematic	C5	1	4n7	raffilibkicad:C_0603							Wuerth	885012206087												
+seismicindustries/IPS2	IPS2.sch	schematic	R2	1	100k	raffilibkicad:R_0603							Vishay / Draloric	RCA0603100KJNEC												
+seismicindustries/IPS2	IPS2.sch	schematic	C7	1	220n	raffilibkicad:C_0603							Yageo	CC603KRX7R7BB224												
+seismicindustries/IPS2	IPS2.sch	schematic	C6	1	7p5	raffilibkicad:C_0603							Murata	GRM1885C1H7R5BA1D												
+seismicindustries/IPS2	IPS2.sch	schematic	D3, D4	2	LED	raffilibkicad:C_0805							Kingbright	APT2012SGC												
+seismicindustries/IPS2	IPS2.sch	schematic	R6, R7, R9, R11, R8, R10	6	1k	raffilibkicad:R_0603							Yageo	RC0603FR-071KL												
+seismicindustries/IPS2	IPS2.sch	schematic	T2, T1, T3, T4, T5, T6, T7, T8	8	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR																				
+seismicindustries/IPS2	IPS2.sch	schematic	Q1, Q2	2	Q_NPN_BEC	raffilibkicad:SOT-23							ON Semiconductor	BC847CLT1G												
+seismicindustries/IPS2	IPS2.sch	schematic	SHUT_P1, SHUT_M1	2	JACK_QINGPU	raffilibkicad:jack_qingpu																				
+seismicindustries/IPS2	IPS2.sch	schematic	C2, C11	2	4u7	raffilibkicad:C_0805							Murata	GRM21BR61H475KE51L												
+seismicindustries/IPS2	IPS2.sch	schematic	J6, J5	2	GS2	Connectors:GS2																				
+seismicindustries/IPS2	IPS2.sch	schematic	C12, C15, C17, C19, C13, C14, C16, C18	8	6u8	raffilibkicad:C_1206							TDK	C3216X7R1E685K160AB												
+seismicindustries/IPS2	IPS2.sch	schematic	J2	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_1x02_Pitch2.54mm																				
+seismicindustries/IPS2	IPS2.sch	schematic	J3	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_2x01_Pitch2.54mm																				
+seismicindustries/IPS2	IPS2.sch	schematic	R12	1	51k	raffilibkicad:R_0603							Yageo	RC0603FR-0751KL												
+seismicindustries/IPS2	IPS2.sch	schematic	J1, J4	2	USB_C_Receptacle	raffilibkicad:USB_TYPE_C_WUERTH_632723300011							Wurth 	632723300011												
+seismicindustries/IPS2	IPS2.sch	schematic	T9, T10, T11	3	TESTPIN	raffilibkicad:VIA_M3_mounting_hole																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	J6;J5	2	GS2	Connectors:GS2																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C1	1	22u	raffilibkicad:CP_Elec_7.3x4.3							Panasonic	EEF-CX1D220R												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C3	1	100n	raffilibkicad:C_0603							Kemet	C0603C104Z3VACTU												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C4	1	10n	raffilibkicad:C_0603							Wuerth	885012206065												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C7	1	220n	raffilibkicad:C_0603							Yageo	CC603KRX7R7BB224												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C5	1	4n7	raffilibkicad:C_0603							Wuerth	885012206087												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C8	1	6p8	raffilibkicad:C_0603							Wuerth	885012006050												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C6	1	7p5	raffilibkicad:C_0603							Murata	GRM1885C1H7R5BA1D												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C2;C11	2	4u7	raffilibkicad:C_0805							Murata	GRM21BR61H475KE51L												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	D3;D4	2	LED	raffilibkicad:C_0805							Kingbright	APT2012SGC												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	C12;C15;C17;C19;C13;C14;C16;C18	8	6u8	raffilibkicad:C_1206							TDK	C3216X7R1E685K160AB												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	D1;D2	2	NRVTS245	raffilibkicad:D_SOD-123F							ON Semiconductor	NRVTS245ESFT3G												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	L1;L2	2	4u7	raffilibkicad:Inductor_SRN4018TA_bourns							Bourns	SRN4018TA-4R7M												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	J2	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_1x02_Pitch2.54mm																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	J3	1	CONN_01X02_MALE	raffilibkicad:Pin_Header_Angled_2x01_Pitch2.54mm																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	P1	1	CONN_02X05	raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con							Amphenol FCI	649-68020-110HLF												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	U1	1	TPS65131	raffilibkicad:QFN-24-4x4mm_Pitch0.5mm_handsolder_big_thermal_hole							Texas	TPS65131RGER												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R1	1	100	raffilibkicad:R_0603							Vishay	CRCW0603100RFKEAC												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R2	1	100k	raffilibkicad:R_0603							Vishay / Draloric	RCA0603100KJNEC												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R5	1	110k	raffilibkicad:R_0603							Bourns	CR0603-FX-1103ELF												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R4;R3	2	1M	raffilibkicad:R_0603							Yageo	RC0603FR-071ML												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R6;R7;R9;R11;R8;R10	6	1k	raffilibkicad:R_0603							Yageo	RC0603FR-071KL												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	R12	1	51k	raffilibkicad:R_0603							Yageo	RC0603FR-0751KL												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	Q1;Q2	2	Q_NPN_BEC	raffilibkicad:SOT-23							ON Semiconductor	BC847CLT1G												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	T2;T1;T3;T4;T5;T6;T7;T8	8	TESTPIN	raffilibkicad:TESTPAD_SMD_and_THT_SQR																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	J1;J4	2	USB_C_Receptacle	raffilibkicad:USB_TYPE_C_WUERTH_632723300011							Wurth 	632723300011												
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	T9;T10;T11	3	TESTPIN	raffilibkicad:VIA_M3_mounting_hole																				
+seismicindustries/IPS2	IPS2_BOM_usb_c.csv	BOM	SHUT_P1;SHUT_M1	2	JACK_QINGPU	raffilibkicad:jack_qingpu																				

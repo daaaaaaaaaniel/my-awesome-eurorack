@@ -1,0 +1,598 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	H1, H14	2	MountingHole_Pad	MountingHole:SLOT-1	0	1	yes	THT		top														
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	G1	1	Logo_Open_Hardware_Small	Symbol:snail4.sm	0	0	no	THT		top														
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	H2, H2, H2, H2, H2, H2, H2, H2, H2	9	J1	MountingHole:MountingHole_6.4mm_M6_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 6.4mm, M6					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	H6, H6, H6	3	J2	MountingHole:MountingHole_6.4mm_M6_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 6.4mm, M6					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	J10, J9, J11, J12, J13, J3, J4, J7, J14, J17, J8, J16	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6	0	3	yes	THT		top														
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	G***	1	LOGO	Symbol:snail4.sm	0	0	no	THT		top														
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	D2, D1	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	REF**	1	WEEE-Logo_5.6x8mm_SilkScreen	Symbol:WEEE-Logo_5.6x8mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Waste Electrical and Electronic Equipment Directive					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	J18, J1, J5	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		top									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C16, C20, C3	3	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C6, C17, C5, C4, C13, C7	6	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R10, R22, R21, R8, R6, R11	6	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R2, R5	2	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R37, R17, R38, R9, R20, R16, R7	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R19, R3	2	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R13, R14, R12, R33, R35, R34	6	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R36, R39, R18, R15	4	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	D6, D3, D4, D7, D5	5	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0	yes	SMD		top									Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	Q8, Q7, Q4, Q5	4	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		top									SOT-23, Handsoldering					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	Q6, Q9	2	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		top									SOT-23, Handsoldering					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	J6, J15, J2	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		top									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R1, R4	2	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	IC1, IC2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C19, C15	2	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C18, C14	2	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	G***	1	LOGO	Symbol:snail4.sm	0	0	no	THT		bottom														
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R24, R29, R26	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R32, R28	2	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	JP1	1	M05X2PTH	k2:AVR_ICSP	0	10	yes	THT		bottom									<b>PIN HEADER</b>					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	D12	1	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0	yes	SMD		bottom									Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	C11, C9, C8	3	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	IC3	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+kstammits/crimps	Jinx/Jinx.kicad_pcb	board	REF**	1	WEEE-Logo_5.6x8mm_SilkScreen	Symbol:WEEE-Logo_5.6x8mm_SilkScreen	0	0	no		not in BOM | not in placement file	bottom									Waste Electrical and Electronic Equipment Directive					
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	#FRAME7, #FRAME6, #FRAME5, #FRAME8	4	A4L-LOC																					
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R16, R9, R17, R38, R20, R37, R7, R32, R28	9	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R13, R14, R12, R34, R33, R35, R26, R24, R29	9	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	IC1, IC2, IC3, IC1, IC3, IC2	6	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R15, R18, R36, R39, R25, R23	6	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R3, R19, R27	3	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	D4, D5, D7, D6, D12, D3	6	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R1, R4, R30	3	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	J2, J6, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R11, R10, R21, R22, R6, R8	6	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	J4, J3, J16, J13, J17, J8, J7, J14, J11, J9, J12, J10	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	C14, C18, C10	3	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	C16, C20, C3	3	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	J1, J5, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	R2, R5, R31	3	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	Q4, Q5, Q7, Q8, Q2, Q3	6	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	C13, C17, C11, C9, C4, C7, C5, C6, C8	9	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	C15, C19, C12	3	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	Q6, Q9, Q1	3	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	D2, D1	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	Jinx/Jinx.kicad_sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	#GND04, #GND013, #GND021, #GND023, #GND024, #GND025, #GND027, #GND02, #GND010, #GND011, #GND014, #GND09, #GND015, #GND016, #GND018, #GND019, #GND029, #GND030, #GND031, #GND032, #GND033, #GND034, #GND05, #GND03, #GND035, #GND01, #GND026	27	GND																					
+kstammits/crimps	Jinx/Jinx.sch	schematic	J1, J4, J2, J3, J8, J7, J5, J6, J12, J9, J10, J11	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	IC1, IC1, IC3	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R10, R11, R9, R13, R15, R12	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R18, R16, R17, R14, R32, R7, R28	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	D4, D5, D9, D11, D6, D10, D8, D7, D3, D12	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R3, R2, R1, R5, R4, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	#FRAME7, #FRAME6, #FRAME5, #FRAME8	4	A4L-LOC																					
+kstammits/crimps	Jinx/Jinx.sch	schematic	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	IC2, IC2	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R21, R19, R20, R22	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	#SUPPLY03, #SUPPLY05, #SUPPLY01, #SUPPLY04	4	VEE																					
+kstammits/crimps	Jinx/Jinx.sch	schematic	#P+04, #P+07, #P+08, #P+03, #P+01, #P+05	6	VCC																					
+kstammits/crimps	Jinx/Jinx.sch	schematic	C11, C5, C4, C8, C9, C6, C7	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R24, R29, R26	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	IC3	1	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	D1, D2	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	Jinx/Jinx.sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	#GND04, #GND013, #GND021, #GND023, #GND024, #GND025, #GND027, #GND02, #GND010, #GND011, #GND014, #GND09, #GND015, #GND016, #GND018, #GND019, #GND029, #GND030, #GND031, #GND032, #GND033, #GND034, #GND05, #GND03, #GND035, #GND01, #GND026	27	GND																					
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	J1, J4, J2, J3, J8, J7, J5, J6, J12, J9, J10, J11	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	IC1, IC1, IC3	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R10, R11, R9, R13, R15, R12	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R18, R16, R17, R14, R32, R7, R28	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	D4, D5, D9, D11, D6, D10, D8, D7, D3, D12	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R3, R2, R1, R5, R4, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	#FRAME7, #FRAME6, #FRAME5, #FRAME8	4	A4L-LOC																					
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	IC2, IC2	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R21, R19, R20, R22	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	#SUPPLY03, #SUPPLY05, #SUPPLY01, #SUPPLY04	4	VEE																					
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	#P+04, #P+07, #P+08, #P+03, #P+01, #P+05	6	VCC																					
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	C11, C5, C4, C8, C9, C6, C7	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R24, R29, R26	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	IC3	1	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	D1, D2	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	Jinx/_autosave-Jinx.sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	#P+3, #P+8	2	VCC																					
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	#GND35, #GND3, #GND16, #GND5, #GND31, #GND32, #GND19, #GND33, #GND15, #GND29, #GND34, #GND30, #GND18	13	GND																					
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	D3, D12	2	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R32, R7, R28	3	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R6, R8	2	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	R24, R26, R29	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	C11	1	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	J18	1	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	J15	1	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	J10, J9, J11, J12	4	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	IC?, IC?, IC?, IC3	4	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-k2_1.sch	schematic	#FRAME7	1	A4L-LOC																					
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	#P+3, #P+8	2	VCC																					
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	#GND35, #GND3, #GND16, #GND5, #GND31, #GND32, #GND19, #GND33, #GND15, #GND29, #GND34, #GND30, #GND18	13	GND																					
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	D3, D12	2	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R32, R7, R28	3	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R6, R8	2	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	R24, R26, R29	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	C11	1	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	J18	1	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	J15	1	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	J10, J9, J11, J12	4	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	IC?, IC?, IC?, IC3	4	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-k2_2.sch	schematic	#FRAME6	1	A4L-LOC																					
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	#P+1, #P+5	2	VCC																					
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	#GND1, #GND26	2	GND																					
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	#SUPPLY1, #SUPPLY4	2	VEE																					
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	IC1, IC3	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	IC2	1	TL074	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	D1, D?	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	C6, C7, C8, C9, C5, C4	6	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	Jinx/_autosave-k2_4.sch	schematic	#FRAME8	1	A4L-LOC																					
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C1		22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C2		22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C3		100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C4		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C5		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C6		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C7		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C8		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C9		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C10		4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C11		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C12		10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D1		S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D2		S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D3		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D4		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D5		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D6		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D7		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D8		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D9		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D10		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D11		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D12		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC1		TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC2		TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC3		TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J1		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J2		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J3		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J4		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J5		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J6		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J7		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J8		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J9		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J10		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J11		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J12		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J13		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J14		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J15		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J16		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J17		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J18		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	JP1		M05X2PTH	k2:AVR_ICSP														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q1		MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q2		MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q3		MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R1		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R2		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R3		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R4		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R5		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R6		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R7		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R8		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R9		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R10		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R11		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R12		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R13		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R14		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R15		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R16		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R17		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R18		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R19		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R20		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R21		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R22		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R23		10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R24		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R25		10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R26		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R27		1.5M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R28		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R29		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R30		470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R31		4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R32		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R1, R2, R3, R4, R5, R6, R8	7	180R	0805 plain																output protections, could be 100R to 1K				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R7, R14, R16, R17, R18, R28, R32	7	100k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R9, R10, R11, R12, R13, R15	6	200k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R19, R20, R21, R22	4	220k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R23, R25	2	10k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R24, R26, R29	3	1.0M	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R27, R30	2	470k	0805 plain																R27 sets noise volume				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R31	1	4.7k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C3	1	100p	0805 plain																trigger conditioning				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C4, C5, C6, C7, C8, C9,C11	7	100n	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C10	1	4.7u	0805 plain																buffer before noise generator, value not critical				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C12	1	10n	0805 C0G special																sample/hold 				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	10	1N4148 or FDLL4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																FDLL4148 or generic signal diode				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC3	1	OPA4171	SOIC-14_3.9x8.7mm_P1.27mm																a tl074 almost works but the fancy opamp is better				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC2	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q1	1	MMBFJ309	SOT-23																J112 and MMBF4392 work too				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q2, Q3	2	MMBT3904	SOT-23																NPN Plain				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	JP1	1	M05X2PTH	power connector 2x5																shrouded fits				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C1, C2	2	22u	Cap_THT:D6.3mm_P2.50mm																pre-bend to lay flat on board inside				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D1, D2	2	1N4001 or 1N5819	Diode_THT:D_DO-41_SOD81																reverse power protection optional, could jumper these with wire instead of series diode drop				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301 THONKICONN	Switching Mono-Jack																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R1, R2, R3, R4, R5, R6, R8	7	180R	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R7, R14, R16, R17, R18, R28, R32	7	100k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R9, R10, R11, R12, R13, R15	6	200k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R19, R20, R21, R22	4	220k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R23, R25	2	10k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R24, R26, R29	3	1.0M	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R27	1	1.5M	0805 plain																change to 1M				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R30	1	470k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	R31	1	4.7k	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C3	1	100p	0805 plain																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C4, C5, C6, C7, C8, C9,C11	6	100n	0805 plain																				the quantity is 6, but there are 7 references
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C10	1	4.7u	0805 plain																buffer before noise generator, value not critical				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C12	1	10n	0805 C0G special																sample/hold 				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	10	1N4148 or FDLL4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																FDLL4148 or generic signal diode				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC3	1	OPA4147 or maybe TL074 IDK	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	IC2	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q1	1	MMBFJ309	SOT-23																jfet				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	Q2, Q3	2	MMBT3904	SOT-23																NPN Plain				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	C1, C2	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	D1, D2	2	1N4001 or 1N5819	Diode_THT:D_DO-41_SOD81																reverse power protection optional, could jumper these with wire instead of series diode drop				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	JP1	1	M05X2PTH	power connector 2x5																shrouded should fit				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	Switching Mono-Jack																				
+kstammits/crimps	crimps/bom/BOM.Guide.xlsx	BOM	power cable	1																						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C1		22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C2		22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C3		100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C4		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C5		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C6		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C7		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C8		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C9		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C10		4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C11		100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	C12		10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D1		S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D2		S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D3		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D4		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D5		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D6		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D7		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D8		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D9		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D10		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D11		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	D12		1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	IC1		TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	IC2		TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	IC3		TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J1		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J2		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J3		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J4		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J5		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J6		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J7		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J8		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J9		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J10		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J11		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J12		PJ301_THONKICONN6	k2:WQP_PJ_301M6														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J13		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J14		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J15		Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J16		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J17		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	J18		Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	JP1		M05X2PTH	k2:AVR_ICSP														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	Q1		MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	Q2		MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	Q3		MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R1		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R2		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R3		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R4		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R5		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R6		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R7		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R8		180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R9		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R10		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R11		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R12		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R13		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R14		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R15		200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R16		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R17		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R18		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R19		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R20		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R21		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R22		220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R23		10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R24		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R25		10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R26		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R27		1.5M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R28		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R29		1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R30		470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R31		4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/BOM.csv	BOM	R32		100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder														Individual Components:						
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R1, R2, R3, R4, R5,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM		7	180R																					
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R6, R8			0805 plain																output protections, could be 100R to 1K				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R7, R14, R16, R17,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM		7	100k																					
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R18, R28, R32			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R9, R10, R11, R12,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM		6	200k																					
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R13, R15			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R19, R20, R21, R22	4	220k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R23, R25	2	10k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R24,	3	R26, R29	1.0M																0805 plain				the quantity is 3, but there are 1 references
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R27, R30	2	470k	0805 plain																R27 sets noise volume				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	R31	1	4.7k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C3	1	100p	0805 plain																trigger conditioning				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C4, C5, C6, C7, C8,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM		6	100n																					
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C9,C11			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C10	1	4.7u																	generator, value not				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C12	1	10n	0805 C0G special																sample/hold				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	D3, D4, D5, D6, D7,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	D8, D9, D10, D11,	10																						the quantity is 10, but there are 4 references
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	D12			Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolderFDLL4148orgenericsignaldiode																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	IC3	1	OPA4171																	but the fancy opamp				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	IC1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	IC2	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	Q1	1	MMBFJ309	SOT-23																J112 and MMBF4392 work too				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	Q2, Q3	2	MMBT3904	SOT-23																NPN Plain				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	JP1	1	M05X2PTH	power connector 2x5shrouded fits																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	C1, C2	2	22u	Cap_THT:D6.3mm_P2.50mmpre-bend to lay flat on board inside																				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	D1, D2	2																		could jumper these				
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	J13, J14, J15	3		Conn_01x05_FemaleConnector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	J16, J17, J18	3		Conn_01x05_MaleConnector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	J1, J2, J3, J4, J5, J6,		PJ301															Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	J7, J8, J9, J10, J11,	12	THONKICON															Diode_THT:D_DO-41_SOD81seriesdiode drop						the quantity is 12, but there are 5 references
+kstammits/crimps	crimps/bom/crimps_bomguide.121.pdf	BOM	J12		N6	Switching Mono-Jack														Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R1, R2, R3, R4, R5,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM		7	180R																					
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R6, R8			0805 plain																output protections, could be 100R to 1K				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R7, R14, R16, R17,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM		7	100k																					
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R18, R28, R32			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R9, R10, R11, R12,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM		6	200k																					
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R13, R15			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R19, R20, R21, R22	4	220k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R23, R25	2	10k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R24,	3	R26, R29	1.0M																0805 plain				the quantity is 3, but there are 1 references
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R27, R30	2	470k	0805 plain																R27 sets noise volume				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	R31	1	4.7k	0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C3	1	100p	0805 plain																trigger conditioning				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C4, C5, C6, C7, C8,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM		7	100n																					
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C9,C11			0805 plain																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C10	1	4.7u																	generator, value not				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C12	1	10n	0805 C0G special																sample/hold				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	D3, D4, D5, D6, D7,																							
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	D8, D9, D10, D11,	10																						the quantity is 10, but there are 4 references
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	D12			Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolderFDLL4148orgenericsignaldiode																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	IC3	1	OPA4171																	but the fancy opamp				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	IC1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	IC2	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	Q1	1	MMBFJ309	SOT-23																J112 and MMBF4392 work too				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	Q2, Q3	2	MMBT3904	SOT-23																NPN Plain				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	JP1	1	M05X2PTH	power connector 2x5																shrouded fits				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	C1, C2	2	22u	Cap_THT:D6.3mm_P2.50mmpre-bend to lay flat on board inside																				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	D1, D2	2																		could jumper these				
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	J13, J14, J15	3		Conn_01x05_FemaleConnector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	J16, J17, J18	3		Conn_01x05_MaleConnector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical														Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	J1, J2, J3, J4, J5, J6,																	Diode_THT:D_DO-41_SOD81seriesdiode drop						
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	J7, J8, J9, J10, J11,	12																Diode_THT:D_DO-41_SOD81seriesdiode drop						the quantity is 12, but there are 5 references
+kstammits/crimps	crimps/bom/crimps_bomguide.122.pdf	BOM	J12			Switching Mono-Jack																				
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	D4, D5, D10, D11, D8, D6, D7, D9, D12, D3	10	1N4148	D_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	JP1	1	M05X2PTH	AVR_ICSP	0	10				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R26, R27, R29, R24	4	1.0M	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R9, R13, R10, R15, R12, R11	6	200k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	Q1	1	MMBFJ309	SOT-23_Handsoldering	3	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	Q3, Q2	2	MMBT3904	SOT-23_Handsoldering	3	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	D1, D2	2	S1JL	D_DO-41_SOD81_P10.16mm_Horizontal	0	2				top														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	C1, C2	2	22u	CP_Radial_D6.3mm_P2.50mm	0	2				top														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	G***, G1	2			0	0			not in BOM	top														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	G***	1			0	0			not in BOM	bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	C5, C4, C7, C6, C8, C9, C11	7	100n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	C12	1	10n	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	C3	1	100p	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	C10	1	4.7u	C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	IC1, IC3	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	IC2	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm	8	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	4				top														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R18, R16, R17, R14, R28, R32, R7	7	100k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R1, R2, R3, R5, R4, R6, R8	7	180	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R20, R22, R19, R21	4	220k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R31	1	4.7k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R25, R23	2	10k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	R30	1	470k	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	J16, J17, J18	3	Conn_01x05_Male	PinHeader_1x05_P2.54mm_Vertical	0	5				bottom														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	J13, J14, J15	3	Conn_01x05_Female	PinHeader_1x05_P2.54mm_Vertical	0	5				top														
+kstammits/crimps	crimps/bom/k2.ibom.html	iBOM	H6, H2, H2, H2, H6, H2, H2, H2, H2, H2, H2, H14, H6, H1	14			0	1			not in BOM	top														
+kstammits/crimps	crimps/k2.csv	BOM	C1, C2	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	crimps/k2.csv	BOM	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	C4, C5, C6, C7, C8, C9, C11	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	D1, D2	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal															Diode					
+kstammits/crimps	crimps/k2.csv	BOM	D3, D4, D5, D6, D7, D8, D9, D10, D11, D12	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	IC1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+kstammits/crimps	crimps/k2.csv	BOM	IC2	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+kstammits/crimps	crimps/k2.csv	BOM	IC3	1	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+kstammits/crimps	crimps/k2.csv	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	crimps/k2.csv	BOM	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.csv	BOM	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.csv	BOM	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	crimps/k2.csv	BOM	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.csv	BOM	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.csv	BOM	R1, R2, R3, R4, R5, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R7, R14, R16, R17, R18, R28, R32	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R9, R10, R11, R12, R13, R15	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R19, R20, R21, R22	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R24, R26, R29	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.csv	BOM	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_pcb	board	H1, H14	2	MountingHole_Pad	MountingHole:SLOT-1	0	1	yes	THT		top														
+kstammits/crimps	crimps/k2.kicad_pcb	board	G1	1	Logo_Open_Hardware_Small	Symbol:snail4.sm	0	0	no	THT		top														
+kstammits/crimps	crimps/k2.kicad_pcb	board	H2, H2, H2, H2, H2, H2, H2, H2, H2	9	J1	MountingHole:MountingHole_6.4mm_M6_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 6.4mm, M6					
+kstammits/crimps	crimps/k2.kicad_pcb	board	H6, H6, H6	3	J2	MountingHole:MountingHole_6.4mm_M6_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 6.4mm, M6					
+kstammits/crimps	crimps/k2.kicad_pcb	board	J2, J4, J5, J6, J8, J10, J3, J7, J9, J11, J12, J1	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6	0	3	yes	THT		top														
+kstammits/crimps	crimps/k2.kicad_pcb	board	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		top									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+kstammits/crimps	crimps/k2.kicad_pcb	board	G***	1	LOGO	Symbol:snail4.sm	0	0	no	THT		top														
+kstammits/crimps	crimps/k2.kicad_pcb	board	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+kstammits/crimps	crimps/k2.kicad_pcb	board	D2, D1	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+kstammits/crimps	crimps/k2.kicad_pcb	board	REF**	1	WEEE-Logo_5.6x8mm_SilkScreen	Symbol:WEEE-Logo_5.6x8mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Waste Electrical and Electronic Equipment Directive					
+kstammits/crimps	crimps/k2.kicad_pcb	board	G***	1	LOGO	Symbol:snail4.sm	0	0	no	THT		bottom														
+kstammits/crimps	crimps/k2.kicad_pcb	board	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	D3, D12, D9, D7, D6, D8, D11, D10, D5, D4	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder	2	0	yes	SMD		bottom									Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R1, R2, R3, R5, R4, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R7, R32, R28, R14, R17, R16, R18	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R24, R29, R26	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R21, R19, R22, R20	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	R11, R12, R15, R10, R13, R9	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	JP1	1	M05X2PTH	k2:AVR_ICSP	0	10	yes	THT		bottom									<b>PIN HEADER</b>					
+kstammits/crimps	crimps/k2.kicad_pcb	board	IC2	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+kstammits/crimps	crimps/k2.kicad_pcb	board	IC1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+kstammits/crimps	crimps/k2.kicad_pcb	board	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	C11, C9, C8, C6, C7, C4, C5	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+kstammits/crimps	crimps/k2.kicad_pcb	board	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+kstammits/crimps	crimps/k2.kicad_pcb	board	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+kstammits/crimps	crimps/k2.kicad_pcb	board	IC3	1	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+kstammits/crimps	crimps/k2.kicad_pcb	board	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+kstammits/crimps	crimps/k2.kicad_pcb	board	REF**	1	WEEE-Logo_5.6x8mm_SilkScreen	Symbol:WEEE-Logo_5.6x8mm_SilkScreen	0	0	no		not in BOM | not in placement file	bottom									Waste Electrical and Electronic Equipment Directive					
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R11, R9, R12, R15, R13, R10	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R16, R18, R14, R17, R7, R32, R28	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	#FRAME7, #FRAME6, #FRAME5, #FRAME8	4	A4L-LOC																					
+kstammits/crimps	crimps/k2.kicad_sch	schematic	J4, J3, J1, J2, J6, J5, J8, J7, J11, J9, J12, J10	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	IC1, IC1	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	D5, D4, D10, D6, D11, D7, D9, D8, D12, D3	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R3, R1, R2, R5, R4, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R20, R19, R21, R22	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	IC2, IC2	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	C11, C9, C4, C7, C5, C6, C8	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	IC3, IC3	2	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R26, R24, R29	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R25, R23	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	D2, D1	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	crimps/k2.kicad_sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	crimps/k2.sch	schematic	#GND04, #GND013, #GND021, #GND023, #GND024, #GND025, #GND027, #GND02, #GND010, #GND011, #GND014, #GND09, #GND015, #GND016, #GND018, #GND019, #GND029, #GND030, #GND031, #GND032, #GND033, #GND034, #GND05, #GND03, #GND035, #GND01, #GND026	27	GND																					
+kstammits/crimps	crimps/k2.sch	schematic	J1, J4, J2, J3, J8, J7, J5, J6, J12, J9, J10, J11	12	PJ301_THONKICONN6	k2:WQP_PJ_301M6																				
+kstammits/crimps	crimps/k2.sch	schematic	IC1, IC1, IC3	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/k2.sch	schematic	R10, R11, R9, R13, R15, R12	6	200k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R18, R16, R17, R14, R32, R7, R28	7	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	D4, D5, D9, D11, D6, D10, D8, D7, D3, D12	10	1N4148	Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R3, R2, R1, R5, R4, R6, R8	7	180	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	#FRAME7, #FRAME6, #FRAME5, #FRAME8	4	A4L-LOC																					
+kstammits/crimps	crimps/k2.sch	schematic	J13, J14, J15	3	Conn_01x05_Female	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.sch	schematic	J16, J17, J18	3	Conn_01x05_Male	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+kstammits/crimps	crimps/k2.sch	schematic	IC2, IC2	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+kstammits/crimps	crimps/k2.sch	schematic	R21, R19, R20, R22	4	220k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	#SUPPLY03, #SUPPLY05, #SUPPLY01, #SUPPLY04	4	VEE																					
+kstammits/crimps	crimps/k2.sch	schematic	#P+04, #P+07, #P+08, #P+03, #P+01, #P+05	6	VCC																					
+kstammits/crimps	crimps/k2.sch	schematic	C11, C5, C4, C8, C9, C6, C7	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R27	1	470K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R24, R29, R26	3	1.0M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	Q1	1	MMBFJ309	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.sch	schematic	C12	1	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	C3	1	100p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R23, R25	2	10k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	Q2, Q3	2	MMBT3904	Package_TO_SOT_SMD:SOT-23_Handsoldering																				
+kstammits/crimps	crimps/k2.sch	schematic	R30	1	470k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	R31	1	4.7k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	C10	1	4.7u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder																				
+kstammits/crimps	crimps/k2.sch	schematic	IC3	1	OPA4171	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+kstammits/crimps	crimps/k2.sch	schematic	JP1	1	M05X2PTH	k2:AVR_ICSP																				
+kstammits/crimps	crimps/k2.sch	schematic	D1, D2	2	S1JL	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/crimps	crimps/k2.sch	schematic	C2, C1	2	22u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				

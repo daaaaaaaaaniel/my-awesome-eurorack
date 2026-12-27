@@ -1,0 +1,41 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	P1,P2,P3,P4,P5,P6,P7,P8	8	ALPHA 9MM VERTICAL	ALPHA9MM								Alpha 9mm												
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J1	1	audio in L	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J2	1	audio in R	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J3	1	audio out L	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J4	1	audio out R	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J5	1	cv out 1	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J6	1	cv out 2	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J7	1	cv in 1	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J8	1	cv in 2	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J9	1	cv in 3	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J10	1	cv in 4	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J15	1	gate in 1	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J16	1	gate in 2	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J17	1	gate out 1	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	J18	1	gate out 2	3.5MM EURORACK JACK													ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8	8	LED-TH-3mm_R	LED-TH_BD3.0_RED							EVERLIGHT(台湾亿光)	204-10SDRD/S530-A3-L	C84774											
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	R1,R2,R3,R4,R5,R6,R7,R8	8	1k	R_AXIAL-0.3																				
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	S1,S2	2	sub mini on on	TL3XPO																				
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	U2	1	EURORACK SHROUDED 10 PIN CONNECTOR	EURORACK SHROUDED POWER 10 PIN																New SchematicLib				
+Center-Abstract-Concrete-Machines/estuary-hardware	BOM_CCAM-ESTUARY_2025-01-14.csv	BOM	U1	1	ES_DAISY_PATCH_SM	ES_DAISY_PATCH_SM_REV1																				
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	U2	1	EURORACK SHROUDED 10 PIN CONNECTOR	EURORACK SHROUDED POWER 10 PIN	0	5	yes			bottom										New SchematicLib				
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	P1, P2, P3, P4, P5, P6, P7, P8	8	ALPHA 9MM VERTICAL	ALPHA9MM	0	4	yes			top		Alpha 9mm												
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J1	1	audio in L	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J2	1	audio in R	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J3	1	audio out L	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J4	1	audio out R	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J5	1	cv out 1	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J6	1	cv out 2	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J7	1	cv in 1	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J8	1	cv in 2	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J9	1	cv in 3	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J10	1	cv in 4	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J15	1	gate in 1	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J16	1	gate in 2	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J17	1	gate out 1	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	J18	1	gate out 2	3.5MM EURORACK JACK	0	3	yes			top							ElectroSmith: 3.5MM VERTICAL TS SOCKET							
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	LED-TH-3mm_R	LED-TH_BD3.0_RED	0	2	yes			top	EVERLIGHT(台湾亿光)	204-10SDRD/S530-A3-L	C84774											
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	R1, R2, R3, R4, R5, R6, R7, R8	8	1k	R_AXIAL-0.3	0	2	yes			top														
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	S1, S2	2	sub mini on on	TL3XPO	0	3	yes			top														
+Center-Abstract-Concrete-Machines/estuary-hardware	PCB_PCB_Trellice-Daisy-Submodule-v2-board_2025-01-14.json	board	U1	1	ES_DAISY_PATCH_SM	ES_DAISY_PATCH_SM_REV1	0	40	yes			top														

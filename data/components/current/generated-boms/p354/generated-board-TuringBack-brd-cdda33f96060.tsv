@@ -1,0 +1,21 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p354	Hardware/TuringBack.brd	board	2	SHIFTREG_EXT, SHIFTREG_MAIN	4015	DIL16	chip	THT			0	16	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	6	R8, R14, R15, R16, R24, R1	10k	0207/7	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	4	C1, C4, C2, C3	1n	C050-024X044	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	C5, C6	10uf	CPOL-RADIAL-10UF-25V	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	SWITCH_IC	4016	DIL14	chip	THT			0	14	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	R6	47k	0207/7	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	IC7	TL072P	DIL08	chip	THT			0	8	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	AND_1, AND_2	4081	DIL14	chip	THT			0	14	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	BUFFER1, BUFFER2	4050	DIL16	chip	THT			0	16	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	GATES, PULSES		MA08-2	panel hardware	THT			0	16	yes			bottom																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	IC11, IC12	78L09	TO92	transistor	THT			0	3	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	SV1		MA05-2	panel hardware	THT			0	10	yes			bottom																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	D5, D6	1N4001	DO41-10	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	+FUSE	+FUSE	C050H075X075	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	-FUSE	-FUSE	C050H075X075	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	L1, L2	BL01RN1A	BL01RN1A	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	2	LINK2, LINK1		MA03-2	panel hardware	THT			0	6	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	R4	100k	0207/7	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	7	C19, C20, C21, C22, C23, C24, C25	100n	C050-024X044	other	THT			0	2	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		
+p354	Hardware/TuringBack.brd	board	1	LINK3		MA05-2	panel hardware	THT			0	10	yes			top																Collateral/Turing Mk2 Gerbers/Back Board/	no	Collateral/Turing Mk2 Gerbers/Panel/		

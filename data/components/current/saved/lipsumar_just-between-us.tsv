@@ -1,0 +1,23 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	R7, R19, R13, R15, R16, R14, R18, R17	8	10k_0603	4ms_Resistor:R_0603							Yageo		C25804				Part Number: RC0603FR-0710KL		10K, 1%, 1/10W, 0603					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	J6	1	EurorackPwr	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded							Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	C5, C4	2	10uF_0805_25V	4ms_Capacitor:C_0805							Murata		C15850				Part Number: GRM21BR61E106MA73L		10uF, Min. 25V, X5R/X6S/X7R/X7S, 0805, MLCC					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	U4	1	TL074																Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	C2, C2, C1, C1, C3	5	22uF_0805_25V	4ms_Capacitor:C_0805							Murata		C45783				Part Number: GRM21BR61E226ME44L		22uF, Min 25V, 0805, MLCC, X5R or similar					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	R20, R9	2	4.7k_0603	4ms_Resistor:R_0603							Yageo		C23162				Part Number: RC0603FR-074K7L		4k7, 1%, 1/10W, 0603					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	Teensy 4.1, KY-1	2																						
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	C5, C9, C13, C11, C10, C4, C14, C6, C12	9	100nF_0603_16V	4ms_Capacitor:C_0603							AVX Corporation		C14663				Part Number: 0603YC104KAT2A		0.1uF, Min. 16V 10%, X7R or X5R or similar					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	J13, J12	2	AudioJack																Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	D2, D3, D1	3	1N5817	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal															20V 1A Schottky Barrier Rectifier Diode, DO-41					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	J1	1	Eurorack_Power_16pin_Shrouded	4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded							Cixi LanLing						Part Number: LL1007-1 (2*8 HITEMP)		Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	U2	1	LM78M05_TO252	Package_TO_SOT_SMD:TO-252-2															Positive 500mA 35V Linear Regulator, Fixed Output 5V, TO-252 (D-PAK)					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	TP1	1	TP_12V	TestPoint:TestPoint_Pad_D1.0mm															test point					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	TP3	1	TP_GND	TestPoint:TestPoint_Pad_D1.0mm															test point					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	R8, R21	2	1k_0603	4ms_Resistor:R_0603							Yageo		C21190				Part Number: RC0603FR-071KL		1K, 1%, 1/10W, 0603					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	C15, C16	2	100n																capacitor, US symbol					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	C8, C7	2	10u																Polarized capacitor, US symbol					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	SW3	1	SW_Push																Push button switch, generic, two pins					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	J5	1	PwrHeader	4ms_Connector:Pins_2x05_2.54mm_TH_Europower							TAD						Part Number: 1-1002FBV0T		HEADER 2x5 MALE PINS 0.100” 180deg					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	TP2	1	TP_-12V	TestPoint:TestPoint_Pad_D1.0mm															test point					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	U3	1	LM1117T-5.0	Package_TO_SOT_THT:TO-220-3_Vertical															800mA Low-Dropout Linear Regulator, 5.0V fixed output, TO-220					
+lipsumar/just-between-us	docs/JustBetweenUs.kicad_sch	schematic	TP4	1	TP_5V	TestPoint:TestPoint_Pad_D1.0mm															test point					

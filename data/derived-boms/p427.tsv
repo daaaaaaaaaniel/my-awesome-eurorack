@@ -1,0 +1,5 @@
+board	qty	references	value	footprint
+Quick Mix	6	IN1, IN2, IN3, IN4, IN5, MIX_OUT		uClouds_002:INSTRUO_S_JACK_SMALL2
+Quick Mix	6	MIX, R1, R2, R3, R4, R5	B10k	veils_v40:OG-POTS_ALPS_POT_VERTICAL
+Quick Mix	5	OUT1, OUT2, OUT3, OUT4, OUT5		uClouds_002:INSTRUO_S_JACK_S2_INV
+Quick Mix	5	R6, R7, R8, R9, R10	100k	adafruit:R0603

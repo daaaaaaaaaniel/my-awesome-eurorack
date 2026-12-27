@@ -1,0 +1,37 @@
+board	qty	references	value	footprint
+Bit Reactor modular	4	AUDIOIN, AUDIOOUT, CRUSH_CV, SAMP_CV	CON-LUMBERG_1502_03	Rebel:CON-LUMBERG_1502_03
+Bit Reactor modular	5	C1, C8, C15, C16, C18	10u	resistor:E2-5
+Bit Reactor modular	10	C2, C3, C6, C7, C9, C10, C11, C12, C13, C14	0.1uF	resistor:C0402
+Bit Reactor modular	1	C4	470pF	resistor:C0402
+Bit Reactor modular	2	C5, C17	0.01uF	resistor:C0402
+Bit Reactor modular	3	D1, D2, D3	MBRA340T3	diode:SMA
+Bit Reactor modular	2	D4, D6	BAS40-04	diode:SOT23
+Bit Reactor modular	3	F1, F2, F3	SMDFUSE	fuse:1206
+Bit Reactor modular	1	IC1	TL074D	linear:SO14
+Bit Reactor modular	8	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8		led:LED3MM
+Bit Reactor modular	1	OK2	H11F1	optocoupler:DIL05
+Bit Reactor modular	10	R1, R2, R3, R4, R5, R6, R7, R8, R16, R18	20k	resistor:R0805
+Bit Reactor modular	8	R9, R10, R11, R12, R13, R14, R15, R54	10k	resistor:R0805
+Bit Reactor modular	1	R17	3.3K	resistor:R0805
+Bit Reactor modular	4	R19, R21, R22, R23	10K	Rebel:POT-ALPS-RK09L1140
+Bit Reactor modular	1	R20	50k	Rebel:POT-ALPS-RK09L1140
+Bit Reactor modular	8	R24, R25, R26, R27, R28, R29, R30, R37	1M	resistor:R0402
+Bit Reactor modular	2	R31, R51	10k	resistor:R0402
+Bit Reactor modular	5	R32, R33, R35, R36, R53	100k	resistor:R0402
+Bit Reactor modular	2	R34, R38	1k	resistor:R0805
+Bit Reactor modular	1	R39	100R	resistor:R1206
+Bit Reactor modular	2	R40, R52	51R	resistor:R1206
+Bit Reactor modular	1	R41	39k	resistor:R0402
+Bit Reactor modular	1	R42	330k	resistor:R0402
+Bit Reactor modular	8	R43, R44, R45, R46, R47, R48, R49, R50	2k	resistor:R0402
+Bit Reactor modular	2	R55, R56	51K	resistor:R0402
+Bit Reactor modular	4	R57, R58, R64, R65	120k	resistor:R0402
+Bit Reactor modular	4	R59, R60, R62, R63	120K	resistor:R0402
+Bit Reactor modular	1	R61	3.9k	resistor:R0402
+Bit Reactor modular	1	U1	ADC0808N	linear:DIL28-6
+Bit Reactor modular	2	U2, U3	4053D	40xx:SO16
+Bit Reactor modular	1	U4	741G3157DBVR	74xx-little-us:DBV_R-PDSO-G6
+Bit Reactor modular	1	U5	TL072D	linear:SO08
+Bit Reactor modular	1	U6	LM3914N	linear:DIL18
+Bit Reactor modular	1	U7	LM555D	linear:SO08
+Bit Reactor modular	1	U$2	M08X2	SparkFun:2X8

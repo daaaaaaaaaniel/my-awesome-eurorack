@@ -1,0 +1,68 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+terrabite3/BB8	BB8_PCB.json	board	U1	1	CD40106	DIP14	0	14	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	R26, R27, R24, R21, R22, R11, R10, R9, R12, R8, R23, R7, R13	13	1k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	D11, D12	2	BZX55B2V4	1N4148	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	R25, R19, R20, R15, R17, R18, R6	7	100k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	D3, D4, D9, D2, D5, D6, D1, D10, D7, D8	10	1N4148	1N4148	0	2	yes			bottom	SEMTECH	1N4148	C14516											
+terrabite3/BB8	BB8_PCB.json	board	C1, C3, C5, C4	4	10u	CAP-D5.0×F2.0	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	C9, C8, C6, C7, C2	5	100n	RAD-0.1	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	J8	1	HDR-M-2.54_2x8	PINSHRD_PTH_2X08	0	16	yes			bottom			C68234											
+terrabite3/BB8	BB8_PCB.json	board	U3	1	CD4022BCN	DIP16	0	16	yes			bottom									Divide by 8 CounterDivider with 8 Decoded Outputs					
+terrabite3/BB8	BB8_PCB.json	board	R5	1	10k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	R4	1	2.2k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	R3	1	33k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	R2	1	6.8k	R_AXIAL-0.3	0	2	yes			bottom														
+terrabite3/BB8	BB8_PCB.json	board	U2	1	TL072	DIP8	0	8	yes			bottom	TI	TL072IP	C110329											
+terrabite3/BB8	BB8_PCB.json	board	S2, S1	2	SPDT MINI TOGGLE	MINI SPDT	0	3	yes			top		SSSS811101		688-SSSS811101										
+terrabite3/BB8	BB8_PCB.json	board	J1	1	Clock	THONKICONN	0	3	yes			top										Thonk				
+terrabite3/BB8	BB8_PCB.json	board	J3	1	Clock out	THONKICONN	0	3	yes			top										Thonk				
+terrabite3/BB8	BB8_PCB.json	board	J2	1	Out	THONKICONN	0	3	yes			top										Thonk				
+terrabite3/BB8	BB8_PCB.json	board	LED2, LED5, LED8, LED3, LED7, LED6, LED4, LED1	8	LED-TH-3mm_R	LED-TH_BD3.0_RED	0	2	yes			top	EVERLIGHT(台湾亿光)	204-10SDRD/S530-A3-L	C84774											
+terrabite3/BB8	BB8_PCB.json	board	R1	1	Speed 100k	ALPHA9MM	0	4	yes			top		Alpha 9mm												
+terrabite3/BB8	BB8_PCB.json	board	R16	1	100k	RES-ADJ-TH_3296W	0	3	yes			bottom	Chengdu Guosheng Tech	3296W-1-202	C330430											
+terrabite3/BB8	BB8_PCB.json	board	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	ALPHA 9MM VERTICAL	ALPHA9MM	0	4	yes			top		Alpha 9mm												
+terrabite3/BB8	BB8_schematic.json	schematic	A, A, A	3		NONE	0	0																		
+terrabite3/BB8	BB8_schematic.json	schematic	J1	1	Clock	THONKICONN																Thonk				
+terrabite3/BB8	BB8_schematic.json	schematic	S1, S2	2	SPDT MINI TOGGLE	MINI SPDT								SSSS811101		688-SSSS811101										
+terrabite3/BB8	BB8_schematic.json	schematic	R1	1	Speed 100k	ALPHA9MM								Alpha 9mm												
+terrabite3/BB8	BB8_schematic.json	schematic	R2	1	6.8k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	R3	1	33k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	D9, D10, D1, D2, D3, D4, D5, D6, D7, D8	10	1N4148	1N4148							SEMTECH	1N4148	C14516											
+terrabite3/BB8	BB8_schematic.json	schematic	R4	1	2.2k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	R5	1	10k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	R6, R25, R15, R17, R18, R19, R20	7	100k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	C2, C6, C7, C8, C9	5	100n	RAD-0.1																				
+terrabite3/BB8	BB8_schematic.json	schematic	U3	1	CD4022BCN	DIP16															Divide by 8 CounterDivider with 8 Decoded Outputs					
+terrabite3/BB8	BB8_schematic.json	schematic	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	ALPHA 9MM VERTICAL	ALPHA9MM								Alpha 9mm												
+terrabite3/BB8	BB8_schematic.json	schematic	R7, R23, R8, R9, R10, R11, R12, R13, R22, R24, R21, R26, R27	13	1k	R_AXIAL-0.3																				
+terrabite3/BB8	BB8_schematic.json	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	LED-TH-3mm_R	LED-TH_BD3.0_RED							EVERLIGHT(台湾亿光)	204-10SDRD/S530-A3-L	C84774											
+terrabite3/BB8	BB8_schematic.json	schematic	J3	1	Clock out	THONKICONN																Thonk				
+terrabite3/BB8	BB8_schematic.json	schematic	C1, C3, C4, C5	4	10u	CAP-D5.0×F2.0																				
+terrabite3/BB8	BB8_schematic.json	schematic	R16	1	100k	RES-ADJ-TH_3296W							Chengdu Guosheng Tech	3296W-1-202	C330430											
+terrabite3/BB8	BB8_schematic.json	schematic	J2	1	Out	THONKICONN																Thonk				
+terrabite3/BB8	BB8_schematic.json	schematic	D11, D12	2	BZX55B2V4	1N4148																				
+terrabite3/BB8	BB8_schematic.json	schematic	J8	1	HDR-M-2.54_2x8	PINSHRD_PTH_2X08									C68234											
+terrabite3/BB8	BB8_schematic.json	schematic	U1	1	CD40106	DIP14																				
+terrabite3/BB8	BB8_schematic.json	schematic	U2	1	TL072	DIP8							TI	TL072IP	C110329											
+terrabite3/BB8	README.md	BOM	U3	1																BOM	CD4022					
+terrabite3/BB8	README.md	BOM	U2	1																BOM	TL072					
+terrabite3/BB8	README.md	BOM	U1	1																BOM	CD40106					
+terrabite3/BB8	README.md	BOM		3							optional									BOM	8-pin DIP socket	optional				
+terrabite3/BB8	README.md	BOM		1							optional									BOM	14-pin DIP socket	optional				
+terrabite3/BB8	README.md	BOM	R7, R8, R9, R10, R11, R12, R13, R21, R22, R23, R24, R26, R27	11																BOM	1k resistor 1/4W	Increase for dimmer LEDs				the quantity is 11, but there are 13 references
+terrabite3/BB8	README.md	BOM	R4	1																BOM	2.2k resistor 1/4W					
+terrabite3/BB8	README.md	BOM	R2	1																BOM	6.8k resistor 1/4W					
+terrabite3/BB8	README.md	BOM	R5	3																BOM	10k resistor 1/4W					the quantity is 3, but there are 1 references
+terrabite3/BB8	README.md	BOM	R3	1																BOM	33k resistor 1/4W					
+terrabite3/BB8	README.md	BOM	R6, R15, R17, R18, R19, R20, R25	7																BOM	100k resistor 1/4W					
+terrabite3/BB8	README.md	BOM	R1, VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	9																BOM	B100k Alpha potentiometer					
+terrabite3/BB8	README.md	BOM	R16	1																BOM	100k 3296W trim pot					
+terrabite3/BB8	README.md	BOM	C2, C6, C7, C8, C9	5																BOM	100nF capacitor	0.1" pitch				
+terrabite3/BB8	README.md	BOM	C1, C3, C4, C5	4																BOM	10uF electrolytic capacitor	One is for the oscillator, the others are for decoupling				
+terrabite3/BB8	README.md	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8																BOM	3mm LED					
+terrabite3/BB8	README.md	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10	10																BOM	1N4148					
+terrabite3/BB8	README.md	BOM	D11, D12	2																BOM	BZX55B2V4 2.4V zener diodes	Or something similar				
+terrabite3/BB8	README.md	BOM	J1, J2, J3	3																BOM	Thonkiconn jacks					
+terrabite3/BB8	README.md	BOM	S2	1																BOM	ON-OFF-ON mini toggle					
+terrabite3/BB8	README.md	BOM	S1	1																BOM	ON-OFF-MOM mini toggle					
+terrabite3/BB8	README.md	BOM	J8	1																BOM	16-pin shrouded header	Substitute nonpolarized header at your own risk				

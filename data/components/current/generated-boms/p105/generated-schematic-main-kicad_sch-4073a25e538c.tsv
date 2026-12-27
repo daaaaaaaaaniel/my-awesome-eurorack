@@ -1,0 +1,23 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p105	src/kaos/main/main.kicad_sch	schematic	4	RV1, RV2, RV3, RV4	100k		panel hardware	THT																	Potentiometer								no			
+p105	src/kaos/main/main.kicad_sch	schematic	13	R1, R2, R3, R11, R12, R13, R15, R16, R17, R25, R26, R27, R49	100k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	6	U2, U3, U5, U4, U6, U7	TL072		chip	unknown																	Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R4, R18	56k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	4	Q1, Q3, Q5, Q6	BC547	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																	0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R5, R19	1k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	5	R6, R9, R20, R23, R45	10k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	Q2, Q4	BC557	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																	0.1A Ic, 45V Vce, PNP Small Signal Transistor, TO-92								no			
+p105	src/kaos/main/main.kicad_sch	schematic	10	R8, R22, R30, R32, R34, R36, R38, R40, R42, R44	15k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	1	U1	LM13700		chip	unknown																	Dual Operational Transconductance Amplifiers with Linearizing Diodes and Buffers, DIP-16/SOIC-16								no			
+p105	src/kaos/main/main.kicad_sch	schematic	17	C1, C2, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19	100n		other	unknown																	Unpolarized capacitor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R10, R24	33k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R7, R21	220		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R14, R28	18k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	8	R29, R31, R33, R35, R37, R39, R41, R43	30k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	1	U8	CD4094	40xx-DIL16	chip	THT																									no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R46, R47	20k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	1	R48	47k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	1	R50	50k		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	1	J1	IDC_Header		panel hardware	THT																	Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	R51, R52	10		other	unknown																	Resistor								no			
+p105	src/kaos/main/main.kicad_sch	schematic	2	C3, C4	10u		other	unknown																	Polarized capacitor								no			

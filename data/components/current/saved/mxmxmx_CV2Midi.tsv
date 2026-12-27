@@ -1,0 +1,40 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		12x	51R															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	220R															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	1k															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	10k															resistors 0603 (1%)		+ 6x (when using ultrabright LEDs (recommended))				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		15x	33k															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		20x	100k															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	200k															resistors 0603 (1%)						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		10x	220p-330p															capacitors 0603		C0G/NP0				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	100n															capacitors 0603						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	1uF															capacitors 0603						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		4x	10uF															capacitors 0603		(0805 is ok, too)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	22uF-47uF															capacitors (electrolytic / SMD)		e.g. UUD1H220MCL1GS (⌀ 6.3mm)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	0.47uF (2.5mm)						optional									capacitors (electrolytic / TH)		(optional) should be subminiature ( H < 10mm)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	6N137 (optocoupler)	SMD														ICs/semis/etc		e.g. mouser # 512-6N137SVM				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	MCP6002	SOIC8														ICs/semis/etc		mouser # 579-MCP6002T-I/SN				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	MCP6004	SOIC14														ICs/semis/etc		mouser # 579-MCP6004T-I/SL				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	MMBT3904	SOT-23														ICs/semis/etc		mouser # 512-MMBT3904				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	ADP150	TSOT														ICs/semis/etc		3v3 regulator; mouser # 584-ADP150AUJZ-3.3R7				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	LM1117-5	SOT-223														ICs/semis/etc		5v0 regulator; mouser # 511-LD1117S50				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	LM4040-10v	SOT-23														ICs/semis/etc		e.g. mouser # 926-LM4040DIM3X10NPB				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	SM5817PL-TP	SOD-123FL														ICs/semis/etc		mouser # 833-SM5817PL-TP				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	1N4148	SOD-323														ICs/semis/etc		mouser # 833-1N4148WX-TP				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	Teensy 3.2 dev board															ICs/semis/etc		(Teensy LC might/should work, too ... I haven't tried)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	C&K 1P2T SMD SUBMIN															misc		mouser # 611-AYZ0202AGRLC				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	switch OFF/(ON) (E-switch)															misc		mouser # 612-TL1105SP-250				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	+ cap															misc		mouser # 612-1R-BK (= black)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		15x	PJ398SM (mono 3.5mm)															misc		thonkiconn / kobiconn				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	PJ366ST (stereo 3.5mm)															misc		thonkiconn "green stereo" (or 2.5mm, if you can find one with the same footprint / if you want to comply with the TRS midi spec)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	potentiometers ("tall trimmers")															misc		10k / 9mm				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		5x	LEDs 3mm warm white															misc		or whatever you prefer (make sure to use suitable resistors)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	LEDs 3mm diffuse blue															misc		or whatever you prefer (make sure to use suitable resistors)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	2.54mm 2x5 header															misc		e.g. mouser # 649-67996-410HLF				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		4x	2.54 1x4 header															misc		(use breakable pin headers)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	2.54 1x10 header															misc		(use breakable pin headers)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	2.54 1x16 header															misc		(use breakable pin headers)				
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		4x	2.54 1x4 socket															misc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	2.54 1x10 socket															misc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		1x	2.54 1x16 socket															misc						
+mxmxmx/CV2Midi	hardware/BOM.md	BOM		2x	M3 spacers (10mm)															misc		(NB: length will somewhat depend on the headers/sockets)				

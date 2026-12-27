@@ -1,0 +1,90 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	C1, C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	C3	1	100n	Capacitor_SMD:C_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	C4	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	D1, D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	D3, D4, D5, D6, D7, D8	6	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	D9	1	Zener 5.1V	Diode_SMD:D_MiniMELF																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	D10	1	LED_GREEN	LED_THT:LED_D3.0mm																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	J2, J3, J4	3	AudioJack2_SwitchT	Eurorack:AudioJack2_Tayda_A-2566																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	J5, J7, J9	3	Conn_01x03_Socket	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	J6, J8, J10	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	Q1, Q2, Q3	3	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R1, R2, R20	3	10	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R3, R9	2	1M	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R4	1	1.2M	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R5, R6, R12, R14	4	22K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R7	1	220	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R8	1	100K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R10	1	10K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R11, R16	2	220K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R13, R18, R19	3	1K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R15	1	4.7K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	R17	1	120K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112																				
+thismatters/EurorackClockDiv2	clkdiv2.csv	BOM	U1	1	4017	Package_SO:TSSOP-16_4.4x5mm_P0.65mm																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	J2, J3, J4	3	AudioJack2_SwitchT	Eurorack:AudioJack2_Tayda_A-2566	0	3	yes	THT		top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	J5, J7, J9	3	Conn_01x03_Socket	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical	0	3	yes	THT		top									Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H8	1	step	Eurorack:Mech-MRK-Hole	0	2	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H7	1	out	Eurorack:Mech-AudioJack-Hole-Output-Gate	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H1	1	mount0	Eurorack:Mech-MountingHole	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H6	1	reset	Eurorack:Mech-AudioJack-Hole-Input-Gate	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H4, H2, H3	3	mount1	Eurorack:Mech-MountingHole	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112	0	13	yes	THT		top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H5	1	in	Eurorack:Mech-AudioJack-Hole-Input-Clock	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	D10	1	LED_GREEN	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	H9	1	led	Eurorack:Mech-LED-Hole-3mm-Bezel	0	1	yes	THT	not in BOM	top														
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R12, R6, R5, R14	4	22K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	D5, D3, D8, D7, D6, D4	6	1N4148	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		bottom									SOD-323					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R2, R1, R20	3	10	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	Q2, Q3, Q1	3	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm	6	0	yes	SMD		bottom									TSOP-6 package (comparable to TSOT-23), https://www.vishay.com/docs/71200/71200.pdf					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R18, R13, R19	3	1K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R17	1	120K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R8	1	100K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	D9	1	Zener 5.1V	Diode_SMD:D_MiniMELF	2	0	yes	SMD		bottom									Diode Mini-MELF (SOD-80)					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	C3	1	100n	Capacitor_SMD:C_0805_2012Metric	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	D2, D1	2	BAT54S	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT, 3 Pin (https://www.jedec.org/system/files/docs/to-236h.pdf variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R15	1	4.7K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R4	1	1.2M	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	C4	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2	0	2	yes	THT		bottom									C, Rect series, Radial, pin pitch=5.00mm, , length*width=7.2*2.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_FKS_2.pdf					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R7	1	220	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	J6, J8, J10	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	C1, C2	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes	THT		bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R3, R9	2	1M	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R16, R11	2	220K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	U1	1	4017	Package_SO:TSSOP-16_4.4x5mm_P0.65mm	16	0	yes	SMD		bottom									TSSOP, 16 Pin (JEDEC MO-153 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_pcb	board	R10	1	10K	Resistor_SMD:R_0805_2012Metric	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	J6, J10, J8	3	Conn_01x03_Pin	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H7	1	out	Eurorack:Mech-AudioJack-Hole-Output-Gate					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	C3	1	100n	Capacitor_SMD:C_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	Q2, Q1, Q3	3	BCM847	Package_SO:TSOP-6_1.65x3.05mm_P0.95mm																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R6, R5, R14, R12	4	22K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H9	1	led	Eurorack:Mech-LED-Hole-3mm-Bezel					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R9, R3	2	1M	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	J9, J7, J5	3	Conn_01x03_Socket	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	SW1	1	SW_Rotary12	Eurorack:Switch_Rotary_NKK_MRK_112																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R4	1	1.2M	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	D7, D5, D8, D3, D4, D6	6	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R11, R16	2	220K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H8	1	step	Eurorack:Mech-MRK-Hole					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	U1	1	4017	Package_SO:TSSOP-16_4.4x5mm_P0.65mm																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R8	1	100K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H1	1	mount0	Eurorack:Mech-MountingHole					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	D1, D2	2	BAT54S	Package_TO_SOT_SMD:SOT-23																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R19, R18, R13	3	1K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R17	1	120K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R2, R20, R1	3	10	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H3, H4, H2	3	mount1	Eurorack:Mech-MountingHole					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H5	1	in	Eurorack:Mech-AudioJack-Hole-Input-Clock					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	C4	1	47n box	Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R15	1	4.7K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	C2, C1	2	22u 50V	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	J1	1	Conn_02x05_Odd_Even	Eurorack:PinHeader_2x05_P2.54mm_Vertical																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R10	1	10K	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	J4, J3, J2	3	AudioJack2_SwitchT	Eurorack:AudioJack2_Tayda_A-2566																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	H6	1	reset	Eurorack:Mech-AudioJack-Hole-Input-Gate					not in BOM															
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	R7	1	220	Resistor_SMD:R_0805_2012Metric																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	D9	1	Zener 5.1V	Diode_SMD:D_MiniMELF																				
+thismatters/EurorackClockDiv2	clkdiv2.kicad_sch	schematic	D10	1	LED_GREEN	LED_THT:LED_D3.0mm																				

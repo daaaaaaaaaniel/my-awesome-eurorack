@@ -1,0 +1,17 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p594	CLK/schematics/CLK.brd	board	1	IC1	MEGA168	DIL28-3	chip	THT			0	28	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	Y1	16Mhz	RESONATOR-PTH	other	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	C2, C1, C3	100n	C050-024X044	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	Q1, Q2, Q3	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	9	R1, R4, R5, R8, R9, R10, R12, R13, R16	1K	0204/7	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	R3, R7, R15	100R	0204/7	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	2	JP1, JP3		1X06	panel hardware	THT			0	6	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	R11	10K	0204/7	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	OUTA, OUTB, OUTC	PJ302M	PJ302M	panel hardware	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	C4	10u	E5-6	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	D1	1N4001	DIODE-1N4001	other	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	LED1, LED2, LED3		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	3	P1, P2, P3		POT-BOURNS-PTD901	panel hardware	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	JP2		1X03	panel hardware	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	IC2	7805L	TO92	transistor	THT			0	3	yes			top																	no			
+p594	CLK/schematics/CLK.brd	board	1	SV1		MA05-2	panel hardware	THT			0	10	yes			top																	no			

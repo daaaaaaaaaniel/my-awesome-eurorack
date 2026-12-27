@@ -1,0 +1,43 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	U2	1	TL071																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	U1	1	TL074																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R8, R9, R15, R14	4	1k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R5, R4, R3, R6, R16, R17, R23, R10, R13, R24, R25	11	10k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	D3, D5, D7, D2, D4, D6, D8, D1	8	LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R2, R1	2	47k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	J2	1	Signal In																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	J1	1	CV In																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	J3	1	Signal Out																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	SW1	1	timbre																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R7	1	20k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	Timbre_1, Timbre_2, DRY/WET1, GAIN1, DC-offset1	5	100k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R19	1	Vactrol 1 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical																				
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R20	1	Vactrol 2 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical																				
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	R11, R12	2	1K																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	D10	1	VACTROL 2 LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	D11	1	VACTROL 1 LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	D9, D12	2	1N4148																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	J4	1	CV Timebre_2																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	J5	1	CV Timbre_1																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch	schematic	C1	1	10uF																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	U2	1	TL071																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	U1	1	TL074																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R8, R9, R15, R14, R13, R10	6	1k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R5, R4, R3, R6, R16, R17, R18, R7, Timbre_1	9	10k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	D1, D3, D5, D7, D2, D4, D6, D8	8	LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R2, R1	2	47k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	Attenuation, DC-offset1, Wet/Dry, Gain	4	100k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	J2	1	Signal In																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	J3	1	Signal Out																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	SW1	1	timbre																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	C1	1	10uF																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	Timbre_2	1	5k																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R19	1	Vactrol 1 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical																				
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R20	1	Vactrol 2 LDR	OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical																				
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	R11, R12	2	1K																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	D10	1	VACTROL 2 LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	D11	1	VACTROL 1 LED																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	D9, D12	2	1N4148																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	J4	1	CV Timebre_2																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	J5	1	CV Timbre_1																					
+josbouten/Fold-O-Matic	kicad/wavefolder_Dan_A/wavefolder_Dan_A.sch-bak	schematic	J1	1	CV DC offset In																					

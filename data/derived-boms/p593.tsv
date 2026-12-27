@@ -1,0 +1,28 @@
+board	qty	references	value	footprint
+Bipolar Matrix Mixer 4x2	3	IC1, IC2, IC3	NE5532D	linear:SO08
+Bipolar Matrix Mixer 4x2	22	R1, R3, R5, R6, R8, R9, R11, R12, R13, R15, R17, R18, R19, R21, R23, R24, R25, R26, R27, R28, R34, R35		resistor:R0603
+Bipolar Matrix Mixer 4x2	2	R7, R10	10k	resistor:R0603
+Bipolar Matrix Mixer 4x2	1	SV1		con-lstb:MA08-2
+Bipolar Matrix Mixer 4x2	2	SV2, SV3		con-lstb:MA04-2
+Bipolar Matrix Mixer 4x2	9	U$1, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$17	1502_03	con-lumberg:1502_03
+Bipolar Matrix Mixer 4x2	8	U$2, U$10, U$11, U$12, U$13, U$14, U$15, U$16	ALPS290024	pot-alps:POT
+LinearOptoMixer	2	C1, C2	10u	resistor:PANASONIC_A
+LinearOptoMixer	2	C3, C4	10n	resistor:C0603
+LinearOptoMixer	6	C101, C102, C201, C202, C301, C302	100n	resistor:C0603
+LinearOptoMixer	2	D1, D2		SparkFun:SMA-DIODE
+LinearOptoMixer	2	F1, F2	PTCSMD	SparkFun:PTC-1206
+LinearOptoMixer	3	IC1, IC2, IC3	NE5532D	linear:SO08
+LinearOptoMixer	4	IC4, IC5, IC6, IC7	QUAD_OPAMPD	adafruit:SO14
+LinearOptoMixer	8	IN_1, IN_2, IN_3, IN_4, OUT_A, OUT_B, OUT_INV_A, OUT_INV_B	JACK-PJ-301B	Rebel:PJ-301B
+LinearOptoMixer	2	JP_IN, JP_SW_IN		adafruit:2X04
+LinearOptoMixer	1	JP_IN5		SparkFun:1X02
+LinearOptoMixer	2	OK1, OK2	H11F1	optocoupler:DIL05
+LinearOptoMixer	8	POT1A, POT1B, POT2A, POT2B, POT3A, POT3B, POT4A, POT4B	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140
+LinearOptoMixer	1	R1	390R	resistor:R0603
+LinearOptoMixer	1	R2	1M	resistor:R0603
+LinearOptoMixer	2	R3, R4	10k	resistor:R0603
+LinearOptoMixer	1	R5	50k	resistor:R0603
+LinearOptoMixer	2	R6, R7	100K	resistor:R0603
+LinearOptoMixer	10	R8, R13, R17, R18, R25, R26, R27, R28, R34, R35		resistor:R0603
+LinearOptoMixer	13	R101, R102, R103, R109, R201, R202, R203, R204, R209, R501, R502, R503, R504	100k	resistor:R0603
+LinearOptoMixer	1	U$18	M08X2	SparkFun:2X8

@@ -1,0 +1,45 @@
+board	qty	references	value	footprint	MF	MPN	OC_FARNELL	OC_NEWARK
+EuroWizard	2	ADC, EXTSPI		SparkFun:1X04				
+EuroWizard	3	ANG1, ANG2, JP14		SparkFun:1X06				
+EuroWizard	2	BOOT, PWR		SparkFun:1X03				
+EuroWizard	1	BUS		Rebel:JST-B3B-PH-KL				
+EuroWizard	1	C1	100n 16v	Rebel:C0603				
+EuroWizard	2	C2, C4	10u	Rebel:UD-4X5,8_NICHICON				
+EuroWizard	3	C3, C23, C24	100n	Rebel:C0603				
+EuroWizard	1	C5	47u	rcl:UD-4X5,8_NICHICON				
+EuroWizard	7	C6, C9, C12, C15, C17, C19, C20	100n	resistor:C0603				
+EuroWizard	2	C7, C8	2n7	resistor:C0603				
+EuroWizard	4	C10, C13, C14, C18	1n	resistor:C0603				
+EuroWizard	4	C11, C16, C21, C22	100p	resistor:C0603				
+EuroWizard	2	C25, C26	10u	resistor:C0603				
+EuroWizard	10	CV_A, CV_B, CV_F, CV_G, IN_L, IN_R, OUT_L, OUT_R, TRA, TRF	THONKICONN	Rebel:THONKICONN				
+EuroWizard	2	D1, D2	BAT54S	diode:SOT23				
+EuroWizard	1	IC1	7805TV	linear:TO220V				
+EuroWizard	2	IC2, IC3	NE5532D	linear:SO08				
+EuroWizard	1	IC4	TL074	adafruit:SO14				
+EuroWizard	1	IC5	LM4040B10	texas:DBZ_R-PDSO-G3	TEXAS INSTRUMENT CONNECTORS	LM4041C12QDBZT	1771733	43K3376
+EuroWizard	1	JP8	M05X2PTH	SparkFun:AVR_ICSP				
+EuroWizard	1	JP13		jumper:JP1				
+EuroWizard	1	LED1	MULTICOMP_703-1028	Rebel:RGB-LED-703-1028				
+EuroWizard	3	LGP1-5, TGP1-4, USB		SparkFun:1X05				
+EuroWizard	1	LGP6-7		SparkFun:1X02				
+EuroWizard	5	POT_A, POT_B, POT_C, POT_D, POT_E	POT-ALPS-RK09L1140	Rebel:POT-ALPS-RK09L1140				
+EuroWizard	1	Q1	BSS123	transistor-small-signal:SOT23			1843725	
+EuroWizard	1	Q2	SI2309CDS	transistor-small-signal:SOT23			1779264	
+EuroWizard	2	Q3, Q903	BC846	transistor:SOT23				
+EuroWizard	4	R1, R4, R6, R11	22k	Rebel:0603				
+EuroWizard	9	R2, R3, R5, R8, R9, R12, R31, R32, R50	100k	Rebel:0603				
+EuroWizard	2	R7, R10	91R	Rebel:0603				
+EuroWizard	9	R13, R27, R30, R33, R38, R40, R42, R902, R904	1k	Rebel:0603				
+EuroWizard	7	R14, R17, R21, R28, R35, R37, R48	10k	Rebel:0603				
+EuroWizard	8	R15, R16, R18, R19, R20, R22, R25, R26	4k7	Rebel:0603				
+EuroWizard	2	R23, R24	33k	Rebel:0603				
+EuroWizard	1	R29	150R	Rebel:0603				
+EuroWizard	2	R34, R36	20k	Rebel:0603				
+EuroWizard	4	R39, R41, R53, R903	100R	Rebel:0603				
+EuroWizard	3	R43, R44, R45	510R	Rebel:0603				
+EuroWizard	1	R49	1M	Rebel:0603				
+EuroWizard	5	SW1, SW2, SW3, SW4, SW5	B3F-1000	switch-omron:B3F-10XX		B3F-1000	176432	36M3542
+EuroWizard	1	U3	MIC2005	James:SOT23-6			2509882	
+EuroWizard	1	X3	KUSBVX	con-kycon:KUSBVX				
+EuroWizard	1	X5	USBPTH-VERTICAL	SparkFun:USB-B-PTH-VERTICAL				

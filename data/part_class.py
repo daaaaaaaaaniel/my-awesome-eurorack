@@ -11,7 +11,7 @@ panel counts panel parts, mechanical parts and non-parts excluded). With -v, fir
 Order of tests, the same for every source:
  1. not a part: no pads, or one pad; holes, fiducials, logos, test points, net ties, vias, solder / wire / touch pads,
     jumpers (by name, or reference TP / FID / MH / H / JP / REF**), board outlines (a footprint named *pcb* / outline);
- 2. mechanical: heatsinks and known_parts.tsv 'mechanical' numbers (v18);
+ 2. mechanical: heatsinks and known_parts.tsv 'mechanical' numbers (v18), by name, value or reference (v30: p264);
  3. THT IC: a package that SAYS DIP / DIL / SIP plus a pin count (not SIL: a pin header in older libraries), socketed or not, never on a panel reference
     (ruling 2026-09-26: only DIP/SIP are THT ICs). Checked before panel, so a DIP socket footprint still counts;
  4. panel hardware: one name list (pots, faders, trimmers, jacks, switches, buttons, encoders, LEDs, displays,
@@ -75,7 +75,7 @@ def classify(name, ref, mount, pads="", value=""):
         return "panel_smd" if mount == "smd" else "panel"
     if NOTPART.search(bare) or OUTLINE.search(name.split(":")[-1]): return "notpart"
     if NOTREF.match(ref) and not is_panel(name): return "notpart"   # a pin header called JP1 or H1 is a header
-    if MECH.search(name) or MECH.search(value): return "mech"
+    if any(MECH.search(x) for x in (name, value, ref)): return "mech"
     m = IC.search(name)
     # a DIP/SIP package with 4+ pins (a 3-pin SIP is a regulator module, like a TO-220: it never decides); never a
     # display or LED in a DIL package (SparkFun-Displays:DIL12), never a resistor network (R_Array_SIP9: one THT part)

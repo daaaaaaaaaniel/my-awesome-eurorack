@@ -1,0 +1,250 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kraakenstuff/Skis	Gerbers/Skis-top-pos.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, D1, D3, D4, D5, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, U1, U2, U3	73								top														
+kraakenstuff/Skis	Gerbers/Skis-top-pos.xlsx	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, D1, D3, D4, D5, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, U1, U2, U3	73								top														
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	C1,C2,C15,C16		10n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	C3,C17		1u	CP_Elec_4x5.8																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	C4,C5,C6,C18		10u	CP_Elec_5x5.8																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	C7,C8,C9,C10,C11,C12,C13,C14		100n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	D3,D4		1N5819	D_SOD-123																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	Q1,Q2,Q5,Q6,Q7,Q10		BS170F	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	Q3,Q8		MMBT3906	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	Q4,Q9		MMBT3904	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	R1,R2,R5,R6,R8,R9,R15,R20,R21,R24,R25,R27,R28,R34		100k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	R3,R4,R10,R12,R13,R17,R18,R19,R22,R23,R29,R31,R32,R36,R37,R38		1k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	R7,R14,R26,R33		10k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	R11,R30		47k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	R16,R35		4k7	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	U1,U3		TL074	SSOP-14_5.3x6.2mm_P0.65mm																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	U2		LM13700	SOIC-16W_5.3x10.2mm_P1.27mm																				
+kraakenstuff/Skis	Gerbers/Skis.csv	BOM	D5,D1		1N4148	D_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	C1,C2,C15,C16		10n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	C3,C17		1u	CP_Elec_4x5.8																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	C4,C5,C6,C18		10u	CP_Elec_5x5.8																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	C7,C8,C9,C10,C11,C12,C13,C14		100n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	D3,D4		1N5819	D_SOD-123																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	Q1,Q2,Q5,Q6,Q7,Q10		BS170F	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	Q3,Q8		MMBT3906	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	Q4,Q9		MMBT3904	SOT-23																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	R1,R2,R5,R6,R8,R9,R15,R20,R21,R24,R25,R27,R28,R34		100k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	R3,R4,R10,R12,R13,R17,R18,R19,R22,R23,R29,R31,R32,R36,R37,R38		1k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	R7,R14,R26,R33		10k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	R11,R30		47k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	R16,R35		4k7	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	U1,U3		TL074	SSOP-14_5.3x6.2mm_P0.65mm																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	U2		LM13700	SOIC-16W_5.3x10.2mm_P1.27mm																				
+kraakenstuff/Skis	Gerbers/Skis.xlsx	BOM	D5,D1		1N4148	D_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:in	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:cv	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:out	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:kraakenstuff	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:crunch	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:decay	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:range	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:env_out	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:trig	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:ski_b	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:ski_a	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	G***	1	LOGO	Skis:skis	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	~, ~	2	Panel_Screw_Elliptical	KraakenStuff:Panel_Screw_Elliptical	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	~, ~, ~, ~, ~, ~, ~, ~, ~, ~	10	Panel_Thonkiconn_6mm	KraakenStuff:Panel_Thonkiconn_6mm	0	0				top									Mounting Hole 6.4mm, no annular, M6					
+kraakenstuff/Skis	Skis - panel.kicad_pcb	board	~, ~, ~, ~	4	Panel_SubSwitch_4.9mm	KraakenStuff:Panel_SubSwitch_4.9mm	0	0				top									Mounting Hole 6.4mm, no annular, M6					
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:in	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:cv	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:out	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:kraakenstuff	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:crunch	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:decay	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:range	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:env_out	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:trig	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:ski_b	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:ski_a	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	G***	1	LOGO	Skis:skis	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	~, ~	2	Panel_Screw_Elliptical	KraakenStuff:Panel_Screw_Elliptical	0	0				top														
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	~, ~, ~, ~, ~, ~, ~, ~, ~, ~	10	Panel_Thonkiconn_6mm	KraakenStuff:Panel_Thonkiconn_6mm	0	0				top									Mounting Hole 6.4mm, no annular, M6					
+kraakenstuff/Skis	Skis - panel.kicad_pcb-bak	board	~, ~, ~, ~	4	Panel_SubSwitch_4.9mm	KraakenStuff:Panel_SubSwitch_4.9mm	0	0				top									Mounting Hole 6.4mm, no annular, M6					
+kraakenstuff/Skis	Skis.kicad_pcb	board	RV1, RV2	2	500k	KraakenStuff:PTL30	0	6	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	C1, C2, C15, C16	4	10n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	C3, C17	2	1u	Capacitor_SMD:CP_Elec_4x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic, 4.0x5.8mm					
+kraakenstuff/Skis	Skis.kicad_pcb	board	C4, C5, C6, C18	4	10u	Capacitor_SMD:CP_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic, 5.0x5.8mm					
+kraakenstuff/Skis	Skis.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	D3, D4	2	1N5819	Diode_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+kraakenstuff/Skis	Skis.kicad_pcb	board	J1	1	TRIG_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J2	1	CV_IN_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J3	1	SIGNAL_IN_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J4	1	SIGNAL_OUT_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J5	1	ENV_OUT_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J6	1	EuroPower	KraakenStuff:EuroHeader10	0	10	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	JP1	1	LO_FI_FILTER_A	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	JP2	1	HOLD_A	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	JP3, JP6	2	MUTE	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	Q1, Q2, Q5, Q6, Q7, Q10	6	BS170F	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb	board	Q3, Q8	2	MMBT3906	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb	board	Q4, Q9	2	MMBT3904	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb	board	R1, R2, R5, R6, R8, R9, R15, R20, R21, R24, R25, R27, R28, R34	14	100k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	R3, R4, R10, R12, R13, R17, R18, R19, R22, R23, R29, R31, R32, R36, R37, R38	16	1k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	R7, R14, R26, R33	4	10k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	R11, R30	2	47k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	R16, R35	2	4k7	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb	board	SW1	1	CRUNCH_A	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	SW2	1	SPEED_A	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	U1, U3	2	TL074	Package_SO:SSOP-14_5.3x6.2mm_P0.65mm	14	0	yes	SMD		top									SSOP14: plastic shrink small outline package; 14 leads; body width 5.3 mm; (see NXP SSOP-TSSOP-VSO-REFLOW.pdf and sot337-1_po.pdf)					
+kraakenstuff/Skis	Skis.kicad_pcb	board	U2	1	LM13700	Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm	16	0	yes	SMD		top									16-Lead Plastic Small Outline (SO) - Wide, 5.3 mm Body (http://www.ti.com/lit/ml/msop002a/msop002a.pdf)					
+kraakenstuff/Skis	Skis.kicad_pcb	board	J7	1	TRIG_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J8	1	CV_IN_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J9	1	SIGNAL_IN_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J10	1	SIGNAL_OUT_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	J11	1	ENV_OUT_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	JP4	1	LO_FI_FILTER_B	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	JP5	1	HOLD_B	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb	board	SW3	1	CRUNCH_B	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	SW4	1	SPEED_B	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb	board	D5, D1	2	1N4148	Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	RV1, RV2	2	500k	KraakenStuff:PTL30	0	6	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	C1, C2, C15, C16	4	10n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	C3, C17	2	1u	Capacitor_SMD:CP_Elec_4x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic, 4.0x5.8mm					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	C4, C5, C6, C18	4	10u	Capacitor_SMD:CP_Elec_5x5.8	2	0	yes	SMD		top									SMD capacitor, aluminum electrolytic, Panasonic, 5.0x5.8mm					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	D3, D4	2	1N5819	Diode_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J1	1	TRIG_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J2	1	CV_IN_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J3	1	SIGNAL_IN_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J4	1	SIGNAL_OUT_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J5	1	ENV_OUT_A	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J6	1	EuroPower	KraakenStuff:EuroHeader10	0	10	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	JP1	1	LO_FI_FILTER_A	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	JP2	1	HOLD_A	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	JP3, JP6	2	MUTE	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	Q1, Q2, Q5, Q6, Q7, Q10	6	BS170F	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	Q3, Q8	2	MMBT3906	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	Q4, Q9	2	MMBT3904	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	R1, R2, R5, R6, R8, R9, R15, R20, R21, R24, R25, R27, R28, R34	14	100k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	R3, R4, R10, R12, R13, R17, R18, R19, R22, R23, R29, R31, R32, R36, R37, R38	16	1k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	R7, R14, R26, R33	4	10k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	R11, R30	2	47k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	R16, R35	2	4k7	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	SW1	1	CRUNCH_A	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	SW2	1	SPEED_A	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	U1, U3	2	TL074	Package_SO:SSOP-14_5.3x6.2mm_P0.65mm	14	0	yes	SMD		top									SSOP14: plastic shrink small outline package; 14 leads; body width 5.3 mm; (see NXP SSOP-TSSOP-VSO-REFLOW.pdf and sot337-1_po.pdf)					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	U2	1	LM13700	Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm	16	0	yes	SMD		top									16-Lead Plastic Small Outline (SO) - Wide, 5.3 mm Body (http://www.ti.com/lit/ml/msop002a/msop002a.pdf)					
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J7	1	TRIG_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J8	1	CV_IN_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J9	1	SIGNAL_IN_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J10	1	SIGNAL_OUT_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	J11	1	ENV_OUT_B	KraakenStuff:PJ301M-12-NoHole	1	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	JP4	1	LO_FI_FILTER_B	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	JP5	1	HOLD_B	KraakenStuff:Header 1x2	0	2	yes			top														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	SW3	1	CRUNCH_B	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	SW4	1	SPEED_B	KraakenStuff:SubSwitch_SPDT	0	3	yes			bottom														
+kraakenstuff/Skis	Skis.kicad_pcb-bak	board	D5, D1	2	1N4148	Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD		top									Diode SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+kraakenstuff/Skis	Skis.sch	schematic	C1, C2, C15, C16	4	10n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	R4, R13, R19, R18, R3, R10, R12, R17, R23, R32, R38, R37, R22, R29, R31, R36	16	1k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	U1, U3	2	TL074	Package_SO:SSOP-14_5.3x6.2mm_P0.65mm																				
+kraakenstuff/Skis	Skis.sch	schematic	D1, D5	2	1N4148	Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	R5, R8, R6, R1, R2, R9, R15, R24, R27, R25, R20, R21, R28, R34	14	100k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	R7, R14, R26, R33	4	10k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	SW2	1	SPEED_A	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch	schematic	C3, C17	2	1u	Capacitor_SMD:CP_Elec_4x5.8																				
+kraakenstuff/Skis	Skis.sch	schematic	C4, C5, C6, C18	4	10u	Capacitor_SMD:CP_Elec_5x5.8																				
+kraakenstuff/Skis	Skis.sch	schematic	JP2	1	HOLD_A	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch	schematic	JP3, JP6	2	MUTE	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch	schematic	Q4, Q9	2	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch	schematic	R16, R35	2	4k7	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	Q5, Q1, Q2, Q10, Q6, Q7	6	BS170F	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch	schematic	J5	1	ENV_OUT_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J1	1	TRIG_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J2	1	CV_IN_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	R11, R30	2	47k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	Q3, Q8	2	MMBT3906	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch	schematic	J3	1	SIGNAL_IN_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	SW1	1	CRUNCH_A	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch	schematic	JP1	1	LO_FI_FILTER_A	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch	schematic	U2	1	LM13700	Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm																				
+kraakenstuff/Skis	Skis.sch	schematic	J4	1	SIGNAL_OUT_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J6	1	EuroPower	KraakenStuff:EuroHeader10																				
+kraakenstuff/Skis	Skis.sch	schematic	D4, D3	2	1N5819	Diode_SMD:D_SOD-123																				
+kraakenstuff/Skis	Skis.sch	schematic	C8, C7, C9, C10, C11, C12, C13, C14	8	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch	schematic	SW4	1	SPEED_B	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch	schematic	JP5	1	HOLD_B	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch	schematic	J11	1	ENV_OUT_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J7	1	TRIG_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J8	1	CV_IN_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	J9	1	SIGNAL_IN_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	SW3	1	CRUNCH_B	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch	schematic	JP4	1	LO_FI_FILTER_B	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch	schematic	J10	1	SIGNAL_OUT_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch	schematic	RV1, RV2	2	500k	KraakenStuff:PTL30																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	C1, C2, C15, C16	4	10n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	R4, R13, R19, R18, R3, R10, R12, R17, R23, R32, R38, R37, R22, R29, R31, R36	16	1k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	U1, U3	2	TL074	Package_SO:SSOP-14_5.3x6.2mm_P0.65mm																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	D1, D5	2	1N4148	Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	R5, R8, R6, R1, R2, R9, R15, R24, R27, R25, R20, R21, R28, R34	14	100k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	R7, R14, R26, R33	4	10k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	SW2	1	SPEED_A	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	C3, C17	2	1u	Capacitor_SMD:CP_Elec_4x5.8																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	C4, C5, C6, C18	4	10u	Capacitor_SMD:CP_Elec_5x5.8																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	JP2	1	HOLD_A	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	JP3, JP6	2	MUTE	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	Q4, Q9	2	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	R16, R35	2	4k7	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	Q5, Q1, Q2, Q10, Q6, Q7	6	BS170F	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J5	1	ENV_OUT_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J1	1	TRIG_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J2	1	CV_IN_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	R11, R30	2	47k	Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	Q3, Q8	2	MMBT3906	Package_TO_SOT_SMD:SOT-23																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J3	1	SIGNAL_IN_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	SW1	1	CRUNCH_A	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	JP1	1	LO_FI_FILTER_A	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	U2	1	LM13700	Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J4	1	SIGNAL_OUT_A	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J6	1	EuroPower	KraakenStuff:EuroHeader10																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	D4, D3	2	1N5819	Diode_SMD:D_SOD-123																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	C8, C7, C9, C10, C11, C12, C13, C14	8	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	SW4	1	SPEED_B	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	JP5	1	HOLD_B	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J11	1	ENV_OUT_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J7	1	TRIG_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J8	1	CV_IN_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J9	1	SIGNAL_IN_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	SW3	1	CRUNCH_B	KraakenStuff:SubSwitch_SPDT																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	JP4	1	LO_FI_FILTER_B	KraakenStuff:Header 1x2																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	J10	1	SIGNAL_OUT_B	KraakenStuff:PJ301M-12-NoHole																				
+kraakenstuff/Skis	Skis.sch-bak	schematic	RV1, RV2	2	500k	KraakenStuff:PTL30																				
+kraakenstuff/Skis	bom/ibom.html	iBOM	RV1, RV2	2	500k	PTL30	0	6				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	C1, C2, C15, C16	4	10n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	C3, C17	2	1u	CP_Elec_4x5.8	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	C4, C5, C6, C18	4	10u	CP_Elec_5x5.8	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	C_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	D3, D4	2	1N5819	D_SOD-123	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J1	1	TRIG_A	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J2	1	CV_IN_A	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J3	1	SIGNAL_IN_A	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J4	1	SIGNAL_OUT_A	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J5	1	ENV_OUT_A	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J6	1	EuroPower	EuroHeader10	0	10				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	JP1	1	LO_FI_FILTER_A	Header 1x2	0	2				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	JP2	1	HOLD_A	Header 1x2	0	2				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	JP3, JP6	2	MUTE	Header 1x2	0	2				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	Q1, Q2, Q5, Q6, Q7, Q10	6	BS170F	SOT-23	3	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	Q3, Q8	2	MMBT3906	SOT-23	3	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	Q4, Q9	2	MMBT3904	SOT-23	3	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	R1, R2, R5, R6, R8, R9, R15, R20, R21, R24, R25, R27, R28, R34	14	100k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	R3, R4, R10, R12, R13, R17, R18, R19, R22, R23, R29, R31, R32, R36, R37, R38	16	1k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	R7, R14, R26, R33	4	10k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	R11, R30	2	47k	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	R16, R35	2	4k7	R_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	SW1	1	CRUNCH_A	SubSwitch_SPDT	0	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	SW2	1	SPEED_A	SubSwitch_SPDT	0	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	U1, U3	2	TL074	SSOP-14_5.3x6.2mm_P0.65mm	14	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	U2	1	LM13700	SOIC-16W_5.3x10.2mm_P1.27mm	16	0				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J7	1	TRIG_B	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J8	1	CV_IN_B	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J9	1	SIGNAL_IN_B	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J10	1	SIGNAL_OUT_B	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	J11	1	ENV_OUT_B	PJ301M-12-NoHole	1	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	JP4	1	LO_FI_FILTER_B	Header 1x2	0	2				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	JP5	1	HOLD_B	Header 1x2	0	2				top														
+kraakenstuff/Skis	bom/ibom.html	iBOM	SW3	1	CRUNCH_B	SubSwitch_SPDT	0	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	SW4	1	SPEED_B	SubSwitch_SPDT	0	3				bottom														
+kraakenstuff/Skis	bom/ibom.html	iBOM	D5, D1	2	1N4148	D_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0				top														

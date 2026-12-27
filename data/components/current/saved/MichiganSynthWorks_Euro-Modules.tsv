@@ -1,0 +1,39 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	X1	1	MINI-USB-UX60-MB-5ST	UX60-MB-5ST	9	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	J4, J1, J2, J3	4	PJ327E	PJ327	5	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	Y1	1	20	RESONATOR-SMD	3	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	R4, R6, R8, R10, R5, R7	6	220	R0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	U$5, U$6	2	PCB-69M3	PCB-69M3	0	4	no			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	C2	1		C0805K	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	R14	1	10k	R0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	IC3	1	MCP4822SO08	SO08	8	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	D2, D1	2	3.6V	SOD323-R	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	R17, R18	2	68	R0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	R19	1	2.2k	R0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	C5, C6	2	100n	C0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	C7	1	100u	A/3216-18R	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	L1	1	22u	L2012C	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	J5	1		TC2030-MCP-NL	6	0	yes			bottom														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	U1	1	MMDT3904V-7	SOT50P170X60-6N	6	0	yes			top		MMDT3904V-7					Diodes Inc: 51R6829 | Diodes Inc: 1773645							
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	R2, R3	2	100k	R0402	2	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	IC1	1	ATTINY24/44/84MLF4X4	MLF20-4X4	21	0	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.brd	board	LED3, LED4	2		LED3MM	0	2	yes			top														
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	X1	1	MINI-USB-UX60-MB-5ST	UX60-MB-5ST	9	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	J4, J1, J2, J3	4		PJ327	5	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	Y1	1	20	RESONATOR-SMD	3	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	R4, R6, R8, R10, R5, R7	6	220	R0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	U$5, U$6	2		PCB-69M3	0	4																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	C2	1		C0805K	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	R14	1	10k	R0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	IC3	1	MCP4822SO08	SO08	8	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	D2, D1	2	3.6V	SOD323-R	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	R17, R18	2	68	R0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	R19	1	2.2k	R0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	C5, C6	2	100n	C0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	C7	1	100u	A/3216-18R	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	L1	1	22u	L2012C	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	J5	1		TC2030-MCP-NL	6	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	U1	1		SOT50P170X60-6N	6	0						MMDT3904V-7					Diodes Inc: 1773645 | Diodes Inc: 51R6829							
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	R2, R3	2	100k	R0402	2	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	IC1	1		MLF20-4X4	21	0																		
+MichiganSynthWorks/Euro-Modules	2HP2CV/2HP2CV.sch	schematic	LED3, LED4	2		LED3MM	0	2																		

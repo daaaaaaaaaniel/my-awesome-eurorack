@@ -1,0 +1,73 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	D3	1		LED_3MM															LED (Generic)					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	J3	1		MA05-2															PIN HEADER					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	VR4	1	100K	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	R1	1	100k	R0603															RESISTOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	C1, C3, C4	3	100n	C0603K															CAPACITOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	C5	1	10uf	C0805K															CAPACITOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	VR3	1	1MEG	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	D1, D2	2	1N4148	SOD-323F															Diode					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	R7	1	1k	R0603															RESISTOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	R2	1	220	R0603															RESISTOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	R5, R6	2	47k	R0603															RESISTOR, American symbol					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	VR1	1	50k	BOURNS_3362P_TRIMMER															3362 Series					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	B1	1	MB1S	SOIC-4															Bridge Rectifier					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	SW1	1	T-80-T-SPDT-ON-OFF-ON	M9040P																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	J1, J2	2	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	U1	1	TL072_SMD	SO08															Generic Dual Op Amp					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/HMLFO.txt	BOM	T1	1	mmbt3904	SOT23-BEC															NPN Transistror					
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	B1	1	MB1S	SOIC-4																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	C1, C3, C4	3	100n	C0603K																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	C5	1	10uf	C0805K																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	D1, D2	2	1N4148	SOD-323F																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	R1	1	100k	R0603																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	R2	1	220	R0603																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	R5, R6	2	47k	R0603																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	R7	1	1k	R0603																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	T1	1	mmbt3904	SOT23-BEC																				
+caseyjholmes/HMLFO	HMLFO PCB GERBERS.zip!CAMOutputs/Assembly/PnP_HMLFO_back.txt	placement file	U1	1	TL072_SMD	SO08																				
+caseyjholmes/HMLFO	HMLFO.brd	board	C1, C3, C4	3	100n	C0603K	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	D1, D2	2	1N4148	SOD-323F	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	D3	1		LED_3MM	0	2	yes			top														
+caseyjholmes/HMLFO	HMLFO.brd	board	J1, J2	2	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+caseyjholmes/HMLFO	HMLFO.brd	board	J3	1		MA05-2	0	10	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	R1	1	100k	R0603	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	R2	1	220	R0603	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	R5, R6	2	47k	R0603	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	R7	1	1k	R0603	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	T1	1	mmbt3904	SOT23-BEC	3	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	SW1	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+caseyjholmes/HMLFO	HMLFO.brd	board	U1	1	TL072_SMD	SO08	8	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	VR1	1	50k	BOURNS_3362P_TRIMMER	0	3	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	VR3	1	1MEG	9MM_SNAP-IN_POT	0	5	yes			top														
+caseyjholmes/HMLFO	HMLFO.brd	board	VR4	1	100K	9MM_SNAP-IN_POT	0	5	yes			top														
+caseyjholmes/HMLFO	HMLFO.brd	board	B1	1	MB1S	SOIC-4	4	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.brd	board	C5	1	10uf	C0805K	2	0	yes			bottom														
+caseyjholmes/HMLFO	HMLFO.sch	schematic	U1	1		SO08	8	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	J1, J2	2		WQP-PJ301M-12_JACK	0	3																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	J3	1		MA05-2	0	10																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	VR1	1	50k	BOURNS_3362P_TRIMMER	0	3																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	T1	1	mmbt3904	SOT23-BEC	3	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	R1	1	100k	R0603	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	R2	1	220	R0603	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	R5, R6	2	47k	R0603	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	R7	1	1k	R0603	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	VR3	1	1MEG	9MM_SNAP-IN_POT	0	5																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	VR4	1	100K	9MM_SNAP-IN_POT	0	5																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	D1, D2	2	1N4148	SOD-323F	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	C1, C3, C4	3	100n	C0603K	2	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	D3	1		LED_3MM	0	2																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	SW1	1		M9040P	0	3																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	B1	1		SOIC-4	4	0																		
+caseyjholmes/HMLFO	HMLFO.sch	schematic	C5	1	10uf	C0805K	2	0																		
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	D1 D2		1N4148	SOD-323F																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	R7		1k	R0603																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	C5		10uf	C0805K																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	R5 R6		47k	R0603																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	R1		100k	R0603																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	C1 C3 C4		100n	C0603K																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	R2		220	R0603																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	B1		MB1S	SOIC-4																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	U1		TL072_SMD	SO08																				
+caseyjholmes/HMLFO	HMLFO_bottom_bom.csv	BOM	T1		mmbt3904	SOT23-BEC																				
+caseyjholmes/HMLFO	HMLFO_bottom_cpl.csv	placement file	B1, C1, C3, C4, C5, D1, D2, R1, R2, R5, R6, R7, T1, U1	14								Bottom														

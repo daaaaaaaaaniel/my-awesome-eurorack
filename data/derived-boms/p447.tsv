@@ -1,0 +1,12 @@
+board	qty	references	value	footprint	ALLIED_NUMBER	ALLIED_PRICE-STOCK	DESCRIPTION	HEIGHT	MANUFACTURER_NAME	MANUFACTURER_PART_NUMBER	RS_PART_NUMBER	RS_PRICE-STOCK
+AJH_HeadphoneAmp_01	2	C1, C2	22u	rcl:PANASONIC_B								
+AJH_HeadphoneAmp_01	2	C3, C4	100n C0G	rcl:C1206								
+AJH_HeadphoneAmp_01	4	C5, C6, C7, C8	100n	rcl:C0603								
+AJH_HeadphoneAmp_01	2	D1, D2	1N5819HW	diode:SOD123								
+AJH_HeadphoneAmp_01	2	IC1, IC2	NJM4556AV-TE1	NJM4556AV-TE1:SOP65P640X145-8N	R1030686	https://www.alliedelec.com/new-japan-radio-njm4556av-te1/R1030686/	OP Amp Dual GP 18V 8-Pin SSOP New Japan Radio NJM4556AV-TE1, Dual Op Amp, 8MHz, 8-Pin SSOP	1.45mm	New Japan Radio	NJM4556AV-TE1	7139458P	http://uk.rs-online.com/web/p/products/7139458P
+AJH_HeadphoneAmp_01	2	J100, J101	PJ301_THONKICONN6	og-pj301_variations:WQP_PJ_301M6								
+AJH_HeadphoneAmp_01	1	JP1	M05X2PTH	og-header:AVR_ICSP								
+AJH_HeadphoneAmp_01	1	OUT	STEREO_JACK	AJHParts:WQP_PJ_301M8								
+AJH_HeadphoneAmp_01	2	R1, R2	100k >0.25W	rcl:R1206								
+AJH_HeadphoneAmp_01	4	R3, R4, R5, R6	1R 0.5W	rcl:R1206								
+AJH_HeadphoneAmp_01	1	VR1	50kA	MusicThingModular:DUAL_9MM_SNAP-IN_POT								

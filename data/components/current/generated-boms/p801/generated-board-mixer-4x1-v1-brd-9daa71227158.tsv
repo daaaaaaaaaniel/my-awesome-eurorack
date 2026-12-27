@@ -1,0 +1,9 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p801	mixer 4x1 v1.brd	board	4	C3, C4, R1, R2		0805	other	SMD			2	0	yes			top																	no			
+p801	mixer 4x1 v1.brd	board	1	IC1	TL082D	SO08	chip	SMD			8	0	yes			top																	no			
+p801	mixer 4x1 v1.brd	board	5	IN1, IN2, IN3, IN4, OUT		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
+p801	mixer 4x1 v1.brd	board	1	JP1		AVR_ICSP	panel hardware	THT			0	10	yes			top																	no			
+p801	mixer 4x1 v1.brd	board	1	R10	330R	0805	other	SMD			2	0	yes			top																	no			
+p801	mixer 4x1 v1.brd	board	7	R3, R4, R5, R6, R7, R8, R9	100K	0805	other	SMD			2	0	yes			top																	no			
+p801	mixer 4x1 v1.brd	board	4	LVL1, LVL2, LVL3, LVL4		ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
+p801	mixer 4x1 v1.brd	board	2	C1, C2		1206	other	SMD			2	0	yes			top																	no			

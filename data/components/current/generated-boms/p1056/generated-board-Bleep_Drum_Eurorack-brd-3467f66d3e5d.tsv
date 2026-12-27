@@ -1,0 +1,23 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1056	Bleep_Drum_Eurorack.brd	board	4	C1, C2, C3, C7	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	QF1	Resonator 16MHz	UM1	other	THT			0	3	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	2	POT_R, POT_L	10k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	9	R10, R3, R8, R9, R13, R1, R2, R18, R19	10k	0204V	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	9	R4, R5, R6, R7, R12, R14, R15, R16, R17	100k	0204V	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	4	SW_G, SW_Y, SW_B, SW_R	D6R	D6R	panel hardware	THT			0	4	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	IC4	MCP4921	DIL08	chip	THT			0	8	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	AVR_ISP	AVRISP	2X3	panel hardware	THT			0	6	yes			bottom																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	7	IN_G, IN_Y, IN_B, IN_R, OUT_AUDIO, CV_L, CV_R	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	IC3	ATMEGA328	DIL28-3	chip	THT			0	28	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	4	SW_PL, SW_TA, SW_RE, SW_SH	SWITCH-MOMENTARY-2PTH	TACTILE-PTH	panel hardware	THT			0	4	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	4	Q1, Q2, Q3, Q4	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	R11	1k	0204V	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	POWER	EURORACK PSU	2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	IC2	78L05Z	TO92	transistor	THT			0	3	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	D3	1N4004	D-2.5	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	S5	TL36PO	TL3XPO	panel hardware	THT			0	3	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	LED2	pwr led	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	LED_RGB	RGBLED_CA-5MM	LED5MMRGB	panel hardware	THT			0	4	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	3	C5, C6, C4	10u	E2,5-5	other	THT			0	2	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	1	IC1	MCP6002	DIL08	chip	THT			0	8	yes			top																	no			
+p1056	Bleep_Drum_Eurorack.brd	board	4	LED_R, LED_B, LED_Y, LED_G		LED3MM	panel hardware	THT			0	2	yes			top																	no			

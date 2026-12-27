@@ -1,0 +1,43 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mattb/teensy-cv	BOM.txt	BOM	1N4148	1		DO-35																				
+mattb/teensy-cv	BOM.txt	BOM	C2	1	0.1uF	C5B3															CAPACITOR					
+mattb/teensy-cv	BOM.txt	BOM	R1, R2, R3, R5, R18, R24	6	100k	0207/7															RESISTOR, American symbol					
+mattb/teensy-cv	BOM.txt	BOM	C1	1	100uF	E2-4															POLARIZED CAPACITOR, American symbol					
+mattb/teensy-cv	BOM.txt	BOM	D1, D2, D3, D4	4	1N5819-B	DO41-7.6															1.0A SCHOTTKY BARRIER RECTIFIER					
+mattb/teensy-cv	BOM.txt	BOM	R8, R9, R10, R11, R12, R13, R16, R17, R19, R22, R23	11	1k	0207/7															RESISTOR, American symbol					
+mattb/teensy-cv	BOM.txt	BOM	R14, R15, R20, R21	4	330r	0207/7															RESISTOR, American symbol					
+mattb/teensy-cv	BOM.txt	BOM	R7	1	47k	0207/7															RESISTOR, American symbol					
+mattb/teensy-cv	BOM.txt	BOM	IN1, IN2, OUT1, OUT2	4	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+mattb/teensy-cv	BOM.txt	BOM	R4, R6	2	EVUF2J	EVUFXJ															9 mm Square Rotary Potentiometers					
+mattb/teensy-cv	BOM.txt	BOM	IC1	1	LM336LP	TO92															2.5-V INTEGRATED REFERENCE CIRCUITS					
+mattb/teensy-cv	BOM.txt	BOM	POWER	1	POWER	POWER_16																				
+mattb/teensy-cv	BOM.txt	BOM	TEENSY	1	TEENSY_3.0+4-PGM	TEENSY_3.0+4-PGM																				
+mattb/teensy-cv	BOM.txt	BOM	OPAMP_RAIL	1	TL074P	DIL14															OP AMP					
+mattb/teensy-cv	teensy-cv.brd	board	IN1, IN2, OUT1, OUT2	4	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	0	4	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	OPAMP_RAIL	1	TL074P	DIL14	0	14	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	POWER	1	POWER	POWER_16	0	16	yes			bottom														
+mattb/teensy-cv	teensy-cv.brd	board	R1, R2, R3, R5, R18, R24	6	100k	0207/7	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	TEENSY	1	TEENSY_3.0+4-PGM	TEENSY_3.0+4-PGM	0	36	yes			bottom														
+mattb/teensy-cv	teensy-cv.brd	board	R4, R6	2	EVUF2J	EVUFXJ	0	5	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	R7	1	47k	0207/7	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	R8, R9, R10, R11, R12, R13, R16, R17, R19, R22, R23	11	1k	0207/7	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	D1, D2, D3, D4	4	1N5819-B	DO41-7.6	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	IC1	1	LM336LP	TO92	0	3	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	R14, R15, R20, R21	4	330r	0207/7	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	C2	1	0.1uF	C5B3	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	1N4148	1		DO-35	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.brd	board	C1	1	100uF	E2-4	0	2	yes			top														
+mattb/teensy-cv	teensy-cv.sch	schematic	TEENSY	1		TEENSY_3.0+4-PGM	0	36																		
+mattb/teensy-cv	teensy-cv.sch	schematic	IN1, IN2, OUT1, OUT2	4		ERTHENVAR-JACK	0	4																		
+mattb/teensy-cv	teensy-cv.sch	schematic	POWER	1		POWER_16	0	16																		
+mattb/teensy-cv	teensy-cv.sch	schematic	OPAMP_RAIL	1		DIL14	0	14																		
+mattb/teensy-cv	teensy-cv.sch	schematic	R1, R2, R3, R5, R18, R24	6	100k	0207/7	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	R4, R6	2		EVUFXJ	0	5																		
+mattb/teensy-cv	teensy-cv.sch	schematic	R7	1	47k	0207/7	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	R8, R9, R10, R11, R12, R13, R16, R17, R19, R22, R23	11	1k	0207/7	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	D1, D2, D3, D4	4		DO41-7.6	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	IC1	1		TO92	0	3																		
+mattb/teensy-cv	teensy-cv.sch	schematic	R14, R15, R20, R21	4	330r	0207/7	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	C2	1	0.1uF	C5B3	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	1N4148	1		DO-35	0	2																		
+mattb/teensy-cv	teensy-cv.sch	schematic	C1	1	100uF	E2-4	0	2																		

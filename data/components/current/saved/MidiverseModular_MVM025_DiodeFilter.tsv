@@ -1,0 +1,32 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	Diode Filter Panel	1																						
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	Diode Filter Board	1																						
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R10, R13	2	1K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R2, R7, R14	3	2K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R22	1	22K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R9	1	27K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R3, R4, R5, R6, R15, R16, R17	7	33K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R18, R19, R21	3	47K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R12	1	51K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R20	1	75K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R1, R11	2	100K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	R8	1	120K																	1/4W 1% Metal film resistors				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	D13, D14	2	1N5059																					
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10,																							
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM		12	1N4148																					
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	D11, D12																							
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	C8, C9	2	10uf																	Polarized electrolytic, 35V				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	C1, C7	2	1uf																	Multilayered ceramic capacitor				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	C2, C3, C4, C5, C6	5	1nf																	Film box capacitor				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	C10, C11, C12, C13	4	10nf																	Multilayered ceramic capacitor				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	IC Socket	2	14 pin Socket																	14 Pin DIP IC Socket				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	IC1, IC2	2	TL074																					
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	VR_CV1, VR_CV2, VR_IN, VR_RES,																							
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM		5	B100K																	ALPHA 9mm potentiometer, vertical				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	VR_CUTOFF																							
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	LP, BP, HP	3																		SPDT ON-ON				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	AUDIO_IN, AUDIO_OUT, CV1, CV2	4	3.5mm Jacks																	THONKICONN (PJ398SM)				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	J1	1	2x5 pin header																	2.54 mm 10 pin shrouded header				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	Knobs	4																		White, Davies (1900H)				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	Knob	1																		White, Davies (1510)				
+MidiverseModular/MVM025_DiodeFilter	MVM025 Diode Filter_Build Guide.pdf	BOM	Switch caps	3																		White				

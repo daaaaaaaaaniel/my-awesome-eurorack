@@ -1,0 +1,257 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	IC1	1	TL074P	DIL14	0	14	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	IC2	1	TL072P	DIL08	0	8	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	IC3	1	LT1213	DIL08	0	8	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	VR1, VR2, VR3	3	100k	BI_9MM_SIDE	0	3	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R1, R3	2	47k	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R2, R4	2	49k9	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R5, R6	2	5k	RTRIM3296W	0	3	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R7, R9, R12, R13	4	10k	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R8, R16	2	1M	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R10, R14	2	15k	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	R11, R15	2	47R	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	C1, C2, C3, C4, C5, C6, C11	7	100n	C025-025X050	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	C9, C10	2	22u	E2,5-5	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	SV1	1	 	MA05-2	0	10	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	U1	1	REF195GPZ	DIP254P762X533-8	0	8	yes			top		REF195GPZ					Analog Devices: 19M9001 | Analog Devices: 1438681							
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	C12	1	1u	C050-025X075	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	ULTRAFINE	1		1X03_LOCK	0	3	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	D1, D2	2	1N5817-B	DO41-7.6	0	2	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.brd	board	TRI1, CV1, TRI2, CV2, PW1, PW2, GND, VREF, GND1, GND2	10	M01PTH_LONGPAD	1X01_LONGPAD	0	1	yes			top														
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	IC1	1		DIL14	0	14																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	IC2	1		DIL08	0	8																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	IC3	1	LT1213	DIL08	0	8																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	VR1, VR2, VR3	3	100k	BI_9MM_SIDE	0	3																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R1, R3	2	47k	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R2, R4	2	49k9	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R5, R6	2	5k	RTRIM3296W	0	3																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R7, R9, R12, R13	4	10k	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R8, R16	2	1M	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R10, R14	2	15k	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	R11, R15	2	47R	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	C1, C2, C3, C4, C5, C6, C11	7	100n	C025-025X050	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	C9, C10	2	22u	E2,5-5	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	SV1	1	 	MA05-2	0	10																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	U1	1		DIP254P762X533-8	0	8						REF195GPZ					Analog Devices: 1438681 | Analog Devices: 19M9001							
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	C12	1	1u	C050-025X075	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	ULTRAFINE	1		1X03_LOCK	0	3																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	D1, D2	2		DO41-7.6	0	2																		
+svgeesus/ondesModulaire	dual comparator/Eagle/comparator.sch	schematic	TRI1, CV1, TRI2, CV2, PW1, PW2, GND, VREF, GND1, GND2	10		1X01_LONGPAD	0	1																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	C501, C701, C801	3	33pF	C0805K	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	IC1, IC2, IC3	3	OPA4192ID	SO14	14	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R101, R201, R401, R403, R402, R404, R4, R2	8	100k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R501, R507, R701, R704, R801, R804, R601, R602, R901, R902, R502, R702, R802, R703, R803, R503, R504, R505	18	10k 0.01% 5ppm/C	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R508, R705, R805, R1, R3	5	1k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R102, R202	2	105k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R104, R204	2	68k1	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R103, R203	2	5k	RTRIM3296W	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R506	1	1M	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	UCV1, UCVOUT, UFOUT1, UFOUT2, UCV2, UCV3, UCV4, UFIN1, UFIN2	9	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	SV1	1	EURO_POWER	EURO_POWER_HEADER	0	10	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	D1, D2	2	1N5817-B	DO41-7.6	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	VR2, VR1	2	10k	9MM_SNAP-IN_POT	0	5	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	S2, S1	2	DPDT	DPDT-VERTICAL-TOP-SUBMINI-MULTICOMP	0	6	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP1F	1	front_left	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP1R	1	rear_left	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP2F	1	front_right	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP2R	1	rear_right	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP5	1	wirewound_pot_connector	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	C2, C1	2	Nichicon 22u	E2,5-5	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	C105, C106, C103, C104, C101, C102	6	100n	C1206	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP6, JP2	2	power_vref	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	J1, J2, J3, J4	4	J7MM	07	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	U1	1	LT1236ACN8-5	PDIP-8_N	0	8	yes			top		lt1236acn810												
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.brd	board	JP1, JP3	2	con_vref	1X02	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	IC1, IC2, IC3	3	OPA4192ID	SO14	14	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R101, R201, R401, R403, R402, R404, R4, R2	8	100k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R102, R202	2	105k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R104, R204	2	68k1	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R501, R507, R701, R704, R801, R804, R601, R602, R901, R902, R502, R702, R802, R703, R803, R503, R504, R505	18	10k 0.01% 5ppm/C	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R508, R705, R805, R1, R3	5	1k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	C501, C701, C801	3	33pF	C0805K	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R103, R203	2	5k	RTRIM3296W	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R506	1	1M	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	UCV1, UCVOUT, UFOUT1, UFOUT2, UCV2, UCV3, UCV4, UFIN1, UFIN2	9		WQP-PJ301M-12_JACK	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	SV1	1	EURO_POWER	EURO_POWER_HEADER	0	10																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	D1, D2	2		DO41-7.6	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	VR2, VR1	2	10k	9MM_SNAP-IN_POT	0	5																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	S2, S1	2	DPDT	DPDT-VERTICAL-TOP-SUBMINI-MULTICOMP	0	6																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP1F	1	front_left	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP1R	1	rear_left	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP2F	1	front_right	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP2R	1	rear_right	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP5	1	wirewound_pot_connector	1X03	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	C2, C1	2	Nichicon 22u	E2,5-5	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	C105, C106, C103, C104, C101, C102	6	100n	C1206	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP6, JP2	2	power_vref	1X03	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	J1, J2, J3, J4	4	J7MM	07	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	U1	1	LT1236ACN8-5	PDIP-8_N	0	8						lt1236acn810												
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets-7x.sch	schematic	JP1, JP3	2	con_vref	1X02	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	C501, C701, C801	3	33pF	C0805K	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	IC1, IC2, IC3	3	OPA4192ID	SO14	14	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R101, R201, R401, R403, R402, R404, R4, R2	8	100k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R501, R507, R701, R704, R801, R804, R601, R602, R901, R902, R502, R702, R802, R703, R803, R503, R504, R505	18	10k 0.01% 5ppm/C	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R508, R705, R805, R1, R3	5	1k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R102, R202	2	105k	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R104, R204	2	68k1	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R103, R203	2	5k	RTRIM3296W	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R506	1	1M	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	UCV1, UCVOUT, UFOUT1, UFOUT2, UCV2, UCV3, UCV4, UFIN1, UFIN2	9	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	SV1	1	EURO_POWER	EURO_POWER_HEADER	0	10	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	D1, D2	2	1N5817-B	DO41-7.6	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	VR2, VR1	2	10k	9MM_SNAP-IN_POT	0	5	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	S2, S1	2	DPDT	DPDT-VERTICAL-TOP-SUBMINI-MULTICOMP	0	6	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP1F	1	front_left	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP1R	1	rear_left	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP2F	1	front_right	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP2R	1	rear_right	1X12	0	12	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP5	1	wirewound_pot_connector	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	C2, C1	2	Nichicon 22u	E2,5-5	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	C105, C106, C103, C104, C101, C102	6	100n	C1206	2	0	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP6, JP2	2	power_vref	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	J1, J2, J3, J4	4	J7MM	07	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	U1	1	LT1236ACN8-5	PDIP-8_N	0	8	yes			top		lt1236acn810												
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.brd	board	JP1, JP3	2	con_vref	1X02	0	2	yes			top														
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	IC1, IC2, IC3	3	OPA4192ID	SO14	14	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R101, R201, R401, R403, R402, R404, R4, R2	8	100k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R102, R202	2	105k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R104, R204	2	68k1	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R501, R507, R701, R704, R801, R804, R601, R602, R901, R902, R502, R702, R802, R703, R803, R503, R504, R505	18	10k 0.01% 5ppm/C	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R508, R705, R805, R1, R3	5	1k	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	C501, C701, C801	3	33pF	C0805K	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R103, R203	2	5k	RTRIM3296W	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R506	1	1M	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	UCV1, UCVOUT, UFOUT1, UFOUT2, UCV2, UCV3, UCV4, UFIN1, UFIN2	9		WQP-PJ301M-12_JACK	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	SV1	1	EURO_POWER	EURO_POWER_HEADER	0	10																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	D1, D2	2		DO41-7.6	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	VR2, VR1	2	10k	9MM_SNAP-IN_POT	0	5																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	S2, S1	2	DPDT	DPDT-VERTICAL-TOP-SUBMINI-MULTICOMP	0	6																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP1F	1	front_left	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP1R	1	rear_left	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP2F	1	front_right	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP2R	1	rear_right	1X12	0	12																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP5	1	wirewound_pot_connector	1X03	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	C2, C1	2	Nichicon 22u	E2,5-5	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	C105, C106, C103, C104, C101, C102	6	100n	C1206	2	0																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP6, JP2	2	power_vref	1X03	0	3																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	J1, J2, J3, J4	4	J7MM	07	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	U1	1	LT1236ACN8-5	PDIP-8_N	0	8						lt1236acn810												
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets.sch	schematic	JP1, JP3	2	con_vref	1X02	0	2																		
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	C101, C102, C103, C104, C105, C106	6	100n	C1206																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	C501, C701, C801	3	33pF	C0805K																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	IC1, IC2, IC3	3	OPA4192ID	SO14																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R1, R3, R508, R705, R805	5	1k	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R101, R2, R201, R4, R401, R402, R403, R404	8	100k	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R102, R202	2	105k	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R104, R204	2	68k1	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R501, R502, R503, R504, R505, R507, R601, R602, R701, R702, R703, R704, R801, R802, R803, R804, R901, R902	18	10k 0.01% 5ppm/C	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/PnP_offsets_front.txt	placement file	R506	1	1M	R0805W																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R2, R4, R101, R201, R401, R402, R403, R404	8	100k	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R301, R302, R303, R304	4	100k 0.05% 10ppm/C	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	C101, C102, C103, C104, C105, C106	6	100n	C1206															CAPACITOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R102, R202	2	105k	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	VR1, VR2	2	10k	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R501, R502, R503, R504, R505, R507, R601, R602, R701, R702, R703, R704, R801, R802, R803, R804, R901, R902	18	10k 0.01% 5ppm/C	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R506	1	1M	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	D1, D2	2	1N5817-B	DO41-7.6															1.0A SCHOTTKY BARRIER RECTIFIER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R1, R3, R508, R705, R805	5	1k	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	C501, C701, C801	3	33pF	C0805K															CAPACITOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R103, R203	2	5k	RTRIM3296W															Trimm resistor					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	R104, R204	2	68k1	R0805W															RESISTOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	S1, S2	2	DPDT	DPDT-VERTICAL-TOP-SUBMINI-MULTICOMP															Vertical DPDT switch in the down position.					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	SV1	1	EURO_POWER	EURO_POWER_HEADER															Power Header					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	J1, J2, J3, J4	4	J7MM	07															Bridge					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	U1	1	LT1236ACN8-5	PDIP-8_N								lt1236acn810												
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	C1, C2	2	Nichicon 22u	E2,5-5															POLARIZED CAPACITOR, European symbol					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	IC1, IC2, IC3	3	OPA4192ID	SO14															OP AMP					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	UCV1, UCV2, UCV3, UCV4, UCVOUT, UFIN1, UFIN2, UFOUT1, UFOUT2	9	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP1, JP3	2	con_vref	1X02															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP1F	1	front_left	1X12															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP2F	1	front_right	1X12															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP2, JP6	2	power_vref	1X03															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP1R	1	rear_left	1X12															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP2R	1	rear_right	1X12															PIN HEADER					
+svgeesus/ondesModulaire	offsets/Eagle/offsets/offsets_2024-06-18.zip!CAMOutputs/Assembly/offsets.txt	BOM	JP5	1	wirewound_pot_connector	1X03															PIN HEADER					
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	IC1	1	OPA2134P	DIL08	0	8	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	C1, C2, C3, C5, C8, C9, C11	7	100nF	C2.5-3	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	C4	1	47pF	C2.5-3	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	D1, D2	2	1N4148	DO-1N4148	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	R2, R3, R1	3	10k 0.1%	0409/12.5	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	IC2, IC3	2	TL072P	DIL08	0	8	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	R4, R5, R6, R7, R8, R9, R10, R11, R13	9	100k	02.5-06.8/10	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	U$1	1	input	PJ302M	0	3	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	U$2	1	output	PJ302M	0	3	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	EURO	1		MA05-2	0	10	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	C6, C7	2	10uF	E2,5-6E	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	U1	1	REF195GPZ	DIP254P762X533-8	0	8	yes			top		REF195GPZ					Analog Devices: 19M9001 | Analog Devices: 1438681							
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	U$3	1	offset_cv	PJ302M	0	3	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	VR1	1	50k lin	BI_9MM_SIDE	0	3	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.brd	board	C10	1	1uF film	C050-025X075	0	2	yes			top														
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	IC1, IC2, IC3	3		DIL08	0	8																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	C1, C2, C3, C5, C8, C9, C11	7	100nF	C2.5-3	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	C4	1	47pF	C2.5-3	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	D1, D2	2	1N4148	DO-1N4148	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	R2, R3, R1	3	10k 0.1%	0409/12.5	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	R4, R5, R6, R7, R8, R9, R10, R11, R13	9	100k	02.5-06.8/10	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	U$1	1	input	PJ302M	0	3																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	U$2	1	output	PJ302M	0	3																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	EURO	1		MA05-2	0	10																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	C6, C7	2	10uF	E2,5-6E	0	2																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	U1	1		DIP254P762X533-8	0	8						REF195GPZ					Analog Devices: 1438681 | Analog Devices: 19M9001							
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	U$3	1	offset_cv	PJ302M	0	3																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	VR1	1	50k lin	BI_9MM_SIDE	0	3																		
+svgeesus/ondesModulaire	precision rectifier/Eagle/offset_rectifier.sch	schematic	C10	1	1uF film	C050-025X075	0	2																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R1	1	35k700 0.1%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R2	1	1020R 0.1%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R22, R21, R11	3	10k 0.02%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R23	1	9k76 0.05%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R24	1	47R 0.5%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	C1	1	33pF C0G	C0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R25	1	500R	RTRIM3296W	0	3	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	IC4	1	DAC	SOIC8_208MIL	8	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R12	1	50R	RTRIM3296W	0	3	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R13	1	4k42 0.02%	R0805	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	U$1	1	MAX6126_SO8	SO08	8	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	VREF-OUT1	1	TEST-POINT3	PAD.03X.03	1	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	U$2	1	TEENSY_LC_DIL	TEENSY_3.0-3.2&LC_DIL	0	28	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	J1	1	Switches	1X07_LOCK	0	7	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	IC1	1	OPA4197ID	SO14	14	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	C2, C3, C7, C8	4	100nF	C1206	2	0	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	U$3, U$4	2	MOUNTING_HOLE	MOUNTING_HOLE	0	0	no			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	EUROPOWER	1	EuroPower	2X08	0	16	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	C4, C5, C6	3	10uF	CPOL-RADIAL-2.5MM-5MM	0	2	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	JP2	1	Offset	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	JP3	1	Dac-enable	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	CV-OUT	1	CV-out	1X02	0	2	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R31	1	33R 0.5W	10MM_RESISTOR	0	2	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	R30	1	10R 0.25W	10MM_RESISTOR	0	2	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.brd	board	MIDI-OUT	1	to DIN or TRS	1X03	0	3	yes			top														
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R1	1	35k700 0.1%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R2	1	1020R 0.1%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R22, R21, R11	3	10k 0.02%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R23	1	9k76 0.05%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R24	1	47R 0.5%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	C1	1	33pF C0G	C0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R25	1	500R	RTRIM3296W	0	3																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	IC4	1	DAC	SOIC8_208MIL	8	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R12	1	50R	RTRIM3296W	0	3																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R13	1	4k42 0.02%	R0805	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	U$1	1		SO08	8	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	VREF-OUT1	1		PAD.03X.03	1	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	U$2	1		TEENSY_3.0-3.2&LC_DIL	0	28																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	J1	1	Switches	1X07_LOCK	0	7																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	IC1	1	OPA4197ID	SO14	14	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	C2, C3, C7, C8	4	100nF	C1206	2	0																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	EUROPOWER	1	EuroPower	2X08	0	16																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	C4, C5, C6	3	10uF	CPOL-RADIAL-2.5MM-5MM	0	2																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	JP2	1	Offset	1X03	0	3																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	JP3	1	Dac-enable	1X03	0	3																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	CV-OUT	1	CV-out	1X02	0	2																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R31	1	33R 0.5W	10MM_RESISTOR	0	2																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	R30	1	10R 0.25W	10MM_RESISTOR	0	2																		
+svgeesus/ondesModulaire	transpositeurs/digibuttons.sch	schematic	MIDI-OUT	1	to DIN or TRS	1X03	0	3																		

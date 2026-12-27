@@ -6,9 +6,11 @@ Controls	1	J3	Accent	Drum-K:Jack_3.5mm_Vertical
 Controls	1	J4	Trig	Drum-K:Jack_3.5mm_Vertical
 Controls	1	J5	CV	Drum-K:Jack_3.5mm_Vertical
 Controls	1	J6	OUT	Drum-K:Jack_3.5mm_Vertical
-Controls	2	RV1, RV3	B10k	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
-Controls	2	RV2, RV5	B100k	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
-Controls	1	RV4	B50k	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
+Controls	1	RV1	B10k Tone	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
+Controls	1	RV2	B100k Disto	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
+Controls	1	RV3	B10k Level	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
+Controls	1	RV4	B50k Tune	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
+Controls	1	RV5	B100k Decay	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical
 Controls	1	SW1	SW_Transient	Drum-K:Switch_MTS102
 Drum-K_MKII	2	C1, C3	100n	Drum-K:C_Disc_D5.0mm_W2.5mm_P2.50mm
 Drum-K_MKII	1	C2	10n	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm
@@ -19,8 +21,8 @@ Drum-K_MKII	2	C9, C10	56nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm
 Drum-K_MKII	1	C11	33uf	Drum-K:CP_Radial_D4.0mm_P2.00mm
 Drum-K_MKII	1	C12	100nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm
 Drum-K_MKII	8	D1, D2, D4, D5, D6, D7, D11, D12	1N4148	Drum-K:DO-35_SOD27_P5.08mm_Horizontal
-Drum-K_MKII	2	D8, D9	1N4007	Drum-K:DO-41_SOD81_P7.62mm_Horizontal(1n4007
-Drum-K_MKII	1	D10	LED	Drum-K:LED_D5.0mm_Horizontal
+Drum-K_MKII	2	D8, D9	1N4007	Drum-K:DO-41_SOD81_P7.62mm_Horizontal(1n4007)
+Drum-K_MKII	1	D10	LED White	Drum-K:LED_D5.0mm_Horizontal
 Drum-K_MKII	1	J3	Eurorack_power	Drum-K:IDC-Header_2x05
 Drum-K_MKII	1	J5	Conn_Left	Drum-K:PinHeader_1x10
 Drum-K_MKII	1	J6	Conn_Right	Drum-K:PinHeader_1x10

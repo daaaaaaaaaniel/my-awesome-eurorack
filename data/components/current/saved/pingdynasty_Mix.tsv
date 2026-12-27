@@ -1,0 +1,90 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	SV1	1	Header	MA05-2																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	C11, C12, C13, C14, C17, C18, C19, C20	8	100n	C0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R47, R48	2	10R	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R9, R10, R11, R12, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32	20	10k	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	C1, C2, C3, C4	4	10p	C0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	C7, C8	2	10u	PANASONIC_B																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R33, R34	2	18k	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R1, R2, R3, R4	4	1M	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R39, R40, R43, R44, R45, R46	6	1k	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	C5, C6	2	1u Polyester	C1210																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R41, R42	2	22R	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R13, R14, R15, R16, R35, R36	6	22k	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R37, R38	2	2k	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	R5, R6, R7, R8	4	2k7	R0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	C15, C16	2	47n	C0603																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	Q2	1	BSS123	SOT23																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	Q1	1	BSS84	SOT23																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	3I, 3O, J8	3	CON-JST_PH_3W	CON-JST_PH_3W																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	5I, 5O	2	CON-JST_PH_5W	CON-JST_PH_5W																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	OUTHP	1	PJ-301DM	PJ-301DM																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	AMP1, AMP2, AMP3, AMP4, PAN1, PAN2, PAN3, PAN4	8	10k Lin potentiometer	POT-ALPS-RK09L1140																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	IC4	1	RC4560	SO08																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	IN1, IN2, IN3, IN4, OUTL, OUTR	6	THONKICONN	THONKICONN																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	IC3	1	TL072D	SO08																				
+pingdynasty/Mix	hardware/DualPanningMixerRev02-BOM.pdf	BOM	IC1, IC2	2	TL074D	SO14																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R3, R404	2	10R	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R13, R17	2	22R	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R110, R210	2	1k	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R1, R2, R4, R7, R8, R9, R10, R11	8	2k7	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R107, R207	2	5k1	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R12, R14, R101, R102, R103, R104, R106, R108, R201, R202, R203, R204, R206, R208	14	10k	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R105, R205	2	19k	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R6, R15	2	22k	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R5, R16	2	100k	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	R505, R506, R507, R508	4	1M	R0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	C8, C9	2	47n	C0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	C27, C28, C101, C102, C201, C202	6	100n	C0603																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	C3, C4	2	1u Polyester	C1210																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	C1, C2	2	10u	CPOL-EU153CLV-0505 153CLV-0505																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	Q2	1	BSS123	SOT23																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	Q1	1	SI2309CDS	SOT23																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	IC1, IC2	2	QUAD_OPAMPD QUAD_OPAMPD	SO14																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	IC3	1	RC4560	SO08																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	U$1	1	PJ-301DM	PJ-301DM																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	POT1A, POT1B, POT2A, POT2B, POT3A, POT3B,																							
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM		8	RK09L1140	10k Lin potentiometer POT-ALPS-RK09L1140 POT4A, POT4B																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	IN_1, IN_2, IN_3, IN_4, OUT_A+, OUT_B+	6	THONKICONN	THONKICONN																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	U2, U3	2	CON-JST_PH_5W CON-JST_PH_5W	CON-JST_PH_5W																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	J1, J2	2	CON-JST_PH_3W CON-JST_PH_3W	CON-JST_PH_3W																				
+pingdynasty/Mix	hardware/LinearMixerRev04-BOM.pdf	BOM	SV1		1	MA05-2																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	C101, C102, C201, C202, C301, C302	6	100n	C0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	R101, R102, R103, R104, R106, R108	6	10k	R0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	C1, C2	2	10u	CPOL-EU153CLV-0505 153CLV-0505																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	R505, R506, R507, R508	4	1M	R0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	R1, R2, R3, R4, R110	5	1k	R0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	R111, R112, R113, R114	4	2k7	R0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	R107	1	5k1	R0603																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	Q2	1	BSS123	SOT23																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	U2, U3, U4	3	CON-JST_PH_5W	CON-JST_PH_5W																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	POT1A, POT2A, POT3A, POT4A	4	RK09L1140	10k Lin potentiometer POT-ALPS-RK09L1140																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	Q1	1	SI2309CDS	SOT23																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	IN_1, IN_2, IN_3, IN_4, OUT	5	THONKICONN	THONKICONN																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	IC1, IC2, IC3	3	TL072D	SO08																				
+pingdynasty/Mix	hardware/MonoMixerRev02-BOM.pdf	BOM	SV1		1	MA05-2																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	J3, J4	2	Header	1X05																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	JP1, JP3, JP5	3	Header	1X08																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:R8, A:R13, A:R19, A:R43, B:R8, B:R13, B:R19, B:R43, C:R8, C:R13, C:R19, C:R43, D:R8, D:R13, D:R19, D:R43, R1, R2, R3, R4, R7, R11, R12, R17, R18, R19, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R34, R35, R37, R38, R39, R40, R42, R49, R50	45	100k	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:C8, A:C9, A:C13, A:C14, B:C8, B:C9, B:C13, B:C14, C1, C2, C3, C4, C5, C6, C13, C14, C:C8, C:C9, C:C13, C:C14, D:C8, D:C9, D:C13, D:C14	24	100n	C0603K																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	C7, C8, C9, C12	4	100p	C0603K																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	R41	1	10k	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	CLAMP, OFFSET	2	10k lin	RTRIM64W																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	R44, R45, R46, R47	4	1k	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	R33, R36, R48, R51, R52, R53, R54, R55	8	2k7	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:R1, A:R4, A:R7, A:R16, B:R1, B:R4, B:R7, B:R16, C:R1, C:R4, C:R7, C:R16, D:R1, D:R4, D:R7, D:R16, R56, R57, R58, R59	20	30k	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	C10, C11	2	4u7	C0603K																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:R2, A:R5, A:R9, A:R11, A:R14, A:R17, A:R20, A:R23, B:R2, B:R5, B:R9, B:R11, B:R14, B:R17, B:R20, B:R23, C:R2, C:R5, C:R9, C:R11, C:R14, C:R17, C:R20, C:R23, D:R2, D:R5, D:R9, D:R11, D:R14, D:R17, D:R20, D:R23, R5	33	510R	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:C1, A:C3, A:C5, A:C6, B:C1, B:C3, B:C5, B:C6, C:C1, C:C3, C:C5, C:C6, D:C1, D:C3, D:C5, D:C6	16	560p	C0603K																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:R22, B:R22, C:R22, D:R22	4	5k1	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:R3, A:R10, A:R15, A:R21, B:R3, B:R10, B:R15, B:R21, C:R3, C:R10, C:R15, C:R21, D:R3, D:R10, D:R15, D:R21	16	68k	R0603																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:D2, A:D4, B:D2, B:D4, C:D2, C:D4, D3, D:D2, D:D4	9	BAT54A	SOT23																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q11	8	BC856	SOT23-BEC																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	Q10	1	BSS123	SOT23																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	Q9	1	BSS84	SOT23																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	IC3	1	LM4040B10	DBZ_R-PDSO-G3																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	JP8	1	M05X2PTH	AVR_ICSP																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	F1	1	PTC Fuse	PTC-1206																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:IC6, B:IC6, C:IC6, D:IC6, IC1, IC2, IC5	7	QUAD_OPAMPD	SO14																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	A:IC2, B:IC2, C:IC2, D:IC2	4	SSM2164S	SOIC16N																				
+pingdynasty/Mix	hardware/VCAMatrixRev04-BOM.pdf	BOM	IC4	1	TL072D	SO08																				

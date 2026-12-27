@@ -1,0 +1,4 @@
+board	qty	references	value	footprint
+VF_4Channel_ResistanceMixer	5	CH1, CH2, CH3, CH4, OUT	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK
+VF_4Channel_ResistanceMixer	4	R1, R2, R3, R7	100k	MusicThingModular:7MM_RESISTOR
+VF_4Channel_ResistanceMixer	4	VR1, VR2, VR3, VR4		MusicThingModular:9MM_SNAP-IN_POT

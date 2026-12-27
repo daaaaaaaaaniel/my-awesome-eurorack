@@ -1,0 +1,19 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p281	VXO_PSU.kicad_pcb	board	1	C23	680µF	CP_Radial_D12.5mm_P5.00mm_reclined	other	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	2	yes			top									CP, Radial series, Radial, pin pitch=5.00mm, , diameter=12.5mm, Electrolytic Capacitor								no			
+p281	VXO_PSU.kicad_pcb	board	2	C1, C24	4.7µ	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)								no			
+p281	VXO_PSU.kicad_pcb	board	7	C2, C3, C4, C13, C16, C19, C22	 10µ	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)								no			
+p281	VXO_PSU.kicad_pcb	board	6	C5, C6, C7, C8, C9, C10	22µF	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)								no			
+p281	VXO_PSU.kicad_pcb	board	1	D1	MBRS240LT3G	MyModules:SMB-1C2A	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									DIODE								no			
+p281	VXO_PSU.kicad_pcb	board	8	P9, P8, P7, P6, P5, P4, P3, P10	CONN_02X08	w_conn_strip:vasch_strip_8x2	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	16	yes			top									Box header 8x2pin 2.54mm								no			
+p281	VXO_PSU.kicad_pcb	board	1	L2	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm								no			
+p281	VXO_PSU.kicad_pcb	board	1	L3	10µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm								no			
+p281	VXO_PSU.kicad_pcb	board	1	CON1	BARREL_JACK	MyModules:2.1-MM-DC-EJ508A	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	3	yes			top									DC Jack								no			
+p281	VXO_PSU.kicad_pcb	board	1	P1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row								no			
+p281	VXO_PSU.kicad_pcb	board	1	P2	CONN_02X08	w_conn_strip:vasch_strip_8x2	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	16	yes			bottom									Box header 8x2pin 2.54mm								no			
+p281	VXO_PSU.kicad_pcb	board	4	C11, C14, C17, C20	0.1µ	Capacitors_SMD:C_0603	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)								no			
+p281	VXO_PSU.kicad_pcb	board	4	C12, C15, C18, C21	1µ	Capacitors_SMD:C_0805	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)								no			
+p281	VXO_PSU.kicad_pcb	board	2	P12, P13	BNC	MyModules:5-1634503-1_BNC_PCB	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	2	yes			top																	no			
+p281	VXO_PSU.kicad_pcb	board	1	L4	82µH	MyModules:SRR1260-820M	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes			top																	no			
+p281	VXO_PSU.kicad_pcb	board	2	U2, U1	VX078-500	MyModules:CONV_VXO78012-1000	other	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	3	yes			top																	no			
+p281	VXO_PSU.kicad_pcb	board	1	U3	VX078-500	MyModules:CUI_VXO780XX-500	other	THT	P11 CONN_02X08 [VXO_PSU.sch]		0	3	yes			top																	no			
+p281	VXO_PSU.kicad_pcb	board	1	L1	12µH	MyModules:SRR6038-120Y	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]		2	0	yes			top																	no			

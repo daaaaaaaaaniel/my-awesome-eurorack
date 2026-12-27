@@ -1,0 +1,71 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	C1, C11, C12, C4, C7, C2	6	100n	C025-025X050	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	C3, C5, C6	3	10u	E2,5-5	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	C8, C9	2	470p	C025-025X050	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	D1, D2	2	1N4004	DO41-10	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	IC1	1	78L05Z	TO92	0	3	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	IC2	1	TL072	DIL08	0	8	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	JP1	1	EURORACK PSU	2X05	0	10	yes			bottom														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	LED1	1	Green	LED5MM	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	R1, R2, R3, R4, R6, R13, R17, R18, R19	9	100k	0207/2V	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	R10, R11, R12, R9	4	10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	R15, R16, R7, R5	4	1k	0207/2V	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	R8, R14	2	10k	0207/2V	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	SW1	1	TL2285	TL2285_PCB	0	6	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	U$1	1	ATTINY84-20PU	DIL14	0	14	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	U$2	1	AVR_ISP	2X3	0	6	yes			bottom														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	CV_OUT, GATE_THRU	2	CV_OUT	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	CV1IN, GATE_IN	2	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	LED3	1	Blue	LED5MM	0	2	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	T1	1	2N3904	TO92	0	3	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	U$3	1	MCP4921	DIL08	0	8	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	Q1	1	2N3906	TO92	0	3	yes			top														
+L71/0x02_env	Hardware/PCBs/0x02.brd	board	JP2	1		1X03	0	3	yes			bottom														
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	FRAME1	1			0	0																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	U$1	1	ATTINY84-20PU	DIL14	0	14																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	U$2	1	AVR_ISP	2X3	0	6																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	JP1	1	EURORACK PSU	2X05	0	10																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	IC1, T1, Q1	3		TO92	0	3																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	D1, D2	2		DO41-10	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	C1, C7, C4, C11, C12, C2	6	100n	C025-025X050	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	C3, C5, C6	3	10u	E2,5-5	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	IC2	1	TL072	DIL08	0	8																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	R1, R2, R3, R4, R6, R13, R17, R18, R19	9	100k	0207/2V	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	R7, R15, R16, R5	4	1k	0207/2V	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	C8, C9	2	470p	C025-025X050	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	CV_OUT, GATE_THRU	2	CV_OUT	ERTHENVAR-JACK	0	4																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	CV1IN, GATE_IN	2		ERTHENVAR-JACK	0	4																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	R8, R14	2	10k	0207/2V	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	SW1	1		TL2285_PCB	0	6																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	R9, R10, R11, R12	4	10k	ALPS_POT_VERTICAL	0	5																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	LED1	1	Green	LED5MM	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	LED3	1	Blue	LED5MM	0	2																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	U$3	1		DIL08	0	8																		
+L71/0x02_env	Hardware/PCBs/0x02.sch	schematic	JP2	1		1X03	0	3																		
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	C1, C2, C4, C7, C11, C12	6	100n	Ceramic capacitor 2.54mm																				
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	C3, C5, C6	3	10u	Electrolytic capacitor.															Must not be more than 11mm high!					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	C8, C9	2	10n	Ceramic capacitor 2.54mm															PWM filtering caps. 1-10nF OK. Lower value -> faster envelopes but more PWM leftovers.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	CV_OUT, GATE_THRU	2	CV_OUT	AUDIO-JACKERTHENVAR															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	CV1IN, GATE_IN	2	AUDIO-JACKERTHENVAR	AUDIO-JACKERTHENVAR															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	D1, D2	2	1N4004	1N4004															1N4001 also OK.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	IC1	1	78L05Z	78L05Z															Voltage regulator 5V TO92 package					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	IC2	1	TL072	TL072P																				
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	IC3	1	4050N	4050N																				
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	JP1	1	EURORACK PSU	PINHD-2X5															2x5 2.54mm pin header for Eurorack power connection. Mounted on back of PCB.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	LED1	1	Green	LED5MM															5mm clear lens 6000mcd R16=4,7k					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	LED2	1	Red	LED5MM															5mm clear lens 7800mcd R13=4,7k					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	LED3	1	Blue	LED5MM															5mm clear lens 8000mcd R5=10k					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	R1, R2, R3, R4, R6	5	100k	R-EU_0207/2V																				
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	R5, R7, R13, R15, R16	5	1k	R-EU_0207/2V															R5, R13, R16 are LED current limiting resistors. Choose wisely! (LED drive voltage is 5V).					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	R8	1	10k	R-EU_0207/2V																				
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	R9, R10, R11, R12	4	10k	POT_USVERTICAL															ALPS 10K lin PCB mount potentiometer Mouser Pt No 688-RK09D1130C2P					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	SW1	1	TL2285	TL2285															E-Switch TL2285 (PCB switch, latching) Mouser Pt.No. 612-TL2285EE300Q					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	U$1	1	ATTINY84-20PU	ATTINY84ATTINY84-20PU															Atmel ATtiny84 MCU DIL14					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM	U$2	1	AVR_ISP	AVR_SPI_PRG_6PTH															AVR ISP 6 Pin header. Mounted on back of PCB.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		1	cap for switch SW1																Mouser part no 612-1RWHT, 612-1R-BK, 612-1R-RD					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		4	knobs for potentiometers																The pots mentioned have 6mm D-shaped shafts. Small knobs recommended, panel is a bit crowded.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		1	0x02 PCB																					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		1	0x02 Front panel																Prototype panels done with Ponoko “Medium Grey transparent Acrylic GS”. Note: no LED holes in panel. 					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		4	12mm M3 spacer bolts																For use between front panel and PCB					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		4	6mm M3 screws																Screws -> front panel -> 12mm spacer bolts <- PCB <- Nuts.					
+L71/0x02_env	Hardware/PCBs/0x02_BOM.ods	BOM		4	M3 nuts																					

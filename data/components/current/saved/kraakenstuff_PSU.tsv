@@ -1,0 +1,112 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	Heatsink, Heatsink	2	ALUMINIJUMSKI HLADNJAK TO-220/25	MojaBiblioteka:ALUMINIJUMSKI HLADNJAK TO-220_25	0	1	no	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	, , , 	4	MountingHole_3.2mm_M3_DIN965_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	C1, C2, C3, C4	4	4700u	Capacitor_THT:CP_Radial_D17.0mm_P7.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=7.50mm, , diameter=17mm, Electrolytic Capacitor					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	C5, C6	2	100n	Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4	0	2	yes	THT		top									C, Rect series, Radial, pin pitch=7.50mm, , length*width=10*2.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	F2, F3	2	1.6A	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	J2	1	+12V	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	J3	1	GND	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	J4	1	-12V	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	-12V  GND  +12V	1	PWR_IN	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	LED2, LED1	2	LED	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	R1, R4	2	240R	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0414 series, Axial, Horizontal, pin pitch=15.24mm, 2W, length*diameter=11.9*4.5mm^2, http://www.vishay.com/docs/20128/wkxwrx.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	R2, R3	2	1k2	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0414 series, Axial, Horizontal, pin pitch=15.24mm, 2W, length*diameter=11.9*4.5mm^2, http://www.vishay.com/docs/20128/wkxwrx.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	R5, R6	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	RV1, RV2	2	2k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	U1	1	LM317	KraakenStuff:TO-220-3	0	3	yes	THT		top									http://www.st.com/content/ccc/resource/technical/document/datasheet/f9/ed/f5/44/26/b9/43/a4/CD00000911.pdf/files/CD00000911.pdf/jcr:content/translations/en.CD00000911.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	U2	1	LM337	KraakenStuff:TO-220-3	0	3	yes	THT		top									http://www.st.com/content/ccc/resource/technical/document/datasheet/f9/ed/f5/44/26/b9/43/a4/CD00000911.pdf/files/CD00000911.pdf/jcr:content/translations/en.CD00000911.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	C7, C9, C10, C8	4	10u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_pcb	board	D4, D3	2	1N4007	Diode_THT:D_DO-15_P12.70mm_Horizontal	0	2	yes	THT		top									Diode, DO-15 series, Axial, Horizontal, pin pitch=12.7mm, , length*diameter=7.6*3.6mm^2, , http://www.diodes.com/_files/packages/DO-15.pdf					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	C3, C4, C1, C2	4	4700u	Capacitor_THT:CP_Radial_D17.0mm_P7.50mm																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	F2, F3	2	1.6A	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	C7, C9, C8, C10	4	10u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	U1	1	LM317	Package_TO_SOT_THT:TO-220-3_Vertical																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	U2	1	LM337	KraakenStuff:TO-220-3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	C5, C6	2	100n	Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	D3, D4	2	1N4007	Diode_THT:D_DO-15_P12.70mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	R4, R1	2	240R	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	R2, R3	2	1k2	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	R6, R5	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	RV1, RV2	2	2k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	LED1, LED2	2	LED	LED_THT:LED_D5.0mm																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	J5	1	PWR_IN	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	J2	1	+12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	J3	1	GND	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Filter.kicad_sch	schematic	J4	1	-12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	, , , , , 	6		Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	D1, D2	2	KBL06	KraakenStuff:Diode_Bridge_18.5x5.5	0	4	yes	THT		top									Single phase bridge rectifier case 18.5x5.5					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	F1, F2	2	1A	KraakenStuff:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm	0	2	yes	THT		top									Fuseholder, 5x20, Semi closed, horizontal, Casing 10x25mm,					
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	J1	1	220V	KraakenStuff:Terminal 2 contacts	0	2	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	J2, J3, J4, J5	4	Conn_01x03_Male	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_pcb	board	T1	1	+/-12V	KraakenStuff:Toroidal transformer 220V 150VA 2x12V	0	6	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_sch	schematic	T1	1	+/-12V	KraakenStuff:Toroidal transformer 220V 150VA 2x12V																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_sch	schematic	D1, D2	2	KBL06	KraakenStuff:Diode_Bridge_18.5x5.5																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_sch	schematic	F2, F1	2	1A	KraakenStuff:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_sch	schematic	J2, J3, J4, J5	4	Conn_01x03_Male	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter-backups/PSU - Filter-2022-03-06_000608.zip!PSU - Transformer.kicad_sch	schematic	J1	1	220V	KraakenStuff:Terminal 2 contacts																				
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	Heatsink, Heatsink	2	ALUMINIJUMSKI HLADNJAK TO-220/25	MojaBiblioteka:ALUMINIJUMSKI HLADNJAK TO-220_25	0	1	no	THT		top														
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	, , , 	4	MountingHole_3.2mm_M3_DIN965_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	C1, C2, C3, C4	4	4700u	Capacitor_THT:CP_Radial_D17.0mm_P7.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=7.50mm, , diameter=17mm, Electrolytic Capacitor					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	C5, C6	2	100n	Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4	0	2	yes	THT		top									C, Rect series, Radial, pin pitch=7.50mm, , length*width=10*2.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	F2, F3	2	1.6A	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	J2	1	+12V	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	J3	1	GND	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	J4	1	-12V	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	-12V  GND  +12V	1	PWR_IN	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	LED2, LED1	2	LED	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	R1, R4	2	240R	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0414 series, Axial, Horizontal, pin pitch=15.24mm, 2W, length*diameter=11.9*4.5mm^2, http://www.vishay.com/docs/20128/wkxwrx.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	R2, R3	2	1k2	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0414 series, Axial, Horizontal, pin pitch=15.24mm, 2W, length*diameter=11.9*4.5mm^2, http://www.vishay.com/docs/20128/wkxwrx.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	R5, R6	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	RV1, RV2	2	2k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	U1	1	LM317	KraakenStuff:TO-220-3	0	3	yes	THT		top									http://www.st.com/content/ccc/resource/technical/document/datasheet/f9/ed/f5/44/26/b9/43/a4/CD00000911.pdf/files/CD00000911.pdf/jcr:content/translations/en.CD00000911.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	U2	1	LM337	KraakenStuff:TO-220-3	0	3	yes	THT		top									http://www.st.com/content/ccc/resource/technical/document/datasheet/f9/ed/f5/44/26/b9/43/a4/CD00000911.pdf/files/CD00000911.pdf/jcr:content/translations/en.CD00000911.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	C7, C9, C10, C8	4	10u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor					
+kraakenstuff/PSU	PSU - Filter.kicad_pcb	board	D4, D3	2	1N4007	Diode_THT:D_DO-15_P12.70mm_Horizontal	0	2	yes	THT		top									Diode, DO-15 series, Axial, Horizontal, pin pitch=12.7mm, , length*diameter=7.6*3.6mm^2, , http://www.diodes.com/_files/packages/DO-15.pdf					
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	C3, C4, C1, C2	4	4700u	Capacitor_THT:CP_Radial_D17.0mm_P7.50mm																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	F2, F3	2	1.6A	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	C7, C9, C8, C10	4	10u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	U1	1	LM317	Package_TO_SOT_THT:TO-220-3_Vertical																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	U2	1	LM337	KraakenStuff:TO-220-3																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	C5, C6	2	100n	Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	D3, D4	2	1N4007	Diode_THT:D_DO-15_P12.70mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	R4, R1	2	240R	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	R2, R3	2	1k2	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	R6, R5	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	RV1, RV2	2	2k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	LED1, LED2	2	LED	LED_THT:LED_D5.0mm																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	J5	1	PWR_IN	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	J2	1	+12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	J3	1	GND	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.kicad_sch	schematic	J4	1	-12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	C3, C4, C1, C2	4	4700u	Capacitor_THT:CP_Radial_D17.0mm_P7.50mm																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	F2, F3	2	1.6A	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	C7, C9, C8, C10	4	10u	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	U1	1	LM317	KraakenStuff:TO-220-3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	U2	1	LM337	KraakenStuff:TO-220-3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	C5, C6	2	100n	Capacitor_THT:C_Rect_L10.0mm_W2.5mm_P7.50mm_MKS4																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	D3, D4	2	1N4007	Diode_THT:D_DO-15_P12.70mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	R4, R1	2	240R	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	R2, R3	2	1k2	Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	R6, R5	2	1k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	RV1, RV2	2	2k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	LED1, LED2	2	LED	LED_THT:LED_D5.0mm																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	J5	1	PWR_IN	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	J2	1	+12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	J3	1	GND	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Filter.sch	schematic	J4	1	-12V	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	, , , , , 	6		Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	D1, D2	2	KBL06	KraakenStuff:Diode_Bridge_18.5x5.5	0	4	yes	THT		top									Single phase bridge rectifier case 18.5x5.5					
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	F1, F2	2	1A	KraakenStuff:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm	0	2	yes	THT		top									Fuseholder, 5x20, Semi closed, horizontal, Casing 10x25mm,					
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	J1	1	220V	KraakenStuff:Terminal 2 contacts	0	2	yes	THT		top														
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	J2, J3, J4, J5	4	Conn_01x03_Male	KraakenStuff:Klema x3	0	3	yes	THT		top														
+kraakenstuff/PSU	PSU - Transformer.kicad_pcb	board	T1	1	+/-12V	KraakenStuff:Toroidal transformer 220V 150VA 2x12V	0	6	yes	THT		top														
+kraakenstuff/PSU	PSU - Transformer.kicad_sch	schematic	T1	1	+/-12V	KraakenStuff:Toroidal transformer 220V 150VA 2x12V																				
+kraakenstuff/PSU	PSU - Transformer.kicad_sch	schematic	D1, D2	2	KBL06	KraakenStuff:Diode_Bridge_18.5x5.5																				
+kraakenstuff/PSU	PSU - Transformer.kicad_sch	schematic	F2, F1	2	1A	KraakenStuff:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm																				
+kraakenstuff/PSU	PSU - Transformer.kicad_sch	schematic	J2, J3, J4, J5	4	Conn_01x03_Male	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Transformer.kicad_sch	schematic	J1	1	220V	KraakenStuff:Terminal 2 contacts																				
+kraakenstuff/PSU	PSU - Transformer.sch	schematic	T1	1	+/-12V	KraakenStuff:Toroidal transformer 220V 150VA 2x12V																				
+kraakenstuff/PSU	PSU - Transformer.sch	schematic	D1, D2	2	KBL06	KraakenStuff:Diode_Bridge_18.5x5.5																				
+kraakenstuff/PSU	PSU - Transformer.sch	schematic	F2, F1	2	1A	KraakenStuff:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm																				
+kraakenstuff/PSU	PSU - Transformer.sch	schematic	J2, J3, J4, J5	4	Conn_01x03_Male	KraakenStuff:Klema x3																				
+kraakenstuff/PSU	PSU - Transformer.sch	schematic	J1	1	220V	KraakenStuff:Terminal 2 contacts																				

@@ -1,0 +1,4 @@
+board	qty	references	value	footprint
+0HP 0ttenuator Final	4	CV1, CV2, IN, OUT	3.5MMJACK	elipech_modified:3.5MMPHONEJACK
+0HP 0ttenuator Final	2	R1, R6		rcl:0207/10
+0HP 0ttenuator Final	2	U$1, U$2	100k	elipech_modified:ALPHAPOT_BOARDMOUNT

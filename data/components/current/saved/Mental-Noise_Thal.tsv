@@ -1,0 +1,30 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Mental-Noise/Thal	schematics/schematics.json	schematic	C3, C5, C4, C6, C7, C8, C1, C2	8	10uF	CAP-TH_BD6.3-P2.5-D0.5							HRK(鸿瑞凯电子)	CD1101061HM0511VFL	C7493876											
+Mental-Noise/Thal	schematics/schematics.json	schematic	SW1, SW2, SW3, SW4	4	MHPS2273	MHPS2273																				
+Mental-Noise/Thal	schematics/schematics.json	schematic	J1, J3, J5, J6, J4, J2	6	PJ301M	PJ301M							thonk	PJ301M					Supplier Part: PJ301M							
+Mental-Noise/Thal	schematics/schematics.json	schematic	P1, P2	2	10 pins Eurorack Connector	IDC-TH_10P-P2.54-V-R2-C5-S2.54							SAMTEC	TST-105-02-G-D	C131327											
+Mental-Noise/Thal	schematics/schematics.json	schematic	R14, R16, R18, R20, R22, R24, R21, R23	8	10kΩ	R0402							UNI-ROYAL(厚声)	0402WGF1002TCE	C25744											
+Mental-Noise/Thal	schematics/schematics.json	schematic	C31, C32, C33, C34, C25, C26, C27, C28, C29, C30, C35, C37	12	10pF	C0402							SAMSUNG(三星)	CL05C100JB5NNNC	C32949											
+Mental-Noise/Thal	schematics/schematics.json	schematic	C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24	16	100nF	C0402							SAMSUNG(三星)	CL05B104KB54PNC	C307331											
+Mental-Noise/Thal	schematics/schematics.json	schematic	R25, R26, R27, R28, R29, R30, R31, R32	8	1kΩ	R1206							UNI-ROYAL(厚声)	1206W4F1001T5E	C4410											
+Mental-Noise/Thal	schematics/schematics.json	schematic	R1, R2, R3, R4, R5, R6	6	100kΩ	R0402							UNI-ROYAL(厚声)	0402WGF1003TCE	C25741											
+Mental-Noise/Thal	schematics/schematics.json	schematic	J7	1	PJ366ST	PJ301M																				
+Mental-Noise/Thal	schematics/schematics.json	schematic	R7, R8, R9, R10, R11, R12	6	39kΩ	R0603							UNI-ROYAL(厚声)	0603WAF3902T5E	C23153											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN6	1	2x5 Male Header	HDR-TH_10P-P2.54-V-M-R2-C5-S2.54-2							TE Connectivity(泰科电子)	147255-2	C6785461											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN3	1	2x5 Female Header	HDR-TH_10P-P2.54-V-M-R2-C5-S2.54-2							TE Connectivity(泰科电子)	147255-2	C6785461											
+Mental-Noise/Thal	schematics/schematics.json	schematic	D1, D2	2	SS14	SMA_L4.2-W2.6-LS5.3-RD							MDD	SS14	C2480											
+Mental-Noise/Thal	schematics/schematics.json	schematic	L1, L2	2	600Ω	L0805							Sunlord(顺络)	GZ2012D601TF	C1017											
+Mental-Noise/Thal	schematics/schematics.json	schematic	D3, D4, D5, D6	4	BAV99,215	SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR							Nexperia(安世)	BAV99,215	C2500											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN1	1	2x6 Female Header	HDR-TH_12P-P2.54-V-M-R2-C6-S2.54							MOLEX	0702804404	C3333696											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN4	1	2x6 Male Header	HDR-TH_12P-P2.54-V-M-R2-C6-S2.54							MOLEX	0702804404	C3333696											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN5	1	2x2 Male Header	HDR-TH_4P-P2.54-V-M-R2-C2-S2.54							HCTL(华灿天禄)	PZ254-2-02-Z-8.5	C3012242											
+Mental-Noise/Thal	schematics/schematics.json	schematic	CN2	1	2x2 Female Header	HDR-TH_4P-P2.54-V-M-R2-C2-S2.54							HCTL(华灿天禄)	PZ254-2-02-Z-8.5	C3012242											
+Mental-Noise/Thal	schematics/schematics.json	schematic	R33, R34, R35, R36	4	75Ω	R0603							UNI-ROYAL(厚声)	0603WAF750JT5E	C4275											
+Mental-Noise/Thal	schematics/schematics.json	schematic	R13, R15, R17, R19, R37, R38	6	10kΩ	R-AXIAL-0.3							UniOhm	MFR0W4F2200A50	C57439											
+Mental-Noise/Thal	schematics/schematics.json	schematic	A, A	2		NONE	0	0																		
+Mental-Noise/Thal	schematics/schematics.json	schematic	J11, J10, J9, J8	4	CON AKAI INBAL	PJ-612							HOOYA	PJ-612	C309284											
+Mental-Noise/Thal	schematics/schematics.json	schematic	P3	1	Intellijel I/O	IDC-TH_10P-P2.54-V-R2-C5-S2.54							SAMTEC	TST-105-02-G-D	C131327											
+Mental-Noise/Thal	schematics/schematics.json	schematic	U1, U2, U3, U4, U5	5	TL072	TL072									C6961											
+Mental-Noise/Thal	schematics/schematics.json	schematic	RV1, RV2, RV3	3	B100kΩ	DUAL_9MM_SNAP-IN_POT																				
+Mental-Noise/Thal	schematics/schematics.json	schematic	RV4	1	A100kΩ	DUAL_9MM_SNAP-IN_POT																				
+Mental-Noise/Thal	schematics/schematics.json	schematic	U8, U9	2	NE5532	TL072									C7426											

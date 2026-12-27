@@ -1,0 +1,43 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	AUDIOOUT2,CV1_A1,CV2_A2,CV3_A3,CV_OUT1,VOCT1_A0	6		AUDIO-TH_PJ-301C							XKBConnectivity(中国星坤)	PJ-301C	C692433											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	C2	1	100pF	R0805							SAMSUNG(三星)	CL10C101JB8NNNC	C14858											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	C3,C4,C5,C6,C8,C11	6	4.7nF	R0805							FH(风华)	0805B472K500NT	C1744											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	C9	1	100nF	R0805							YAGEO(国巨)	CC0805KRX7R9BB104	C49678											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	C10,C13	2	4.7uF	R0805							SAMSUNG(三星)	CL21A475KAQNNNE	C1779											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	D1,D2,D5,D6,D7,D8,D9,D10,D11,D12	10		SOD-123_L2.7-W1.6-LS3.7-RD-1							CJ(江苏长电/长晶)	B5819W SL	C8598											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	H11	1		HDR-TH_10P-P2.54-V-M-R2-C5-S2.54							XFCN(兴飞)	PZ254V-12-10P	C492422											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	I2	1		COMM-TH_ARDUINO_NANO									C9900017879							ARDUINO_NANO				
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	LED2	1		LED-SEG-TH_8P-L7.4-W10.0-P2.54-S5.00-TL							SUNLIGHT(光华)	SLR0281DRA1BD	C225874											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R1,R20	2	3.9kΩ	R0805_NEW							UNI-ROYAL(厚声)	0603WAF3901T5E	C23018											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R2,R105,R106	3	499kΩ	R0805							YAGEO(国巨)	RT0805BRD07499KL	C706243											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R3,R12	2	100Ω	R0805							UNI-ROYAL(厚声)	0805W8F1000T5E	C17408											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R7,R21,R104,R107,R108	5	470Ω	R0805							UNI-ROYAL(厚声)	0603WAF4700T5E	C23179											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R8,R10,R11	3	1kΩ	R0805							UNI-ROYAL(厚声)	0805W8F1001T5E	C17513											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R13,R14,R15,R16,R17,R18,R19	7	470Ω	R0603							UNI-ROYAL(厚声)	0603WAF4700T5E	C23179											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R24,R101,R102,R103,R109	5	100kΩ	R0805							UNI-ROYAL(厚声)	0805W8F1003T5E	C149504											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R25	1	47kΩ	R0805							UNI-ROYAL(厚声)	0805W8F4702T5E	C17713											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	R100	1	330kΩ	R0805							UNI-ROYAL(厚声)	0603WAF3303T5E	C23137											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	U1,U2	2		SW-TH_4P-L6.0-W6.0-P4.50-LS6.5							SHOUHAN(首韩)	TS665CJ	C393938											
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	U3	1	100k	res-adj-th_rk097111080j							10k-100k都可以用	RK097111080J												
+environscape/ContourLine	Hardware/v2.2 4HP/BOM_ContourLine2.2 4HP_ContourLine2.2 4HP_2025-09-19.xlsx	BOM	U5	1		SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL							ST(意法半导体)	TL072CDT	C6961											
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	AUDIOOUT2, VOCT1_A0, CV2_A2, CV1_A1, CV_OUT1, CV3_A3	6	PJ-301C	AUDIO-TH_PJ-301C						T														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	U1, U2	2	TS665CJ	SW-TH_4P-L6.0-W6.0-P4.50-LS6.5						T														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	LED2	1	SLR0281DRA1BD	LED-SEG-TH_8P-L7.4-W10.0-P2.54-S5.00-TL						T														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	H11	1	+12	HDR-TH_10P-P2.54-V-M-R2-C5-S2.54						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	D1, D2, D5, D6, D7, D8, D9, D10, D11, D12	10	B5819W SL	SOD-123_L2.7-W1.6-LS3.7-RD-1						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R8, R10, R11	3	1kΩ	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R24, R101, R102, R103, R109	5	100kΩ	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	U5	1	TL072CDT	SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	U3	1	100k	res-adj-th_rk097111080j						T														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	C10, C13	2	4.7uF	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	C9	1	100nF	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R12, R3	2	100Ω	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	C2	1	100pF	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R100	1	330kΩ	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R1, R20	2	3.9kΩ	R0805_NEW						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	I2	1	ARDUINO_NANO	COMM-TH_ARDUINO_NANO						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R2, R105, R106	3	499kΩ	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R7, R21, R104, R107, R108	5	470Ω	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R13, R14, R15, R16, R17, R18, R19	7	470Ω	R0603						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	R25	1	47kΩ	R0805						B														
+environscape/ContourLine	Hardware/v2.2 4HP/PickAndPlace_ContourLine2.2 4HP_2025-09-19.xlsx	placement file	C3, C4, C11, C6, C5, C8	6	4.7nF	R0805						B														

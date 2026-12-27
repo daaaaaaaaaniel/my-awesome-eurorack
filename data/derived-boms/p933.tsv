@@ -1,0 +1,20 @@
+board	qty	references	value	footprint
+VF_24Euro_PCB	1	C1	1uf	rcl:C050-025X075
+VF_24Euro_PCB	2	C2, C3	100 uf	rcl:E2,5-7
+VF_24Euro_PCB	1	C4	.01uf	rcl:C050-025X075
+VF_24Euro_PCB	1	C5	0.1uf	rcl:C050-025X075
+VF_24Euro_PCB	2	C8, C10	100uf	rcl:E2,5-7
+VF_24Euro_PCB	1	D1	1N4001	diode:DO41-10
+VF_24Euro_PCB	1	IC3	78L09	v-reg:78LXX
+VF_24Euro_PCB	1	POWER		TomW:MA05-2
+VF_24Euro_PCB	2	R1, R10	100k	MusicThingModular:9MM_SNAP-IN_POT
+VF_24Euro_PCB	1	R2	220k	MusicThingModular:7MM_RESISTOR
+VF_24Euro_PCB	1	R3	5k	MusicThingModular:9MM_SNAP-IN_POT
+VF_24Euro_PCB	1	R4	10k	MusicThingModular:7MM_RESISTOR
+VF_24Euro_PCB	1	R5	220r	MusicThingModular:7MM_RESISTOR
+VF_24Euro_PCB	2	R6, R9	10k	MusicThingModular:9MM_SNAP-IN_POT
+VF_24Euro_PCB	1	R7	100k	MusicThingModular:7MM_RESISTOR
+VF_24Euro_PCB	1	R8	100ka	MusicThingModular:9MM_SNAP-IN_POT
+VF_24Euro_PCB	3	T1, T2, T3	2N3904	transistor:TO92
+VF_24Euro_PCB	2	U1, U2	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK
+VF_24Euro_PCB	1	U$1	T-80-T-SPDT-ON-OFF-ON	MusicThingModular:M9040P

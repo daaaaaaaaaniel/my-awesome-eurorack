@@ -1,0 +1,66 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+backtail/strg-m	BOM/strg+m.html	iBOM	G***	1			0	0			not in BOM	top														
+backtail/strg-m	BOM/strg+m.html	iBOM	REF**, REF**, REF**, REF**, REF**, REF**, REF**	7			0	1			not in BOM	top														
+backtail/strg-m	BOM/strg+m.html	iBOM	REF**	1			0	2			not in BOM	top														
+backtail/strg-m	BOM/strg+m.html	iBOM	D5, D3	2	LED	LED_D3.0mm	0	2				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	J6, J5	2	AudioJack2	PJ-392	0	3				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	J8	1	Conn_01x04_Male	PinSocket_1x04_P2.54mm_Vertical	0	4				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	RV3, RV2, RV1	3	100k	Potentiometer_Alps_RK09K_Single_Vertical	0	5				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	C2, C1	2	100n	C_1206_3216Metric	2	0				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	J11	1	Conn_01x02_Male	PinSocket_1x02_P2.54mm_Vertical	0	2				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	J10, J9	2	Conn_01x03_Male	PinSocket_1x03_P2.54mm_Vertical	0	3				top														
+backtail/strg-m	BOM/strg+m.html	iBOM	R2, R4	2	68k	R_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	D2, D4	2	1N4148	D_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	R5, R8	2	10k	R_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	J1	1	Conn_01x04_Female	PinHeader_1x04_P2.54mm_Vertical	0	4				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	J7	1	Conn_02x05_Odd_Even	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	D1	1	12V	D_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	RV4	1	10k	Potentiometer_Bourns_TC33X_Vertical	3	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	J4	1	Conn_01x02_Female	PinHeader_1x02_P2.54mm_Vertical	0	2				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	R1	1	1Meg	R_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	R6, R3, R7	3	47k	R_1206_3216Metric	2	0				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	J3, J2	2	Conn_01x03_Female	PinHeader_1x03_P2.54mm_Vertical	0	3				bottom														
+backtail/strg-m	BOM/strg+m.html	iBOM	U1	1	LM324	SOIC-14_3.9x8.7mm_P1.27mm	14	0				bottom														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	G***	1	LOGO	frontpanel:strg+m	0	0	no		board only | not in BOM | not in placement file	top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	REF**, REF**	2	LED_3mm_Drill_Hole_Panel	OS_Drill_Holes:LED_3mm_Drill_Hole_Panel	0	0	no	SMD		top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	REF**, REF**, REF**	3	RK097_Drill_Hole_Panel	OS_Drill_Holes:RK097_Drill_Hole_Panel	0	0	no			top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	REF**	1	3HP_Front_Panel	OS_Front_Panels:3HP_Front_Panel	0	0	no			top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	D5, D3	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J6, J5	2	AudioJack2	component-library:PJ-392	0	3	yes	THT		top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J8	1	Conn_01x04_Male	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	REF**, REF**	2	PJ392_Drill_Hole_Panel	OS_Drill_Holes:PJ392_Drill_Hole_Panel	0	0	no			top														
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	RV3, RV2, RV1	3	100k	Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Alps RK09K Single, http://www.alps.com/prod/info/E/HTML/Potentiometer/RotaryPotentiometers/RK09K/RK09K_list.html					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	C2, C1	2	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J11	1	Conn_01x02_Male	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical	0	2	yes	THT		top									Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J10, J9	2	Conn_01x03_Male	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical	0	3	yes	THT		top									Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	R2, R4	2	68k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	D2, D4	2	1N4148	Diode_SMD:D_1206_3216Metric	2	0	yes	SMD		bottom									Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	R5, R8	2	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J1	1	Conn_01x04_Female	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		bottom									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J7	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	D1	1	12V	Diode_SMD:D_1206_3216Metric	2	0	yes	SMD		bottom									Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	RV4	1	10k	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical	3	0	yes	SMD		bottom									Potentiometer, Bourns, TC33X, Vertical, https://www.bourns.com/pdfs/TC33.pdf					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J4	1	Conn_01x02_Female	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	R1	1	1Meg	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	R6, R3, R7	3	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	J3, J2	2	Conn_01x03_Female	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+backtail/strg-m	KiCad_Project/strg+m.kicad_pcb	board	U1	1	LM324	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J9, J10	2	Conn_01x03_Male	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J11	1	Conn_01x02_Male	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J8	1	Conn_01x04_Male	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J2, J3	2	Conn_01x03_Female	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J4	1	Conn_01x02_Female	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J1	1	Conn_01x04_Female	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	U1	1	LM324	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	C1, C2	2	100n	Capacitor_SMD:C_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J7	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	R6, R3, R7	3	47k	Resistor_SMD:R_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	RV4	1	10k	Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	R8, R5	2	10k	Resistor_SMD:R_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	R1	1	1Meg	Resistor_SMD:R_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	R2, R4	2	68k	Resistor_SMD:R_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	D2, D4	2	1N4148	Diode_SMD:D_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	D1	1	12V	Diode_SMD:D_1206_3216Metric																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	J5, J6	2	AudioJack2	component-library:PJ-392																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	RV2, RV3, RV1	3	100k	Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical																				
+backtail/strg-m	KiCad_Project/strg+m.kicad_sch	schematic	D5, D3	2	LED	LED_THT:LED_D3.0mm																				

@@ -1,0 +1,1110 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	C1, C2	2	10u	PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	C10, C11, C12, C13, C14, C15, C16, C18, C7, C8	10	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	C17, C9	2	.022u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	COARSE, COARSE2, FINE, FINE2, FMA, CROSS_AMT, FMA2, PW, PW2, PWMA, PWMA2, SHAPEA, SHAPEI	13	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	D1, D3	2	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	D2, D4	2	5.1V	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	FM, FM2, INV_SAW, INV_SAW2, PLS, PLS2, PWM, PWM2, SAW, SAW2, SHAPE, SHAPEM, SYNC, SYNC2, TRI, TRI2, V/O, V/O_2	18		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	IC3	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	IC4, IC5	2	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	JP2, JP3, JP4, JP5	4		1X08_ROUND	0	8	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R10, R11, R16, R31, R38, R39, R40, R44, R9, R20	10	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	SHAPE_OFFSET	1	100K	RTRIM3296Y	0	3	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R13, R15, R18, R21, R22, R23, R24, R27, R28, R3, R32, R33, R34, R35, R36, R4, R41, R43, R45, R46, R5, R6, R7	23	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R14, R42	2	120K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R17, R19, R25, R26, R29, R30	6	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R37, R8	2	680K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	LFO1, LFO2, V/O_LINK, CROSS_MOD, SYNC2>1	5		M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	U$1, U$2	2		OSC_CORE_OUTLINE	0	0	no			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	U$3	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	R12, R47	2	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	D5, D6	2	5.1V zener	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.brd	board	C3, C4	2	220u	E2,5-5	0	2	yes			top														
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	JP2, JP3, JP4, JP5	4		1X08_ROUND	0	8																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	C1, C2	2	10u	PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	C7, C8, C10, C11, C12, C13, C14, C15, C16, C18	10	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	LFO1, LFO2, V/O_LINK, CROSS_MOD, SYNC2>1	5		M9040P	0	3																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	COARSE, FMA, PW, FINE, PWMA, SHAPEI, SHAPEA, COARSE2, FMA2, PW2, FINE2, PWMA2, CROSS_AMT	13	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	FM, V/O, SYNC, PWM, PLS, SAW, TRI, INV_SAW, SHAPEM, SHAPE, FM2, V/O_2, SYNC2, PWM2, PLS2, SAW2, TRI2, INV_SAW2	18		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R3, R4, R5, R6, R7, R13, R15, R18, R21, R22, R23, R24, R27, R28, R32, R33, R34, R35, R36, R41, R43, R45, R46	23	100K	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	C9, C17	2	.022u	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R8, R37	2	680K	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R9, R10, R11, R16, R31, R38, R39, R40, R44, R20	10	330R	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	SHAPE_OFFSET	1	100K	RTRIM3296Y	0	3																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	IC3	1		SO14	14	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	IC4, IC5	2		SO08	8	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R14, R42	2	120K	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R17, R19, R25, R26, R29, R30	6	200K	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	D1, D3	2	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	D2, D4	2	5.1V	SOD-123	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	FRAME2	1			0	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	R12, R47	2	1K	0805	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	D5, D6	2	5.1V zener	SOD-123	2	0																		
+GroundGrown/eurorack-modules	2PLUS Osc Breakout Euro.sch	schematic	C3, C4	2	220u	E2,5-5	0	2																		
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	C1, C2	2		PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	C10, C5, C6, C7, C8, C9	6	1.0uF	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	C3, C4, R1, R2, C11, C12	6		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	IC1, IC2	2	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	IN1, IN2, IN3, IN4, IN5, IN6, OUT1, OUT2	8		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	R10, R11, R13, R14, R15, R17, R3, R4, R5, R6, R7, R8, R9	13	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	R12, R16	2	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	RV1, RV2, RV3, RV4, RV5, RV6	6		ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	AC mixer v2.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	RV1, RV2, RV3, RV4, RV5, RV6	6		ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	IN1, IN2, IN3, IN4, IN5, IN6, OUT1, OUT2	8		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	C3, R1, R2, C4, C11, C12	6		0805	2	0																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	C1, C2	2		PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	C5, C6, C7, C8, C9, C10	6	1.0uF	1206	2	0																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	R3, R4, R5, R6, R7, R8, R9, R10, R11, R13, R14, R15, R17	13	100K	0805	2	0																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	IC1, IC2	2		SO08	8	0																		
+GroundGrown/eurorack-modules	AC mixer v2.sch	schematic	R12, R16	2	330R	0805	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	+, 0, A, D, G, GND, IO, O, P, R, S, T	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	ATT, DEC, REL	3	A1M	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	D1, D2	2	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	GATE, INV.OUT, OUT, TRIG	4		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	R10	1	5.1K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	R16, R17, R18	3	1K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	R3	1	10K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	SUS	1	B10K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.brd	board	D8	1		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	D1, D2	2	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	GATE, TRIG, INV.OUT, OUT	4		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	R3	1	10K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	SUS	1	B10K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	R10	1	5.1K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	REL, DEC, ATT	3	A1M	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	R16, R17, R18	3	1K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	T, G, S, IO, O, P, A, D, R, +, GND, 0	12		1X01	0	1																		
+GroundGrown/eurorack-modules	ADSR 7555 CTRL.sch	schematic	D8	1		LED3MM	0	2																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	+, 0, A, D, G, GND, IO, O, P, R, S, T	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	C3, C4, C5	3	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	C6, C7	2	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	C8	1	4.7u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	D3, D7	2	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	D4, D5	2	12Vzener	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	D6	1		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	IC1	1		SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	IC2	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R1, R2	2		0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R11, R6	2	10K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R12, R13	2	100R	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R14, R15	2	100K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R4, R7	2	4.7K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R5, R9	2	10R	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	R8	1	1M	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	U3, U4	2	BC847	SOT23	3	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	U1, U6, U7	3	BS170	SOT23-3	3	0	yes			top					BSS138TR-ND									
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	U2, U5	2	BS250	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R1, R2	2		0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C3, C4, C5	3	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	U1, U6, U7	3	BS170	SOT23-3	3	0									BSS138TR-ND									
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	U2, U5	2	BS250	SOT23-3	3	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	U3, U4	2		SOT23	3	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R4, R7	2	4.7K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R5, R9	2	10R	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C6, C7	2	.01u	0805	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	D3, D7	2	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R6, R11	2	10K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	IC1	1		SO08	8	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	IC2	1		SO14	14	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R8	1	1M	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	D4, D5	2	12Vzener	SOD-123	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	D6	1		SOD-123	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R12, R13	2	100R	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C8	1	4.7u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	R14, R15	2	100K	0805@1	2	0																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	G, T, R, D, A, P, S, IO, O, +, GND, 0	12		1X01	0	1																		
+GroundGrown/eurorack-modules	ADSR 7555 MAIN.sch	schematic	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	+, 0, F1, F2, GND, I1, I2, O1, O2, RS1, RS2, _	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	1_FCV, 1_RCV, 2_FCV, 2_RCV, COMP, FCV, IN1, IN2, MIX, OUT1, OUT2, RCV	12		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	1_FCVA, 2_FCVA, FCVA, F_1, F_2, RCVA, RES_1, RES_2, F_3	9	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	1_RCVA, 2_RCVA	2		ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	C23, C24, C25, C26, C27, C28	6	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	IC5, IC8, IC9	3	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R13, R14, R45, R46, R82, R83	6	33K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R15, R24, R3, R34, R35, R47, R56, R66, R86, R87, R88, R89, R90, R91	14	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R16, R48	2	82K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R21, R53, R79, R81	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R26, R27, R57, R58, R75, R76	6	220K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R36, R4	2	470R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R67, R68, R73, R74	4	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	R69, R70, R71, R72, R77, R78, R80	7	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	S1	1		M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.brd	board	U$2	1		WELCOME_SIGN	0	0	no			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	IN1, 1_FCV, OUT1, 1_RCV, IN2, 2_FCV, OUT2, 2_RCV, FCV, RCV, COMP, MIX	12		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	F_1, 1_FCVA, RES_1, F_2, 2_FCVA, RES_2, FCVA, RCVA, F_3	9	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R3, R15, R24, R34, R35, R47, R56, R66, R86, R87, R88, R89, R90, R91	14	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R4, R36	2	470R	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R13, R14, R45, R46, R82, R83	6	33K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R16, R48	2	82K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R21, R53, R79, R81	4	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	1_RCVA, 2_RCVA	2		ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R26, R27, R57, R58, R75, R76	6	220K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	IC5, IC8, IC9	3		SO08	8	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	C23, C24, C25, C26, C27, C28	6	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R67, R68, R73, R74	4	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	R69, R70, R71, R72, R77, R78, R80	7	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	I1, F1, O1, RS1, I2, F2, RS2, O2, 0, +, _, GND	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Angelo Dual Filter CTRL v1.1.sch	schematic	S1	1		M9040P	0	3																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	+, -, 0, F1, F2, GND, I1, I2, O1, O2, RS1, RS2	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	C1, C11, C2, C7	4	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	C10, C5, C6, C9	4	.001u	C5B2.5	0	2	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	C12, C8	2	.001u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C3, C4	12	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	D1, D10, D11, D12, D13, D14, D2, D3, D4, D5, D6, D7, D8, D9	14		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	IC1, IC3, IC7	3	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	IC2, IC4, IC6	3	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	Q1, Q2, Q3, Q4, Q5, Q6	6	3906	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R10, R37, R41, R42, R5, R9	6	470R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R11, R18, R25, R29, R38, R40, R43, R50, R59, R6, R61, R8	12	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R12, R39, R44, R7	4	1.8K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R17, R20, R32, R49, R52, R64	6	2.2K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R19, R30, R51, R62	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R22, R54	2	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R23, R55, R84, R85	4	10R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R28, R33, R60, R65	4	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	R31, R63	2	3.3K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	C1, C2, C7, C11	4	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	C3, C4, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22	12	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	IC1, IC3, IC7	3		SO16	16	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	Q1, Q2, Q3, Q4, Q5, Q6	6	3906	SOT23-3	3	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R5, R9, R10, R37, R41, R42	6	470R	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	C5, C6, C9, C10	4	.001u	C5B2.5	0	2																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R6, R8, R11, R18, R25, R29, R38, R40, R43, R50, R59, R61	12	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R7, R12, R39, R44	4	1.8K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	IC2, IC4, IC6	3		SO08	8	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R17, R20, R32, R49, R52, R64	6	2.2K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	C8, C12	2	.001u	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R19, R30, R51, R62	4	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R22, R54	2	4.7K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R23, R55, R84, R85	4	10R	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	14		SOD-123	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R28, R33, R60, R65	4	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	R31, R63	2	3.3K	0805	2	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Angelo Dual Filter MAIN v1.sch	schematic	I1, F1, RS1, O1, I2, O2, F2, RS2, +, -, GND, 0	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	GND, I1, I2, I3, M, O1, O2, O3, OUT, W1, W2, W3	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	IN1, IN2, IN3, MIX, OUT1, OUT2, OUT3	7		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	R1, R2, R3	3	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	R10, R4, R5, R6	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	R7, R8, R9	3	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	VR1, VR2, VR3	3	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	IN1, OUT1, IN2, IN3, OUT2, OUT3, MIX	7		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	VR1, VR2, VR3	3	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	R1, R2, R3	3	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	GND, I1, W1, I2, W2, I3, W3, O1, O2, O3, M, OUT	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	R4, R5, R6, R10	4	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim Front Panel v1.sch	schematic	R7, R8, R9	3	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	C1, C2	2		PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	C3, C4, C5, C6	4		0603-CAP	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	GND, I1, I2, I3, M, O1, O2, O3, OUT, W1, W2, W3	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	IC1	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	IC2	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	R13, R5, R9	3	200K	0603-RES	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	R18, R19, R20	3	100K	0603-RES	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	C1, C2	2		PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	C3, C4, C5, C6	4		0603-CAP	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	IC1	1		SO14	14	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	IC2	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	R5, R9, R13	3	200K	0603-RES	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	R18, R19, R20	3	100K	0603-RES	2	0																		
+GroundGrown/eurorack-modules	Attenuverting Mixer Slim main v1.sch	schematic	I1, W1, I2, W2, I3, W3, O1, O2, O3, M, OUT, GND	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	C1, C2	2		PANASONIC_D	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	C3, C4	2		0603-CAP	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	IC1	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	IC2	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	IN1, IN2, IN3, OUT1, OUT2, OUT3, OUT4	7	.	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	R10, R14, R21, R6	4	1K	0603-RES	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	VR3, VR1, VR2	3	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	R12, R13, R3, R5, R8, R9	6	200K	0603-RES	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	R15, R16, R17, R18, R19, R20	6	100K	0603-RES	2	0	yes			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	S1, S2, S3	3		M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	C1, C2	2		PANASONIC_D	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	C3, C4	2		0603-CAP	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	R3, R5, R8, R9, R12, R13	6	200K	0603-RES	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	IC1	1		SO14	14	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	IC2	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	VR1, VR2, VR3	3	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	IN1, IN2, IN3, OUT1, OUT2, OUT3, OUT4	7	.	WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	R6, R10, R14, R21	4	1K	0603-RES	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	R15, R16, R17, R18, R19, R20	6	100K	0603-RES	2	0																		
+GroundGrown/eurorack-modules	Attenuverting mixer mutes.sch	schematic	S1, S2, S3	3		M9040P	0	3																		
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R1, R2	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R5, R9	2	10 OHM															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R12, R13	2	100 OHM															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R4, R7	2	4.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R6, R11	2	10K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R14, R15	2	100K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R8	1	1M															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	C6, C7	2	.01u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	C3, C4, C5	3	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	C8	1	4.7u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	C1, C2	2	10u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	D3, D6, D7	3	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	D4, D5	2	12V Zener															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	U3, U4	2	BC847															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	U1, U6, U7	3	BS170															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	U2, U5	2	BS250															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	IC1	1	7555															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	IC2	1	TL084															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM		4	1x3 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R16, R17	3	1K															CTRL BOARD						the quantity is 3, but there are 2 references
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R10	1	5.1K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	R3	1	10K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	D1, D2	2	4148															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	D8	1	LED 3mm															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM		4	1x3 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	SUS	1	B100K 9mm															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM	ATT, DEC, REL	3	A1M 9mm															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/CV Generators: Modulators/ADSR 7555 BOM v1.xlsx	BOM		4	WQP-PJ301M-12_JACK															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R25, R26	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R5, R17	2	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R8, R20	2	2.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R7, R19	2	5.1K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R6, R9, R18, R21	4	10K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R4, R16	2	22K															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	C3, C4, C7, C8	4	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	C1, C2	2	1u															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	C5, C6	2	10u	1206														MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	D3, D6	2	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	U1. U4, U5, U8	4	BC547															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	U3, U7	2	BS250															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	U2, U6	2	BS170															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	IC1, IC2	2	TL082															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM		3	1x3 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM		1	1x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R2, R10, R11, R12, R13, R22, R23, R24	8	1K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	R3, R15	2	22K															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	D1, D4	2	4148															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	D2, D5	2	3mm LED															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM		3	1x3 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM		1	1x5 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	RV1, RV2	2	A1M															CTRL BOARD						
+GroundGrown/eurorack-modules	BOMs/Gate&Trig Generators:Modulators/Gate Delay v2 BOM.xlsx	BOM	IN1, IN2, S1, S2, G1, G2	6	WQP-PJ301M-12_JACK															CTRL BOARD						
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	ATT, ATW, CV1, CV2, GND, IN1, IN2, MODE1, MODE2, OUT1, OUT2, R1T, R1W, R2T, R2W, V+	16		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	C1, C3	2	2.0n	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	C2, C4	2	1u	C2220K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	CV_1, CV_2, IN_1, IN_2, CV_BOTH, OUT_1, OUT_2	7	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	FRAME1	1	FRAME-LETTERNO_PACKAGE	DUMMY	0	0	no			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	OFF1, OFF2	2	10k	POT-PTH-ALPS	0	5	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R1, R8	2	150K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R10, R11, R12, R3, R4, R5	6	100K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R13, R6	2	50K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R14, R7	2	1K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R15	1	10K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	R2, R9	2	470K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	RES1, RES2	2	50K	POT-PTH-ALPS	0	5	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	BOTH	1	100K	POT-PTH-ALPS	0	5	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.brd	board	S2	1		M9040P	0	3	yes			top														
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	FRAME1	1		DUMMY	0	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	OFF1, OFF2	2	10k	POT-PTH-ALPS	0	5																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R1, R8	2	150K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	C1, C3	2	2.0n	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	CV_1, IN_1, OUT_1, CV_2, IN_2, OUT_2, CV_BOTH	7		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R2, R9	2	470K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R3, R4, R5, R10, R11, R12	6	100K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	CV1, IN1, R1T, R1W, OUT1, CV2, IN2, R2T, R2W, OUT2, MODE1, MODE2, V+, GND, ATT, ATW	16		1X01	0	1																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	C2, C4	2	1u	C2220K	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	RES1, RES2	2	50K	POT-PTH-ALPS	0	5																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R6, R13	2	50K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R7, R14	2	1K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	R15	1	10K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	BOTH	1	100K	POT-PTH-ALPS	0	5																		
+GroundGrown/eurorack-modules	DLPG ctrl v3.sch	schematic	S2	1		M9040P	0	3																		
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	ATT, ATW, CV1, CV2, GND, IN1, IN2, MODE1, MODE2, OUT1, OUT2, R1T, R1W, R2T, R2W, V+	16		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C1, C2	2	10u	PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C10, C20	2	33p	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C11, C12, C13, C14, C21, C22, C6, C7, C3, C8	10	100n	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C16, C4	2	220p	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C17, C5	2	4.7n	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	C19, C9	2	1.0n	C0805K	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	D1, D2	2	3.9V	SOD-323	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	IC1, IC3	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	IC2, IC4	2	DG405B	SO16	16	0	yes			top		DG405CY+					OC_NEWARK: 18M7221							
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	IC5	1	TL072D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	J1	1		2X5	0	10	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	LDR1, LDR2, LDR3, LDR4	4	VTL5C3	VTL5C	0	4	yes			top	VACTEC PHOTO	VTL5C9					OC_FARNELL: 2067857 | OC_NEWARK: 95F9033							
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R10, R29	2	470R	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R13, R14, R32, R33	4	15K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R15, R17, R20, R21, R25, R34, R36, R6, R3, R4	10	10K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R16, R35	2	4.7M	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R26, R7	2	20K	S64YW	0	4	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R27, R8	2	33K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R28, R42, R43, R9	4	100K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R40, R41	2	200K	M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.brd	board	R5, R11	2		M0805	2	0	yes			top														
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	J1	1		2X5	0	10																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C1, C2	2	10u	PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	LDR1, LDR2, LDR3, LDR4	4	VTL5C3	VTL5C	0	4					VACTEC PHOTO	VTL5C9					OC_FARNELL: 2067857 | OC_NEWARK: 95F9033							
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	IC1, IC3	2		SO14	14	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	IC2, IC4	2	DG405B	SO16	16	0						DG405CY+					OC_NEWARK: 18M7221							
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C4, C16	2	220p	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C5, C17	2	4.7n	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R6, R15, R17, R20, R21, R25, R34, R36, R3, R4	10	10K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R7, R26	2	20K	S64YW	0	4																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R8, R27	2	33K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R9, R28, R42, R43	4	100K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	D1, D2	2	3.9V	SOD-323	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R10, R29	2	470R	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C6, C7, C11, C12, C13, C14, C21, C22, C3, C8	10	100n	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R13, R14, R32, R33	4	15K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C9, C19	2	1.0n	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R16, R35	2	4.7M	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	C10, C20	2	33p	C0805K	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	IC5	1		SO08	8	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R40, R41	2	200K	M0805	2	0																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	CV1, IN1, CV2, IN2, ATT, ATW, R2T, R2W, R1T, R1W, OUT2, OUT1, MODE1, MODE2, V+, GND	16		1X01	0	1																		
+GroundGrown/eurorack-modules	DLPG main v3.sch	schematic	R5, R11	2		M0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C16, C32	2	1u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C26	1	.01u	C5B2.5	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C30	1	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C33	1	.022u	C5B2.5	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C34	1	2200p	C5B2.5	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	C35, C36	2	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	+, -, GND, ., O, I, DR, D/C, T, LP, F, L	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	R11, R12, R25, R26, R31, R32	6	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	R43	1	B100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	IN_LVL, TIME, TIME_AMT, FB, FB_AMT, WET_LVL, WET_AMT, DRY_LVL	8	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	S1	1		M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	S2	1		M9040P2	0	6	yes			bottom														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	IN, TIME_CV, FB_CV, WET_CV, OUT	5		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	R44	1	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	U$1	1		LOGO_LARGE	0	0	no			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.brd	board	R45	1	LDR	1/6W-RES	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C16, C32	2	1u	1206	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	IN, TIME_CV, FB_CV, WET_CV, OUT	5		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	IN_LVL, TIME, TIME_AMT, FB, FB_AMT, WET_LVL, WET_AMT, DRY_LVL	8	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	R11, R12, R25, R26, R31, R32	6	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C26	1	.01u	C5B2.5	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C30	1	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	S1	1		M9040P	0	3																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C33	1	.022u	C5B2.5	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C34	1	2200p	C5B2.5	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	S2	1		M9040P2	0	6																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	R43	1	B100K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	C35, C36	2	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	I, D/C, T, LP, F, L, +, -, GND, ., DR, O	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	R44	1	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 CTRL.sch	schematic	R45	1	LDR	1/6W-RES	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	+, -, ., D/C, DR, F, GND, I, L, LP, O, T	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C10, C11, C12, C15, C18, C19, C20, C21, C5, C6, C7, C8, C9	13	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C13, C14	2	220u	E2,5-5	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C17	1	47u	E2,5-5	0	2	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C22, C23	2	560p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C24, C27, C28, C3, C31, C4	6	1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C25	1	100p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	C29	1	22p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	D1, D2	2	5.1V zener	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	D3, D4	2		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	IC1	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	IC2, IC3	2	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	IC4	1	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	IC5	1	78L05Z	TO92	0	3	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R10, R22, R37	3	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R13, R17, R19, R24, R3, R4	6	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R14	1	3K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R15	1	1M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R16, R18, R23	3	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R20, R35, R38	3	470K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R21, R36	2	47K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R27	1	680K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R28	1	270K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R29, R33	2	43K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R30, R34	2	15K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R39	1	18K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R40, R5, R6, R7, R8, R9	6	20K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	R41, R42	2	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	T1, T2, T3, T4	4		SOT23-BEC	3	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	U1	1	PT2399S	SO16W	16	0	yes			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	U1	1		SO16W	16	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	IC1	1		SO14	14	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	IC2, IC3	2		SO08	8	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	IC4	1		SO16	16	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	IC5	1		TO92	0	3																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C3, C4, C24, C27, C28, C31	6	1u	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C5, C6, C7, C8, C9, C10, C11, C12, C15, C18, C19, C20, C21	13	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R3, R4, R13, R17, R19, R24	6	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	D1, D2	2	5.1V zener	SOD-123	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C13, C14	2	220u	E2,5-5	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C17	1	47u	E2,5-5	0	2																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C22, C23	2	560p	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R5, R6, R7, R8, R9, R40	6	20K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R10, R22, R37	3	4.7K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	T1, T2, T3, T4	4		SOT23-BEC	3	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R14	1	3K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C25	1	100p	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R15	1	1M	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R16, R18, R23	3	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R20, R35, R38	3	470K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R21, R36	2	47K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R27	1	680K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R28	1	270K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R29, R33	2	43K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	D3, D4	2		SOD-123	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R30, R34	2	15K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	C29	1	22p	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R39	1	18K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	R41, R42	2	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Delay.Chorus PT2399 MAIN v1.1.sch	schematic	I, D/C, LP, T, F, L, DR, O, +, -, GND, .	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	0, 3, 1	3		1X01	0	1	no			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	CV1, CV2, SQARE1, SQUARE2, TRI1, TRI2	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	D3, D4, D5, D6	4		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	GND, SQ1, SQ2, TR1, TR2, +, -, 4, CV_1, CV_2, 2	11		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R16, R19, R20, R21, R35, R38, R39, R40	8	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R22, R3	2	100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R23, R26, R4, R7	4	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R24, R5	2	6.8K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R25, R6, R8, R27	4	5.1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	RATE1, RATE2	2	B10K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	IC2	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	Q1, Q2	2		SOT363	6	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R9, R28	2	510K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	R10, R29	2	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	C9, C10	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R3, R22	2	100K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	CV1, TRI1, SQARE1, CV2, TRI2, SQUARE2	6		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R4, R7, R23, R26	4	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	RATE1, RATE2	2	B10K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R5, R24	2	6.8K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R6, R25, R8, R27	4	5.1K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R16, R19, R20, R21, R35, R38, R39, R40	8	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	D3, D4, D5, D6	4		LED3MM	0	2																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	GND, 0, TR1, SQ1, TR2, SQ2, +, -, 3, 4, CV_1, CV_2, 1, 2	14		1X01	0	1																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	IC2	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	Q1, Q2	2		SOT363	6	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R9, R28	2	510K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	R10, R29	2	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO CTRL.sch	schematic	C9, C10	2		0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	0, 3, 1	3		1X01	0	1	no			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	C11, C12	2	.1u	CAP-PTH-5MM	0	2	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	C3, C4, C5, C6, C7, C8, C13, C14	8	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	CV_1, CV_2, GND, SQ1, SQ2, TR1, TR2, +, -, 4, 2	11		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	IC1, IC4	2	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R11, R30	2	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R12, R31	2	510K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R13, R32	2	49K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R14, R17, R33, R36	4	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	R15, R18, R34, R37	4	47K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	IC5, IC3	2	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	C3, C4, C5, C6, C7, C8, C13, C14	8	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	IC1, IC4	2		SO16	16	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R11, R30	2	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	C11, C12	2	.1u	CAP-PTH-5MM	0	2																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R12, R31	2	510K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R13, R32	2	49K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R14, R17, R33, R36	4	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	R15, R18, R34, R37	4	47K	0805	2	0																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	CV_2, CV_1, TR1, SQ1, TR2, SQ2, GND, 0, +, -, 3, 4, 1, 2	14		1X01	0	1																		
+GroundGrown/eurorack-modules	Dual VCLFO MAIN.sch	schematic	IC5, IC3	2		SO08	8	0																		
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).brd	board	JP1, JP10, JP11, JP12, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP9	12		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).brd	board	RV1, RV2, RV3, RV4	4		ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).brd	board	U$1	1		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).brd	board	U$2	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).sch	schematic	JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP9, JP10, JP11, JP12	12		1X01	0	1																		
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).sch	schematic	RV1, RV2, RV3, RV4	4		ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Four Monks Expander 1 (mix lvl).sch	schematic	U$1	1		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R25, R26	2	FERRITE BEAD															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R5, R17	2	1K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R8, R20	2	2.7K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R7, R19	2	5.1K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R6, R9, R18, R21	4	10K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R4, R16	2	22K															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	C3, C4, C7, C8	4	.1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	C1, C2	2	1u															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	C5, C6	2	10u	1206														MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	D3, D6	2	4148															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	U1. U4, U5, U8	4	BC547															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	U3, U7	2	BS250															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	U2, U6	2	BS170															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	IC1, IC2	2	TL082															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM		1	2x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM		3	1x3 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM		1	1x5 .1" Header Male															MAIN BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R2, R10, R11, R12, R13, R22, R23, R24	8	1K															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	R3, R15	2	22K															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	D1, D4	2	4148															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	D2, D5	2	3mm LED															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM		3	1x3 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM		1	1x5 .1" Header Female															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	RV1, RV2	2	A1M															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate Delay v2 BOM.xlsx	BOM	IN1, IN2, S1, S2, G1, G2	6	WQP-PJ301M-12_JACK															CTRL BOARD						
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	C1, C2	2	10u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	C3, C4	2	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	C5, C6	2	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	D1, D3, D5, D7	4		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	D2, D4, D6, D8	4		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	FOUT1, FOUT2, IN1, IN2, ROUT1, ROUT2	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	R10, R13, R4, R7	4	2.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	R11, R14, R5, R8	4	2.2K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	R12, R15, R18, R20, R6, R9	6	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	R16, R17, R19, R3	4	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	IC1	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Gate to Trig Converter V1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	0, CV1, CV2, DP1, DP2, E1, E2, GND, HN, I1, I2, LN, O1, O2, OM, T1, T2, WN, +	19		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	C13, C15	2	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	CV.1, CV.2, DK1, DK2, HP_N, IN1, IN2, LP_N, MIX, OUT1, OUT2, TR1, TR2, W_N	14		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	D2, D4	2		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	DECAY1, DECAY2	2	A500K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	LVL1, LVL2	2	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R18, R24	2	220R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R19, R20, R27, R28, R41, R54, R60	7	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R21	1		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R22, R25, R33, R46	4	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R26, R23	2	2.2K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R29, R42	2	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	R30, R43	2	10R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	U$1	1		LOGO_LARGE	0	0	no			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	Q4, Q5	2		SOT23-BEC	3	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	D5, D6	2		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.brd	board	RL1, RL2	2	150K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	D2, D4	2		LED3MM	0	2																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R18, R24	2	220R	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	W_N, LP_N, HP_N, TR1, TR2, DK1, DK2, IN1, CV.1, OUT1, IN2, CV.2, OUT2, MIX	14		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R19, R20, R27, R28, R41, R54, R60	7	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R21	1		0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	DECAY1, DECAY2	2	A500K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	C13, C15	2	.01u	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R22, R25, R33, R46	4	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R26, R23	2	2.2K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R29, R42	2	4.7K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	R30, R43	2	10R	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	LVL1, LVL2	2	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	LN, HN, WN, T1, T2, DP1, DP2, E2, E1, O1, OM, O2, I1, CV1, I2, CV2, GND, 0, +	19		1X01	0	1																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	Q4, Q5	2		SOT23-BEC	3	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	D5, D6	2		SOD-123	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion ctrl.sch	schematic	RL1, RL2	2	150K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	0, CV1, CV2, DP1, DP2, E1, E2, GND, I1, I2, WN, LN, HN, O1, O2, OM, T1, T2, +	19		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C1, C2	2		PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C10	1	.001u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C11	1	100p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C12	1	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C14, C5, C9	3	1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C16, C17, C7	3	10p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C3, C4, R1, R2	14		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	C6, C8	2	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	D1, D3, D5, D6	4		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	IC2, IC6, IC7	3	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	IC3, IC1	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	IC5	1	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	OFF1, OFF2, REJ1, REJ2	4	100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	Q1, Q2	2	PMBT3906	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	Q3	1	2N3904	TO92	0	3	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R10, R36, R49, R6, R8	5	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R11, R16, R18, R31, R35, R37, R48, R50, R55, R56, R57, R58, R59	13	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R12	1	1M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R13, R4, R5, R9	4	470K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R14, R15	2	43K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R17	1	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R19, R32	2	10R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	N_LVL	1	500K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R34, R47	2	330K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R38, R51	2	68K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	R7	1	2M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Noise Percussion main.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R1, R2, C3, C4, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27	14		0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C1, C2	2		PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	IC2, IC6, IC7	3		SO08	8	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	IC3, IC1	2		SO14	14	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	Q3	1		TO92	0	3																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	N_LVL	1	500K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R4, R5, R9, R13	4	470K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C5, C9, C14	3	1u	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C6, C8	2	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R6, R8, R10, R36, R49	5	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R7	1	2M	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C7, C16, C17	3	10p	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R11, R16, R35, R37, R48, R50, R55, R56, R57, R58, R59, R31, R18	13	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R12	1	1M	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C10	1	.001u	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R14, R15	2	43K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C11	1	100p	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	C12	1	.01u	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R17	1	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	D1, D3, D5, D6	4		SOD-123	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	Q1, Q2	2	PMBT3906	SOT23-3	3	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R34, R47	2	330K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R38, R51	2	68K	0805	2	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	IC5	1		SO16	16	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	OFF1, OFF2, REJ1, REJ2	4	100K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	WN, LN, HN, DP1, DP2, T1, T2, E1, E2, O1, OM, O2, I1, CV1, I2, CV2, GND, 0, +	19		1X01	0	1																		
+GroundGrown/eurorack-modules	Noise Percussion main.sch	schematic	R32, R19	2	10R	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C13, C14, C15, C16, C5, C6, C7, C8	8	47p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C21, C22, C23, C24, C25, C26, C3, C4	8	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C27, C28, C30	3	.1u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C29, C1, C2	3	10u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	IC1, IC2	2	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	IC3, IC4	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	JP10, JP11, V+, V-, JP4, JP5, JP6, JP7, JP8, JP9, L_HP, L, R_HP, R, JP12	15		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R10, R11, R12, R13, R14, R3, R33, R34, R4, R5, R6, R7, R8, R9	14	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R15, R16	2	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R17, R21, R25, R29	4	33K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R18, R19, R22, R23, R26, R27, R30, R31	8	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R20, R24	2	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	R28, R32	2	100R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	LVL1, LVL2, PAN1, PAN2	4	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	IN1, IN2, IN3, IN4	4		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	LVL3/4, LVL_MAIN, HP_LVL	3	B100K	ALPS/ALPHA_POT_DUAL	0	8	yes			bottom														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C9, C10, C11, C12	4	47u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.brd	board	C17, C18, C19, C20	4	1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C3, C4, C21, C22, C23, C24, C25, C26	8	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	IN1, IN2, IN3, IN4	4		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	LVL1, LVL2, PAN1, PAN2	4	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	LVL3/4, LVL_MAIN, HP_LVL	3	B100K	ALPS/ALPHA_POT_DUAL	0	8																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	IC1, IC2	2		SO08	8	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	IC3, IC4	2		SO14	14	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R33, R34	14	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R15, R16	2	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R17, R21, R25, R29	4	33K	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R18, R19, R22, R23, R26, R27, R30, R31	8	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R20, R24	2	330R	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C5, C6, C7, C8, C13, C14, C15, C16	8	47p	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	R28, R32	2	100R	0805	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	L, R, L_HP, R_HP, JP6, JP7, JP8, V+, V-, JP4, JP10, JP11, JP5, JP9, JP12	15		1X01	0	1																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C27, C28, C30	3	.1u	1206	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C29, C1, C2	3	10u	1206	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C9, C10, C11, C12	4	47u	1206	2	0																		
+GroundGrown/eurorack-modules	Output Mixer v1.1.sch	schematic	C17, C18, C19, C20	4	1u	0805	2	0																		
+GroundGrown/eurorack-modules	Passive Attn.brd	board	RV1, RV2	2		ALPS_POT_NO_CLIPS	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Passive Attn.brd	board	I1, O1, I2, O2	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Passive Attn.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Passive Attn.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Passive Attn.sch	schematic	I1, O1, I2, O2	4		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Passive Attn.sch	schematic	RV1, RV2	2		ALPS_POT_NO_CLIPS	0	3																		
+GroundGrown/eurorack-modules	Passive Mult.brd	board	RV1, RV2	2		ALPS_POT_NO_CLIPS	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Passive Mult.brd	board	I1, O1, I2, O2	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Passive Mult.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Passive Mult.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Passive Mult.sch	schematic	I1, O1, I2, O2	4		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Passive Mult.sch	schematic	RV1, RV2	2		ALPS_POT_NO_CLIPS	0	3																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	+, CV1, CV2, CV3, CV4, I1, I2, I3, I4, -, JP19, JP20, O1, O2, O3, O4	16		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	C17, C18	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	CV.1, CV.2, CV.3, CV.4, IN1, IN2, IN3, IN4, INV.MIX, MIX, OUT1, OUT2, OUT3, OUT4, M1, M2, M3	17		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	IC1	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	R13, R24, R35, R46, R54, R55	6	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	R14, R25, R3, R36	4	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	R18, R29, R40, R7	4	220K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	R47, R48, R49, R50, R51, R52, R53	7	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	R3, R14, R25, R36	4	4.7K	0805	2	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	R7, R18, R29, R40	4	220K	0805	2	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	IN1, CV.1, OUT1, IN2, CV.2, OUT2, IN3, CV.3, OUT3, IN4, CV.4, OUT4, INV.MIX, MIX, M1, M2, M3	17		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	R13, R24, R35, R46, R55, R54	6	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	FRAME2	1			0	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	I1, CV1, O1, I2, CV2, O2, O3, O4, CV4, I4, CV3, I3, +, -, JP19, JP20	16		1X01	0	1																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	C17, C18	2		0805	2	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	R47, R48, R49, R50, R51, R52, R53	7	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Quad VCA (no pots) CTRL v1.sch	schematic	IC1	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	+, CV1, CV2, CV3, CV4, I1, I2, I3, I4, JP19, JP2, JP20, JP3, JP4, JP5, O1, O2, O3, O4, I5, I6, I7, I8, JP1, JP6, JP7, JP8	27		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	CV.1, CV.2, CV.3, CV.4, IN1, IN2, IN3, IN4, OUT1, OUT2, OUT3, OUT4	12		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	JP18	1		1X01	0	1	no			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	R13, R24, R35, R46	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	R14, R25, R3, R36	4	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	R18, R29, R40, R7	4	220K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	R47, R48, R49, R50	4	127K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	RV1, RV2, RV3, RV4	4		ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	C17, C18	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA CTRL v1.brd	board	U$1	1		LOGO_LARGE	0	0	no			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	+, CV1, CV2, CV3, CV4, I1, I2, I3, I4, JP15, JP16, JP17, O1, O2, O3, O4	16		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	C1, C2	2		CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	C10, C11, C12, C3, C4, C5, C6, C7, C8, C9	10	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	C13, C14, C15, C16	4	10p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	D1, D2, D3, D4	4		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	IC1, IC3	2	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	IC2, IC4, IC6, IC7	4	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	OFF1, OFF2, OFF3, OFF4, REJ1, REJ2, REJ3, REJ4	8	100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	Q1, Q2, Q3, Q4	4	PMBT3906	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	R1, R11, R16, R2, R20, R22, R27, R31, R33, R38, R42, R44, R5, R9	14	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	R10, R21, R32, R43	4	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	R12, R23, R34, R45	4	68K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	R15, R17, R26, R28, R37, R39, R4, R6	8	10R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	R19, R30, R41, R8	4	330K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Quad VCA MAIN v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	C1, C2	2	10u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	C10, C8, C9, R1, R2	5		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	C11	1	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	C3, C4, C5, C7	4	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	C6	1	1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	D1, D2	2	BAT	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	D3	1	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	GATE, IN, OUT	3		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	IC1	1	78L05F	SOT89	4	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	IC2	1	TL072D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	IC3	1	4066D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	R3	1	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	R4, R6, R7, R10	4	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	R5	1	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	RV1	1	A500K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	S1	1	drain	M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	S2	1	samp/track	M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	D4, D5	2		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	R8, R9	2	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	IC1	1		SOT89	4	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	IC2	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	IC3	1		SO14	14	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	RV1	1	A500K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	S1	1	drain	M9040P	0	3																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	C1, C2	2	10u	1206	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	C3, C4, C5, C7	4	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	R1, R2, C8, C9, C10	5		0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	C6	1	1u	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	IN, GATE, OUT	3		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	R4, R6, R7, R10	4	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	D1, D2	2	BAT	SOD-123	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	D3	1	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	R5	1	330R	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	R3	1	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	S2	1	samp/track	M9040P	0	3																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	C11	1	.01u	0805	2	0																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	D4, D5	2		LED3MM	0	2																		
+GroundGrown/eurorack-modules	Slew and Hold v1.sch	schematic	R8, R9	2	1K	0805	2	0																		
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	C5, C7	2	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	D2, D6	2		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	D3, D5	2		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	R10, R17, R21, R22, R3, R9	6	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	R14, R19, R26, R7	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	R15, R27	2	2.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	R16, R28	2	2.2K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	R20, R8	2	22K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	LENGTH1, AMT1, LENGTH2, AMT2	4	A100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	IN1, CV.1, OUT1, IN2, CV.2, OUT2	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	I1, CV1, I2, CV2, O1, O2, +, 0, GND	9		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	C9	1	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	., .., ...	3		1X01	0	1	no			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter ctrl V1.brd	board	U$1	1		LOGO_LARGE	0	0	no			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	+, 0, CV1, CV2, GND, I1, I2, O1, O2	9		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	C1, C2, C5, C6	4	10u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	C10, C11, C3, C4	4	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	D1, D4	2		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	IC1, IC2	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	R11, R12, R13, R18, R23, R24, R25, R4, R5	9	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	R6	1	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	., .., ...	3		1X01	0	1	no			top														
+GroundGrown/eurorack-modules	Trig to Gate Converter main V1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	+, -, ., GND, I1, I2, LOUT, ROUT, RIN, LIN, LB, LE1, LE2, RB, RI1, RI2, +5, -5	18		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	C15, C16, C17, C18, C25, C26	6	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	CV1, CV2, IN1, IN2, OUTL, OUTR	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	CVA1, CVA2, PAN1, PAN2	4	B100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	IC2, IC8	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	R12, R16, R22, R23, R44, R45, R46, R47, R48, R53, R54, R55, R56, R57, R58, R6, R63, R64, R67, R68	20	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	R24, R25, R49, R50	4	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	R59, R60, R61, R62	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	IN1, CV1, IN2, CV2, OUTL, OUTR	6		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	PAN1, CVA1, PAN2, CVA2	4	B100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	R12, R22, R6, R16, R23, R44, R45, R46, R47, R48, R53, R54, R55, R56, R57, R58, R63, R64, R67, R68	20	100K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	R24, R25, R49, R50	4	200K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	C15, C16, C17, C18, C25, C26	6	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	IC2, IC8	2		SO14	14	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	R59, R60, R61, R62	4	1K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer CTRL.sch	schematic	LOUT, ROUT, RIN, LIN, I1, I2, RI1, LE1, RI2, LE2, +, -, GND, ., LB, RB, +5, -5	18		1X01	0	1																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	+, +5, -, -5, ., GND, I1, I2, LB, LE1, LE2, RB, RI1, RI2	14		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	C10, C3, C4, C5, C6, C7, C8, C9	8	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	C19, C20, C21, C22	4	10p	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	C23, C24	2	220u	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	D1, D2, D3, D4	4		SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	D5, D6	2	5.1V	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	IC1, IC5	2	LM13600M	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	OFL1, OFL2, OFR1, OFR2	4	100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	Q1, Q2, Q3, Q4	4	PMBT3906	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R1, R2	2		0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R10, R17, R18, R20, R26, R27, R32, R34, R40, R42, R51, R52, R7, R8	14	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R11, R21, R35, R43	4	68K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R13, R28, R3, R36	4	4.7K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R14, R15, R29, R30, R37, R38, R4, R5	8	10R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R19, R33, R41, R9	4	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R31, R39	2	330K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	R65, R66	2	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	IC2, IC3	2	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	VC Panning Mixer main.brd	board	U$1	1		LOGO_LARGE	0	0	no			bottom														
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R1, R2	2		0805@1	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	C1, C2	2	10u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	IC1, IC5	2		SO16	16	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R3, R13, R28, R36	4	4.7K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R4, R5, R14, R15, R29, R30, R37, R38	8	10R	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	Q1, Q2, Q3, Q4	4	PMBT3906	SOT23-3	3	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R7, R8, R10, R17, R18, R20, R26, R27, R32, R34, R40, R42, R51, R52	14	100K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R9, R19, R33, R41	4	10K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R11, R21, R35, R43	4	68K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	D2, D1, D3, D4	4		SOD-123	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	OFL1, OFR1, OFL2, OFR2	4	100K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	C19, C20, C21, C22	4	10p	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	C3, C4, C5, C6, C7, C8, C9, C10	8	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R31, R39	2	330K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	LB, RB, +, -, GND, ., I1, I2, LE1, RI1, LE2, RI2, +5, -5	14		1X01	0	1																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	R65, R66	2	1K	0805	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	D5, D6	2	5.1V	SOD-123	2	0																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	C23, C24	2	220u	CPOL-RADIAL-10UF-25V	0	2																		
+GroundGrown/eurorack-modules	VC Panning Mixer main.sch	schematic	IC2, IC3	2		SO14	14	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	., F1, F2, F3, FCV1, FCV2, FCV3, GND, SUM, SYNC., V+, V-, R, W, T, .., ...	17		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	1V/O, CV1, CV2, CV3, FOLD1, FOLD2, FOLD3, MIX, SYNC, WAVE	10		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	AMT1, AMT2, AMT3, COR, FIN, OFF1, OFF2, OFF3	8	100K	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	C1, C2, R1, C3, C4	5		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	IC1	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	JP1	1		2X5_NOSILK	0	10	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R10, R11, R6	3	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R12, R13, R14, R15, R16	5	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R17, R18, R19, R20, R21, R22, R23, R4, R5	9	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R2	1	150K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R3	1	2.7M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	R7, R8, R9	3	470k	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	S1	1		M9040P	0	3	yes			bottom														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	U$2	1		LOGO_LARGE	0	0	no			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.brd	board	C5	1	.001u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	V+, GND, ., V-, SUM, SYNC., FCV1, FCV2, FCV3, F1, F2, F3, R, W, T, .., ...	17		1X01	0	1																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	1V/O, SYNC, CV1, CV2, CV3, WAVE, FOLD1, FOLD2, FOLD3, MIX	10		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	COR, FIN, OFF1, OFF2, OFF3, AMT1, AMT2, AMT3	8	100K	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R1, C1, C2, C3, C4	5		0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R2	1	150K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R3	1	2.7M	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R4, R17, R18, R19, R20, R21, R22, R23, R5	9	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R6, R10, R11	3	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R7, R8, R9	3	470k	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	R12, R13, R14, R15, R16	5	330R	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	JP1	1		2X5_NOSILK	0	10																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	IC1	1		SO08	8	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	S1	1		M9040P	0	3																		
+GroundGrown/eurorack-modules	Wave Fold Osc CTRL V2.sch	schematic	C5	1	.001u	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	+V, -V, F1, F2, F3, FCV1, FCV2, FCV3, GND, W, SYNC, SUM, T, S	14		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	0	1	100K	1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C1, C2	2		PANASONIC_C	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C13, C14, C20, C21, C22, C23, C6, C9, C10, C11, C12, C25, C26, C27	14	.1u	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C15, C16, C17, C18, C19	5	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	D10, D12, D14, D4, D6, D8	6	5.1V	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	D11, D13, D3, D5, D7, D9	6	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	IC5, IC6, IC7	3	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R24, R25, R26, R27, R28, R29, R30, R31, R34, R35, R38, R39, R42, R43, R46, R47, R48, R49, R50, R53, R54, R13, R20, R21	24	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R32, R33, R36, R40, R41, R44, R51, R52, R55	9	200K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R37, R45, R56	3	82K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	OFF1, OFF2, OFF3, C_TUNE	4	100K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	U$1	1		LOGO_MED	0	0	no			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C24	1	.22u	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	IC1	1	CEM3340_SMD	SO16	16	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R3	1	620R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R4	1	5.6K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R5	1	24K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	SCALE, TRI_OFF, SAW_OFF	3	10K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R7	1	1M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	HF_TRK	1	20K	RTRIM3314G	3	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R9	1	1.8K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R10	1	1.5M	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R11, R14	2	470R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C5	1	.001u	C5B2.5	0	2	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C3, C8	2	.001u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C7, C4	2	.01u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	IC2, IC3, IC4	3	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R19, R22, R8, R12, R16, R17, R23, R57	8	10K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R6	1	22K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R15, R58	2	33K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	R18	1	13K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.brd	board	C28, C29, C30, C31, C32, C33	6	100p	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C1, C2	2		PANASONIC_C	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C13, C14, C20, C21, C22, C23, C6, C9, C10, C11, C12, C25, C26, C27	14	.1u	0805@1	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	+V, -V, GND, F1, F2, F3, FCV1, FCV2, FCV3, W, SYNC, SUM, T, S	14		1X01	0	1																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	0	1	100K	1X01	0	1																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	FRAME3	1			0	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	OFF1, OFF2, OFF3, C_TUNE	4	100K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	IC5, IC6, IC7	3		SO14	14	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R25, R28, R29, R30, R31, R34, R35, R24, R26, R27, R38, R39, R42, R43, R46, R47, R48, R49, R50, R53, R54, R13, R20, R21	24	100K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	D3, D5, D7, D9, D11, D13	6	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	D4, D6, D8, D10, D12, D14	6	5.1V	SOD-123	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R32, R33, R36, R40, R41, R44, R51, R52, R55	9	200K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R37, R45, R56	3	82K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C15, C16, C17, C18, C19	5	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C24	1	.22u	0805@1	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	IC1	1		SO16	16	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R3	1	620R	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R4	1	5.6K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R5	1	24K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	SCALE, TRI_OFF, SAW_OFF	3	10K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R7	1	1M	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	HF_TRK	1	20K	RTRIM3314G	3	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R9	1	1.8K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R10	1	1.5M	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R11, R14	2	470R	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C5	1	.001u	C5B2.5	0	2																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C3, C8	2	.001u	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C7, C4	2	.01u	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	IC2, IC3, IC4	3		SO08	8	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R19, R22, R8, R12, R16, R17, R23, R57	8	10K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R6	1	22K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R15, R58	2	33K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	R18	1	13K	0805	2	0																		
+GroundGrown/eurorack-modules	Wave Fold Osc MAIN V2.1.sch	schematic	C28, C29, C30, C31, C32, C33	6	100p	0805@1	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.brd	board	C1, C2	2	10u	EIA3216-KIT	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	C3, C4	2	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	IC1	1	TL084D	SO14	14	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	R1, R2	2		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	R10, R11, R13, R14, R16, R17, R18, R7, R8, R9	10	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	R3, R4, R5, R6	4	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	IN2, O4A, O1A, IN4, IN3, IN1, O2A, O3A	8	WQP-PJ301M-12_JACKOFFSET	WQP-PJ301M-12_JACKOFFSET	0	3	yes			bottom														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	O4B, O1B, O1C, O2B, O2C, O3B	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	JP1, JP2	2		1X05	0	5	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	D1, D2, D3, D4	4		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	R12, R15, R19, R20	4	1K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	buffered multiple.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	R1, R2	2		0805	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	C1, C2	2	10u	EIA3216-KIT	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	C3, C4	2	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	IC1	1		SO14	14	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	IN2, IN4, IN3, IN1, O2A, O3A, O4A, O1A	8	WQP-PJ301M-12_JACKOFFSET	WQP-PJ301M-12_JACKOFFSET	0	3																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	R3, R4, R5, R6	4	100K	0805	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	O2B, O2C, O3B, O4B, O1B, O1C	6		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	R7, R8, R9, R10, R11, R13, R14, R16, R17, R18	10	330R	0805	2	0																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	JP1, JP2	2		1X05	0	5																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	D1, D2, D3, D4	4		LED3MM	0	2																		
+GroundGrown/eurorack-modules	buffered multiple.sch	schematic	R12, R15, R19, R20	4	1K	0805	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	D1, D4	2	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	D2, D5	2		LED3MM	0	2	yes			bottom														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	R10, R11, R12, R13, R2, R22, R23, R24	8	1K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	R15, R3	2	22K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	IN1, IN2, G1, S1, G2, S2	6		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	I1, I2, L1, O1, S.1, L2, O2, S.2, PT1, PT2, PB2, PB1, GND, G	14		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	RV1, RV2	2	A1M	ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.brd	board	U$2	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	U$1	1			0	0																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	R2, R10, R11, R12, R13, R22, R23, R24	8	1K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	D1, D4	2	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	D2, D5	2		LED3MM	0	2																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	R3, R15	2	22K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	IN1, IN2, G1, S1, G2, S2	6		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	I1, I2, L1, O1, S.1, L2, O2, S.2, PT1, PT2, PB2, PB1, GND, G	14		1X01	0	1																		
+GroundGrown/eurorack-modules	gate delay v2 ctrl.sch	schematic	RV1, RV2	2	A1M	ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	C1, C2, C5, C6	4	1u	1206	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	C3, C4, C7, C8	4	.1u	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	D3, D6	2	4148	SOD-123	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	IC1, IC2	2	TL072D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	S1, L2, O2, S2, GND, G, I1, I2, PT1, PB1, PT2, PB2, L1, O1	14		1X01	0	1	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R16, R4	2	22K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R17, R5	2	1K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R18, R21, R6, R9	4	10K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R19, R7	2	5.1K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R20, R8	2	2.7K	0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	R25, R26	2		0805@1	2	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	U1, U4, U5, U8	4	BC847	SOT23	3	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	U2, U6	2	BS170	SOT23-3	3	0	yes			top					BSS138TR-ND									
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	U3, U7	2	BS250	SOT23-3	3	0	yes			top														
+GroundGrown/eurorack-modules	gate delay v2 main.brd	board	U$2	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	U$1	1			0	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	C1, C2, C5, C6	4	1u	1206	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	C3, C4, C7, C8	4	.1u	0805	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	U1, U4, U5, U8	4		SOT23	3	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	U2, U6	2	BS170	SOT23-3	3	0									BSS138TR-ND									
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	U3, U7	2	BS250	SOT23-3	3	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	IC1, IC2	2		SO08	8	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R4, R16	2	22K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R5, R17	2	1K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R6, R9, R18, R21	4	10K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R7, R19	2	5.1K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	D3, D6	2	4148	SOD-123	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R8, R20	2	2.7K	0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	R25, R26	2		0805@1	2	0																		
+GroundGrown/eurorack-modules	gate delay v2 main.sch	schematic	I1, I2, PT1, PB1, PT2, PB2, L1, O1, S1, L2, O2, S2, GND, G	14		1X01	0	1																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	C3, C4, R1, R2	4		0805	2	0	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	IC1	1	TL082D	SO08	8	0	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	IN1, IN2, IN3, IN4, OUT	5		WQP-PJ301M-12_JACK	0	3	yes			bottom														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	JP1	1		AVR_ICSP	0	10	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	R10	1	330R	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	R3, R4, R5, R6, R7, R8, R9	7	100K	0805	2	0	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	LVL1, LVL2, LVL3, LVL4	4		ALPS_POT	0	5	yes			bottom														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	C1, C2	2		1206	2	0	yes			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.brd	board	U$1	1		LOGO_SMALL	0	0	no			top														
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	LVL1, LVL2, LVL3, LVL4	4		ALPS_POT	0	5																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	IN1, IN2, IN3, IN4, OUT	5		WQP-PJ301M-12_JACK	0	3																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	C3, R1, R2, C4	4		0805	2	0																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	R3, R4, R5, R6, R7, R8, R9	7	100K	0805	2	0																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	IC1	1		SO08	8	0																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	R10	1	330R	0805	2	0																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	FRAME1	1			0	0																		
+GroundGrown/eurorack-modules	mixer 4x1 v1.sch	schematic	C1, C2	2		1206	2	0																		

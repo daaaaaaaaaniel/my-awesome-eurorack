@@ -1,0 +1,14 @@
+board	qty	references	value	footprint	PROD_ID
+trigger	9	12OUT, G1IN, G2IN, INV1IN, INV1OUT, INV2IN, INV2OUT, T1OUT, T2OUT	WQP-PJ301M-12_JACK	thonkiconn:WQP-PJ301M-12_JACK	
+trigger	5	C1, C2, C3, C6, C7	100n	rcl:C025-025X050	
+trigger	2	C4, C5		rcl:E2,5-5	
+trigger	4	D1, D2, D4, D5	1N4148	diode:D-2.5	
+trigger	1	D3	1N4004	diode:D-2.5	
+trigger	1	IC1	40106N	40xx:DIL14	
+trigger	1	IC2	78L05Z	linear:TO92	
+trigger	4	INV1LED, INV2LED, T1LED, T2LED		led:LED3MM	
+trigger	1	JP1	EURORACK PSU	pinhead:2X05	
+trigger	9	R1, R2, R5, R6, R11, R12, R15, R16, R23	100k	rcl:0204V	
+trigger	8	R3, R7, R9, R10, R13, R17, R19, R20	10k	rcl:0204V	
+trigger	6	R4, R8, R14, R18, R21, R22	1k	rcl:0204V	
+trigger	2	TRIG1, TRIG2	SWITCH-MOMENTARY-2PTH	SparkFun-Electromechanical:TACTILE-PTH	SWCH-08441

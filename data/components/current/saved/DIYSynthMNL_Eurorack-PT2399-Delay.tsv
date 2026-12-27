@@ -1,0 +1,56 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV1		100K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV2		100K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV3		100K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV8		100K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV4		5K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV5		100K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV6		200K															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	README.md	BOM	RV7		500R															Inputs and outputs						
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C26, C15	2	15nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R29, R27, R31, R34, R30, R20	6	1K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U6, U5	2	TL072																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R26, R28, R11	3	1M																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R18, R24, R33, R8, RV8, R19, RV5, RV3, RV1, R15, R17, RV2, R10, R16	14	100K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R21	1	680R																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C7, C2, C1, C5	4	2.2uF	DIYSynthMNL:CP_Radial_D5.0mm_P2.50mm																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R12, R25, R13, R3, R6, R4	6	10K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J4	1	Aux_in	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C24, C23	2	100pF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	Q2, Q1	2	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C17	1	470pF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R9	1	39K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U4	1	TL074																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C18	1	220nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C3, C6	2	100nF	DIYSynthMNL:C_Rect_L7.0mm_W2.0mm_P5.00mm_BigPads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J1	1	EuroPower_JST_3P	DIYSynthMNL:Eurorack_power_jst_3P																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C4, C8	2	22uF	DIYSynthMNL:CP_Radial_D4.0mm_P1.50mm																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J2	1	EURO_PWR_16P	DIYSynthMNL:IDC-Header_2x08_P2.54mm_Vertical																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C16	1	1nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R22	1	100R																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R5, R7	2	47K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C22	1	47pF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C19	1	2.2nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C27, C13, C10, C14, C12, C31, C29, C30, C11, C28	10	100nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	JP1	1	Jumper_2_Open																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	D1, D2	2		DIYSynthMNL:D_DO-41_SOD81_P7.62mm_Horizontal_BigPads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R2, R1	2	*10K	DIYSynthMNL:R_quarter_watt_L6.3mm_D2.5mm_P7.62mm																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R14, RV6	2	200K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U7	1	TL431LP	Package_TO_SOT_THT:TO-92_Inline																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	RV4	1	5K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J6	1	Wet_out_1	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J3	1	Main_in	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U2	1	78M05	Package_TO_SOT_SMD:TO-252-2																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C21	1	4.7nF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J8	1	dry_out	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U3	1	79M05	Package_TO_SOT_SMD:TO-252-2																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	D5, D7, D6	3	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	D4, D3	2	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C9, C20	2	1uF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	U1	1	PT2399	Package_DIP:DIP-16_W7.62mm																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R32	1	1.5K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	C25	1	2.2uF																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	R23	1	680K																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	RV7	1	500R																					
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J5	1	Time_CV_in	DIYSynthMNL:AudioJack_3.5mm_long_pads																				
+DIYSynthMNL/Eurorack-PT2399-Delay	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	J7	1	Wet_out_2	DIYSynthMNL:AudioJack_3.5mm_long_pads																				

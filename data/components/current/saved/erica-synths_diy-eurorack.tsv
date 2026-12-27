@@ -1,0 +1,1179 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C1,C2	2	47uFx25V	CE63x25														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C3,C4,C5,C6,C9,C10	6	0.1uF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	DA1	1	TL074	DIP-14_Socket														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	DA3	1	TL072	DIP-8_Socket														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	L1,L2	2	100uH	R0125W														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R1,R3,R4,R6	4	B100k	RD901F														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R2	1	B250k	RD901F														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	SW1,SW2	2	2MS3T1B5M2RE	2MSxT1B5M2RE														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VD1	1	LED-3mm	LED-3MM														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VD2,VD3	2	1N4001	DO-41														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VD4,VD5	2	*	DO-35														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VT3	1	2N3904	TO-92-M														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7	7	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C17,C18,C32,C33,C13	5	10uFx25V	CE63x25_NP														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C22	1	22nF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C24	1	10nF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C26	1	5.6nF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C27	1	680pF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	C28	1	220pF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VD6,VD8,VD9,VD11,VD12,VD13,VD14,VD15,VD16,VD17,VD18,VD19,VD20,VD21,VD25,VD26,VD27,VD28	18	1N4148	DO-35														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	VD7,VD10	2	NU	LED-3MM														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R5	1	A100k	RD901F														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	SW3	1	2MD3T1B5M2RE	2MDxT1B5M2RE														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	XS8,XS9	2	PBS-10_FEMALE	PBS-10														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R9,R23,R28,R29,R30,R33,R34,R67,R68	9	100k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R12,R20,R32,R35,R40,R52,R59,R60,R72	9	10k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R19,R37,R44,R50,R56,R57	6	NU	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R24	1	56k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R25,R43,R45,R46,R53,R78,R79	7	33k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R26,R27,R36,R73,R74	5	470	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R31	1	4.7k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	R71	1	Drive Gain	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Controls/DIYBBD2C_BOM.xls	BOM	PCB: DIYBBD2C																	Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C7,C8,C11,C14,C16,C23,C25,C31,C35	9	0.1uF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C12	1	10uFx25V	CE63x25														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	DA2	1	TL074	DIP-14_Socket														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	DA4	1	CD4011BE	DIP-14_Socket														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	DA5	1	LM317L	TO-92														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	DD2	1	V3102/MN3102	DIP-8_Socket														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R7	1	B10k	RKT6V														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R8	1	100k	RKT6V														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	VT1,VT2	2	2N3904	TO-92-M														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C15	1	22uFx25V	CE63x25														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C19	1	2.2nF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C20,C34	2	1.0nF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C21,C29,C30	3	3.3uFx16V	CE63x25														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C36	1	220pF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	C37	1	47pF	C-5mm														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	VD22,VD23,VD24,VD29,VD30	5	1N4148	DO-35														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	XP2,XP3	2	PLS-10_MALE	PLS-10														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R10	1	3.9k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R11,R21,R39,R42,R49	5	100k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R13	1	8.2k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R14,R38,R41,R70	4	5.6k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R15,R16,R22	3	15k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R17	1	1k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R18	1	22k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R47,R66,R75,R77	4	3.3k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R48,R51,R55,R58,R65	5	33k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R54,R61,R76	3	56k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R62	1	2.2k	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R63,R64	2	NU	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	R69	1	560	R_W4_THT														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	DD1	1	V3205SD/MN3205	DIP-14_Socket_V3205														Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIYBBD2_assembly/Main/DIYBBD2M_BOM.xls	BOM	PCB: DIYBBD2M																	Erica Synths DIY BBD DELAY v2.0 Sept. 2018						
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C7,C8,C11,C14,C16,C23,C25,C31,C35	9	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C12	1	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA2	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA4	1	CD4011BE	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA5	1	LM317L	TO-92																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DD1	1	V3205SD/MN3205	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DD2	1	V3102/MN3102	DIP-8																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R7	1	10k	RKT6V																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R8	1	100k	RKT6V																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VT1,VT2	2	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C15	1	22uFx25V	CE63x25																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C19	1	2.2nF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C20,C34	2	1.0nF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C21,C29,C30	3	3.3uFx16V	CE63x25																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C36	1	220pF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C37	1	47pF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD22,VD23,VD24,VD29,VD30	5	1N4148	DO-35																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	XP2,XP3	2	PLS-10_MALE	PLS-10																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R10	1	3.9k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R11,R21,R39,R42,R49	5	100k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R13	1	8.2k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R14,R38,R41,R70	4	5.6k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R15,R16,R22	3	15k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R17	1	1k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R18	1	22k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R47,R66,R75,R77	4	3.3k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R48,R51,R55,R58,R65	5	33k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R54,R61,R76	3	56k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R62	1	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R63,R64	2	NU	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R69	1	560ohm	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA1, DA4, DD1	3	DIP-14 Socket	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DD2	1	DIP-8 Socket	DIP-8																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	PCB: DIYBBD1M																							
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C1,C2	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C3,C4,C5,C6,C9,C10	6	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA1	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA3	1	TL072	DIP-8																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	L1,L2	2	100uH	R0125W																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R1,R3,R4,R6	4	B100k	RD901F																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R5	1	A100k	RD901F																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R2	1	B250k	RD901F																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	SW1,SW2	2	2MS3T1B5M2RE	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD1	1	LED-3mm	LED-3MM																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD7,VD10	2	LED-3mm	LED-3MM																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD2,VD3	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VT3	1	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	XP1	1	IDC-10MS	IDC-10MS																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7	7	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C17,C18,C32,C33,C13	5	10uFx25V	CE63x25_NP																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C22	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C24	1	10nF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C26	1	5.6nF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C27	1	680pF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	C28	1	220pF	C-5mm																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD4,VD5,VD6,VD8,VD9,VD11,VD12,VD13,VD1																							
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	4, VD15,VD16,VD17,VD18,VD19,VD20,	20	1N4148	DO-35																				the quantity is 20, but there are 6 references
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	VD21,VD25,VD26,VD27,VD28																							
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	SW3	1	2MD3T1B5M2RE	2MDxT1B5M2RE																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	XS8,XS9	2	PBS-10_FEMALE	PBS-10																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R9,R23,R28,R29,R30,R33,R34,R67,R68	9	100k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R12,R20,R32,R35,R40,R52,R59,R60,R72	10	10k	R_W4_THT																				the quantity is 10, but there are 9 references
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R19,R37,R44,R50,R56,R57,R71	7	NU	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R24	1	56k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R25,R43,R45,R46,R53,R78,R79	7	33k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R26,R27,R36,R73,R74	5	470ohm	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	R31	1	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA1	1	DIP-14 Socket	DIP-14																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	DA3	1	DIP-8 Socket	DIP-8																				
+erica-synths/diy-eurorack	BBD DIY.zip!BBD DIY/DIY_BDD_DELAY-v2-BOM.pdf	BOM	PCB: DIYBBD1C																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VD23,VD26,VD3,VD4,VD5,VD6,VD9,VD10,VD12,VD13,VD15,VD16,VD24,VD25,VD27,VD28	16	1N4148	DO-35														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R1,R4,R5,R6	4	B100k	RD901F														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R7,R2,R3	3	B10k	RD901F														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R8	1	B250k	RD901F														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R9	1	B250k	RD902F														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R10	1	10k	R_TRIM_T93YAx														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	SW1	1	2MSxT1B5M2RE	2MSxT1B5M2RE														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	SW2	1	2MSxT1B5M2RE/ON-OFF-ON	2MSxT1B5M2RE														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7,XS8	8	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	XS9,XS10	2	PBS-20_FEMALE	PBS-20														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	C1,C5,C6,C9,C10,C13,C14,C33,C46,C60	10	0.1uF	C-5mm														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	C2,C3	2	47uFx25V	CE63x25														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	DA2,DA3	2	TL074	DIP-14_Socket														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	L1,L2	2	100uH	R0125W														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VD1,VD2	2	LED-R	LED-3MM														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VT2	1	2N3904	TO-92-M														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VT10	1	2N3906	TO-92-M														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	VD7,VD8	2	1N4001	DO-41														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R11,R37,R58,R161,R162,R79,R150	7	100k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R105,R108,R67,R72	4	560k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R106,R107,R159,R50,R75,R77,R80	7	NU	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R112,R63	2	3.3k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R164,R165,R160	3	470	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R12	1	1.5M	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R13	1	1M	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R14	1	1k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	XS11	1	PBS-10_FEMALE	PBS-10														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R16,R82,R38,R47,R60,R81,R15	7	10k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R45,R61	2	56k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R49	1	10M	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R56	1	330k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R59	1	2.2k	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	R64	1	2.2M	R_W4_THT														Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Controls PCB/DIYBASS2C_BOM.xls	BOM	PCB:DIYBASS2C																	Erica Synths DIY Bassline v2.0  June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R22,R36	2	1M	R_W4_THT_Vert																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R24	1	10k	RKT6V																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XP2,XP3	2	PLS-20_MALE	PLS-20																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C4,C35	2	10nF	C-5mm																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C7,C8,C12,C15,C16,C17,C18,C19,C20,C23,C24, C25,C26,C27,C28,C29,C31,C41,C49, C52,C58, C59	22	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C11,C32,C39,C55,C47,C21,C22,C34,C48,C50	10	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C30	1	1nF Film	C_RM5																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C36,C40	2	5.6uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C37,C42,C45	3	220nF	C-5mm																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C38	1	1uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C43,C44	2	8.2nF	C-5mm																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA1,DA4,DA5,DA6	4	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA7	1	TL072	DIP-8_Socket																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA8,DA9	2	K140UD12	301.8-2_Gvozdik																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA11	1	LM13700N	DIP-16_Socket																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA12	1	LM337LZ/NOPB	TO-92																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R140	1	1k	RKT6V																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD11,VD14,VD17,VD18,VD19,VD20,VD21,VD22,																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM		10	1N4148	DO-35																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD29,VD30																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VT1,VT3,VT4,VT7,VT8,VT12	6	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VT5,VT6,VT11	3	2N3906	TO-92-M																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VT9	1	J175	TO-92																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA10	1	CEM3340	DIP-16_Socket																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	JP1	1	JMP-PLD-3	PLD-3-JMP																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C51,C56,C57,C53,C54	5	10uFx16V	CE63x25_NP																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R17,R18,R19,R94	4	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R20,R54	2	470	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R21,R25,R52,R53,R68,R129,R136,R144,																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM		14	NU	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R154,R41,R40,R43,R117,R62																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R23	1	220	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R26,R29,R85,R96,R110,R126,R151,R42,R44	9	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R27	1	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R28,R84,R102,R65	4	22k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R33	1	24k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R34	1	5.6k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R35,R103,R134,R146	4	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R46	1	1.8k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R48,R69,R73,R74,R76,R83,R88,R91,R101,																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM		16	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R104,R130,R132,R30,R31,R113,R57																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R51	1	360k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R55	1	1.5M	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R70	1	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R71,R78,R90	3	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R86,R87,R116,R137,R174,R175,R66,R156	8	33k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R89,R92,R93,R95,R97,R98,R99,R131,R133,																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM		13	33k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R171,R173,R115,R118																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R100,R109	2	2k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R111	1	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R114	1	15k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R119,R143	2	330k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R120,R167,R168,R170	4	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R121,R122,R124,R138,R155	5	150k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R123	1	470k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R125,R145	2	5.1k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R127,R128,R152,R153	4	510	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R135	1	560k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R139	1	2.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R141	1	6.8k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R142	1	39k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R147,R149,R163	3	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R148,R166	2	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R158,R169	2	110k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R172	1	5.6k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R39	1	39k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XP4	1	PLS-10_MALE	PLS-10																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R157	1	68k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	PCB: DIYBASS1M																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD23,VD26,VD3,VD4,VD5,VD6,VD9,VD10,VD12,																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM		16	1N4148	DO-35																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD13,VD15,VD16, VD24,VD25,VD27,VD28																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R1,R4,R5,R6	4	B100k	RD901F																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R7,R2,R3	3	B10k	RD901F																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R8	1	B250k	RD901F																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R9	1	B250k	RD902F																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R10	1	10k	R_TRIM_T93YAx																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	SW1	1	2MSP1T1B5M2RE	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	SW2	1	2MSP3T1B5M2RE	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XP1	1	IDC-10MS	IDC-10MS																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7,XS8	8	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XS9,XS10	2	PBS-20_FEMALE	PBS-20																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C1,C5,C6,C9,C10,C13,C14,C33,C46	9	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	C2,C3	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	DA2,DA3	2	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	L1,L2	2	100uH	R0125W																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD1,VD2	2	LED-R	LED-3MM																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VT2	1	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VT10	1	2N3906	TO-92-M																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	VD7,VD8	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R11,R37,R58,R161,R162,R79,R150	7	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R105,R108,R67,R72	4	560k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R106,R107,R159,R50,R75,R77,R80	7	NU	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R112,R63	2	3.3k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R164,R165,R160	3	470	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R12	1	1.5M	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R13	1	1M	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R14	1	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	XS11	1	PBS-10_FEMALE	PBS-10																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R16,R82,R38,R47,R60,R81,R15	7	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R45,R61	2	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R49	1	10M	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R56	1	330k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R59	1	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	R64	1	2.2M	R_W4_THT																				
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/DIYBASS1_BOM_wMouser.pdf	BOM	PCB:DIYBASS1C																							
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R133,R111,R176	3	10k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C18,C7,C8,C12,C15,C16,C17,C19,C20,C23,C24,C25,C26,C27,C28,C29,C31,C41,C49,C52,C58,C59	22	0.1uF	C-5mm														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R22,R36	2	1M	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R24	1	10k	RKT6V														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	XP2,XP3	2	PLS-20_MALE	PLS-20														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C4,C35	2	10nF	C-5mm														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C11,C32,C39,C55,C47,C21,C22,C34,C48,C50	10	10uFx25V	CE63x25														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C30	1	1nF Film	C_RM5														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C36,C40	2	5.6uFx25V	CE63x25														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C37,C42,C45	3	220nF	C-5mm														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C38	1	1uFx25V	CE63x25														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C43,C44	2	8.2nF	C-5mm														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA1,DA4,DA5,DA6	4	TL074	DIP-14_Socket														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA7	1	TL072	DIP-8_Socket														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA8,DA9	2	K140UD12	TO-5														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA11	1	LM13700N	DIP-16_Socket														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA12	1	LM337LZ/NOPB	TO-92														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R140	1	1k	RKT6V														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	VD11,VD14,VD17,VD18,VD19,VD20,VD21,VD22,VD29,VD30	10	1N4148	DO-35														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	VT1,VT3,VT4,VT7,VT8,VT12	6	2N3904	TO-92-M														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	VT5,VT6,VT11	3	2N3906	TO-92-M														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	VT9	1	J175	TO-92														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	DA10	1	CEM3340	DIP-16_Socket														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	JP1	1	JMP-PLD-3	PLD-3-JMP														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	C51,C56,C57,C53,C54	5	10uFx16V	CE63x25_NP														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R17,R18,R19,R178,R180	5	100k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R20,R54	2	470	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R21,R25,R52,R53,R68,R129,R136,R144,R154,R41,R40,R43,R117,R62	14	NU	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R23	1	220	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R26,R29,R85,R96,R110,R126,R151,R42,R44	9	10k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R27	1	4.7k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R28,R84,R102,R65	4	22k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R33	1	24k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R34	1	5.6k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R35,R103,R134,R146	4	1k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R46	1	1.8k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R48,R69,R73,R74,R76,R83,R88,R91,R101,R104,R130,R132,R30,R31,R113,R57	16	100k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R51	1	360k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R55	1	1.5M	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R70	1	56k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R71,R78,R90	3	2.2k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R86,R87,R116,R137,R174,R175,R66,R156	8	33k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R89,R92,R95,R97,R98,R99,R171,R173,R115	9	33k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R93,R142	2	39k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R94	1	220k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R100,R109	2	2k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R114	1	15k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R119,R123	2	470k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R120,R167,R168,R170	4	220k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R121,R122,R124,R138,R155	5	150k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R125,R145	2	5.1k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R127,R128,R152,R153	4	510,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R131,R32	2	56k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R135	1	560k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R139	1	2.7k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R141	1	6.8k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R143	1	330k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R147,R149,R163	3	47k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R148,R166	2	1k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R158,R169	2	110k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R172	1	5.6k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R39	1	39k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	XP4	1	PLS-10_MALE	PLS-10														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R118	1	22k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R157	1	68k	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	R177,R179	2	560k,1%	R_W4_THT														Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Bassline DIY.zip!Bassline DIY/Main PCB/DIYBASS2M_BOM.xls	BOM	PCB:DIYBASS2M																	Erica Synths DIY Bassline v2.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	1 R107,R108	2	100R	RKT6V																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	C1,C4,C5,C6,C7,C8,C9,C10,C11,C13, 2 C14,C15,C17,C19,C20,C23,C24,C26, C59,C61,C63,C64	22	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	3 C2,C3	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	4 C12	1	10nF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	5 C16,C18	2	1uF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	6 C28,C71	2	22uFx16V	CE63x25_NP																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	7 C56,C57	2	470pF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	8 C67,C68	2	100pF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	9 C70	1	47pF	C-5mm																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	10 DA5,DA6,DA7	3	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	11 DA16	1	LM13700	DIP-16_Socket																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	12 L1,L2	2	100uH	R0125W																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	13 R1,R3,R4	3	B100k	RD901F																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	14 R2	1	A100k	RD901F																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	R5,R12,R13,R23,R24,R29,R31,R33,																							
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM		15	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	R45,R48,R84,R88,R118,R121,R145																							
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	16 R6,R142,R143,R144	4	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	17 R7,R9,R14,R15,R16,R32,R38,R39,R40	9	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	18 R11,R104,R106,R112,R114	5	NU	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	19 R17,R42,R44,R52	4	330R	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	20 R18,R102	2	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	21 R22	1	130k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	21 R83	1	140k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	22 R65	1	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	23 R86,R103,R105,R111,R113	5	470R	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	24 R90,R91	2	12k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	25 R96,R97	2	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	26 R98,R99,R117,R133	4	15k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	27 R115,R119	2	24k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	28 R136,R137	2	33k	R_W4_THT																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	29 SW1,SW2,SW3,SW4	4	KS01-xxx	KS01-xxx																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	30 SW5	1	2MSxT1B5M2RE	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	31 U1	1	TLP781F	DIP-4_Socket																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	32 VD2,VD5,VD7,VD9,VD18,VD25,VD29	7	1N4148	DO-35																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	33 VD3,VD4	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	34 VD11,VD19,VD20,VD21	4	LED-3mm	LED-3MM																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	35 VD30	1	LM4040/10V	TO-92																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	36 VR1,VR2	2	ERF-RB-090-30	RB090-30																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	37 VT1,VT2	2	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	38 VT8,VT9	2	NU	TO-92-M																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	39 VT10,VT11	2	2N3906	TO-92-M																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	40 XP1	1	IDC-10MS	IDC-10MS																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	41 XS1,XS2,XS3,XS4,XS5,XS6	6	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	42 XS7,XS9	2	PBS-8_FEMALE	PBS-8																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	43 XS8	1	PBS-10_FEMALE	PBS-10																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_DELAY6_BOM.pdf	BOM	44 MCU	1	MCU board	DDELMCU4																				
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R107,R108	2	100	RKT6V														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C1,C4,C5,C6,C7,C8,C9,C10,C11,C13,C14,C15,C17,C19,C20,C23,C24,C26,C59,C61,C63,C64	22	0.1uF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C2,C3	2	47uFx25V	CE63x25														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C12	1	10nF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C16,C18	2	1uF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C28,C71	2	22uFx16V	CE63x25_NP														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C56,C57	2	470pF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C67,C68	2	100pF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	C70	1	47pF	C-5mm														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	DA5,DA6,DA7	3	TL074	DIP-14_Socket														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	DA16	1	LM13700	DIP-16_Socket														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	L1,L2	2	100uH	R0125W														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R1,R3,R4	3	B100k	RD901F														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R2	1	A100k	RD901F														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R5,R12,R13,R23,R24,R29,R31,R33,R45,R48,R84,R88,R118,R121,R145	15	100k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R6,R142,R143,R144	4	47k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R7,R9,R14,R15,R16,R32,R38,R39,R40	9	10k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R11,R104,R106,R112,R114	5	NU	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R17,R42,R44,R52	4	330	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R18,R102	2	1k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R22	1	130k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R83	1	140k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R65	1	100k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R86,R103,R105,R111,R113	5	470	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R90,R91	2	12k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R96,R97	2	2.2k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R98,R99,R117,R133	4	15k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R115,R119	2	24k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	R136,R137	2	33k	R_W4_THT														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	SW1,SW2,SW3,SW4	4	https://www.tme.eu/lv/details/ks01-bv-black/tastaturas-parsledzeji/highly/ks01-bv-bk/	KS01-xxx														Erica Synths DIY DELAY v6.0 June 2018	lv details ks01 bv black tastaturas parsledzeji highly ks01 bv bk					
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	SW5	1	2MSxT1B5M2RE	2MSxT1B5M2RE														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	U1	1	TLP781F	DIP-4_Socket														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VD2,VD5,VD7,VD9,VD18,VD25,VD29	7	1N4148	DO-35														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VD3,VD4	2	1N4001	DO-41														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VD11,VD19,VD20,VD21	4	LED-3mm	LED-3MM														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VD30	1	LM4040/10V	TO-92														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VT1,VT2	2	2N3904	TO-92-M														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VT8,VT9	2	NU	TO-92-M														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	VT10,VT11	2	2N3906	TO-92-M														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6	6	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	XS7,XS9	2	PBS-8_FEMALE	PBS-8														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	XS8	1	PBS-10_FEMALE	PBS-10														Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Delay DIY.zip!Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6_BOM.xls	BOM	PPCB_DIY_DELAY6																	Erica Synths DIY DELAY v6.0 June 2018						
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	VD12,VD16,VD15,VD14,VD13,VD11,VD10,VD9,VD8,VD7,VD6,VD5,VD4,VD3	14	1N4148	DO-35																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	R58,R57,R6,R5,R4,R3	6	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	DA4	1	78L10	TO-92																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	C1,C2,C15,C19,C23	5	10uFx25V	CE63x25_NP																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	C3,C4	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	C5,C6,C18,C22	4	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	C17	1	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	L1,L2	2	100uH	R0125W																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	R1,R2	2	100k	RD901F																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS11	7	WQP-PJ301M-12	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	VD1,VD2	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	XS7,XS8,XS9,XS10	4	PBS-8	PBS-8																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	SW1	1	2MSxT1B5M2RE	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	R39,R49,R60	3	470	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Controls_v2_1/DIY_Dual_VCA_controls_v2_1_BOM.xls	BOM	R59,R56,R55,R53,R52,R48,R38,R54	8	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	C7,C8,C9,C10,C20,C21,C11,C12	8	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	DA3	1	AS3360	DIP-14_Socket																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	XP2,XP3,XP4,XP5	4	PLS-8	PLS-8																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	DA2,DA6,DA1	3	TL072	DIP-8_Socket																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	C13,C16	2	56pF	C-5mm																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	C14	1	5nF	C-5mm																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R7,R8	2	NU	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R9,R10	2	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R12,R13	2	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R14	1	15k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R15	1	39k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R16,R50	2	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R22,R23	2	0	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R24,R36,R46,R47,R30,R51	6	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Dual VCA DIY.zip!Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/Main_v3/DIY_Dual_VCA_main_v3_BOM.xls	BOM	R19,R21,R18,R20	4	10k	CA6V																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	1 C3,C4,C5,C6	4	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	2 C1,C2	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	3 C7	1	4.7uFx16V	CE63x25																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	4 R2,R3,R5	3	A1M	RD901F																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	5 R18	1	B100k	RD901F																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	6 R1,R6,R33,R34,R39	5	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	7 R21	1	470k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	8 R4,R51	2	560k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	9 R7,R8,R9R10,R13,R14,R19,R20,R23,R27,R	3	200ohm	R_W4_THT																				the quantity is 3, but there are 8 references
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	10 43,R45,R47,R48,R52,R53	13	100k	R_W4_THT																				the quantity is 13, but there are 5 references
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	11 R11,R12,R15	3	20k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	12 R16,R17	2	5.1k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	13 R22	1	150k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	14 R24,R36,R42	3	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	15 R25	1	2.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	16 R26	1	15k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	17 R28,R31,R44	3	470ohm	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	18 R29,R30	2	33k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	19 R32	1	39k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	20 R35	1	1M	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	21 R37	1	1.8k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	22 R38*	1	2.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	23 R40	1	22k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	24 R49,R50	2	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	25 R54	1	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	26 R46,R55	2	3.3k	R_W4_THT																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	27 VD3,VD4VD9,VD10,VD2,VD1,VD5,VD6,VD7	2	1N4001	DO-41																				the quantity is 2, but there are 7 references
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	28 ,VD8,VD11,VD12,VD14,VD15	12	1N4148	DO-35																				the quantity is 12, but there are 5 references
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	29 VD13,VD16	2		LED-3MM																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	30 DA1	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	31 VT1,VT3,VT5,VT6,VT8,VT9	6	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	32 VT4,VT2,VT7	3	2N3906	TO-92-M																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	33 VR1,VR2	2	Resettable fuse	RB090-30																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	34 L1,L2	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	35 SW1	1	2MDxT1B5M2RE	2MDxT1B5M2RE																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	36 XP1	1	2x5 PSU connector	IDC-10MS																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	37 XS1,XS2,XS3,XS4	4	WQP-PJ301M-12	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.pdf	BOM	*R38 has be 2.7k in order to increase EG looping stability																							
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	C3,C4,C5,C6	4	0.1uF	C-5mm														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	C1,C2	2	47uFx25V	CE63x25														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	C7	1	4.7uFx16V	CE63x25														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R2,R3,R5	3	A1M	RD901F														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R18	1	B100k	RD901F														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R1,R6,R33,R34,R39	5	10k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R21	1	470k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R4,R51	2	560k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R7,R8,R9	3	200ohm	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R10,R13,R14,R19,R20,R23,R27,R43,R45,R47,R48,R52,R53	13	100k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R11,R12,R15	3	20k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R16,R17	2	5.1k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R22	1	150k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R24,R36,R42	3	47k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R25	1	2.7k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R26	1	15k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R28,R31,R44	3	470ohm	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R29,R30	2	33k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R32	1	39k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R35	1	1M	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R37	1	1.8k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R38*	1	2.7k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R40	1	22k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R49,R50	2	56k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R54	1	220k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	R46,R55	2	3.3k	R_W4_THT														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VD3,VD4	2	1N4001	DO-41														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VD9,VD10,VD2,VD1,VD5,VD6,VD7,VD8,VD11,VD12,VD14,VD15	12	1N4148	DO-35														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VD13,VD16	2		LED-3MM														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	DA1	1	TL074	DIP-14														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VT1,VT3,VT5,VT6,VT8,VT9	6	2N3904	TO-92-M														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VT4,VT2,VT7	3	2N3906	TO-92-M														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	VR1,VR2	2	Resettable fuse	RB090-30														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	L1,L2	2	ferrite bead	R0125W														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	SW1	1	2MDxT1B5M2RE	2MDxT1B5M2RE														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	XP1	1	2x5 PSU connector	IDC-10MS														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Envelope DIY.zip!Envelope DIY/DIY_Polivoks_EG_v2_2_BOM.xls	BOM	XS1,XS2,XS3,XS4	4	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths DIY Envelope Generator						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	6 R1	1	220ohm	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	7 R7,R8,R9,R10,R11,R12	6	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	8 R15	1	B100k	RD902F																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	2 C4,C5	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	3 C6,C7	2	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	4 C12	1	10nF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	1 VD4, VD14	2	RED	LED-3MM																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	12 VD12,VD13	2	YELLOW	LED-3MM																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	10 VD2	1	1N4148	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	11 VD9,VD10,VD11	3	BAT85	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	15 VD1,VD3	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	9 SW1	1	pushbutton	6x6_SPST																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	14 SW2	1	SPDT switch	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	5 L2,L3	2	berrite bead	R0125W																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	13 XP1	1	2x5 pin PSU connector	PLD-10																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	16 XS9,XS10,XS11,XS12	4		PBS-6																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	17 XS3,XS4,XS5,XS6,XS7,XS8	6	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	C1,C2,C3,C8,C9,C13,C16,C17,C																							
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM		9	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	2 C10,C11,C20,C21,C22	5	22pF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	5 C18,C19	2	2.2uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	3 C14	1	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	4 C15	1	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	19 R13,R14,R16,R23,R24,R25,R5	7	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	20 R3,R2,R4	3	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	21 R17,R18,R20,R21,R22	5	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	22 R19	1	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	23 R6	1	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	9 VD6,VD7,VD8	3	BAT85	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	12 VD5	1	1N4001	DO-41																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	6 DA1	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	7 DA2	1	78L05	TO-92																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	13 DD1	1	ATMEGA328-P	DIP-28																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	14 DA3	1	6N137	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	15 DA4	1	MCP4822	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	16 DA5	1	MCP4821	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	11 ZQ1	1	16MHz	HC-49S																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	8 L1,L4	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	10 XS1	1	1x5 pin male connector	PBS-5					not fitted															
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	11 ZQ1	1	16MHz	HC-49S																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	17 XS2	1	1x2 pin male connector	PLS-2																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.pdf	BOM	18 XP2,XP3,XP4,XP5	4	1x6 pin male connectors	PLS-6																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R1	1	220ohm	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R7,R8,R9,R10,R11,R12	6	1k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R15	1	B100k	RD902F														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C4,C5	2	47uFx25V	CE63x25														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C6,C7	2	0.1uF	C-5mm														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C12	1	10nF	C-5mm														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD4, VD14	2	RED	LED-3MM														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD12,VD13	2	YELLOW	LED-3MM														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD2	1	1N4148	DO-35														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD9,VD10,VD11	3	BAT85	DO-35														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD1,VD3	2	1N4001	DO-41														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	SW1	1	pushbutton	6x6_SPST														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	SW2	1	SPDT switch	2MSxT1B5M2RE														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	L2,L3	2	berrite bead	R0125W														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XP1	1	2x5 pin PSU connector	PLD-10														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XS9,XS10,XS11,XS12	4	1x6 pin female connectors	PBS-6														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XS3,XS4,XS5,XS6,XS7,XS8	6	3,5mm mono jacks	WQP-PJ301M-12														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C1,C2,C3,C8,C9,C13,C16,C17,C23	9	0.1uF	C-5mm														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C10,C11,C20,C21,C22	5	22pF	C-5mm														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C18,C19	2	2.2uF	C-5mm														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C14	1	47uFx25V	CE63x25														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	C15	1	10uFx25V	CE63x25														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R13,R14,R16,R23,R24,R25,R5	7	1k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R3,R2,R4	3	4.7k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R17,R18,R20,R21,R22	5	10k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R19	1	47k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	R6	1	100k	R_W4_THT														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD6,VD7,VD8	3	BAT85	DO-35														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	VD5	1	1N4001	DO-41														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DA1	1	TL074	DIP-14														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DA2	1	78L05	TO-92														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DD1	1	ATMEGA328-P	DIP-28														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DA3	1	6N137	DIP-8														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DA4	1	MCP4822	DIP-8														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	DA5	1	MCP4821	DIP-8														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	ZQ1	1	16MHz	HC-49S														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	L1,L4	2	ferrite bead	R0125W														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XS1	1	1x5 pin male connector	PBS-5					not fitted									V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	ZQ1	1	16MHz	HC-49S														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XS2	1	1x2 pin male connector	PLS-2														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Controls/DIY_MIDI_CV_v1_1_controls_BOM.xls	BOM	XP2,XP3,XP4,XP5	4	1x6 pin male connectors	PLS-6														V1.1 February 2017						
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	6 R1	1	220ohm	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	7 R7,R8,R9,R10,R11,R12	6	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	8 R15	1	B100k	RD902F																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	2 C4,C5	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	3 C6,C7	2	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	4 C12	1	10nF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	1 VD4, VD14	2	RED	LED-3MM																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	12 VD12,VD13	2	YELLOW	LED-3MM																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	10 VD2	1	1N4148	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	11 VD9,VD10,VD11	3	BAT85	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	15 VD1,VD3	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	9 SW1	1	pushbutton	6x6_SPST																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	14 SW2	1	SPDT switch	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	5 L2,L3	2	berrite bead	R0125W																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	13 XP1	1	2x5 pin PSU connector	PLD-10																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	16 XS9,XS10,XS11,XS12	4		PBS-6																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	17 XS3,XS4,XS5,XS6,XS7,XS8	6	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	C1,C2,C3,C8,C9,C13,C16,C17,C																							
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM		9	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	2 C10,C11,C20,C21,C22	5	22pF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	5 C18,C19	2	2.2uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	3 C14	1	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	4 C15	1	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	19 R13,R14,R16,R23,R24,R25,R5	7	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	20 R3,R2,R4	3	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	21 R17,R18,R20,R21,R22	5	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	22 R19	1	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	23 R6	1	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	9 VD6,VD7,VD8	3	BAT85	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	12 VD5	1	1N4001	DO-41																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	6 DA1	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	7 DA2	1	78L05	TO-92																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	13 DD1	1	ATMEGA328-P	DIP-28																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	14 DA3	1	6N137	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	15 DA4	1	MCP4822	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	16 DA5	1	MCP4821	DIP-8																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	11 ZQ1	1	16MHz	HC-49S																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	8 L1,L4	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	10 XS1	1	1x5 pin male connector	PBS-5					not fitted															
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	11 ZQ1	1	16MHz	HC-49S																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	17 XS2	1	1x2 pin male connector	PLS-2																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/DIY_MIDI_CV_v1_1_BOM.pdf	BOM	18 XP2,XP3,XP4,XP5	4	1x6 pin male connectors	PLS-6																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	C1,C2,C3,C8,C9,C13,C16,C17,C23	9	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	C10,C11,C20,C21,C22	5	22pF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	C14	1	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	C15	1	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	C18,C19	2	2.2uF	C-5mm																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DA1	1	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DA2	1	78L05	TO-92																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	L1,L4	2	100uH	R0125W																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	VD6,VD7,VD8	3	BAT85	DO-35																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	XS1	1	PBS-5	PBS-5																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	ZQ1	1	16MHz	HC-49S																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	VD5	1	1N4001	DO-41																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DD1	1	ATMEGA328-P	DIP-28_Socket																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DA3	1	6N137	DIP-8_Socket																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DA4	1	MCP4822	DIP-8_Socket																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	DA5	1	MCP4821	DIP-8_Socket																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	XS2	1	PBS-2	PLS-2																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	XP2,XP3,XP4,XP5	4	PLS-6	PLS-6																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	R13,R14,R16,R23,R24,R25,R5	7	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	R3,R2,R4	3	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	R17,R18,R20,R21,R22	5	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	R19	1	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Midi-CV DIY.zip!Midi-CV DIY/Main/DIY_MIDI_CV_v1_1_main_BOM.xls	BOM	R6	1	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	3 C1,C2,C3,C6,C7,C8,C9	7	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	4 C4,C5	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	5 R1,R2,R3	3	A100k	RD901F																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	6 R4,R5,R6,R7,R8,R9	6	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	7 R10,R11	2	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	8 VD1,VD4,VD5,VD6	4	1N4148	DO-35																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	1 VD2,VD3	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	11 DA1	1	TL072	DIP-8_Socket																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	2 VR1,VR2	2	resetable fuse	RB090-30																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	12 L1,L2	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	9 XP1	1	2x5 PSU connector	IDC-10MS																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.pdf	BOM	10 XS1,XS2,XS3,XS4,XS5	5	3,5mm mono jacks	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	C1,C2,C3,C6,C7,C8,C9	7	0.1uF	C-5mm														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	C4,C5	2	47uFx25V	CE63x25														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	R1,R2,R3	3	A100k	RD901F														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	R4,R5,R6,R7,R8,R9	6	100k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	R10,R11	2	1k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	VD1,VD4,VD5,VD6	4	1N4148	DO-35														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	VD2,VD3	2	1N4001	DO-41														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	DA1	1	TL072	DIP-8_Socket														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	VR1,VR2	2	resetable fuse	RB090-30														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	L1,L2	2	ferrite bead	R0125W														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	XP1	1	2x5 PSU connector	IDC-10MS														V1.0 December 2016						
+erica-synths/diy-eurorack	Mixer DIY.zip!Mixer DIY/DIY_Mixer_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5	5	3,5mm mono jacks	WQP-PJ301M-12														V1.0 December 2016						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C1	1	33uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C2,C3	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C4,C5,C8,C9,C12,C13,C17	7	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C15	1	330pF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C20	1	47pF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C22	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R2	1	5.6k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R3,R5,R8	3	15k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R4,R10,R14,R21,R29	5	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R6,R13	2	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R7,R31,R37	3	22k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R9	1	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R11,R15,R33	3	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R17,R18,R40,R41	4	470ohm	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R25	1	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R36,R38,R24	3	33k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R39	1	68k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R28	1	22k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R1	1	B100k - B250k	RD901F																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	DA1	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	DA3	1	ALPHA 1100CK2	TO-52																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VT1,VT3	2	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VD3,VD4	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VD18,VD7,VD6,VD2,VD5,VD8,VD9,VD10,VD11,VD12																							
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM		15	1N4148	DO-35																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	,VD13,VD14,VD15,VD16,VD17																							
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VD1	1	RED	LED-3MM																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	L1,L2	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VR1,VR2	2	resettable fuse	RB090-30																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	XS7,XS8	2	1x4 female connector	PBS-4																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	XP1	1	2x5 pin PSU connector	IDC-10MS																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	XS1,XS2,XS3,XS4,XS5,XS6	6	3,5mm mono jack	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C6,C7,C10,C11	4	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C26	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C14,C19	2	47uFx16V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C16,C21	2	10uFx16V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C23,C24,C25	3	10uFx25V	CE63x25_NP																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R16,R19,R30,R32	4	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R12,R20,R49	3	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R22,R23,R47	3	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R26,R27,R46,R48	4	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R42,R43	2	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R44,R45	2	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R35	1	10k	RKT6V																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VD19	1	6.2V	DO-35																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VD20,VD21,VD22,VD23	4	1N4148	DO-35																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	DA2	1	TL074	DIP-14																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	L3,L4	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	XP2,XP3	2	1x4 male connectors	PLS-4																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C6,C7,C10,C11,C16,C19	6	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C18	1	10pF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C21	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	C14	1	1uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	DA2	1	TL072	DIP-8																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	VT2	1	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	L3,L4	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R12,R16,R23	3	470k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R19,R22,R27	3	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R20	1	2M	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R30	1	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R32	1	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	R35	1	470k	RKT6V																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.pdf	BOM	XP2,XP3	2	1x4 male conectors	PLS-4																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C1	1	33uFx25V	CE63x25														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C2,C3	2	47uFx25V	CE63x25														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C4,C5,C8,C9,C12,C13,C17	7	0.1uF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C15	1	330pF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C20	1	47pF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C22	1	22nF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R2	1	5.6k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R3,R5,R8	3	15k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R4,R10,R14,R21,R29	5	100k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R6,R13	2	2.2k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R7,R31,R37	3	22k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R9	1	220k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R11,R15,R33	3	10k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R17,R18,R40,R41	4	470ohm	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R25	1	1k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R36,R38,R24	3	33k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R39	1	68k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R28	1	22k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R1	1	B100k - B250k	RD901F														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	DA1	1	TL074	DIP-14														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	DA3	1	ALPHA 1100CK2	TO-52														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VT1,VT3	2	2N3904	TO-92-M														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VD3,VD4	2	1N4001	DO-41														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VD18,VD7,VD6,VD2,VD5,VD8,VD9,VD10,VD11,VD12,VD13,VD14,VD15,VD16,VD17	15	1N4148	DO-35														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VD1	1	RED	LED-3MM														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	L1,L2	2	ferrite bead	R0125W														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VR1,VR2	2	resettable fuse	RB090-30														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	XS7,XS8	2	1x4 female connector	PBS-4														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	XP1	1	2x5 pin PSU connector	IDC-10MS														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6	6	3,5mm mono jack	WQP-PJ301M-12														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C6,C7,C10,C11	4	0.1uF	C-5mm														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C26	1	22nF	C-5mm														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C14,C19	2	47uFx16V	CE63x25														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C16,C21	2	10uFx16V	CE63x25														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C23,C24,C25	3	10uFx25V	CE63x25_NP														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R16,R19,R30,R32	4	100k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R12,R20,R49	3	10k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R22,R23,R47	3	56k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R26,R27,R46,R48	4	1k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R42,R43	2	2.2k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R44,R45	2	220k	R_W4_THT														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R35	1	10k	RKT6V														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VD19	1	6.2V	DO-35														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VD20,VD21,VD22,VD23	4	1N4148	DO-35														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	DA2	1	TL074	DIP-14														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	L3,L4	2	ferrite bead	R0125W														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	XP2,XP3	2	1x4 male connectors	PLS-4														V1.0 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C6,C7,C10,C11,C16,C19	6	0.1uF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C18	1	10pF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C21	1	22nF	C-5mm														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	C14	1	1uFx25V	CE63x25														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	DA2	1	TL072	DIP-8														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	VT2	1	2N3904	TO-92-M														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	L3,L4	2	ferrite bead	R0125W														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R12,R16,R23	3	470k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R19,R22,R27	3	10k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R20	1	2M	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R30	1	56k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R32	1	220k	R_W4_THT														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	R35	1	470k	RKT6V														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Modulator/DIY_Polivoks_Modulator_v1_1_BOM.xls	BOM	XP2,XP3	2	1x4 male conectors	PLS-4														V1.1 January 2017						
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	C6,C7,C10,C11,C16,C19	6	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	C14	1	1uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	C18	1	10pF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	C21	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	DA2	1	TL072	DIP-8_Socket																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	L3,L4	2	OR	R0125W																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R12,R16,R23	3	470k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R19,R22,R27	3	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R20	1	2M	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R30	1	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R32	1	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	R35	1	470k	RKT6V																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	VT2	1	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/DIY_Modulator_Assembly/Noise/DIY_Polivoks_Modulator_Noise_v1_1_BOM.xls	BOM	XP2,XP3	2	PLS-4	PLS-4																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R16,R19,R30,R32	4	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	C6,C7,C10,C11	4	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	C14,C19	2	47uFx16V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	L3,L4	2	OR	R0125W																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R35	1	10k	RKT6V																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	XP2,XP3	2	PLS-4	PLS-4																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	C16,C21	2	10uFx16V	CE63x25																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	C23,C24,C25	3	10uFx25V	CE63x25_NP																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	C26	1	22nF	C-5mm																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	VD19	1	6.2V	DO-35																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	VD20,VD21,VD22,VD23	4	1N4148	DO-35																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	DA2	1	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R12,R20,R49	3	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R22,R23,R47	3	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R26,R27,R46,R48	4	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R42,R43	2	2.2k	R_W4_THT																				
+erica-synths/diy-eurorack	Modulator DIY.zip!Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0_BOM.xls	BOM	R44,R45	2	220k	R_W4_THT																				
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	XS6,XS3,XS5,XS7	4	PBS-6_FEMALE	PBS-6														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	VD12,VD10,VD11,VD13,VD14,VD15,VD16,VD17	8	1N4148	DO-35														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	C3,C6,C7,C13	4	0.1uF	C-5mm														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	C4,C5	2	15pF	C-5mm														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	C10,C11	2	47uFx25V	CE63x25														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	DA1	1	78L05	TO-92														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	L1,L2	2	100uH	R0125W														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	XS1,XS2	2	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	VD6,VD7,VD1	3	1N4001	DO-41														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	R1	1	B10k	RD902F														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	R3,R4	2	100k	R_W4_THT														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	R15,R20	2	120k	R_W4_THT														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	R31,R32	2	470	R_W4_THT														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	R33,R34	2	75	R_W4_THT														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	XS4,XS9 (stereo jack sockets!!!)	2	WQP-PJ366ST	WQP-PJ366ST														Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Controls_v4/DIYOUT4C_BOM.xls	BOM	PCB:DIYOUT4C																	Erica Synths Output module v4.0 July 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	VD2	1		DO-35														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	XP2,XP3,XP4,XP5	4		PLS-6														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C2,C1	2		CE63x25_NP														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C8,C9,C14	3		C-5mm														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C12,C20	2		CE63x25														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C16	1		CE63x25														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C18,C23,C24	3		CE63x25														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	C21,C22	2		CE63x25														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	DA2	1		DIP-14_Socket														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	VD3,VD4,VD5	3		DO-35														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	DA3	1		SO-8														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R2,R13,R5,R6,R27,R28	6		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R12,R21,R22,R11,R7,R8	6		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R14,R17	2		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R16,R18	2		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R23,R24	2		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R29,R30,R25,R26	4		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	R9,R10	2		R_W4_THT														Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Output DIY.zip!Output DIY/Main_v3/DIYOUT3M_BOM.xls	BOM	PCB: DIYOUT3M																	Erica Synths Output module v3.0 June 2020						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	18 R2	1	4.7k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	20 R6,R18,R19,R20,R22,R33,R34	7	100k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	21 R9,R10,R12,R15,R16,R21	6	10k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	23 R23	1	3k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	24 R24	1	39k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	25 R25,R26,R30	3	47k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	26 R27,R31,R39	3	1k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	27 R28,R32	2	110k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	28 R35,R36,R37,R38	4	56k	R_W4_THT																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	2 R1	1	50k	RKT6V																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	5 R3,R7,R8,R29	4	B100k	RD901F																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	6 R11	1	A100k	RD901F																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	9 C2,C5,C6,C7,C8,C9,C10,C14,C15,C16,C17	11	0.1uF	C-5mm																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	10 C3,C4	2	47uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	11 C11,C12	2	10uFx25V	CE63x25																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	8 C1,C13	2	10uFx25V	CE63x25_NP																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	1 DA4,DA3	2	K140UD12	TO-52																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	12 DA1	1	TL074	DIP-14_Socket																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	17 DA2	1	TL072	DIP-8_Socket																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	16 VT1	1	2N3904	TO-92-M																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	14 VD1,VD2,VD5,VD6,VD7,VD8,VD9,VD10	8	1N4148	DO-35																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	15 VD3,VD4	2	1N4001	DO-41																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	3 VR1,VR2	2	resettable fuse	RB090-30																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	4 L2,L1	2	ferrite bead	R0125W																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	6 XP1	1		IDC-10MS																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	7 XS1,XS2,XS4,XS3	4	3,5mm mono jack	WQP-PJ301M-12																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.pdf	BOM	13 SW1	1	SPDT switch	2MSxT1B5M2RE																				
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R2	1	4.7k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R6,R18,R19,R20,R22,R33,R34	7	100k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R9,R10,R12,R15,R16,R21	6	10k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R23	1	3k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R24	1	39k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R25,R26,R30	3	47k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R27,R31,R39	3	1k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R28,R32	2	110k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R35,R36,R37,R38	4	56k	R_W4_THT														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R1	1	50k	RKT6V														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R3,R7,R8,R29	4	B100k	RD901F														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	R11	1	A100k	RD901F														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	C2,C5,C6,C7,C8,C9,C10,C14,C15,C16,C17	11	0.1uF	C-5mm														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	C3,C4	2	47uFx25V	CE63x25														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	C11,C12	2	10uFx25V	CE63x25														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	C1,C13	2	10uFx25V	CE63x25_NP														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	DA4,DA3	2	K140UD12	TO-52														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	DA1	1	TL074	DIP-14_Socket														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	DA2	1	TL072	DIP-8_Socket														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	VT1	1	2N3904	TO-92-M														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	VD1,VD2,VD5,VD6,VD7,VD8,VD9,VD10	8	1N4148	DO-35														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	VD3,VD4	2	1N4001	DO-41														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	VR1,VR2	2	resettable fuse	RB090-30														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	L2,L1	2	ferrite bead	R0125W														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	XP1	1	2x5 pin PSU conector	IDC-10MS														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	XS1,XS2,XS4,XS3	4	3,5mm mono jack	WQP-PJ301M-12														V1.0 December 2016						
+erica-synths/diy-eurorack	Polivoks VCF DIY.zip!Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF_BOM.xls	BOM	SW1	1	SPDT switch	2MSxT1B5M2RE														V1.0 December 2016						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	1 VC2,VC1,VC3	3	VTL5C3																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	2 C8,C9,C10,C11,C12,C13,C14,C15,C17,C21,C23,C28,C32	13	0.1uF																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	3 C16	1	1nF																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	4 C24,C26	2	47nF																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	5 C25	1	22nF FILM																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	6 DA2,DA3,DA4	3	TL074																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	7 DA6,DA5	2	CD4046BE																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	8 DA7	1	ALPHA 1100CK2 (A or B)																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	9 DD1	1	LM555N																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	10 JP1	1	JMP-PLD-3																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	13 VD11,VD12,VD13,VD18,VD19,VD20,VD21	7	1N4148																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	14 VT1	1	2N3906																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	15 VT2,VT3	2	2N3904																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	17 XP2,XP3	2	PLS-20																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	18 C18,C22	2	1uFx25V																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	19 C20	1	3.3uFx25V																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	20 C27	1	2.2uFx25V																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	21 C29,C30,C31	3	10uFx25V																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	22 R16,R17,R30,R34,R45,R48,R57,R64,R65,R75,R78,R79,R80	13	100k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	23 R18,R23,R26,R42,R47,R54,R59,R60,R61	9	20k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	24 R19,R21,R32,R39	4	220k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	25 R20	1	470k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	26 R22,R24,R50,R53,R56,R58	6	1M																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	27 R25	1	5.6k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	28 R27	1	47k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	29 R28,R31,R36,R49	4	10k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	30 R29	1	560 ohm																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	31 R33	1	330k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	32 R37,R46,R55,R62,R63,R67,R68	7	33k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	33 R41	1	82k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	34 R43	1	6.8k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	35 R44	1	7.5k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	36 R52	1	8.2k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	37 R69	1	10M																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	38 R70	1	4.7k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	39 DIP14 IC socket	3																						the quantity is 3, but there are 1 references
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	40 DIP16 IC socket	2																						the quantity is 2, but there are 1 references
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	1 C1,C4,C5,C6,C7	5	0.1uF																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	2 C19	1	47nF																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	3 DA1	1	TL074																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	4 L1,L2	2	100uH																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	5 R1,R5,R6	3	B100k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	6 R2,R3,R4	3	B1M																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	7 SW1,SW2	2	SPDT ON-OFF-ON switch																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	8 VD1,VD2	2	LED-3mm																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	9 VD3,VD4	2	1N4001																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	VD5,VD6,VD7,VD8,VD9,VD10,VD14,VD15,VD16,VD17,VD2																							
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM		20	1N4148																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	2,VD23,VD24,VD25,VD26,VD27,VD28,VD29,VD30,VD31																							
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	11 VR1,VR2	2	Rersettable fuses																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	12 VT4,VT5	2	2N3904																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	13 XP1	1	IDC-10MS																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	14 XS1,XS2,XS3,XS4,XS5,XS6,XS7,XS8,XS9,XS10	10	WQP-PJ301M-12																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	15 XS11,XS12	2	PBS-20																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	16 C2,C3	2	47uFx25V																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	17 R7,R8,R9,R15	4	10k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	18 R10	1	20k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	19 R11	1	220k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	20 R12,R13,R76,R77,R81,R82,R83,R84,R89,R91	10	100k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	22 R35,R38,R51,R66,R85,R86,R87,R88	8	470 ohm																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	23 R40	1	47k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	24 R71,R72,R73,R74	4	33k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	25 R90,R92	2	22k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	26 R93,R94	2	5.6k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	27 R95	1	43k																					
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.pdf	BOM	28 DIP14 IC socket	1																						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VC2,VC1,VC3	3	VTL5C3															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C8,C9,C10,C11,C12,C13,C14,C15,C17,C21,C23,C28,C32	13	0.1uF															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C16	1	1nF															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C24,C26	2	47nF															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C25	1	22nF FILM															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DA2,DA3,DA4	3	TL074															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DA6,DA5	2	CD4046BE															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DA7	1	ALPHA 1100CK2 (A or B)															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DD1	1	LM555N															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	JP1	1	JMP-PLD-3															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VD11,VD12,VD13,VD18,VD19,VD20,VD21	7	1N4148															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VT1	1	2N3906															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VT2,VT3	2	2N3904															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	XP2,XP3	2	PLS-20															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C18,C22	2	1uFx25V															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C20	1	3.3uFx25V															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C27	1	2.2uFx25V															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C29,C30,C31	3	10uFx25V															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R16,R17,R30,R34,R45,R48,R57,R64,R65,R75,R78,R79,R80	13	100k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R18,R23,R26,R42,R47,R54,R59,R60,R61	9	20k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R19,R21,R32,R39	4	220k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R20	1	470k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R22,R24,R50,R53,R56,R58	6	1M															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R25	1	5.6k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R27	1	47k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R28,R31,R36,R49	4	10k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R29	1	560 ohm															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R33	1	330k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R37,R46,R55,R62,R63,R67,R68	7	33k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R41	1	82k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R43	1	6.8k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R44	1	7.5k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R52	1	8.2k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R69	1	10M															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R70	1	4.7k															MAIN BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DIP14 IC socket	3																MAIN BOARD						the quantity is 3, but there are 1 references
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DIP16 IC socket	2																MAIN BOARD						the quantity is 2, but there are 1 references
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C1,C4,C5,C6,C7	5	0.1uF															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C19	1	47nF															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DA1	1	TL074															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	L1,L2	2	100uH															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R1,R5,R6	3	B100k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R2,R3,R4	3	B1M															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	SW1,SW2	2	SPDT ON-OFF-ON switch															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VD1,VD2	2	LED-3mm															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VD3,VD4	2	1N4001															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VD5,VD6,VD7,VD8,VD9,VD10,VD14,VD15,VD16,VD17,VD22,VD23,VD24,VD25,VD26,VD27,VD28,VD29,VD30,VD31	20	1N4148															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VR1,VR2	2	Rersettable fuses															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	VT4,VT5	2	2N3904															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	XP1	1	IDC-10MS															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7,XS8,XS9,XS10	10	WQP-PJ301M-12															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	XS11,XS12	2	PBS-20															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	C2,C3	2	47uFx25V															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R7,R8,R9,R15	4	10k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R10	1	20k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R11	1	220k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R12,R13,R76,R77,R81,R82,R83,R84,R89,R91	10	100k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R35,R38,R51,R66,R85,R86,R87,R88	8	470 ohm															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R40	1	47k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R71,R72,R73,R74	4	33k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R90,R92	2	22k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R93,R94	2	5.6k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	R95	1	43k															CONTROL BOARD						
+erica-synths/diy-eurorack	Swamp DIY.zip!Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12_BOM.xls	BOM	DIP14 IC socket	1																CONTROL BOARD						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	DA6	1	LM337L	TO-92														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	DA7	1	LM317L	TO-92														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R98,R9,R10,R48,R96,R97	6	100k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	VD1,VD2	2	1N4001	DO-41														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	VR1,VR2	2	ERF-RB-090-30	RB090-30														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R33	1	1k	R_TRIM_T93YAx														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	C22,C5,C6,C25,C31,C34	6	0.1uF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	C1	1	47pF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	C3,C4	2	47uFx25V	CE63x25														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	L1,L2	2	100uH	R0125W														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R6	1	150k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R8	1	100k	RD901F														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R11,R16,R49,R71,R89	5	10k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R13,R15	2	27k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R14,R62	2	10k	RD901F														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R78,R79,R80	3	470	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	VD3,VD4,VD5,VD6,VD9,VD10,VD16,VD17,VD18,VD19,VD20,VD21	12	1N4148	DO-35														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	XP1	1	IDC-10MS	IDC-10MS														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	XS1,XS2,XS3,XS4,XS5,XS6,XS7	7	WQP-PJ301M-12	WQP-PJ301M-12														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	XS8,XS9,XS10,XS11	4	PBS-8_FEMALE	PBS-8														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	C30	1	10nF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	C33,C36	2	10uFx25V	CE63x25														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R86,R90	2	22k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	R88,R91	2	1k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Controls/DIYVCO3C_BOM.xls	BOM	PCB:DIYVCO3C																	Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R7	1	10k	R_TRIM_T93YAx														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C21	1	47pF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	VT1,VT3,VT4,VT6	4	2N3904	TO-92-M														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	VT2,VT5	2	2N3906	TO-92-M														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R31,R94	2	33k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R32	1	10k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R92	1	120k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R93	1	470k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R1,R2,R3,R4,R5,R18,R34,R40,R54,R55,R83	11	10k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R12,R25,R57	3	56k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R17,R24,R52	3	NU	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R19,R68	2	20k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R20,R22,R41,R46,R60,R63,R65,R70,R76,R82,R85,R61	12	100k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R23	1	270	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R26	1	360k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R27,R28,R29,R30	4	100k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R35,R39,R44	3	100, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R36	1	1k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R37	1	910, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R38	1	8.2k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R42	1	6.19k, 1%	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R43	1	470	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R47,R51	2	6.8k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R53	1	75k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R56,R73	2	22k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R58	1	15k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R59	1	47k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R64,R67	2	33k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R66	1	30k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R69	1	5.6k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R72,R81,R84	3	4.7k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R74,R75	2	6.19k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R77	1	18k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R95	1	200k	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R87	1	10M	R_W4_THT														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	SW1	1	CK1049	DS1PC1x12														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C2,C26,C27,C28	4	10uFx25V	CE63x25_NP														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C7,C8,C9,C10,C11,C12,C13,C14	8	0.1uF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C15	1	2.7nF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C16	1	47nF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C17	1	100pF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C18	1	2.2nF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C19	1	330pF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C20	1	22uFx25V	CE63x25														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C23	1	5600 FILM	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C24	1	NU	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C29	1	47uFx25V	CE63x25														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	DA1,DA2,DA3	3	TL074	DIP-14_Socket														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	VD7,VD8,VD13,VD14,VD15,VD11	6	1N4148	DO-35														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	DA5	1	KR198NT1A	DIP-14_Socket														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	XP2,XP3,XP4,XP5	4	PLS-8_MALE	PLS-8														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	C35,C32	2	10nF	C-5mm														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	DA4	1	TL072	DIP-8_Socket														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R21	1	100k	CA6V														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	R50,R45	2	1k	CA6V														Erica Synths DIY Polivoks VCO v3.0 June 2020						
+erica-synths/diy-eurorack	VCO3 DIY.zip!VCO3 DIY/Main/DIYVCO3M_BOM.xls	BOM	PCB:DIYVCO3M																	Erica Synths DIY Polivoks VCO v3.0 June 2020						

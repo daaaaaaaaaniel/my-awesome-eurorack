@@ -1,0 +1,164 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R125, R127, R126, R128, R130, R129	6	10kB	TALLTRIMMER	0	5	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R121, R122	2	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R123, R124	2	10k	TALLTRIMMER	0	5	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	SW2, SW1, SW4, SW3	4	TL1100X	TL1100X	0	4	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	UC2, UC1	2	STM32F103CBT6	LQFP48	48	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	Q2, Q1	2	8MHz	HC49UP	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C11, C13, C10, C12	4	18p	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	JTAG, JTAG1	2	M05X2MINIJTAG	2X5-1.27	0	10	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC6, IC5	2	MCP6004	TSSOP14	14	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R61, R59, R35, R40, R37, R36, R50, R29, R30, R63, R119, R117, R118, R81, R82, R93, R60, R58, R32, R38, R34, R33, R47, R26, R27, R62, R110, R108, R109, R79, R80, R91, R17, R22, R23, R18, R19, R25, R24	39	100k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R43, R41, R45, R87, R85, R42, R39, R44, R86, R84	10	33k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C42, C33, C35, C40, C32, C34	6	10n	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R51, R48	2	39k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R57, R55, R73, R56, R54, R70	6	120k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C43, C31, C47, C41, C30, C46	6	1n	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R31, R28	2	27k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC8, IC7	2	MCP6002	SO08	8	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R21, R20	2	2.49k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R53, R52	2	20k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	Q12, Q10, Q11, Q9, Q8, Q7, Q5, Q6, Q4, Q3	10	MMBT3904	SOT23-BEC	3	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R101, R99, R100, R116, R111, R98, R96, R97, R107, R102	10	10k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC14, IC13	2	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R67, R66	2	270	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C55, C53, C54, C52	4	470n	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C18, C9, C7, C17, C8, C6	6	22u	PANASONIC_D	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C16, C3, C39, C45, C67, C61, C57, C69, C24, C37, C25, C49, C27, C15, C2, C38, C44, C66, C59, C56, C68, C22, C36, C23, C48, C26, C1, C4, C14, C21	30	100n	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC4, IC2, IC3, IC1	4	LM1117-3.3	SOT223	4	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R114, R113, R105, R104	4	4.7k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R115, R112, R65, R106, R103, R64	6	3.3k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	LED3, LED2, LED1, LED6, LED5, LED4	6	WP115VEGW	LED-BICOLOR-THROUGHHOLE	0	3	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R9, R10, R11, R12, R13, R14, R95, R74, R3, R4, R5, R6, R7, R8, R94, R71	16	100	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC12, IC11	2	LM4040B25	DBZ_R-PDSO-G3	3	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC10, IC9	2	DAC8552	MSOP-8	8	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	IC18, IC16, IC17, IC15	4	TL072	TSSOP-8	8	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C60, C71, C63, C65, C58, C70, C62, C64	8	220p	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R92, R75, R90, R72, R2, R16, R15, R1	8	220k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R78, R77	2	30k	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R69, R68	2	50k	RTRIM3296W	0	3	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C51, C29, C50, C28	4	3.3u	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R49, R46	2	3.3M	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R89, R88	2	2.49k	R0805	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	J13, J14, J2, J3, J4, J15, J22, J23, J8, J12, J9, J20, J21, J17, J18, J5, J6, J7, J19, J26, J27, J10, J16, J11, J24, J25, MIX, MIN, MAX, J1	30	PJ301_GUI6	OG-PJ301_VARIATIONS_WQP_PJ_301M6	0	3	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C5, C19	2	47u	PANASONIC_D	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	D4, D8	2	1N5819HW	SOD123	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	POWER1	1	M05X2PTH	AVR_ICSP	0	10	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	FM-A, SYNC-B, SYNC-A	3	SUBMINI_SPDT	SUBMINI_TOGGLE	0	3	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	D1, D3, D2, D7, D5, D6	6	1N4148	SOD123	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R83, R76	2	180	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	U1, U2	2	TL072TSSOP	TSSOP-8	8	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	UNI-BI	1	TL49PO	TL4XPO	0	6	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R120	1	51	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	C20	1	10p	C0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	VR1	1		DUAL_9MM_SNAP-IN_POT	0	8	yes			bottom														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.brd	board	R131, R132	2	log res	R0603	2	0	yes			top														
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	FRAME1, FRAME3, FRAME2, FRAME4, FRAME5, FRAME6, FRAME7	7			0	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	UC2, UC1	2	STM32F103CBT6	LQFP48	48	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	Q2, Q1	2	8MHz	HC49UP	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C11, C13, C10, C12	4	18p	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	JTAG, JTAG1	2		2X5-1.27	0	10																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	SW2, SW1, SW4, SW3	4		TL1100X	0	4																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	Q9, Q8, Q12, Q10, Q11, Q4, Q3, Q7, Q5, Q6	10	MMBT3904	SOT23-BEC	3	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R116, R111, R101, R99, R100, R107, R102, R98, R96, R97	10	10k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R114, R113, R105, R104	4	4.7k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R115, R112, R65, R106, R103, R64	6	3.3k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	LED3, LED2, LED1, LED6, LED5, LED4	6	WP115VEGW	LED-BICOLOR-THROUGHHOLE	0	3																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R9, R10, R11, R12, R13, R14, R95, R74, R3, R4, R5, R6, R7, R8, R94, R71	16	100	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC10, IC9	2		MSOP-8	8	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R119, R117, R118, R61, R59, R35, R40, R37, R36, R50, R29, R30, R63, R81, R82, R93, R110, R108, R109, R60, R58, R32, R38, R34, R33, R47, R26, R27, R62, R79, R80, R91, R17, R22, R23, R18, R19, R25, R24	39	100k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C24, C37, C25, C49, C27, C39, C45, C67, C61, C57, C69, C16, C3, C22, C36, C23, C48, C26, C38, C44, C66, C59, C56, C68, C15, C2, C1, C4, C14, C21	30	100n	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C51, C29, C50, C28	4	3.3u	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	J8, J12, J9, J20, J21, J13, J14, J2, J3, J4, J15, J22, J23, J10, J16, J11, J24, J25, J17, J18, J5, J6, J7, J19, J26, J27, MIX, MIN, MAX, J1	30		OG-PJ301_VARIATIONS_WQP_PJ_301M6	0	3																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R125, R127, R126, R128, R130, R129	6	10kB	TALLTRIMMER	0	5																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R121, R122	2	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R123, R124	2	10k	TALLTRIMMER	0	5																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC6, IC5	2	MCP6004	TSSOP14	14	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R43, R41, R45, R87, R85, R42, R39, R44, R86, R84	10	33k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C42, C33, C35, C40, C32, C34	6	10n	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R51, R48	2	39k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R57, R55, R73, R56, R54, R70	6	120k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C43, C31, C47, C41, C30, C46	6	1n	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R31, R28	2	27k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC8, IC7	2	MCP6002	SO08	8	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R21, R20	2	2.49k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R53, R52	2	20k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC18, IC16, IC17, IC15	4	TL072	TSSOP-8	8	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C60, C71, C63, C65, C58, C70, C62, C64	8	220p	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R92, R75, R90, R72, R2, R16, R15, R1	8	220k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R78, R77	2	30k	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R69, R68	2	50k	RTRIM3296W	0	3																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R49, R46	2	3.3M	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R89, R88	2	2.49k	R0805	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC14, IC13	2	LM4040B10	DBZ_R-PDSO-G3	3	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R67, R66	2	270	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C55, C53, C54, C52	4	470n	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C18, C9, C7, C17, C8, C6	6	22u	PANASONIC_D	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC4, IC2, IC3, IC1	4	LM1117-3.3	SOT223	4	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	IC12, IC11	2	LM4040B25	DBZ_R-PDSO-G3	3	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C5, C19	2	47u	PANASONIC_D	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	D4, D8	2	1N5819HW	SOD123	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	POWER1	1		AVR_ICSP	0	10																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	FM-A, SYNC-B, SYNC-A	3		SUBMINI_TOGGLE	0	3																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	D1, D3, D2, D7, D5, D6	6	1N4148	SOD123	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R83, R76	2	180	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	U1, U2	2		TSSOP-8	8	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	UNI-BI	1		TL4XPO	0	6																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R120	1	51	R0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	C20	1	10p	C0603	2	0																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	VR1	1		DUAL_9MM_SNAP-IN_POT	0	8																		
+M4ngu/FranKinksTides	last_version_v1.4/FranKinksTides-v1.4.sch	schematic	R131, R132	2	log res	R0603	2	0																		
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R120 	1	51	603										603-RC0603FR-0751RL					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R71, R74, R94, R95  	16	100	603										652-CR0603FX-1000ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R76, R83	2	180	603										652-CR0603FX-1800ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R66, R67	2	270	603										652-CR0603FX-2700ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R20, R21 	2	2.49k	603										652-CR0603FX-2491ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R88, R89   	2	2.49k	805										652-CR0805FX-2491ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R64, R65, R103, R106, R112, R115 	6	3.3k	603										652-CR0603-FX3301ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R104, R105, R113, R114	4	4.7k	603										652-CR0603FX-4701ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R96, R97, R98, R99, R100, R101, R102, R107, R111, R116   	10	10k	603										652-CR0603-FX-1002GLF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R52, R53 	2	20k	603										652-CR0603FX-2002ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R28, R31	2	27k	603										652-CR0603FX-2702ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R77, R78 	2	30k	603										652-CR0603FX-3002ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R39, R41, R42, R43, R44, R45, R84, R85, R86, R87 	10	33k	603										652-CR0603FX-3302ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R48, R51	2	39k	603										652-CR0603FX-3902ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R17, R18, R19, R22, R23, R26, R27, R29, R30, R32, R33, R34, R35, R36, R37, R38, R40, R47, R50, R58, R59, R60, R61, R62, R63, R79, R80, R81, R82, R91, R93, R108, R109, R110, R117, R118, R119	37	100k	603										652-CR0603-FX-1003GLF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R24, R25,	2	100k	603										652-CR0603-FX-1003GLF					Resistor 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R54, R55, R56, R57, R70, R73 	6	120k	603										652-CR0603FX-1203ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R1, R2, R15, R16, R72, R75, R90, R92	8	220k	603										652-CR0603FX-2203ELF					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R46, R49 	2	3.3M	603										71-CRCW06033M30FKEA					Resistor, 1%					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C20	1	10p	603										81-GCM1885C2A100JA6J					Capacitor, ceramic	>= 16V, <= 5%, C0G				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C10, C11, C12, C13 	4	18p	603										81-GRM185C1H180JA01J					Capacitor, ceramic					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C58, C60, C62, C63, C64, C65, C70, C71	8	220p	603										81-GRM185C1H221GA01D					Capacitor, ceramic	>= 16V, <= 2%, C0G				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C30, C31, C41, C43, C46, C47	6	1n	603										81-GRM1885C1H102FA1J					Capacitor, ceramic	>= 50V, <= 2%, C0G				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C32, C33, C34, C35, C40, C42 	6	10n	603										81-GCM188R71H103JA7D					Capacitor, ceramic	>= 50V, <= 5%				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C1, C2, C3, C4, C14, C15, C16, C21, C22, C23, C24, C25, C26, C27, C36, C37, C38, C39, C44, C45, C48, C49, C56, C57, C59, C61, C66, C67, C68, C69 	30	100n	603										80-C0603C104K4R7411					Capacitor, ceramic	>= 16V				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C52, C53, C54, C55 	4	470n	603										581-0603YG474Z					Capacitor, ceramic	>= 16V				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C28, C29, C50, C51	4	3.3u	603										81-GCJ188C70J335KE2D					Capacitor, ceramic	>= 6.3V				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C6, C7, C8, C9, C17, C18	6	22u	Panasonic C										667-EEE-FP1E220AR					Capacitor, electrolytic	>= 25V				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	C5, C19	2	47u	Panasonic D										667-EEE-FK1V470P					Capacitor, electrolytic	>= 25V				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	D4, D8 	2		SOD123										621-1N5819HW-F					1N5819HW diode					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	D1, D2, D3, D5, D6, D7 	6		SOD123										621-1N4148W-F					1N4148					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC1, IC2, IC3, IC4	4	3.3V	SO223										926-LM1117MPX3.3NOPB					LM1117-3.3V LDO Vreg					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC11, IC12	2	2.5V	SOT23										595-LM4040C25IDBZR					LM4040 Shunt Vref	A, B or C grade				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC13, IC14	2	10V	SOT23										595-LM4040C10IDBZR					LM4040 Shunt Vref	A, B or C grade				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC9, IC10 	2		MSOP8										595-DAC8552IDGKT					DAC8552 dual 16-bit DAC					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC15, IC16, IC17, IC18, U1, U2  	6		TSSOP-8										595-TL072CPWR					TL072 dual op-amp					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC7, IC8	2		SOIC8										579-MCP6002-I/SN					MCP6002 dual op-amp R2R IO					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	IC5, IC6 	2		TSSOP-14										579-MCP6004-I/ST					MCP6004 dual op-amp R2R IO					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12	10		SOT23										863-MMBT3904LT1G					NPN transistor MMBT3904					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	Q1, Q2	2		HC49										815-ABLS2-8-D4Y-T					8 MHz quartz					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	UC1, UC2	2		LQFP48										511-STM32F103CBT6					STM32F103CBT6 MCU					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18, J19, J20, J21, J22, J23, J24, J25, J26, J30, MAX, MIN, MIX	30												PJ-301-M-12				TH parts	Vertical jack connector shop 3 5mm jacks					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	LED1, LED2, LED3, LED4, LED5, LED6	6		3 terminals										604-WP115VEGW				TH parts	LED, Red/Green, 3 terminals, common K					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	SW1, SW2, SW3, SW4	4												612-TL1105SP-250				TH parts	Push-button 6.0X2.8MM					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM		4												612-1R-BK				TH parts	Push-button caps					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	VR1	1	20-100k															TH parts	ALPHA-9MM-DUALPOT shop alpha 9mm pots vertical t18	linear				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R121, R122 	2																TH parts	10k linear pot, 15mm shaft shop alpha 9mm pots vertical t18					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R123, R124, R125, R126, R127, R128, R129, R130	8																TH parts	10k linear Tall Trimmer shop ttpots					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	R68, R69 	2	50k											652-3296W-1-503LF				TH parts	50k Trimmer resistor, 25 turns, top adjust.					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	POWER	1												649-67996-410HLF				TH parts	2x5 male header, 2.54mm pitch					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	JTAG, JTAG1	2												649-221111-00010T4LF				TH parts	2x5, 1.27mm pitch male header					
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	UNI-BI	1												108-2MD1T1B1M2QE-EVX				TH parts	Sub-miniature ON-ON shop sub mini toggle switches	DPDT				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	SYNC-A 	1												108-2MS3T1B1M2QE-EVX				TH parts	Sub-miniature ON-OFF-ON	SPDT				
+M4ngu/FranKinksTides	second_version_v1.2/FranKinksTides v1.2 B.O.M. - FranKinksTides 1.2.csv	BOM	FM-A, SYNC-B	2												108-2MS1T1B1M2QE-EVX				TH parts	Sub-miniature ON-ON shop sub mini toggle switches	SPDT				

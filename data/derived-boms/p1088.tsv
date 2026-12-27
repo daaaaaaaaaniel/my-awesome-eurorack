@@ -1,0 +1,57 @@
+board	qty	references	value	footprint	PACKAGE	OC_NEWARK	MPN	SUPPLIER	OC_FARNELL
+OpenSoundAnalog	1	C1	100n	resistor:C0603					
+OpenSoundAnalog	2	C2, C5	10u	rcl:SANYO-OSCON_SMD_A5					
+OpenSoundAnalog	2	C3, C100	100n	rcl:C0603					
+OpenSoundAnalog	1	C4	1u	rcl:C0603					
+OpenSoundAnalog	8	CVI1, CVI2, CVO1, CVO2, TI1, TI2, TO1, TO2	THONKICONN	Rebel:THONKICONN					
+OpenSoundAnalog	3	D2, D3, D4		SparkFun:SMA-DIODE					
+OpenSoundAnalog	2	D200, D500	BAT54S	diode:SOT23					
+OpenSoundAnalog	2	F2, F3	PTCSMD	SparkFun:PTC-1206					
+OpenSoundAnalog	1	IC1	MCP4822-E/PSOIC8	Rebel:SOIC8					
+OpenSoundAnalog	1	IC2	QUAD_OPAMPD	adafruit:SO14					
+OpenSoundAnalog	1	IC3	LM317MABT	v-reg:TO220L1					
+OpenSoundAnalog	4	Q601, Q701, Q801, Q903	BC846	transistor:SOT23					
+OpenSoundAnalog	1	R1	330R	Rebel:0603					
+OpenSoundAnalog	10	R2, R100, R204, R504, R701, R702, R704, R901, R902, R904	1k	Rebel:0603					
+OpenSoundAnalog	1	R101	150R	Rebel:0603					
+OpenSoundAnalog	4	R201, R501, R601, R801	100k	Rebel:0603					
+OpenSoundAnalog	2	R202, R502	240k	Rebel:0603					
+OpenSoundAnalog	2	R203, R503	68k	Rebel:0603					
+OpenSoundAnalog	6	R205, R304, R404, R505, R703, R903	100R	Rebel:0603					
+OpenSoundAnalog	2	R301, R401	120k	Rebel:0603					
+OpenSoundAnalog	2	R302, R402	51k	Rebel:0603					
+OpenSoundAnalog	2	R303, R403	20k	Rebel:0603					
+OpenSoundAnalog	2	R602, R802	1M	Rebel:0603					
+OpenSoundAnalog	2	R603, R803	10k	Rebel:0603					
+OpenSoundAnalog	1	SPARK	SPARK_CORE	Spark:SPARK_CORE					
+OpenSoundAnalog	1	U1	SN74LVC3G17DCTR	Rebel:SOP65P400X130-8N	SSOP-8	90H3713	SN74LVC3G17DCTR	Texas Instruments	1236391
+OpenSoundAnalog	1	U$1	5GTH9	SWITCH-5GTH9:5GTH9					
+OpenSoundAnalog	1	U$2	M05X2PTH	SparkFun-Connectors:AVR_ICSP					
+OpenSoundPhoton	1	C1	100n	resistor:C0603					
+OpenSoundPhoton	2	C2, C5	10u	rcl:SANYO-OSCON_SMD_A5					
+OpenSoundPhoton	2	C3, C100	100n	rcl:C0603					
+OpenSoundPhoton	1	C4	1u	rcl:C0603					
+OpenSoundPhoton	8	CVI1, CVI2, CVO1, CVO2, TI1, TI2, TO1, TO2	THONKICONN	Rebel:THONKICONN					
+OpenSoundPhoton	3	D2, D3, D4		SparkFun:SMA-DIODE					
+OpenSoundPhoton	2	D200, D500	BAT54S	diode:SOT23					
+OpenSoundPhoton	2	F2, F3	PTCSMD	SparkFun:PTC-1206					
+OpenSoundPhoton	1	IC2	QUAD_OPAMPD	adafruit:SO14					
+OpenSoundPhoton	1	IC3	LM317MABT	v-reg:TO220L1					
+OpenSoundPhoton	1	JP1		pinhead:1X02					
+OpenSoundPhoton	4	Q601, Q701, Q801, Q903	BC846	transistor:SOT23					
+OpenSoundPhoton	1	R1	330R	Rebel:0603					
+OpenSoundPhoton	10	R2, R100, R204, R504, R701, R702, R704, R901, R902, R904	1k	Rebel:0603					
+OpenSoundPhoton	1	R101	150R	Rebel:0603					
+OpenSoundPhoton	4	R201, R501, R601, R801	100k	Rebel:0603					
+OpenSoundPhoton	2	R202, R502	240k	Rebel:0603					
+OpenSoundPhoton	2	R203, R503	33k	Rebel:0603					
+OpenSoundPhoton	4	R205, R505, R703, R903	100R	Rebel:0603					
+OpenSoundPhoton	2	R301, R401	120k	Rebel:0603					
+OpenSoundPhoton	2	R302, R402	51k	Rebel:0603					
+OpenSoundPhoton	2	R303, R403	16k5	Rebel:0603					
+OpenSoundPhoton	2	R304, R404	1K	Rebel:0603					
+OpenSoundPhoton	2	R602, R802	1M	Rebel:0603					
+OpenSoundPhoton	2	R603, R803	10k	Rebel:0603					
+OpenSoundPhoton	1	SPARK	SPARK_CORE	Spark:SPARK_CORE					
+OpenSoundPhoton	1	U$1	5GTH9	SWITCH-5GTH9:5GTH9					
+OpenSoundPhoton	1	U$2	M05X2PTH	SparkFun-Connectors:AVR_ICSP					

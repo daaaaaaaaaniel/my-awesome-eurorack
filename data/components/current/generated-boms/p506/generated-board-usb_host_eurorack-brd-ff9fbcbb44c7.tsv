@@ -1,0 +1,9 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	8	CV2, CV1, GATE4, GATE3, GATE2, GATE1, IN2, IN1	PJ302M	PJ302M	panel hardware	THT			0	3	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	4	D10, D11, D12, D9		DO35-7	other	THT			0	2	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	1	IC4		78XXL	other	THT			0	3	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	1	MCU	TEENSY_3.6_DIL	TEENSY_3.6_DIL	accessory	THT			0	48	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	8	R1, R19, R20, R21, R22, R3, R5, R7	1k	0207/10	other	THT			0	2	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	1	SV1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	panel hardware	THT			0	10	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	1	C1	0.33 uF	C025-030X050	other	THT			0	2	yes			top																	no			
+p506	USB_MIDI_Host/usb_host_eurorack.brd	board	1	C2	0.1 uF	C025-030X050	other	THT			0	2	yes			top																	no			

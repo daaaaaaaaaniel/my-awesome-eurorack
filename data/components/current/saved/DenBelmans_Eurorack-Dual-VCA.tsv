@@ -1,0 +1,101 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	1x03 Female header 2.54mm pitch					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		1																VCA bottom BOM	1x02 Female header 2.54mm pitch					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		1																VCA bottom BOM	2x05 Male header 2.54mm pitch					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	1nF ceramic capacitor THT					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	10uF electrolytic capacitor L6.0mm D5.0mm P2.5mm 					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		8																VCA bottom BOM	100nF ceramic capacitor P5.00mm ProductDetail KEMET C420C104K5R5TA7200 qs sGAEpiMZZMsh 252B1woXyUXj5pShKv7kPvcp7qbSAUxVz0 3D					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		4																VCA bottom BOM	1N4148 small signal diode THT					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	Ferrite bead					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	M3 bolts L6.0mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	2N3906 PNP transistor					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	33k Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		4																VCA bottom BOM	1k Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		4																VCA bottom BOM	100k Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	470R Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	6k8 Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		4																VCA bottom BOM	680R Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	27k Resistor THT L6.3mm D2.5mm					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	TL072 DIP8					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		1																VCA bottom BOM	LM13700 DIP16					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		2																VCA bottom BOM	DIP8 socket					
+DenBelmans/Eurorack-Dual-VCA	VCA BOM.xlsx	BOM		1																VCA bottom BOM	DIP16 socket					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	H2, H1	2	MountingHole	MountingHole:MountingHole_3.2mm_M3	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R4, R13	2	470R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R3, R19, R12, R20	4	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R8, R17	2	27K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R9, R2, R11, R18	4	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R1, R10	2	33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R5, R14	2	6.8K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	R7, R6, R16, R15	4	680R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	U3, U1	2	TL072	Package_DIP:DIP-8_W7.62mm_Socket	0	8	yes			top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	U2	1	LM13700	Package_DIP:DIP-16_W7.62mm_Socket	0	16	yes			top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	Q2, Q1	2	2N3906	Package_TO_SOT_THT:TO-92_Inline	0	3	yes			top									TO-92 leads in-line, narrow, oval pads, drill 0.75mm (see NXP sot054_po.pdf)					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	J4	1	PWR2	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical	0	2	yes			top									Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	J3	1	sigB	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical	0	3	yes			top									Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	J2	1	sigA	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical	0	3	yes			top									Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	J1	1	PWR	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole straight socket strip, 2x05, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	FB2, FB1	2	Ferrite_Bead	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	D4, D3, D2, D1	4	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	C12, C11, C10, C9, C8, C7, C6, C5	8	100n	Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm	0	2	yes			top									C, Rect series, Radial, pin pitch=5.00mm, , length*width=7*2mm^2, Capacitor					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	C4, C3	2	10u	Capacitor_THT:CP_Radial_Tantal_D5.0mm_P2.50mm	0	2	yes			top									CP, Radial_Tantal series, Radial, pin pitch=2.50mm, , diameter=5.0mm, Tantal Electrolytic Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/TANTAL-TB-Serie%23.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.kicad_pcb	board	C2, C1	2	1n	Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P7.50mm	0	2	yes			top									C, Disc series, Radial, pin pitch=7.50mm, , diameter*width=7.5*5.0mm^2, Capacitor, http://www.vishay.com/docs/28535/vy2series.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	U1, U3	2	TL072	Package_DIP:DIP-8_W7.62mm_Socket																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	U2	1	LM13700	Package_DIP:DIP-16_W7.62mm_Socket																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R1, R10	2	33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R2, R9, R11, R18	4	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R3, R12, R19, R20	4	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R4, R13	2	470R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R8, R17	2	27K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R7, R6, R16, R15	4	680R	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	D1, D2, D3, D4	4	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	C1, C2	2	1n	Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P7.50mm																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	Q1, Q2	2	2N3906	Package_TO_SOT_THT:TO-92_Inline																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	R5, R14	2	6.8K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	J1	1	PWR	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	FB1, FB2	2	Ferrite_Bead	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	C5, C6, C7, C8, C10, C9, C11, C12	8	100n	Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	C3, C4	2	10u	Capacitor_THT:CP_Radial_Tantal_D5.0mm_P2.50mm																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	J2	1	sigA	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	J3	1	sigB	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	J4	1	PWR2	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAbottom.sch	schematic	H1, H2	2	MountingHole	MountingHole:MountingHole_3.2mm_M3																				
+DenBelmans/Eurorack-Dual-VCA	VCApanel.kicad_pcb	board	H2, H1	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes			top									Mounting Hole 3.2mm, M3, DIN965					
+DenBelmans/Eurorack-Dual-VCA	VCApanel.kicad_pcb	board	G***	1	LOGO	VCA:Panel_graphics_footprint	0	0	no			top														
+DenBelmans/Eurorack-Dual-VCA	VCApanel.sch	schematic	H1, H2	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	H2, H1	2	MountingHole	MountingHole:MountingHole_3.2mm_M3	0	0	no			top									Mounting Hole 3.2mm, no annular, M3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	R2, R9, R8	3	330K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	RV4	1	CV_amtB	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	RV3	1	BiasB	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	RV2	1	CV_amtA	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	RV1	1	BiasA	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	R7, R4, R3	3	330K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	R6, R1	2	120K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J11	1	PWR	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes			bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J10, J5	2	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes			bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J9	1	SignalOutB	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J8	1	SignalInB	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J7	1	EnvB	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J6	1	CVB	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J4	1	SignalOutA	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J3	1	SignalInA	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J2	1	CVA	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.kicad_pcb	board	J1	1	EnvelopeA	Thonkiconn:Thonkiconn	0	3	yes			top									PJ-301M-3					
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J1	1	EnvelopeA	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J2	1	CVA	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J3	1	SignalInA	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J4	1	SignalOutA	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	RV1	1	BiasA	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	R1, R6	2	120K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	R2, R8, R9	3	330K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	R3, R4, R7	3	330K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	RV2	1	CV_amtA	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J5, J10	2	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J6	1	CVB	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J7	1	EnvB	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J8	1	SignalInB	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J9	1	SignalOutB	Thonkiconn:Thonkiconn																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	RV3	1	BiasB	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	RV4	1	CV_amtB	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	J11	1	PWR	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+DenBelmans/Eurorack-Dual-VCA	VCAtop.sch	schematic	H1, H2	2	MountingHole	MountingHole:MountingHole_3.2mm_M3																				

@@ -1,0 +1,4 @@
+board	qty	references	value	footprint	SF_ID	PROD_ID
+0HP EYEtenuator REV 1	4	CV1, CV2, IN, OUT	3.5MMJACK	elipech_modified:3.5MMPHONEJACK		
+0HP EYEtenuator REV 1	2	R1, R2	22k	resistor:0207/2V		
+0HP EYEtenuator REV 1	2	R3, R4	PHOTOCELLPTH-KIT	SparkFun-Sensors:PHOTOCELL-KIT	SEN-09088	COMP-09129

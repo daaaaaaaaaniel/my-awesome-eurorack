@@ -1,0 +1,32 @@
+board	qty	references	value	footprint	MOUSER	MPN
+lpg_v21_4hp	2	C1, C2	22u	rcl:PANASONIC_B	667-EEE-FT1V220AR	EEE-FT1V220AR
+lpg_v21_4hp	1	C3	220p	rcl:C0603		
+lpg_v21_4hp	1	C4	2n	rcl:C0603		
+lpg_v21_4hp	4	C5, C6, C9, C11	100n	rcl:C0603		
+lpg_v21_4hp	1	C7	4.7n	rcl:C0603		
+lpg_v21_4hp	1	C8	33p	rcl:C0603		
+lpg_v21_4hp	1	C10	1n	rcl:C0603		
+lpg_v21_4hp	1	C12	1u	rcl:C0603		
+lpg_v21_4hp	2	D1, D2	1N5819HW	diode:SOD123		
+lpg_v21_4hp	1	D3	1n5228 (3.9v Zener)	diode:SOD123	863-MMSZ5228BT1G	MMSZ5228BT1G
+lpg_v21_4hp	1	IC1	DG212CJD	linear:SO16	584-ADG212AKRZ-R	ADG212AKRZ-REEL
+lpg_v21_4hp	1	IC2	TL074D	linear:SO14	595-TL074CDR	TL074CDR
+lpg_v21_4hp	3	J100, J101, J102	PJ301_THONKICONN6	og-pj301:WQP_PJ_301M6		
+lpg_v21_4hp	1	JP1	M05X2PTH	og-header:AVR_ICSP		
+lpg_v21_4hp	1	R1	4.7k	resistor:R0603		
+lpg_v21_4hp	1	R2	33k	resistor:R0603		
+lpg_v21_4hp	1	R3	470R	resistor:R0603		
+lpg_v21_4hp	1	R4	470k	resistor:R0603		
+lpg_v21_4hp	1	R5	150k	resistor:R0603		
+lpg_v21_4hp	6	R6, R11, R17, R19, R20, R21	100k	resistor:R0603		
+lpg_v21_4hp	4	R7, R12, R14, R18	10k	resistor:R0603		
+lpg_v21_4hp	1	R8	50k	resistor:R0603		
+lpg_v21_4hp	1	R9	20k	rcl:RTRIM3296X		
+lpg_v21_4hp	1	R10	120k	resistor:R0603		
+lpg_v21_4hp	2	R13, R15	15k	resistor:R0603		
+lpg_v21_4hp	1	R16	4.7M	resistor:R0603		
+lpg_v21_4hp	1	R22	1k	resistor:R0603		
+lpg_v21_4hp	2	R100, R102	10kB	pot-alps:ALPS_POT_VERTICAL_PS		
+lpg_v21_4hp	1	R101	50kB	pot-alps:ALPS_POT_VERTICAL_PS		
+lpg_v21_4hp	1	SW100	submini-2T	malekko main:SPDT-SUB		
+lpg_v21_4hp	1	V1	VTL5C3/2	MusicThingModular:VACTROL_5PIN_VTL5C-2		

@@ -1,0 +1,49 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	IC5	MKL02Z32VFK4	QFN50P400X400X100-25N	chip	SMD			25	0	yes			top	NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 61W9887 | FREESCALE SEMICONDUCTOR: 2321481										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	SWD1	CORTEX_SWD	M50-3600542	unknown	SMD			10	0	yes			bottom																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	11	C10, C8, C11, C18, C19, C4, C7, C14, C17, C21, C22	100nF	C0603	other	SMD			2	0	yes			top	MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	3	C12, C13, C5	10uF	CASE-A_3216	other	SMD			2	0	yes			top	AVX	TAJB106K020RNJ					OC_FARNELL: 197427										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	IC1	LD1117AS33TR	SOT223	chip	SMD			4	0	yes			top	STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J14	POWERSMT	2X08_SMT_HEADER	panel hardware	SMD			16	0	yes			bottom																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	16	R16, R1, R18, R21, R14, R38, R44, R46, R4, R6, R52, R53, R65, R13, R11, R76	100k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	11	R12, R2, R23, R27, R22, R30, R66, R72, R39, R41, R75	33k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	6	R15, R3, R28, R71, R40, R77	51k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	8	C15, C1, C2, C3, C16, C9, C20, C23	3.3nF	C0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	R5, R8	30k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	R7, R9	12k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	R68	10kB	OG-POTS_ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top									Sustain								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	R69	10kB	OG-POTS_ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top									Release								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	R70	10kB	OG-POTS_ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top									Curvature								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	R17	10kB	OG-POTS_ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top									Decay								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	IC10	MCP4822-E/SN	SOIC8-N_MC	chip	SMD			8	0	yes			top	MICROCHIP	MCP4822-E/SN	C16040				Microchip: 31K2975 | Microchip: 1439414		12 Bit DAC								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J4	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Curvature								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J2	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Sustain								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J3	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Release								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J12	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									Linear								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J13	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									Curved								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	R24, R25	100	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	6	Q1, Q3, Q4, Q7, Q8, Q2	MMBT3904	SOT23-BEC	transistor	SMD			3	0	yes			top	NXP	PMBT3904,215					OC_FARNELL: 2336795										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	8	R20, R26, R19, R37, R43, R45, R29, R42	10k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J5	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Gate								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J7	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									ReleaseStartTrigger								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	U2	LM4040DIM3-5.0	SOT95P237X112-3N	chip	SMD			3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 97K3489 | TEXAS INSTRUMENTS: 9778330										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	C6	100nF	C0603	other	SMD			2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J8	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									ReleaseDoneTrigger								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J10	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									AttackTrigger								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J11	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	panel hardware	THT			0	4	yes			top									DecayTrigger								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Decay								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	B1, B3	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H	panel hardware	THT			0	4	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	3	IC7, IC8, IC9	74HC595BQ	QFN50P250X350X100-17N	chip	SMD			17	0	yes			top	NXP	74HC595BQ					NXP: 43W8000 | NXP: 2164850										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	24	R47, R48, R49, R10, R31, R32, R33, R34, R35, R36, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64, R60, R67, R74, R78	56	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	IC6	24LC16T-I/OT	SOT95P290X145-5N	chip	SMD			5	0	yes			top	MICROCHIP	24LC16T-I/OT					MICROCHIP: 62K0574 | MICROCHIP: 9757864										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	R50, R51	2k	R0603	other	SMD			2	0	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	IC3	TL074D	SO14	chip	SMD			14	0	yes			top	TEXAS INSTRUMENTS	TL074CD					OC_FARNELL: 1103010										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	IC4, IC2	MCP6004	SO14	chip	SMD			14	0	yes			top	MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	D1, D2	MRA4004T3G	DO-214AC	other	SMD			2	0	yes			top	VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824										no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	23	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D43, D44, D3, D4, D5	yellow	3MMLED	panel hardware	THT			0	2	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J15	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Attack								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	R73	10kB	OG-POTS_ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top									Attack								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J6	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Retrigger								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	J9	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	panel hardware	THT			0	4	yes			top									Velocity								no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	1	U$2	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L	panel hardware	THT			0	6	yes			top																	no			
+p916	Production/TINRS - Edgecutter r2 (first bodge).brd	board	2	R79, R80	1M	R0603	other	SMD			2	0	yes			top																	no			

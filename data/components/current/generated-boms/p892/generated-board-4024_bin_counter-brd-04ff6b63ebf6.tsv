@@ -1,0 +1,10 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p892	4000-series/4024_bin_counter.brd	board	1	7805		78XXS	unknown	THT			0	3	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	1	C1	0.33 uF	E2,5-7	other	THT			0	2	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	1	C2	10nF	CAP-PTH-10MM	other	THT			0	2	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	4	D1, D2, D3, D4		DO35-7	other	THT			0	2	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	1	PWR		EURO_PWR_HEADER_FAT	panel hardware	THT			0	10	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	16	R10, R2, R3, R4, R5, R6, R7, R9, R1, R11, R12, R13, R14, R15, R16, R17	1k	7MM_RESISTOR	other	THT			0	2	yes			bottom																	no			
+p892	4000-series/4024_bin_counter.brd	board	9	O2, O3, O4, O5, O6, O7, CLK, RES, O1	THONKICONNNEW	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p892	4000-series/4024_bin_counter.brd	board	7	LED1, LED2, LED3, LED4, LED5, LED6, LED7		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p892	4000-series/4024_bin_counter.brd	board	1	IC1	4024N	DIL14	chip	THT			0	14	yes			bottom																	no			

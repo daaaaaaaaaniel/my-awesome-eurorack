@@ -1,0 +1,59 @@
+board	qty	references	value	footprint	MPN	OC_FARNELL	OC_NEWARK
+beads_v51	2	C1, C2	10u	rcl:C0805			
+beads_v51	8	C3, C4, C6, C7, C16, C18, C28, C29	10u	rcl:C0603			
+beads_v51	33	C5, C9, C12, C13, C14, C15, C21, C22, C25, C26, C27, C30, C33, C36, C41, C42, C45, C46, C47, C48, C50, C52, C53, C56, C58, C61, C62, C63, C65, C67, C68, C70, C71	100n	rcl-0402-tweaked:C0402			
+beads_v51	3	C8, C11, C19	1.0n	rcl-0402-tweaked:C0402			
+beads_v51	5	C10, C17, C66, C69, C72	2.2u	rcl-0402-tweaked:C0402			
+beads_v51	3	C20, C23, C24	2.2n	rcl-0402-tweaked:C0402			
+beads_v51	4	C31, C32, C37, C40	220p	rcl-0402-tweaked:C0402			
+beads_v51	2	C34, C35	2.2n	rcl:C0603			
+beads_v51	3	C38, C39, C64	1.2n	rcl-0402-tweaked:C0402			
+beads_v51	2	C43, C44	680p	rcl-0402-tweaked:C0402			
+beads_v51	2	C49, C51	330p	rcl-0402-tweaked:C0402			
+beads_v51	3	C54, C55, C59	47u	rcl:C0805			
+beads_v51	2	C57, C60	18p	rcl-0402-tweaked:C0402			
+beads_v51	2	D1, D2	1N5819HW	diode:SOD123			
+beads_v51	1	D3	BAT54S	diode:SOT23			
+beads_v51	12	D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15	16V	og-diodes:0603			
+beads_v51	1	IC1	MCP16311MS	og-vreg:MSOP-8			
+beads_v51	2	IC2, IC4	MCP6004	og-linear:TSSOP14_065			
+beads_v51	1	IC3	LM4040B10	texas:DBZ_R-PDSO-G3	LM4041B12IDBZR	1575212	58K5882
+beads_v51	1	IC5	LD2981ABU33	og-vreg:SOT89			
+beads_v51	1	IC6	UA78M05DCY	linear:SOT223			
+beads_v51	1	IC7	PCM3060	fredslab:TSSOP28			
+beads_v51	1	IC8	4051PW	og-ics:TSSOP16_065			
+beads_v51	2	IC9, IC10	NJM2068	og-linear:TSSOP08			
+beads_v51	1	IC11	STM32H743VIT6	og-stm32f2:TQFP100			
+beads_v51	12	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	PJ301_THONKICONNTME	og-pj301:WQP_PJ_301M_TME			
+beads_v51	1	JP1	M05X2SHD	og-header:2X5-SHROUDED			
+beads_v51	1	JP2		SparkFun:1X04			
+beads_v51	1	JP3		SparkFun:1X02			
+beads_v51	7	L1, L2, L5, L6, L7, L11, L12	1k@1MHz	wuerth-elektronik:0603			
+beads_v51	1	L3	15u/0.73A	og-rcl:R1210			
+beads_v51	1	L4	1u/0.75A	og-rcl:R1210			
+beads_v51	1	LED1	ASMB-KTF0-0A306	og-leds:PLCC-4-2220			
+beads_v51	4	LED2, LED3, LED4, LED5	INL-3AW30	led:LED3MM			
+beads_v51	1	Q1	8MHz	og-crystal:CTS406			
+beads_v51	2	R1, R4	39	rcl-0402-tweaked:R0402			
+beads_v51	3	R2, R3, R90	220	rcl-0402-tweaked:R0402			
+beads_v51	15	R5, R11, R14, R15, R17, R36, R49, R68, R70, R75, R80, R81, R82, R83, R84	10k	rcl-0402-tweaked:R0402			
+beads_v51	1	R6	31.6k	rcl-0402-tweaked:R0402			
+beads_v51	5	R7, R22, R23, R44, R45	10kB	og-pots:ALPS_POT_VERTICAL_PS			
+beads_v51	10	R8, R21, R29, R33, R35, R38, R78, R79, R87, R88	100k	rcl-0402-tweaked:R0402			
+beads_v51	5	R9, R12, R18, R19, R30	33k	rcl-0402-tweaked:R0402			
+beads_v51	6	R10, R20, R56, R57, R58, R59	1.0k	rcl-0402-tweaked:R0402			
+beads_v51	3	R13, R16, R28	200k	rcl-0402-tweaked:R0402			
+beads_v51	10	R24, R25, R26, R27, R67, R69, R91, R92, R93, R94	2.0k	rcl-0402-tweaked:R0402			
+beads_v51	3	R31, R40, R41	20k	rcl-0402-tweaked:R0402			
+beads_v51	2	R32, R37	33	rcl:R1206			
+beads_v51	3	R34, R39, R42	120k	rcl-0402-tweaked:R0402			
+beads_v51	7	R43, R46, R62, R63, R64, R65, R66	10kB	og-pots:ALPS_POT_NARROW			
+beads_v51	3	R47, R89, R95	100	rcl-0402-tweaked:R0402			
+beads_v51	1	R48	220k	rcl-0402-tweaked:R0402			
+beads_v51	6	R50, R51, R52, R53, R73, R74	12k	rcl-0402-tweaked:R0402			
+beads_v51	4	R54, R55, R60, R61	30k	rcl-0402-tweaked:R0402			
+beads_v51	2	R71, R72	8.2k	rcl-0402-tweaked:R0402			
+beads_v51	2	R76, R77	1.0k	rcl:R0603			
+beads_v51	2	R85, R86	1.0M	rcl-0402-tweaked:R0402			
+beads_v51	2	SW1, SW2	LP4OA1PBCT	og-switch:LP4OA1PBCT			
+beads_v51	2	SW3, SW4		og-switch:TACTILE_SWITCH_SMD_JLEAD			

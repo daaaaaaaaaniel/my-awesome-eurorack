@@ -1,0 +1,221 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C1, C2, C4	3	22u	PANASONIC_C									C134721						CPOL-USC (CPOL-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C3, C5, C8, C9, C10, C12, C16, C18, C21, C24, C29, C30	12	100n	CAP_0603									C14663						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C6, C7, C17, C23	4	18p	CAP_0603									C1647						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C11, C22	2	470n	CAP_0603									C1623						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C13	1	3.3u	CAP_0603									C51412						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C14, C15, C19, C20	4	220p	CAP_0603									C1603						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	C25, C26, C27, C28	4	560p	CAP_0603									C84721						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	D3	1	MB1S	SOP-4/6.5x2.54									C232821						MB1S					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	IC1	1	LM1117IMPX-3.3/NOPB	SOT223									C23984						REG1117					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	IC2	1	LM4040C25IDBZR	DBZ_R-PDSO-G3									C131939						2.5V					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	IC3	1	DAC8552IDGKT	MSOP-8									595-DAC8552IDGKT						DAC8552					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	IC4, U2	2	OPA4171AIPWR	TSSOP-14									OPA4171AIPWR						OPA4171AIPWR					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	IC6	1	LM4040B10	DBZ_R-PDSO-G3									595-LM4040C10IDBZR						LM4041DBZB12 (LM4041)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	L1	1	WE-CBF_0603 (WE-CBF)	0603									710-742792693						WE-CBF_0603 (WE-CBF)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	Q1	1	X50328MSB2GI	TSC 7A crystal									C115962						TXC 7A crystal					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	Q2, Q3	2	MMBT3904	SOT23-BEC									C20526						-NPN-MMBT3904LT1SOT23-BEC (*-NPN-)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R2, R4, R6, R7, R8, R10, R23	7	100R	RES_0603									C22775						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R3, R13, R16, R28	4	10k	RES_0603									C25804						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R9	1	3.3k	RES_0603									C22978						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R12, R14, R17, R22, R24, R26	6	39k	RES_0603									C23153						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R15, R27, R35, R36, R38, R40	6	100k	RES_0603									C25803						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R18, R29	2	249k	RES_0603									C22918						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R19, R30	2	309k	RES_0603									C56054						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R20, R31	2	1.0k	RES_0603									C21190						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R25	1	200R	RES_0603									C8218						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R32, R33, R34, R37	4	33k	RES_0603									C4216						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R41, R42, R44, R45, R47, R48, R50, R51, R52, R53, R54, R55	12	100K	RES_0603									C25803						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	U1	1	MCP6004T-I/ST	TSSOP-14									C50282						MCP6004					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	UC1	1	STM32F103CBT6	LQFP48									C8304						STM32F103CB					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R1, R5, R11, R21	4	10k																	I will supply				
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	R38, R43, R46, R49	6	100k																	I will supply				the quantity is 6, but there are 4 references
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	3.5mm Jacks																	I will supply				
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	SW1, SW2, SW4, SW6	2	Tact switch										E-switch TL1105SPF250Q											the quantity is 2, but there are 4 references
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7	Green LED										WP710A10GD											
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	JP3	1/8	HDR 2x5										https://www.taydaelectronics.com/connectors-sockets/pin-headers/2x40-pin-2-54-mm-double-row-pin-header-strip.html						2.54mm male pin header (2x5) connectors sockets pin headers 2x40 pin 2 54 mm double row pin header strip html					
+AfterLaterAudio/Eurorack	Baker/BAKER V1 BOM - Full Assembly.xlsx	BOM	JP2	1	HDR 2x5										649-221111-00010T4LF						1.27mm male pin header					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C1, C2, C4	3	22u	PANASONIC_C						Top									CPOL-USC (CPOL-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C3, C5, C8, C9, C10, C12, C16, C18, C21, C24, C29, C30	12	100n	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C6, C7, C17, C23	4	18p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C11, C22	2	470n	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C13	1	3.3u	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C14, C15, C19, C20	4	220p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	C25, C26, C27, C28	4	560p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	D3	1		SOP-4/6.5x2.54						Top									MB1S					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	IC1	1	LM1117-3.3	SOT223						Top									REG1117					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	IC2	1	LM4040B25	DBZ_R-PDSO-G3						Top									LM4041DBZB12 (LM4041)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	IC3	1		MSOP-8						Top									DAC8552					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	IC4, U2	2		TSSOP-14						Top									OPA4171					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	IC6	1	LM4040B10	DBZ_R-PDSO-G3						Top									LM4041DBZB12 (LM4041)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	J1, J2, J3, J4, J5, J6, J7, J8	8		Thonkiconn						Bottom									PJ301_THONKICONN6 (PJ301_THONKICONN)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	JP2	1		2X5-1.27						Top									M05X2MINIJTAG (M05X2)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	JP3	1		AVR_ICSP						Top									M05X2PTH (M05X2)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	L1	1		603						Top									WE-CBF_0603 (WE-CBF)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7		LED3MM						Bottom									LED3MM (LED)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	Q1	1	8MHz	TSC 7A crystal						Top									TXC 7A crystal					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	Q2, Q3	2	MMBT3904	SOT23-BEC						Top									-NPN-MMBT3904LT1SOT23-BEC (*-NPN-)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R1, R5, R11, R21, R39, R43, R46, R49	8		9MM Alpha/Bourns						Bottom									9mm Alpha/Bourns Pot					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R2, R4, R6, R7, R8, R10, R23	7	RLED	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R3, R13, R16, R28	4	10k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R9	1	3.3k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R12, R14, R17, R22, R24, R26	6	39k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R15, R27, R35, R36, R38, R40	6	100k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R18, R29	2	249k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R19, R30	2	309k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R20, R31	2	1.0k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R25	1	200R	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R32, R33, R34, R37	4	33k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	R41, R42, R44, R45, R47, R48, R50, R51, R52, R53, R54, R55	12	100K	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	SW1, SW2, SW4, SW6	4		6mm Tactile SW smallpads						Bottom									TAC_SWITCHPTH (TAC_SWITCH)					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	U1	1		TSSOP-14						Top									MCP6004					
+AfterLaterAudio/Eurorack	Baker/BAKER V1.1b Pick and Place.xlsx	placement file	UC1	1	STM32F103CBT6	LQFP48						Top									STM32F103CB					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	BR1	1		SOP245P670X290-4N						Bottom									MB1S					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C1, C4, C6, C9, C29, C31, C33, C35	8	220p	C0603						Bottom									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C2, C3, C7, C8, C18, C24, C30, C32, C34, C36, C52, C56	12	560p	C0603						Bottom									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C5, C10, C13, C15, C19, C20, C21, C28, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C53, C54	24	100n	C0603						Bottom									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C11, C16, C25, C55	4	220n	C0603						Bottom									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C12, C14	2	47u	PANASONIC_D						Bottom									CPOL-USD (CPOL-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	C17, C22, C23, C26, C27, C37	6	47p	C0603						Bottom									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	D1, D2, D5, D6	4	1N4148	SOD323-W						Bottom									DIODE-SOD323-W (DIODE-)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC1, IC3, IC9, IC10	4		TSSOP-8						Bottom									TL072D (TL072)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC2, IC8	2	V2164	SOIC16N						Bottom									SSM2164S (SSM2164)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC4	1		SO16						Bottom									LM13700M (LM13700)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC5, U4	2		TSSOP-14						Bottom									TL074PW					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC6	1	LM4040 2.5V	DBZ_R-PDSO-G3						Bottom									LM4040 2.5V					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	IC7	1	LM4040 5.0V	DBZ_R-PDSO-G3						Bottom									LM4041DBZC12 (LM4041)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J1	1	RES	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J2	1	Cutoff	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J3, J12	2	FM	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J4	1	IN1	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J5	1	IN1-BP	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J6	1	IN1-LP2	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J7	1	IN2-BP	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J8	1	IN1-LP4	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J9	1	IN2-LP4	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J10	1	IN2	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	J11	1	IN2-LP2	ALA Euro Jack						Top									ALA Euro Jack					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	JP1	1		AVR_ICSP						Bottom									M05X2PTH (M05X2)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	Q1, Q2	2	MMBT3906	SOT23-BEC						Bottom									-PNP-MMBT3906LT1SOT23-BEC (*-PNP-)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R1, R2, R5, R6, R8, R12, R13, R43, R47, R49, R51, R52, R54, R55, R57, R58	16	33k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R3, R4, R10, R11, R50, R53, R56, R59	8	510	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R7, R18, R33, R66	4	10kB	ALPS_POT_VERTICAL_PS						Top									POT_USVERTICAL_PS (POT_US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R9, R29, R31, R35, R37, R38, R40, R42, R45, R48, R60, R63, R67, R68, R69, R70, R74, R75, R78, R79	20	100k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R14, R17, R20, R22, R28, R32, R41, R46, R61, R64	10	1.0k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R15, R21	2	300k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R16, R19, R25, R76	4	22k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R23, R27, R30, R44, R62, R65	6	39k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R24, R73	2	62k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R26, R34, R77, R83	4	47k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R36, R71	2	15k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R39, R84	2	6.8k	R0603						Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R72, R100	2	5k	RTRIM3296X						Bottom									R-TRIMM3296X (R-TRIMM)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	R80	1	DNP-0R	R0603					not fitted	Bottom									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1 Pick and Place.xlsx	placement file	U1, U2, U3	3		TSSOP-8						Bottom									TL072PW					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	BR1	1	MB1S	SOP245P670X290-4N								MB1S	C232821						MB1S					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C1, C4, C6, C9, C29, C31, C33, C35	8	220p	C0603									C1603						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C2, C3, C7, C8, C18, C24, C30, C32, C34, C36, C52, C56	12	560p	C0603									C84721						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C5, C10, C13, C15, C19, C20, C21, C28, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C53, C54	24	100n	C0603									C14663						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C11, C16, C25, C55	4	220n	C0603									C21120						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C12, C14	2	47u	PANASONIC_D									C249982						CPOL-USD (CPOL-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	C17, C22, C23, C26, C27, C37	6	47p	C0603									C1671						C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	D1, D2, D5, D6	4	1N4148WS	SOD323-W									C2128						DIODE-SOD323-W (DIODE-)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC1, IC3, IC9, IC10	4	TL072CPWR	TSSOP-8									C90748						TL072D (TL072)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC2, IC8	2	V2164	SOIC16N									Alfa AS2164D						SSM2164S (SSM2164)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC4	1	LM13700MX/NOPB	SO16									C174050						LM13700M (LM13700)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC5, U4	2	TL074CPWR	TSSOP-14									C96507						TL074PW					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC6	1	LM4040C25IDBZR	DBZ_R-PDSO-G3									C44215						LM4040 2.5V					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	IC7	1	LM4040C50IDBZR	DBZ_R-PDSO-G3									C69316						LM4041DBZC12 (LM4041)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	Q1, Q2	2	MMBT3906	SOT23-BEC									C2143						-PNP-MMBT3906LT1SOT23-BEC (*-PNP-)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R1, R2, R5, R6, R8, R12, R13, R43, R47, R49, R51, R52, R54, R55, R57, R58	16	33k	R0603									C4216						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R3, R4, R10, R11, R50, R53, R56, R59	8	510R	R0603									C23193						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R9, R29, R31, R35, R37, R38, R40, R42, R45, R48, R60, R63, R67, R68, R69, R70, R74, R75, R78, R79	20	100k	R0603									C25803						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R14, R17, R20, R22, R28, R32, R41, R46, R61, R64	10	1.0k	R0603									C21190						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R15, R21	2	300k	R0603									C23024						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R16, R19, R25, R76	4	22k	R0603									C31850						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R23, R27, R30, R44, R62, R65	6	39k	R0603									C23153						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R24, R73	2	62k	R0603									C23221						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R26, R34, R77, R83	4	47k	R0603									C25819						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R36, R71	2	15k	R0603									C25985						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R39, R84	2	6.8k	R0603									C23212						R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R72, R100	2	10k	RTRIM3296X									https://www.taydaelectronics.com/potentiometer-variable-resistors/cermet-potentiometers/3296w/10k-ohm-trimmer-potentiometer-cermet-25-turns-3296w.html						R-TRIMM3296X (R-TRIMM) potentiometer variable resistors cermet potentiometers 3296w 10k ohm trimmer potentiometer cermet 25 turns 3296w html					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R80	1	DNP-0R	R0603					not fitted										R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	U1, U2, U3	3	TL072CPWR	TSSOP-8									C90748						TL072PW					
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	R7, R18, R33, R66	4	B103 Potentiometer																	Thonk/Synthcube				
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	J1-J12	12	3.5mm Jacks																	Thonk/Synthcube				
+AfterLaterAudio/Eurorack	Popple/Popple V1.1.2 BOM - Full Assembly.xlsx	BOM	JP1	1/8	2.54mm male pin header (2x5)										https://www.taydaelectronics.com/connectors-sockets/pin-headers/2x40-pin-2-54-mm-double-row-pin-header-strip.html						connectors sockets pin headers 2x40 pin 2 54 mm double row pin header strip html					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C1, C2, C4	3	22u	PANASONIC_C									C134721											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C3, C5, C8, C9, C10, C12, C16, C18, C21, C24, C29, C30, C33, C34	14	100n	CAP_0603									C14663											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C6, C7, C17, C23, C31, C32	6	18p	CAP_0603									C1647											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C11, C22	2	470n	CAP_0603									C1623											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C13	1	3.3u	CAP_0603									C51412											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C14, C15, C19, C20	4	220p	CAP_0603									C1603											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	C25, C26, C27, C28	4	560p	CAP_0603									C84721											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	D3	1	MB1S	SOP-4/6.5x2.54									C232821											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	IC1	1	LM1117IMPX-3.3/NOPB	SOT223									C23984											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	IC2	1	LM4040C25IDBZR	DBZ_R-PDSO-G3									C139302											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	IC3	1	DAC8552IDGKT	MSOP-8									595-DAC8552IDGKT											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	IC4, U2	2	OPA4171AIPWR	TSSOP-14									OPA4171AIPWR											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	IC6	1	LM4040C10IDBZR	DBZ_R-PDSO-G3									595-LM4040C10IDBZR											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	L1	1	WE-CBF_0603 (WE-CBF)	0603									710-742792693											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	Q1	1	X50328MSB2GI	TSC 7A crystal									C115962											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	Q2, Q3	2	MMBT3904	SOT23-BEC									C20526											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R2, R4, R6, R7, R8, R10, R23	7	100R	RES_0603									C22775											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R3, R13, R16, R28	4	10k	RES_0603									C25804											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R9	1	3.3k	RES_0603									C22978											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R12, R14, R17, R22, R24, R26	6	39k	RES_0603									C23153											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R15, R20, R27, R31, R35, R36, R38, R40	8	100k	RES_0603									C25803											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R18, R29	2	249k	RES_0603									C22918											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R19, R30	2	309k	RES_0603									C56054											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R25	1	200R	RES_0603									C8218											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R32, R33, R34, R37	4	33k	RES_0603									C4216											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R41, R42, R44, R45, R47, R48, R50, R51, R52, R53, R54, R55, R57, R59	14	100K	RES_0603									C25803											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R58, R60	2	1.0k	RES_0603									C21190											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	U1	1	MCP6004T-I/ST	TSSOP-14									C50282											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	U3	1	OPA2171AIDCUR	TSSOP-8									OPA2171AIDGKR											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	UC1	1	STM32F103CBT6	LQFP48									C8304											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R1, R5, R11, R21	4	10k Metal																	I will supply				
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	R38, R43, R46, R49, R56, R61	6	100k Plastic																	I will supply				
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8	8	3.5mm Jacks																	I will supply				
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	SW1, SW2, SW4, SW6	2	Tact switch										E-switch TL1105SPF250Q											the quantity is 2, but there are 4 references
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7	Green LED										WP710A10GD											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	JP3	1/8	HDR 2x5										https://www.taydaelectronics.com/connectors-sockets/pin-headers/2x40-pin-2-54-mm-double-row-pin-header-strip.html						connectors sockets pin headers 2x40 pin 2 54 mm double row pin header strip html					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1 BOM - Full Assembly.xlsx	BOM	JP2	1	HDR 2x5										649-221111-00010T4LF											
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C1, C2, C4	3	22u	PANASONIC_C						Top									CPOL-USC (CPOL-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C3, C5, C8, C9, C10, C12, C16, C18, C21, C24, C29, C30, C33, C34	14	100n	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C6, C7, C17, C23, C31, C32	6	18p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C11, C22	2	470n	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C13	1	3.3u	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C14, C15, C19, C20	4	220p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	C25, C26, C27, C28	4	560p	CAP_0603						Top									C-USC0603 (C-US)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	D3	1		SOP-4/6.5x2.54						Top									MB1S					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	IC1	1	LM1117-3.3	SOT223						Top									REG1117					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	IC2	1	LM4040B25	DBZ_R-PDSO-G3						Top									LM4041DBZB12 (LM4041)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	IC3	1		MSOP-8						Top									DAC8552					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	IC4, U2	2		TSSOP-14						Top									TL074IPW					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	IC6	1	LM4040B10	DBZ_R-PDSO-G3						Top									LM4041DBZB12 (LM4041)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	J1, J2, J3, J4, J5, J6, J7, J8	8		Thonkiconn						Bottom									PJ301_THONKICONN6 (PJ301_THONKICONN)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	JP2	1		2X5-1.27						Top									M05X2MINIJTAG (M05X2)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	JP3	1		AVR_ICSP						Top									M05X2PTH (M05X2)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	L1	1		603						Top									WE-CBF_0603 (WE-CBF)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7		LED3MM						Bottom									LED3MM (LED)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	Q1	1	8MHz	TSC 7A crystal						Top									TXC 7A crystal					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	Q2, Q3	2	MMBT3904	SOT23-BEC						Top									-NPN-MMBT3904LT1SOT23-BEC (*-NPN-)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R1, R5, R11, R21, R39, R43, R46, R49	8		9MM Alpha/Bourns						Bottom									9mm Alpha/Bourns Pot					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R2, R4, R6, R7, R8, R10, R23	7	RLED	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R3, R13, R16, R28	4	10k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R9	1	3.3k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R12, R14, R17, R22, R24, R26	6	39k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R15, R20, R27, R31, R35, R36, R38, R40	8	100k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R18, R29	2	249k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R19, R30	2	309k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R25	1	330	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R32, R33, R34, R37	4	33k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R41, R42, R44, R45, R47, R48, R50, R51, R52, R53, R54, R55, R57, R59	14	100K	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R56	1	OUT ATTEN 1	9MM Alpha/Bourns						Bottom									9mm Alpha/Bourns Pot					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R58, R60	2	1.0k	RES_0603						Top									R-US_R0603 (R-US_)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	R61	1	OUT ATTEN 2	9MM Alpha/Bourns						Bottom									9mm Alpha/Bourns Pot					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	SW1, SW2, SW4, SW6	4		6mm Tactile SW smallpads						Bottom									TAC_SWITCHPTH (TAC_SWITCH)					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	U1	1		TSSOP-14						Top									MCP6004					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	U3	1		TSSOP-8						Top									TL072PW					
+AfterLaterAudio/Eurorack	Rainier/RAINIER V1.0b Pick and Place.xlsx	placement file	UC1	1	STM32F103CBT6	LQFP48						Top									STM32F103CB					

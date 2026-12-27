@@ -1,0 +1,168 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	J2, J1, J3, J13, J4, J14	6	PJ341	Crows:PJ341_3.5mm_headphone	0	3	yes	THT	not in placement file	top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	RV9, RV7, RV8, RV6	4	10K	Crows:Potentiometer_Rotary_9mm_Vertical_Single	0	3	yes	THT	not in placement file	top									Potentiometer, vertical, Bourns PTV09A-1 Single, 9mm, rv09, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	RV2, RV4, RV3, RV5	4	10K Vol	Crows:Potentiometer_Rotary_9mm_Vertical_Single	0	3	yes	THT	not in placement file	top									Potentiometer, vertical, Bourns PTV09A-1 Single, 9mm, rv09, http://www.bourns.com/docs/Product-Datasheets/ptv09.pdf					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	RV1	1	B10K	Crows:RV1666G-F	0	6	yes	THT	not in placement file	top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	C5, C6	2	22u	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2	0	yes	SMD		bottom			C12891						Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	C7, C8, C9, C10	4	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder	2	0	yes	SMD		bottom			C14663						Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	D1, D2	2	1N5819HW	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		bottom			C191023						SOD-323					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R17, R20	2	51K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C23196						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R19, R38	2	100K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C25803						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R21, R22, R27, R28, R23, R24	6	10K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C25804						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R29, R30	2	470	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C23179						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom			C12594						SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	J12	1	Euro power header	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT	not in placement file	bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R7, R5, R3, R1	4	50K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C23196						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	C2, C1	2	0.47uF	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2	0	yes	SMD		bottom			C1868						Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R34, R33	2	10	Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder	2	0	yes	SMD		bottom			C17903						Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	J5	1	Attenuator Jumper 1	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT	not in placement file	bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R35, R15, R16, R36	4	100K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom			C149504						Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	U2	1	RC4580	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom			C80100						SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R2, R4	2	LIN1.5K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT	not in placement file	bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	J6	1	Attenuator Jumper 2	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT	not in placement file	bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb	board	R25, R26	2	1K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0	yes	SMD		bottom			C21190						Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J11	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes			top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J10	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J9	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes			bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J8	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal	0	4	yes			top									Through hole angled pin header, 1x04, 2.54mm pitch, 6mm pin length, single row					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	RV1	1	R_POT_Dual_Separate	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes			top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J13, J15	2	AudioJack3	Connector_Audio:Jack_6.35mm_Neutrik_NJ3FD-V_Vertical	0	3	yes			top									6.35mm (1/4 in) Vertical Jack, Non-switching stereo jack (T/R/S), https://www.neutrik.com/en/product/nj3fd-v					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	C14, C13, C12, C11, C10, C9, C8, C7	8	100n	nearness:0603	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R26, R25, R24, R23	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R16, R15	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	C2, C1	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	IC2, IC1	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top									NJM12903V-TE1					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J12	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	U4, U3	2	LME49720	nearness:SOIC-8	8	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes			bottom									ADP0204-3					
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R30, R29	2	1k	nearness:0603	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R28, R27, R22, R21, R20, R19, R18, R17	8	100k	nearness:0603	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	J1, J2, J4, J7, J3, J5, J6	7	PJ301M12	nearness:PJ301M12	0	3	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	D2, D1	2	1N5819HW	nearness:SOD-123	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	C6, C5	2	22u	nearness:0805	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	C4, C3	2	22p	nearness:0603	2	0	yes			top														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R11, R4	2	439k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R12, R3	2	103k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R2, R13	2	1M67	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R6, R9	2	215k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R8, R7	2	141k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R5, R10	2	113k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_pcb-bak	board	R14, R1	2	100k	nearness:0603	2	0	yes			bottom														
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R29, R30	2	470	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C23179											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R17, R20	2	51K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C23196											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R21, R27, R22, R28, R23, R24	6	10K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C25804											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	D1, D2	2	1N5819HW	Diode_SMD:D_SOD-323_HandSoldering									C191023											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	C5, C6	2	22u	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder									C12891											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	C7, C8, C9, C10	4	100n	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder									C14663											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	U1	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm									C12594											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R19, R38	2	100K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C25803											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	J12	1	Euro power header	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	RV3, RV2, RV5, RV4	4	10K Vol	Crows:Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R3, R1, R7, R5	4	50K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C23196											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	C2, C1	2	0.47uF	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder									C1868											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	RV6, RV7, RV8, RV9	4	10K	Crows:Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	J3, J1, J2, J13, J4, J14	6	PJ341	Crows:PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R36, R35, R16, R15	4	100K	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder									C149504											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	RV1	1	B10K	Crows:RV1666G-F																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	U2	1	RC4580	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm									C80100											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R4, R2	2	LIN1.5K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R34, R33	2	10	Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder									C17903											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	J5	1	Attenuator Jumper 1	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	R25, R26	2	1K	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C21190											
+crowselectromusic/HEAR	kicad/HEAR.kicad_sch	schematic	J6	1	Attenuator Jumper 2	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J2, J3, J4, J5, J6, J7, J1	7	PJ301M12	nearness:PJ301M12	0	3	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	C1, C2	2	100n	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	C3, C4	2	22p	nearness:0603	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	C5, C6	2	22u	nearness:0805	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	C7, C8, C9, C10, C11, C12, C13, C14	8	100n	nearness:0603	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	D1, D2	2	1N5819HW	nearness:SOD-123	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J8	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	0	4	yes	THT		top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J11	1	Conn_01x04_Male	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		top									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R15, R16	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R17, R18, R19, R20, R21, R22, R27, R28	8	100k	nearness:0603	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R23, R24, R25, R26	4	1	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R29, R30	2	1k	nearness:0603	2	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	RV1	1	R_POT_Dual_Separate	Potentiometer_THT:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical	0	7	yes	THT		top									Potentiometer, vertical, 9mm, dual, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	U3, U4	2	LME49720	nearness:SOIC-8	8	0	yes	THT		top														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	IC1, IC2	2	NJM4556AV-TE1	SamacSys_Parts:SOP65P640X145-8N	8	0	yes	SMD		top	New Japan Radio	NJM4556AV-TE1		513-NJM4556AV-TE1					NJM12903V-TE1					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J14, J13	2	SJ-63083A	nearness:CUI_SJ-63083A	0	3	yes	THT		top	CUI Devices													
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R1, R14	2	100k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R2, R13	2	1M67	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R3, R12	2	103k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R4, R11	2	439k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R5, R10	2	113k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R6, R9	2	215k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	R7, R8	2	141k	nearness:0603	2	0	yes	THT		bottom														
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J9	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical	0	4	yes	THT		bottom									Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J10	1	Conn_01x04_Female	Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	S1	1	ADP0204	SamacSys_Parts:ADP0204	0	4	yes	THT		bottom	TE Connectivity	ADP0204		506-ADP0204					ADP0204-3					
+crowselectromusic/HEAR	kicad/_autosave-nearness.kicad_pcb	board	J12	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	J2, J1, J3, J13, J4, J14	6	PJ341	PJ341_3.5mm_headphone	0	3				top														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	RV9, RV7, RV8, RV6	4	10K	Potentiometer_Rotary_9mm_Vertical_Single	0	5				top														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	RV2, RV4, RV3, RV5	4	10K Vol	Potentiometer_Rotary_9mm_Vertical_Single	0	5				top														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	RV1	1	B10K	RV1666G-F	0	8				top														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	C5, C6	2	22u	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	C7, C8, C9, C10	4	100n	C_0603_1608Metric_Pad1.08x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	D1, D2	2	1N5819HW	D_SOD-323_HandSoldering	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R17, R20	2	51K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R19, R38	2	100K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R21, R22, R27, R28, R23, R24	6	10K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R29, R30	2	470	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm	14	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	J12	1	Euro power header	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R7, R5, R3, R1	4	50K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	C2, C1	2	0.47uF	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R34, R33	2	10	R_1206_3216Metric_Pad1.30x1.75mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	J5	1	Attenuator Jumper 1	PinHeader_1x03_P2.54mm_Vertical	0	3				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R35, R15, R16, R36	4	100K	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	U2	1	RC4580	SOIC-8_3.9x4.9mm_P1.27mm	8	0				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R2, R4	2	LIN1.5K	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	J6	1	Attenuator Jumper 2	PinHeader_1x03_P2.54mm_Vertical	0	3				bottom														
+crowselectromusic/HEAR	kicad/bom/ibom.html	iBOM	R25, R26	2	1K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder	2	0				bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	U1		TL074	SOIC-14_3.9x8.7mm_P1.27mm									C12594											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	C5,C6		22u	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder									C12891											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	C10,C7,C8,C9		100n	C_0603_1608Metric_Pad1.08x0.95mm_HandSolder									C14663											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R15,R16,R35,R36		100K	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder									C149504											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R33,R34		10	R_1206_3216Metric_Pad1.30x1.75mm_HandSolder									C17903											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	C1,C2		0.47uF	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder									C1868											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	D1,D2		1N5819HW	D_SOD-323_HandSoldering									C191023											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R25,R26		1K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C21190											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R29,R30		470	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C23179											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R1,R17,R20,R3,R5,R7		50K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C23196											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R19,R38		100K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C25803											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R21,R22,R23,R24,R27,R28		10K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder									C25804											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	U2		RC4580	SOIC-8_3.9x4.9mm_P1.27mm									C80100											
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J2		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV9		10K	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J1		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J3		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV2		10K Vol	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV7		10K	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV8		10K	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV1		B10K	RV1666G-F																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV4		10K Vol	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J13		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV3		10K Vol	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV5		10K Vol	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	RV6		10K	Potentiometer_Rotary_9mm_Vertical_Single																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J4		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J14		PJ341	PJ341_3.5mm_headphone																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J12		Euro power header	IDC-Header_2x05_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J5		Attenuator Jumper 1	PinHeader_1x03_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R2		LIN1.5K	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	J6		Attenuator Jumper 2	PinHeader_1x03_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/BOM-HEAR.csv	BOM	R4		LIN1.5K	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	C1, C2	2	0.47uF	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	C5, C6	2	22u	C_1206_3216Metric_Pad1.33x1.80mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	C7, C8, C9, C10	4	100n	C_0603_1608Metric_Pad1.08x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	D1, D2	2	1N5819HW	D_SOD-323_HandSoldering						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R1, R3, R5, R7	4	50K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R15, R16, R35, R36	4	100K	R_0805_2012Metric_Pad1.20x1.40mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R17, R20	2	51K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R19, R38	2	100K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R21, R22, R23, R24, R27, R28	6	10K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R25, R26	2	1K	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R29, R30	2	470	R_0603_1608Metric_Pad0.98x0.95mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	R33, R34	2	10	R_1206_3216Metric_Pad1.30x1.75mm_HandSolder						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	U1	1	TL074	SOIC-14_3.9x8.7mm_P1.27mm						bottom														
+crowselectromusic/HEAR	kicad/jlcpcb/assembly/POS-HEAR.csv	placement file	U2	1	RC4580	SOIC-8_3.9x4.9mm_P1.27mm						bottom														

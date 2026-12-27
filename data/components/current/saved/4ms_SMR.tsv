@@ -1,0 +1,83 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	U1	1	WM8731	28-SSOP	28	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	SWD	1	HEADER-1X4	HEADER-1X4-TH	0	4	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	IN-1, IN-2, OUT-1, OUT-2, ROTTRIGDOWN, ROTRIGUP, SCALECV, MORPHCV, BANDCV1, BANDCV2, BANDCV3, BANDCV4, BANDCV5, BANDCV6, ENV1, ENV2, ENV3, ENV4, ENV5, ENV6, SPREADCV, QVALCV, ROTCV, FREQCV6, FREQCV1, LOCK_135, LOCK_246	27	PJ301-M12	PJ301M-12-FIX	0	3	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R1, R2, R3, R4, R17, R18, R46, R47, R21, R22, R23, R24, R48, R49, R8, R31, R51, R53, R55, R57, R7, R67, R74, R75, R94, R95, R96, R97, R98, R99, R100, R101, R102, R103, R104, R105, R106, R107, R108, R109, R110, R111, R112, R113, R114, R117, R119, R121, R123, R10, R11, R131, R132, R133, R134, R135, R136, R137, R138, R139, R140, R141, R142, R143, R144, R145, R146, R147, R148, R149, R150, R151, R152, R153, R154, R155, R156, R157, R158, R159, R160, R161, R162, R163, R164, R165, R166, R167, R168, R169, R12, R13, R14, R15, R29, R30, R79, R173, R174, R175, R176, R177, R178, R179, R180, R181, R182, R184, R34, R35, R36, R37, R115, R116	114	1k	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	C1, C2, C52, C53	4	10uF/10V	C0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	C5, C6, C32, C33, C51, C54, C55	7	18pF	C0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	L1, L2	2	BEAD	0603	2	0	yes			top				875-MI0603K300R-10										
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	C7, C8, C21, C31, C4, C47, C56, C58	8	47uF	C-POL-5	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	C10, C12, C11, C17, C18, C20, C22, C23, C24, C25, C26, C27, C34, C35, C13, C15, C36, C38, C40, C42, C44, C45, C46, C9, C16, C30, C37, C39, C41, C43, C48, C49, C50, C19, C57, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C76, C77, C3, C78, C79, C80	58	0.1uF	C0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	S0, S1	2	BUTTON-TACT	BUTTON-TACT-SKQG	4	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R19, R20, R5, R183, R68, R69, R70, R71, R72, R73, R76, R126	12	49k	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D14, D15, D16, D17, D18	17	BAT54S	SOT23	3	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R16, R25, R66, R65	4	4k7	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	C28, C29, C14	3	2.2uF	C0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R26, R9, R32, R52, R54, R56, R58, R59, R60, R63, R64, R33, R6, R185, R186	15	10k	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R27, R28	2	22	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	X1	1	8MHz	HC-49/US	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	U$1	1	USB-MINIB-5PIN	USB-MINIB	9	2	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R38, R39, R40, R41, R42, R43, R61, R62, R194, R77, R78, R80, R81, R84, R86, R88, R90, R92, R93, R127, R128, R129, R130, R172, R189, R190	26	100k	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	LOCK1, LOCK6, LOCK2, LOCK3, LOCK4, LOCK5	6	WHITE-MOM	BUTTON-LED-PB61303	0	8	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R44, R45, R50, R118, R120, R122	6	330	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	SLIDE1, SLIDE2, SLIDE3, SLIDE6, SLIDE5, SLIDE4	6	100k	POT-SLIDER-ALPHA-RA2045F-20	0	6	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	IC1, IC5, IC6, IC8, IC2, IC3, IC4, IC9	8	TL082	TSSOP8	8	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	FREQNUDGE1, FREQNUDGE6, MORPH, SPREAD, QVAL	5	100k	POT-9MM-SONGHUEI	0	5	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	LAG-SW, PREPOST-SW, BANKSCALE-SW, MOD135-SW, MOD246-SW	5	submini-2T	SPDT-SUB	0	3	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	SLOWFAST-SW	1	submini-3T	SPDT-SUB	0	3	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	ENC1	1	ROTENC-BUTTON-A	ROTENC-12MM-BUT	0	7	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	U3, U4, U5, U6, U2	5	PCA9685	TSSOP28	28	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24, LED25, LED26	26	LED-RGB-CA-HEBEI	PLCC4	4	0	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	VR4	1	78E-3.3-0.5	RECOM-DCDC	0	3	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	POWER	1	HEADER-2X8-SMT	HEADER-2X8-SMT-SHROUDED	16	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	D19, D13	2	B140-E3	SMA	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	V-SEL	1	HEADER-1X3-TH	HEADER-1X3-TH	0	3	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	PG2, PG3, PG6, PG5, DGND, AGND, AGND-OPT	7		PAD-06	1	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	LED-INCLIP	1	LEDX2A	LED-T1X2	0	3	yes			bottom														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R82, R83, R85, R87, R89, R91, R191	7	68k	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R124, R125	2	200k?	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	U7	1	STM32F427ZG	LQFP144	144	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	R187, R188	2	1M	R0603	2	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	IC10, IC7	2	LD1117-33	SOT223	4	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.brd	board	V1	1	KA78L05	SOT89	4	0	yes			top														
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	U1	1		28-SSOP	28	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	SWD	1		HEADER-1X4-TH	0	4																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	IN-1, IN-2, OUT-1, OUT-2, ROTTRIGDOWN, ROTRIGUP, SCALECV, MORPHCV, BANDCV1, BANDCV2, BANDCV3, BANDCV4, BANDCV5, BANDCV6, ENV1, ENV2, ENV3, ENV4, ENV5, ENV6, SPREADCV, QVALCV, ROTCV, FREQCV6, FREQCV1, LOCK_135, LOCK_246	27	PJ301-M12	PJ301M-12-FIX	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R1, R2, R3, R4, R17, R18, R46, R47, R21, R22, R23, R24, R48, R49, R8, R31, R51, R53, R55, R57, R7, R67, R74, R75, R94, R95, R96, R97, R98, R99, R100, R101, R102, R103, R104, R105, R106, R107, R108, R109, R110, R111, R112, R113, R114, R117, R119, R121, R123, R10, R11, R131, R132, R133, R134, R135, R136, R137, R138, R139, R140, R141, R142, R143, R144, R145, R146, R147, R148, R149, R150, R151, R152, R153, R154, R155, R156, R157, R158, R159, R160, R161, R162, R163, R164, R165, R166, R167, R168, R169, R12, R13, R14, R15, R29, R30, R79, R173, R174, R175, R176, R177, R178, R179, R180, R181, R182, R184, R34, R35, R36, R37, R115, R116	114	1k	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	C1, C2, C52, C53	4	10uF/10V	C0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	C5, C6, C32, C33, C51, C54, C55	7	18pF	C0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	L1, L2	2	BEAD	0603	2	0								875-MI0603K300R-10										
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	C7, C8, C21, C31, C4, C47, C56, C58	8	47uF	C-POL-5	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	C10, C12, C11, C17, C18, C20, C22, C23, C24, C25, C26, C27, C34, C35, C13, C15, C36, C38, C40, C42, C44, C45, C46, C9, C16, C30, C37, C39, C41, C43, C48, C49, C50, C19, C57, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C76, C77, C3, C78, C79, C80	58	0.1uF	C0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	S0, S1	2		BUTTON-TACT-SKQG	4	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R19, R20, R5, R183, R68, R69, R70, R71, R72, R73, R76, R126	12	49k	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D14, D15, D16, D17, D18	17	BAT54S	SOT23	3	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R16, R25, R66, R65	4	4k7	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	C28, C29, C14	3	2.2uF	C0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R26, R9, R32, R52, R54, R56, R58, R59, R60, R63, R64, R33, R6, R185, R186	15	10k	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R27, R28	2	22	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	X1	1	8MHz	HC-49/US	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	U$1	1		USB-MINIB	9	2																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R38, R39, R40, R41, R42, R43, R61, R62, R194, R77, R78, R80, R81, R84, R86, R88, R90, R92, R93, R127, R128, R129, R130, R172, R189, R190	26	100k	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	LOCK1, LOCK6, LOCK2, LOCK3, LOCK4, LOCK5	6	WHITE-MOM	BUTTON-LED-PB61303	0	8																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R44, R45, R50, R118, R120, R122	6	330	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	SLIDE1, SLIDE2, SLIDE3, SLIDE6, SLIDE5, SLIDE4	6	100k	POT-SLIDER-ALPHA-RA2045F-20	0	6																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	IC1, IC5, IC6, IC8, IC2, IC3, IC4, IC9	8	TL082	TSSOP8	8	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	FREQNUDGE1, FREQNUDGE6, MORPH, SPREAD, QVAL	5	100k	POT-9MM-SONGHUEI	0	5																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	LAG-SW, PREPOST-SW, BANKSCALE-SW, MOD135-SW, MOD246-SW	5	submini-2T	SPDT-SUB	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	SLOWFAST-SW	1	submini-3T	SPDT-SUB	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	ENC1	1		ROTENC-12MM-BUT	0	7																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	U3, U4, U5, U6, U2	5	PCA9685	TSSOP28	28	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24, LED25, LED26	26	LED-RGB-CA-HEBEI	PLCC4	4	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	VR4	1	78E-3.3-0.5	RECOM-DCDC	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	POWER	1	HEADER-2X8-SMT	HEADER-2X8-SMT-SHROUDED	16	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	D19, D13	2	B140-E3	SMA	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	V-SEL	1	HEADER-1X3-TH	HEADER-1X3-TH	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	PG2, PG3, PG6, PG5, DGND, AGND, AGND-OPT	7		PAD-06	1	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	LED-INCLIP	1		LED-T1X2	0	3																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R82, R83, R85, R87, R89, R91, R191	7	68k	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R124, R125	2	200k?	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	U7	1	STM32F427ZG	LQFP144	144	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	R187, R188	2	1M	R0603	2	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	IC10, IC7	2	LD1117-33	SOT223	4	0																		
+4ms/SMR	hardware/smrf-v1.0.1b.sch	schematic	V1	1	KA78L05	SOT89	4	0																		

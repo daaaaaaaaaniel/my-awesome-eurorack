@@ -247,6 +247,11 @@ board, iBOM from an older revision, BOM spreadsheet vs footprint) and the disagr
   C25803 0603 resistor on one through-hole footprint). Numbers on lines with no pad source to join (mostly BOMs of
   multi-board rows) are kept in the observations but give no mounting.
 
+- 2026-12-22 **BOMs generated from Eagle and EasyEDA files** (`data/derive_board_bom.py`, GitHub issue #14): 118 rows, 113 Eagle and 5 EasyEDA. p509
+  and p922 have two lists; p509's warning has a remark written by hand (`SETTLED` in the script: its schematic is an older version, by upload date and
+  firmware pins, which the script can't see). 12 lists end with wire pads: parts that are wired in; the detector ignores those too. bastlSchematics p937 p941 p942 p943 have only a schematic PDF, so no list. 30 of the 33
+  rows whose designer's own list was linked that day still say `bom` = `-`: the value `linked` waits until the website can show it.
+
 ## Open questions from the rulings
 
 Everything waiting on d, in two places (d, 2026-10-23). None of it blocks other work; only the rows that depend on
@@ -260,6 +265,11 @@ clones), RebelTechnology VactrolMixer SMD board, and the five handwritten rows s
 
 **Policy questions** are listed here, one dated entry each: the question, where the evidence is, and which
 needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the ruling where it applies.
+- 2026-12-23 **Should panel files be saved on this Mac at all?** Not decided (d: 'i might want them purged. but i haven't decided yet'). It covers the private backup (temporary
+  rule in issue #17) and the local file store. Until d decides: add no panel files to the backup and delete none. Measure from files already on disk; download a panel only
+  when its size can't be found otherwise (d the same day: 'if the download is necessary, then download them'). `panel_photos.py` downloads what it doesn't find: use
+  `--no-download` for comparisons and tests. On 2026-12-23 a comparison run without it fetched about 75 drawings nobody had asked for (about 38 MB, panels and others) into
+  the file store; deleted the same day (d: 'lets delete them').
 - 2026-10-23 **Licence category** for terms that allow DIY builds but restrict selling or use (CC-NC, 'contact before
   retail', 'private use only', Skull & Circuits' 'public use needs permission'), and whether derivatives follow their
   original. Evidence: session licence-category; STATE.md 2026-10-23 entry on the table split; `nc-licensed-rows.xlsx`
@@ -539,8 +549,8 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   (63 rows: Beers 26, Erica EDU 15, Synthrotek 9, Neutral Labs 4, Hack 2, 4ms 2, BMC024, Lunch Bus, Moffenzeef,
   Filther, DM77). d 14:39: Mechlab Industries Eurorack Schematics -> c705-c755 (51 rows, lineage in notes; d 14:42
   one subagent per page, evidence in data/mechlab/ on that branch). The 8 modules missed by module detection are
-  p1097-p1104 here. The compare file marks all of these HAVE. Open for d: schematic links on the NLC rows; log the
-  ~110 no-schematic vendor modules as excluded; the ~46 NEW REPO rows (outside the star list) need d's go-ahead.
+  p1097-p1104 here. Left over: the repos outside the star list are in GitHub issue #18, the commercial modules in #27. (Corrected
+  2026-12-22: this said the compare file marks all added modules HAVE, but many still say MISSING; see #27.)
 - 2026-09-26 15:03-15:25 (d): Dual VCA read `both` on smd=798 -> detector v20. Two faults: (1) SparkFun pin
   headers (`1X03`...) were counted as THT passives in Eagle; E2_PANEL now matches `:[0-9]+x[0-9]+`; (2) the
   DualVCA folder's 5 boards were pooled - `data/comp_pins.tsv` pins p596 to the Top+Bottom pair (git history:
@@ -908,7 +918,7 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
   in Testbild-synth HAGIWO x2, microresearch/ERD, L71 small_projects / Logic / 2xVCA) and the targeted run passed
   no per-row hint, so each row pooled its siblings' panel files (e.g. L71 Logic's three panels -> "HP ?" on all).
   NOT applied. Shared-folder rows therefore have not had the SVG-outline rule applied; doing so needs the per-row
-  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either).
+  board/module-name hint that panel_photos.row() takes as its 4th argument (commit_chunk.py passes none either). DONE 2026-12-23, see there.
 
 - 2026-09-28 01:24 (d): maker `tkilla64` is **MeeBilt** (Tindie store tindie.com/stores/tkilla64); 22 rows p721-p742,
   lineage credits keep their original (`Roland + MeeBilt`, ...); creator_basis cites d.
@@ -1183,17 +1193,76 @@ needs-ruling.tsv lines wait on it. Remove an entry once d rules, recording the r
     are now dropped while reading. All other rows with a spreadsheet were re-read: no other loss.
   - *October -> now, assembly grades*: 373 -> 500 graded rows; two grades moved: p534 unclassified -> no-smd (its board is now read), p536
     parts-identified -> cpl-ready (its main board is now found: 95 SMD parts, 94 with a number; October had seen 1).
+- 2026-12-22 **Dated backup zips are recognised as backups** (d: 'this is a bug'). How it works: top of `data/board_backups.py`; tests: `data/board_backups_test.py`.
+  - *Same detector version (v28)*: only the remarks about backups and the choice of zips to open changed, no verdict and no part count.
+  - *Old and new detector compared* on the 70 folders where anything could differ: 0 verdicts or counts changed; 10 fewer zips opened, all backups.
+  - *Re-run in the container*: the test set (100 rows) and the 444 detector rows with a zip or backup folder: 0 verdict changes.
+  - *Dated folders too* (d: 'sounds good to me'): a folder named like such a zip, inside a backup folder, is one unzipped. Compared on all 1,011 module
+    folders, only p851 changes: a whole-folder search counted 5 boards (758 SMD parts), now 2 (244, as recorded). Verdict SMD both ways; still v28.
+  - *New remarks saved* in 71 rows (d: 'its ok to merge in the improved version'), from a container run: only `comp_basis` changed, and p1110's stamp (27 -> 28).
+    A second run reports no difference.
+- 2026-12-23 **BOMs that aren't a BOM file in the module's folder** (GitHub issue #22; d: 'its worth finding all the BOMs that we've missed'). How to look:
+  CLAUDE.md, 'BOMs that aren't a BOM file'. Of 410 modules without a BOM, 47 have one now, each opened before linking:
+  - *26 as files of the repo* (`bom` = y).
+  - *16 inside a build guide, README or drawing*: p199 p200 p282 p331-p335 p406 p460 p471 p923 p926 p929 p950 p1127.
+  - *5 outside the pinned files*: p375 (release), p1122 (wiki), p1095 (branch gh-pages), p405 p1155 (makers' pages). `bom` stays `-` on these 21: the value
+    `linked` waits until the website can show it.
+  - Octopart links, which `readme_links.py` used to drop: p280 p284 p510. d opened those of p284 and p510 on 2026-12-23; p280's was seen, not compared. p511 (SMT)
+    doesn't get p510's list, which is for the through-hole version (`readme-links-drop.tsv`).
+  - Build guides outside the module's folder: p119 p120 p366 p512-p517.
+  - p375 also has the maker's interactive BOM, linked from the build page of its website: all 68 parts. iBOMs are handled like any other BOM; opening one needs
+    no yes of its own (d 2026-12-23).
+  - The link lines of 32 generated lists said 'the repo ships no BOM file' while one was linked: corrected (d: 'why not fix this now?'). `generate.py` prints a
+    note when that happens again.
+  - The parts table was rebuilt for all modules: 13 modules gained the lines of their new BOMs, p95 its missing board. p1066 and p1067 lost 274 lines each: they share
+    a folder with p1065 and their files can't be told apart (same rule as the clean-up of 2026-12-22); `part-mounts.tsv` didn't change.
+  - *Not read by the parts table*: the BOMs of p1079 p1080 (no header row) and p776 (its reference column is called 'Name').
+- 2026-12-23 **Detector v30: parts drawn in two board files count once** (d: 'this is a bug'). How it works: top of `data/board_copies.py`; tests:
+  `data/board_copies_test.py`. All 1,017 detector rows re-run in the container: 1 answer changes, 22 rows get other counts, nothing else.
+  - *Answer*: p754 Multimult both -> SMD.
+  - *Copies of a whole board*: p284 p358 p399 p745 p752 p753 p754 p757 p759 p761 p763 p1138. *A whole board beside parts of it*: p300 p356 p395 p748 p851 p921 p1130.
+    *Versions of one board*: p72 (two sizes), p540 (pinned to the two boards its README names), p1088 (Analog / Photon).
+  - *Stamps*: only the 691 KiCad / EasyEDA / Eagle rows; the others gave the same text.
+  - *Not caught, on purpose*: p308 (1U board in two formats; half the parts are numbered differently), p594 (CLK, ClockGenerator), p918 Wobbler (three versions of
+    one board: same references, but the values are written differently in each file; which one counts needs a look). None would change an answer.
+  - *With it*: p264's two heatsinks no longer count as TO-220 parts (known by their reference); p782 counts both of its boards (pinned).
+  - *Run twice when counted files change*: the first `rerun_rows.py --apply` looks only at the files the row had recorded, so remarks on skipped faceplates and
+    autosave copies drop out; a second one puts them back. Done for these rows; a third run reports nothing.
+  - *Still to do* (written down 2026-12-23, none started):
+    1. The generated BOMs of p851, p921 and p1088 still list the board that is no longer counted (`fjol-top`, `ExpanderBottom`, `OpenSoundPhoton`): make them again.
+    2. The parts table (`data/part-observations.tsv`) was made before v30: rebuild it. p782's second board is missing there too.
+    3. p918: which of its three files counts is a question in `data/needs-ruling.tsv`.
+    4. p308 and p594: look whether their boards are versions of one board, and if so name the right ones in `data/comp_pins.tsv`.
+    5. `rerun_rows.py` should keep the remarks itself, so that nobody has to run it twice (next point).
+    6. GroundGrown/eurorack-modules: `AOC v1.brd`, `Melting Point.brd`, `Oscillator Core Sch.brd` and `Utility Module.brd` are in no row, `skips.tsv` or
+       `needs-ruling.tsv`. Not looked at: modules that were missed, or not modules? (belongs with GitHub issue #18)
+  - *Pins no longer needed for the count*: p1151 p1152 p1193. They stay: they name the board that gets built.
+- 2026-12-23 **Chronos is two entries** (d: 'just indicate on the table that the entry refers to mkI, not mkII. Potentially mkII could be a second entry', then 'download it
+  and file it properly'): p201 mkI, p1266 mkII. The maker's repo RebelTechnology/RebelTechnology, folder Chronos, holds both boards: TapTempoMini (Rev04) is the mkI, Chronos
+  (Rev07) the mkII. TapTempo-BOM.pdf on the branch mkII is the mkI's. module.svg there looks like the mkI's panel but
+  lacks one of its two switches, so p201 has no panel.
+- 2026-12-23 **`panel_photos.py` measures the outline drawn in an SVG**, not only the page it is on (3U only; two widths in one file give no size), and measures backup
+  copies last. Compared on all 105 modules with an SVG panel: no known size changed. 14 modules went from `HP ?` to a size: p225 p227 p363 p522 p523 p851 p912 p925 p1109
+  p1162 p1176 p1179 by the script, p1178 by hand (its drawing also holds another module's panel). Test: `python3 data/panel_svg_test.py`.
+  *Not done*: an SVG whose name doesn't say panel is still only found when its page has panel size.
+- 2026-12-23 **Folders with several modules: `panel_photos.py` gives each file to the module it is named after** (d: 'Yes, fix it'), by the board files in `comp_basis` and
+  the module name; the longest match wins, a tie goes to both. `commit_chunk.py` passes the same for new modules. Sizes read by hand are in `data/panel-sizes.tsv` and
+  survive a new run (p1178). Re-run on every module with a panel: the 552 with their own folder unchanged. New: p85 2HP, p794 10HP, p795 8HP, p1058 6HP, p1059 4HP,
+  p1068 6HP; p1052 now by the script. Tests: `data/panel_shared_test.py`, `data/panel_svg_test.py`.
+  Then also, from files on disk except one 35 KB drawing (p946): p213 p214 p215 p216 6HP, p899 8HP, p946 10HP, and p279 12HP, p380 16HP, p381 (only its type), because
+  lines of no length are now ignored and `.brd` files from before 2012 are read as KiCad. *Not done*: Photos in
+  these folders weren't touched: a new run finds some for p180 p213-p216 p321 p322 p900, and takes the THT version's photos off p60 and p84.
 
 ## Rows that rest on a hand correction or a hand reading (list of 2026-12-21)
 
-The script fault behind each, the rule that would remove it, d's rulings waiting for detector v29 and the ten new blank rows are in
+The script fault behind each, the rule that would remove it, d's rulings waiting for the next detector version and the ten new blank rows are in
 GitHub issue #4 (https://github.com/daaaaaaaaaaniel/my-awesome-eurorack/issues/4; d 2026-12-22). Update that issue, not this list.
 
-- Verdict overruled by hand: p1202, p1215, p1262, p918, p243, p359, p1085, p1065-p1067, p1068, p695.
-- File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153.
+- Verdict overruled by hand: p1202, p1215, p1262, p243, p359, p1085, p1065-p1067, p1068, p695.
+- File chosen by hand (`comp_pins.tsv`): p410, p882, p1175, p1237, p1252, p1141, p1151, p1152, p1161, p1193, p596, p930, p1147, p1153, p782, p540.
 - Read by hand because the detector says blank: p14-p23, p25, p119, p120, p122-p125, p28, p32-p35, p489-p498, p29, p904-p910, p328, p357,
-  p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind).
-- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109.
+  p36, p73, p75, p06, p76, p134, p135, p324, p343, p137, p1146 (one of a kind), p201 (its BOM is a PDF).
+- The detector now gets these right by itself, so the hand text can go at the next re-run: p07, p08, p74, p1109. (p918's went at v29, 2026-12-23.)
 
 Other hand tables: `photo-excludes.tsv`, `photo-includes.tsv`, `panel-includes.tsv`.
 

@@ -46,7 +46,8 @@ Row 1 is the header. **Row 2 is a legend row** defining the base vocabulary
   `data/photo-excludes.tsv`. Known misses: colourful 2D layout plots and some panel renders (~5%).
   **`build guide`** (d, 2026-09-26 17:11; 13th column) = links to build-guide documents (pdf/md/html/txt/docx
   named or filed as build / assembly / construction / instructions / how-to / soldering; not READMEs, BOMs,
-  schematics, user manuals or anything under firmware/software folders) plus ONE `/tree/` link per folder
+  schematics, user manuals or anything under firmware/software folders; a guide elsewhere in the repo counts when its path
+  names the module, d 2026-12-22) plus ONE `/tree/` link per folder
   of build-step photos (a build / assembly / kit / steps folder, or 4+ numbered images beside a build
   document). Those step photos are not repeated in `photo`; "assembled" folders are finished-module
   photos and stay in `photo`. **Except a step image whose name contains finished / finish / complete(d) /
@@ -334,6 +335,17 @@ drawn extent (`%%HiResBoundingBox`; padded by half the outline stroke, so .ai wi
 N x 5.08 mm), the ArtBox, the MediaBox (artboard). The drawn extent comes first: Peaks' ArtBox reads 14HP from
 annotations, its drawn extent the true 8HP. Several .ai panels of different widths in one row still give `HP ?`.
 
+**Detector v30** (d, 2026-12-23: 'this is a bug'): **parts drawn in two board files count once.** A board (KiCad, Eagle, EasyEDA) whose parts are on
+another counted board of the module is left out: a copy of the board, or the halves beside the whole design. `data/board_copies.py` compares the
+parts, never the file names; its rule and the measurements behind it are at its top. The basis names what was left out and where its parts are:
+`[parts already on a counted board, not counted: board-A.brd (on board.brd)]`, and the audit queues the row for review. The larger board stays, so
+an experimental version with extra parts wins over the real one: pin such a row in `data/comp_pins.tsv` (p540). Test: `python3 data/board_copies_test.py`.
+
+**Detector v29** (d, 2026-12-23): KiCad footprint names and references that hold a space are read in full. The reader stopped at the
+first space, so 'control board:DIL16' was only 'control' and STRACHEY (p275) had 2 DIP chips instead of 12. `kicad_parts.py`, the parts
+table and the generated parts lists now share one function, `footprint_texts()` in `derive_bom.py`. Every KiCad row was re-run.
+Test after a change to either: `python3 data/kicad_parts_test.py`.
+
 **Detector v28** (2026-12-20; found while combining v27 with star top-up 3; every classifier path re-run, 0 verdict changes among the old
 rows, SMD -> both on p1207, p1208, p1209, p1229, p1233): (1) `SMDIP-4` / `SMDIP-6` (gull-wing optocouplers) are SMD parts where only the
 name is known; the `DIP` test had matched inside the word. (2) A footprint's **library name is tested apart from its own name**, and only
@@ -356,7 +368,7 @@ already refused THT for a panel-only board with SMD panel parts). Dev boards (Pi
 parts whatever their pads - they go on with pin headers.
 **So are other plug-in boards** (d, 2026-12-22: 'like panel hardware, not be counted towards the THT/SMD verdict'): a small ready-made
 board that goes on with pin headers - a noise board, a 'brain' board, a sensor carrier - in the same test. DC-DC bricks stay parts.
-Decided for detector v29; v28 still counts them (GitHub issue #4).
+Decided, not built yet: v29 still counts them (GitHub issue #4).
 
 **A through-hole part whose package does not say DIP/SIP is one THT part, never a THT IC** (user, on p1111's 7-segment
 display: such a part never decides SMD vs both) - DC-DC bricks, tubes and unnamed U parts count toward the 5.
@@ -419,6 +431,8 @@ no options and no detector change must report 0 changed verdicts.
   `data/comp_pins.tsv`: a search would pool other boards into them. Change such a row's files with a line in `comp_pins.tsv`.
 - `KEPT` / `FAILED` rows were not judged and keep their old stamp: a recorded file is missing or its name is there twice, or a row
   that recorded no files now has some. After a detector change `generate.py` refuses them until each is settled, as above.
+- **Modules judged by hand are checked too** (d, 2026-12-23: 'ok sure, check them with the new scripts'): `HAND` lines compare the detector's answer with the
+  person's and never change it. Look at every `DIFFERENT` one. Known ones: p1202 and p1215 (board holds only a template), p1262 (printed size guide).
 - Superseded files are never passed on as recorded files (without the newer one beside them they would count, p705); their
   `[superseded, not counted: ...]` note is carried over.
 
@@ -429,14 +443,15 @@ follow-up; revisions set aside already get their own flag. The three cases: REVI
 counts, the rest named as superseded; VARIANTS (SMD/THT) -> one row per variant; SUB-BOARDS (main +
 ctrl) -> pooled into one row. `data/multiboard.tsv` holds a filename guess per folder.
 
-**After ANY change to the detector, re-run it over every affected row and bump
-`detector_version`.** Mixing results from two script versions once shipped a wrong value at
-`Strong` confidence — worse than a blank, and invisible. `generate.py` now refuses stale rows.
+**Raise `detector_version` when a change to the detector gives any row another verdict or other counts** (d, 2026-12-22). Find that
+out by running it, not by reasoning: the test set, and every row the change can touch. If nothing differs, keep the version and say
+in the commit what was run. If you can't tell which rows it can touch, run them all. Mixing results from two script versions once
+shipped a wrong value at `Strong` confidence — worse than a blank, and invisible. `generate.py` refuses stale rows.
 **Per-row stamps** (d, 2026-10-23: 1,000+ stamp-only changes per upgrade hid the real ones): `detector_version` is
 the version a row was **last actually run at**. `rerun_rows.py` stamps only the rows it ran (never a row whose run
 ended in "fetch failed" - that row is kept as it was). Each new version adds one line to `CHANGED_PATHS` in
 `generate.py` naming the detector paths it changed (a regex on the start of `comp_basis`); `generate.py` refuses a
-row only when a version newer than its stamp changed that row's path. So: bump the version, write its
+row only when a version newer than its stamp changed that row's path. When you raise the version, write its
 `CHANGED_PATHS` line honestly (if unsure, it changed every path), then re-run every row the check refuses.
 
 ## CPL / SMT-assembly readiness (audit, read-only)
@@ -545,7 +560,7 @@ as a module, it is **never silently skipped**: it goes to the `REVIEW` bucket of
   Several small fixes can share the next full run; it comes before their results change the table. There is no time limit on checks: keep them
   quick while building, thorough when it matters. **The fixed set is `data/test-rows.tsv`** (2026-12-22): 100 modules of every kind of
   source file, each with the reason it is in the set. Run it with `docker/run.sh python3 data/rerun_rows.py --test-set`; it must report 0
-  changed verdicts (`HELD` on p243, p359, p918 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
+  changed verdicts (`HELD` on p243, p359 and p1085 is normal). It took 4 min 20 s in two halves side by side (add `--part=0/2` and
   `--part=1/2`; two at most on this Mac). It holds no expected answers: a run is compared with `data/modules.tsv`. When a module that isn't
   in the set shows a new fault, add it with its reason. Say in the report which modules were run.
 
@@ -574,17 +589,26 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   finds **more than ~15 modules**, or folders the detector does not recognise (modules under
   an unexpected wrapper, module text outside a README), **say so before starting** — e.g.
   "elektrophon: 22 modules in `src/`, descriptions in `index.rmd`". A heads-up, not a stop.
+- **One session is the coordinator; d says which one** (d, 2026-12-23).
+  - The coordinator keeps track of the work and starts a session for each new job. Its instructions to that session contain what d asked for; the
+    coordinator's own ideas go to d as questions.
+  - Every other session stays with its own job. If a different subject comes up there, the session may take a quick look, but doesn't research it in depth.
+  - The coordinator automatically receives the last message of each answer from the sessions it started. It learns of anything else only when d or a session
+    tells it.
+  - When a different subject reaches the coordinator, it answers the question, records it or starts a session for it. It doesn't do long research itself.
 - **How work gets merged, pushed and closed** (agreed with d, 2026-12-22). A job has its own session and branch and ends with: branch, commits, how it was
   checked, what is left. It doesn't merge, push or change issues. The coordinating session reviews the branch, merges it in a throwaway copy, runs a
   short check there and asks d for the merge, the push and the issue to close. After d's yes: merge, make sure the result is identical to the tested copy (only
   if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
-- **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22: 'let's not push to the website until a full check is run,
-  and lets not run the full check until substantial work has been done to warrant that').
+- **Full checks are a normal part of the work** (d, 2026-12-23). Run one when finished work is ready for `main`. A full check means: every module re-run with
+  0 unexplained changes (`data/rerun_rows.py`), all tests pass (`data/*_test.py`) and the table builds (`data/generate.py`). It doesn't update panels, photos,
+  generated BOMs or the parts table.
+- **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
   version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
-  So a push normally goes to the work branch only. After a full check (every module re-run, 0 unexplained changes; tests pass; the table builds) `main` moves to
+  So a push normally goes to the work branch only. After a full check `main` moves to
   exactly the commit that was checked, and the website is then updated from `main`. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
 - **Recheck the 'for now' exclusions at every star-list top-up** (d, 2026-12-20): run `python3 data/recheck.py`. It asks
@@ -699,6 +723,11 @@ BOM presence is unremarkable and gets no CSV column.
 `Mouser cart`, `Tayda cart`, ...) and the row gets `bom` = y. `data/readme_links.py` writes them there itself: it owns only
 the lines whose basis starts "from README (readme_links.py): " and never touches other lines (hand-added carts stay).
 
+**BOMs that aren't a BOM file in the module's folder** (d, 2026-12-22, issue 22): in a README, a build guide, a drawing, a Google Sheet, a table named after
+its board. `docker/run.sh python3 data/find_boms.py [--ids=p1]` lists where to look for modules without a BOM; `cards.py` shows the same for new modules
+('OPEN THIS (BOM?)'). **Open each one before linking it**: is it a parts list, for this module and this version of the board? Then add it to
+`data/bom-links.tsv`, saying what differs from the board. A BOM that is a file of the repo also sets `bom` = y.
+
 **BOMs generated from the schematic** (d, 2026-09-28 19:01) - for rows whose repo ships NO BOM file. `data/derive_bom.py`
 reads the board's root KiCad schematic(s) (.kicad_sch, or KiCad 4/5 .sch; sub-sheets followed, multi-instance sheets
 counted per instance) at the pinned SHA and writes `data/derived-boms/<id>.tsv`: board, qty, references, value,
@@ -714,6 +743,11 @@ disagree - ...` naming the references that differ. Rows with no BOM file and a K
 board were all run on 2026-09-28 (85 + elektrophon 15 = 100; 88 match their board, 12 carry the warning).
 First use: spielhuus/elektrophon (15 rows), whose own index.rmd builds each module's BOM from main/mount
 schematics + lib/partlist.yaml; checked against its 3 shipped BOM.md files (resonanz: all 133 parts identical).
+
+**BOMs generated from Eagle and EasyEDA files** (d, 2026-12-22) - the same for rows without a BOM whose `comp_basis` names such files: `python3
+data/derive_board_bom.py --ids=p1,p2` writes the list and its `data/bom-links.tsv` lines (how: top of the script). The parts count it prints must agree
+with the detector's; find out why before using a list that doesn't. Run it again when the row's pinned commit or counted files change. A designer's
+own list is linked beside the generated one, never instead of it (d, 2026-12-22): open it first and say in its line what it leaves out.
 
 **The parts table** (user, 2026-10-24; design in STATE.md "Parts table"). `data/part_observations.py` records what every
 source in a row's scope states about its parts - KiCad board and root schematic, Eagle .brd, EasyEDA PCB / schematic JSON,

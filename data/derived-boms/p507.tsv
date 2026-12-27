@@ -1,0 +1,4 @@
+board	qty	references	value	footprint
+chromatic_drum_gate_sync	12	G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12	THONKICONNNEW	MusicThingModular:WQP-PJ301M-12_JACK
+chromatic_drum_gate_sync	1	MCU	TEENSY_3.1-3.2_DIL	Teensy_3_and_LC_Series_Boards_v1.4:TEENSY_3.0-3.2&LC_DIL
+chromatic_drum_gate_sync	12	R1, R3, R5, R7, R9, R11, R13, R15, R17, R19, R21, R23	1k	rcl:0207/7

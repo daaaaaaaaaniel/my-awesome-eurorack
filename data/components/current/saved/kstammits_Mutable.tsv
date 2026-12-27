@@ -1,0 +1,468 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C1,C2	2	10u	beads_v51:C0805																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C3,C4,C6,C7,C16,C18,C28,C29	8	10u	beads_v51:C0603																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C5,C9,C12,C13,C14,C15,C21,C22,C25,C26,C27,C30,C33,C36,C41,C42,C45,C46,C47,C48,C50,C52,C53,C56,C58,C61,C62,C63,C65,C67,C68,C70,C71	33	100n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C8,C11,C19	3	1.0n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C10,C17,C66,C69,C72	5	2.2u	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C20,C23,C24	3	2.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C31,C32,C37,C40	4	220p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C34,C35	2	2.2n	beads_v51:C0603																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C38,C39,C64	3	1.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C43,C44	2	680p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C49,C51	2	330p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C54,C55,C59	3	47u	beads_v51:C0805																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	C57,C60	2	18p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	D1,D2	2	1N5819HW	beads_v51:SOD123															en products detail diodes incorporated 1N5819HW 7 F 814970	shottkey power inlet				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	D3	1	BAT54S	beads_v51:SOT23															en products detail onsemi BAT54SLT1G 918317	shottkey pair for 3v3 protection				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15	12	16V	beads_v51:0603															en products detail yageo SMBJ16CA TR13 13689531	ESD 16V zener				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC1	1	MCP16311MS	beads_v51:MSOP-8															en products detail microchip technology MCP16311T E MS 4079992	buck regulator				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC2,IC4	2	MCP6004	beads_v51:TSSOP14_065															en products filter linear amplifiers instrumentation op amps buffer amps 687 s N4IgTCBcDaILYGMAOA2ADGgLCAugXyA	3v3 opamp				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC3	1	LM4040B10	beads_v51:DBZ_R-PDSO-G3															en products filter power management pmic voltage reference 693 s N4IgTCBcDaIDYFsAsAGVAjAjCkBdAvkA	10v reference				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC5	1	LD2981ABU33	beads_v51:SOT89															en products detail stmicroelectronics LD2981ABU33TR 591626	IC REG LINEAR 3.3V 100MA SOT89-3				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC6	1	UA78MDCY05	beads_v51:SOT223																5v reg				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC7	1	PCM3060	beads_v51:TSSOP28															en products detail texas instruments PCM3060PWR 1900019	CODEC				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC8	1	4051PW	beads_v51:TSSOP16_065															en products filter interface analog switches multiplexers demultiplexers 747 s N4IgTCBcDaICwAYCsBGADgdxAXQL5A	8-1 mux				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC9,IC10	2	NJM2068	beads_v51:TSSOP08															en products filter instrumentation op amps buffer amps 687 s N4IgTCBcDaIHYCsC2YAMA2AHCAugXyA	dual opamp				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	IC11	1	STM32H743VIT6	beads_v51:TQFP100															en products detail stmicroelectronics STM32H743VIT6 7809237					
+kstammits/Mutable	Beads/beads_v51.csv	BOM	J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12	12	PJ301_THONKICONNTME	beads_v51:WQP_PJ_301M_TME																jack				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	JP1	1	M05X2SHD	beads_v51:2X5-SHROUDED																power inlet				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	JP2	1	M04PTH	beads_v51:1X04																programming header				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	JP3	1	M02PTH	beads_v51:1X02																rxtx header				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	L1,L2,L5,L6,L7,L11,L12	7	1k@1MHz	beads_v51:0603																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	L3	1	15u/0.73A	beads_v51:R1210																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	L4	1	1u/0.75A	beads_v51:R1210																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	LED1	1	ASMB-KTF0-0A306	beads_v51:PLCC-4-2220																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	LED2,LED3,LED4,LED5	4	INL-3AW30	beads_v51:LED3MM																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	Q1	1	8MHz	beads_v51:CTS406																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R1,R4	2	39	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R2,R3,R90	3	220	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R5,R11,R14,R15,R17,R36,R49,R68,R70,R75,R80,R81,R82,R83,R84	15	10k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R6	1	31.6k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R7,R22,R23,R44,R45	5	10kB	beads_v51:ALPS_POT_VERTICAL_PS																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R8,R21,R29,R33,R35,R38,R78,R79,R87,R88	10	100k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R9,R12,R18,R19,R30	5	33k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R10,R20,R56,R57,R58,R59	6	1.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R13,R16,R28	3	200k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R24,R25,R26,R27,R67,R69,R91,R92,R93,R94	10	2.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R31,R40,R41	3	20k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R32,R37	2	33	beads_v51:R1206																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R34,R39,R42	3	120k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R43,R46,R62,R63,R64,R65,R66	7	10kB	beads_v51:ALPS_POT_NARROW																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R47,R89,R95	3	100	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R48	1	220k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R50,R51,R52,R53,R73,R74	6	12k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R54,R55,R60,R61	4	30k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R71,R72	2	8.2k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R76,R77	2	1.0k	beads_v51:R0603																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	R85,R86	2	1.0M	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	SW1,SW2	2	LP4OA1PBCT	beads_v51:LP4OA1PBCT																				
+kstammits/Mutable	Beads/beads_v51.csv	BOM	SW3,SW4	2	TAC_SWITCHSMD_JLEAD	beads_v51:TACTILE_SWITCH_SMD_JLEAD																				
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R53, R52, R74, R51, R73, R50	6	12k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R87, R29, R33, R8, R21, R35, R38, R78, R79, R88	10	100k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C37, C32, C40, C31	4	220p	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R80, R36, R11, R75, R68, R17, R14, R84, R82, R15, R5, R83, R81, R49, R70	15	10k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C25, C21, C50, C41, C5, C52, C33, C22, C12, C48, C36, C27, C26, C30, C9, C45, C42, C15, C14, C13, C47, C46	22	100n	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R3, R2	2	220	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R25, R27, R24, R69, R26, R67	6	2.0k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R34, R39, R42	3	120k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	D9, D8, D15, D10, D4, D5, D7, D13, D6, D14, D12, D11	12	16V	0603	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R28, R13, R16	3	200k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C49, C51	2	330p	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC6	1	UA78M05DCY	SOT223	4	0	yes			top									Small Outline Transistor					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	L3	1	15u/0.73A	R1210	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R10, R58, R20, R56, R57, R59	6	1.0k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R40, R31, R41	3	20k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	L1, L5, L2, L12, L6	5	1k@1MHz	0603	2	0	yes			top									Multilayer SMD					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R61, R54, R60, R55	4	30k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R7, R45, R22, R44, R23	5	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	J3, J6, J7, J11, J9, J5, J1, J4, J10, J2, J12, J8	12	PJ301_THONKICONNTME	WQP_PJ_301M_TME	0	3	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top									Diode					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R19, R9, R18, R12, R30	5	33k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C44, C43	2	680p	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC4, IC2	2	MCP6004	TSSOP14_065	14	0	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C34, C35	2	2.2n	C0603	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R72, R71	2	8.2k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	SW2, SW1	2	LP4OA1PBCT	LP4OA1PBCT	0	8	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC7	1	PCM3060	TSSOP28	28	0	yes			top									28-Lead TSSOP Package\n\nRU-28					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R64, R46, R66, R43, R63, R62, R65	7	10kB	ALPS_POT_NARROW	0	5	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC1	1	MCP16311MS	MSOP-8	8	0	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C16, C28, C4, C6, C29, C18, C3, C7	8	10u	C0603	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R4, R1	2	39	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C24, C20, C23	3	2.2n	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	LED5, LED4, LED2, LED3	4	INL-3AW30	LED3MM	0	2	yes			top									LED\n\n3 mm, round					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC8	1	4051PW	TSSOP16_065	16	0	yes			top									14-Lead Plastic Thin Shrink Small Outline (ST) - 4.4 mm Body  TSSOP\n\nSource: http://ww1.microchip.com/downloads/en/DeviceDoc/40039E.pdf					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C19, C8, C11	3	1.0n	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	D3	1	BAT54S	SOT23	3	0	yes			top									DIODE					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	SW3, SW4	2		TACTILE_SWITCH_SMD_JLEAD	4	0	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R86, R85	2	1.0M	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	U$1	1		VLP-XXX-X	0	0	no			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	LED1	1	ASMB-KTF0-0A306	PLCC-4-2220	4	0	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C1, C2	2	10u	C0805	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	L4	1	1u/0.75A	R1210	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C38, C39	2	1.2n	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R48	1	220k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC5	1	LD2981ABU33	SOT89	4	0	yes			top									SOT98 PK (R-PDSO-G3)\n\nSource: http://focus.ti.com/lit/ds/symlink/ua78l05.pdf					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R32, R37	2	33	R1206	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C17, C10	2	2.2u	C0402	2	0	yes			top									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R76, R77	2	1.0k	R0603	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC3	1	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top									DBZ (R-PDSO-G3) SOT-23\n\nSource: http://focus.ti.com/lit/ds/slcs146e/slcs146e.pdf					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC10, IC9	2	NJM2068	TSSOP08	8	0	yes			top														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R6	1	31.6k	R0402	2	0	yes			top									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	JP1	1	M05X2SHD	2X5-SHROUDED	0	10	yes			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C57, C60	2	18p	C0402	2	0	yes			bottom									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C54, C55, C59	3	47u	C0805	2	0	yes			bottom									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R95, R89, R47	3	100	R0402	2	0	yes			bottom									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C65, C58, C61, C68, C71, C56, C63, C53, C62, C67, C70	11	100n	C0402	2	0	yes			bottom									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	JP3	1		1X02	0	2	yes			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R92, R94, R91, R93	4	2.0k	R0402	2	0	yes			bottom									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	JP2	1		1X04	0	4	yes			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	IC11	1	STM32H743VIT6	TQFP100	100	0	yes			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	L7, L11	2	1k@1MHz	0603	2	0	yes			bottom									Multilayer SMD					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C69, C66, C72	3	2.2u	C0402	2	0	yes			bottom									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	C64	1	1.2n	C0402	2	0	yes			bottom									CAPACITOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	U$2	1		ROHS_BIG	0	0	no			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	U$4	1		CE_MEDIUM	0	0	no			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	U$3	1		FCC_MEDIUM	0	0	no			bottom														
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	R90	1	220	R0402	2	0	yes			bottom									RESISTOR					
+kstammits/Mutable	Beads/beads_v51.kicad_pcb	board	Q1	1	8MHz	CTS406	4	0	yes			bottom									Model 406 6.0x3.5mm Low Cost Surface Mount Crystal\n\nSource: 008-0260-0_E.pdf					
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C1,C2	2	10u	beads_v51:C0805																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C3,C4,C6,C7,C16,C18,C28,C29	8	10u	beads_v51:C0603																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C5,C9,C12,C13,C14,C15,C21,C22,C25,C26,C27,C30,C33,C36,C41,C42,C45,C46,C47,C48,C50,C52,C53,C56,C58,C61,C62,C63,C65,C67,C68,C70,C71	33	100n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C8,C11,C19	3	1.0n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C10,C17,C66,C69,C72	5	2.2u	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C20,C23,C24	3	2.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C31,C32,C37,C40	4	220p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C34,C35	2	2.2n	beads_v51:C0603																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C38,C39,C64	3	1.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C43,C44	2	680p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C49,C51	2	330p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C54,C55,C59	3	47u	beads_v51:C0805																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	C57,C60	2	18p	beads_v51:C0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	D1,D2	2	1N5819HW	beads_v51:SOD123															en products detail diodes incorporated 1N5819HW 7 F 814970	shottkey power inlet				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	D3	1	BAT54S	beads_v51:SOT23															en products detail onsemi BAT54SLT1G 918317	shottkey pair for 3v3 protection				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	D4,D5,D6,D7,D8,D9,D10,D11,D12,D13,D14,D15	12	16V	beads_v51:0603															en products detail yageo SMBJ16CA TR13 13689531	ESD 16V zener				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC1	1	MCP16311MS	beads_v51:MSOP-8															en products detail microchip technology MCP16311T E MS 4079992	buck regulator				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC2,IC4	2	MCP6004	beads_v51:TSSOP14_065															en products filter linear amplifiers instrumentation op amps buffer amps 687 s N4IgTCBcDaILYGMAOA2ADGgLCAugXyA	3v3 opamp				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC3	1	LM4040B10	beads_v51:DBZ_R-PDSO-G3															en products filter power management pmic voltage reference 693 s N4IgTCBcDaIDYFsAsAGVAjAjCkBdAvkA	10v reference				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC5	1	LD2981ABU33	beads_v51:SOT89															en products detail stmicroelectronics LD2981ABU33TR 591626	IC REG LINEAR 3.3V 100MA SOT89-3				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC6	1	UA78MDCY05	beads_v51:SOT223																5v reg				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC7	1	PCM3060	beads_v51:TSSOP28															en products detail texas instruments PCM3060PWR 1900019	CODEC				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC8	1	4051PW	beads_v51:TSSOP16_065															en products filter interface analog switches multiplexers demultiplexers 747 s N4IgTCBcDaICwAYCsBGADgdxAXQL5A	8-1 mux				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC9,IC10	2	NJM2068	beads_v51:TSSOP08															en products filter instrumentation op amps buffer amps 687 s N4IgTCBcDaIHYCsC2YAMA2AHCAugXyA	dual opamp				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	IC11	1	STM32H743VIT6	beads_v51:TQFP100															en products detail stmicroelectronics STM32H743VIT6 7809237					
+kstammits/Mutable	Beads/beads_v51.ods	BOM	J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12	12	PJ301_THONKICONNTME	beads_v51:WQP_PJ_301M_TME																jack				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	JP1	1	M05X2SHD	beads_v51:2X5-SHROUDED																power inlet				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	JP2	1	M04PTH	beads_v51:1X04																programming header				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	JP3	1	M02PTH	beads_v51:1X02																rxtx header				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	L1,L2,L5,L6,L7,L11,L12	7	1k@1MHz	beads_v51:0603																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	L3	1	15u/0.73A	beads_v51:R1210																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	L4	1	1u/0.75A	beads_v51:R1210																ferrite bead				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	LED1	1	ASMB-KTF0-0A306	beads_v51:PLCC-4-2220																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	LED2,LED3,LED4,LED5	4	INL-3AW30	beads_v51:LED3MM																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	Q1	1	8MHz	beads_v51:CTS406																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R1,R4	2	39	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R2,R3,R90	3	220	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R5,R11,R14,R15,R17,R36,R49,R68,R70,R75,R80,R81,R82,R83,R84	15	10k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R6	1	31.6k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R7,R22,R23,R44,R45	5	10kB	beads_v51:ALPS_POT_VERTICAL_PS																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R8,R21,R29,R33,R35,R38,R78,R79,R87,R88	10	100k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R9,R12,R18,R19,R30	5	33k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R10,R20,R56,R57,R58,R59	6	1.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R13,R16,R28	3	200k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R24,R25,R26,R27,R67,R69,R91,R92,R93,R94	10	2.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R31,R40,R41	3	20k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R32,R37	2	33	beads_v51:R1206																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R34,R39,R42	3	120k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R43,R46,R62,R63,R64,R65,R66	7	10kB	beads_v51:ALPS_POT_NARROW																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R47,R89,R95	3	100	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R48	1	220k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R50,R51,R52,R53,R73,R74	6	12k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R54,R55,R60,R61	4	30k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R71,R72	2	8.2k	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R76,R77	2	1.0k	beads_v51:R0603																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	R85,R86	2	1.0M	beads_v51:R0402																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	SW1,SW2	2	LP4OA1PBCT	beads_v51:LP4OA1PBCT																				
+kstammits/Mutable	Beads/beads_v51.ods	BOM	SW3,SW4	2	TAC_SWITCHSMD_JLEAD	beads_v51:TACTILE_SWITCH_SMD_JLEAD																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	SW1, SW2	2	LP4OA1PBCT	beads_v51:LP4OA1PBCT																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	LED5, LED4, LED3, LED2	4	INL-3AW30	beads_v51:LED3MM																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R87, R85, R88, R86, R82, R84, R83, R91	8	2.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R90, R89	2	39	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	SW4, SW3	2	TAC_SWITCHSMD_JLEAD	beads_v51:TACTILE_SWITCH_SMD_JLEAD																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	LED1	1	ASMB-KTF0-0A306	beads_v51:PLCC-4-2220																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C61, C62	2	10u	beads_v51:C0805																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R92, R93	2	33	beads_v51:R1206																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C60, C68, C15, C14, C50, C46, C59, C52, C47, C48, C55, C53, C57, C56, C54, C49, C51, C5, C3, C12, C13, C6, C9, C11, C8	25	100n	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C64, C71, C66, C67, C63, C72	6	10u	beads_v51:C0603																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	L9	1	15u/0.73A	beads_v51:R1210																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C69	1	100n	beads_v51:C0402															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC10	1	MCP16311MS	beads_v51:MSOP-8																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC8	1	LM4040B10	beads_v51:DBZ_R-PDSO-G3								LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882							
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC11	1	LD2981ABU33	beads_v51:SOT89																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C65, C70	2	2.2u	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R94	1	31.6k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	D3, D2	2	1N5819HW	beads_v51:SOD123																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	L8	1	1u/0.75A	beads_v51:R1210																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	L4, L5, L7, L6, L3, L1, L2	7	1k@1MHz	beads_v51:0603																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R95, R23, R22, R21, R10, R11, R51, R55, R53, R54, R50, R52, R1, R39, R42, R41, R34, R35, R2	19	10k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	JP2	1	M05X2SHD	beads_v51:2X5-SHROUDED																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC9	1	UA78MDCY05	beads_v51:SOT223																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R15, R17, R29, R25, R13, R27, R48, R49, R40, R33	10	100k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	D1	1	BAT54S	beads_v51:SOT23																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	J3, J6, J4, J2, J5, J1, J9, J10, J8, J7, J12, J11	12	PJ301_THONKICONNTME	beads_v51:WQP_PJ_301M_TME																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC2, IC3, IC2	3	MCP6004	beads_v51:TSSOP14_065																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C18, C17, C21	3	2.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R32, R19, R20	3	20k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C20, C16, C19	3	1.0n	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R26, R12, R24	3	200k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R16, R14, R28	3	120k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R30, R18, R31, R44, R38	5	33k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	#FRAME2, #FRAME6	2	A4L-LOC																					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C22, C23, C33, C39, C38, C34, C37	7	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC4, IC6	2	NJM2068	beads_v51:TSSOP08																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C26, C27, C28, C29	4	1nF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C31, C30	2	10uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R46, R45	2	1.0M	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C25, C24	2	470p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R56, R57	2	2.2k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC7	1	4051PW	beads_v51:TSSOP16_065																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R79, R76, R73, R70, R81	5	10kB	beads_v51:ALPS_POT_VERTICAL_PS																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R75, R71, R77, R72, R74, R78, R80	7	10kB	beads_v51:ALPS_POT_NARROW																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C58	1	1.2n	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C1, C4, C2	3	2.2u	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R6, R5, R7	3	100	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC1	1	STM32H743VIT6	beads_v51:TQFP100																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	JP4	1	M02PTH	beads_v51:1X02																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	JP1	1	M04PTH	beads_v51:1X04																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	Q2	1	8MHz	beads_v51:CTS406																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R8, R9, R4	3	220	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C10, C7	2	18p	beads_v51:C0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R43, R37, R63, R64, R66, R67	6	1.0k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R3	1	220k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R61, R65, R60, R62	4	30k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R36, R58, R47, R59	4	12k	beads_v51:R0402																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	IC5	1	PCM3060	beads_v51:TSSOP28																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C44, C45, C42, C43	4	220p	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C40, C41	2	2.2n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	R69, R68	2	1.0k	beads_v51:R0603																				
+kstammits/Mutable	Beads/toplevel.kicad_sch	schematic	C32, C36, C35	3	10uF	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	R10, R24, R25	3	1K	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady v1.0 2022-05-01		output dropper, could go down to 10R				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	R26, R27, R28	3		1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady v1.0 2022-05-01		bright, 10K would be very dim				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	R1	1	3K3	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady v1.0 2022-05-01		Vref current supply				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	R2, R3, R4, R5, R6, R7, R8, R9, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23	21	100K	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady v1.0 2022-05-01		logic - all other resistors				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	C1, C5, C6, C7, C10,																	SHADY is Mutable Shades in THT by karltron.com/shady v1.0 2022-05-01						
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	C11, C12	7		Cap Disc Ceramic																decoupling				the quantity is 7, but there are 2 references
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	C4, C8, C9	3	22pF	Cap Disc Ceramic																opamp stabilization, could use 47pF				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	D4, D5	2	1N5819																	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	J11	1		Euro Power Header PinHeader_2x05_P2.54mm_Vertical																prefer shrouded				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	U1, U2, U3	3	TL074	Package_DIP:DIP-14_W7.62mm_Socket																				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	C2, C3	2	10u	THT:CP_Radial_D5.0mm																power reservoir. FOLD UP				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	Q1	1	LM4040-B10	TO-92 10V ref															lit ds symlink lm4040 n pdf	http://www.ti.com/lit/ds/symlink/lm4040-n.pdf				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	J9, J10	2		Conn_01x10_Female PinHeader_1x10_P2.54mm_Vertical																rear board connection, near power				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	J7, J8	2	Conn_01x10_Male	PinHeader_1x10_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	RV1, RV2, RV3	3	B10K																	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	SW1, SW2, SW3	3	SW_SPDT																	not to overheat the little pins				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	J1, J2, J3, J4, J5, J6	6	JACK_2P	europi:Thonkiconn																mono switching PJ-3001F				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	D1, D2, D3	3	LED_D5.0mm	BIPOLAR 2-pin, any colors,																hole.				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	JP1, JP2, JP3	3	Pin_1x03_P2.54mm	right angle !																position.				
+kstammits/Mutable	Shades/Shady.101.bomguide.pdf	BOM	when reassembling, make sure C4 is on top and C12 is on bottom.																							
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C1		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C2		10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C3		10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C4		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C5		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C6		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C7		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C8		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C9		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C10		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C11		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C12		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D1		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D2		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D3		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D4		1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D5		1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J1		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J2		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J3		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J4		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J5		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J6		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J7		Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J8		Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J9		Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J10		Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J11		Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	JP1		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	JP2		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	JP3		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	Q1		LM4040B10	Package_TO_SOT_THT:TO-92_Inline_Wide														Individual Components:	lit ds symlink lm4040 n pdf					
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R1		3K3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R2		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R3		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R4		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R5		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R6		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R7		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R8		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R9		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R10		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R11		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R12		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R13		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R14		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R15		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R16		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R17		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R18		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R19		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R20		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R21		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R22		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R23		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R24		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R25		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R26		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R27		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R28		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	RV1		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	RV2		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	RV3		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	SW1		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	SW2		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	SW3		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	U1		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	U2		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	U3		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R10, R24, R25	3	1K	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		output dropper, could go down to 10R				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R26, R27, R28	3	3K3 or 1K to 10K	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		LED brightness,  1K is quite bright, 10K would be very dim				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R1	1	3K3	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		Vref current supply				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	R2, R3, R4, R5, R6, R7, R8, R9, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23	21	100K	1/4W Resistor														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		logic    -   all other resistors				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C1, C5, C6, C7, C10, C11, C12	7	100n	Cap Disc Ceramic														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		decoupling				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C4, C8, C9	3	22pF	Cap Disc Ceramic														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		opamp stabilization, could use 47pF				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D4, D5	2	1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J11	1	Euro Power Header	PinHeader_2x05_P2.54mm_Vertical														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		prefer shrouded				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	U1, U2, U3	3	TL074	Package_DIP:DIP-14_W7.62mm_Socket														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01	lit ds symlink tl071 pdf	http://www.ti.com/lit/ds/symlink/tl071.pdf				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	C2, C3	2	10u	THT:CP_Radial_D5.0mm														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		power reservoir.  FOLD UP				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	Q1	1	LM4040-B10	TO-92  10V ref														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01	lit ds symlink lm4040 n pdf	http://www.ti.com/lit/ds/symlink/lm4040-n.pdf				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J9, J10	2	Conn_01x10_Female	PinHeader_1x10_P2.54mm_Vertical														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		rear board connection, near power				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J7, J8	2	Conn_01x10_Male	PinHeader_1x10_P2.54mm_Vertical														SHADY is Mutable Shades in THT by karltron.com/shady  v1.0  2022-05-01		front board connection				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	RV1, RV2, RV3	3	B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Affix faceplate and align steps 15-17 carefully before soldering						
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	SW1, SW2, SW3	3	SW_SPDT	SPDT_Tayda "A-5111"														Affix faceplate and align steps 15-17 carefully before soldering		slide switch 1P2T, be gentle not to overheat the little pins				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	J1, J2, J3, J4, J5, J6	6	JACK_2P	europi:Thonkiconn														Affix faceplate and align steps 15-17 carefully before soldering		mono switching  PJ-3001F				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	D1, D2, D3	3	LED_THT LED_D5.0mm	BIPOLAR 2-pin, any colors, 														reopen faceplate to work on LEDs, but reassemble before soldering		tricky to maneuver in, double check they haven't shorted to the jack pins.  Long leg square hole. 				
+kstammits/Mutable	Shades/Shady.101.bomguide.xlsx	BOM	JP1, JP2, JP3	3	Pin_1x03_P2.54mm	right angle !														reopen faceplate to work on LEDs, but reassemble before soldering		jumper for 10/5V, check they aren't touching switches' pins. Put the jumper on to help position.				
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C1		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C2		10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C3		10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C4		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C5		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C6		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C7		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C8		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C9		22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C10		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C11		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	C12		100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	D1		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	D2		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	D3		BIPOLAR	LED_THT:LED_D5.0mm														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	D4		1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	D5		1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J1		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J2		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J3		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J4		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J5		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J6		JACK_2P	europi:Thonkiconn														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J7		Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J8		Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J9		Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J10		Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	J11		Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	JP1		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	JP2		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	JP3		Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	Q1		LM4040B10	Package_TO_SOT_THT:TO-92_Inline_Wide														Individual Components:	lit ds symlink lm4040 n pdf					
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R1		3K3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R2		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R3		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R4		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R5		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R6		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R7		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R8		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R9		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R10		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R11		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R12		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R13		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R14		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R15		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R16		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R17		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R18		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R19		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R20		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R21		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R22		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R23		100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R24		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R25		1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R26		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R27		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	R28		33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	RV1		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	RV2		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	RV3		B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	SW1		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	SW2		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	SW3		SW_SPDT	Cust:SPDT_Tayda-A5111														Individual Components:						
+kstammits/Mutable	Shades/Shady.101.csv	BOM	U1		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.101.csv	BOM	U2		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.101.csv	BOM	U3		TL074	Package_DIP:DIP-14_W7.62mm_Socket														Individual Components:	lit ds symlink tl071 pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	G1, G2	2	Logo_Open_Hardware_Small	Symbol:snail4.sm	0	0	no	THT		top														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	G***	1	LOGO	Symbol:snail4	0	0	no	THT		top														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	REF**, REF**	2	MountingHole_3.2mm_M3_Pad	MountingHole:MountingHole_3.2mm_M3_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	C3, C2	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	REF**, REF**, REF**	3	MountingHole_8.4mm_M8_Pad	MountingHole:MountingHole_8.4mm_M8_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 8.4mm, M8					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**	6	MountingHole_6.4mm_M6_Pad	MountingHole:MountingHole_6.4mm_M6_Pad	0	1	yes		not in BOM | not in placement file	top									Mounting Hole 6.4mm, M6					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	J3, J4, J5, J2, J1, J6	6	JACK_2P	europi:Thonkiconn	0	4	yes	THT		top														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	R5, R2, R3, R6, R7, R4	6	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	J7, J8	2	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical	0	10	yes	THT		top									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	, , 	3			0	1	yes			top														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	D1, D3, D2	3	BIPOLAR	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	SW1, SW3, SW2	3	SW_SPDT	Cust:SPDT_Tayda-A5111	0	4	yes	THT		top														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	RV3, RV2, RV1	3	B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	Q1	1	LM4040B10	Package_TO_SOT_THT:TO-92_Inline_Wide	0	3	yes	THT		top									TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	C1	1	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	R1	1	3K3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	G3, G4	2	Logo_Open_Hardware_Small	Symbol:snail4.sm	0	0	no	THT		bottom														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	D4, D5	2	1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		bottom									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	J11	1	Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	G***	1	LOGO	Symbol:snail4.sm	0	0	no	THT		bottom														
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	C9, C8, C4	3	22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm	0	2	yes	THT		bottom									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=3*2mm^2, Capacitor					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	R21, R19, R11, R20, R22, R14, R8, R17, R9, R12, R16, R18, R23, R13, R15	15	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	JP3, JP1, JP2	3	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal	0	3	yes	THT		bottom									Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	C11, C5, C6, C12, C7, C10	6	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		bottom									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	R28, R26, R27	3	33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	R10, R24, R25	3	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	U1, U3, U2	3	TL074	Package_DIP:DIP-14_W7.62mm_Socket	0	14	yes	THT		bottom									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+kstammits/Mutable	Shades/Shady.kicad_pcb	board	J10, J9	2	Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	J1, J3, J5, J4, J6, J2	6	JACK_2P	europi:Thonkiconn																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	U1, U2, U3	3	TL074	Package_DIP:DIP-14_W7.62mm_Socket																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	RV1, RV3, RV2	3	B10K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	J11	1	Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	C2, C3	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	D5, D4	2	1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	C5, C6, C10, C11, C7, C12, C1	7	100n	Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	R9, R11, R5, R21, R14, R8, R4, R15, R12, R18, R2, R13, R17, R7, R22, R19, R23, R6, R3, R20, R16	21	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	SW2, SW1, SW3	3	SW_SPDT	Cust:SPDT_Tayda-A5111																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	R28, R25, R27, R10, R24, R26	6	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	J8, J7	2	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	D3, D2, D1	3	BIPOLAR	LED_THT:LED_D5.0mm																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	C4, C9, C8	3	22p	Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	JP1, JP2, JP3	3	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	R1	1	3K3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	J10, J9	2	Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+kstammits/Mutable	Shades/Shady.kicad_sch	schematic	Q1	1	LM4040B10	Package_TO_SOT_THT:TO-92_Inline_Wide																				

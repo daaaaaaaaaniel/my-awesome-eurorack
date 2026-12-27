@@ -1,0 +1,30 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	LFO PCB	1																						
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	LFO Panel	1																						
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R1	1	3.3K																	Orange, orange, black, brown, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R2	1	2.2K																	Red, red, black, brown, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R3, R4, R12, R13, R14	5	10K																	Brown, black, black, red, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R5	1	33K																	Orange, orange, black, red, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R6, R8, R11, R15	4	1K																	Brown, black, black, brown, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R7	1	39K																	Orange, white, black, red, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R9	1	68K																	Blue, gray, black, red, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R10	1	390K																	Orange, white, black, orange, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	R16	1	4.7K																	Yellow, violet, black, brown, brown				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	D1, D2	2	1N5059																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	C1, C2	2	10uf																	Electrolytic				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	C3, C4, C5	3	0.01uf																	Ceramic				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	C6	1	1uf																	Electrolytic				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	Q1, Q2	2	HCPL817																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	Q3	1	2N3904																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	IC1	1	TL084P																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	IC Socket	1	14 pin																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	J2, J3, J4, J5	4	3.5mm Jacks																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	VR1	1	B100K Potentiometer																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	VR2, VR3	2	B100K Sliders																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	S1	1	SPDT ON-ON Toggle Switch																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	J1	1	10 pin Power Connector																	2x5 shrouded header				
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	Red LED	1	3mm																					
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	White Switch Cap	1																						
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	White Slider Caps	2																						
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	White Knob	1																						
+MidiverseModular/MVM006_LFO	MVM006 LFO_Build Guide.pdf	BOM	Power Cable	1	10 pin – 16 pin																					
