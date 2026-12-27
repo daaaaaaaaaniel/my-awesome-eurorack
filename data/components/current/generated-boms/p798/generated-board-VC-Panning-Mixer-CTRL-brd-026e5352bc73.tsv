@@ -1,8 +1,0 @@
-module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
-p798	VC Panning Mixer CTRL.brd	board	6	C15, C16, C17, C18, C25, C26	.1u	0805	other	SMD			2	0	yes			top																	no			
-p798	VC Panning Mixer CTRL.brd	board	6	CV1, CV2, IN1, IN2, OUTL, OUTR		WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			bottom																	no			
-p798	VC Panning Mixer CTRL.brd	board	4	CVA1, CVA2, PAN1, PAN2	B100K	ALPS_POT	panel hardware	THT			0	5	yes			bottom																	no			
-p798	VC Panning Mixer CTRL.brd	board	2	IC2, IC8	TL084D	SO14	chip	SMD			14	0	yes			top																	no			
-p798	VC Panning Mixer CTRL.brd	board	20	R12, R16, R22, R23, R44, R45, R46, R47, R48, R53, R54, R55, R56, R57, R58, R6, R63, R64, R67, R68	100K	0805	other	SMD			2	0	yes			top																	no			
-p798	VC Panning Mixer CTRL.brd	board	4	R24, R25, R49, R50	200K	0805	other	SMD			2	0	yes			top																	no			
-p798	VC Panning Mixer CTRL.brd	board	4	R59, R60, R61, R62	1K	0805	other	SMD			2	0	yes			top																	no			

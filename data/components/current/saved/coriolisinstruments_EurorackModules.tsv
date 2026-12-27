@@ -43,6 +43,46 @@ coriolisinstruments/EurorackModules	1Utilities/1U_Mute/hardware/1u_mute_panel/1u
 coriolisinstruments/EurorackModules	1Utilities/1U_Mute/hardware/1u_mute_panel/1u_mute_panel.sch	schematic	MH1, MH2	2	M3 Rackmount	Coriolis-KiCad:panel_slot																				
 coriolisinstruments/EurorackModules	1Utilities/1U_Mute/hardware/1u_mute_panel/1u_mute_panel.sch	schematic	MH3, MH4	2	Jack	Coriolis-KiCad:panel_thonk_jack																				
 coriolisinstruments/EurorackModules	1Utilities/1U_Mute/hardware/1u_mute_panel/1u_mute_panel.sch	schematic	MH5	1	Switch(1/4in bush)	Coriolis-KiCad:panel_0.25in_bushing																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	J1, J3	2	Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	D2, D1	2	IN4001	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	F2, F1	2	72V/0.25A	Fuse_Holders_and_Fuses:Fuse_TE5_Littlefuse-395Series																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C4, C3	2	10uF (25V)	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C6, C5, C8	3	100nF	Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	J_IN1, J_OUT1, J_IN_FB1, J_IN_DRV1, J_IN_TONE1	5	Audio-Jack-2_Switch	Coriolis-KiCad:WQP-PJ301M-12_JACK																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R5	1	47K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C9	1	22nF	Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	U1, U3	2	TL074	Package_DIP:DIP-14_W7.62mm_Socket																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R19	1	470r	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R4, R16, R27, R26	4	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R2	1	220K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R1, R6, R24, R43	4	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R9, R25, R41, R40, R29	5	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C1, C2	2	47nF	Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R3	1	470K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C7, C12	2	1uF (25V)	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	RV_GAIN1	1	A500K	Coriolis-KiCad:9MM_SNAP-IN_POT																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	Q1, Q3, Q4	3	BC547	Package_TO_SOT_THT:TO-92_Inline																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	Q2	1	BC557	Package_TO_SOT_THT:TO-92_Inline																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R14, R17, R7, R42, R13, R22, R20, R10, R11, R21, R15, R33, R37, R36, R39, R38, R28	17	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R18, R8	2	5K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	C10	1	0.22uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	D3, D4, D5	3	IN4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	SW1	1	SW_SPDT	Coriolis-KiCad:SUBMINI_TOGGLE																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	D6, D7, D_TUBE1	3	LED	LED_THT:LED_D3.0mm																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	RV_IN1, RV_FB1, RV_FB_CV1, RV_DRV1, RV_DRV_CV1, RV_TONE1, RV_TONE_CV1	7	100K	Coriolis-KiCad:9MM_SNAP-IN_POT																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	U5, U6	2	VTL5C	OptoDevice:PerkinElmer_VTL5C																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	MK3, MK4, MK1, MK2	4	Mounting_Hole	Mounting_Holes:MountingHole_3.2mm_M3																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R12, R32, R30, R31, R34, R35	6	200K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	U4, U7	2	TL072	Package_DIP:DIP-8_W7.62mm_Socket																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	SX1	1	VT9-PT	Coriolis-KiCad:belton-engineering-VT9-PT																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	J2, J6	2	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	RFBT1	1	150r	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	U2	1	LM337_TO220	TO_SOT_Packages_THT:TO-220-3_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	RFBB1	1	POT_TRIM	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	J4	1	Conn_02x05_Odd_Even	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	R23	1	680K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	J5	1	Conn_01x02_Male	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona.sch	schematic	MK5	1	CoriolisLogo	Coriolis-KiCad:art_Coriolis_logo_copper																				
 coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona_BOM_1.html	BOM	C10	1	0.22uF	CP_Radial_D4.0mm_P2.00mm																				
 coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona_BOM_1.html	BOM	C5 C6 C8	3	100nF	C_Disc_D7.0mm_W2.5mm_P5.00mm																				
 coriolisinstruments/EurorackModules	Corona/hardware/Corona_KiCad/Corona_BOM_1.html	BOM	C3 C4	2	10uF (25V)	CP_Radial_D4.0mm_P2.00mm																				

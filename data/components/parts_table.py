@@ -13,7 +13,7 @@ from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_sock
                       name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, saved_by_kicad, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
-      'placement_board placement_reason gerbers same_hardware').split()
+      'placement_board placement_reason gerbers same_hardware sheets').split()
 DETAIL = [k for k in SAVED if k not in
           ('local_repo','document','kind','references','quantity')]
 PARTS = ('module local_repo document kind used references count quantity component_kind soldered '
@@ -542,7 +542,7 @@ def build_module(module,repo,evidence,classifier):
     for d,groups in zip(docs,parts):
         for g in groups:
             result.append({k:d[k] for k in PARTS[:5]} | g)
-    return dict(docs=[{k:d.get(k,'') for k in MD} for d in docs],parts=result)
+    return dict(docs=[dict({k:d.get(k,'') for k in MD},sheets=' | '.join(d.get('sheets',()))) for d in docs],parts=result)
 
 
 # spec-beta.md: When the program runs again
@@ -564,6 +564,8 @@ def collect(by_module,repo,out,documents,extracted):
         info = {k:d[k] for k in ('document','fingerprint','new','modules','same_hardware')}
         info['files']=json.loads(d['files'])
         info['kind']=kind
+        # The website shows all sheets of a schematic, and `document` is only the main sheet.
+        info['sheets']=[f for f in info['files'] if f!=path] if kind=='schematic' else []
         info['nothing_found']=NOTHING_FOUND in report['warnings'].split(' | ')
         for k in ('status','reason','previous','out_of_date','gerbers','drawn_on'):
             info[k]=report[k]
@@ -586,7 +588,8 @@ def make_repo(repo,out,modules,documents,extracted,others=()):
         collect(found,other,out,*tables)
         for module in mine:
             # Two repos can have files with the same name, so the name of the other repo stands in front.
-            by_module[module] += [(dict(i,document=other+'/'+i['document']),rows) for i,rows in found[module]]
+            by_module[module] += [(dict(i,document=other+'/'+i['document'],sheets=[other+'/'+s for s in i['sheets']]),rows)
+                                  for i,rows in found[module]]
     current = {}
     for module in modules:
         evidence = by_module[module]

@@ -416,7 +416,7 @@ The program doesn't work out which schematic belongs to which board, because no 
 
 ## What is in `module-documents.tsv`?
 
-It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). If the information comes from an earlier run, the line says so, and whether it is out of date (see step 2). For a placement file, the line also says which board it belongs to, or why it belongs to none. For gerbers, it says what they show. Step 4 reads all of this from here.
+It has one line for each document of a module, also for the missing and unreadable ones. The line says whether the program uses the document, why not if it doesn't, and whether the document is new (see step 1). If the information comes from an earlier run, the line says so, and whether it is out of date (see step 2). For a schematic with several sheets, the line has the path of the main sheet and also those of the other sheets, because the website needs all of them to show the schematic. For a placement file, the line also says which board it belongs to, or why it belongs to none. For gerbers, it says what they show. Step 4 reads all of this from here.
 
 ## What is each component?
 

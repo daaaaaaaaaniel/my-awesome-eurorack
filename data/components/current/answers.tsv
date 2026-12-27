@@ -173,8 +173,8 @@ p790	SMD	program	SMD				105	6	1	0	21	0	cpl-ready		GroundGrown/eurorack-modules@5
 p791	SMD	program	SMD				68	4	0	0	12	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Output Mixer v1.1.brd							
 p792	THT	program	THT				0	0	0	0	6	0	no-smd		GroundGrown/eurorack-modules@5347e7d	board	Passive Attn.brd							
 p793	THT	program	THT				0	0	0	0	6	0	no-smd		GroundGrown/eurorack-modules@5347e7d	board	Passive Mult.brd							
-p794	SMD	program	SMD				88	6	2	0	17	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Quad VCA CTRL v1.brd | Quad VCA MAIN v1.brd							
-p795	SMD	program	SMD				94	7	2	0	18	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Quad VCA (no pots) CTRL v1.brd | Quad VCA MAIN v1.brd							
+p794	SMD	program	SMD				88	6	2	0	17	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Quad VCA CTRL v1.brd | Quad VCA MAIN v1.brd	Quad VCA (level 4 and no pots) v1 BOM.xlsx						
+p795	SMD	program	SMD				94	7	2	0	18	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Quad VCA (no pots) CTRL v1.brd | Quad VCA MAIN v1.brd	Quad VCA (level 4 and no pots) v1 BOM.xlsx						
 p796	SMD	program	SMD				27	3	0	0	9	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Slew and Hold v1.brd							
 p797	SMD	program	SMD				45	2	0	0	13	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	Trig to Gate Converter ctrl V1.brd | Trig to Gate Converter main V1.brd							
 p798	SMD	program	SMD				106	6	4	0	11	0	cpl-ready		GroundGrown/eurorack-modules@5347e7d	board	VC Panning Mixer CTRL.brd | VC Panning Mixer main.brd							
