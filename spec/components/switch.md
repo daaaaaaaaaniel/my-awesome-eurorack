@@ -41,11 +41,16 @@
 |---|---|---|
 | has no answer, as for p1267 | the answer by hand | nothing. d has decided this (2026-12-25) |
 | has the same answer, as for p1262 | this answer | nothing. The entry is a free test: if a later rule breaks the answer, we notice |
-| has another answer, as for p1215 (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
+| has another answer, as p1215 had (`blank` by hand, `THT` from the program) | the answer by hand, until an agent has looked | the report names the module. If the entry is right, it stays, and the program's answer goes into `rejected`. Then the report doesn't name the module again, unless the program finds yet another answer. If the program is right, the entry is deleted |
 
 - **Why the program does this, and not the main table:** the website and the main table both show the answer. If each of them combined the two sources, they could disagree.
 - **An entry counts even if the program doesn't read its documents.** p1146 and p1265 rest on web pages, and the program doesn't open those. Such a module gets a line in `answers.tsv` too: with the answer by hand if it has an entry, and otherwise with a blank and the reason that its documents are only on a web page.
-- **What is in it now:** 47 entries. 41 are answers that somebody read out of a document or that d approved, 4 are cases in which d overruled the old script (p243, p359, p695 and p1085), and p1202 and p1215 are blank on purpose. The program has the same answer for 36 of them, none for 9, and another one for p1202 and p1215. (These numbers are counted again after the last round of rules, and so are the 8 generated BOMs with quotation marks.)
+- **What is in it now:** 65 entries.
+  - 58 are answers that somebody read out of a document or that d approved. 15 of them are new since 2026-12-26: a BOM that only names THT parts no longer leads to `THT` by itself, so the program will have no answer for these modules. But photos, drawings or gerbers show that they are THT.
+  - 4 are cases in which d overruled the old script: p243, p359, p695 and p1085.
+  - p1202 and p1215 are blank on purpose.
+  - p379 only has today's answer until d has decided.
+  - How many of these answers the program finds too is counted again after the next run, because its code changes before that.
 - **What isn't in it:** 19 answers for which a script had counted the parts, and a person had only named the files: p14 to p23, p25, p29 and p904 to p910. The component program finds the same answers by itself, so there is nothing to protect. Other blanks, such as 'schematic PDF only', only mean that nobody could tell. They need no entry either.
 - **p1120 and p569** are added only if d says yes. The question is already with d.
 - **If a maker changes a document** that an entry rests on, `python3 data/by_hand.py` names the entry, because the fingerprint no longer fits. The component program will use the same function for its report. The entry still counts until somebody has looked. Then `--looked p1267` writes the new fingerprint.
@@ -76,7 +81,7 @@ Everything else in this folder stays out, and so does the input.
 | `answers.tsv` | `by`, `program_answer` and `reason_by_hand`, as described above | main table, website |
 | `answers.tsv` | how many components the answer rests on: SMD, SMD chips, THT, THT chips, panel hardware, and those that are still unclear. Only the program knows which rows of the parts table it has counted | website. It shows these numbers today |
 | `answers.tsv` | one grade for the whole module: the lowest one of its boards that have SMD components. It is `no-smd` only if no board has any. If a board that counts has no grade, for example because its file is missing, the module has none either, and the reason says so | website. Its visitors can filter by it today. The table shows the grades of all boards |
-| `answers.tsv` | the commit of the maker's repo that the results come from | main table. It has to notice results that are out of date |
+| `answers.tsv` | the repo and the commit that the results come from, such as `VoltageFoundryMod/ForgeSeries-Hardware@751f79b`. The repo has to be there too, because the files of 8 modules are in another repo than the one in `modules.tsv` (p29 and p904 to p910) | main table. It has to notice results that are out of date |
 | `generated-boms/` | GitHub can't show a table if a cell has a bare straight quotation mark, as in `1/4"`. 8 of the 475 files have one. The maker's value doesn't change, but the cell is written as in a CSV file: `"1/4"""`. GitHub shows that correctly (checked with the old BOM of p224). Every script that reads these files then has to read them in the same way | everybody who follows the link |
 
 ## Who reads what
@@ -91,7 +96,7 @@ Everything else in this folder stays out, and so does the input.
 | `enrichment-audit.md` shows `comp_basis` | it shows the answer, where it comes from, and the reason for a blank or an answer by hand |
 | requests to look at a module, such as '2 board files pooled' | only what `answers.tsv` names: new, missing and unreadable documents, and entries by hand that differ |
 
-`generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
+`generate.py` stops if a module has no line in the results, or if they come from another commit than the one in `modules.tsv`, or in `inventory.tsv` for files in another repo. Otherwise, a new module would get a blank, and nobody would know why. Modules from web pages have no commit, so only the first check applies to them.
 
 **Two new columns.** d has decided that they come with the beta (2026-12-24), and has agreed to these names and places (2026-12-25, 'ok'):
 
@@ -213,6 +218,6 @@ After each step, everything still works. If a step fails, the step before it sti
 ## Only d can decide
 
 1. **Whether the results may become public.** d is asked after the check for personal details in step 5.
-2. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules. p1202 and p1215 are in it too.
+2. **Whether the changed answers go into the table,** in step 7. d gets one short summary, and it comes from the session that finishes the rules. d has approved the 93 new and 7 changed answers of the last run provisionally, and p1202 and p1215 stay blank (2026-12-26: 'yes i provisionally approve them blindly'). So we can build and compare the new table with them. Three answers of today's table would have become blank, and the approval doesn't cover them. So they have entries by hand now: p245 and p741 are right, but p379 (`SMD`) should probably be `both`, and d has been asked. d hasn't looked at single modules. That is why none of these answers counts as decided by d, and why an agent checks each changed answer in the maker's document before step 7. The new table still needs d's yes then.
 
 Later, d's yes is also needed for the new text of `CLAUDE.md` (step 8) and for everything that is deleted (step 9).
