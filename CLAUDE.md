@@ -57,8 +57,7 @@ this file, open policy questions in `STATE.md`, questions about one module in `d
 issue can be out of date. When they are, work from the current code.
 **Name the specific files, and the line numbers in them, when it seems relevant** (d, 2026-12-22): `data/scope.py` line 16, not 'the script that finds modules'. They
 move, so they count for the commit in 'Checked against'; link to the line in that commit, and name the function or variable too, so it can still be found later.
-**Never write `@claude` in an issue, a comment or a pull request unless d asks for it** (d, 2026-12-22: 'ok. we can review this rule later'). Since that day it starts
-Claude on GitHub (`.github/workflows/claude.yml`), which uses d's subscription and publishes its answer and its branch at once.
+**Never write `@claude` on GitHub.** We don't use it (d, 2026-12-27), but it's still switched on there, so writing it would start a public answer.
 
 ## The deliverable
 
@@ -356,7 +355,7 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   **Keys are copied, never composed**: a GitHub repo and a folder that exists in its recorded tree, or off
   GitHub the host and path split from the evidence URL. No invented repo names or labels.
 
-- **How to write to d.** d isn't a programmer. Write plain, short, full sentences, and explain a word before you use it. Say 'BOM', not 'parts list'. When you
+- **How to write to d.** d isn't a programmer. Write plain, short, full sentences, and explain a word before you use it. When you
   ask for comments on a text, quote it word for word or link the exact line (d, 2026-12-27). Ask for one decision at a time, and say what you recommend.
   A question or a remark isn't an order, and only a plain yes to exactly this counts as a yes.
 - **One session is the coordinator; d says which one** (d, 2026-12-23).

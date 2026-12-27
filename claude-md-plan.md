@@ -35,8 +35,8 @@ Every session adds what it finds: both places that contradict each other, and wh
 - `STATE.md` is even longer than this file was. d, 2026-10-24: it should be reorganised 'so that not so many distinct things end up all mixed up in a single file that never gets read'. The small repair only says what may still be added. Its old decisions have to move to where they apply, and the log can stay in git.
 - The specs for `modules` and `details` say that their rules stand in `CLAUDE.md`, and `CLAUDE.md` says that these specs are only notes. Both are right for now: the rules here count until the new programs exist.
 - Many open issues describe the old scripts for components, for example issues 4 and 9. Somebody has to check what still holds.
-- Some rules stand only in Claude's memory on this Mac. Claude on GitHub and Codex don't see them.
-- The ban on writing `@claude` was to be reviewed.
+- Some rules stand only in Claude's memory on this Mac. Codex doesn't see them.
+- d doesn't use Claude on GitHub (2026-12-27), but `.github/workflows/claude.yml` is still active. When it's switched off, the line about `@claude` in `CLAUDE.md` goes out, and issue 13 can be closed.
 - `full_check.py` could refuse to run twice for the same commit. Then no rule is needed for that.
 
 ## Open: how many sessions?
