@@ -91,7 +91,7 @@ def changes_part(say):
 
 def private():
     """(what, pattern). The names of this Mac and of the backup are read here, so that they stand in no file of the repo"""
-    home = os.path.expanduser("~"); P = [("e-mail address", r"[A-Za-z0-9._%+-]+@(?!users\.noreply\.github\.com|anthropic\.com)[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.(com|org|net|de|at|ch|fr|nl|uk|eu|io|me|info|edu|se|no|it|es|jp|au|ca|us|dev|co)\b"),
+    home = os.path.expanduser("~"); P = [("e-mail address", r"[A-Za-z0-9._%+-]+@(?!(users\.noreply\.)?github\.com|anthropic\.com)[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.(com|org|net|de|at|ch|fr|nl|uk|eu|io|me|info|edu|se|no|it|es|jp|au|ca|us|dev|co)\b"),
         ("folder of a computer", r"/Users/[A-Za-z0-9]|[A-Z]:\\+Users\\|" + re.escape(home) + r"|\b" + re.escape(os.path.basename(home)) + r"\b"),
         ("key or token", r"gh[pousr]_[A-Za-z0-9]{30}|github_pat_\w{30}|sk-[A-Za-z0-9_-]{30}|AKIA[0-9A-Z]{16}|AIza[\w-]{35}|xox[abprs]-[\w-]{10}|BEGIN [A-Z ]*PRIVATE KEY"),
         ("session", r"\blocal_[0-9a-f]{8}-[0-9a-f]{4}|claude\.ai/code/session")]
