@@ -1,0 +1,15 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	6	IC1, IC2, IC6, IC3, IC4, IC5	NE5532N	DIL08	chip	THT			0	8	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	19	R6, R11, R19, R21, R25, R26, R27, R28, R29, R1, R3, R5, R9, R12, R15, R17, R18, R8, R13		0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	2	U$2, U$1	VTL5C3	VTL5C3	other	THT			0	4	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	8	CV_A, IN_1, OUT_A, OUT__B, IN_2, IN_3, IN_4, CV_B	CON-LUMBERG_1502_03	CON-LUMBERG_1502_03	unknown	THT			0	3	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	2	LED2, LED1		LED5MM	panel hardware	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	4	T3, T4, T1, T2	2N3904	TO92	transistor	THT			0	3	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	2	R43, R23	1K	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	2	R44, R24	220R	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	1	R39	1k	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	3	R38, R41, R45	100k	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	5	R40, R31, R36, R32, R42	10k	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	10	POT1A, POT1B, POT2A, POT2B, POT3A, POT3B, POT4A, POT4B, POTA, POTB	POT-ALPS_ALPS290024	POT-ALPS_POT	panel hardware	THT			0	6	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	1	R33	33k	0411/15	other	THT			0	2	yes			top																	no			
+p930	VactrolMixer/schematics/Mod Matrix Mixer 2x4x2.brd	board	2	R34, R35		3223W	other	SMD			3	0	yes			top																	no			

@@ -1,0 +1,89 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R1, R2, R7, R8, R12, R13	x6	100K																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R3, R4	x2	1M																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R5 R6	x2	10R																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R9, R10, R14, R15, R16	x5	1k																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R11, R17, R23, R24, R25, R26, R27, R28, R29, R30	x10	47K																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R18, R19, R20	x3	10K																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R21, R22	x2	4.7k																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8 (Ceramic, 20% tolerance, 10nF are valid too, values	6	100nF																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	C3, C4 (Electrolityc)	x2	10uF																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16	x12	1N4148																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	Q1, Q2	x2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	D5, D6	x2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	U1	x1	MCP4822																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	D7, D8 (Red recommended, change R11, R17 for other colors)	x2	3mm leds																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	B10k Vertical Linear pots (any linear pot will work. 10K to 100K recommended)		4x																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R1, R2, R7, R8, R12, R13		100K																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R9, R10, R14, R15, R16		1k																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	R11, R17, R23, R24, R25, R26, R27, R28, R29, R30		47K																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16		1N4148																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8		100nF																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	Q1, Q2	2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	D5, D6	2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2 BOM and Build.pdf	BOM	C3, C4	2	10uF																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R1, R2, R7, R8, R12, R13, R23, R24, R25, R26, R31, R32, R33, R34	x14	100K																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R3, R4	x2	1M																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R5 R6	x2	10R																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R9, R10, R14, R15, R16	x5	1k																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R11, R17, R27, R28, R29, R30	x6	47K																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R18, R19, R20	x3	10K																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R21, R22	x2	4.7k																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8 (Ceramic, 20% tolerance, 10nF are valid too, values	6	100nF																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	C3, C4 (Electrolityc)	x2	10uF																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16	x12	1N4148																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	Q1, Q2	x2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	D5, D6	x2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	U2 (DIP8)	x1	TL072																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	U1 (DIP8)	x1	MCP4822																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	D7, D8 (Red recommended, change R11, R17 for other colors)	x2	3mm leds																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	B10k Vertical Linear pots (any linear pot will work. 10K to 100K recommended)		4x																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R1, R2, R7, R8, R12, R13, R23, R24, R25, R26, R31, R32, R33, R34		100K																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R9, R10, R14, R15, R16		1k																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	R11, R17, R27, R28, R29, R30		47K																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16		1N4148																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8		100nF																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	Q1, Q2	2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	D5, D6	2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	C3, C4	2	10uF																					
+spherical-sound-society/vortex-generator	Rev 2.02 BOM and Build.pdf	BOM	Ok. Now it´s time to do a brige. JP1 pin3 should be bridged with R16 lower leg as show in																							
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R1, R2, R7, R8, R11*, R12, R13, R17*, R23, R24, R25, R26, R31, R32, R33, R34	x16	100K																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R3, R4	x2	1M																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R5 R6	x2	10R																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R9, R10, R14, R15, R16	x5	1k																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R27, R28, R29, R30	x4	47K																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R18, R19, R20	x3	10K																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	R21, R22	x2	4.7k																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8 (Ceramic, 20% tolerance, 10nF are valid too, values	6	100nF																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	C3, C4 (Electrolityc)	x2	10uF																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16	x12	1N4148																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	Q1, Q2	x2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	D5, D6	x2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	U2 (DIP8)	x1	TL072																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	U1 (DIP8)	x1	MCP4822																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	D7, D8 (Red recommended, change R11, R17 for other colors)	x2	3mm leds																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	B10k Vertical Linear pots (any linear pot will work. 10K to 100K recommended.		4x																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16		1N4148																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	C1, C2, C5, C6, C7, C8		100nF																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	Q1, Q2	2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	D5, D6	2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 2.023 BOM and Build.pdf	BOM	C3, C4	2	10uF																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R1, R2, R7, R8, R11*, R12, R13, R17*, R23, R24, R25, R26, R31, R32, R33, R34	x16	100K																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R3, R4	x2	1M																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R5 R6	x2	10R																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R9, R10, R14, R15, R16	x5	1k																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R27, R28, R29, R30	x4	47K																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R18, R19, R20	x3	10K																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	R21, R22	x2	4.7k																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	C1, C2, C5, C6, C7, C8 (Ceramic, 20% tolerance, 10nF are valid too, values	6	100nF																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	C3, C4 (Electrolityc)	x2	10uF																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	D1, D2, D3, D4, D9, D10, D11, D12, D13, D14, D15,D16	x12	1N4148																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	D5, D6	x2	1N4001																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	C3, C4 (Electrolityc)	x2	10uF																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	Q1, Q2	x2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	U2 (DIP8)	x1	TL072																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	U1 (DIP8)	x1	MCP4822																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	D7, D8 (Red recommended, change R11, R17 for other colors)	x2	3mm leds																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	B10k Vertical Linear pots (any linear pot will work. 10K to 100K recommended.		4x																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	Q1, Q2	2	2N3904																					
+spherical-sound-society/vortex-generator	Rev 3.0-SMD-Build_Guide.pdf	BOM	C3, C4	2	10uF																					

@@ -1,0 +1,325 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	REF**, REF**, REF**	3	GND	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3_DIN965_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no			top									Mounting Hole 3.2mm, M3, DIN965					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R28, R27	2	220k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R30, R34, R32, R8, R7, R31, R6	7	100k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R14, R35, R33, R15	4	4.7k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R29, R13, R11	3	10k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R24, R23, R20, R19	4	47k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R12, R10	2	6.8k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R9, R18, R22, R5, R17, R21	6	1k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R26, R25	2	1M	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R16	1	680ohm	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R3, R2, R1	3	470k	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	R4	1	2M	00_Mes_empreintes:Resistor	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	RV8, RV4, RV3, RV2, RV1	5	100k	00_Mes_empreintes:Trimot_RM-065	0	3	yes			top									Potentiometer, vertical, Trimmer, RM-065 http://www.runtron.com/down/PDF%20Datasheet/Carbon%20Film%20Potentiometer/RM065%20RM063.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	CH_LED, OH_LED	2	Green	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	Q5, Q6, Q4, Q3, Q1, Q2	6	2N3904	Package_TO_SOT_THT:TO-92_Inline	0	3	yes			top									TO-92 leads in-line, narrow, oval pads, drill 0.75mm (see NXP sot054_po.pdf)					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	J4	1	OH_OUT	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	J5	1	CH_OUT	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C34, C33, C26, C16, C14, C35	6	4.7uf	00_Mes_empreintes:CP_Radial_4*7	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C13	1	10uf	00_Mes_empreintes:CP_Radial_4*7	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	10k	1	Tone	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	U4, U3	2	TL072	00_Mes_empreintes:DIP-8_Socket	0	8	yes			top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), LongPads					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	U2	1	4070	00_Mes_empreintes:DIP-14-Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	U1	1	40106	00_Mes_empreintes:DIP-14-Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	U5	1	TL074	00_Mes_empreintes:DIP-14-Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	TP2	1	GND	00_Mes_empreintes:Test-Point_3x3	1	0	yes			top									SMD rectangular pad as test Point, square 3.0mm side length					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	TP3	1	Tune_voltage	00_Mes_empreintes:Test-Point_3x3	1	0	yes			top									SMD rectangular pad as test Point, square 3.0mm side length					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	TP1	1	Metal	00_Mes_empreintes:Test-Point_3x3	1	0	yes			top									SMD rectangular pad as test Point, square 3.0mm side length					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	SW1	1	Interact'	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	10k	1	Tune	00_Mes_empreintes:Wire_Pad_1x03_Drill-1.5mm	0	3	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	100k	1	Mix	00_Mes_empreintes:Wire_Pad_1x03_Drill-1.5mm	0	3	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	100k	1	Caracter	00_Mes_empreintes:Wire_Pad_2x03_(2Nc)_Drill-1.5mm	0	4	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	100k	1	CH Dec	00_Mes_empreintes:Wire_Pad_1x03_(2Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	100k	1	CH Vol	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	OH Dec	1	100k	00_Mes_empreintes:Wire_Pad_1x03_(2Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	RV7	1	1M	00_Mes_empreintes:Trimot_RM-065	0	3	yes			top									Potentiometer, vertical, Trimmer, RM-065 http://www.runtron.com/down/PDF%20Datasheet/Carbon%20Film%20Potentiometer/RM065%20RM063.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	100k	1	OH Vol	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	J3	1	Eurorack_power	00_Mes_empreintes:2X05_Power_conn	0	10	yes			top									Through hole straight IDC box header, 2x05, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	J2	1	CH_trigg	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	J1	1	OH_trigg	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm	0	1	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	D8, D7, D2, D6, D4, D1, D5, D3	8	1N4148	00_Mes_empreintes:Diode_1N4148	0	2	yes			top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C32, C30, C25, C31, C29, C24, C6	7	100nf	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C23, C22, C21	3	10uf	00_Mes_empreintes:CP_Radial_5*11	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C5, C4, C8, C3, C7, C2	6	10n	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C11, C9	2	6.8nf	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C12, C10	2	1uf	00_Mes_empreintes:C_Rect_1uf_(grey)	0	2	yes			top									C, Rect series, Radial, pin pitch=5.00mm, , length*width=7*6mm^2, Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C28, C27	2	47nf	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C20, C19	2	1nf	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C18, C17	2	10nf	00_Mes_empreintes:C_Ceramic_Disc	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C1	1	1uf	00_Mes_empreintes:CP_Radial_5*11	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.kicad_pcb	board	C15	1	22uf	00_Mes_empreintes:CP_Radial_4*7	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	U1	1	40106	00_Mes_empreintes:DIP-14-Socket																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	U2	1	4070	00_Mes_empreintes:DIP-14-Socket																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R14, R15, R35, R33	4	4.7k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C13	1	10uf	00_Mes_empreintes:CP_Radial_4*7																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C27, C28	2	47nf	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R25, R26	2	1M	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	Q3, Q4, Q1, Q2, Q6, Q5	6	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	D5, D3, D6, D4, D7, D8, D2, D1	8	1N4148	00_Mes_empreintes:Diode_1N4148																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C17, C18	2	10nf	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R21, R22, R5, R17, R18, R9	6	1k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R19, R20, R24, R23	4	47k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV10	1	100k OH Decay	00_Mes_empreintes:Wire_Pad_1x03_(2Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	J1	1	Open_trigg	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C14, C16, C34, C35, C26, C33	6	4.7uf	00_Mes_empreintes:CP_Radial_4*7																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C20, C19	2	1nf	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV11	1	100k CH Decay	00_Mes_empreintes:Wire_Pad_1x03_(2Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	J2	1	Closed_trigg	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C6, C25, C24, C29, C30, C31, C32	7	100nf	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R1, R2, R3	3	470k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C1	1	1uf	00_Mes_empreintes:CP_Radial_5*11																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R4	1	2M	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	U3, U4	2	TL072	00_Mes_empreintes:DIP-8_Socket																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R10, R12	2	6.8k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C10, C12	2	1uf	00_Mes_empreintes:C_Rect_1uf_(grey)																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C9, C11	2	6.8nf	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R6, R30, R31, R8, R7, R34, R32	7	100k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R11, R29, R13	3	10k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV7	1	1M	00_Mes_empreintes:Trimot_RM-065																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV9	1	100k Mix	00_Mes_empreintes:Wire_Pad_1x03_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C15	1	22uf	00_Mes_empreintes:CP_Radial_4*7																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	U5	1	TL074	00_Mes_empreintes:DIP-14-Socket																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R28, R27	2	220k	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV12	1	100k OH Volume	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	J4	1	OH_OUT	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV13	1	100k CH Volume	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	J5	1	CH_OUT	00_Mes_empreintes:Wire_Pad_1x02_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C21, C22, C23	3	10uf	00_Mes_empreintes:CP_Radial_5*11																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV14	1	10k Tune	00_Mes_empreintes:Wire_Pad_1x03_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	C8, C7, C5, C4, C3, C2	6	10n	00_Mes_empreintes:C_Ceramic_Disc																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV5	1	100k Caracter	00_Mes_empreintes:Wire_Pad_2x03_(2Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV4, RV3, RV2, RV1, RV8	5	100k	00_Mes_empreintes:Trimot_RM-065																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	J3	1	Eurorack_power	00_Mes_empreintes:2X05_Power_conn																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	TP2, TP1, TP3	3	TestPoint	00_Mes_empreintes:Test-Point_3x3																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	RV6	1	10k Tone	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	SW1	1	Interaction	00_Mes_empreintes:Wire_Pad_1x03_(1Nc)_Drill-1.5mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	R16	1	680ohm	00_Mes_empreintes:Resistor																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	D10	1	Green_CH	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	Drum-H/Kicad/Drum_H_v2.sch	schematic	D9	1	Green_OH	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	D1	1	Red	Drum-K:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J3	1	Accent	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J5	1	CV	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	SW1	1	SW_Transient	Drum-K:Switch_MTS102	0	3	yes	THT		top														
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	RV5	1	B100k Decay	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	RV4	1	B50k Tune	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	RV1	1	B10k Tone	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J4	1	Trig	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	RV3	1	B10k Level	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	RV2	1	B100k Disto	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J6	1	OUT	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J1	1	Conn_Left	Drum-K:PinHeader_1x10	0	10	yes	THT		bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_pcb	board	J2	1	Conn_Right	Drum-K:PinHeader_1x10	0	10	yes	THT		bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	RV5	1	B100k Decay	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	RV2	1	B100k Disto	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J1	1	Conn_Left	Drum-K:PinHeader_1x10																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	RV3	1	B10k Level	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J5	1	CV	Drum-K:Jack_3.5mm_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	RV1	1	B10k Tone	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J2	1	Conn_Right	Drum-K:PinHeader_1x10																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	SW	1	SW_Transient																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J4	1	Trig	Drum-K:Jack_3.5mm_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	RV4	1	B50k Tune	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J3	1	Accent	Drum-K:Jack_3.5mm_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	J6	1	OUT	Drum-K:Jack_3.5mm_Vertical																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Controls.kicad_sch	schematic	D1	1	Red	Drum-K:LED_D5.0mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C9, C10	2	56nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									Capacitor Plastic film					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	D11, D4, D7, D1, D5, D2, D6, D12	8	1N4148	Drum-K:DO-35_SOD27_P5.08mm_Horizontal	0	2	yes	THT		top									Diode 1n4148					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R17, R21, R23, R12	4	1M	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R4, R3, R35, R19, R5, R1, R38, R28, R14	9	100k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R36, R37, R11, R32	4	1k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C12	1	100nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									Capacitor Plastic film					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C5, C4	2	10uf	Drum-K:CP_Radial_D4.0mm_P2.00mm	0	2	yes	THT		top									Capacitor Electrlytic (33uf, 10uf25v)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R2, R7, R10, R29	4	10k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	TP2	1	TestPoint	Drum-K:TestPoint_square	1	0	yes		not in placement file	top									SMD rectangular pad as test Point, square 1.0mm side length					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C3, C1	2	100n	Drum-K:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									Capacitor Ceramic disc (100nf)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C11	1	33uf	Drum-K:CP_Radial_D4.0mm_P2.00mm	0	2	yes	THT		top									Capacitor Electrlytic (33uf, 10uf25v)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	TP6, TP4, TP5, TP3, TP1	5	TestPoint	Drum-K:TestPoint_Round	1	0	yes		not in placement file	top									SMD pad as test Point, diameter 1.5mm					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	D9, D8	2	1N4007	Drum-K:DO-41_SOD81_P7.62mm_Horizontal(1n4007)	0	2	yes	THT		top									Diode 1n4007					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R15	1	2.2k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	Q5, Q3	2	2N3906	Drum-K:TO-92L_Inline_Wide	0	3	yes	THT		top									Transistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C6	1	33nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									Capacitor Plastic film					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R26, R25	2	470k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R24	1	51k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R27, R33	2	47k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R16, R13, R22, R9, R8	5	4.7k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R18, R6, R30	3	20k	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R34	1	100	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C8, C7	2	100nf	Drum-K:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes	THT		top									Capacitor Ceramic disc (100nf)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	Q7, Q2, Q1, Q8, Q4, Q6	6	2N3904	Drum-K:TO-92L_Inline_Wide	0	3	yes	THT		top									Transistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R31	1	5537	Drum-K:LDR_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	R20	1	6.8	Drum-K:Resistor_D2.5mm_P7.62mm	0	2	yes	THT		top									Resistor					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	C2	1	10n	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									Capacitor Plastic film					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	U1	1	TL074	Drum-K:DIP-14_W7.62mm_Socket_LongPads	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	D10	1	LED White	Drum-K:LED_D5.0mm_Horizontal	0	2	yes	THT		top									LED, diameter 5.0mm z-position of LED center 3.0mm, 2 pins, diameter 5.0mm z-position of LED center 3.0mm, 2 pins, diameter 5.0mm z-position of LED center 3.0mm, 2 pins, diameter 5.0mm z-position of LED center 9.0mm, 2 pins					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	J3	1	Eurorack_power	Drum-K:IDC-Header_2x05	0	10	yes	THT		top									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	J5	1	Conn_Left	Drum-K:PinHeader_1x10	0	10	yes	THT		bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_pcb	board	J6	1	Conn_Right	Drum-K:PinHeader_1x10	0	10	yes	THT		bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	U1	1	TL074	Drum-K:DIP-14_W7.62mm_Socket_LongPads																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	Q6, Q1, Q2, Q8, Q4, Q7	6	2N3904	Drum-K:TO-92L_Inline_Wide																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	SW2	1	Transient																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R10, R29, R7, R2	4	10k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R36, R32, R37	3	1k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R1, R5, R14, R28, R4, R3, R19, R35, R38	9	100k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	TP6, TP5, TP1, TP3, TP4	5	TestPoint	Drum-K:TestPoint_Round																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R15	1	2.2k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J5	1	Conn_Left	Drum-K:PinHeader_1x10																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	D3	1	Red																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R24	1	51k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R12, R21, R17, R23	4	1M	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R20	1	6.8	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R30, R18, R6	3	20k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C5, C4	2	10uf	Drum-K:CP_Radial_D4.0mm_P2.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R22, R9, R13, R16, R8	5	4.7k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	RV1	1	B50k Tune																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C7, C8	2	100nf	Drum-K:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	D2, D12, D11, D7, D5, D6, D4, D1	8	1N4148	Drum-K:DO-35_SOD27_P5.08mm_Horizontal																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J6	1	Conn_Right	Drum-K:PinHeader_1x10																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R39	1	20k																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J3	1	Eurorack_power	Drum-K:IDC-Header_2x05																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	RV3	1	B100k Dist																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R26, R25	2	470k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J4	1	CV																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R27, R33	2	47k	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	D8, D9	2	1N4007	Drum-K:DO-41_SOD81_P7.62mm_Horizontal(1n4007)																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J1	1	Accent																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C11	1	33uf	Drum-K:CP_Radial_D4.0mm_P2.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	RV5	1	B10k Level																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C10, C9	2	56nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	Q5, Q3	2	2N3906	Drum-K:TO-92L_Inline_Wide																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	D10	1	LED White	Drum-K:LED_D5.0mm_Horizontal																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C1, C3	2	100n	Drum-K:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J7	1	OUT																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R31	1	5537	Drum-K:LDR_D5.0mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	RV4	1	B10k Tone																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C2	1	10n	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	R34	1	100	Drum-K:Resistor_D2.5mm_P7.62mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C6	1	33nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	RV2	1	B100k Decay																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	TP2	1	TestPoint	Drum-K:TestPoint_square																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	C12	1	100nf	Drum-K:C_Rect_L7.0mm_W2.5mm_P5.00mm																				
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Drum-K_MKII.kicad_sch	schematic	J2	1	Trig																					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	RV3	1	B10k Level	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	J6	1	OUT	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	RV2	1	B100k Disto	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	J4	1	Trig	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	RV4	1	B50k Tune	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	SW1	1	SW_Transient	Drum-K:Switch_MTS102	0	3	yes	THT		top														
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	D1	1	Red	Drum-K:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	RV5	1	B500k Decay	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	RV1	1	B10k Tone	Drum-K:Potentiometer_Alps_RK09L_Single_Vertical	0	4	yes	THT		top									 1140A5L 114001E 1140A2U 114001T Potentiometer, vertical, Alps RK09L Single, https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk09l/rk09l.pdf					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	J3	1	Accent	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-K_MKII/Kicad/Front_panel/Front_panel-backups/Front_panel-2023-03-20_172315.zip!Front_panel.kicad_pcb	board	J5	1	CV	Drum-K:Jack_3.5mm_Vertical	0	3	yes	THT		top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	SW1	1	Attack switch	00_Mes_empreintes:SolderWirePad_1x02_+1NC_Drill1.5m	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R17, R21	2	470k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R4, R25, R26	3	47k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R27, R1, R2	3	100k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	RV4	1	B100k Decay	00_Mes_empreintes:Pot_WH148-1A2	0	3	yes			top									Potentiometer, horizontal, Piher PC-16 Single, http://www.piher-nacesa.com/pdf/20-PC16v03.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	RV3	1	B10k Tune	00_Mes_empreintes:Pot_WH148-1A2	0	3	yes			top									Potentiometer, horizontal, Piher PC-16 Single, http://www.piher-nacesa.com/pdf/20-PC16v03.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	RV2	1	B10k Noise Cutoff	00_Mes_empreintes:Pot_WH148-1A2	0	3	yes			top									Potentiometer, horizontal, Piher PC-16 Single, http://www.piher-nacesa.com/pdf/20-PC16v03.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	RV1	1	B100k Noise Decay	00_Mes_empreintes:Pot_WH148-1A2	0	3	yes			top									Potentiometer, horizontal, Piher PC-16 Single, http://www.piher-nacesa.com/pdf/20-PC16v03.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	C1, C4, C5, C6, C8, C10, C12, C13, C15, C17	10	100nf	00_Mes_empreintes:C_Disc_(small_ceramique)	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	C2, C3, C7, C9, C16	5	10uf	00_Mes_empreintes:C_Radial_10uf_50v(5*11)	0	2	yes			top									C, Radial series, Radial, pin pitch=2.50mm, diameter=6.3mm, height=11mm, Non-Polar Electrolytic Capacitor					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	C11	1	47nf	00_Mes_empreintes:C_Disc_(small_ceramique)	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	C14	1	100nf 	00_Mes_empreintes:C_Disc_(small_ceramique)	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	D1	1	Green	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	D2, D3, D4, D5, D8, D10, D11	7	1N4148	00_Mes_empreintes:Diode1N4148	0	2	yes			top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	D6, D7, D9	3	1N4007	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes			top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	J1	1	Trigger IN	00_Mes_empreintes:SolderWirePad_1x02_Drill1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	J2	1	Eurorack_power	00_Mes_empreintes:2X05_Power_conn	0	10	yes			top									Through hole straight IDC box header, 2x05, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	J3	1	Audio OUT	00_Mes_empreintes:SolderWirePad_1x02_Drill1.5mm	0	2	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	Q1, Q2, Q3	3	2N3904	00_Mes_empreintes:2n3904	0	3	yes			top									TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	Q4, Q5, Q6	3	BC549	00_Mes_empreintes:BC549	0	3	yes			top									TO-92 leads in-line, wide, drill 0.75mm (see NXP sot054_po.pdf)					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R3, R6, R11, R23, R24	5	4.7k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R5	1	220	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R7, R8, R10, R13, R14, R15, R16, R20	8	10k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R9, R12	2	1k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R18	1	47	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	R19, R22	2	1M	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	GND	1	TestPoint	00_Mes_empreintes:TestPoint_Pad_3.0x3.0mm	1	0	yes			top									SMD rectangular pad as test Point, square 3.0mm side length					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.kicad_pcb	board	U1	1	TL072	00_Mes_empreintes:DIP8_Socket	0	8	yes			top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), LongPads					
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	J1, J3	2	Jack_mono	00_Mes_empreintes:SolderWirePad_1x02_Drill1.5mm																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R2, R1, R27	3	100k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	C1, C6, C8, C10, C13, C12, C15, C17, C5, C4	10	100nf	00_Mes_empreintes:C_Disc_(small_ceramique)																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	Q2, Q3, Q1	3	2N3904	00_Mes_empreintes:2n3904																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R5	1	220	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R4, R25, R26	3	47k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R6, R23, R11, R24, R3	5	4.7k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R7, R8, R10, R13, R14, R15, R20, R16	8	10k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R9, R12	2	1k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R18	1	47	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	RV3	1	B10k Tune	00_Mes_empreintes:Pot_WH148-1A2																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R17, R21	2	470k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	R19, R22	2	1M	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	D2, D5, D8, D3, D4, D10, D11	7	1N4148	00_Mes_empreintes:Diode1N4148																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	RV4	1	B100k Decay	00_Mes_empreintes:Pot_WH148-1A2																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	C16, C7, C9, C2, C3	5	10uf	00_Mes_empreintes:C_Radial_10uf_50v(5*11)																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	D7, D6, D9	3	1N4007	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	RV1	1	B100k noise decay	00_Mes_empreintes:Pot_WH148-1A2																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	Q4, Q5, Q6	3	BC549	00_Mes_empreintes:BC549																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	C14	1	100nf *(2)	00_Mes_empreintes:C_Disc_(small_ceramique)																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	J2	1	Eurorack_power	00_Mes_empreintes:2X05_Power_conn																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	TP1	1	TestPoint	00_Mes_empreintes:TestPoint_Pad_3.0x3.0mm																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	D1	1	Green	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	RV2	1	B10k noise cutoff	00_Mes_empreintes:Pot_WH148-1A2																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	C11	1	47nf	00_Mes_empreintes:C_Disc_(small_ceramique)																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	SW1	1	Attack switch	00_Mes_empreintes:SolderWirePad_1x02_+1NC_Drill1.5m																				
+Pl0p/Modular_Synth	Drum-S/Kicad/Drum-S.sch	schematic	U1	1	TL072	00_Mes_empreintes:DIP8_Socket																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	R20, R24, R21, R25, R22, R26, R23, R27, R37, R41, R38, R42, R39, R43, R36, R40	16	R 10k																					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	R32, R33, R34, R35, R49, R50, R51, R48	8	R 1k																					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	R28, R29, R30, R31, R45, R46, R47, R44	8	R 100k																					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	D8, D9, D10, D11, D17, D18, D19, D16	8	LED_RED																					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	J1, J2, J3, J4, J6, J7, J8, J5	8	AudioJack2_Ground																					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	Q1, Q2, Q3, Q4, Q6, Q7, Q8, Q5	8	2N3906	Package_TO_SOT_THT:TO-92_Inline																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/CPU_board.sch	schematic	D4, D5, D6, D7, D13, D14, D15, D12	8																						
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	REF**, REF**, REF**	3	MountingHole_3.2mm_M3_DIN965_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no			top									Mounting Hole 3.2mm, M3, DIN965					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	U1, U2, U4, U3	4	74HC595	00_Mes_empreintes:DIP-16_Socket	0	16	yes			bottom									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	J1	1	Data & Power	00_Mes_empreintes:IDC-Header_2x05	0	10	yes			top									Through hole straight IDC box header, 2x05, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	SW24	1	Rotary_switch_8S.1P_(voltage_divider)	00_Mes_empreintes:SolderWirePad_1x03_Drill1.5mm	0	3	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	U5	1	7_segment_3_digit_2831AS	00_Mes_empreintes:7-Segment_2831AS	0	11	yes			top														
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	Encoder_2, Encoder_3, Encoder_1	3	Rotary_Encoder_Switch	00_Mes_empreintes:RotaryEncoder	0	6	yes			top									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC12E/EC12E1240405.html & http://cdn-reichelt.de/documents/datenblatt/F100/402097STEC12E08.PDF					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	R44, R43, R42	3	220	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	R41, R40, R39, R38, R37, R36	6	50k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	R35, R34, R33	3	?	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	J3	1	Data 3	00_Mes_empreintes:IDC-Header_2x08	0	16	yes			top									Through hole straight IDC box header, 2x08, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	D55, D54, D53	3	LED	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	16	LED_BLUE	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30, D31, D32	16	LED_GREEN	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52	20	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	J2	1	Data 2	00_Mes_empreintes:IDC-Header_2x08	0	16	yes			top									Through hole straight IDC box header, 2x08, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32	32		00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb	board	SW1, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW19, SW20	20	SW_Push	00_Mes_empreintes:SW_PUSH-12mm(deported)	0	2	yes			top									SW PUSH 12mm https://www.e-switch.com/system/asset/product_line/data_sheet/143/TL1100.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	REF**, REF**, REF**	3	MountingHole_3.2mm_M3_DIN965_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad	0	1	no			top									Mounting Hole 3.2mm, M3, DIN965					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	U1, U2, U4, U3	4	74HC595	00_Mes_empreintes:DIP-16_Socket	0	16	yes			bottom									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	J1	1	Data & Power	00_Mes_empreintes:IDC-Header_2x05	0	10	yes			top									Through hole straight IDC box header, 2x05, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	SW24	1	Rotary_switch_8S.1P_(voltage_divider)	00_Mes_empreintes:SolderWirePad_1x03_Drill1.5mm	0	3	yes			top									Wire solder connection					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	U5	1	7_segment_3_digit_2831AS	00_Mes_empreintes:7-Segment_2831AS	0	11	yes			top														
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	Encoder_2, Encoder_3, Encoder_1	3	Rotary_Encoder_Switch	00_Mes_empreintes:RotaryEncoder	0	6	yes			top									Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC12E/EC12E1240405.html & http://cdn-reichelt.de/documents/datenblatt/F100/402097STEC12E08.PDF					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	R44, R43, R42	3	220	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	R41, R40, R39, R38, R37, R36	6	50k	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	R35, R34, R33	3	?	00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	J3	1	Data 3	00_Mes_empreintes:IDC-Header_2x08	0	16	yes			top									Through hole straight IDC box header, 2x08, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	D55, D54, D53	3	LED	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	16	LED_BLUE	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30, D31, D32	16	LED_GREEN	00_Mes_empreintes:LED_5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52	20	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	J2	1	Data 2	00_Mes_empreintes:IDC-Header_2x08	0	16	yes			top									Through hole straight IDC box header, 2x08, 2.54mm pitch, double rows					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32	32		00_Mes_empreintes:Resistance	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.kicad_pcb-bak	board	SW1, SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW19, SW20	20	SW_Push	00_Mes_empreintes:SW_PUSH-12mm(deported)	0	2	yes			top									SW PUSH 12mm https://www.e-switch.com/system/asset/product_line/data_sheet/143/TL1100.pdf					
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	U1, U2, U3, U4	4	74HC595	00_Mes_empreintes:DIP-16_Socket																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32	32		00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	16	LED_BLUE	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30, D31, D32	16	LED_GREEN	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	SW5, SW10, SW15, SW20, SW4, SW9, SW14, SW19, SW3, SW8, SW13, SW18, SW2, SW7, SW12, SW17, SW1, SW6, SW11, SW16	20	SW_Push	00_Mes_empreintes:SW_PUSH-12mm(deported)																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	D33, D34, D35, D36, D37, D42, D41, D40, D39, D38, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52	20	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	J2	1	Data 2	00_Mes_empreintes:IDC-Header_2x08																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	Encoder_1, Encoder_2, Encoder_3	3	Rotary_Encoder_Switch	00_Mes_empreintes:RotaryEncoder																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	U5	1	7_segment_3_digit_2831AS	00_Mes_empreintes:7-Segment_2831AS																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	R39, R36, R40, R37, R41, R38	6	50k	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	D53, D54, D55	3	LED	00_Mes_empreintes:LED_5.0mm																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	R42, R43, R44	3	220	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	R33, R34, R35	3	?	00_Mes_empreintes:Resistance																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	J3	1	Data 3	00_Mes_empreintes:IDC-Header_2x08																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	J1	1	Data & Power	00_Mes_empreintes:IDC-Header_2x05																				
+Pl0p/Modular_Synth	OLD/GateOmatix/Hardware/Kicad/Main_board.sch	schematic	SW24	1	Rotary_switch_8S.1P_(voltage_divider)	00_Mes_empreintes:SolderWirePad_1x03_Drill1.5mm																				

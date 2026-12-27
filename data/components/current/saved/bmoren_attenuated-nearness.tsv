@@ -1,0 +1,125 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	C1, C2, 	2	22p	0805										77-VJ0805A220FXACBC					Capacitor, ceramic, C0G/NP0, 50V, 1%					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	C3, C4, 	2	22u	0805										81-GRM21BR61E226ME4L					Capacitor, ceramic	Alternate: C2012JB1E226M125AC				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	C5, C6, C7, C8, 	4	100n	0805										581-08053C104J					Capacitor, ceramic					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	D1, D2, 	2	1N5819HW	SOD 123										621-1N5819HW-F					Diode					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	J2, J3, J4, J5, J6, J7, J8, J1, J9, 	9	PJ301M12	Thonkiconn															"Thonkiconn" switching mono phone jack parts synth diy parts pj301m12 jacks	https://modularaddict.com/parts/synth-diy-parts/pj301m12-jacks				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	J10, 	1	Conn_02x05_Odd_Even	Header 2x05 Pitch 2.54mm										855-M20-9990546					02x05	2X 01x05				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	J11, J12, 	2	Conn_01x05	Header 1x05 Pitch2.54mm										855-M20-9990546					01x05					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	J13, J14, 	2	Conn_01x05	Socket 1x05 Pitch2.54mm										855-M20-7820542					01x05					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	P5, P6, 	2	CONN_01X03	Header Angled 1x03 Pitch2.54mm										538-22-28-8034					01x03					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R1, R14, R15, R16, R17, R18, R19, R20, R21, R22, 	10	100k	0805										667-ERA-6AEB104V					Resistor, thin film, 0.1%					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R2, R13, 	2	1M67	0805										667-ERJ-6ENF1694V					Resistor, thick film, 1%	Original Nearness: 1M69K				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R3, R12, 	2	103k	0805										667-ERA-6AEB1023V					Resistor, thin film, 0.1%	Original Nearness: 102K				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R4, R11, 	2	439k	0805										667-ERA-6AEB4423V					Resistor, thin film, 0.1%	Original Nearness: 442k				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R5, R10, 	2	113k	0805										667-ERA-6AEB1133V					Resistor, thin film, 0.1%					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R6, R9, 	2	215k	0805										667-ERA-6AEB2153V					Resistor, thin film, 0.1%					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R7, R8, 	2	141k	0805										667-ERA-6AEB1403V					Resistor, thin film, 0.1%	Original Nearness: 140K				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	R23, R24, 	2	1k	0805										667-ERA-6AEB102V					Resistor, thin film, 0.1%					
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	RV1, RV2, RV3, RV4, RV5, RV6, RV7, 	7	A10K	tall trimmer pot 9mm															Potentiometer A10K parts synth diy parts 9mm tall trimmer potentiometers	https://modularaddict.com/parts/synth-diy-parts/9mm-tall-trimmer-potentiometers				
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	U1, U2, 	2	LME49720	SOIC-8 3.9x4.9mm Pitch1.27mm										926-LME49720MAX/NOPB										
+bmoren/attenuated-nearness	nearness_att_bom.csv	BOM	Jumper	2	Jumper																					
+bmoren/attenuated-nearness	panel/nearness_att_panel/nearness_att_panel.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	16	1pin	modular:jack_hole	0	1				top									module 1 pin (ou trou mecanique de percage)					
+bmoren/attenuated-nearness	panel/nearness_att_panel/nearness_att_panel.kicad_pcb	board	REF**, REF**	2	1pin	modular:1pin_no_silk_outline	0	1				top									module 1 pin (ou trou mecanique de percage)					
+bmoren/attenuated-nearness	panel/nearness_att_panel/nearness_att_panel.kicad_pcb-bak	board	G***	1	LOGO	modular:nearness_type	0	0				top														
+bmoren/attenuated-nearness	panel/nearness_att_panel/nearness_att_panel.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	16	1pin	modular:jack_hole	0	1				top									module 1 pin (ou trou mecanique de percage)					
+bmoren/attenuated-nearness	panel/nearness_att_panel/nearness_att_panel.kicad_pcb-bak	board	REF**, REF**	2	1pin	modular:1pin_no_silk_outline	0	1				top									module 1 pin (ou trou mecanique de percage)					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	C1, C2, 	2	22p	modular:C_0805_HandSoldering_TopLabel															Unpolarized capacitor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	C3, C4, 	2	22u	modular:C_0805_HandSoldering_TopLabel															Unpolarized capacitor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	C5, C6, C7, C8, 	4	100n	modular:C_0805_HandSoldering_TopLabel															Unpolarized capacitor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	D1, D2, 	2	1N5819HW	Diodes_SMD:D_SOD-123															Diode					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	J2, J3, J4, J5, J6, J7, J8, J1, J9, 	9	PJ301M12	modular:Thonkiconn_small_holes															"Thonkiconn" switching mono phone jack					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	J10, 	1	Conn_02x05_Odd_Even	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers)					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	J11, J12, 	2	Conn_01x05	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm															Generic connector, single row, 01x05					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	J13, J14, 	2	Conn_01x05	Socket_Strips:Socket_Strip_Straight_1x05_Pitch2.54mm															Generic connector, single row, 01x05					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	P5, P6, 	2	CONN_01X03	Pin_Headers:Pin_Header_Angled_1x03_Pitch2.54mm																				
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R1, R14, R15, R19, R21, R17, R20, R22, R16, R18, 	10	100k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R2, R13, 	2	1M67	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R3, R12, 	2	103k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R4, R11, 	2	439k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R5, R10, 	2	113k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R6, R9, 	2	215k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R7, R8, 	2	141k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	R23, R24, 	2	1k	modular:R_0805_HandSoldering_TopLabel															Resistor					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	RV1, RV2, RV3, RV4, RV5, RV6, RV7, 	7	POT	modular:tall_trimmer_pot_9mm															Potentiometer					
+bmoren/attenuated-nearness	pcb/nearness.csv	BOM	U1, U2, 	2	LME49720	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	C6, C7, C8, C5	4	100n	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	C1, C2	2	22p	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R15, R16, R17, R18, R19, R20, R21, R22	8	100k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R24, R23	2	1k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	U1, U2	2	LME49720	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	P6, P5	2	CONN_01X03	Pin_Headers:Pin_Header_Angled_1x03_Pitch2.54mm	0	3	yes			top									Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	J13, J14	2	Conn_01x05	Socket_Strips:Socket_Strip_Straight_1x05_Pitch2.54mm	0	5	yes			top									Through hole straight socket strip, 1x05, 2.54mm pitch, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	D1, D2	2	1N5819HW	Diodes_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	J10	1	Conn_02x05_Odd_Even	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	G***	1	LOGO	modular:sun_medium	0	0	no			bottom														
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	C3, C4	2	22u	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7	7	POT	modular:tall_trimmer_pot_9mm	0	3	yes			top									Potentiometer, horizontally mounted, Omeg PC16PU, Omeg PC16PU, Omeg PC16PU, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GH/249GH Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148A/149A Single with mounting plates, Vishay/Spectrol 148/149 Double, Vishay/Spectrol 148A/149A Double with mounting plates, Piher PC-16 Single, Piher PC-16 Single, Piher PC-16 Single, Piher PC-16SV Single, Piher PC-16 Double, Piher PC-16 Triple, Piher T16H Single, Piher T16L Single, Piher T16H Double, Alps RK163 Single, Alps RK163 Double, Alps RK097 Single, Alps RK097 Double, Bourns PTV09A-2 Single with mounting sleve Single, Bourns PTV09A-1 with mounting sleve Single, Bourns PRS11S Single, Alps RK09K Single with mounting sleve Single, Alps RK09K with mounting sleve Single, http://www.alps.com/prod/info/E/HTML/Potentiometer/RotaryPotentiometers/RK09K/RK09D1130C1B.html					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R14, R1	2	100k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R13, R2	2	1M67	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R12, R3	2	103k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R11, R4	2	439k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R10, R5	2	113k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R9, R6	2	215k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	R8, R7	2	141k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	J12, J11	2	Conn_01x05	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm	0	5	yes			bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	J6, J5, J4, J3, J2, J1, J7, J8, J9	9	PJ301M12	modular:Thonkiconn_small_holes	0	4	yes			top														
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb	board	G***	1	LOGO	modular:sun_small	0	0	no			bottom														
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7	7	POT	modular:tall_trimmer_pot_9mm	0	3	yes			top									Potentiometer, horizontally mounted, Omeg PC16PU, Omeg PC16PU, Omeg PC16PU, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GJ/249GJ Single, Vishay/Spectrol 248GH/249GH Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148/149 Single, Vishay/Spectrol 148A/149A Single with mounting plates, Vishay/Spectrol 148/149 Double, Vishay/Spectrol 148A/149A Double with mounting plates, Piher PC-16 Single, Piher PC-16 Single, Piher PC-16 Single, Piher PC-16SV Single, Piher PC-16 Double, Piher PC-16 Triple, Piher T16H Single, Piher T16L Single, Piher T16H Double, Alps RK163 Single, Alps RK163 Double, Alps RK097 Single, Alps RK097 Double, Bourns PTV09A-2 Single with mounting sleve Single, Bourns PTV09A-1 with mounting sleve Single, Bourns PRS11S Single, Alps RK09K Single with mounting sleve Single, Alps RK09K with mounting sleve Single, http://www.alps.com/prod/info/E/HTML/Potentiometer/RotaryPotentiometers/RK09K/RK09D1130C1B.html					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	C2, C1	2	22p	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	C3, C4	2	22u	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	C5, C6, C7, C8	4	100n	modular:C_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R14, R1	2	100k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R13, R2	2	1M67	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R12, R3	2	103k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R11, R4	2	439k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R10, R5	2	113k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R9, R6	2	215k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R8, R7	2	141k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R15, R16, R17, R18, R19, R20, R21, R22	8	100k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	R24, R23	2	1k	modular:R_0805_HandSoldering_TopLabel	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	U1, U2	2	LME49720	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	P6, P5	2	CONN_01X03	Pin_Headers:Pin_Header_Angled_1x03_Pitch2.54mm	0	3	yes			top									Through hole angled pin header, 1x03, 2.54mm pitch, 6mm pin length, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	J13, J14	2	Conn_01x05	Socket_Strips:Socket_Strip_Straight_1x05_Pitch2.54mm	0	5	yes			top									Through hole straight socket strip, 1x05, 2.54mm pitch, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	J12, J11	2	Conn_01x05	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm	0	5	yes			bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	J6, J5, J4, J3, J2, J1, J7, J8, J9	9	PJ301M12	modular:Thonkiconn_small_holes	0	4	yes			top														
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	D1, D2	2	1N5819HW	Diodes_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	J10	1	Conn_02x05_Odd_Even	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	G***	1	LOGO	modular:sun_small	0	0	no			bottom														
+bmoren/attenuated-nearness	pcb/nearness.kicad_pcb-bak	board	G***	1	LOGO	modular:sun_medium	0	0	no			bottom														
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	J2, J3, J4, J5, J6, J7, J8, J1, J9	9	PJ301M12	modular:Thonkiconn_small_holes																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R1, R14, R15, R19, R21, R17, R20, R22, R16, R18	10	100k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R2, R13	2	1M67	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R3, R12	2	103k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R4, R11	2	439k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R5, R10	2	113k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R6, R9	2	215k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R7, R8	2	141k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	R23, R24	2	1k	modular:R_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	D1, D2	2	1N5819HW	Diodes_SMD:D_SOD-123																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	C3, C4	2	22u	modular:C_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	C5, C6, C7, C8	4	100n	modular:C_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	C1, C2	2	22p	modular:C_0805_HandSoldering_TopLabel																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	U1, U2	2	LME49720	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	P5, P6	2	CONN_01X03	Pin_Headers:Pin_Header_Angled_1x03_Pitch2.54mm																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	RV1, RV2, RV3, RV4, RV5, RV6, RV7	7	POT	modular:tall_trimmer_pot_9mm																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	J10	1	Conn_02x05_Odd_Even	Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	J11, J12	2	Conn_01x05	Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm																				
+bmoren/attenuated-nearness	pcb/nearness.sch	schematic	J13, J14	2	Conn_01x05	Socket_Strips:Socket_Strip_Straight_1x05_Pitch2.54mm																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	J2, J3, J4, J5, J6, J7, J8, J1, J9	9	PJ301M12	nearness:PJ301M12																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R1, R14, R15, R19, R21, R17, R20, R22, R16, R18	10	100k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R2, R13	2	1M67	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R3, R12	2	103k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R4, R11	2	439k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R5, R10	2	113k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R6, R9	2	215k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R7, R8	2	141k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	R23, R24	2	1k	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	D1, D2	2	1N5819HW	nearness:SOD-123																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	C3, C4	2	22u	nearness:0805																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	C5, C6, C7, C8	4	100n	nearness:0603																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	C1, C2	2	22p	nearness:0603																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	U1, U2	2	LME49720	nearness:SOIC-8																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	P5, P6	2	CONN_01X03	nearness:Pin_1x3																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	P1, P3, P2, P4	4	CONN_01X05	nearness:Pin_1x5																				
+bmoren/attenuated-nearness	pcb/rescue-backup/nearness-2018-02-22-16-30-55.sch	schematic	P7	1	CONN_01X03	nearness:Eurorack_2x5																				

@@ -1,0 +1,57 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3	6	VAL**	MyModules:HOLE-M3	0	0	no			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C23	1	680µF	CP_Radial_D12.5mm_P5.00mm_reclined	0	2	yes			top									CP, Radial series, Radial, pin pitch=5.00mm, , diameter=12.5mm, Electrolytic Capacitor					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C1, C24	2	4.7µ	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C2, C3, C4, C13, C16, C19, C22	7	 10µ	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C5, C6, C7, C8, C9, C10	6	22µF	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	D1	1	MBRS240LT3G	MyModules:SMB-1C2A	2	0	yes	SMD		top									DIODE					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	TP1	1	CONN_1	MyModules:TEST_POINT_LOOP_4592	0	1	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	P9, P8, P7, P6, P5, P4, P3, P10	8	CONN_02X08	w_conn_strip:vasch_strip_8x2	0	16	yes			top									Box header 8x2pin 2.54mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	L2	1	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	L3	1	10µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	CON1	1	BARREL_JACK	MyModules:2.1-MM-DC-EJ508A	0	3	yes			top									DC Jack					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	P1	1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	P2	1	CONN_02X08	w_conn_strip:vasch_strip_8x2	0	16	yes			bottom									Box header 8x2pin 2.54mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C11, C14, C17, C20	4	0.1µ	Capacitors_SMD:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	C12, C15, C18, C21	4	1µ	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	P12, P13	2	BNC	MyModules:5-1634503-1_BNC_PCB	0	2	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	L4	1	82µH	MyModules:SRR1260-820M	2	0	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	U2, U1	2	VX078-500	MyModules:CONV_VXO78012-1000	0	3	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	U3	1	VX078-500	MyModules:CUI_VXO780XX-500	0	3	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb	board	L1	1	12µH	MyModules:SRR6038-120Y	2	0	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3, HOLE-M3	6	VAL**	MyModules:HOLE-M3	0	0	no			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C23	1	680µF	CP_Radial_D12.5mm_P5.00mm_reclined	0	2	yes			top									CP, Radial series, Radial, pin pitch=5.00mm, , diameter=12.5mm, Electrolytic Capacitor					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C1, C24	2	4.7µ	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C2, C3, C4, C13, C16, C19, C22	7	 10µ	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C5, C6, C7, C8, C9, C10	6	22µF	Capacitors_SMD:C_1206	2	0	yes	SMD		top									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	D1	1	MBRS240LT3G	MyModules:SMB-1C2A	2	0	yes	SMD		top									DIODE					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	TP1	1	CONN_1	MyModules:TEST_POINT_LOOP_4592	0	1	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	P9, P8, P7, P6, P5, P4, P3, P2, P10	9	CONN_02X08	w_conn_strip:vasch_strip_8x2	0	16	yes			top									Box header 8x2pin 2.54mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	L2	1	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	L3	1	10µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	2	0	yes	SMD		top									Inductor, Taiyo Yuden, NR series, Taiyo-Yuden_NR-40xx, 4.0mmx4.0mm					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	CON1	1	BARREL_JACK	MyModules:2.1-MM-DC-EJ508A	0	3	yes			top									DC Jack					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	P1	1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C11, C14, C17, C20	4	0.1µ	Capacitors_SMD:C_0603	2	0	yes	SMD		top									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	C12, C15, C18, C21	4	1µ	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	P12, P13	2	BNC	MyModules:5-1634503-1_BNC_PCB	0	2	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	L4	1	82µH	MyModules:SRR1260-820M	2	0	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	U2, U1	2	VX078-500	MyModules:CONV_VXO78012-1000	0	3	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	U3	1	VX078-500	MyModules:CUI_VXO780XX-500	0	3	yes			top														
+minisystem/VXO-PSU	VXO_PSU.kicad_pcb-bak	board	L1	1	12µH	MyModules:SRR6038-120Y	2	0	yes			top														
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C5, C8, C6, C9, C7, C10	6	22µF	Capacitors_SMD:C_1206																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C3, C4, C2, C19, C22, C13, C16	7	 10µ	Capacitors_SMD:C_1206																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	U1, U2, U3	3	VX078-500	MyModules:R-78E-0.5																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	TP1	1	CONN_1	MyModules:TEST_POINT_LOOP_4592																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	L1	1	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx													Part Number: SRR6038-120Y							
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	CON1	1	BARREL_JACK	MyModules:2.1-MM-DC-EJ508A																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	L3	1	10µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C1, C24	2	4.7µ	Capacitors_SMD:C_1206																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	P1	1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	P4, P8, P2, P6, P5, P9, P3, P7, P11, P10	10	CONN_02X08	w_conn_strip:vasch_strip_8x2																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	L2	1	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C18, C21, C12, C15	4	1µ	Capacitors_SMD:C_0805																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C17, C20, C11, C14	4	0.1µ	Capacitors_SMD:C_0603																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	C23	1	680µF	Capacitors_THT:CP_Radial_D12.5mm_P5.00mm																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	D1	1	MBRS240LT3G	MyModules:SMB-1C2A																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	P12, P13	2	BNC	MyModules:5-1634503-1_BNC_PCB																				
+minisystem/VXO-PSU	VXO_PSU.sch	schematic	L4	1	82µH	MyModules:SRR1260-820M																				

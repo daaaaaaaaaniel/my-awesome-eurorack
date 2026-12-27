@@ -1,0 +1,23 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p923	Klasmata/schematics/Klasmata.brd	board	1	IC2	TL072P	DIL08	chip	THT			0	8	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	6	R6, R7, R5, R15, R16, R14	51K	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	4	R9, R11, R10, R8	120K	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	5	FILL, STEP, CLKIN, DIVOUT, RSTIN	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	5	FILLMAN, FILLCV, STEPMAN, STEPCV, ROTMAN	POT-ALPS-RK09L1140	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	S1		SWITCH-SPDT-SALECOM-T8014	panel hardware	THT			0	3	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	IC1	MEGA168	DIL28-3	chip	THT			0	28	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	Y1	16Mhz	RESONATOR-PTH	other	THT			0	3	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	3	C2, C1, C5	100n	C050-024X044	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	2	JP1, JP2		1X06	panel hardware	THT			0	6	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	3	R1, R13, R2	10K	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	5	R22, R12, R17, R20, R18	1K	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	2	R23, R4	100K	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	3	Q3, Q2, Q1		TO92-EBC	transistor	THT			0	3	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	2	R21, R3	1M	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	R19	100	0204/7	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	C3	10u	E2,5-6	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	2	LED2, LED1		LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	C4	10u	E5-6	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	2	D1, D2	1N4001	DIODE-1N4001	other	THT			0	2	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	IC3	7805L	TO92	transistor	THT			0	3	yes			top																	no			
+p923	Klasmata/schematics/Klasmata.brd	board	1	PWR		MA05-2	panel hardware	THT			0	10	yes			bottom																	no			

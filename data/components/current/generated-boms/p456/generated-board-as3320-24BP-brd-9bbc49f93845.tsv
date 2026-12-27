@@ -1,0 +1,36 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p456	AS3320-24BP/as3320-24BP.brd	board	7	V-OCT, OUTPUT, OUTPUT1, V-OCT1, RES-1, RES-2, IN_MIX	PJ301_THONKICONN6	WQP_PJ_301M6	panel hardware	THT			0	3	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	4	R5-F1, R4-RES1, R55-RES2, R1-F2	10kB	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	15	R6, R11, R8, R28, R32, R29, R14, R16, R36, R38, R2, R7, R59, R70, R72	100k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	4	R10, R15, R37, R3	91k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	5	IC1, IC4, IC7, IC9, IC8	TL074D	SO14	chip	SMD			14	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R31	200k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R9, R60	20k	RTRIM3296X	panel hardware	THT			0	3	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R35, R61	62k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	D2, D1	1N5819HW	SOD123	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	14	C5, C6, C3, C4, C1, C2, C25, C26, C27, C28, C29, C30, C31, C32	100n	C0805K	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	IC3	LM4040 5.0V	DBZ_R-PDSO-G3	chip	SMD			3	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R23	10k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	C11	100n	GMSN_C0805K	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	C13, C14	22u	PANASONIC_B	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	IC5	CEM3320	DIL18	chip	THT			0	18	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	4	C9, C16, C17, C19	300pF	C0805K	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R30, R33	220k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R39	137K	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R40	51.1k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R41, R42	1.8k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	C18	1uF	PANASONIC_B	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	3	R34, R57, R79	100	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	LED1	LED_RG_SMD_REV	LSG_T77K	panel hardware	SMD			4	0	yes			bottom							RS-PART: 915-4828										no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R1	330	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	LED2	LED_RG_SMD_REV	LSG_T77K	panel hardware	SMD			4	0	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R4	330	GMSN_M0805	other	SMD			2	0	yes			top							RS-PART: 915-4828										no			
+p456	AS3320-24BP/as3320-24BP.brd	board	3	IN1, IN2, IN3	GMSN_SOCKET_MONO_3.5MMPJ301M-12	GMSN_PJ301M-12	panel hardware	THT			0	3	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	4	IN1LEVEL, IN2LEVEL, IN3LEVEL, IN_GAIN	100K	POT	panel hardware	THT			0	5	yes			bottom																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R5	50k	GMSN_M0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R55, R56	150k	R0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	R62	5	R0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	1	POWER	SMD	2X5-SHROUDED_SMD	panel hardware	SMD			10	0	yes			top							RS-PART: 828-1783										no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	R69, R71	100k	R0805	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	D4, D3	1N4001	SMADIODE	other	SMD			2	0	yes			top																	no			
+p456	AS3320-24BP/as3320-24BP.brd	board	2	D5, D6	5.1V	SOT23	other	SMD			3	0	yes			top							RS-PART: 816-7962										no			

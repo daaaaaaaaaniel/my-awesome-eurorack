@@ -1,0 +1,16 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+bpcmusic/TXb	TXb BOM.csv	BOM		6										609-3218-ND			67996-406HLF				CONN HEADER VERT 6POS 2.54MM					
+bpcmusic/TXb	TXb BOM.csv	BOM		1										AZ1117CH-3.3TRG1DICT-ND			AZ1117CH-3.3TRG1				IC REG LINEAR 3.3V 800MA SOT223					
+bpcmusic/TXb	TXb BOM.csv	BOM		2										541-2.20KFTR-ND			CRCW12062K20FKEA				RES SMD 2.2K OHM 1% 1/4W 1206					
+bpcmusic/TXb	TXb BOM.csv	BOM		1										302-S101			ED1543-ND				CONN HEADER VERT 10POS 2.54MM					
+bpcmusic/TXb	TXb BOM.csv	BOM		2										PJ366ST							STEREO THONKICONN JACKS 3.5mm  shop 3 5mm jacks					
+bpcmusic/TXb	board/TELEXb.v1.2.brd	board	U$1, U$3	2	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+bpcmusic/TXb	board/TELEXb.v1.2.brd	board	J1	1		2X5-SHROUDED	0	10	yes			top														
+bpcmusic/TXb	board/TELEXb.v1.2.brd	board	J3, J4, J5, J6, J7, J8	6	FEMALE 2x3	2X3	0	6	yes			top														
+bpcmusic/TXb	board/TELEXb.v1.2.brd	board	U$2	1	ADP3339	SOT223	4	0	yes			top														
+bpcmusic/TXb	board/TELEXb.v1.2.brd	board	R1, R2	2	2k2	1206	2	0	yes			top														
+bpcmusic/TXb	board/TELEXb.v1.2.sch	schematic	U$1, U$3	2		WQP-PJ301M-12_JACK	0	3																		
+bpcmusic/TXb	board/TELEXb.v1.2.sch	schematic	J1	1		2X5-SHROUDED	0	10																		
+bpcmusic/TXb	board/TELEXb.v1.2.sch	schematic	J3, J4, J5, J6, J7, J8	6	FEMALE 2x3	2X3	0	6																		
+bpcmusic/TXb	board/TELEXb.v1.2.sch	schematic	U$2	1		SOT223	4	0																		
+bpcmusic/TXb	board/TELEXb.v1.2.sch	schematic	R1, R2	2	2k2	1206	2	0																		

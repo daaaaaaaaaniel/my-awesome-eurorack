@@ -1,0 +1,20 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p198	2HP2CV/2HP2CV.sch	schematic	1	X1	MINI-USB-UX60-MB-5ST	UX60-MB-5ST	panel hardware	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		9	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	4	J4, J1, J2, J3		PJ327	panel hardware	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		5	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	Y1	20	RESONATOR-SMD	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		3	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	6	R4, R6, R8, R10, R5, R7	220	R0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	U$5, U$6		PCB-69M3	other	THT	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		0	4																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	C2		C0805K	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	R14	10k	R0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	IC3	MCP4822SO08	SO08	chip	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		8	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	D2, D1	3.6V	SOD323-R	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	R17, R18	68	R0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	R19	2.2k	R0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	C5, C6	100n	C0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	C7	100u	A/3216-18R	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	L1	22u	L2012C	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	J5		TC2030-MCP-NL	panel hardware	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		6	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	U1		SOT50P170X60-6N	chip	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		6	0						MMDT3904V-7					Diodes Inc: 1773645 | Diodes Inc: 51R6829										no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	R2, R3	100k	R0402	other	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		2	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	1	IC1		MLF20-4X4	chip	SMD	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		21	0																					no			
+p198	2HP2CV/2HP2CV.sch	schematic	2	LED3, LED4		LED3MM	panel hardware	THT	U$5  [2HP2CV/2HP2CV.sch] | U$6  [2HP2CV/2HP2CV.sch]		0	2																					no			

@@ -1,0 +1,44 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	C1, C2	2	1n	C025-025X050	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	C3, C8, C9, C10, C4	5	100n	C025-025X050	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	C6, C7	2	10u	E2,5-5	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	CV1_IN	1	CV1_IN	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	CV1_OUT, CV2_OUT	2	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	CV2_IN	1	CV2_IN	ERTHENVAR-JACK	0	4	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	D1	1	1N4004	DO41-10	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	IC2	1	MCP6002	DIL08	0	8	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	IC3	1	78L05	78LXX	0	3	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	JP1	1	EURORACK_PSU	2X05	0	10	yes			bottom														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	R1, R3, R4, R6, R2, R5	6	100k	0207/2V	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	R10, R11	2	10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	R7	1	10k	0207/2V	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	R8, R9	2	220	0207/2V	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	U$1	1	AVR_ISP	2X3	0	6	yes			bottom														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	U$2	1	MCP4822	DIL08	0	8	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	U$7	1	ATTINY84	DIL14	0	14	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	LED1, LED3	2	GREEN	LED5MM	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	R12, R13, R14	3	1k	0207/2V	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	SW1	1	TL2285	TL2285_PCB	0	6	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.brd	board	LED2	1	RED	LED5MM	0	2	yes			top														
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	FRAME1	1			0	0																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	U$1	1	AVR_ISP	2X3	0	6																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	U$2	1		DIL08	0	8																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	IC2	1	MCP6002	DIL08	0	8																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	R1, R3, R4, R6, R2, R5	6	100k	0207/2V	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	C1, C2	2	1n	C025-025X050	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	C3, C8, C9, C10, C4	5	100n	C025-025X050	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	JP1	1	EURORACK_PSU	2X05	0	10																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	D1	1		DO41-10	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	IC3	1	78L05	78LXX	0	3																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	C6, C7	2	10u	E2,5-5	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	U$7	1	ATTINY84	DIL14	0	14																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	R7	1	10k	0207/2V	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	R8, R9	2	220	0207/2V	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	R10, R11	2	10k	ALPS_POT_VERTICAL	0	5																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	CV2_IN	1	CV2_IN	ERTHENVAR-JACK	0	4																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	CV1_IN	1	CV1_IN	ERTHENVAR-JACK	0	4																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	CV1_OUT, CV2_OUT	2		ERTHENVAR-JACK	0	4																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	LED1, LED3	2	GREEN	LED5MM	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	R12, R13, R14	3	1k	0207/2V	0	2																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	SW1	1		TL2285_PCB	0	6																		
+L71/0x03_2ch_quantizer	Hardware/PCBs/0x03_quantizer.sch	schematic	LED2	1	RED	LED5MM	0	2																		

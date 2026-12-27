@@ -1,0 +1,15 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+poetaster/therack	therack_bom_csv.csv	BOM		2																	100kΩ Resistor					
+poetaster/therack	therack_bom_csv.csv	BOM		2																	1kΩ Resistor					
+poetaster/therack	therack_bom_csv.csv	BOM		2																	470kΩ Resistor					
+poetaster/therack	therack_bom_csv.csv	BOM		1																	CD4040E					
+poetaster/therack	therack_bom_csv.csv	BOM		1																	CD4046BE					
+poetaster/therack	therack_bom_csv.csv	BOM		3																	Ceramic Capacitor					
+poetaster/therack	therack_bom_csv.csv	BOM		1																	Diode					
+poetaster/therack	therack_bom_csv.csv	BOM		3																	Electrolytic Capacitor					
+poetaster/therack	therack_bom_csv.csv	BOM		8																	Film/Foil Capacitor					
+poetaster/therack	therack_bom_csv.csv	BOM		1																	Generic shrouded header - 16 pins					
+poetaster/therack	therack_bom_csv.csv	BOM		8															part number: PJ-301M		PJ-301M					
+poetaster/therack	therack_bom_csv.csv	BOM		3																	Rotary Potentiometer (Small)					
+poetaster/therack	therack_bom_csv.csv	BOM		1																	TL072					
+poetaster/therack	therack_bom_csv.csv	BOM		1															part number: 100-SP-X-T1-0-0-B1-M2		Taiway 100-SP-X-T1 SPDT Miniature Toggle Switch					

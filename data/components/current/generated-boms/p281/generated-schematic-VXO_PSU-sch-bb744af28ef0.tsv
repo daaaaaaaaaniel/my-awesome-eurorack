@@ -1,0 +1,17 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p281	VXO_PSU.sch	schematic	6	C5, C8, C6, C9, C7, C10	22µF	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	7	C3, C4, C2, C19, C22, C13, C16	 10µ	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	3	U1, U2, U3	VX078-500	MyModules:R-78E-0.5	chip	unknown	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	L1	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]														Part Number: SRR6038-120Y										no			
+p281	VXO_PSU.sch	schematic	1	CON1	BARREL_JACK	MyModules:2.1-MM-DC-EJ508A	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	L3	10µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	2	C1, C24	4.7µ	Capacitors_SMD:C_1206	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	P1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	panel hardware	THT	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	10	P4, P8, P2, P6, P5, P9, P3, P7, P11, P10	CONN_02X08	w_conn_strip:vasch_strip_8x2	panel hardware	unknown	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	L2	12µH	Inductors_SMD:L_Taiyo-Yuden_NR-40xx	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	4	C18, C21, C12, C15	1µ	Capacitors_SMD:C_0805	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	4	C17, C20, C11, C14	0.1µ	Capacitors_SMD:C_0603	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	C23	680µF	Capacitors_THT:CP_Radial_D12.5mm_P5.00mm	other	THT	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	D1	MBRS240LT3G	MyModules:SMB-1C2A	other	SMD	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	2	P12, P13	BNC	MyModules:5-1634503-1_BNC_PCB	panel hardware	unknown	P11 CONN_02X08 [VXO_PSU.sch]																								no			
+p281	VXO_PSU.sch	schematic	1	L4	82µH	MyModules:SRR1260-820M	other	unknown	P11 CONN_02X08 [VXO_PSU.sch]																								no			

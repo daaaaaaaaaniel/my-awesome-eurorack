@@ -1,0 +1,54 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+hermflink/3320VCF	vcf1.kicad_pcb	board	, , , 	4	1pin	Connectors:1pin	0	1	no			top									module 1 pin (ou trou mecanique de percage)					
+hermflink/3320VCF	vcf1.kicad_pcb	board	C1, C6, C11, C12	4	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.00mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+hermflink/3320VCF	vcf1.kicad_pcb	board	C2, C3, C4, C5	4	150pF	Resistors_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0309 series, Axial, Vertical, pin pitch=2.54mm, 0.5W = 1/2W, length*diameter=9*3.2mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	C7, C8	2	33p	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	C9, C10	2	100n	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	C13, C14	2	100nF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	F1, F2	2	100mA	Capacitors_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	J1, J3	2	CONN_01X04	Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm	0	4	yes			top									Through hole straight pin header, 1x04, 2.54mm pitch, single row					
+hermflink/3320VCF	vcf1.kicad_pcb	board	J2, J4	2	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+hermflink/3320VCF	vcf1.kicad_pcb	board	J5	1	CONN_01X03_MALE	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm	0	3	yes			top									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+hermflink/3320VCF	vcf1.kicad_pcb	board	L1, L2	2	1uH	Inductors_THT:L_Axial_L9.5mm_D4.0mm_P2.54mm_Vertical_Fastron_SMCC	0	2	yes			top									L, Axial series, Axial, Vertical, pin pitch=2.54mm, , length*diameter=9.5*4mm^2, Fastron, SMCC, http://cdn-reichelt.de/documents/datenblatt/B400/DS_SMCC_NEU.pdf, http://cdn-reichelt.de/documents/datenblatt/B400/LEADEDINDUCTORS.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R1	1	150k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R2, R7, R8, R10, R11, R12, R13, R14, R17, R18, R28, R31, R32, R33, R35, R37	16	100k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R4	1	300k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R5, R6, R9, R15, R16, R22, R34, R38	8	51k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R19	1	33K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R20, R24, R26, R29	4	91K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R21, R23, R30	3	220K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	R27, R36	2	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	RV1, RV3, RV4, RV6, RV7	5	100K	Potentiometers:Potentiometer_WirePads_Small	0	3	yes			top									Potentiometer, Wire Pads only, small, RevA, 02 Aug 2010,					
+hermflink/3320VCF	vcf1.kicad_pcb	board	RV5	1	100k	Potentiometers:Potentiometer_WirePads_Small	0	3	yes			top									Potentiometer, Wire Pads only, small, RevA, 02 Aug 2010,					
+hermflink/3320VCF	vcf1.kicad_pcb	board	RV8	1	20K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W	0	3	yes			top									Spindle Trimmer Potentiometer, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	RV9	1	2K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W	0	3	yes			top									Spindle Trimmer Potentiometer, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+hermflink/3320VCF	vcf1.kicad_pcb	board	SW1a1, SW1b1, SW2a1, SW2b1, SW2c1	5	SW_3PDT	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm	0	3	yes			top									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+hermflink/3320VCF	vcf1.kicad_pcb	board	U1	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+hermflink/3320VCF	vcf1.kicad_pcb	board	U2	1	TL072	Housings_DIP:DIP-8_W7.62mm_Socket	0	8	yes			top									8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+hermflink/3320VCF	vcf1.kicad_pcb	board	U3	1	AS3320	Housings_DIP:DIP-18_W7.62mm_Socket	0	18	yes			top									18-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+hermflink/3320VCF	vcf1.sch	schematic	U3	1	AS3320	Package_DIP:DIP-18_W7.62mm																				
+hermflink/3320VCF	vcf1.sch	schematic	C5, C2, C4, C3	4	150pF	Resistors_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	R32, R28, R31, R33, R7, R11, R8, R10, R13, R17, R18, R2, R14, R37, R35, R12	16	100k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	SW1a1, SW1b1, SW2a1, SW2b1, SW2c1	5	SW_3PDT	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm																				
+hermflink/3320VCF	vcf1.sch	schematic	R24, R20, R26, R29	4	91K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+hermflink/3320VCF	vcf1.sch	schematic	R21, R23, R30	3	220K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	RV5	1	100k	Potentiometers:Potentiometer_WirePads_Small																				
+hermflink/3320VCF	vcf1.sch	schematic	U2	1	TL072	Housings_DIP:DIP-8_W7.62mm_Socket																				
+hermflink/3320VCF	vcf1.sch	schematic	C1, C6, C11, C12	4	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.00mm																				
+hermflink/3320VCF	vcf1.sch	schematic	RV6, RV3, RV4, RV1, RV7	5	100K	Potentiometers:Potentiometer_WirePads_Small																				
+hermflink/3320VCF	vcf1.sch	schematic	RV9	1	2K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W																				
+hermflink/3320VCF	vcf1.sch	schematic	R36, R27	2	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	J3, J1	2	CONN_01X04	Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm																				
+hermflink/3320VCF	vcf1.sch	schematic	R4	1	300k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	U1	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket																				
+hermflink/3320VCF	vcf1.sch	schematic	R5, R9, R34, R22, R38, R15, R16, R6	8	51k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	R19	1	33K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	J2, J4	2	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+hermflink/3320VCF	vcf1.sch	schematic	R1	1	150k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+hermflink/3320VCF	vcf1.sch	schematic	RV8	1	20K	Potentiometers:Potentiometer_Trimmer_Bourns_3296W																				
+hermflink/3320VCF	vcf1.sch	schematic	C7, C8	2	33p	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+hermflink/3320VCF	vcf1.sch	schematic	C13, C14	2	100nF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+hermflink/3320VCF	vcf1.sch	schematic	F1, F2	2	100mA	Capacitors_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+hermflink/3320VCF	vcf1.sch	schematic	L1, L2	2	1uH	Inductors_THT:L_Axial_L9.5mm_D4.0mm_P2.54mm_Vertical_Fastron_SMCC																				
+hermflink/3320VCF	vcf1.sch	schematic	J5	1	CONN_01X03_MALE	Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm																				
+hermflink/3320VCF	vcf1.sch	schematic	C10, C9	2	100n	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				

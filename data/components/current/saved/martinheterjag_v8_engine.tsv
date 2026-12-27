@@ -1,0 +1,82 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+martinheterjag/v8_engine	v8_engine.brd	board	C1, C3	2	470p	C050-025X075	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	C10, C8, C9	3	100n	C050-025X075	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	C13, C14	2	10u	E2,5-6	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	C2, C4	2	1n	C050-025X075	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	C5, C6	2	4,7n	C050-025X075	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	C7	1	10n	C050-025X075	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	D1, D2, D3, D4, D5, D6	6	1N4148DO35-10	DO35-10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	IC4, IC5, IC6	3	LM358N	DIL08	0	8	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R1, R2, R3, R4	4	1k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R10, R11	2	15k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R12, R13, R14, R15	4	22k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R16	1	33k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R17, R18, R19	3	47k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R21, R22, R23, R25	4	100k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R24, R33	2	10	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R26, R27	2	220k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R28, R29	2	470k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R30	1	1M	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R31, R20, R37, R38	4	1.5M	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R32, R35	2	2.2M	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R34	1	20k	RTRIM3339P	0	3	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R36, R39	2	100k	RTRIM3339P	0	3	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R5, R6	2	2.2k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	R7, R8, R9	3	10k	0207/10	0	2	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	POWER	1	POWER_SIMPLE10	POWER_10	0	10	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	AUTO/MAN	1	AUTO/MAN	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	AUTO/MANB	1	AUTO/MANB	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	CV	1		1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	OUTR	1	OUTR	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	OUTL	1	OUTL	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	CLKI	1	CLKI	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	POT1	1	POT1	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	POT2B	1	POT2B	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	CLKO	1	CLKO	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	POT1B	1	POT1B	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	POT2	1	POT2	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	GND, GND_, GND__	3	GND	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	12V	1	12V	1,6/0,9	0	1	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	IC7	1	4046D	SO16	16	0	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	IC2	1	4024D	SO14	14	0	yes			top														
+martinheterjag/v8_engine	v8_engine.brd	board	IC1	1	40106D	SO14	14	0	yes			top														
+martinheterjag/v8_engine	v8_engine.sch	schematic	D1, D2, D3, D4, D5, D6	6		DO35-10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	IC4, IC5, IC6	3		DIL08	0	8																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R1, R2, R3, R4	4	1k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R5, R6	2	2.2k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R7, R8, R9	3	10k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R10, R11	2	15k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R12, R13, R14, R15	4	22k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R16	1	33k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R17, R18, R19	3	47k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R25, R21, R22, R23	4	100k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R26, R27	2	220k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R28, R29	2	470k	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R30	1	1M	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R31, R20, R37, R38	4	1.5M	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R32, R35	2	2.2M	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R24, R33	2	10	0207/10	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C1, C3	2	470p	C050-025X075	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C2, C4	2	1n	C050-025X075	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C5, C6	2	4,7n	C050-025X075	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C7	1	10n	C050-025X075	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C8, C9, C10	3	100n	C050-025X075	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	C13, C14	2	10u	E2,5-6	0	2																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R34	1	20k	RTRIM3339P	0	3																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	R36, R39	2	100k	RTRIM3339P	0	3																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	POWER	1		POWER_10	0	10																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	AUTO/MAN	1	AUTO/MAN	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	AUTO/MANB	1	AUTO/MANB	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	CV	1		1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	OUTR	1	OUTR	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	OUTL	1	OUTL	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	CLKI	1	CLKI	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	POT1	1	POT1	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	POT2B	1	POT2B	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	CLKO	1	CLKO	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	POT1B	1	POT1B	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	POT2	1	POT2	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	GND, GND_, GND__	3	GND	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	12V	1	12V	1,6/0,9	0	1																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	IC7	1		SO16	16	0																		
+martinheterjag/v8_engine	v8_engine.sch	schematic	IC2, IC1	2		SO14	14	0																		

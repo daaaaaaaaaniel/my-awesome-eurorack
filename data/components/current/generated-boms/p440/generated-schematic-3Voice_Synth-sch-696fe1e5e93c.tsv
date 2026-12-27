@@ -1,0 +1,31 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	6	U?, U?, U?, U?, U?, U?	TL074		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	25	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, C?, C?, C?, C?, C?, D?, D?, D?, D?			other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	R?, R?	100R		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	6	R?, R?, R?, R?, R?, R?	100k		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	R?, R?	100K		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	R?, R?	10k		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	R?	47k		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	7	R?, R?, R?, R?, R?, R?, R?	4.7k		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	C?	100pf		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	C?	22pf		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	C?	100nf		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	Q?	BC548	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	Q?	BC558	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	5	RV?, RV?, RV?, RV?, RV?	R_POT		panel hardware	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	RV?, RV?	R_POT_TRIM		panel hardware	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	5	TH?, TH?, TH?, TH?, TH?	Thermistor_NTC		unknown	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	D?	1n4148		other	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	Q?, Q?	2N3906	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	Q?, Q?	2N3904	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	Q?	2N7002	Package_TO_SOT_SMD:SOT-23	transistor	SMD																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	U?	4051		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	6	U?, U?, U?, U?, U?, U?	4072		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	U?	4022		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	J?	AudioJack2		panel hardware	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	2	Q?, Q?	BC547	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	U?	4029		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	U?	40106		chip	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	10	D?, D?, D?, D?, D?, D?, D?, D?, D?, D?	LED		panel hardware	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	SW?	SW_MEC_5G		panel hardware	unknown																									no			
+p440	3Voice_Synth/3Voice_Synth.sch	schematic	1	J?	AudioJack3_SwitchTR		panel hardware	THT																									no			

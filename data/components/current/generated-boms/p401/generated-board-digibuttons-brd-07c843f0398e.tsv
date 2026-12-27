@@ -1,0 +1,24 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p401	transpositeurs/digibuttons.brd	board	1	R1	35k700 0.1%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R2	1020R 0.1%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	3	R22, R21, R11	10k 0.02%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R23	9k76 0.05%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R24	47R 0.5%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	C1	33pF C0G	C0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R25	500R	RTRIM3296W	panel hardware	THT			0	3	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	IC4	DAC	SOIC8_208MIL	chip	SMD			8	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R12	50R	RTRIM3296W	panel hardware	THT			0	3	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R13	4k42 0.02%	R0805	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	U$1	MAX6126_SO8	SO08	chip	SMD			8	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	U$2	TEENSY_LC_DIL	TEENSY_3.0-3.2&LC_DIL	accessory	THT			0	28	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	J1	Switches	1X07_LOCK	panel hardware	THT			0	7	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	IC1	OPA4197ID	SO14	chip	SMD			14	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	4	C2, C3, C7, C8	100nF	C1206	other	SMD			2	0	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	EUROPOWER	EuroPower	2X08	panel hardware	THT			0	16	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	3	C4, C5, C6	10uF	CPOL-RADIAL-2.5MM-5MM	other	THT			0	2	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	JP2	Offset	1X03	panel hardware	THT			0	3	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	JP3	Dac-enable	1X03	panel hardware	THT			0	3	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	CV-OUT	CV-out	1X02	panel hardware	THT			0	2	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R31	33R 0.5W	10MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	R30	10R 0.25W	10MM_RESISTOR	other	THT			0	2	yes			top																	no			
+p401	transpositeurs/digibuttons.brd	board	1	MIDI-OUT	to DIN or TRS	1X03	panel hardware	THT			0	3	yes			top																	no			

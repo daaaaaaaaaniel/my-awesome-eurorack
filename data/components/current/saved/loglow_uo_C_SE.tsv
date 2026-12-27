@@ -1,0 +1,144 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+loglow/uo_C_SE	uo_C_SE_Assembly_Template.brd	board	E$1, E$2, E$3	3		M2.5-HOLE	0	9				top														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	U1	1	UG-2864HSWEG01	OLED-128X64	30	0	yes			top														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	R4, R3, R2	3	10K	0805-NP	2	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	R1	1	390K	0805-NP	2	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	C6, C5, C3, C2, C4	5	2.2uF	0805-NP	2	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	C1	1	10uF	0805-NP	2	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	H1	1	OLED-HEADER-BASIC	SMD-0.1-1X7	7	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	H2, H3	2	HEADER-1X3-SMD	SMD-0.1-1X3	3	0	yes			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.brd	board	U$1, U$2, U$3	3		FIDUCIAL	0	0	no			bottom														
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	U1	1	UG-2864HSWEG01	OLED-128X64	30	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	R4, R3, R2	3	10K	0805-NP	2	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	R1	1	390K	0805-NP	2	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	C6, C5, C3, C2, C4	5	2.2uF	0805-NP	2	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	C1	1	10uF	0805-NP	2	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	H1	1		SMD-0.1-1X7	7	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	H2	1		SMD-0.1-1X3	3	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	H3	1	HEADER-1X3-SMD	SMD-0.1-1X3	3	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module.sch	schematic	FRAME1	1			0	0																		
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	C1	1									Taiyo Yuden				587-2668-1-ND		Part Number: TMK212BBJ106KG-T		CAP CER 10UF 25V X5R 0805					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	C2 C3 C4 C5 C6	5									Samsung				1276-1188-1-ND		Part Number: CL21B225KPFNNNE		CAP CER 2.2UF 10V X7R 0805					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	H1	1									Samtec						Part Number: HW-07-16-T-S-270-SM		.100" Flex Stack, High-Temp Flexible Board Stacker, Surface Mount					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	H2 H3	2									Samtec						Part Number: HW-03-16-T-S-270-SM		.100" Flex Stack, High-Temp Flexible Board Stacker, Surface Mount					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	R1	1									Yageo				311-390KCRCT-ND		Part Number: RC0805FR-07390KL		RES SMD 390K OHM 1% 1/8W 0805					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	R2 R3 R4	3									Yageo				311-10.0KCRCT-ND		Part Number: RC0805FR-0710KL		RES SMD 10K OHM 1% 1/8W 0805					
+loglow/uo_C_SE	uo_C_SE_Display_Module_BOM.csv	BOM	U1	1									WiseChip						Part Number: UG-2864KSWLG03		DISPLAY OLED 128X64 1.3" BLUE					
+loglow/uo_C_SE	uo_C_SE_Display_Module_XYR.csv	placement file	FIDUCIAL, FIDUCIAL, FIDUCIAL, C1, C2, C3, C4, C5, C6, H1, H2, H3, R1, R2, R3, R4, U1	17																						
+loglow/uo_C_SE	uo_C_SE_Front_Panel.brd	board	E$1	1		NEG-OUT	0	0				top														
+loglow/uo_C_SE	uo_C_SE_Hardware_BOM.csv	BOM		1																	Window Lens Insert, Acrylic, 2 mm					
+loglow/uo_C_SE	uo_C_SE_Hardware_BOM.csv	BOM		12																	Thonkiconn Knurled Nut, Steel, M6					
+loglow/uo_C_SE	uo_C_SE_Hardware_BOM.csv	BOM		2																	Threaded Hex Standoff, Brass, M2.5 x 10 mm					
+loglow/uo_C_SE	uo_C_SE_Hardware_BOM.csv	BOM		2																	Standoff Screw, Button Head, Hex Socket, M2.5 x 6 mm					
+loglow/uo_C_SE	uo_C_SE_Hardware_BOM.csv	BOM		2																	Standoff Screw, Flat Head, Hex Socket, M2.5 x 6 mm					
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C18, C17	2	22u	ELECTRO-SMD-6.6MM	2	0	yes			bottom		865230443003												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C10, C11, C24, C25	4	10u	ELECTRO-SMD-4.3MM	2	0	yes			bottom		865230440002												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C21, C2, C7, C31, C34, C16, C13, C14, C15, C8, C12, C5, C6, C1, C20	15	0.1u	0603-NP	2	0	yes			bottom		CL10B104JB8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C27, C28, C29, C30	4	560p	0603-NP	2	0	yes			bottom		CL10C561JB8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C22, C26, C32, C33	4	22p	0603-NP	2	0	yes			bottom		CL10C220FB8NNWC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C4, C9, C3	3	0.47u	0603-NP	2	0	yes			bottom		CL10B474KA8NFNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	C19, C23	2	1u	0603-NP	2	0	yes			bottom		CL10B105KA8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	D2, D1	2	DIODE-SOD123	SOD-123	2	0	yes			bottom		1N5819HW-7-F												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	H3	1	HEADER-2X5-PTH-0.1-SHROUDED	PTH-0.1-2X5-SHROUDED	0	10	yes			bottom		302-S101												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	A1	1	OLED-HEADER-MODULE	DISPLAY-MODULE	0	13	yes			top		TD-OCSE-B-DM												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	J2, J6, J9, J12, J5, J8, J11, J1, J4, J7, J10, J3	12	JACK-THONKICONN	JACK	0	3	yes			top		WQP-PJ398SM												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	Q1, Q2, Q3, Q4	4	NPN-SOT23-BEC	SOT-23-3	3	0	yes			bottom		MMBT3904LT1G												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R22, R23, R24, R25, R19, R27, R35, R41	8	33k	0603-NP	2	0	yes			bottom		ERJ-3EKF3302V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R29, R30, R31, R32	4	100R	0603-NP	2	0	yes			bottom		ERJ-3EKF1000V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R20, R28, R36, R42, R8, R21, R37, R38, R15, R16, R17, R18	12	100k	0603-NP	2	0	yes			bottom		ERA-3AEB104V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R10, R11, R12, R13	4	75k	0603-NP	2	0	yes			bottom		ERJ-3EKF7502V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R7, R14, R33, R34	4	220R	0603-NP	2	0	yes			bottom		ERJ-3EKF2200V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R9, R26, R39, R40	4	24.9k	0603-NP	2	0	yes			bottom		ERA-3AEB2492V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R2, R3	2	47k	0603-NP	2	0	yes			bottom		ERJ-3EKF4702V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R6	1	2k	0603-NP	2	0	yes			bottom		ERJ-3EKF2001V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R4, R5	2	510R	0603-NP	2	0	yes			bottom		ERJ-3EKF5100V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	R1	1	10k	0603-NP	2	0	yes			bottom		ERJ-3EKF1002V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	S2, S3	2	ENCODER-SW	ENCODER-EC12E	4	5	yes			top		ED1212S-24P-24C-25KC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	S1, S4	2	SPST-PTH	TL1105	0	4	yes			top		TL1105DF160Q												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U2	1	LM1117-SOT-223	SOT-223	4	0	yes			bottom		LM1117MPX-5.0/NOPB												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U3	1	ADP150	SOT-23-5	5	0	yes			bottom		ADP150AUJZ-3.3-R7												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U5	1	MCP6004-TSSOP-14	TSSOP-14	14	0	yes			bottom		MCP6004T-I/ST												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U6	1	OPA4172	TSSOP-14	14	0	yes			bottom		OPA4172IPW												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U4	1	LM4040-SOT-23	SOT-23-3	3	0	yes			bottom		LM4040DIM3-5.0/NOPB												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U1	1	DAC8565	TSSOP-16	16	0	yes			bottom		DAC8565IAPW												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	HOLE3, HOLE1, HOLE2	3	HOLE	M2.5-HOLE	0	9	no		not fitted	top														
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	H1	1	TEENSY-3.2-1	SMD-0.1-1X13	13	0	yes			bottom		TSM-113-04-L-SV												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	H2	1	TEENSY-3.2-2	SMD-0.1-1X14	14	0	yes			bottom		TSM-114-04-L-SV												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	L1	1	10uH	1210-NP	2	0	yes			bottom		NLCV32T-100K-PFR												
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U$4, U$5, U$6	3		FIDUCIAL	0	0	no			bottom														
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U$1	1		LOGO-CC	0	0	no			bottom														
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U$3	1		LOGO-REV	0	0	no			bottom														
+loglow/uo_C_SE	uo_C_SE_Main_Board.brd	board	U$2	1		LOGO-OSH	0	0	no			bottom														
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	FRAME1, FRAME2, FRAME3	3			0	0																		
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	H3	1		PTH-0.1-2X5-SHROUDED	0	10						302-S101												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	D2, D1	2		SOD-123	2	0						1N5819HW-7-F												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C17, C18	2	22u	ELECTRO-SMD-6.6MM	2	0						865230443003												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U2	1		SOT-223	4	0						LM1117MPX-5.0/NOPB												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U3	1		SOT-23-5	5	0						ADP150AUJZ-3.3-R7												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C10, C11, C24, C25	4	10u	ELECTRO-SMD-4.3MM	2	0						865230440002												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C21, C2, C7, C31, C34, C16, C13, C14, C15, C8, C12, C5, C6, C1, C20	15	0.1u	0603-NP	2	0						CL10B104JB8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U5	1		TSSOP-14	14	0						MCP6004T-I/ST												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	J2, J5, J8, J11, J1, J4, J7, J10, J3, J6, J9, J12	12		JACK	0	3						WQP-PJ398SM												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R10, R11, R12, R13	4	75k	0603-NP	2	0						ERJ-3EKF7502V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R15, R16, R17, R18, R20, R28, R36, R42, R8, R21, R37, R38	12	100k	0603-NP	2	0						ERA-3AEB104V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R22, R23, R24, R25, R19, R27, R35, R41	8	33k	0603-NP	2	0						ERJ-3EKF3302V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C27, C28, C29, C30	4	560p	0603-NP	2	0						CL10C561JB8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R29, R30, R31, R32	4	100R	0603-NP	2	0						ERJ-3EKF1000V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	Q1, Q2, Q3, Q4	4		SOT-23-3	3	0						MMBT3904LT1G												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U6	1		TSSOP-14	14	0						OPA4172IPW												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C22, C26, C32, C33	4	22p	0603-NP	2	0						CL10C220FB8NNWC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R7, R14, R33, R34	4	220R	0603-NP	2	0						ERJ-3EKF2200V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R9, R26, R39, R40	4	24.9k	0603-NP	2	0						ERA-3AEB2492V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C4, C9, C3	3	0.47u	0603-NP	2	0						CL10B474KA8NFNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R2, R3	2	47k	0603-NP	2	0						ERJ-3EKF4702V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U4	1		SOT-23-3	3	0						LM4040DIM3-5.0/NOPB												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	C19, C23	2	1u	0603-NP	2	0						CL10B105KA8NNNC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R6	1	2k	0603-NP	2	0						ERJ-3EKF2001V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	S2, S3	2		ENCODER-EC12E	4	5						ED1212S-24P-24C-25KC												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	S1, S4	2		TL1105	0	4						TL1105DF160Q												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R4, R5	2	510R	0603-NP	2	0						ERJ-3EKF5100V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	U1	1		TSSOP-16	16	0						DAC8565IAPW												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	A1	1		DISPLAY-MODULE	0	13						TD-OCSE-B-DM												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	R1	1	10k	0603-NP	2	0						ERJ-3EKF1002V												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	HOLE3, HOLE1, HOLE2	3		M2.5-HOLE	0	9			not fitted															
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	H1	1		SMD-0.1-1X13	13	0						TSM-113-04-L-SV												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	H2	1		SMD-0.1-1X14	14	0						TSM-114-04-L-SV												
+loglow/uo_C_SE	uo_C_SE_Main_Board.sch	schematic	L1	1	10uH	1210-NP	2	0						NLCV32T-100K-PFR												
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	A1	1									Tall Dog						Part Number: TD-OCSE-B-DM		DISPLAY MODULE OLED					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	A2	1									PJRC				1568-1231-ND		Part Number: TEENSY32		TEENSY 3.2					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C1 C2 C5 C6 C7 C8 C12 C13 C14 C15 C16 C20 C21 C31 C34	15									Samsung				1276-1033-1-ND		Part Number: CL10B104JB8NNNC		CAP CER 0.1UF 50V X7R 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C3 C4 C9	3									Samsung				1276-2082-1-ND		Part Number: CL10B474KA8NFNC		CAP CER 0.47UF 25V X7R 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C10 C11 C24 C25	4									Wurth Electronics				732-8259-1-ND		Part Number: 865230440002		CAP 10 UF 20% 25 V					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C17 C18	2									Wurth Electronics				732-8260-1-ND		Part Number: 865230443003		CAP 22 UF 20% 25 V					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C19 C23	2									Samsung				1276-1184-1-ND		Part Number: CL10B105KA8NNNC		CAP CER 1UF 25V X7R 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C22 C26 C32 C33	4									Samsung				1276-2224-1-ND		Part Number: CL10C220FB8NNNC		CAP CER 22PF 50V C0G/NP0 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	C27 C28 C29 C30	4									Samsung				1276-1283-1-ND		Part Number: CL10C561JB8NNNC		CAP CER 560PF 50V C0G/NP0 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	D1 D2	2									Diodes Incorporated				1N5819HW-FDICT-ND		Part Number: 1N5819HW-7-F		DIODE SCHOTTKY 40V 1A SOD123					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	H1	1									Samtec						Part Number: TSM-113-04-L-SV		.100" Surface Mount Terminal Strip					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	H1-MATE	1									Samtec						Part Number: SLW-113-01-L-S		.100" Tiger Buy™ Low Profile Socket Strip					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	H2	1									Samtec						Part Number: TSM-114-04-L-SV		.100" Surface Mount Terminal Strip					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	H2-MATE	1									Samtec						Part Number: SLW-114-01-L-S		.100" Tiger Buy™ Low Profile Socket Strip					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	H3	1									On Shore Technology				ED1543-ND		Part Number: 302-S101		CONN HEADER VERT 10POS GOLD					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9 J10 J11 J12	12									Wenzhou QingPu						Part Number: WQP-PJ398SM		3.5MM JACK VERTICAL PCB MOUNT					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	L1	1									TDK				445-3654-1-ND		Part Number: NLCV32T-100K-PFR		FIXED IND 10UH 600MA 420 MOHM					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	Q1 Q2 Q3 Q4	4									ON Semiconductor				MMBT3904LT1GOSCT-ND		Part Number: MMBT3904LT1G		TRANS NPN 40V 0.2A SOT23					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R1	1									Susumu				RG16P10.0KBCT-ND		Part Number: RG1608P-103-B-T5		RES SMD 10K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R2 R3	2									Susumu				RG16P47.0KBCT-ND		Part Number: RG1608P-473-B-T5		RES SMD 47K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R4 R5	2									Susumu				RG16P510BCT-ND		Part Number: RG1608P-511-B-T5		RES SMD 510 OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R6	1									Susumu				RG16P2.0KBCT-ND		Part Number: RG1608P-202-B-T5		RES SMD 2K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R7 R14 R33 R34	4									Susumu				RG16P220BCT-ND		Part Number: RG1608P-221-B-T5		RES SMD 220 OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R8 R21 R37 R38	4									Susumu				RG16P100KBCT-ND		Part Number: RG1608P-104-B-T5		RES SMD 100K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R9 R26 R39 R40	4									Susumu				RG16P24.9KBCT-ND		Part Number: RG1608P-2492-B-T5		RES SMD 24.9KOHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R10 R11 R12 R13	4									Susumu				RG16P75.0KBCT-ND		Part Number: RG1608P-753-B-T5		RES SMD 75K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R15 R16 R17 R18 R20 R28 R36 R42	8									Susumu				RG16P100KBCT-ND		Part Number: RG1608P-104-B-T5		RES SMD 100K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R19 R22 R23 R24 R25 R27 R35 R41	8									Susumu				RG16P33.0KBCT-ND		Part Number: RG1608P-333-B-T5		RES SMD 33K OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	R29 R30 R31 R32	4									Susumu				RG16P100BCT-ND		Part Number: RG1608P-101-B-T5		RES SMD 100 OHM 0.1% 1/10W 0603					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	S1 S4	2									E-Switch				EG1865-ND		Part Number: TL1105DF160Q		SWITCH TACTILE SPST-NO 0.05A 12V					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	S2 S3	2									Song Huei						Part Number: ED1212S-24P-24C-25KC		ENCODER ROTARY					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U1	1									Texas Instruments				296-22924-5-ND		Part Number: DAC8565IAPW		IC DAC 16BIT QUAD-CH 16-TSSOP					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U2	1									Texas Instruments				LM1117MPX-5.0/NOPBCT-ND		Part Number: LM1117MPX-5.0/NOPB		IC REG LINEAR 5V 800MA SOT223-4					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U3	1									Analog Devices				ADP150AUJZ-3.3-R7CT-ND		Part Number: ADP150AUJZ-3.3-R7		IC REG LINEAR 3.3V 150MA TSOT5					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U4	1									Texas Instruments				LM4040DIM3-5.0NS/NOPBCT-ND		Part Number: LM4040DIM3-5.0/NOPB		IC VREF SHUNT 5V SOT23-3					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U5	1									Microchip Technology				MCP6004T-I/STCT-ND		Part Number: MCP6004T-I/ST		IC OPAMP GP 1MHZ RRO 14TSSOP					
+loglow/uo_C_SE	uo_C_SE_Main_Board_BOM.csv	BOM	U6	1									Texas Instruments				296-42312-5-ND		Part Number: OPA4172IPW		IC OPAMP GP 10MHZ RRO 14TSSOP					
+loglow/uo_C_SE	uo_C_SE_Main_Board_XYR.csv	placement file	FIDUCIAL, FIDUCIAL, FIDUCIAL, C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, D1, D2, H1, H2, L1, Q1, Q2, Q3, Q4, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, U1, U2, U3, U4, U5, U6	94																						

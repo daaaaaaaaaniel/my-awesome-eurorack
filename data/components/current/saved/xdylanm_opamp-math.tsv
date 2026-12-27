@@ -1,0 +1,66 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	C1,C2,C3,C4,C5,C6,C7,C8	8	100n	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	C9,C10	2	10u	Radial D5.0mm P2.00mm																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	D1,D2	2	B140-E3	SMA																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	D3,D4	2	1N4148W	SOD-123																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	FB1,FB2	2	470	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	J1	1	10P IDC	IDC Header 02x05 P2.54mm Vertical																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	J2,J3,J4,J5,J6,J7,J8	7	Mono Jack	WQP-PJ301M-12																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	R1,R2,R3,R4,R5,R8,R9,R11,R12,R13,R14,R15,R16,R18,R20	15	100k	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	R6,R7,R10,R17,R21	5	1k	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	R19	1	49.9k	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	R22,R23	2	1M	0805																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	U1,U2	2	TL072	SOIC-8																				
+xdylanm/opamp-math	docs/assets/bom.csv	BOM	U3	1	TL074	SOIC-14																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	C1,C2,C3,C4,C5,C6,C7,C8	8	100n	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	C9,C10	2	10u	Radial D5.0mm P2.00mm																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	D1,D2	2	B140-E3	SMA																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	D3,D4	2	1N4148W	SOD-123																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	FB1,FB2	2	470	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	J1	1	10P IDC	IDC Header 02x05 P2.54mm Vertical																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	J2,J3,J4,J5,J6,J7,J8	7	Mono Jack	WQP-PJ301M-12																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	R1,R2,R3,R4,R5,R8,R9,R11,R12,R13,R14,R15,R16,R18,R20	15	100k	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	R6,R7,R10,R17,R21	5	1k	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	R19	1	49.9k	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	R22,R23	2	1M	0805																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	U1,U2	2	TL072	SOIC-8																				
+xdylanm/opamp-math	docs/assets/bom.md	BOM	U3	1	TL074	SOIC-14																				
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	C10, C9	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=7mm, Electrolytic Capacitor					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J4	1	A+B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J6	1	-A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J7	1	A-B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J3	1	B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J8	1	|A-B|	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J5	1	-(A+B)	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J2	1	A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim	0	3	yes	THT		top									Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	R23, R22	2	1M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	U2, U1	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	D3, D4	2	1N4148W	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	R8, R5, R13, R18, R2, R1, R4, R14, R15, R20, R12, R9, R16, R3, R11	15	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	FB2, FB1	2	FerriteBead_Small	Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder	2	0	yes	SMD		bottom									Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	R17, R6, R21, R10, R7	5	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	C8, C3, C4, C2, C5, C7, C6, C1	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder	2	0	yes	SMD		bottom									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	U3	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	D2, D1	2	B140-E3	Diode_SMD:D_SMA	2	0	yes	SMD		bottom									Diode SMA (DO-214AC)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+xdylanm/opamp-math	hardware/maths/maths.kicad_pcb	board	R19	1	49.9k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	R17, R21, R6, R7, R10	5	1k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	R19	1	49.9k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	U2, U1	2	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	C9, C10	2	10u	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm															Polarized capacitor, US symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	R4, R12, R20, R14, R3, R11, R16, R9, R13, R8, R5, R2, R15, R1, R18	15	100k	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	D4, D3	2	1N4148W	Diode_SMD:D_SOD-123															75V 0.15A Fast Switching Diode, SOD-123					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	C5, C8, C1, C4, C3, C7, C6, C2	8	100n	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder															Unpolarized capacitor					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J3	1	B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J8	1	|A-B|	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	R23, R22	2	1M	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder															Resistor, US symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	V2, V1	2	12						not in BOM										Voltage source, DC					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	U3	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	D1, D2	2	B140-E3	Diode_SMD:D_SMA															40V 1A Schottky Barrier Rectifier Diode, SMA(DO-214AC)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J5	1	-(A+B)	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J6	1	-A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	FB2, FB1	2	FerriteBead_Small	Inductor_SMD:L_0805_2012Metric_Pad1.05x1.20mm_HandSolder															Ferrite bead, small symbol					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J7	1	A-B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J2	1	A	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					
+xdylanm/opamp-math	hardware/maths/maths.kicad_sch	schematic	J4	1	A+B	AudioJacks:Jack_3.5mm_QingPu_WQP-PJ301M-12_Vertical_Slim															Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)					

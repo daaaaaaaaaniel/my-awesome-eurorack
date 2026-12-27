@@ -1,0 +1,33 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	D1, D2, D3	3	S1J	SMA-DIODE															Diode					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	JP2, JP3, JP4, JP5, JP21, JP22	6	dnp	1X02					not fitted										Header 2					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	JP1	1	dnp	1X06					not fitted										Header 6					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R601	1	100K	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R404, R504, R703	3	100R	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C2, C3, C4, C5, C7, C100	6	100n	C0603															CAPACITOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R1, R2, R603	3	10K	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C801, C802	2	10u	SMD_A5															POLARIZED CAPACITOR, European symb					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R100	1	150R	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R101, R701, R702, R704	4	1K	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R602	1	1M	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R503	1	1k	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C803, C804	2	1u	C0603															CAPACITOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C10, C11	2	dnp / 20pF	C0603					not fitted										CAPACITOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R401	1	240k	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R502	1	2k	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C6	1	2u2	C0603															CAPACITOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R403	1	33k	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	C1	1	4.7u	C0603															CAPACITOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	R402	1	51k	R0603															RESISTOR, European symbol					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	U$1	1	Pushbutton	5GTH9															Yellow LED pushbutton					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	Q2	1	dnp / 8MHz	HC49UP					not fitted										CRYSTAL					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	Q301, Q701	2	BC846	SOT23															NPN TRANSISTOR					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	L1	1	INDUCTOR	0603																				
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	U$2	1	M08X2	2X8																				
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	U2	1	NCP702	TSOP-5															Voltage Regulator					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	SPEED	1	Pots	POT-ALPS-RK09L1140																				
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	F1, F2, F3	3	Fuse	PTC-1206															Resettable Fuse PTC					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	U1	1	MCU	STM32F100CB															ARM-based 32-bit MCU					
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	U$3, U$7	2	Toggle	SUB-MIN-SPDT																				
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	DAC1, DAC2, PULSE, TRIGGER	4	Jacks	THONKICONN																				
+RebelTechnology/Chronos	hardware/TapTempo-BOM.pdf	BOM	IC3	1	TL072D	SO08															OP AMP					

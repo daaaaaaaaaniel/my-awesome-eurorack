@@ -1,0 +1,249 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	Q1, Q2	2	BSS138	TO_SOT_Packages_SMD:SOT-23																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R1, R2, R3, R4, R12, R8, R6, R5	8	10k	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	C1, C2, C5	3	10uF	Capacitors_ThroughHole:C_Radial_D5_L11_P2																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	Eurorack1	1	CONN_02X05	Connect:IDC_Header_Straight_10pins																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	D2, D1	2	1N5817	Diodes_ThroughHole:Diode_DO-41_SOD81_Horizontal_RM10																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	C4, C7	2	100n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	C3	1	330n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	Minion1, Minion2	2	CONN_02X03	Pin_Headers:Pin_Header_Straight_2x03																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R27, R28, R17, R18, R19, R20	6	220R	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R21, R22, R23, R24	4	470R	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	D11, D12, D13, D14, D7, D8, D10, D9	8	1N4148	Discret:D3																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	D3, D4, D5, D6	4	LED	LEDs:LED-3MM																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	LM1	1	RRG7805	europi:7805																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	J1, J2, J5, J6, J3, J4, J7, J8	8	Thonkiconn	europi:Thonkiconn																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	OPA2130	1	OPA2130	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	C10, C8, C6, C9	4	10n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R10, R15, R13, R7, R29, R30	6	1K	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R9, R14	2	2K2	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	Pi1	1	Raspberry Pi	Pin_Headers:Pin_Header_Straight_2x20																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	P1	1	LCD SCREEN	Pin_Headers:Pin_Header_Straight_2x13																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	DAC8574	1	DAC8574	Housings_SSOP:SSOP-16_4.4x5.2mm_Pitch0.65mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	C11	1	10nf	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	PCF8574A1	1	PCF8574A	Housings_SOIC:SOIC-16W_7.5x10.3mm_Pitch1.27mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R16, R11	2	200k	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	R25, R26	2	3m6	Discret:R4																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW4	1	BTN_1	europi:tactile_switch_6mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW5	1	BTN_2	europi:tactile_switch_6mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW6	1	BTN_3	europi:tactile_switch_6mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW7	1	BTN_4	europi:tactile_switch_6mm																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW3	1	ROTARY_ENCODER_SWITCH	europi:Rotary_encoder_sw																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	P2, P5, P3, P6, P4, P7	6	CONN_01X08	Pin_Headers:Pin_Header_Straight_1x08																				
+AudioMorphology/Europi	kicad/europi_main/europi_main.sch	schematic	SW1, SW2	2	SWITCH_SPDT	europi:SPDT_Switch																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	C1,C2,C5	3	10uF	CP_Radial_D5.0mm_P2.00mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	C11,C8,C10,C12,C13,C6,C9	7	10n	C_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	D1,D2	2	1N5819	D_DO-41_SOD81_P10.16mm_Horizontal																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	D3,D4,D5,D6	4	LED	LED_D3.0mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	D7,D8,D9,D10,D11,D12,D13,D14,D15,D16	10	1N4148	D_SOD-123																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	Eurorack1	1	CONN_02X05	IDC_Header_Straight_10pins																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	J1,J2,J3,J4,J5,J6,J7,J8,J16,J14,J13	11	Thonkiconn	Thonkiconn																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	Pi1	1	Raspberry Pi	Raspberry_Pi_Zero_Socketed																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	Q1,Q2	2	BSS138	SOT-23																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R1,R2,R3,R4,R5,R6,R8,R12	8	10k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R17,R18,R19,R20,R27,R28,R40,R39	8	220R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R21,R22,R23,R24	4	470R	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R25,R26,R41	3	3m6	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R29,R30,R42	3	1K	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW1	1	SW_SPDT	SPDT_Switch																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW3	1	RotaryEncoder_Switch	Rotary_encoder_sw_concise																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW4	1	BTN_1	SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW5	1	BTN_2	SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW6	1	BTN_3	SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	SW7	1	BTN_4	SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	PCF8574A1	1	PCF8574A	SOIC-16W_7.5x10.3mm_P1.27mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	,	2		AM_Logo																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM		1		OSHW-Logo2_14.6x12mm_SilkScreen																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R32,R31,R34,R33,R9,R10,R11,R7	8	1k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R37,R36,R35,R38	4	2k2	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	R14,R16,R15,R13	4	200k	R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	OPA4130	1	OPA4134	SOIC-14_3.9x8.7mm_P1.27mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	C4,C7	2	100n	tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	C3	1	330n	tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	LM7805	1	LM7805_TO220	TO-220-3_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	J11,J9	2	Conn_02x04_Odd_Even	PinHeader_2x04_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	DAC8574	1	DAC8574	TSSOP-16_4.4x5mm_P0.65mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	P3,P4,P6,P7	4	Conn_01x08	PinHeader_1x08_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	J17,J19	2	Conn_01x06	PinHeader_1x06_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	J18,J20	2	Conn_01x05	PinHeader_1x05_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2 BOM.ods	BOM	J10	1	Conn_01x14	MSP2402																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	C1, C2, C5	3	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	C11, C8, C10, C12, C13, C6, C9	7	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	D1, D2	2	1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	D3, D4, D5, D6	4	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	D7, D8, D9, D10, D11, D12, D13, D14, D15, D16	10	1N4148	Diode_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	Eurorack1	1	CONN_02X05	Connect:IDC_Header_Straight_10pins	0	10	yes	THT		top									10 pins through hole IDC header					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	J1, J2, J3, J4, J5, J6, J7, J8, J16, J14, J13	11	Thonkiconn	Europi:Thonkiconn	0	4	yes	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	Pi1	1	Raspberry Pi	Europi:Raspberry_Pi_Zero_Socketed	0	40	yes	THT		top									Raspberry Pi Zero using through hole straight pin socket, 2x20, 2.54mm pitch, https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/rpi_MECH_Zero_1p2.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	Q1, Q2	2	BSS138	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R1, R2, R3, R4, R5, R6, R8, R12	8	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R17, R18, R19, R20, R27, R28, R40, R39	8	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R21, R22, R23, R24	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R25, R26, R41	3	3m6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R29, R30, R42	3	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW1	1	SW_SPDT	Europi:SPDT_Switch	0	3	yes	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW3	1	RotaryEncoder_Switch	Europi:Rotary_encoder_sw_concise	0	5	yes	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW4	1	BTN_1	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW5	1	BTN_2	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW6	1	BTN_3	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	SW7	1	BTN_4	Button_Switch_THT:SW_PUSH_6mm	0	2	yes	THT		top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	PCF8574A1	1	PCF8574A	Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm	16	0	yes	SMD		top									SOIC, 16 Pin (JEDEC MS-013AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_wide-rw/rw_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board		1		europi:AM_Logo	0	0	no	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board		1		Symbols:OSHW-Logo2_14.6x12mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Open Source Hardware Symbol					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R32, R31, R34, R33, R9, R10, R11, R7	8	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R37, R36, R35, R38	4	2k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	R14, R16, R15, R13	4	200k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder	2	0	yes	SMD		top									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	OPA4130	1	OPA4134	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	C4, C7	2	100n	Europi:tantalum_capacitor	0	2	yes	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	C3	1	330n	Europi:tantalum_capacitor	0	2	yes	THT		top														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	LM7805	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes	THT		top									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	J11, J9	2	Conn_02x04_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical	0	8	yes	THT		top									Through hole straight pin header, 2x04, 2.54mm pitch, double rows					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	DAC8574	1	DAC8574	Package_SO:TSSOP-16_4.4x5mm_P0.65mm	16	0	yes	SMD		top									TSSOP, 16 Pin (JEDEC MO-153 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	P3, P4, P6, P7	4	Conn_01x08	Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical	0	8	yes	THT		bottom									Through hole straight pin header, 1x08, 2.54mm pitch, single row					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board		1		europi:AM_Logo	0	0	no	THT		bottom														
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	J17, J19	2	Conn_01x06	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	J18, J20	2	Conn_01x05	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical	0	5	yes	THT		bottom									Through hole straight pin header, 1x05, 2.54mm pitch, single row					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_pcb	board	J10	1	Conn_01x14	Europi:MSP2402	0	19	yes	THT		bottom									CR2013-MI2120 ILI9341 LCD Breakout http://pan.baidu.com/s/11Y990					
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	C5, C1, C2	3	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.00mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R1, R2, R3, R4, R8, R5, R6, R12	8	10k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R7, R9, R10, R11, R31, R32, R33, R34	8	1k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R13, R14, R15, R16	4	200k	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R35, R36, R37, R38	4	2k2	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R17, R18, R19, R20, R27, R28, R39, R40	8	220R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R21, R22, R23, R24	4	470R	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R25, R26, R41	3	3m6	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	R29, R30, R42	3	1K	Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	C3	1	330n	Europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	C4, C7	2	100n	Europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	C11, C6, C8, C9, C10, C12, C13	7	10n	Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	D1, D2	2	1N5819	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	D7, D8, D9, D10, D15, D16, D11, D12, D13, D14	10	1N4148	Diode_SMD:D_SOD-123																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	D3, D4, D5, D6	4	LED	LED_THT:LED_D3.0mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	U2	1	OPA4134	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW4	1	BTN_1	Button_Switch_THT:SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW5	1	BTN_2	Button_Switch_THT:SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW6	1	BTN_3	Button_Switch_THT:SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW7	1	BTN_4	Button_Switch_THT:SW_PUSH_6mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW1	1	SW_SPDT	Europi:SPDT_Switch																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J18, J20	2	Conn_01x05	Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J17, J19	2	Conn_01x06	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	Q1, Q2	2	BSS138	Package_TO_SOT_SMD:SOT-23																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J9, J11	2	Conn_02x04_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	P3, P4, P6, P7	4	Conn_01x08	Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	SW3	1	RotaryEncoder_Switch	Europi:Rotary_encoder_sw_concise																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J12	1	Conn_02x05_Odd_Even	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J1, J2, J3, J13, J14, J4, J7, J8, J5, J6, J16	11	Thonkiconn	Europi:Thonkiconn																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	J10, J15	2	Conn_01x14	Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	DAC8574	1	DAC8574	Package_SO:TSSOP-16_4.4x5mm_P0.65mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	Pi1	1	Raspberry Pi	Europi:Raspberry_Pi_Zero_Socketed																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	PCF8574A1	1	PCF8574A	Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm																				
+AudioMorphology/Europi	kicad/europi_main_v2/europi_main_v2.kicad_sch	schematic	U4	1	TJCTM24024-SPI	Europi:MSP2402					not in BOM															
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	G***	1	LOGO	europi:AM Logo + MIDI Minion_BW	0	0	no			bottom														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	G***	1	LOGO	europi:AM_Logo	0	0	no			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	RPi i2c, RPi i2c	2	CONN_02X03	Pin_Headers:Pin_Header_Straight_2x03	0	6	yes			top									Through hole pin header					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	SC16IS750	1	SC16IS750	Housings_SSOP:TSSOP-24_4.4x7.8mm_Pitch0.65mm	24	0	yes	SMD		top									TSSOP24: plastic thin shrink small outline package; 24 leads; body width 4.4 mm; (see NXP SSOP-TSSOP-VSO-REFLOW.pdf and sot355-1_po.pdf)					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C1, C2	2	10uF	Capacitors_ThroughHole:C_Radial_D5_L11_P2	0	2	yes			top									Radial Electrolytic Capacitor 5mm x Length 11mm, Pitch 2mm					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C3	1	330n	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C4, C9	2	100n	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C5	1	22pF	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C6	1	33pF	europi:disc_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C7, C8	2	100nF	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	D1, D2	2	1N5817	Diodes_ThroughHole:Diode_DO-41_SOD81_Horizontal_RM10	0	2	yes			top									Diode, DO-41, SOD81, Horizontal, RM 10mm,					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	D3	1	1N4148	Discret:D3	0	2	yes			top									Diode 3 pas					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	D4, D5	2	LED	LEDs:LED-3MM	0	2	yes			top									LED 3mm round vertical					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	Eurorack Power	1	CONN_02X05	Connect:IDC_Header_Straight_10pins	0	10	yes			top									10 pins through hole IDC header					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	SN74HCT125	1	SN74HCT125	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	6N138	1	6N138	Housings_DIP:DIP-8_W7.62mm	0	8	yes			top									8-lead dip package, row spacing 7.62 mm (300 mils)					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	LM7805	1	RRG7805	europi:7805	0	3	yes			top									TO-220, Neutral, Vertical,					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	R5, R6, R7, R9, R10, R15	6	220R	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	R8	1	1K	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	R11, R14	2	470R	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	IRQ	1	IRQ	Measurement_Points:Measurement_Point_Square-TH_Small	0	1	yes			top									Mesurement Point, Square, Trough Hole,  1.5mm x 1.5mm, Drill 0.8mm,					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	2MHz	1	2MHz	Crystals:Crystal_HC49-U_Vertical	0	2	yes			top									Crystal Quarz HC49/U vertical stehend					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	P1	1	MIDI OUT	europi:SDS-50J	0	6	yes			top									SDS-50J, standard DIN connector, 5 pins, midi					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	P2	1	MIDI THRU	europi:SDS-50J	0	6	yes			top									SDS-50J, standard DIN connector, 5 pins, midi					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	P3	1	MIDI IN	europi:SDS-50J	0	6	yes			top									SDS-50J, standard DIN connector, 5 pins, midi					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	C10	1	10uF	Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.00mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	, 	2	GS3	Connect:GS3	3	0	yes	SMD		top									3-pin solder bridge					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	LD1117S33	1	LD1117S33TR	TO_SOT_Packages_SMD:SOT-223	4	0	yes	SMD		top									module CMS SOT223 4 pins					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	REF***	1	OSHW-Logo2_9.8x8mm_SilkScreen	Symbols:OSHW-Logo2_9.8x8mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.kicad_pcb	board	REF***	1	OSHW-Logo2_7.3x6mm_SilkScreen	Symbols:OSHW-Logo2_7.3x6mm_SilkScreen	0	0	no			top									Open Source Hardware Symbol					
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C1	1	10uF	Capacitors_ThroughHole:CP_Radial_D4.0mm_P2.00mm																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C2, C10	2	10uF	Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.00mm																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	Eurorack1	1	CONN_02X05	Connect:IDC_Header_Straight_10pins																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	D2, D1	2	1N5817	Diodes_ThroughHole:Diode_DO-41_SOD81_Horizontal_RM10																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C4, C9	2	100n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C3	1	330n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	Pi1, Pi2	2	CONN_02X03	Pin_Headers:Pin_Header_Straight_2x03																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	LM1	1	RRG7805	europi:7805																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	IC3	1	6N138	Housings_DIP:DIP-8_W7.62mm																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	IC2	1	SC16IS750	Housings_SSOP:TSSOP-24_4.4x7.8mm_Pitch0.65mm																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	IC1	1	SN74HCT125	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	P3	1	MIDI IN	Connect:SDS-50J																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	P1	1	MIDI OUT	Connect:SDS-50J																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	D3	1	1N4148	Discret:D3																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	R7, R9, R5, R6, R10, R15	6	220R	Discret:R3-5																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	R11, R14	2	470R	Discret:R3-5																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	R8	1	1K	Discret:R3-5																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	Y1	1	2MHz	Crystals:Crystal_HC49-U_Vertical																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C5	1	22pF	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C6	1	33pF	europi:disc_capacitor																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	D5, D4	2	LED	LEDs:LED-3MM																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	P2	1	MIDI THRU	Connect:SDS-50J																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	C7, C8	2	100nF	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	W1	1	IRQ	Measurement_Points:Measurement_Point_Round-TH_Small																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	J1, J2	2	GS3	Connect:GS3																				
+AudioMorphology/Europi	kicad/midi_minion/midi_minion.sch	schematic	LM2	1	LD1117S33TR	TO_SOT_Packages_SMD:SOT-223																				
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	C1, C2, C3, C6, C10, C11, C12	7	10n	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	MCP23008	1	MCP23008	Housings_SOIC:SOIC-18_7.5x11.6mm_Pitch1.27mm	18	0	yes	SMD		bottom									18-Lead Plastic Small Outline (SO) - Wide, 7.50 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	J4, J1, J2, J3, J5, J6, J7, J8	8	Thonkiconn	europi:Thonkiconn	0	4	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	D7, D8, D9, D10	4	LED	LEDs:LED-3MM	0	2	yes			top									LED 3mm round vertical					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	Q1, Q2	2	BSS138	TO_SOT_Packages_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	C4, C5, C13	3	10uF	Capacitors_ThroughHole:C_Radial_D5_L11_P2	0	2	yes			top									Radial Electrolytic Capacitor 5mm x Length 11mm, Pitch 2mm					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	D2, D4, D5, D6	4	1N4148	Discret:D3	0	2	yes			top									Diode 3 pas					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	D1, D3	2	1N5817	Diodes_ThroughHole:Diode_DO-41_SOD81_Horizontal_RM10	0	2	yes			top									Diode, DO-41, SOD81, Horizontal, RM 10mm,					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	Pi, Pi	2	CONN_02X03	Pin_Headers:Pin_Header_Straight_2x03	0	6	yes			top									Through hole pin header					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	Eurorack Power	1	CONN_02X05	Connect:IDC_Header_Straight_10pins	0	10	yes			top									10 pins through hole IDC header					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	P4, P5	2	CONN_01X08	Pin_Headers:Pin_Header_Straight_1x08	0	8	yes			bottom									Through hole pin header					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	P6, P7	2	CONN_01X05	Pin_Headers:Pin_Header_Straight_1x05	0	5	yes			bottom									Through hole pin header					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	SW1	1	DIPS_03	dips-s:DIPS-DS03	0	6	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	OPA4130	1	OPA4130	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	DAC8574	1	DAC8574	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		top									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	LM7805	1	RRG7805	europi:7805	0	3	yes			top									TO-220, Neutral, Vertical,					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	C7, C9	2	100n	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	C8	1	330n	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R1, R10, R15, R21	4	2k2	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R2, R7, R9, R11, R19, R20, R22, R23	8	220R	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R3, R4, R5, R6, R8, R13, R18, R24, R25, R26, R27	11	10k	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R12, R14, R16, R17	4	470R	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R28, R29, R30, R31	4	1k	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	R32, R33, R34, R35	4	200k	Discret:R3-5	0	2	yes			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	G***, G***	2	LOGO	europi:AM_Logo	0	0	no			top														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	G***	1	LOGO	europi:AM_Logo	0	0	no			bottom														
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	REF***, REF***	2	OSHW-Logo_7.5x8mm_SilkScreen	Symbols:OSHW-Logo_7.5x8mm_SilkScreen	0	0	no			top									Open Source Hardware Logo					
+AudioMorphology/Europi	kicad/minion/minion.kicad_pcb	board	REF***	1	OSHW-Logo_7.5x8mm_SilkScreen	Symbols:OSHW-Logo_7.5x8mm_SilkScreen	0	0	no			bottom									Open Source Hardware Logo					
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	Q1, Q2	2	BSS138	TO_SOT_Packages_SMD:SOT-23																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R3, R4, R5, R6, R8, R13, R18, R24, R25, R26, R27	11	10k	Discret:R3-5																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	C4, C5, C13	3	10uF	Capacitors_ThroughHole:C_Radial_D5_L11_P2																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	Eurorack1	1	CONN_02X05	Connect:IDC_Header_Straight_10pins																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	D3, D1	2	1N5817	Diodes_ThroughHole:Diode_DO-41_SOD81_Horizontal_RM10																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	C9, C7	2	100n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	C8	1	330n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	Pi1, Pi2	2	CONN_02X03	Pin_Headers:Pin_Header_Straight_2x03																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	U1	1	OPA4130	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R2, R7, R9, R11, R19, R20, R22, R23	8	220R	Discret:R3-5																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R1, R10, R15, R21	4	2k2	Discret:R3-5																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	U2	1	DAC8574	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	C2, C3, C1, C6, C10, C12, C11	7	10n	europi:tantalum_capacitor																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	U4	1	MCP23008	Housings_SOIC:SOIC-18_7.5x11.6mm_Pitch1.27mm																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R16, R17, R14, R12	4	470R	Discret:R3-5																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	D2, D5, D4, D6	4	1N4148	Discret:D3																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	D7, D8, D9, D10	4	LED	LEDs:LED-3MM																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	P4, P5	2	CONN_01X08	Pin_Headers:Pin_Header_Straight_1x08																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	P6, P7	2	CONN_01X05	Pin_Headers:Pin_Header_Straight_1x05																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	LM7805	1	RRG7805	europi:7805																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	SW1	1	DIPS_03	dips-s:DIPS-DS03																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J8	8	Thonkiconn	europi:Thonkiconn																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R28, R29, R31, R30	4	1k	Discret:R3-5																				
+AudioMorphology/Europi	kicad/minion/minion.sch	schematic	R35, R32, R33, R34	4	200k	Discret:R3-5																				

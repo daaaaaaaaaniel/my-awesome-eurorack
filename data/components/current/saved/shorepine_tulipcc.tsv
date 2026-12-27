@@ -1,0 +1,435 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U1	1	PCM9211PT	QFP50P900X900X160-48N	48	0	yes			top	Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	I2C_CONTROL	1		HW4-SMD-2.0-90D	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	Q2, Q5	2	S8050	SOT23	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	USB	1	USB-C	USB-C-16P-5	20	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	FB3, FB1, FB2, FB4	4	100Mhz@120R	R0805	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	PCM5101	1	U11	PW20_TEX	20	0	yes			top	Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R80	1	0R	DISCRETE_R0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U2	1	ESP32­S2­SOLO	ESP32-­S2-­SOLO	41	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	RST, BOOT	2	TS24CA	2*4*3.5MM	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	D13	1	1N4148WS	SOD323	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U15	1	H11L1SR2M	SOP-6-2.54MM	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C106	1	4.7uF/16V	0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C107	1	10uF	0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U16	1	SPX3819	SOT23-5	5	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	D14, D8, D9, D10, D1, D2, D3, D4, D5, D6	10	SS54	DO-214AC	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	Y1	1	22.5792MHZ	XTAL_ABM10W-22.5792MHZ-8-K1Z-T3	4	0	yes			top	Abracon								                                                      IoT OPTIMIZED LOW PROFILE QUARTZ CRYSTAL                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	MODULAR_PSU	1	52601-G10-8LF	AMPHENOL_52601-G10-8LF	10	0	yes			top	Amphenol ICC								                                                      Conn; Rect; Header; SMT; Shroud; 2.54 mm; 2-Row; 10 Pos; Gold (30) Plate;Quickie | Amphenol FCI (Amphenol CS) 52601-G10-8LF                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	D12	1	SMF05C	SOT363	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	SD1	1		9P-SMD-W/-RING	13	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	HOST	1	2X6 FEMALE	2X6	0	12	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10	NV-PJ3410_STEREO	NV-PJ3410_SOCKET	0	4	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	I2C_HOST	1		HW4-SMD-2.0-90D	6	0	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U7	1	GP8413	SOIC-10	10	0	yes			top	onsemi								                                                      Optocoupler Drive 1-CH 5.5V 10-Pin SOIC N T/R                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U4	1	TL074CD	SOIC127P600X175-14N	14	0	yes			top	Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	U6, U3	2	HX3608	SOT-23-6	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C27, C30, C31, C21	4	22uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C29	1	22pF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	L3	1	3.3µH/±30%/3.4A	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	1-10VPP	1	218-4LPSTR	SW_218-4LPSTR	8	0	yes			top	CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	Q1	1	AO3407	SOT23-3	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	L1	1	4.7µH/±30%/3.4A	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C6	1	68nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C17	1	4.7nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C28, C33	22	100nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C18, C19	2	10pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R3	1	150R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R35, R50, R51	3	470R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R36	1	220R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R37	1	10R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R38	1	33R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R20, R6, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13	13	10K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R21, R8, R34	3	15K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R7, R5, R10, R27	4	30K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R44	1	NC	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R45, R46	2	51R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C9, C10	2	1nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R25, R26, R29, R30	4	22K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R1, R2, R22, R28	4	51K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C48, C49	2	2.2uF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C50, C51	2	2.2nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R4	1	680R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R52, R53	2	5.1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R14, R23, R11	3	100K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C32	1	22pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R33	1	110K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R18	1	12K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R19	1	228K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	R15, R16	2	0R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.brd	board	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3	11	10uF/10V/TAN	SMC_Z	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U1	1		QFP50P900X900X160-48N	48	0					Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	I2C_CONTROL, I2C_HOST	2		HW4-SMD-2.0-90D	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	Q2, Q5	2	S8050	SOT23	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	USB	1	USB-C	USB-C-16P-5	20	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	FB3, FB1, FB2, FB4	4	100Mhz@120R	R0805	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	PCM5101	1	U11	PW20_TEX	20	0					Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R80	1	0R	DISCRETE_R0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U2	1		ESP32-­S2-­SOLO	41	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	RST, BOOT	2		2*4*3.5MM	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	D13	1	1N4148WS	SOD323	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U15	1		SOP-6-2.54MM	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C106	1	4.7uF/16V	0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C107	1	10uF	0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U16	1		SOT23-5	5	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	D14, D8, D9, D10, D1, D2, D3, D4, D5, D6	10	SS54	DO-214AC	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	Y1	1	22.5792MHZ	XTAL_ABM10W-22.5792MHZ-8-K1Z-T3	4	0					Abracon								                                                      IoT OPTIMIZED LOW PROFILE QUARTZ CRYSTAL                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U$1, U$2, U$3, U$4, U$6, U$5	6			0	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	MODULAR_PSU	1		AMPHENOL_52601-G10-8LF	10	0					Amphenol ICC								                                                      Conn; Rect; Header; SMT; Shroud; 2.54 mm; 2-Row; 10 Pos; Gold (30) Plate;Quickie | Amphenol FCI (Amphenol CS) 52601-G10-8LF                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	D12	1	SMF05C	SOT363	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	SD1	1		9P-SMD-W/-RING	13	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	HOST	1	2X6 FEMALE	2X6	0	12																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10		NV-PJ3410_SOCKET	0	4																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U7	1		SOIC-10	10	0					onsemi								                                                      Optocoupler Drive 1-CH 5.5V 10-Pin SOIC N T/R                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U4	1		SOIC127P600X175-14N	14	0					Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	U6, U3	2		SOT-23-6	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C27, C30, C31, C21	4	22uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C29	1	22pF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	L3	1	3.3µH/±30%/3.4A	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	1-10VPP	1		SW_218-4LPSTR	8	0					CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	Q1	1	AO3407	SOT23-3	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	L1	1	4.7µH/±30%/3.4A	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C6	1	68nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C17	1	4.7nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C28, C33	22	100nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C18, C19	2	10pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R3	1	150R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R35, R50, R51	3	470R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R36	1	220R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R37	1	10R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R38	1	33R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R20, R6, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13	13	10K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R21, R8, R34	3	15K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R7, R5, R10, R27	4	30K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R44	1	NC	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R45, R46	2	51R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C9, C10	2	1nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R25, R26, R29, R30	4	22K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R1, R2, R22, R28	4	51K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C48, C49	2	2.2uF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C50, C51	2	2.2nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R4	1	680R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R52, R53	2	5.1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R14, R23, R11	3	100K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C32	1	22pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R33	1	110K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R18	1	12K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R19	1	228K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	R15, R16	2	0R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.0.sch	schematic	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3	11	10uF/10V/TAN	SMC_Z	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U1	1	PCM9211PT	QFP50P900X900X160-48N	48	0	yes			top	Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	I2C_CONTROL	1	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	Q2, Q5	2	S8050	SOT23	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	USB	1	USB-C	USB-C-16P-5	20	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	FB3	1	100Mhz@120R	R0805	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	PCM5101	1	U11	PW20_TEX	20	0	yes			top	Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U2	1	ESP32­S2­SOLO	ESP32-­S2-­SOLO	41	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	RST, BOOT	2	TS24CA	2*4*3.5MM	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	D13	1	1N4148WS	SOD323	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U15	1	H11L1SR2M	SOP-6-2.54MM	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C106	1	22uF/16V	0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	D14, D8, D9, D10, D1, D2, D3, D4, D5	9	SS34	DO-214AC	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	D12	1	SMF05C	SOT363	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	SD1	1		9P-SMD-W/-RING	13	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10	NV-PJ3410_STEREO	NV-PJ3410_SOCKET	0	4	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	I2C_HOST	1	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U4	1	TL074CD	SOIC127P600X175-14N	14	0	yes			top	Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U6	1	HX3608	SOT-23-6	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C29	1	22pF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	L3	1	3.3µH/±30%/3.4A	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C30, C21, C28, C32, C53, C54	6	1uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C31, C56, C18	3	10uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	1-10VPP	1	218-4LPSTR	SW_218-4LPSTR	8	0	yes			top	CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C6	1	68nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C17	1	4.7nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C33	21	100nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R3	1	150R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R35, R50, R51	3	470R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R36	1	220R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R37, R38	2	22R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R20, R6	2	13.1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R21, R8, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13, R14, R31, R32, R33, R75, R76, R77, R78, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89	32	10K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R7, R5	2	39.7K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R44	1	NC	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R45, R46	2	51R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C9, C10	2	1nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R25, R26	2	2.2K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R29, R30	2	22K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R1, R2, R52, R53, R34, R54, R68, R69	8	5.1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R10, R27	2	30K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R22, R28, R66, R67	4	51K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C48, C49	2	2.2uF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C50, C51	2	2.2nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R4	1	680R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R18	1	4.65K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R19, R11, R55, R57, R58, R59, R60	7	100K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R16	1	0R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3, C63, C64	13	10uF/10V/TAN	SMC_Z	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R24	1	2R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U8, U7	2	TS5205	SOT25	5	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R17	1	10R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R23	1	1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	Q3	1	DMP4065SQ	SOT23-3	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	T1	1	SM77H	SM77H	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U5	1	ADS1015IDGSR	SOP50P490X110-10N	10	0	yes			top	Texas Instruments								                                                      12-bit, 3.3-kSPS, 4-channel, delta-sigma ADC with PGA, oscillator, VREF, comparator and I2C                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	HOST	1	DEBUG6	DEBUG*6	0	6	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U3	1	GP8413	ESOP-10-EP-150MIL	11	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	L1	1	10µH	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R56	1	22.2K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	MB14F	1	MB14F	MBF	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U12	1	MT2492	SOT23-6	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C55	1	22nF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	D6	1	BZX84C3V3	TO236	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C19, C27	2	22uF	C1206	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R15	1	10R	R0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R61, R62, R63, R64	4	100R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C57, C58	2	220pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R65	1	75R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	D7, D15, D16	3	DIODE_PGB-0603MP	DIODE_PGB-0603MP	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C59, C60	2	100pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	R73, R74	2	100	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	C65, C66	2	10nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9	9		TP_3535	1	0	yes		not fitted	top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	P1	1	2X5P-SMT2.542	2*5P-SMT2.54-HORN	10	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U9	1	78L05-150	VREG_UA78L05ACPKG4	3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.brd	board	U10	1	78L33	VREG_UA78L05ACPKG4	3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U1	1		QFP50P900X900X160-48N	48	0					Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	I2C_CONTROL, I2C_HOST	2	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	Q2, Q5	2	S8050	SOT23	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	USB	1	USB-C	USB-C-16P-5	20	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	FB3	1	100Mhz@120R	R0805	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	PCM5101	1	U11	PW20_TEX	20	0					Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U2	1		ESP32-­S2-­SOLO	41	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	RST, BOOT	2		2*4*3.5MM	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	D13	1	1N4148WS	SOD323	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U15	1		SOP-6-2.54MM	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C106	1	22uF/16V	0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	D14, D8, D9, D10, D1, D2, D3, D4, D5	9	SS34	DO-214AC	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U$2, U$6, U$5, U$1	4			0	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	D12	1	SMF05C	SOT363	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	SD1	1		9P-SMD-W/-RING	13	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10		NV-PJ3410_SOCKET	0	4																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U4	1		SOIC127P600X175-14N	14	0					Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U6	1		SOT-23-6	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C29	1	22pF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	L3	1	3.3µH/±30%/3.4A	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C30, C21, C28, C32, C53, C54	6	1uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C31, C56, C18	3	10uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	1-10VPP	1		SW_218-4LPSTR	8	0					CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C6	1	68nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C17	1	4.7nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C33	21	100nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R3	1	150R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R35, R50, R51	3	470R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R36	1	220R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R37, R38	2	22R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R20, R6	2	13.1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R21, R8, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13, R14, R31, R32, R33, R75, R76, R77, R78, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89	32	10K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R7, R5	2	39.7K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R44	1	NC	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R45, R46	2	51R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C9, C10	2	1nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R25, R26	2	2.2K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R29, R30	2	22K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R1, R2, R52, R53, R34, R54, R68, R69	8	5.1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R10, R27	2	30K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R22, R28, R66, R67	4	51K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C48, C49	2	2.2uF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C50, C51	2	2.2nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R4	1	680R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R18	1	4.65K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R19, R11, R55, R57, R58, R59, R60	7	100K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R16	1	0R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3, C63, C64	13	10uF/10V/TAN	SMC_Z	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R24	1	2R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U8, U7	2		SOT25	5	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R17	1	10R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R23	1	1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	Q3	1	DMP4065SQ	SOT23-3	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	T1	1		SM77H	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U5	1		SOP50P490X110-10N	10	0					Texas Instruments								                                                      12-bit, 3.3-kSPS, 4-channel, delta-sigma ADC with PGA, oscillator, VREF, comparator and I2C                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	HOST	1		DEBUG*6	0	6																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U3	1		ESOP-10-EP-150MIL	11	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	L1	1	10µH	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R56	1	22.2K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	MB14F	1		MBF	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U12	1		SOT23-6	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C55	1	22nF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	D6	1	BZX84C3V3	TO236	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C19, C27	2	22uF	C1206	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R15	1	10R	R0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R61, R62, R63, R64	4	100R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C57, C58	2	220pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R65	1	75R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	D7, D15, D16	3		DIODE_PGB-0603MP	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C59, C60	2	100pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	R73, R74	2	100	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	C65, C66	2	10nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9	9		TP_3535	1	0			not fitted															
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	P1	1		2*5P-SMT2.54-HORN	10	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U9	1	78L05-150	VREG_UA78L05ACPKG4	3	0					Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.4.sch	schematic	U10	1	78L33	VREG_UA78L05ACPKG4	3	0					Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U1	1	PCM9211PT	QFP50P900X900X160-48N	48	0	yes			top	Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	I2C_CONTROL	1	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	Q2, Q5	2	S8050	SOT23	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	FB3	1	100Mhz@120R	R0805	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	PCM5101	1	U11	PW20_TEX	20	0	yes			top	Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U2	1	ESP32­S2­SOLO	ESP32-­S2-­SOLO	41	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	RST, BOOT	2	TS24CA	2*4*3.5MM	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	D13	1	1N4148WS	SOD323	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U15	1	H11L1SR2M	SOP-6-2.54MM	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C106	1	22uF/16V	0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	D14, D8, D9, D10, D1, D2, D3, D4, D5	9	SS34	DO-214AC	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	D12	1	SMF05C	SOT363	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	SD1	1		9P-SMD-W/-RING	13	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10	NV-PJ3410_STEREO	NV-PJ3410_SOCKET	0	4	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	I2C_HOST	1	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0	yes			bottom														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U4	1	TL074CD	SOIC127P600X175-14N	14	0	yes			top	Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U6	1	HX3608	SOT-23-6	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C29	1	22pF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	L3	1	3.3µH/±30%/3.4A	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C30, C32, C53, C54	4	1uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C31, C56, C18	3	10uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	1-10VPP	1	218-4LPSTR	SW_218-4LPSTR	8	0	yes			top	CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C6	1	68nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C17	1	4.7nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C33	21	100nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R3	1	150R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R35, R50, R51	3	470R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R36	1	220R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R37, R38	2	22R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R20, R6, R71	3	13.1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R21, R8, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13, R14, R31, R32, R33, R75, R76, R77, R78, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89	32	10K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R7, R5	2	39.7K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R44	1	NC	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R45, R46	2	51R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C9, C10	2	1nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R25, R26	2	2.2K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R29, R30	2	22K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R1, R2, R52, R53, R34, R54, R68, R69	8	5.1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R10, R27	2	30K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R22, R28, R66, R67	4	51K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C48, C49	2	2.2uF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C50, C51	2	2.2nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R4	1	680R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R18	1	4.65K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R19, R11, R55, R57, R58, R59, R60	7	100K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R16	1	0R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3, C63, C64	13	10uF/10V/TAN	SMC_Z	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R24	1	2R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U8	1	TS5205	SOT25	5	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R17	1	10R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R23	1	1K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	Q3	1	DMP4065SQ	SOT23-3	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	T1	1	SM77H	SM77H	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U5	1	ADS1015IDGSR	SOP50P490X110-10N	10	0	yes			top	Texas Instruments								                                                      12-bit, 3.3-kSPS, 4-channel, delta-sigma ADC with PGA, oscillator, VREF, comparator and I2C                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	HOST	1	DEBUG6	DEBUG*6	0	6	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U3	1	GP8413	ESOP-10-EP-150MIL	11	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	L1	1	10µH	CR54	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R56	1	22.2K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C21, C28	2	2.2uF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	MB14F	1	MB14F	MBF	4	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U12	1	MT2492	SOT23-6	6	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C55	1	22nF	C0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	D6	1	BZX84C3V3	TO236	3	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C19, C27	2	22uF	C1206	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R15	1	10R	R0603	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R61, R62, R63, R64	4	100R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C57, C58	2	220pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R65	1	75R	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	D7, D15, D16	3	DIODE_PGB-0603MP	DIODE_PGB-0603MP	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C59, C60	2	100pF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R73, R74	2	100	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	C65, C66	2	10nF	DISCRETE_C0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9	9		TP_3535	1	0	yes		not fitted	top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	P1	1	2X5P-SMT2.542	2*5P-SMT2.54-HORN	10	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U9	1	78L05-150	VREG_UA78L05ACPKG4	3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U10	1	78L33	VREG_UA78L05ACPKG4	3	0	yes			top	Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	U7	1	SGM2209-ADJ	SOT-25	5	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	R70	1	120K	DISCRETE_R0402	2	0	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.brd	board	USB1	1	TYPE-C-31-M-12	TYPE-C-31-M-12	12	4	yes			top														
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U1	1		QFP50P900X900X160-48N	48	0					Texas Instruments								                                                      216kHz Digital Audio Interface Transceiver (DIX) with Stereo ADC and Routing                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	I2C_CONTROL, I2C_HOST	2	HW4-SMD-2.0	HW4-SMD-2.0-90D	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	Q2, Q5	2	S8050	SOT23	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C34, C85, C38, C39	4	10uF	DISCRETE_C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	FB3	1	100Mhz@120R	R0805	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	PCM5101	1	U11	PW20_TEX	20	0					Texas Instruments	PCM5101APW												
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U2	1		ESP32-­S2-­SOLO	41	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	RST, BOOT	2		2*4*3.5MM	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	D13	1	1N4148WS	SOD323	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U15	1		SOP-6-2.54MM	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C106	1	22uF/16V	0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	D14, D8, D9, D10, D1, D2, D3, D4, D5	9	SS34	DO-214AC	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U$2, U$6, U$5, U$1	4			0	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	D12	1	SMF05C	SOT363	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	SD1	1		9P-SMD-W/-RING	13	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	LINE_IN, LINE_OUT, MIDI_IN, MIDI_OUT, CV_IN2, CV_OUT1, CV_OUT2, SPDIF_IN, SPDIF_OUT, CV_IN1	10		NV-PJ3410_SOCKET	0	4																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U4	1		SOIC127P600X175-14N	14	0					Texas Instruments								                                                      Quad, 30-V, 3-MHz, high slew rate (13-V/µs), In to V+, JFET-input op amp                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U6	1		SOT-23-6	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C29	1	22pF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	L3	1	3.3µH/±30%/3.4A	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C30, C32, C53, C54	4	1uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C31, C56, C18	3	10uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	1-10VPP	1		SW_218-4LPSTR	8	0					CTS Electrocomponents								                                                      Dip Switch SPST 4 Position Surface Mount Slide (Standard) Actuator 25mA 24VDC                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C6	1	68nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C17	1	4.7nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C1, C4, C7, C5, C11, C13, C15, C35, C36, C37, C23, C24, C26, C40, C41, C46, C47, C52, C20, C25, C33	21	100nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R3	1	150R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R35, R50, R51	3	470R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R36	1	220R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R37, R38	2	22R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R20, R6, R71	3	13.1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R21, R8, R39, R40, R41, R42, R43, R47, R9, R48, R49, R12, R13, R14, R31, R32, R33, R75, R76, R77, R78, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89	32	10K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R7, R5	2	39.7K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R44	1	NC	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R45, R46	2	51R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C9, C10	2	1nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R25, R26	2	2.2K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R29, R30	2	22K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R1, R2, R52, R53, R34, R54, R68, R69	8	5.1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R10, R27	2	30K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R22, R28, R66, R67	4	51K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C48, C49	2	2.2uF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C50, C51	2	2.2nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R4	1	680R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R18	1	4.65K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R19, R11, R55, R57, R58, R59, R60	7	100K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R16	1	0R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C12, C14, C16, C8, C2, C22, C42, C43, C44, C45, C3, C63, C64	13	10uF/10V/TAN	SMC_Z	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R24	1	2R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U8	1		SOT25	5	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R17	1	10R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R23	1	1K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	Q3	1	DMP4065SQ	SOT23-3	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	T1	1		SM77H	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U5	1		SOP50P490X110-10N	10	0					Texas Instruments								                                                      12-bit, 3.3-kSPS, 4-channel, delta-sigma ADC with PGA, oscillator, VREF, comparator and I2C                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	HOST	1		DEBUG*6	0	6																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U3	1		ESOP-10-EP-150MIL	11	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	L1	1	10µH	CR54	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R56	1	22.2K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C21, C28	2	2.2uF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	MB14F	1		MBF	4	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U12	1		SOT23-6	6	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C55	1	22nF	C0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	D6	1	BZX84C3V3	TO236	3	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C19, C27	2	22uF	C1206	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R15	1	10R	R0603	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R61, R62, R63, R64	4	100R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C57, C58	2	220pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R65	1	75R	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	D7, D15, D16	3		DIODE_PGB-0603MP	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C59, C60	2	100pF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R73, R74	2	100	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	C65, C66	2	10nF	DISCRETE_C0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9	9		TP_3535	1	0			not fitted															
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	P1	1		2*5P-SMT2.54-HORN	10	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U9	1	78L05-150	VREG_UA78L05ACPKG4	3	0					Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U10	1	78L33	VREG_UA78L05ACPKG4	3	0					Texas Instruments								                                                      V REG 0.1A +5.0V, 78L05, SOT-89-3; Voltage Regulator Type: Fixed; Voltage, Input Max: 20V; Voltage, Output Max: 5V; O...                                              					
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	U7	1		SOT-25	5	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	R70	1	120K	DISCRETE_R0402	2	0																		
+shorepine/tulipcc	docs/pcbs/amyboard/amyboard-v1.5.sch	schematic	USB1	1		TYPE-C-31-M-12	12	4																		

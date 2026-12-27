@@ -1,0 +1,65 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	12	J8, J2, J6, J4, J3, J1, J5, J9, J7, J11, J12, J10	PJ301_THONKICONNTME	WQP_PJ_301M_TME	panel hardware	THT			0	3	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC3	LM4040B10	DBZ_R-PDSO-G3	chip	SMD			3	0	yes			top		LM4041B12IDBZR					OC_FARNELL: 1575212 | OC_NEWARK: 58K5882										no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	6	R24, R67, R69, R27, R25, R26	2.0k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	22	C13, C9, C22, C21, C5, C30, C41, C14, C36, C45, C12, C26, C46, C15, C52, C47, C33, C48, C25, C27, C42, C50	100n	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	D1, D2	1N5819HW	SOD123	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	5	L2, L1, L5, L6, L12	1k@1MHz	0603	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	L4	1u/0.75A	R1210	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	IC4, IC2	MCP6004	TSSOP14_065	chip	SMD			14	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	15	R36, R83, R82, R81, R75, R80, R17, R15, R11, R14, R68, R70, R49, R5, R84	10k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	8	C18, C28, C29, C4, C3, C6, C7, C16	10u	C0603	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	JP2		1X04	panel hardware	THT			0	4	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	SW3, SW4		TACTILE_SWITCH_SMD_JLEAD	panel hardware	SMD			4	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC8	4051PW	TSSOP16_065	chip	SMD			16	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	JP1	M05X2SHD	2X5-SHROUDED	panel hardware	THT			0	10	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	JP3		1X02	panel hardware	THT			0	2	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	SW1, SW2	LP4OA1PBCT	LP4OA1PBCT	panel hardware	THT			0	8	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC11	STM32H743VIT6	TQFP100	chip	SMD			100	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	C69, C72, C66	2.2u	C0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	11	C63, C65, C61, C62, C68, C70, C71, C67, C53, C58, C56	100n	C0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R2, R3	220	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C60, C57	18p	C0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	Q1	8MHz	CTS406	transistor	SMD			4	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	R90	220	R0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	C8, C19, C11	1.0n	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	10	R8, R33, R35, R21, R38, R29, R79, R78, R87, R88	100k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	5	R9, R30, R19, R18, R12	33k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	R13, R28, R16	200k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	12	D4, D9, D5, D11, D14, D7, D6, D8, D15, D10, D12, D13	16V	0603	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	C24, C23, C20	2.2n	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	R41, R40, R31	20k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	R39, R42, R34	120k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	D3	BAT54S	SOT23	other	SMD			3	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	6	R20, R10, R56, R57, R58, R59	1.0k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R86, R85	1.0M	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	6	R74, R73, R53, R52, R51, R50	12k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C44, C43	680p	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	IC9, IC10	NJM2068	TSSOP08	chip	SMD			8	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	4	C31, C32, C37, C40	220p	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	4	R54, R55, R60, R61	30k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R76, R77	1.0k	R0603	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	C54, C59, C55	47u	C0805	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	L7, L11	1k@1MHz	0603	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	5	R22, R7, R23, R44, R45	10kB	ALPS_POT_VERTICAL_PS	panel hardware	THT			0	5	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	7	R43, R46, R62, R63, R64, R65, R66	10kB	ALPS_POT_NARROW	panel hardware	THT			0	5	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R4, R1	39	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	4	R91, R94, R93, R92	2.0k	R0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R32, R37	33	R1206	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC1	MCP16311MS	MSOP-8	chip	SMD			8	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C10, C17	2.2u	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	R6	31.6k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC7	PCM3060	TSSOP28	chip	SMD			28	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	R48	220k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	R72, R71	8.2k	R0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC6	UA78M05DCY	SOT223	chip	SMD			4	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C49, C51	330p	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C35, C34	2.2n	C0603	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	IC5	LD2981ABU33	SOT89	chip	SMD			4	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C2, C1	10u	C0805	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	2	C38, C39	1.2n	C0402	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	L3	15u/0.73A	R1210	other	SMD			2	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	C64	1.2n	C0402	other	SMD			2	0	yes			bottom																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	4	LED5, LED2, LED3, LED4	INL-3AW30	LED3MM	panel hardware	THT			0	2	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	1	LED1	ASMB-KTF0-0A306	PLCC-4-2220	chip	SMD			4	0	yes			top																	no			
+p1148	beads/hardware_design/pcb/beads_v51.brd	board	3	R47, R89, R95	100	R0402	other	SMD			2	0	yes			bottom																	no			

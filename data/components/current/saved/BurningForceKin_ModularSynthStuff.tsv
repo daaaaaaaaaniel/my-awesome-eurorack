@@ -1,0 +1,209 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	U1	1	TL082	MusicThingModular:DIL08-SML																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	R1, R2	2	10K	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	R5, R6	2	100K	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	R3, R4	2	470	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	C2	1	470pf	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	D1, D2	2	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	C1, C7, C8, C3, C4	5	10Uf	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	R7	1	1K	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	RV1	1	1M	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	C5, C6	2	100nf	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	J3	1	OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	J1	1	IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	J2	1	POWER	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	SW1	1	SW_SPDT	digikey-footprints:Toggle_Switch_100SP1T1B4M2QE																				
+BurningForceKin/ModularSynthStuff	Distortion/DistortionV1.sch	schematic	D3, D4	2	1n4001	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	D2, D1	2	LED	LED_D3.0mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	SW1	1	SW_SPDT	SW_Toggle_Blue_wSlots	0	3				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	C3, C8, C7, C4, C1	5	10Uf	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	D4, D3	2	1n4001	D_A-405_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	R7	1	1K	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	R6, R5	2	100K	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	R4, R3	2	470	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	R2, R1	2	10K	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	J2	1	POWER	PinHeader_2x05_P2.54mm_Vertical	0	10				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	U1	1	TL082	DIL08-SML	0	8				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	RV1	1	1M	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	J1	1	IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	C6, C5	2	100nf	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Distortion/bom/DistortionV2BOM.html	iBOM	C2	1	470pf	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	R6, R5, R4, R3	4	2K	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	R2, R1	2	47R	R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	J1	1	POWER	PinSocket_2x05_P2.54mm_Vertical	0	10				bottom														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	J4	1	MONO	PinSocket_1x02_P2.54mm_Vertical	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	J3	1	HEADPHONES	PinSocket_1x03_P2.54mm_Vertical	0	3				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	U1	1	OPA2134	DIP-8_W7.62mm_Socket	0	8				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	RV1	1	VOLUME A100K	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	J2	1	INPUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	D2, D1	2	1N4004	D_DO-41_SOD81_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	C6, C2	2	22uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/DoeiV1Bom.html	iBOM	C3, C1	2	100nF	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	U1	1	OPA2134	Package_DIP:DIP-8_W7.62mm_Socket																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	RV1	1	VOLUME A100K	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	J2	1	INPUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	R6, R5, R3, R4	4	2K	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	R1, R2	2	47R	Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	D1, D2	2	1N4004	Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	C2, C6	2	22uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	C3, C1	2	100nF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	J4	1	MONO	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	J3	1	HEADPHONES	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	HeadphoneOutV1/HeadphoneOutV1.sch	schematic	J1	1	POWER	Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J2	1	EURO_PWR_2x5	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	U3	1	78L05	Package_TO_SOT_THT:TO-92L_Inline_Wide																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R9	1	33	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R13, R15, R4, R8	4	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R12, R14	2	470	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	C9, C2, C3, C6	4	10uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	D4, D5	2	LED	LED_THT:LED_D3.0mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	Q1	1	PNP	Package_TO_SOT_THT:TO-92L_Inline_Wide																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R11, R16, R2, R1, R3, R5, R6	7	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R10	1	5K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J7	1	INVERSE	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	D3	1	1n4148	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J3	1	SH_IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J4	1	SH_OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J1	1	SH_TRIG	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	U1	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J5	1	GLIDE_IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J6	1	GLIDE_OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	RV1	1	A200K GLIDE	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	C10	1	2.2uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	D1, D2	2	1n4001	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	R7	1	100	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	C8, C4, C5	3	100nF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	C1	1	1nF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	U2	1	LF398_DIP8	Package_DIP:DIP-8_W7.62mm_Socket																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	C7	1	10nF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J8	1	BUTTONOUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J10	1	MAIN	Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J9	1	CONTR	Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Omnitool/Omnitool.sch	schematic	J11	1	BUTTON	Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J11	1	BUTTON	PinSocket_1x02_P2.54mm_Vertical	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R10	1	5K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R11, R16, R6, R5, R3, R2, R1	7	100K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J10	1	MAIN	PinHeader_1x11_P2.54mm_Vertical	0	11				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J9	1	CONTR	PinHeader_1x11_P2.54mm_Vertical	0	11				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	U3	1	78L05	TO-92L_Inline_Wide	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	U2	1	LF398_DIP8	DIP-8_W7.62mm_Socket	0	8				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	U1	1	TL074	DIP-14_W7.62mm_Socket	0	14				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	RV1	1	A200K GLIDE	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R15, R13, R8, R4	4	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R14, R12	2	470	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R9	1	33	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	R7	1	100	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	Q1	1	PNP	TO-92L_Inline_Wide	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J8	1	BUTTONOUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J7	1	INVERSE	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J6	1	GLIDE_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J5	1	GLIDE_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J4	1	SH_OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J3	1	SH_IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J2	1	EURO_PWR_2x5	PinHeader_2x05_P2.54mm_Vertical	0	10				bottom														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	J1	1	SH_TRIG	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	D5, D4	2	LED	LED_D3.0mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	D3	1	1n4148	D_A-405_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	D2, D1	2	1n4001	D_A-405_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	C10	1	2.2uF	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	C9, C6, C3, C2	4	10uF	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	C8, C5, C4	3	100nF	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	C7	1	10nF	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Omnitool/bom/OmnitoolV1BOM.html	iBOM	C1	1	1nF	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Paco/Paco.sch	schematic	SW1	1	SW_SPDT	digikey-footprints:Toggle_Switch_100SP1T1B4M2QE																				
+BurningForceKin/ModularSynthStuff	Paco/Paco.sch	schematic	J1, J2, J3, J4, J5, J6, J7, J9, J8	9	AudioJack2_SwitchT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	R3, R4, R5, R6, R7, R8, R9, R14, R13, R12, R2	11	2K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	R11	1	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	D3, D2, D1	3	LED	LED_THT:LED_D3.0mm																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	C2	1	100nF	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	C1	1	10uF	Capacitor_THT:CP_Radial_D5.0mm_P2.50mm																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	U2	1	78L05	Package_TO_SOT_THT:TO-92_Inline																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	R1	1	100	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	U1	1	SM420561N	Display_7Segment:7SegmentLED_LTS6760_LTS6780																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	A1	1	Arduino_Nano_Every	Module:Arduino_Nano																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	J2	1	INPUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	R10	1	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	J1	1	EURO_PWR_2x5	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	J3	1	THRU	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Tuner/Tuner.sch	schematic	D4	1		Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	U2	1	LM78L05_TO92	TO-92_Inline_Wide	0	3				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	H1	1			0	1			not in BOM	top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	D4	1		D_A-405_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	R14, R13, R12, R9, R8, R7, R6, R5, R4, R3, R2	11	2K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	R11	1	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	R10	1	10K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	R1	1	100	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	J1	1	EURO_PWR_2x5	PinHeader_2x05_P2.54mm_Vertical	0	10				bottom														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	U1	1	SM420561N	7SegmentLED_LTS6760_LTS6780	0	10				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	J3	1	THRU	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	J2	1	INPUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	D3, D2, D1	3	LED	LED_D3.0mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	C2	1	100nF	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	C1	1	10uF	CP_Radial_D5.0mm_P2.50mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Tuner/bom/TunerV1.2BOM.html	iBOM	A1	1	Arduino_Nano_Every	Arduino_Nano	0	30				bottom														
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	U2	1	4069	Package_DIP:DIP-14_W7.62mm_Socket																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R27, R6, R8, R13, R7, R5	6	100K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R28, R1, R2, R16, R18, R10, R11, R3, R4	9	33K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C12, C5, C10	3	1n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	RV1	1	INPUT 50K	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C1, C4, C3	3	220n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	D4, D3, D6	3	1N4148	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R14, R20	2	4K7	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R21	1	10K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J5	1	CUTOFF	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	RV3	1	CUTOFF B10K	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R25, R26, R23, R19, R12	5	1K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	RV2	1	Resonance 47K	MusicThingModular:9MM_SNAP-IN_POT																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J1	1	INPUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J4	1	EURO_PWR_2x5	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	U3	1	78L05	Package_TO_SOT_THT:TO-92_Inline_Wide																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C11, C6	2	10u	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C9	1	10n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	SW1	1	DIST	DasSwitch:SW_Toggle_Blue_wSlots																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J3	1	OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R17	1	470K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	D5	1	1N4001	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	D2, D1	2	BAT85	Diode_THT:D_A-405_P10.16mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	U1	1	LM13700	Package_DIP:DIP-16_W7.62mm_Socket																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J7	1	Conn_01x10_Male	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J2	1	Rotary	Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C8	1		Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R15, R9, R24	3	51K	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C2	1	68p	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	C7	1	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	R22	1	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J6	1	Conn_01x10_Female	Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J8	1	Conn_01x03_Female	Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/Wesp.sch	schematic	J9	1	Conn_01x03_Male	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	U3	1	78L05	TO-92_Inline_Wide	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	RV4	1	CV B50K	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	D9, D6, D4, D3	4	1N4148	D_DO-34_SOD68_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	D8, D7, D2, D1	4	BAT85	D_DO-34_SOD68_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	U2	1	4069	DIP-14_W7.62mm_Socket	0	14				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J9	1	Conn_01x03_Male	PinHeader_1x03_P2.54mm_Vertical	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J8	1	Conn_01x03_Female	PinSocket_1x03_P2.54mm_Vertical	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R26, R25, R23, R19, R12	5	1K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R21	1	10K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R20, R14	2	4K7	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R18, R16, R11, R10, R4, R3, R2, R1	8	33K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R17	1	470K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R15, R9	2	51K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	R13, R8, R7, R6, R5	5	100K	R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J7	1	Conn_01x10_Male	PinHeader_1x10_P2.54mm_Vertical	0	10				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J6	1	Conn_01x10_Female	PinHeader_1x10_P2.54mm_Vertical	0	10				bottom														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	U1	1	LM13700	DIP-16_W7.62mm_Socket	0	16				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	RV3	1	CUTOFF A10K	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	RV2	1	Resonance 47K	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	RV1	1	INPUT B50K	9MM_SNAP-IN_POT	0	5				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J5	1	CUTOFF	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J4	1	EURO_PWR_2x5	PinHeader_2x05_P2.54mm_Vertical	0	10				bottom														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J3	1	OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J2	1	Rotary	PinSocket_1x05_P2.54mm_Vertical	0	5				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	J1	1	INPUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	D5	1	1N4001	D_A-405_P10.16mm_Horizontal	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	C11, C6	2	10u	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	C9	1	10n	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	C8, C5	2	1n	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	C4, C3, C1	3	220n	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														
+BurningForceKin/ModularSynthStuff	Wesp/WespV2/WespV2BOM.html	iBOM	C2	1	68p	C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2				top														

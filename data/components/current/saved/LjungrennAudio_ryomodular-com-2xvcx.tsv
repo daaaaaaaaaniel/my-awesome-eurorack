@@ -1,0 +1,136 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12	12	100nF															2xVCX Bill of materials version 1.0	Capacitor (bypass) MLCC X7R 2.5-2.54mm pin pitch					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	C13 C14 	2	10uF															2xVCX Bill of materials version 1.0	Capacitor (electrolytic) 2mm pin pitch, 5mm dia, max 10mm height. Min 25V.					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	CON1 	1	IDC 10-pin															2xVCX Bill of materials version 1.0	IDC 10 pin power connector (2x5 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	D1 D2 D3 D4 D5 D6 	6	1N4148															2xVCX Bill of materials version 1.0	Signal diode					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	D7 D8 	2	1N5818															2xVCX Bill of materials version 1.0	Schottky diode (or 1N5817, 1N5819)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9 	9	3.5mm jack															2xVCX Bill of materials version 1.0	Thonkiconn 3.5mm jack socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	PCB_CON1_1 PCB_CON2_1 	2	8 pin header male															2xVCX Bill of materials version 1.0	PCB connector PCB1 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	PCB_CON1_2 PCB_CON2_2 	2	8 pin header female															2xVCX Bill of materials version 1.0	PCB connector PCB2 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	Pcv1 Pcv2 	2	100k															2xVCX Bill of materials version 1.0	Potentiometer Alpha 9mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	Pofs1 Pofs2 	2	22k															2xVCX Bill of materials version 1.0	Potentiometer Alpha 9mm (20-25k)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	Q1 Q2 	2	BC557B															2xVCX Bill of materials version 1.0	PNP transistor					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R1 R2 R3 R4 R5 R6 R7 R8 R10 R12 R16 R17 R19 R20 R37 R38 R39 R40 R41 	19	100k															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R21 R22 R29 R31 R47 R48 	6	10k															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R23 R24 R27 R28 	4	22k															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R25 R26 R30 R32 	4	470R															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R42 R43 R44 	3	1k															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R45 R46 	2	10R															2xVCX Bill of materials version 1.0	Resistor 1/4W 1 to 5% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k															2xVCX Bill of materials version 1.0	Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	SW1 SW2 	2	on-off-on															2xVCX Bill of materials version 1.0	SPDT on-off-on mini toggle switch. Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	TRbal1 TRbal2 	2	50R															2xVCX Bill of materials version 1.0	Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	TRgain1 TRgain2 	2	50k															2xVCX Bill of materials version 1.0	Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U1 U2 U3 	3	TL074															2xVCX Bill of materials version 1.0	DIP-14 quad op-amp (or TL084)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U4 	1	LM13700															2xVCX Bill of materials version 1.0	DIP-16 dual OTA					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U5 	1	TL072															2xVCX Bill of materials version 1.0	DIP-8 dual op-amp (or TL082)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U1 U2 U3 	3	DIP14															2xVCX Bill of materials version 1.0	IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U4 	1	DIP16															2xVCX Bill of materials version 1.0	IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM	U5 	1	DIP8															2xVCX Bill of materials version 1.0	IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		2																2xVCX Bill of materials version 1.0	PCB spacer 11mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		4																2xVCX Bill of materials version 1.0	Knobs					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		1																2xVCX Bill of materials version 1.0	16 to 10 pin IDC ribbon cable					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		1																2xVCX Bill of materials version 1.0	Panel					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		1																2xVCX Bill of materials version 1.0	PCB1					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.ods	BOM		1																2xVCX Bill of materials version 1.0	PCB2					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12	12	100nF																2.54mm pin pitch					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	C13 C14	2	10uF																5mm dia, max 10mm height. Min 25V.					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	CON1	1	IDC 10-pin																IDC 10 pin power connector (2x5 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	D1 D2 D3 D4 D5 D6	6	1N4148																Signal diode					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	D7 D8	2	1N5818																Schottky diode (or 1N5817, 1N5819)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9	9	3.5mm jack																Thonkiconn 3.5mm jack socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	PCB_CON1_1 PCB_CON2_1	2	8 pin header male																PCB connector PCB1 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	PCB_CON1_2 PCB_CON2_2	2	8 pin header female																PCB connector PCB2 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	Pcv1 Pcv2	2	100k																Potentiometer Alpha 9mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	Pofs1 Pofs2	2	22k																Potentiometer Alpha 9mm (20-25k)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	Q1 Q2	2	BC557B																PNP transistor					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R1 R2 R3 R4 R5 R6 R7 R8 R10 R12 R16 R17																							
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R19 R20 R37 R38 R39 R40 R41	19	100k																Resistor 1/4W 1% ca 7mm long					the quantity is 19, but there are 7 references
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R21 R22 R29 R31 R47 R48	6	10k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R23 R24 R27 R28	4	22k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R25 R26 R30 R32	4	470R																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U4	1	LM13700																DIP-16 dual OTA					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U5	1	TL072																DIP-8 dual op-amp (or TL082)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	DIP14																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U4	1	DIP16																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM	U5	1	DIP8																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		2																	PCB spacer 11mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		4																	Knobs					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		1																	16 to 10 pin IDC ribbon cable					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		1																	Panel					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		1																	PCB1					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX BOM v01temp.pdf	BOM		1																	PCB2					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12	12	100nF																2.54mm pin pitch					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	C13 C14	2	10uF																5mm dia, max 10mm height. Min 25V.					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	CON1	1	IDC 10-pin																IDC 10 pin power connector (2x5 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	D1 D2 D3 D4 D5 D6	6	1N4148																Signal diode					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	D7 D8	2	1N5818																Schottky diode (or 1N5817, 1N5819)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9	9	3.5mm jack																Thonkiconn 3.5mm jack socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	PCB_CON1_1 PCB_CON2_1	2	8 pin header male																PCB connector PCB1 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	PCB_CON1_2 PCB_CON2_2	2	8 pin header female																PCB connector PCB2 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	Pcv1 Pcv2	2	100k																Potentiometer Alpha 9mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	Pofs1 Pofs2	2	22k																Potentiometer Alpha 9mm (20-25k)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	Q1 Q2	2	BC557B																PNP transistor					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R1 R2 R3 R4 R5 R6 R7 R8 R10 R12 R16 R17																							
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R19 R20 R37 R38 R39 R40 R41	19	100k																Resistor 1/4W 1% ca 7mm long					the quantity is 19, but there are 7 references
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R21 R22 R29 R31 R47 R48	6	10k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R23 R24 R27 R28	4	22k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R25 R26 R30 R32	4	470R																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U4	1	LM13700																DIP-16 dual OTA					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U5	1	TL072																DIP-8 dual op-amp (or TL082)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U1 U2 U3	3	DIP14																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U4	1	DIP16																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM	U5	1	DIP8																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		2																	PCB spacer 11mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		4																	Knobs					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		1																	16 to 10 pin IDC ribbon cable					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		1																	Panel					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		1																	PCB1					
+LjungrennAudio/ryomodular-com-2xvcx	docs/RYO 2xVCX Documentation.zip!RYO 2xVCX BOM v01temp.pdf	BOM		1																	PCB2					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12	12	100nF																2.54mm pin pitch					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	C13 C14	2	10uF																5mm dia, max 10mm height. Min 25V.					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	CON1	1	IDC 10-pin																IDC 10 pin power connector (2x5 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	D1 D2 D3 D4 D5 D6	6	1N4148																Signal diode					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	D7 D8	2	1N5818																Schottky diode (or 1N5817, 1N5819)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	J1 J2 J3 J4 J5 J6 J7 J8 J9	9	3.5mm jack																Thonkiconn 3.5mm jack socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	PCB_CON1_1 PCB_CON2_1	2	8 pin header male																PCB connector PCB1 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	PCB_CON1_2 PCB_CON2_2	2	8 pin header female																PCB connector PCB2 (1x8 pin)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	Pcv1 Pcv2	2	100k																Potentiometer Alpha 9mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	Pofs1 Pofs2	2	22k																Potentiometer Alpha 9mm (20-25k)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	Q1 Q2	2	BC557B																PNP transistor					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R1 R2 R3 R4 R5 R6 R7 R8 R10 R12 R16 R17																							
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R19 R20 R37 R38 R39 R40 R41	19	100k																Resistor 1/4W 1% ca 7mm long					the quantity is 19, but there are 7 references
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R21 R22 R29 R31 R47 R48	6	10k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R23 R24 R27 R28	4	22k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R25 R26 R30 R32	4	470R																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R42 R43 R44	3	1k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R45 R46	2	10R																Resistor 1/4W 1 to 5% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	R9 R11 R13 R14 R15 R18 R33 R34 R35 R36	10	200k																Resistor 1/4W 1% ca 7mm long					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	SW1 SW2	2	on-off-on																Mouser# 108-1MS3T2B3M2QE-EVX					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	TRbal1 TRbal2	2	50R																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	TRgain1 TRgain2	2	50k																Trimpot Bourns 3296W or equivalent					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U1 U2 U3	3	TL074																DIP-14 quad op-amp (or TL084)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U4	1	LM13700																DIP-16 dual OTA					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U5	1	TL072																DIP-8 dual op-amp (or TL082)					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U1 U2 U3	3	DIP14																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U4	1	DIP16																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM	U5	1	DIP8																IC Socket					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		2																	PCB spacer 11mm					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		4																	Knobs					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		1																	16 to 10 pin IDC ribbon cable					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		1																	Panel					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		1																	PCB1					
+LjungrennAudio/ryomodular-com-2xvcx	docs/docs_src/RYO_2xVCX_BOM.pdf	BOM		1																	PCB2					

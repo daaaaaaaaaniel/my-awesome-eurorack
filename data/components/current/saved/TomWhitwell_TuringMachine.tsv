@@ -1,0 +1,105 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	SHIFTREG_EXT, SHIFTREG_MAIN	2	4015	DIL16	0	16	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	R8, R14, R15, R16, R24, R1	6	10k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	C1, C4, C2, C3	4	1n	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	C5, C6	2	10uf	CPOL-RADIAL-10UF-25V	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	SWITCH_IC	1	4016	DIL14	0	14	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	R6	1	47k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	IC7	1	TL072P	DIL08	0	8	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	AND_1, AND_2	2	4081	DIL14	0	14	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	BUFFER1, BUFFER2	2	4050	DIL16	0	16	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	GATES, PULSES	2		MA08-2	0	16	yes			bottom														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	IC11, IC12	2	78L09	TO92	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	SV1	1		MA05-2	0	10	yes			bottom														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	D5, D6	2	1N4001	DO41-10	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	+FUSE	1	+FUSE	C050H075X075	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	-FUSE	1	-FUSE	C050H075X075	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	L1, L2	2	BL01RN1A	BL01RN1A	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	LINK2, LINK1	2		MA03-2	0	6	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	R4	1	100k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	C19, C20, C21, C22, C23, C24, C25	7	100n	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	U$4, U$5	2		MOUNTING_HOLE	0	0	no			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.brd	board	LINK3	1		MA05-2	0	10	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	SHIFTREG_EXT, SHIFTREG_MAIN	2	4015	DIL16	0	16																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	R8, R14, R15, R16, R24, R1	6	10k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	C1, C4, C2, C3	4	1n	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	C5, C6	2	10uf	CPOL-RADIAL-10UF-25V	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	FRAME1	1			0	0																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	SWITCH_IC	1	4016	DIL14	0	14																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	R6	1	47k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	IC7	1		DIL08	0	8																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	AND_1, AND_2	2	4081	DIL14	0	14																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	BUFFER1, BUFFER2	2	4050	DIL16	0	16																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	GATES, PULSES	2		MA08-2	0	16																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	IC11, IC12	2	78L09	TO92	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	SV1, LINK3	2		MA05-2	0	10																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	D5, D6	2	1N4001	DO41-10	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	+FUSE	1	+FUSE	C050H075X075	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	-FUSE	1	-FUSE	C050H075X075	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	L1, L2	2		BL01RN1A	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	LINK2, LINK1	2		MA03-2	0	6																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	R4	1	100k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringBack.sch	schematic	C19, C20, C21, C22, C23, C24, C25	7	100n	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	CLOCK, NOISE-OUT, CV_IN, CV_OUT, PULSE_OUT	5	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R2, R9	2	15k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R10, R29, R22	3	100k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	D2	1	1N4148	DO35-7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R12, R30, R23, R35	4	10k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	U$2	1	DAC0800	DIL16	0	16	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	C7, C8, C13, C14, C16	5	100n	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R26	1	5.1k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R27, R28	2	1.6k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	C9	1	10n	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	T1	1	2N3904	TO92	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	C10, C11, C18	3	0.47uf	C050-035X075	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R31, R7	2	470k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R32, R18, R19	3	1k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R3	1	68k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	WRITE	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R5	1	51k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	C15	1	330pf	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R11	1	100k	7MM_RESISTOR	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	VR1	1	1m	BOURNS_3362P_TRIMMER	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	LENGTH	1	ALPS-SRBV	ALPS-SRBV	0	10	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	CLK, 7, 8, 6, 5, 4, 3, 2, 1, PULS1	10		LED3MM	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R13, R17, R1, R4, R6, R8, R14, R15, R16, R21	10	2.2k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	CHANGE, SCALE	2	50k	9MM_SNAP-IN_POT	0	5	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	C17, C12	2	1n	C050-024X044	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	TL431	1		TO92-CLP	0	3	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	R20	1	3.3k	0207/7	0	2	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	LINK2, LINK1	2		MA03-2BACKSIDE	0	6	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	U1	1	TL074_	DIL14	0	14	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	U$4, U$5	2		MOUNTING_HOLE	0	0	no			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.brd	board	LINK3	1		10PIN_BACKSIDE	0	10	yes			top														
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	CLOCK, NOISE-OUT, CV_IN, CV_OUT, PULSE_OUT	5		WQP-PJ301M-12_JACK	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R2, R9	2	15k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R10, R29, R22	3	100k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	D2	1	1N4148	DO35-7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R12, R30, R23, R35	4	10k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	U$2	1		DIL16	0	16																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	C7, C8, C13, C14, C16	5	100n	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R26	1	5.1k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R27, R28	2	1.6k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	C9	1	10n	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	T1	1		TO92	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	C10, C11, C18	3	0.47uf	C050-035X075	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R31, R7	2	470k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R32, R18, R19	3	1k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	FRAME1	1			0	0																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R3	1	68k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	WRITE	1		M9040P	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R5	1	51k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	C15	1	330pf	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R11	1	100k	7MM_RESISTOR	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	VR1	1	1m	BOURNS_3362P_TRIMMER	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	LENGTH	1		ALPS-SRBV	0	10																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	CLK, 7, 8, 6, 5, 4, 3, 2, 1, PULS1	10		LED3MM	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R13, R17, R1, R4, R6, R8, R14, R15, R16, R21	10	2.2k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	CHANGE, SCALE	2	50k	9MM_SNAP-IN_POT	0	5																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	C17, C12	2	1n	C050-024X044	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	TL431	1		TO92-CLP	0	3																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	R20	1	3.3k	0207/7	0	2																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	LINK2, LINK1	2		MA03-2BACKSIDE	0	6																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	U1	1		DIL14	0	14																		
+TomWhitwell/TuringMachine	Hardware/TuringFront.sch	schematic	LINK3	1		10PIN_BACKSIDE	0	10																		
+TomWhitwell/TuringMachine	Hardware/TuringPanel.brd	board	U$1, U$2, U$3, U$4	4		SLOT_HOLE	0	0				top														

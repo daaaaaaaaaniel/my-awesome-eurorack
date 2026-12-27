@@ -1,0 +1,218 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+minisystem/JOVE	JOVE_BOM.csv	BOM	C5,C2		47pF																c0603c470j5gactu kemet 96565 click track country CA ak 68b25f31 sig 0e3ff3a sid 459 ppid 96565 vpid 1141107 ct offers click track country CA ak 68b25f31 sig 0e4fc1f sid 2401 ppid 96565 vpid 37816425 ct offers click track country CA ak 68b25f31 sig 0216538 sid 2412 ppid 96565 vpid 33391776 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C6,C7,C18,C25		330p FILM																pfr5331j100j11l4bulk kemet 20374205 click track country CA ak 68b25f31 sig 0bab774 sid 459 ppid 20374205 vpid 51377193 ct offers click track country CA ak 68b25f31 sig 0ac1b17 sid 2401 ppid 20374205 vpid 39411397 ct offers click track country CA ak 68b25f31 sig 0bab774 sid 459 ppid 20374205 vpid 51377193 ct offers	Bulk				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C8,C3		4.7pF																cc0603crnpo9bn4r7 yageo 41162001 click track country CA ak 68b25f31 sig 0b5dae9 sid 459 ppid 41162001 vpid 193846307 ct offers click track country CA ak 68b25f31 sig 0ff5853 sid 2401 ppid 41162001 vpid 194122922 ct offers click track c 1 country CA ak 68b25f31 sig 0d55820 sid 2454 ppid 41162001 vpid 416979249 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C9,C4		33pF																c0603c330j5gactu kemet 87666 click track country CA ak 68b25f31 sig 03ed878 sid 459 ppid 87666 vpid 1868169 ct offers click track country CA ak 68b25f31 sig 06a1a86 sid 2401 ppid 87666 vpid 37720064 ct offers click track country CA ak 68b25f31 sig 056996d sid 2412 ppid 87666 vpid 33391755 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C10		10μF																uuq1e100mcl1gb nichicon 19038212 click track country CA ak 68b25f31 sig 0df76cd sid 459 ppid 19038212 vpid 34049931 ct offers click track country CA ak 68b25f31 sig 0c17f66 sid 2401 ppid 19038212 vpid 67447368 ct offers click track country CA ak 68b25f31 sig 07f8aac sid 1106 ppid 19038212 vpid 409858343 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C11,C1,C28,C29		22pF																c0603c100j5gactu kemet 138281 click track country CA ak 68b25f31 sig 0221e5b sid 459 ppid 138281 vpid 2013189 ct offers click track country CA ak 68b25f31 sig 08a3d76 sid 2401 ppid 138281 vpid 37779263 ct offers click track country CA ak 68b25f31 sig 0114b54 sid 2412 ppid 138281 vpid 33391546 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C22,C21		1μ																grm188r61e105ka12d murata 197449 click track country CA ak 68b25f31 sig 0dbf803 sid 459 ppid 197449 vpid 1620758 ct offers click track country CA ak 68b25f31 sig 0e1c23d sid 2401 ppid 197449 vpid 37745926 ct offers click track country CA ak 68b25f31 sig 031026b sid 1106 ppid 197449 vpid 22543450 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C23,C24		10μF																eee1ea100sr panasonic 55403445 click track country CA ak 68b25f31 sig 015bf28 sid 459 ppid 55403445 vpid 116453054 ct offers click track country CA ak 68b25f31 sig 07c3015 sid 2401 ppid 55403445 vpid 116793495 ct offers click track country CA ak 68b25f31 sig 0832bb4 sid 14 ppid 55403445 vpid 135557658 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	C27,C20,C19,C17,C16,C15,C14,C13,C12,C26		100n																c0603c104m5ractu kemet 11855687 click track country CA ak 68b25f31 sig 0bde3df sid 459 ppid 11855687 vpid 51926349 ct offers click track country CA ak 68b25f31 sig 058d01f sid 2401 ppid 11855687 vpid 44736929 ct offers click track country CA ak 68b25f31 sig 058d01f sid 2401 ppid 11855687 vpid 44736929 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	D1,D2,D3,D4		LED																wp424srdt kingbright 5355810 click track country CA ak 68b25f31 sig 0c342d3 sid 459 ppid 5355810 vpid 81528978 ct offers click track country CA ak 68b25f31 sig 0fd2fd7 sid 2401 ppid 5355810 vpid 37784634 ct offers click track country CA ak 68b25f31 sig 0fd2fd7 sid 2401 ppid 5355810 vpid 37784634 ct offers	Bulk				
+minisystem/JOVE	JOVE_BOM.csv	BOM	D8,D9		S1BB																s1bb 13 f diodes inc 333220 click track country CA ak 68b25f31 sig 04f214c sid 459 ppid 333220 vpid 1137864 ct offers click track country CA ak 68b25f31 sig 093189d sid 2401 ppid 333220 vpid 37600245 ct offers click track country CA ak 68b25f31 sig 0d26a9a sid 13062 ppid 333220 vpid 90545985 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	D10,D7,D6,D5		1N914																1n914bws fairchild semiconductor 7850921 click track country CA ak 68b25f31 sig 0ac4bc6 sid 459 ppid 7850921 vpid 34028434 ct offers click track country CA ak 68b25f31 sig 0118830 sid 2401 ppid 7850921 vpid 37800628 ct offers click track country CA ak 68b25f31 sig 02c0c76 sid 5832 ppid 7850921 vpid 84912100 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	J1,J2,J3,J4,J5,J6		WQP-PJ301BM																					
+minisystem/JOVE	JOVE_BOM.csv	BOM	Q2,Q1		BCM857BS																bcm857bs 7 f diodes inc 67250368 click track country CA ak 68b25f31 sig 08b338e sid 459 ppid 67250368 vpid 242948406 ct offers click track country CA ak 68b25f31 sig 09f18e1 sid 2401 ppid 67250368 vpid 274638072 ct offers click track country CA ak 68b25f31 sig 09f18e1 sid 2401 ppid 67250368 vpid 274638072 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	Q6,Q5,Q4,Q3		J112																mmbfj112 fairchild semiconductor 13412317 click track country CA ak 68b25f31 sig 0f213ff sid 459 ppid 13412317 vpid 1973648 ct offers click track c 1 country CA ak 68b25f31 sig 09677eb sid 2454 ppid 13412317 vpid 109742646 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R1,R49,R70,R71		10K																rc0603fr 0710kl yageo 40025538 click track country CA ak 68b25f31 sig 03bdc7a sid 459 ppid 40025538 vpid 114982759 ct offers click track country CA ak 68b25f31 sig 0830c62 sid 2401 ppid 40025538 vpid 115161137 ct offers click track country CA ak 68b25f31 sig 0c2adcd sid 13811 ppid 40025538 vpid 189264244 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R5,R6		200K																rc0603fr 07200kl yageo 1190520 click track country CA ak 68b25f31 sig 090581a sid 459 ppid 1190520 vpid 2026445 ct offers click track country CA ak 68b25f31 sig 0f679c2 sid 2401 ppid 1190520 vpid 57541751 ct offers click track country CA ak 68b25f31 sig 08b85c3 sid 13062 ppid 1190520 vpid 319375670 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R9		110K																rc0603fr 07110kl yageo 1180242 click track country CA ak 68b25f31 sig 0a3b25b sid 459 ppid 1180242 vpid 1096067 ct offers click track country CA ak 68b25f31 sig 0310b2d sid 2401 ppid 1180242 vpid 55215447 ct offers click track country CA ak 68b25f31 sig 0b13bae sid 2412 ppid 1180242 vpid 39538909 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R10		680K																rc0603fr 07680kl yageo 55458494 click track country CA ak 68b25f31 sig 0be35ee sid 459 ppid 55458494 vpid 189201576 ct offers click track country CA ak 68b25f31 sig 0c6a180 sid 2401 ppid 55458494 vpid 192410572 ct offers click track c 1 country CA ak 68b25f31 sig 0f14a22 sid 2402 ppid 55458494 vpid 259780948 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R11		1M																rc0603fr 071ml yageo 1168402 click track country CA ak 68b25f31 sig 026478a sid 459 ppid 1168402 vpid 115263520 ct offers click track country CA ak 68b25f31 sig 03fe4a5 sid 2401 ppid 1168402 vpid 116521345 ct offers click track country CA ak 68b25f31 sig 0c14e74 sid 2412 ppid 1168402 vpid 116519338 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R12,R54		1K																rc0603fr 071kl yageo 55402882 click track country CA ak 68b25f31 sig 0fe2519 sid 459 ppid 55402882 vpid 188128906 ct offers click track country CA ak 68b25f31 sig 0fb13ef sid 2401 ppid 55402882 vpid 187885225 ct offers click track country CA ak 68b25f31 sig 0d91a1b sid 13811 ppid 55402882 vpid 189264360 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R13,R14,R18,R50		47K																rc0603fr 071kl yageo 55402882 click track country CA ak 68b25f31 sig 0fe2519 sid 459 ppid 55402882 vpid 188128906 ct offers click track country CA ak 68b25f31 sig 0fb13ef sid 2401 ppid 55402882 vpid 187885225 ct offers click track country CA ak 68b25f31 sig 0d91a1b sid 13811 ppid 55402882 vpid 189264360 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R15		150K																rc0603fr 07150kl yageo 40301068 click track country CA ak 68b25f31 sig 01e6ff8 sid 459 ppid 40301068 vpid 114982792 ct offers click track country CA ak 68b25f31 sig 0d18a00 sid 2401 ppid 40301068 vpid 114830346 ct offers click track country CA ak 68b25f31 sig 04098f2 sid 2412 ppid 40301068 vpid 126661779 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R16		4.7K																rc0603fr 074k7l yageo 55402884 click track country CA ak 68b25f31 sig 0a45dd8 sid 459 ppid 55402884 vpid 188128925 ct offers click track country CA ak 68b25f31 sig 0aae6a4 sid 2401 ppid 55402884 vpid 187885233 ct offers click track country CA ak 68b25f31 sig 0e1d9bc sid 13811 ppid 55402884 vpid 229658842 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R17		5.6K																rc0603fr 105k6l yageo 16255932 click track country CA ak 68b25f31 sig 00b68ef sid 2401 ppid 16255932 vpid 269060259 ct offers click track country CA ak 68b25f31 sig 00b68ef sid 2401 ppid 16255932 vpid 269060259 ct offers					
+minisystem/JOVE	JOVE_BOM.csv	BOM	R19		10K NTC																abntc 0805 103j 3950f t abracon 29811145 click track country CA ak 68b25f31 sig 0d58679 sid 459 ppid 29811145 vpid 194407649 ct offers click track country CA ak 68b25f31 sig 0d58679 sid 459 ppid 29811145 vpid 194407649 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R20,R27		1.5K																rc0603fr 071k5l yageo 55458478 click track country CA ak 68b25f31 sig 0b06e3b sid 459 ppid 55458478 vpid 188128903 ct offers click track country CA ak 68b25f31 sig 0d51136 sid 2401 ppid 55458478 vpid 187885223 ct offers click track country CA ak 68b25f31 sig 0461ba8 sid 13811 ppid 55458478 vpid 189264358 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R21,R28		1.5M																rc0603fr 071m5l yageo 40315640 click track country CA ak 68b25f31 sig 049f20d sid 459 ppid 40315640 vpid 114982871 ct offers click track country CA ak 68b25f31 sig 0c93829 sid 2401 ppid 40315640 vpid 121772734 ct offers click track c 1 country CA ak 68b25f31 sig 0de33ed sid 2454 ppid 40315640 vpid 416981475 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R22		8.2K																rc0603fr 078k2l yageo 40301092 click track country CA ak 68b25f31 sig 0e95675 sid 459 ppid 40301092 vpid 114983058 ct offers click track country CA ak 68b25f31 sig 0f68b88 sid 2401 ppid 40301092 vpid 114830358 ct offers click track country CA ak 68b25f31 sig 005540b sid 2412 ppid 40301092 vpid 116520131 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R23		1.8K																rc0603fr 071k8l yageo 40952851 click track country CA ak 68b25f31 sig 00738d6 sid 459 ppid 40952851 vpid 114982867 ct offers click track country CA ak 68b25f31 sig 06af5af sid 2401 ppid 40952851 vpid 116521344 ct offers click track country CA ak 68b25f31 sig 05744d8 sid 2412 ppid 40952851 vpid 126661794 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R25		820																rc0603fr 07820rl yageo 41204300 click track country CA ak 68b25f31 sig 0813b73 sid 459 ppid 41204300 vpid 114983049 ct offers click track country CA ak 68b25f31 sig 0a943cf sid 2401 ppid 41204300 vpid 116521359 ct offers click track country CA ak 68b25f31 sig 00b2b94 sid 2454 ppid 41204300 vpid 416981735 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R29,R35,R37,R52,R60,R63		68K																rc0603fr 0768kl yageo 41204191 click track country CA ak 68b25f31 sig 09009b4 sid 459 ppid 41204191 vpid 114983030 ct offers click track country CA ak 68b25f31 sig 0b62729 sid 2401 ppid 41204191 vpid 116521358 ct offers click track country CA ak 68b25f31 sig 09911a8 sid 13803 ppid 41204191 vpid 135727492 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R30,R36,R38,R53,R62,R65		560																rc0603fr 07560rl yageo 1265587 click track country CA ak 68b25f31 sig 0ea5425 sid 459 ppid 1265587 vpid 115682465 ct offers click track country CA ak 68b25f31 sig 0cfe336 sid 2401 ppid 1265587 vpid 116521356 ct offers click track country CA ak 68b25f31 sig 040bef1 sid 2412 ppid 1265587 vpid 194833917 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R31,R32,R39,R55,R56,R68		18K																rc0603fr 0718kl yageo 40952836 click track country CA ak 68b25f31 sig 09a3d7a sid 459 ppid 40952836 vpid 114982817 ct offers click track country CA ak 68b25f31 sig 0ef00ea sid 2401 ppid 40952836 vpid 115161141 ct offers click track c 1 country CA ak 68b25f31 sig 02f61f2 sid 2454 ppid 40952836 vpid 416981425 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R33,R34,R40,R46,R57,R58,R69		33K																rc0603fr 0733kl yageo 40254901 click track country CA ak 68b25f31 sig 06665e9 sid 459 ppid 40254901 vpid 114982936 ct offers click track country CA ak 68b25f31 sig 0df1e72 sid 2401 ppid 40254901 vpid 117598055 ct offers click track country CA ak 68b25f31 sig 071bb6f sid 2402 ppid 40254901 vpid 208801480 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R41		3.3K																rc0603fr 073k3l yageo 40011875 click track country CA ak 68b25f31 sig 0735e2e sid 459 ppid 40011875 vpid 114982962 ct offers click track country CA ak 68b25f31 sig 025390a sid 2401 ppid 40011875 vpid 114830356 ct offers click track country CA ak 68b25f31 sig 0bb7680 sid 2412 ppid 40011875 vpid 123662364 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R42,R43		56K																rc0603fr 0756kl yageo 41455254 click track country CA ak 68b25f31 sig 014be49 sid 459 ppid 41455254 vpid 115141445 ct offers click track country CA ak 68b25f31 sig 0aeb601 sid 2401 ppid 41455254 vpid 116521357 ct offers click track country CA ak 68b25f31 sig 014be49 sid 459 ppid 41455254 vpid 115141445 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R51		330K																rc0603fr 07330kl yageo 40952887 click track country CA ak 68b25f31 sig 0fdfd0a sid 459 ppid 40952887 vpid 114982931 ct offers click track country CA ak 68b25f31 sig 0e990a4 sid 2401 ppid 40952887 vpid 116320346 ct offers click track country CA ak 68b25f31 sig 07ea2d7 sid 13803 ppid 40952887 vpid 135727490 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R59,R64		330																rc0603fr 07330rl yageo 40301083 click track country CA ak 68b25f31 sig 013572b sid 459 ppid 40301083 vpid 115141427 ct offers click track country CA ak 68b25f31 sig 0db39d1 sid 2401 ppid 40301083 vpid 114830355 ct offers click track country CA ak 68b25f31 sig 056f9c7 sid 2412 ppid 40301083 vpid 120170133 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R67,R66		10																erj 8geyj100v panasonic 55423812 click track country CA ak 68b25f31 sig 0bd8426 sid 459 ppid 55423812 vpid 188064780 ct offers click track country CA ak 68b25f31 sig 0cc4d0e sid 2401 ppid 55423812 vpid 187841637 ct offers click track country CA ak 68b25f31 sig 0e0632e sid 14 ppid 55423812 vpid 189043937 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R72		270K																rc0603fr 07270kl yageo 40301078 click track country CA ak 68b25f31 sig 022f617 sid 459 ppid 40301078 vpid 114982896 ct offers click track country CA ak 68b25f31 sig 0e37064 sid 2401 ppid 40301078 vpid 114830350 ct offers click track country CA ak 68b25f31 sig 042fb3c sid 13811 ppid 40301078 vpid 189264363 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	R76,R2,R3,R4,R7,R8,R24,R26,R44,R45,R47,R48,R61,R73,R74,R75,R77,R78		100K																rc0603fr 07100kl yageo 40946036 click track country CA ak 68b25f31 sig 08a3cd1 sid 459 ppid 40946036 vpid 114982751 ct offers click track country CA ak 68b25f31 sig 053969b sid 2401 ppid 40946036 vpid 115001591 ct offers click track country CA ak 68b25f31 sig 0a2e86a sid 819 ppid 40946036 vpid 139822910 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	SW1		SWITCH																ks 01q 01 e switch 18183226 click track country CA ak 68b25f31 sig 0b1ccd0 sid 459 ppid 18183226 vpid 33722890 ct offers click track country CA ak 68b25f31 sig 09157f7 sid 2401 ppid 18183226 vpid 165356593 ct offers click track country CA ak 68b25f31 sig 0a03d3e sid 23325 ppid 18183226 vpid 164653443 ct offers	Bulk				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U1,U2,U3,U4		TL072																tl072cpwr texas instruments 409969 click track country CA ak 68b25f31 sig 07aa9a4 sid 459 ppid 409969 vpid 1542372 ct offers click track country CA ak 68b25f31 sig 01840f7 sid 2401 ppid 409969 vpid 37739204 ct offers click track country CA ak 68b25f31 sig 0e9a0cd sid 5832 ppid 409969 vpid 182243152 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U5,U6,U7		LM13700																lm13700mx 2Fnopb texas instruments 24812477 click track country CA ak 68b25f31 sig 0f29e49 sid 459 ppid 24812477 vpid 57586257 ct offers click track country CA ak 68b25f31 sig 03b2d69 sid 2401 ppid 24812477 vpid 57203324 ct offers click track country CA ak 68b25f31 sig 006041e sid 2402 ppid 24812477 vpid 208402099 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U8		DG409																dg409dy t1 e3 vishay 42271471 click track country CA ak 68b25f31 sig 09aa465 sid 459 ppid 42271471 vpid 34235198 ct offers click track country CA ak 68b25f31 sig 0e9d9be sid 2401 ppid 42271471 vpid 116517876 ct offers click track c 1 country CA ak 68b25f31 sig 0161f2f sid 2454 ppid 42271471 vpid 416961708 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U9		CD4052																cd4052bpwr texas instruments 472254 click track country CA ak 68b25f31 sig 0ba0fc6 sid 459 ppid 472254 vpid 1222492 ct offers click track country CA ak 68b25f31 sig 0fc473c sid 2401 ppid 472254 vpid 37660398 ct offers click track country CA ak 68b25f31 sig 0e853df sid 5832 ppid 472254 vpid 182213976 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U10		CD4027																cd4027bpwr texas instruments 460208 click track country CA ak 68b25f31 sig 029b042 sid 459 ppid 460208 vpid 1995695 ct offers click track country CA ak 68b25f31 sig 0d5a204 sid 2401 ppid 460208 vpid 93616978 ct offers click track country CA ak 68b25f31 sig 0815d8e sid 1106 ppid 460208 vpid 420859017 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U11		CD40106																cd40106bpwr texas instruments 464673 click track country CA ak 68b25f31 sig 0e554ae sid 459 ppid 464673 vpid 1200661 ct offers click track country CA ak 68b25f31 sig 006af06 sid 2401 ppid 464673 vpid 37784685 ct offers click track country CA ak 68b25f31 sig 033e091 sid 5832 ppid 464673 vpid 182213662 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	U12,U13		TS321																ts321ilt stmicroelectronics 410594 click track country CA ak 68b25f31 sig 08aa5a6 sid 459 ppid 410594 vpid 1511672 ct offers click track country CA ak 68b25f31 sig 0a96581 sid 2401 ppid 410594 vpid 37837703 ct offers click track country CA ak 68b25f31 sig 0443caa sid 13062 ppid 410594 vpid 417593305 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	VR1,VR2,VR3,VR4		50K linear pot																					
+minisystem/JOVE	JOVE_BOM.csv	BOM	VR5,VR7		100K																tc33x 2 104e bourns 578256 click track country CA ak 68b25f31 sig 0ff6f8e sid 459 ppid 578256 vpid 1510940 ct offers click track country CA ak 68b25f31 sig 027785e sid 2401 ppid 578256 vpid 37636069 ct offers click track country CA ak 68b25f31 sig 0bb11d9 sid 2429 ppid 578256 vpid 9001752 ct offers	Cut Tape				
+minisystem/JOVE	JOVE_BOM.csv	BOM	VR6		50K audio/log pot																					
+minisystem/JOVE	Jove.kicad_pcb	board	R76, R2, R3, R4, R7, R8, R24, R26, R44, R45, R47, R48, R61, R73, R74, R75, R77, R78	18	100K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6	6	0	yes	SMD		bottom									SOT323-6					
+minisystem/JOVE	Jove.kicad_pcb	board	VR1, VR2, VR3, VR4, VR6	5	50K	MyModules:RV16A-41-JRL	0	3	yes			top														
+minisystem/JOVE	Jove.kicad_pcb	board	SW1	1	KS-01Q	synth:KS-01Q-02-JRL	0	4	yes			top														
+minisystem/JOVE	Jove.kicad_pcb	board	TP1, TP2	2	TEST_POINT	MyModules:TEST POINT	0	1	yes			bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb	board	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb	board	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb	board	U5, U6, U7	3	LM13700	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/JOVE	Jove.kicad_pcb	board	U8	1	DG409	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/JOVE	Jove.kicad_pcb	board	R19	1	10K NTC	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R67, R66	2	10	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	D8, D9	2	S1BB	MyModules:SMB-1C2A	2	0	yes	SMD		bottom									DIODE					
+minisystem/JOVE	Jove.kicad_pcb	board	D4, D3, D2, D1	4	LED	MyModules:3MM-LED-C1A2	0	2	yes			top														
+minisystem/JOVE	Jove.kicad_pcb	board	C10, C23, C24	3	10μF	Capacitors_SMD:c_elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+minisystem/JOVE	Jove.kicad_pcb	board	U1, U2, U3, U4	4	TL072-	MyModules:TSSOP8-JRL	8	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	U12, U13	2	TS321	TO_SOT_Packages_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+minisystem/JOVE	Jove.kicad_pcb	board	VR5, VR7	2	100K	MyModules:TC33X-2	3	0	yes	SMD		bottom									http://www.bourns.com/docs/Product-Datasheets/TC33.pdf					
+minisystem/JOVE	Jove.kicad_pcb	board	J1, J2, J3, J4, J5, J6	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS	0	3	yes			top														
+minisystem/JOVE	Jove.kicad_pcb	board	R1, R49, R70, R71	4	10K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R5, R6	2	200K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R9	1	110K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R10	1	680K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R11	1	1M	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R12, R54	2	1K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R13, R14, R18, R50	4	47K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R15	1	150K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R16	1	4.7K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R17	1	5.6K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R20, R27	2	1.5K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R21, R28	2	1.5M	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R22	1	8.2K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R23	1	1.8K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R25	1	820	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R29, R35, R37, R52, R60, R63	6	68K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R30, R36, R38, R53, R62, R65	6	560	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R31, R32, R39, R55, R56, R68	6	18K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R33, R34, R40, R46, R57, R58, R69	7	33K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R41	1	3.3K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R42, R43	2	56K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R51	1	330K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R59, R64	2	330	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	R72	1	270K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C27, C20, C19, C17, C16, C15, C14, C13, C12, C26	10	100n	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C22, C21	2	0.47μ	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C11, C1, C28, C29	4	22pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C9, C4	2	33pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C8, C3	2	4.7pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	C5, C2	2	47pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05	0	10	yes			bottom									Through hole pin header					
+minisystem/JOVE	Jove.kicad_pcb	board	C6, C7, C18, C25	4	330pF	MyModules:CAP-BOX-PFR-5MM	0	2	yes			bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL	3	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	D10, D7, D6, D5	4	1N914	MyModules:SOD323-C1A2	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	REF**, REF**	2	fiducial-1mm	MyModules:fiducial-1mm	1	0	no	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb	board	REF***	1	OSHW-Symbol_6.7x6mm_SilkScreen	Symbols:OSHW-Symbol_6.7x6mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R76, R2, R3, R4, R7, R8, R24, R26, R44, R45, R47, R48, R61, R73, R74, R75, R77, R78	18	100K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6	6	0	yes	SMD		bottom									SOT323-6					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	VR1, VR2, VR3, VR4, VR6	5	50K	MyModules:RV16A-41-JRL	0	3	yes			top														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	SW1	1	KS-01Q	synth:KS-01Q-02-JRL	0	4	yes			top														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	TP1, TP2	2	TEST_POINT	MyModules:TEST POINT	0	1	yes			bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm	16	0	yes	SMD		bottom									16-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm	14	0	yes	SMD		bottom									14-Lead Plastic Thin Shrink Small Outline (ST)-4.4 mm Body [TSSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U5, U6, U7	3	LM13700	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U8	1	DG409	MyModules:SO16-JRL	16	0	yes	SMD		bottom									SMALL OUTLINE INTEGRATED CIRCUIT					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R19	1	10K NTC	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R67, R66	2	10	MyModules:SM0805-HAND	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	D8, D9	2	S1BB	MyModules:SMB-1C2A	2	0	yes	SMD		bottom									DIODE					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	D4, D3, D2, D1	4	LED	MyModules:3MM-LED-C1A2	0	2	yes			top														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C10, C23, C24	3	10μF	Capacitors_SMD:c_elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U1, U2, U3, U4	4	TL072-	MyModules:TSSOP8-JRL	8	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	U12, U13	2	TS321	TO_SOT_Packages_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	VR5, VR7	2	100K	MyModules:TC33X-2	3	0	yes	SMD		bottom									http://www.bourns.com/docs/Product-Datasheets/TC33.pdf					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	J1, J2, J3, J4, J5, J6	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS	0	3	yes			top														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R1, R49, R70, R71	4	10K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R5, R6	2	200K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R9	1	110K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R10	1	680K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R11	1	1M	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R12, R54	2	1K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R13, R14, R18, R50	4	47K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R15	1	150K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R16	1	4.7K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R17	1	5.6K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R20, R27	2	1.5K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R21, R28	2	1.5M	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R22	1	8.2K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R23	1	1.8K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R25	1	820	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R29, R35, R37, R52, R60, R63	6	68K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R30, R36, R38, R53, R62, R65	6	560	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R31, R32, R39, R55, R56, R68	6	18K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R33, R34, R40, R46, R57, R58, R69	7	33K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R41	1	3.3K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R42, R43	2	56K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R51	1	330K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R59, R64	2	330	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	R72	1	270K	MyModules:SM0603-R-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C27, C20, C19, C17, C16, C15, C14, C13, C12, C26	10	100n	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C22, C21	2	0.47μ	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C11, C1, C28, C29	4	22pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C9, C4	2	33pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C8, C3	2	4.7pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C5, C2	2	47pF	MyModules:SM0603-C-JRL	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05	0	10	yes			bottom									Through hole pin header					
+minisystem/JOVE	Jove.kicad_pcb-bak	board	C6, C7, C18, C25	4	330pF	MyModules:CAP-BOX-PFR-5MM	0	2	yes			bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL	3	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	D10, D7, D6, D5	4	1N914	MyModules:SOD323-C1A2	2	0	yes	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	REF**, REF**	2	fiducial-1mm	MyModules:fiducial-1mm	1	0	no	SMD		bottom														
+minisystem/JOVE	Jove.kicad_pcb-bak	board	REF***	1	OSHW-Symbol_6.7x6mm_SilkScreen	Symbols:OSHW-Symbol_6.7x6mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+minisystem/JOVE	Jove.sch	schematic	U1, U3, U4, U2	4	TL072-	MyModules:TSSOP8-JRL																				
+minisystem/JOVE	Jove.sch	schematic	U5, U6, U7	3	LM13700	MyModules:SO16-JRL																				
+minisystem/JOVE	Jove.sch	schematic	Q2, Q1	2	BCM857BS	SMD TRAN:sot323-6																				
+minisystem/JOVE	Jove.sch	schematic	U9	1	CD4052	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/JOVE	Jove.sch	schematic	R6, R5	2	200K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	VR5, VR7	2	100K	MyModules:TC33X-2																				
+minisystem/JOVE	Jove.sch	schematic	VR1, VR4, VR3, VR2, VR6	5	50K	MyModules:RV16A-41-JRL																				
+minisystem/JOVE	Jove.sch	schematic	J3, J2, J5, J4, J6, J1	6	PJ301B	MyModules:PJ-301B-JACK-SLOTS																				
+minisystem/JOVE	Jove.sch	schematic	R3, R7, R8, R26, R24, R48, R45, R44, R47, R61, R78, R77, R76, R2, R73, R4, R74, R75	18	100K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R10	1	680K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R13, R14, R18, R50	4	47K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	C5, C2	2	47pF	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R27, R20	2	1.5K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R28, R21	2	1.5M	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R19	1	10K NTC	MyModules:SM0805-HAND																				
+minisystem/JOVE	Jove.sch	schematic	R16	1	4.7K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R17	1	5.6K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R23	1	1.8K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R25	1	820	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R1, R71, R49, R70	4	10K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R9	1	110K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R11	1	1M	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R12, R54	2	1K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R15	1	150K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	C1, C11, C29, C28	4	22pF	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R22	1	8.2K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	C4, C9	2	33pF	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R29, R37, R35, R52, R63, R60	6	68K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R30, R38, R36, R53, R65, R62	6	560	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R32, R39, R31, R56, R68, R55	6	18K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	C6, C7, C18, C25	4	330pF	MyModules:CAP-BOX-PFR-5MM																				
+minisystem/JOVE	Jove.sch	schematic	R33, R40, R34, R57, R69, R46, R58	7	33K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R42, R43	2	56K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	C3, C8	2	4.7pF	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	D5, D6, D7, D10	4	1N914	MyModules:SOD323-C1A2																				
+minisystem/JOVE	Jove.sch	schematic	R72	1	270K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	D1, D2, D3, D4	4	LED	MyModules:3MM-LED-C1A2																				
+minisystem/JOVE	Jove.sch	schematic	R41	1	3.3K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	SW1	1	KS-01Q	synth:KS-01Q-02-JRL																				
+minisystem/JOVE	Jove.sch	schematic	U8	1	DG409	MyModules:SO16-JRL																				
+minisystem/JOVE	Jove.sch	schematic	R51	1	330K	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	P1	1	CONN_02X05	Pin_Headers:Pin_Header_Straight_2x05																				
+minisystem/JOVE	Jove.sch	schematic	R66, R67	2	10	MyModules:SM0805-HAND																				
+minisystem/JOVE	Jove.sch	schematic	C23, C24	2	10μF	Capacitors_SMD:c_elec_5x5.3													Part Number: UWJ1E100MCL1GB							
+minisystem/JOVE	Jove.sch	schematic	C21, C22	2	0.47μ	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	U10	1	CD4027	Housings_SSOP:TSSOP-16_4.4x5mm_Pitch0.65mm																				
+minisystem/JOVE	Jove.sch	schematic	R64, R59	2	330	MyModules:SM0603-R-JRL																				
+minisystem/JOVE	Jove.sch	schematic	U11	1	CD40106	Housings_SSOP:TSSOP-14_4.4x5mm_Pitch0.65mm																				
+minisystem/JOVE	Jove.sch	schematic	C19, C20, C16, C17, C14, C15, C12, C13, C26, C27	10	100n	MyModules:SM0603-C-JRL																				
+minisystem/JOVE	Jove.sch	schematic	TP1, TP2	2	TEST_POINT	MyModules:TEST POINT																				
+minisystem/JOVE	Jove.sch	schematic	Q6, Q5, Q4, Q3	4	J112	MyModules:SOT23-JRL																				
+minisystem/JOVE	Jove.sch	schematic	D8, D9	2	S1BB	MyModules:SMB-1C2A																				
+minisystem/JOVE	Jove.sch	schematic	U13, U12	2	TS321	TO_SOT_Packages_SMD:SOT-23-5																				
+minisystem/JOVE	Jove.sch	schematic	C10	1	10μF	Capacitors_SMD:c_elec_5x5.3													Part Number: UUQ1E100MCL1GB							

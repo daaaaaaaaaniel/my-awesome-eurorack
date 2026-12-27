@@ -1,0 +1,79 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+charonme/heptaphasis	heptaphasis.brd	board	C18, C15	2	470n	C0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	C11, C5, C6, C4, C14, C23, C22, C17, C19, C3	10	100n	C0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	C21	1	do not install	C0805	2	0	yes		not fitted	top														
+charonme/heptaphasis	heptaphasis.brd	board	C16	1	22p	C0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	C7, C20, C9, C13, C12, C8, C10	7	1n	C0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	Z1, Z2	2	5.1v	SOD80C	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	F2, F1	2	0805L020	0805L	2	0	yes			top	Littelfuse	0805L020					OC_FARNELL: 1832107 | OC_NEWARK: 05M2226							
+charonme/heptaphasis	heptaphasis.brd	board	IC1, IC3	2	TL074D	SO14	14	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	IC2	1	TL072D	SO08	8	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	IC4	1	LM13700M	SO16	16	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	LED90, LED270, LED180, LED0, LED225, LED45, LED135	7		LED3MM	0	2	yes			bottom														
+charonme/heptaphasis	heptaphasis.brd	board	R48, R44, R50, R45	4	820	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R47, R46	2	47k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R29, R33, R14, R11, R17, R10, R6, R15, R21, R23, R20, R16	12	68k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R32, R40	2	2.2k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R36	1	33k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R42, R43, R30, R25, R54	5	100k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R34, R22, R1, R8, R4, R28, R12	7	1k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R51	1	220k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R52	1	1.5k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R38, R39	2	do not install	R0805	2	0	yes		not fitted	top														
+charonme/heptaphasis	heptaphasis.brd	board	R56	1	1M	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R53	1	22k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R24, R2, R9, R37, R5, R31, R18	7	330k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R26, R3, R13, R41, R7, R35, R19	7	680	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R55	1	10k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R49	1	82k	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	T1, T9, T5, T3, T7, T2, T6, T4	8	BC847	SOT23	3	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	T8	1	do not install	SOT23	3	0	yes		not fitted	top														
+charonme/heptaphasis	heptaphasis.brd	board	RED	1	POWER_SIMPLE10	POWER_10	0	10	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	BCM857	1	BCM857DS	SOT457R_PHILIPS	6	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	U_FREQ_IN	1	PJ302M	PJ302M	0	3	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	U_270_OUT, U_90_OUT, U_225_OUT, U_45_OUT, U_135_OUT, U_180_OUT, U_0_OUT	7	PJ302M_NO_NORM	PJ302M_NO_NORM	0	2	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	U_FREQ_POT	1	100k	RK097-SINGLE-ELEMENT	0	3	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	C2, C1	2	10u	E2-5	0	2	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	TR1, TR4, TR2, TR3	4	100k	S64YW	0	4	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	D2, D1	2	VERTICAL_SCHOTTKY	DO41-7	0	2	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	R27	1	2.2M	R0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.brd	board	C24	1	10u	C0805	2	0	yes			top														
+charonme/heptaphasis	heptaphasis.sch	schematic	RED	1		POWER_10	0	10																		
+charonme/heptaphasis	heptaphasis.sch	schematic	C18, C15	2	470n	C0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	IC4	1		SO16	16	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	IC3, IC1	2		SO14	14	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R48, R44, R50, R45	4	820	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R55	1	10k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	U_FREQ_IN	1		PJ302M	0	3																		
+charonme/heptaphasis	heptaphasis.sch	schematic	BCM857	1		SOT457R_PHILIPS	6	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R49	1	82k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R54, R42, R43, R30, R25	5	100k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	F2, F1	2		0805L	2	0					Littelfuse	0805L020					OC_FARNELL: 1832107 | OC_NEWARK: 05M2226							
+charonme/heptaphasis	heptaphasis.sch	schematic	C23, C22, C17, C19, C5, C6, C4, C3, C11, C14	10	100n	C0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R46, R47	2	47k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R29, R33, R14, R11, R17, R10, R6, R15, R21, R23, R20, R16	12	68k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R32, R40	2	2.2k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R36	1	33k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	Z1, Z2	2	5.1v	SOD80C	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R34, R22, R1, R8, R4, R28, R12	7	1k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R51	1	220k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R52	1	1.5k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	T9, T5, T1, T3, T7, T2, T6, T4	8		SOT23	3	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R38, R39	2	do not install	R0805	2	0			not fitted															
+charonme/heptaphasis	heptaphasis.sch	schematic	C21	1	do not install	C0805	2	0			not fitted															
+charonme/heptaphasis	heptaphasis.sch	schematic	R56	1	1M	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R53	1	22k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R24, R2, R9, R37, R5, R31, R18	7	330k	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R26, R3, R13, R41, R7, R35, R19	7	680	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	LED90, LED270, LED180, LED0, LED225, LED45, LED135	7		LED3MM	0	2																		
+charonme/heptaphasis	heptaphasis.sch	schematic	T8	1	do not install	SOT23	3	0			not fitted															
+charonme/heptaphasis	heptaphasis.sch	schematic	IC2	1		SO08	8	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	C16	1	22p	C0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	C7, C20, C9, C13, C12, C8, C10	7	1n	C0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	U_270_OUT, U_90_OUT, U_225_OUT, U_45_OUT, U_135_OUT, U_180_OUT, U_0_OUT	7		PJ302M_NO_NORM	0	2																		
+charonme/heptaphasis	heptaphasis.sch	schematic	U_FREQ_POT	1	100k	RK097-SINGLE-ELEMENT	0	3																		
+charonme/heptaphasis	heptaphasis.sch	schematic	C2, C1	2	10u	E2-5	0	2																		
+charonme/heptaphasis	heptaphasis.sch	schematic	TR1, TR4, TR2, TR3	4	100k	S64YW	0	4																		
+charonme/heptaphasis	heptaphasis.sch	schematic	D2, D1	2		DO41-7	0	2																		
+charonme/heptaphasis	heptaphasis.sch	schematic	R27	1	2.2M	R0805	2	0																		
+charonme/heptaphasis	heptaphasis.sch	schematic	C24	1	10u	C0805	2	0																		

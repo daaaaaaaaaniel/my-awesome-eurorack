@@ -1,0 +1,161 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	C1, C2, C4, C5, C6	5	0.1u	control board:C050-025X075														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	C3	1	4u7	control board:E2,5-5														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	H1, H2	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	IC1	1	LM555N	control board:DIL08														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	IC2	1	TL084P	control board:DIL14														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	IC3, IC4, IC5	3	74HC595N	control board:DIL16														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	JP1, JP3	2		control board:1X18														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	JP2	1		control board:1X08														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24	24		control board:LED3MM														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R1, R18, R19, R20, R24, R25, R26, R27	8	10k	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R2, R3, R7, R10, R17, R22, R29	7	1k	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R4, R9, R12, R13	4	47k	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R5, R6, R11, R15, R21, R28	6	100k	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R8	1	6k8	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	R14, R16, R23	3	22k	control board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	RN1	1	10k	control board:SIL9														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	RN2	1	1k	control board:SIL9														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	S1, S2, S3	3	MOMENTARY-SWITCH-SPST-PTH-6.0MM	control board:TACTILE_SWITCH_PTH_6.0MM														Collated Components:						
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11, U$12, U$13, U$14, U$15, U$16	16	THONKICONN_JACK	control board:WQP-PJ301M-12_JACK														Collated Components:	shop thonkiconn					
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	VR1	1	A100k 	control board:9MM_SNAP-IN_POT														Collated Components:	shop ttpots					
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	VR2, VR5, VR8	3	B100k	control board:9MM_SNAP-IN_POT														Collated Components:	shop alpha 9mm pots vertical t18					
+m0xpd/STRACHEY	Hardware/Control/Strachey Control Board BoM.xlsx	BOM	VR3, VR4, VR6, VR7, VR9	5	B100k															Collated Components:	shop ttpots					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	IC5, IC4, IC3	3	74HC595N	control board:DIL16	0	16	yes			top									<b>Dual In Line Package</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	RN2, RN1	2		control board:SIL9	0	9	yes			top									<b>Single In Line</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	R8, R1, R19, R18, R24, R25, R26, R20, R27	9		control board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	R29, R3, R17, R2, R10, R22, R7	7	1k	control board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	JP2	1		control board:1X08	0	8	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	JP3, JP1	2		control board:1X18	0	18	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	IC2	1	TL084P	control board:DIL14	0	14	yes			top									<b>Dual In Line Package</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	R16, R23, R14	3	22k	control board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	C2, C4, C1, C5, C6	5	0.1	control board:C050-025X075	0	2	yes			top									<b>CAPACITOR</b><p>\ngrid 5 mm, outline 2.5 x 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	R6, R21, R11, R15, R28, R5	6	100k	control board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	H1, H2	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom	1	0	yes		not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	IC1	1	LM555N	control board:DIL08	0	8	yes			top									<b>Dual In Line Package</b>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	C3	1	4u7	control board:E2,5-5	0	2	yes			top									<b>ELECTROLYTIC CAPACITOR</b><p>\ngrid 2.54 mm, diameter 5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	R4, R12, R9, R13	4	47k	control board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	LED12, LED14, LED16, LED22, LED10, LED6, LED17, LED4, LED24, LED15, LED2, LED1, LED11, LED23, LED18, LED21, LED8, LED20, LED9, LED3, LED7, LED19, LED13, LED5	24		control board:LED3MM	0	2	yes			bottom									<B>LED</B><p>\n3 mm, round					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	U$5, U$3, U$4, U$6, U$14, U$13, U$15, U$11, U$12, U$1, U$9, U$7, U$8, U$16, U$2, U$10	16	THONKICONN_JACK	control board:WQP-PJ301M-12_JACK	0	3	yes			bottom														
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	VR5, VR2, VR4, VR9, VR3, VR8, VR7, VR6	8	B100k	control board:9MM_SNAP-IN_POT	0	5	yes			bottom									9mm vertical snap-in pot, Alpha / Panasonic style					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	S1, S3, S2	3	MOMENTARY-SWITCH-SPST-PTH-6.0MM	control board:TACTILE_SWITCH_PTH_6.0MM	0	4	yes			bottom									<h3>Momentary Switch (Pushbutton) - SPST - PTH, 6.0mm Square</h3>\n<p>Normally-open (NO) SPST momentary switches (buttons, pushbuttons).</p>\n<p><a href="https://www.omron.com/ecb/products/pdf/en-b3f.pdf">Datasheet</a> (B3F-1000)</p>					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_pcb	board	VR1	1	A100k	control board:9MM_SNAP-IN_POT	0	5	yes			bottom									9mm vertical snap-in pot, Alpha / Panasonic style					
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R23, R14, R16	3	22k	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R25, R24, R19, R18, R1, R26, R20, R27	8	10k	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	LED11, LED7, LED22, LED13, LED12, LED1, LED5, LED2, LED4, LED10, LED21, LED14, LED19, LED3, LED23, LED15, LED17, LED8, LED6, LED20, LED9, LED18, LED24, LED16	24		control board:LED3MM																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	JP1, JP3	2		control board:1X18																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R22, R3, R29, R17, R7, R10, R2	7	1k	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	U$4, U$11, U$13, U$7, U$8, U$16, U$3, U$9, U$15, U$6, U$14, U$1, U$5, U$10, U$2, U$12	16	THONKICONN_JACK	control board:WQP-PJ301M-12_JACK																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	RN1	1	10k	control board:SIL9																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R5, R11, R21, R6, R28, R15	6	100k	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	C6, C4, C5, C2, C1	5	0.1	control board:C050-025X075																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	IC1	1	LM555N	control board:DIL08																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	VR6, VR8, VR7, VR4, VR2, VR9, VR5, VR3	8	B100k	control board:9MM_SNAP-IN_POT																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	IC2	1	TL084P	control board:DIL14																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R4, R9, R13, R12	4	47k	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	RN2	1	1k	control board:SIL9																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	R8	1	6k8	control board:0204_7																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	IC5, IC3, IC4	3	74HC595N	control board:DIL16																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	S1, S3, S2	3	MOMENTARY-SWITCH-SPST-PTH-6.0MM	control board:TACTILE_SWITCH_PTH_6.0MM																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	VR1	1	A100k	control board:9MM_SNAP-IN_POT																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	C3	1	4u7	control board:E2,5-5																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	H2, H1	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom																				
+m0xpd/STRACHEY	Hardware/Control/control board.kicad_sch	schematic	JP2	1		control board:1X08																				
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	C1, C2, C3, C4, C5, C6, C7, C8, C9, C11, C12, C14, C16	13	0.1u	main board:C050-025X075														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	C10, C13	2	22u	main board:E2,5-5														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	C15	1	1u	main board:E2,5-5														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	D1, D2, D3, D4, D5, D6, D7, D8, D11, D12, D13, D14, D15, D16	14	BAT42	main board:DO35-7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	D9, D17	2	1N4148DO35-7	main board:DO35-7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	D10, D18	2	1N5817	main board:DO35-7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	H1, H2	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	IC1, IC2, IC4, IC8	4	TL084P	main board:DIL14														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	IC3, IC6	2	CD4081	Package_DIP:DIP-14_W7.62mm_Socket_LongPads														Collated Components:	content dam Intersil documents cd40 cd4073bms 81bms 82bms pdf					
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	IC5	1	MCP9422	main board:DIL14														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	IC7	1	78L05	main board:78LXX														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	JP1, JP5	2	PINHD-1X18	main board:1X18														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	JP2	1	PINHD-1X8	main board:1X08														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	JP3	1	PINHD-1X3	main board:1X03														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	JP4	1	PINHD-2X8	main board:2X08														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	Q1, Q2, Q3, Q4	4	BC546	main board:TO92-EBC														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R1, R2, R3, R13, R19, R20, R21, R22, R23, R24, R25, R26, R36, R38, R41, R42, R49, R50, R51, R59, R66, R67, R68, R69	24	10K	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R4, R5, R7, R17, R18, R57, R58, R61, R62, R63	10	10k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R6	1	1k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R8, R31, R37, R43, R44, R45, R64	7	100k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R9, R10, R11, R12	4	470	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R14, R16, R53, R54, R55, R56	6	1M	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R15, R65	2	470R	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R27	1	220k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R28	1	47k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R29, R46	2	11k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R30	1	3k3	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R32, R39	2	22k	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R33	1	5k6	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R34, R40	2	1k5	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R35, R47, R48	3	100	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	R52, R60	2	10	main board:0204_7														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	TR1, TR2	2	1k	main board:B64Y														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	U$1	1	ARDUINO_NANO	main board:ARDUINO_NANO														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/Strachey main board BoM.xlsx	BOM	X1	1	Power Header	main board:PAK100_2500-10														Collated Components:						
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	D11, D14, D6, D2, D12, D7, D4, D15, D8, D1, D16, D5, D13, D3	14	BAT42	main board:DO35-7	0	2	yes			top									<B>DIODE</B><p>\ndiameter 2 mm, horizontal, grid 7.62 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	JP2	1	PINHD-1X8	main board:1X08	0	8	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R61, R7, R57, R62, R18, R5, R17, R63, R58, R4	10	10k	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R54, R14, R56, R16, R53, R55	6	1M	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R12, R10, R11, R9	4	470	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R30, R37, R33, R28, R27, R40, R45, R32, R35, R44, R31, R34, R48, R43, R46, R47, R39, R29	18	R-EU_0204/7	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	D9, D17	2	1N4148DO35-7	main board:DO35-7	0	2	yes			top									<B>DIODE</B><p>\ndiameter 2 mm, horizontal, grid 7.62 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	IC2, IC8, IC1, IC4	4	TL084P	main board:DIL14	0	14	yes			top									<b>Dual In Line Package</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	JP5, JP1	2	PINHD-1X18	main board:1X18	0	18	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R15, R65	2	470R	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	C13, C10	2	22u	main board:E2,5-5	0	2	yes			top									<b>ELECTROLYTIC CAPACITOR</b><p>\ngrid 2.54 mm, diameter 5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R2, R67, R24, R3, R23, R26, R1, R49, R69, R42, R66, R38, R22, R51, R68, R20, R59, R19, R21, R13, R41, R25, R50, R36	24	10K	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	Q1, Q4, Q2, Q3	4	BC546	main board:TO92-EBC	0	3	yes			top									<b>TO-92</b><p>\n grid 5.08 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	C9, C7, C8, C12, C16, C3, C11, C2, C5, C6, C1, C4, C14	13	0.1u	main board:C050-025X075	0	2	yes			top									<b>CAPACITOR</b><p>\ngrid 5 mm, outline 2.5 x 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	U$1	1	ARDUINO_NANO	main board:ARDUINO_NANO	0	30	yes			top									<b>Arduino Nano V3.0</b><br>\n<p>The Nano was designed and is being produced by Gravitech.<br>\n\n<a href="http://www.gravitech.us/arna30wiatp.html">Gravitech Arduino Nano V3.0</a></p>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	D10, D18	2	1N5817	main board:DO35-7	0	2	yes			top									<B>DIODE</B><p>\ndiameter 2 mm, horizontal, grid 7.62 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	IC3, IC6	2	4081	Package_DIP:DIP-14_W7.62mm_Socket_LongPads	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R8, R64	2	100k	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	TR1, TR2	2	1k	main board:B64Y	0	3	yes			top									<b>POTENTIOMETER</b><p>\nBeckman Helitrim 64					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R52, R60	2	10	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	X1	1	2510-	main board:PAK100_2500-10	0	10	yes			top									<b>3M (TM) Pak 100 4-Wall Header</b> Straight<p>\nSource: 3M					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	H2, H1	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom	1	0	yes		not in placement file	top									Mounting Hole 3.2mm, M3, DIN965					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	C15	1	1u	main board:E2,5-5	0	2	yes			top									<b>ELECTROLYTIC CAPACITOR</b><p>\ngrid 2.54 mm, diameter 5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	JP4	1	PINHD-2X8	main board:2X08	0	16	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	IC7	1	78LXX	main board:78LXX	0	3	yes			top									<b>VOLTAGE REGULATOR</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	R6	1	1k	main board:0204_7	0	2	yes			top									<b>RESISTOR</b><p>\ntype 0204, grid 7.5 mm					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	JP3	1	PINHD-1X3	main board:1X03	0	3	yes			top									<b>PIN HEADER</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_pcb	board	IC5	1	MCP9422	main board:DIL14	0	14	yes			top									<b>Dual In Line Package</b>					
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	C14, C8, C3, C12, C11, C2, C16, C9, C1, C5, C4, C6, C7	13	0.1u	main board:C050-025X075																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R46, R29	2	11k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R44, R45, R31, R43, R8, R64, R37	7	100k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R35, R47, R48	3	100	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	IC1, IC4, IC8, IC2	4	TL084P	main board:DIL14																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	D6, D12, D13, D14, D11, D16, D15, D4, D1, D7, D8, D2, D5, D3	14	BAT42	main board:DO35-7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	Q1, Q2, Q3, Q4	4	BC546	main board:TO92-EBC																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R56, R16, R55, R54, R53, R14	6	1M	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R6	1	1k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	IC3, IC6	2	4081	Package_DIP:DIP-14_W7.62mm_Socket_LongPads																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R49, R42, R38, R21, R68, R51, R66, R50, R13, R59, R19, R69, R67, R24, R25, R3, R2, R23, R26, R22, R1, R20, R41, R36	24	10K	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R4, R62, R61, R17, R63, R58, R57, R18, R5, R7	10	10k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	D10, D18	2	1N5817	main board:DO35-7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	IC5	1	MCP9422	main board:DIL14																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	JP4	1	PINHD-2X8	main board:2X08																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	IC7	1	78LXX	main board:78LXX																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R34, R40	2	1k5	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	X1	1	2510-	main board:PAK100_2500-10																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R11, R12, R10, R9	4	470	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R52, R60	2	10	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R32, R39	2	22k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	JP1, JP5	2	PINHD-1X18	main board:1X18																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R65, R15	2	470R	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	U$1	1	ARDUINO_NANO	main board:ARDUINO_NANO																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R33	1	5k6	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	D17, D9	2	1N4148DO35-7	main board:DO35-7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	H2, H1	2	MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	C15	1	1u	main board:E2,5-5																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	C13, C10	2	22u	main board:E2,5-5																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	TR2, TR1	2	1k	main board:B64Y																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	JP2	1	PINHD-1X8	main board:1X08																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	JP3	1	PINHD-1X3	main board:1X03																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R27	1	220k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R28	1	47k	main board:0204_7																				
+m0xpd/STRACHEY	Hardware/Main/main board.kicad_sch	schematic	R30	1	3k3	main board:0204_7																				

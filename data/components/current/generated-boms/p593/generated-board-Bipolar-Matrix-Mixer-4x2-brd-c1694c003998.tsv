@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	3	IC1, IC2, IC3	NE5532D	SO08	chip	SMD			8	0	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	22	R6, R8, R11, R13, R19, R21, R1, R3, R5, R9, R12, R15, R17, R18, R34, R35, R23, R24, R25, R26, R27, R28		R0603	other	SMD			2	0	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	9	U$1, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$17	1502_03	1502_03	other	THT			0	3	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	1	SV1		MA08-2	panel hardware	THT			0	16	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	8	U$10, U$2, U$11, U$12, U$13, U$14, U$15, U$16	ALPS290024	POT	panel hardware	THT			0	3	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	2	SV2, SV3		MA04-2	panel hardware	THT			0	8	yes			top																	no			
+p593	BipolarMixer/schematics/Bipolar Matrix Mixer 4x2.brd	board	2	R7, R10	10k	R0603	other	SMD			2	0	yes			top																	no			

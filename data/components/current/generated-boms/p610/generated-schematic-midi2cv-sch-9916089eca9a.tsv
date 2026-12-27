@@ -1,0 +1,16 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	2	J1, J2		1X15	panel hardware	THT			0	15																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	OK1		DIP4	chip	THT			0	4					VISHAY/TELEFUNKEN	SFH618A-2					OC_FARNELL: 6424855 | OC_NEWARK: 21H7744										no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	2	DAC1, DAC2	MCP4822	SOCKET-08	panel hardware	THT			0	8																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	R1	500	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	R2	220	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	D1		D-10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	U$1		CP-2350	other	THT			0	9																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	IC1		DIL14	chip	THT			0	14																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	R3	3K	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	R4	10K	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	3	R5, R6, R7	1K	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	3	C1, C2, C3	0.1uF	CAP-PTH-SMALL-KIT	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	R8	4.7K	0207/10	other	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	J3		SCREWTERMINAL-5MM-2	panel hardware	THT			0	2																					no			
+p610	UTILITY/Elkayem - Midi 2 Cv/midi2cv.sch	schematic	1	NP_SEL		1X03	panel hardware	THT			0	3																					no			

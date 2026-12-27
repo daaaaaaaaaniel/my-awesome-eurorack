@@ -1,0 +1,28 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kweiwen/benjolin	bom.xlsx	BOM	D1, D2, D3, D4, D5, D6	6	1N914	DO35-4														DIY Eurorack Benjolin BOM by Kweiwen	Zener Diode					
+kweiwen/benjolin	bom.xlsx	BOM	C5, C13, C14, C15, C16	5	100n	C5B2.5														DIY Eurorack Benjolin BOM by Kweiwen	CERAMIC CAPACITOR					
+kweiwen/benjolin	bom.xlsx	BOM	C3, C4	2	1n	C5B2.5														DIY Eurorack Benjolin BOM by Kweiwen	PLASTIC CAPACITOR					
+kweiwen/benjolin	bom.xlsx	BOM	C7, C8, C10	3	220p	C5B2.5														DIY Eurorack Benjolin BOM by Kweiwen	CERAMIC CAPACITOR					
+kweiwen/benjolin	bom.xlsx	BOM	C1, C2, C6, C9	4	560p	C5B2.5														DIY Eurorack Benjolin BOM by Kweiwen	CERAMIC CAPACITOR					
+kweiwen/benjolin	bom.xlsx	BOM	C11, C12, C17, C18	4	10uf	CPOL-RADIAL-100UF-25V														DIY Eurorack Benjolin BOM by Kweiwen	Capacitor Polarized					
+kweiwen/benjolin	bom.xlsx	BOM	R40	1	1.5k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R11, R12, R17, R31, R44, R45	6	100k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R7, R8, R29, R38, R46	5	10k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R36	1	150k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R13, R14, R22, R26, R27, R39	6	15k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R3, R5, R15, R16, R19, R20, R23, R24, R25, R28, R32, R33, R34, R47, R48	15	30k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R50	1	470k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R9, R10, R37, R49	4	510	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R1, R2, R4, R6, R30, R35, R41, R42, R43	9	51k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	R18, R21	2	62k	RESISTOR-1/4W														DIY Eurorack Benjolin BOM by Kweiwen	Standard resistor					
+kweiwen/benjolin	bom.xlsx	BOM	P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11	11	10k	POT-9MM Linear Type														DIY Eurorack Benjolin BOM by Kweiwen	9mm Vertical Snap-In Potentiometers, Linear					
+kweiwen/benjolin	bom.xlsx	BOM	T2	1	78L09	78LXX														DIY Eurorack Benjolin BOM by Kweiwen	VOLTAGE REGULATOR					
+kweiwen/benjolin	bom.xlsx	BOM	T3	1	79L09	79LXX														DIY Eurorack Benjolin BOM by Kweiwen	VOLTAGE REGULATOR					
+kweiwen/benjolin	bom.xlsx	BOM	T1	1	BC547	TO92														DIY Eurorack Benjolin BOM by Kweiwen	NPN TRANSISTOR					
+kweiwen/benjolin	bom.xlsx	BOM	JP1	1	PIN HEADER	2X05														DIY Eurorack Benjolin BOM by Kweiwen	PIN HEADER					
+kweiwen/benjolin	bom.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301M-12	WPQ_PJ_301M12														DIY Eurorack Benjolin BOM by Kweiwen	3.5mm Phone Jack PCB Mount Mono Switched					
+kweiwen/benjolin	bom.xlsx	BOM	SW1	1	SPDT-S	SPDT-SUBMINIATURE														DIY Eurorack Benjolin BOM by Kweiwen	SPDT Toggle Switch					
+kweiwen/benjolin	bom.xlsx	BOM	U5	1	SSM2164P	DIL16														DIY Eurorack Benjolin BOM by Kweiwen	Quad Voltage Controlled Amplifier					
+kweiwen/benjolin	bom.xlsx	BOM	U2	1	TL072	DIL08														DIY Eurorack Benjolin BOM by Kweiwen	Dual Op Amp					
+kweiwen/benjolin	bom.xlsx	BOM	U1, U3, U4	3	TL074	DIL14														DIY Eurorack Benjolin BOM by Kweiwen	Quad Op Amp					
+kweiwen/benjolin	bom.xlsx	BOM	U6	1	CD4021	DIL16														DIY Eurorack Benjolin BOM by Kweiwen	8-bit Static SHIFT REGISTER					

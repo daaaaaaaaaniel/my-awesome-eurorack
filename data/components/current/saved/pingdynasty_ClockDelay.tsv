@@ -1,0 +1,60 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	C1		100n	C-US050-024X044																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	C2		10u	CPOL-EUE5-6																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	C3		100n	C-US050-024X044																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D1			DIODE1N4001																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D2			DIODE1N4001																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D3			DIODE1N4001																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D101		DNC	DIODE1N4148																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D102		DNC	DIODE1N4148																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D201		DNC	DIODE1N4148																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	D202		DNC	DIODE1N4148																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	F1		PTCPTH	PTCPTH																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	F2		PTCPTH	PTCPTH																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	F3		PTCPTH	PTCPTH																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	IC1		TL072P	TL072P																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	IC2		MEGA168	MEGA8-P																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	JP1			M06SIP																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	LED1			LED3MM																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	LED2			LED3MM																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	LED3			LED3MM																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Q301		2N3904	2N3904																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Q401		2N3904	2N3904																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Q501		2N3904	2N3904																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Q601		2N3904	2N3904																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Q701		2N3904	2N3904																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R1		10K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R2		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R3		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R4		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R101		120K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R102		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R103		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R104		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R105		120K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R201		120K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R202		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R203		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R204		51K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R205		120K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R301		100K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R302		1M	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R303		10K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R401		100K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R402		1M	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R403		10K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R501		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R502		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R503		100	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R504		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R601		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R602		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R603		100	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R604		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R701		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R702		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R703		100	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	R704		1K	R-EU_0204/7																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	S1			SWITCH-SPST																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	U$2		M08X2	M08X2																				
+pingdynasty/ClockDelay	ClockDelayBOM.txt	BOM	Y1		16Mhz	RESONATORPTH																				

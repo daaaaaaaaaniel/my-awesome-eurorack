@@ -1,0 +1,172 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+little-scale/eurorack	4000-series/4022_counter.brd	board	7805	1		78XXS	0	3	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	C1	1	0.33 uF	E2,5-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	C2	1	10nF	CAP-PTH-10MM	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	D1, D2, D3, D4	4		DO35-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	IC1	1	4022N	DIL16	0	16	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	PWR	1		EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	R10, R2, R3, R4, R5, R6, R7, R8, R9, R1, R11, R12, R13, R14, R15, R16, R17, R18	18	1k	7MM_RESISTOR	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4022_counter.brd	board	O2, O3, O4, O5, O6, O7, O8, CLK, RES, O1	10	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	4000-series/4022_counter.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2	yes			top														
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	IC1	1		DIL16	0	16																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	R2, R3, R4, R5, R6, R7, R8, R9, R10, R1, R11, R12, R13, R14, R15, R16, R17, R18	18	1k	7MM_RESISTOR	0	2																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	D1, D2, D3, D4	4		DO35-7	0	2																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	PWR	1		EURO_PWR_HEADER_FAT	0	10																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	7805	1		78XXS	0	3																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	C1	1	0.33 uF	E2,5-7	0	2																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	C2	1	10nF	CAP-PTH-10MM	0	2																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	O2, O3, O4, O5, O6, O7, O8, CLK, RES, O1	10		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	4000-series/4022_counter.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	7805	1		78XXS	0	3	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	C1	1	0.33 uF	E2,5-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	C2	1	10nF	CAP-PTH-10MM	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	D1, D2, D3, D4	4		DO35-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	PWR	1		EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	R10, R2, R3, R4, R5, R6, R7, R9, R1, R11, R12, R13, R14, R15, R16, R17	16	1k	7MM_RESISTOR	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	O2, O3, O4, O5, O6, O7, CLK, RES, O1	9	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7		LED3MM	0	2	yes			top														
+little-scale/eurorack	4000-series/4024_bin_counter.brd	board	IC1	1	4024N	DIL14	0	14	yes			bottom														
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	R2, R3, R4, R5, R6, R7, R9, R10, R1, R11, R12, R13, R14, R15, R16, R17	16	1k	7MM_RESISTOR	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	D1, D2, D3, D4	4		DO35-7	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	PWR	1		EURO_PWR_HEADER_FAT	0	10																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	7805	1		78XXS	0	3																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	C1	1	0.33 uF	E2,5-7	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	C2	1	10nF	CAP-PTH-10MM	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	O2, O3, O4, O5, O6, O7, CLK, RES, O1	9		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7	7		LED3MM	0	2																		
+little-scale/eurorack	4000-series/4024_bin_counter.sch	schematic	IC1	1		DIL14	0	14																		
+little-scale/eurorack	4000-series/4028_bcd.brd	board	7805	1		78XXS	0	3	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	A0, A1, A2, CV, O1, O2, O3, O4, O5, O6, O7, O8	12	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	C1	1	0.33 uF	E2,5-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	C2	1	10nF	CAP-PTH-10MM	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	D1, D10, D11, D12, D13, D14, D2, D3, D4, D5, D6, D7, D8, D9	14		DO35-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	IC1	1	4028N	DIL16	0	16	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2	yes			top														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	PWR	1		EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R3, R4, R5, R6, R7, R8, R9	20	1k	7MM_RESISTOR	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4028_bcd.brd	board	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8		9MM_SNAP-IN_POT	0	5	yes			top														
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	R2, R3, R4, R5, R6, R7, R8, R9, R10, R1, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20	20	1k	7MM_RESISTOR	0	2																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	14		DO35-7	0	2																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	PWR	1		EURO_PWR_HEADER_FAT	0	10																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	7805	1		78XXS	0	3																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	C1	1	0.33 uF	E2,5-7	0	2																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	C2	1	10nF	CAP-PTH-10MM	0	2																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	O2, O3, O4, O5, O6, O7, O8, A0, A1, O1, A2, CV	12		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	IC1	1		DIL16	0	16																		
+little-scale/eurorack	4000-series/4028_bcd.sch	schematic	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8		9MM_SNAP-IN_POT	0	5																		
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	7805	1		78XXS	0	3	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	C1	1	0.33 uF	E2,5-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	C2	1	10nF	CAP-PTH-10MM	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	C3, C4, C5, C6	4		E2,5-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	D1, D2, D3, D4, D5, D6, D7, D8	8		DO35-7	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	IC1	1	4093N	DIL14	0	14	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	IN1, IN2, IN3, IN4, OUT1, OUT2, OUT3, OUT4	8	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	LED1, LED2, LED3, LED4	4		LED3MM	0	2	yes			top														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	PWR	1		EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	R1, R10, R11, R12, R2, R3, R4, R5, R6, R7, R8, R9	12	1k	7MM_RESISTOR	0	2	yes			bottom														
+little-scale/eurorack	4000-series/4093_quad_lfo.brd	board	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5	yes			top														
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8	8		DO35-7	0	2																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12	12	1k	7MM_RESISTOR	0	2																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	PWR	1		EURO_PWR_HEADER_FAT	0	10																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	7805	1		78XXS	0	3																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	C1	1	0.33 uF	E2,5-7	0	2																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	C2	1	10nF	CAP-PTH-10MM	0	2																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	IN1, OUT1, IN2, OUT2, IN3, OUT3, IN4, OUT4	8		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	IC1	1		DIL14	0	14																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	VR1, VR2, VR3, VR4	4		9MM_SNAP-IN_POT	0	5																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	C3, C4, C5, C6	4		E2,5-7	0	2																		
+little-scale/eurorack	4000-series/4093_quad_lfo.sch	schematic	LED1, LED2, LED3, LED4	4		LED3MM	0	2																		
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	CV1, CV10, CV11, CV12, CV13, CV14, CV15, CV16, CV2, CV3, CV4, CV5, CV6, CV7, CV8, CV9, G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12	28	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	DAC1, DAC2, DAC3, DAC4, DAC5, DAC6, DAC7, DAC8	8	MCP	DIP254P762X432-8	0	8	yes			top		MCP4822-E/P					Microchip: 1439413 | Microchip: 11M1705							
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12	12		LED3MM	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	MCU	1	TEENSY_LC_DIL	TEENSY_3.0-3.2&LC_DIL	0	28	yes			top														
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	R1, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R2, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R3, R30, R31, R32, R4, R5, R6, R7, R8, R9, R33, R34, R35, R36, R37, R38, R39, R40	40	1k	10MM_RESISTOR	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.brd	board	SHIFT_REGISTER	1	SN74HC595N 	DIP16	0	16	yes			top														
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	MCU	1		TEENSY_3.0-3.2&LC_DIL	0	28																		
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	DAC5, DAC6, DAC3, DAC4, DAC1, DAC7, DAC8, DAC2	8	MCP	DIP254P762X432-8	0	8						MCP4822-E/P					Microchip: 1439413 | Microchip: 11M1705							
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	R2, R1, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40	40	1k	10MM_RESISTOR	0	2																		
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	CV1, CV2, CV3, CV4, CV5, CV6, CV7, CV8, CV9, CV10, CV11, CV12, CV13, CV14, CV15, CV16, G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12	28		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12	12		LED3MM	0	2																		
+little-scale/eurorack	USB_MIDI_12_gate_16_cv_interface/usb_midi_12_gate_16_cv_interface.sch	schematic	SHIFT_REGISTER	1	SN74HC595N 	DIP16	0	16																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	CV2, CV1, GATE4, GATE3, GATE2, GATE1, IN2, IN1	8	PJ302M	PJ302M	0	3	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	D10, D11, D12, D9	4		DO35-7	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	IC4	1		78XXL	0	3	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	MCU	1	TEENSY_3.6_DIL	TEENSY_3.6_DIL	0	48	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	R1, R19, R20, R21, R22, R3, R5, R7	8	1k	0207/10	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	SV1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	C1	1	0.33 uF	C025-030X050	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.brd	board	C2	1	0.1 uF	C025-030X050	0	2	yes			top														
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	MCU	1		TEENSY_3.6_DIL	0	48																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	R1, R3, R5, R7, R19, R20, R21, R22	8	1k	0207/10	0	2																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	GATE4, GATE3, GATE2, GATE1, CV2, CV1, IN2, IN1	8		PJ302M	0	3																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	D9, D10, D11, D12	4		DO35-7	0	2																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	IC4	1		78XXL	0	3																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	C1	1	0.33 uF	C025-030X050	0	2																		
+little-scale/eurorack	USB_MIDI_Host/usb_host_eurorack.sch	schematic	C2	1	0.1 uF	C025-030X050	0	2																		
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync.brd	board	G1, G10, G11, G12, G2, G3, G4, G5, G6, G7, G8, G9	12	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync.brd	board	R1, R11, R13, R15, R17, R19, R21, R23, R3, R5, R7, R9	12	1k	0207/7	0	2	yes			top														
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync.brd	board	MCU	1	TEENSY_3.1-3.2_DIL	TEENSY_3.0-3.2&LC_DIL	0	28	yes			top														
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync_v001.sch	schematic	MCU	1		TEENSY_3.0-3.2&LC_DIL	0	28																		
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync_v001.sch	schematic	G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12	12		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	chromatic_drum_gate_sync/chromatic_drum_gate_sync_v001.sch	schematic	R1, R3, R5, R7, R9, R11, R13, R15, R17, R19, R21, R23	12	1k	0207/7	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	STEP6, STEP5, STEP2, STEP1, STEP14, STEP13, STEP10, STEP9, STEP8, STEP7, STEP4, STEP3, STEP16, STEP15, STEP12, STEP11, LENGTH_POT, OFFSET_POT, CVIN_POT	19		9MM_SNAP-IN_POT	0	5	no			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	LED1, LED2, LED5, LED6, LED9, LED10, LED13, LED14, LED3, LED4, LED7, LED8, LED11, LED12, LED15, LED16	16		LED3MM	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	D19, D20, D23, D24, D27, D28, D21, D22, D25, D26, D29, D30, D31, D32, D33, D34	16		DO35-7	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	INC, CVIN, LENGTH, OFFSET, A3, A2, DEC, CVOUT, A0, TRIGOUT, A1	11		THONKICONN	0	3	no			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	PINA1, PINB1	2		1X16	0	16	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.brd	board	R11, R12, R13	3		0204/7	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	MCU	1		TEENSY_3.0-3.2&LC_ALL_PINS	0	37																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8, VR9, VR10, VR11, VR12, VR13, VR14, VR15, VR16, VR17, VR18, VR19	19	25k	9MM_SNAP-IN_POT	0	5																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	D1, D3, D5, D7, D9, D11, D13, D15, D17, D19, D21, D23, D25, D27, D29, D31, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50	34	1N4148	DO35-7	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	D2, D4, D6, D8, D10, D12, D14, D16, D18, D20, D22, D24, D26, D28, D30, D32	16		LED_3MM-NS	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16	16		0204/7	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, U11	11		WQP-PJ301M-12_JACK	0	3																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	R17, R18	2	100R	0204/7	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	R19, R20, R21, R22, R23, R24, R25, R26, R27	9	1k	0204/7	0	2																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	IC1	1		78MXXL	0	3																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	C1	1	0.33µF	0805	2	0																		
+little-scale/eurorack	exo_sequencer/exo_sequencer.sch	schematic	C2	1	0.1uF	0402	2	0																		
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	LC	1		TEENSY_3.0-3.2&LC_ALL_PINS	0	37	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	PINB2, PINA2	2		1X16	0	16	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	R4, R3, R1, R2, R5, R6, R7, R8, R9, R10	10		0204/7	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	D3, D6, D2, D5, D1, D4, D7, D13, D8, D14, D9, D15, D10, D16, D11, D17, D12, D18	18		DO35-7	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	PSU	1		2X05	0	10	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	C2, C1	2		C025-024X044	0	2	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_back.brd	board	7805	1		78MXXS	0	3	yes			top														
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		16																	25k linear potentiometers					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		34																	1n4148 diodes					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		16																	WP710A10ID5V 3mm red LEDs with internal resistor					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		11																	PJ301M-12 3.5mm sockets					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		9																	1k resistor					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		2																	100R resistor					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	7805 5V regulator					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	0.33 uF capacitor					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	0.1 uF capacitor					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	Teensy LC or Teensy 3.5 with pins					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	front PCB					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		1																	back PCB					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		2																	16 pin 2.54mm pitch pin header female					
+little-scale/eurorack	exo_sequencer/exo_sequencer_bom.txt	BOM		2																	16 pin 2.54mm pitch pin header male					
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	CON1, CON2, CON3, CON4, CON5, CON6	6		PJ302M	0	3	no			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	MCU1	1		DIL28-3	0	28	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	R2, R1, R4, R9, R3, R5, R6	7		0204/7	0	2	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	X2	1		RESONATOR-PTH-7.6X3.8	0	3	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	C4	1		E1,8-4	0	2	no			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	LED1, LED2, LED3, LED6, LED4, LED5	6		LED3MM_H7,5MM	0	2	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	D1, D2, D4, D3	4		DO35-7	0	2	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	PSU	1		2X05	0	10	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	REG	1		TO92	0	3	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.brd	board	C2, C1	2		C025-024X044	0	2	yes			top														
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	U1	1	328P	DIP28	0	28																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	IC1	1	78L05	78LXX	0	3																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	C1	1	0.33uF	C025-024X044	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	C2	1	0.1uF	C025-024X044	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	Q1	1		Q	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	C3, C4	2	22pF	0603	2	0																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	D1, D2, D3, D4	4		DO35-7	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	CV_IN, GATE_IN, GATE_OUT_1, GATE_OUT_2, GATE_OUT_3, GATE_OUT_4	6		THONKICONN	0	3																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	R1, R2, R3, R4, R5, R6, R7	7	1k	0204V	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	D5, D6, D7, D8, D9, D10	6		LED_3MM-NS	0	2																		
+little-scale/eurorack	quad_probability_gate/quad_probability_gate.sch	schematic	R8, R9, R10, R11, R12, R13	6	68	0204V	0	2																		

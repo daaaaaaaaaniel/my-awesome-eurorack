@@ -1,0 +1,105 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+kweiwen/thinks	bom.xlsx	BOM	C4, C5, C6, C7, C8, C9	6	100n	C5B2.5														Table 1	CAPACITOR					
+kweiwen/thinks	bom.xlsx	BOM	C3, C10	2	10p	C5B2.5														Table 1	CAPACITOR					
+kweiwen/thinks	bom.xlsx	BOM		18	MALE_PINHD	1X01														Table 1	Single connection point. Often used as Generic Header-pin footprint for 0.1 inch spaced/style header connections					
+kweiwen/thinks	bom.xlsx	BOM		18	FEMALE_PINHD	1X01														Table 1	Single connection point. Often used as Generic Header-pin footprint for 0.1 inch spaced/style header connections					
+kweiwen/thinks	bom.xlsx	BOM	C1, C2	2	4.7u	E2,5-6														Table 1	POLARIZED CAPACITOR, American symbol					
+kweiwen/thinks	bom.xlsx	BOM	D1, D2	2	200mA/100V/1V	DIODE-1N4148														Table 1	Diode					
+kweiwen/thinks	bom.xlsx	BOM	LED1, LED2, LED3	3	WP937EGW	3MM														Table 1	LED					
+kweiwen/thinks	bom.xlsx	BOM	JP1	1	M05X2PTH															Table 1	Header 5x2					
+kweiwen/thinks	bom.xlsx	BOM	J1, J22, J23, J24, J25, J26, J35, J36, J37, J38, J39, J45	12	PJ301_THONKICONN6	WQP_PJ_301M6														Table 1						
+kweiwen/thinks	bom.xlsx	BOM	R2, R11, R20	3	1.0k	VERTICAL_RESISTOR														Table 1	Standard resistor, various versions					
+kweiwen/thinks	bom.xlsx	BOM	R6, R7, R8, R9, R10, R14, R15, R16, R18, R19	10	100k	VERTICAL_RESISTOR														Table 1	Standard resistor, various versions					
+kweiwen/thinks	bom.xlsx	BOM	R1	1	10M	VERTICAL_RESISTOR														Table 1	Standard resistor, various versions					
+kweiwen/thinks	bom.xlsx	BOM	R17	1	33k	VERTICAL_RESISTOR														Table 1	Standard resistor, various versions					
+kweiwen/thinks	bom.xlsx	BOM	R3, R4, R5, R12, R13, R21	6	51	VERTICAL_RESISTOR														Table 1	Standard resistor, various versions					
+kweiwen/thinks	bom.xlsx	BOM	U1	1	TL072	DIL08														Table 1	Generic Dual Op Amp					
+kweiwen/thinks	bom.xlsx	BOM	IC1, IC2	2	TL074	DIL14														Table 1	OP AMP					
+kweiwen/thinks	hardware/pcb/thinks.brd	board	JP1	1	M05X2PTH	AVR_ICSP	0	10	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	R3, R4, R5, R13, R12, R21	6	51	VERTICAL_RESISTOR	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	C1, C2	2	4.7u	E2,5-6	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	C9, C8, C6, C7, C4, C5	6	100n	C5B2.5	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	D2, D1	2	200mA/100V/1V	DIODE-1N4148	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	LED1, LED2, LED3	3	WP937EGW	LED3MM	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	IC1, IC2	2	TL074	DIL14	0	14	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	R7, R6, R10, R8, R9, R16, R15, R19, R14, R18	10	100k	VERTICAL_RESISTOR	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	R11, R20, R2	3	1.0k	VERTICAL_RESISTOR	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	C3, C10	2	10p	C5B2.5	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	R17	1	33k	VERTICAL_RESISTOR	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J1, J22, J23, J24, J35, J36, J25, J26, J45, J37, J38, J39	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	U1	1	TL072	DIL08	0	8	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	R1	1	10M	VERTICAL_RESISTOR	0	2	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J2	1	a1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J3	1	a	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J13	1	b	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J14	1	c	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J15	1	d	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J19	1	b1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J20	1	c1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J21	1	d1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J16	1	e	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J12	1	f	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J18	1	e1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J17	1	f1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J27	1	g1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J28	1	g	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J29	1	h	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J30	1	h1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J41	1	k1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J40	1	k	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J32	1	i	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J34	1	i1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J31	1		1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J33	1	j1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J43	1	l	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J42	1	l1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J46	1	m	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J48	1	m1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J44	1	n	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J47	1	n1	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J4, J6, J7, J10	4	gnd	1X01	0	1	yes			bottom														
+kweiwen/thinks	hardware/pcb/thinks.brd	board	J5, J8, J9, J11	4	gnd	1X01	0	1	yes			top														
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	FRAME1	1			0	0																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	JP1	1		AVR_ICSP	0	10																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	R3, R4, R5, R13, R12, R21	6	51	VERTICAL_RESISTOR	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	C1, C2	2	4.7u	E2,5-6	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	C9, C8, C6, C7, C4, C5	6	100n	C5B2.5	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	D2, D1	2	200mA/100V/1V	DIODE-1N4148	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	LED1, LED2, LED3	3	WP937EGW	LED3MM	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	IC1, IC2	2	TL074	DIL14	0	14																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	R7, R6, R10, R8, R9, R16, R15, R19, R14, R18	10	100k	VERTICAL_RESISTOR	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	R11, R20, R2	3	1.0k	VERTICAL_RESISTOR	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	C3, C10	2	10p	C5B2.5	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	R17	1	33k	VERTICAL_RESISTOR	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J1, J22, J23, J24, J35, J36, J25, J26, J45, J37, J38, J39	12		WQP_PJ_301M6	0	3																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	U1	1	TL072	DIL08	0	8																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	R1	1	10M	VERTICAL_RESISTOR	0	2																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J2	1	a1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J3	1	a	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J13	1	b	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J14	1	c	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J15	1	d	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J19	1	b1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J20	1	c1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J21	1	d1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J16	1	e	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J12	1	f	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J18	1	e1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J17	1	f1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J27	1	g1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J28	1	g	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J29	1	h	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J30	1	h1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J41	1	k1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J40	1	k	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J32	1	i	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J34	1	i1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J31	1		1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J33	1	j1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J43	1	l	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J42	1	l1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J46	1	m	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J48	1	m1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J44	1	n	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J47	1	n1	1X01	0	1																		
+kweiwen/thinks	hardware/pcb/thinks.sch	schematic	J4, J5, J6, J7, J8, J9, J10, J11	8	gnd	1X01	0	1																		

@@ -1,0 +1,17 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	C1,C8	2	1uF	Capacitor_SMD:C_0805_2012Metric																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	C2,C3,C4,C5,C6,C10	6	22uF	CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD								RVT1V220M0505	C72504											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	C7,C11	2	4.7uF	C0805								TMK212BJ475KG-T	C319192											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	C9	1	100uF	CAP-SMD_BD6.3-L6.6-W6.6-LS7.6-FD								RVT1V101M0607	C72478											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	D1,D2,D3	3	LED	LED_D3.0mm																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	D4	1		SOD-128_L3.7-W2.5-LS4.7-RD								PMEG3030EP,115	C255587											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	F1	1		F2920								SMD2920P050TF	C20821											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	J1	1		USB-C-SMD_TYPE-C-USB-17								918-418K2023S40001	C167321											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	J2	1		16pin power connector																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	MOV	1	44V 800mJ	R1206									C49247578											
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	R1,R3,R4	3	5.1k	Capacitor_SMD:C_0603_1608Metric																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	R2	1	10K	Resistor_SMD:R_0603_1608Metric																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	U1	1	CH224K	CH224k																				
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	U2,U3	2	K7812-2000R3L	K7812-2000R3L								Mornsun K7812-2000R3L												
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	U4	1	K7805-2000R3L	K7805-2000R3L								Mornsun K7805-2000R3L												
+cob333/Eurorack_PD_USB	BOM_PD-USB_V5.xlsx	BOM	U5	1	HT7533-1	HT7533-1																				

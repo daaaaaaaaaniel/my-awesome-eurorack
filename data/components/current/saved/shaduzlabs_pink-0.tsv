@@ -1,0 +1,40 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	R1 - R12	12	330R 0402																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	R15, R16	2	750R 0402																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	R17 - R20	4	1K 0402																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	R13, R14	2	10K 0402																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	C1, C2	2	33n 0603																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM	T1, T2	2	MMBT3904																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		3	LED 0603 yellow																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	LED 0603 green																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		2	Erthenvar PJ301BM																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	2x40 pin female header																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	Display HP QDSP6064																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	Rotary encoder w/ pushbutton																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	6mm tactile switch																					
+shaduzlabs/pink-0	hardware/BOM.txt	BOM		1	Pink-0 pcb																					
+shaduzlabs/pink-0	hardware/pink-0.brd	board	DISP1	1	QDSP6064	DIL12	0	12	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	R5, R6, R7, R8, R9, R10, R11, R12, R1, R2, R3, R4	12	330R	R0402	2	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	ENCODER	1	ROTARTY_ENCODER	ROTARY_ENC_PLAIN	0	7	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	GPIO_HEADER	1		PIZERO_THOUGH_HOLE	0	40	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	CLOCK, RESET	2	AUDIO-JACKERTHENVAR	ERTHENVAR-JACK	0	4	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	R13, R14	2	10K	R0402	2	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	START	1		TACTILE-PTH	0	4	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	RUNNING, TEMPO, LENGTH, PPQN	4		LED-0603	2	0	yes			top														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	R15, R16	2	750R	R0402	2	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	C1, C2	2	33n	0603-CAP	2	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	T1, T2	2	3904	SOT23-BEC	3	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.brd	board	R17, R18, R19, R20	4	1K	R0402	2	0	yes			bottom														
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	GPIO_HEADER	1		PIZERO_THOUGH_HOLE	0	40																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	FRAME1	1			0	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	CLOCK, RESET	2		ERTHENVAR-JACK	0	4																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	DISP1	1	QDSP6064	DIL12	0	12																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	R5, R6, R7, R8, R9, R10, R11, R12, R1, R2, R3, R4	12	330R	R0402	2	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	ENCODER	1		ROTARY_ENC_PLAIN	0	7																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	R13, R14	2	10K	R0402	2	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	START	1		TACTILE-PTH	0	4																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	RUNNING, TEMPO, LENGTH, PPQN	4		LED-0603	2	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	R15, R16	2	750R	R0402	2	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	C1, C2	2	33n	0603-CAP	2	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	T1, T2	2	3904	SOT23-BEC	3	0																		
+shaduzlabs/pink-0	hardware/pink-0.sch	schematic	R17, R18, R19, R20	4	1K	R0402	2	0																		

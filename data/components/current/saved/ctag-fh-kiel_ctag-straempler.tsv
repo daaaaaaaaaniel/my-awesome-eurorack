@@ -1,0 +1,109 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/panel/strampler_panel_v2_2.brd	board	E$1, E$2, E$3, E$4, E$5, E$6, E$7, E$8, E$9, E$10, E$11, E$12, E$13, E$14	14		JACK_IN	0	0				top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/panel/strampler_panel_v2_2.brd	board	E$15, E$16, E$17, E$18	4		POT_LARGE_HOLE	0	0				top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/panel/strampler_panel_v2_2.brd	board	E$19, E$20	2		POT_MEDIUM	0	0				top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/panel/strampler_panel_v2_2.brd	board	E$21, E$22, E$23, E$24	4		RAIL_SCREW_HOLE	0	0				top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/panel/strampler_panel_v2_2.brd	board	E$25, E$26, E$27, E$28, E$29	5		SCREW_3M	0	0				top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC5	1	ESP32-WROVER-B	ESP32-WROVER-B	39	1	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC1	1	MIC803	SOT23	3	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R3, R24, R25, R26, R27, R18, R20, R22, R23, R28, R29, R31, R36, R37	14	10k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C6, C43, C45	3	1uF	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C1, C21, C26, C31, C32, C15, C11, C12, C13, C2, C3, C23, C24, C25, C40	15	10uF	R0805	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC6	1	CP2102N	CP2102N	25	1	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	Q2, Q3, Q4, Q5, Q6	5	SS8050-G	SOT23	3	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R21	1	47.5k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R19	1	22.1k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	P2	1	USB-B	USB-B-MOLEX-1050170001	7	4	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C22, C28, C33, C35, C37, C47, C48, C57, C58, C46, C16, C14, C17, C18, C27, C29, C30, C44, C41, C19, C20	21	100nF	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	P1	1	SD-CARD	SD-CARD-THONK	0	10	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	P3	1	MSP2202_DISPLAY	MSP2202_DISPLAY	0	22	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	SW1	1	ENCODER	ALPS_EC12E_SW	0	7	yes			top		EC12E2424407					OC_NEWARK: 74M1068 | OC_FARNELL: 1520813							
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	SJ1	1		SJ	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	J5, J6, J7, J11, J8, J12, J9, J13, J10, J14, J1, J2, J3, J4	14	THONKICONN	PROTOJACK	0	3	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R34, R35, R39, R51, R41, R53, R43, R55, R45, R57	10	100k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	SW2, SW3	2	C&K_TACTILE_SWITCH	C&K_TACTILE_SWITCH	0	4	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R38, R40	2	180k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R46, R47	2	47k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C49, C53, C50, C54, C51, C55, C52, C56	8	1nF	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R50, R52, R42, R54, R44, R56	6	200k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R58, R59	2	33k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC10, IC11	2	MCP6004	TSSOP14	14	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R48, R60, R49, R61	4	66.5k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	POT2, POT3, POT4, POT5	4		ALPS_POT_VERTICAL	0	5	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC9	1	MCP3208	SOIC16	16	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC4	1	WM8731	SSOP28	28	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	Q1	1		HC49UP	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C5, C4, C7, C8	4	18pF	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R4, R5	2	22k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R8, R9	2	3.3k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R14, R16, R15, R17, R6, R7	6	5.6k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C9, C10	2	220pF	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	POT1	1		POT_DUAL_THONK	0	8	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R1, R10, R2, R11	4	39k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R12, R13	2	1k	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	P4	1	POWER_SIMPLE10	POWER_10	0	10	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	D1, D2	2		SOD123	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	F1, F2	2	FERRITE-BEAD0805	R0805	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C39, C42, C38	3	22uF	1206_POL	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	U1	1	LM4040SOT23	SOT23	3	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R33	1	220	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC8	1	WE173950378	WE78	0	3	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R30	1	10	R2512	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C36	1	1000uF	PANASONIC_G	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	R32	1	68	RESISTOR_0603	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	L1	1	LED5MM	LED_5MM	0	2	yes			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC7	1	ADP7118	SOT23-5L	5	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	C34	1	10uF	R1210	2	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	H1, H4, H2, H5, H3	5	PCB_SCREW	PCB_SCREW	0	1	no			top														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.brd	board	IC2, IC3	2	TL072	SOIC8	8	0	yes			bottom														
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC5	1		ESP32-WROVER-B	39	1																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC1, U1	2		SOT23	3	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R3, R24, R25, R26, R27, R18, R20, R22, R23, R28, R29, R31, R36, R37	14	10k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C6, C43, C45	3	1uF	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C1, C21, C26, C31, C32, C15, C11, C12, C13, C2, C3, C23, C24, C25, C40	15	10uF	R0805	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC6	1		CP2102N	25	1																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	Q2, Q3, Q4, Q5, Q6	5	SS8050-G	SOT23	3	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R21	1	47.5k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R19	1	22.1k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	P2	1		USB-B-MOLEX-1050170001	7	4																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C22, C28, C33, C35, C37, C47, C48, C57, C58, C46, C16, C14, C17, C18, C27, C29, C30, C44, C41, C19, C20	21	100nF	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	P1	1		SD-CARD-THONK	0	10																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	P3	1		MSP2202_DISPLAY	0	22																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	SW1	1		ALPS_EC12E_SW	0	7						EC12E2424407					OC_FARNELL: 1520813 | OC_NEWARK: 74M1068							
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	SJ1	1		SJ	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	J5, J6, J7, J11, J8, J12, J9, J13, J10, J14, J1, J2, J3, J4	14		PROTOJACK	0	3																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R34, R35, R39, R51, R41, R53, R43, R55, R45, R57	10	100k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	SW2, SW3	2		C&K_TACTILE_SWITCH	0	4																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R38, R40	2	180k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R46, R47	2	47k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C49, C53, C50, C54, C51, C55, C52, C56	8	1nF	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R50, R52, R42, R54, R44, R56	6	200k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R58, R59	2	33k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC10, IC11	2	MCP6004	TSSOP14	14	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R48, R60, R49, R61	4	66.5k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	POT2, POT3, POT4, POT5	4		ALPS_POT_VERTICAL	0	5																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC9	1		SOIC16	16	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC4	1		SSOP28	28	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	Q1	1		HC49UP	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C5, C4, C7, C8	4	18pF	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R4, R5	2	22k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R8, R9	2	3.3k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R14, R16, R15, R17, R6, R7	6	5.6k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C9, C10	2	220pF	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	POT1	1		POT_DUAL_THONK	0	8																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R1, R10, R2, R11	4	39k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R12, R13	2	1k	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	P4	1		POWER_10	0	10																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	D1, D2	2		SOD123	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	F1, F2	2	FERRITE-BEAD0805	R0805	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C39, C42, C38	3	22uF	1206_POL	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R33	1	220	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC8	1		WE78	0	3																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R30	1	10	R2512	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C36	1	1000uF	PANASONIC_G	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	R32	1	68	RESISTOR_0603	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	L1	1		LED_5MM	0	2																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC7	1		SOT23-5L	5	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	C34	1	10uF	R1210	2	0																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	H1, H4, H2, H5, H3	5		PCB_SCREW	0	1																		
+ctag-fh-kiel/ctag-straempler	hardware/antumbra/pcb/Strampler_redesign_v2_2.sch	schematic	IC2, IC3	2	TL072	SOIC8	8	0																		

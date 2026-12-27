@@ -1,0 +1,50 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/lofisampler	lofisampler.brd	board	C1, C3, C6	3	100n	C050-025X075	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	C10, C13, C14, C2, C9	5	100n	C025-025X050	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	C11, C7, C8	3	10u	E2,5-5	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	C12	1	4p7	C025-025X050	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	C5	1	4u7	E2,5-5	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	D1, D2	2	1N4004	DO41-10	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	D3, D4, D5	3	1N4148	DO35-7	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	IC1	1	ISD1820	DIL14	0	14	yes			top														
+L71/lofisampler	lofisampler.brd	board	IC2	1	78L05Z	TO92	0	3	yes			top														
+L71/lofisampler	lofisampler.brd	board	IC3	1	LM358N	DIL08	0	8	yes			top														
+L71/lofisampler	lofisampler.brd	board	JP1	1		2X05	0	10	yes			bottom														
+L71/lofisampler	lofisampler.brd	board	LED1	1		LED5MM	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R1, R5	2	47k	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R10, R11, R12, R22, R7, R8, R9	7	10k	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	P_BW_SR, P_LEV_OUT, P_BW_CV, P_LEV_IN, P_FEEDBACK	5	A100k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/lofisampler	lofisampler.brd	board	R15, R16, R18, R19, R21, R23, R6	7	100k	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R20	1	33k	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R24	1	2M2	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R25	1	1k	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	R26	1	100k trim	B25P	0	3	yes			top														
+L71/lofisampler	lofisampler.brd	board	R3	1	4k7	0207/2V	0	2	yes			top														
+L71/lofisampler	lofisampler.brd	board	S1_GAIN, S2_PL_MODE	2	TL39PO	TL3XPO	0	3	yes			top														
+L71/lofisampler	lofisampler.brd	board	IN, REC, PLAY_E, PLAY_L, BW, OUT	6	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/lofisampler	lofisampler.brd	board	SW_REC, SW_P_E, SW_P_L	3	D6R	D6R	0	4	yes			top														
+L71/lofisampler	lofisampler.sch	schematic	IC1	1		DIL14	0	14																		
+L71/lofisampler	lofisampler.sch	schematic	FRAME1	1			0	0																		
+L71/lofisampler	lofisampler.sch	schematic	C1, C6, C3	3	100n	C050-025X075	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	C2, C9, C10, C13, C14	5	100n	C025-025X050	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R1, R5	2	47k	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	P_LEV_IN, P_FEEDBACK, P_BW_SR, P_BW_CV, P_LEV_OUT	5	A100k	ALPS_POT_VERTICAL	0	5																		
+L71/lofisampler	lofisampler.sch	schematic	IN, REC, PLAY_E, PLAY_L, BW, OUT	6		WQP-PJ301M-12_JACK	0	3																		
+L71/lofisampler	lofisampler.sch	schematic	S1_GAIN, S2_PL_MODE	2		TL3XPO	0	3																		
+L71/lofisampler	lofisampler.sch	schematic	R3	1	4k7	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	LED1	1		LED5MM	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	C5	1	4u7	E2,5-5	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R6, R15, R16, R18, R19, R21, R23	7	100k	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	JP1	1		2X05	0	10																		
+L71/lofisampler	lofisampler.sch	schematic	D1, D2	2		DO41-10	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	C7, C8, C11	3	10u	E2,5-5	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	IC2	1		TO92	0	3																		
+L71/lofisampler	lofisampler.sch	schematic	D3, D4, D5	3	1N4148	DO35-7	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R7, R8, R9, R10, R11, R12, R22	7	10k	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	IC3	1		DIL08	0	8																		
+L71/lofisampler	lofisampler.sch	schematic	R20	1	33k	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R24	1	2M2	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R25	1	1k	0207/2V	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	C12	1	4p7	C025-025X050	0	2																		
+L71/lofisampler	lofisampler.sch	schematic	R26	1	100k trim	B25P	0	3																		
+L71/lofisampler	lofisampler.sch	schematic	SW_REC, SW_P_E, SW_P_L	3		D6R	0	4																		

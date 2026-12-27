@@ -1,0 +1,194 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	JACK4,JACK13,JACK12,JACK3,JACK2,JACK1, JACK11,JACK10,JACK9,JACK8,JACK7,JACK6,JACK5	13		Thonkiconn														For HMI PCB	shop thonkiconn					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	J0	1		30310-6002HB														For HMI PCB	48e72rY					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	SW1,SW2	2		LP4EE1PBCTY														For HMI PCB	41ID3FZ					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	J8,J7,J14,J13,J12,J11,J10,J9,J5,J4,J3,J2,J1	13		PinHeader_2.54mm_Vertical_female														For HMI PCB	3TNIDVw					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	J8,J7,J14,J13,J12,J11,J10,J9,J5,J4,J3,J2,J1 (x0x-heart side)	13		PinHeader_2.54mm_Vertical_male														For HMI PCB	3RI76ca					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	D18,D17,D20	3		LED_D3.0mm														For HMI PCB	47aP9ZK					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	P8	1		Alpha9mm DUAL GANG														For HMI PCB	shop alpha 9mm pots					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	P7,P3,P1	3		Alpha9mm														For HMI PCB	shop alpha 9mm pots					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	P5	1		Alpha9mm														For HMI PCB	shop alpha 9mm pots					
+jeanpri/303	production files/interface 303/BOM  through-hole.xls	BOM	P2,P10,P9,P6,P4	5		Alpha9mm														For HMI PCB	shop alpha 9mm pots					
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U7,U1			SOIC-14_3.9x8.7mm_P1.27mm																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R59,R58			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R30			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R56,R55			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R41			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R54,R51,R36,R35,R72,R73			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R69,R68,R32,R24,R23,R22,R21			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R29			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R67,R66,R46,R45,R44,R37,R60,R28,R27,R26,R20,R19,R18,R17,R8,R7,R6,R5,R4,R3,R2,R1			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R31			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R61			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R65,R63,R16,R14,R12,R10			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R71,R70			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R64,R62,R34,R15,R13,R11,R9,R15,R50			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R52			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R48,R47,R39,R38,R33,R25			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R49			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R43			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	R42			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C9,C8,C17,C16			0603																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C14			0603																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C13,C10,C22,C21,C15,C12,C11,C3			0603																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C1			CP_4x5.3																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C6			CP_5x5.8																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C20,C19,C18,C2			1206																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	C7,C5,C4			CP_6.3x5.8																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	L1			0805																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	L3,L2			0603																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	D16,D15,D4,D3,D2,D1			D_SOD-123																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	D14,D13,D12,D11,D10,D9,D8			CERA_0603																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U6			SOIC-14_3.9x8.7mm_P1.27mm																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	D6,D5			D_SOD-123																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U5			VSSOP-8_3.0x3.0mm_P0.65mm																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U4			TO-263-3_TabPin2																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U3			TSSOP-14_4.4x5mm_P0.65mm																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U8			SOT-23-5																				
+jeanpri/303	production files/interface 303/BOM smd.xls	BOM	U2			SOT-23-5																				
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C1	1	1u	CP_4x5.3						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C2, C18, C19, C20	4	22u	C_1206						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C3, C10, C11, C12, C13, C15, C21, C22	8	100n	C_0603						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C4, C5, C7	3	47uf	CP_6.3x5.8						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C6	1	4.7uf	CP_5x5.8						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C8, C9, C16, C17	4	100p	C_0603						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	C14	1	4.7n	C_0603						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	D1, D2, D3, D4, D15, D16	6	1N4148	D_SOD-123						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	D5, D6	2	1N5819HW-F	D_SOD-123						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	D8, D9, D10, D11, D12, D13, D14	7	CERADIODE	CERA_0603						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	L1	1	MLZ2012M330WT000	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	L2, L3	2	742792664	R_0603						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R1, R2, R3, R4, R5, R6, R7, R8, R17, R18, R19, R20, R26, R27, R28, R37, R44, R45, R46, R60, R66, R67	22	10K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R9, R11, R13, R15, R34, R62, R64	7	51K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R10, R12, R14, R16, R63, R65	6	36K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R21, R22, R23, R24, R32, R68, R69	7	2K2	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R25, R33, R38, R39	4	100K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R29	1	3.7K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R30	1	68R	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R31	1	12K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R35, R36, R51, R52, R54, R72, R73	7	1K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R41, R50	2	330R	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R42	1	470K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R43	1	220K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R47, R48	2	100k	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R49	1	150K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R55, R56	2	220R	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R57	1	NC	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R58, R59	2	0R	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R61	1	15K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	R70, R71	2	47K	R_0805						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U1, U7	2	LM339AMX/NOPB	SOIC-14_3.9x8.7mm_P1.27mm						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U2	1	74AHC1G00	SOT-23-5						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U3	1	M74HC14YTTR	TSSOP-14_4.4x5mm_P0.65mm						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U4	1	MC7805ACD2TR4G	TO-263-3_TabPin2						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U5	1	LM555CMMX/NOPB	VSSOP-8_3.0x3.0mm_P0.65mm						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U6	1	TL074IDE4	SOIC-14_3.9x8.7mm_P1.27mm						bottom														
+jeanpri/303	production files/interface 303/GERBER.zip!GERBER/303-bottom-pos.csv	placement file	U8	1	74AHC1G08	SOT-23-5						bottom														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	JACK3, JACK4, JACK1, JACK2, JACK12, JACK13	6	PJ398SM-BLACK	_LIB:Thonkiconn_small_head_to_head	0	3	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	JACK5, JACK6, JACK7, JACK8, JACK9, JACK10, JACK11	7	PJ398SM-BLACK	_LIB:Thonkiconn_small	0	3	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	TRIM1, TRIM2, TRIM3, TRIM4	4	TRIM	_LIB:HOLE_5_2mm	0	0	no	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	P1, P3, P7	3	A50K	_LIB:Alpha9mm	0	4	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	P4, P9, P10, P2, P6	5	B50K	_LIB:Alpha9mm	0	4	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	P8	1	B50K	_LIB:Alpha9mm_dual	0	7	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	P5	1	A1M	_LIB:Alpha9mm	0	4	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	REF**	1	TEST_POINT	_LIB:TEST_POINT	0	1	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	G***	1	LOGO	_LIB:logo-303	0	0	no	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	SW1, SW2	2	LP4EE1PBCTY	_LIB:LP4EE1PBCT	0	8	yes	THT		top														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	D18, D17, D20	3	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C2, C18, C19, C20	4	22u	_LIB:C_1206	2	0	yes	SMD		bottom									Capacitor SMD 1206, reflow soldering, AVX (see smccp.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C3, C11, C12, C15, C10, C21, C13, C22	8	100n	_LIB:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C4, C5, C7	3	47uf	_LIB:CP_6.3x5.8	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 6.3x5.8					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C6	1	4.7uf	_LIB:CP_5x5.8	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.8					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C14	1	4.7n	_LIB:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C16, C17, C8, C9	4	100p	_LIB:C_0603	2	0	yes	SMD		bottom									Capacitor SMD 0603, reflow soldering, AVX (see smccp.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	D2, D3, D4, D15, D16, D1	6	1N4148	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	J0	1	30310-6002HB	_LIB:30310-6002HB	0	10	yes	THT		bottom														
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	J1, J2, J3	3	Conn_01x06	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical	0	6	yes	THT		bottom									Through hole straight pin header, 1x06, 2.54mm pitch, single row					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	J4, J5, J6, J9, J10, J11, J12, J13, J14	9	Conn_01x03	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical	0	3	yes	THT		bottom									Through hole straight pin header, 1x03, 2.54mm pitch, single row					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	J7, J8	2	Conn_01x02	_LIB:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		bottom									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	L1	1	MLZ2012M330WT000	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	L2, L3	2	742792664	_LIB:R_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R1, R2, R3, R5, R6, R7, R8, R17, R18, R19, R20, R26, R27, R28, R60, R4, R37, R44, R45, R46, R67, R66	22	10K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R10, R12, R16, R14, R63, R65	6	36K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R11, R13, R15, R34, R50, R9, R62, R64	8	51K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R21, R22, R23, R24, R32, R68, R69	7	2K2	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R25, R39, R38, R33	4	100K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R29	1	3.7K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R30	1	68R	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R31	1	12K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R35, R36, R51, R54, R73, R72	6	1K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R42	1	470K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R43	1	220K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U1, U7	2	LM339AMX/NOPB	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U5	1	LM555CMMX/NOPB	Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm	8	0	yes	SMD		bottom									VSSOP-8 3.0 x 3.0, http://www.ti.com/lit/ds/symlink/lm75b.pdf					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	D5, D6	2	1N5819HW-F	Diode_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R48, R47	2	100k	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U6	1	TL074IDE4	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R52	1	68K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U4	1	MC7805ACD2TR4G	Package_TO_SOT_SMD:TO-263-3_TabPin2	3	0	yes	SMD		bottom									TO-263 / D2PAK / DDPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO263/PG-TO263-3-1/					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R55, R56	2	220R	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R57	1	NC	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R58, R59	2	0R	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	D9, D10, D11, D12, D13, D14, D8	7	CERADIODE	_LIB:CERA_0603	2	0	yes	SMD		bottom									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R61	1	15K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	C1	1	1u	_LIB:CP_4x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 4x5.3					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R49	1	150K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U3	1	M74HC14YTTR	Package_SO:TSSOP-14_4.4x5mm_P0.65mm	14	0	yes	SMD		bottom									TSSOP, 14 Pin (JEDEC MO-153 Var AB-1 https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U8	1	74AHC1G08	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R70, R71	2	47K	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	U2	1	74AHC1G00	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		bottom									5-pin SOT23 package					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	R41	1	330R	_LIB:R_0805	2	0	yes	SMD		bottom									Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator					
+jeanpri/303	source files/interface 303/kicad/303.kicad_pcb	board	G***	1	LOGO	_LIB:LOGO-303-REV3	0	0	no		board only | not in BOM | not in placement file	bottom														
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	P1, P3, P7	3	A50K	_LIB:Alpha9mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	JACK1, JACK2, JACK3, JACK4, JACK12, JACK13	6	PJ398SM-BLACK	_LIB:Thonkiconn_small_head_to_head																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	J0	1	30310-6002HB	_LIB:30310-6002HB																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R1, R5, R17, R2, R6, R18, R3, R7, R19, R4, R8, R20, R28, R27, R26, R37, R45, R66, R44, R46, R67, R60	22	10K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	D1, D2, D3, D4, D15, D16	6	1N4148	Diode_SMD:D_SOD-123																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R10, R12, R14, R16, R63, R65	6	36K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R9, R34, R11, R13, R15, R62, R64, R50	8	51K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U1, U7	2	LM339AMX/NOPB	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R21, R22, R23, R24, R32, R68, R69	7	2K2	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C17, C16, C8, C9	4	100p	_LIB:C_0603																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U5	1	LM555CMMX/NOPB	Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C6	1	4.7uf	_LIB:CP_5x5.8																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	J4, J6, J5, J9, J10, J11, J12, J13, J14	9	Conn_01x03	Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	L2, L3	2	742792664	_LIB:R_0603																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	D5, D6	2	1N5819HW-F	Diode_SMD:D_SOD-123																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C4, C5, C7	3	47uf	_LIB:CP_6.3x5.8																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C3, C12, C11, C21, C22, C15, C13, C10	8	100n	_LIB:C_0603																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R38, R39, R25, R33	4	100K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U4	1	MC7805ACD2TR4G	Package_TO_SOT_SMD:TO-263-3_TabPin2																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	L1	1	MLZ2012M330WT000	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	JACK8, JACK7, JACK10, JACK9, JACK6, JACK5, JACK11	7	PJ398SM-BLACK	_LIB:Thonkiconn_small																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C2, C20, C18, C19	4	22u	_LIB:C_1206																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R36, R35, R73, R72, R51, R54	6	1K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U3	1	M74HC14YTTR	Package_SO:TSSOP-14_4.4x5mm_P0.65mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	J8, J7	2	Conn_01x02	_LIB:PinHeader_1x02_P2.54mm_Vertical																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C14	1	4.7n	_LIB:C_0603																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R30	1	68R	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	P4, P6, P9, P10, P2	5	B50K	_LIB:Alpha9mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R29	1	3.7K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	P5	1	A1M	_LIB:Alpha9mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R31	1	12K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	TRIM1, TRIM2, TRIM3, TRIM4	4	TRIM	_LIB:HOLE_5_2mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R42	1	470K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R43	1	220K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	J1, J2, J3	3	Conn_01x06	Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U2	1	74AHC1G00	Package_TO_SOT_SMD:SOT-23-5																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R49	1	150K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	C1	1	1u	_LIB:CP_4x5.3																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R47, R48	2	100k	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U6	1	TL074IDE4	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	D8, D9, D10, D11, D13, D14, D12	7	CERADIODE	_LIB:CERA_0603																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	D18, D17, D20	3	LED	LED_THT:LED_D3.0mm																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R57	1	NC	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R70, R71	2	47K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R58, R59	2	0R	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	U8	1	74AHC1G08	Package_TO_SOT_SMD:SOT-23-5																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	P8	1	B50K	_LIB:Alpha9mm_dual																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R61	1	15K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R52	1	68K	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	SW1, SW2	2	LP4EE1PBCTY	_LIB:LP4EE1PBCT																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R55, R56	2	220R	_LIB:R_0805																				
+jeanpri/303	source files/interface 303/kicad/303.kicad_sch	schematic	R41	1	330R	_LIB:R_0805																				
+jeanpri/303	source files/panel 303 v2/Faceplate303.kicad_pcb	board	G***	1	LOGO	_FACEPLATE:303_V4	0	0			board only | not in BOM | not in placement file	top														

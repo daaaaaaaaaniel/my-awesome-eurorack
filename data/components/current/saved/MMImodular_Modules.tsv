@@ -1,0 +1,531 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	C3, C4, C6, C7, C15, C16, C17, C18, C20, C21, C22, C23	12	.1uF	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R22, R23, R24, R25,																							
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM		44	100k	R0805															RESISTOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	R27, R28, R30, R31, R32, R33, R35, R36, R38, R39, R40, R41, R43, R44, R46, R47, R48, R49, R51, R54																							
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	10k B	ALPS_POT_VERTICAL_PS															Alpha style rotary potentiometer					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	R21, R26, R29, R34, R37, R42, R45, R50, R52, R53	10	1k	R0805															RESISTOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	C1, C2	2	1uF	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	C5, C8, C9, C10, C11, C12, C13, C14	8	22p	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	U$1	1	EURO_POWER_LOCK	EURO_PWR_HEADER_LOCK																				
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	UNITY_IN_2, UNITY_IN_3, UNITY_IN_4, UNITY_IN_5, UNITY_IN_6, UNITY_OUT_1, UNITY_OUT_2	18	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	U1	1	TL072	SO08															Generic Dual Op Amp					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.pdf	BOM	U2, U4, U5, U6, U7	5	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	C3, C4, C6, C7, C15, C16, C17, C18, C20, C21, C22, C23	12	.1uF	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R22, R23, R24, R25, R27, R28, R30, R31, R32, R33, R35, R36, R38, R39, R40, R41, R43, R44, R46, R47, R48, R49, R51, R54	44	100k	R0805															RESISTOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	10k B	ALPS_POT_VERTICAL_PS															Alpha style rotary potentiometer					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	R21, R26, R29, R34, R37, R42, R45, R50, R52, R53	10	1k	R0805															RESISTOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	C1, C2	2	1uF	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	C5, C8, C9, C10, C11, C12, C13, C14	8	22p	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	U$1	1	EURO_POWER_LOCK	EURO_PWR_HEADER_LOCK																				
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	IN_1, IN_2, OUT_1A, OUT_1B, OUT_1C, OUT_1D, OUT_2A, OUT_2B, OUT_2C, OUT_2D, UNITY_IN_1, UNITY_IN_2, UNITY_IN_3, UNITY_IN_4, UNITY_IN_5, UNITY_IN_6, UNITY_OUT_1, UNITY_OUT_2	18	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	U1	1	TL072	SO08															Generic Dual Op Amp					
+MMImodular/Modules	Attenumults/Attenumults_BOM_Rev 6.xlsx	BOM	U2, U4, U5, U6, U7	5	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	C1, C2	2	1uF	C0805	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	IN_1, IN_2, OUT_1A, OUT_1B, OUT_1C, OUT_1D, OUT_2A, OUT_2B, OUT_2C, OUT_2D, UNITY_IN_1, UNITY_IN_2, UNITY_IN_3, UNITY_OUT_2, UNITY_OUT_1, UNITY_IN_4, UNITY_IN_5, UNITY_IN_6	18	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	R3, R4, R5, R6, R1, R2, R7, R8, R13, R14, R15, R16, R17, R18, R19, R20, R23, R24, R27, R28, R31, R32, R9, R10, R11, R12, R35, R36, R39, R40, R43, R44, R47, R48, R51, R54	36	100k	R0805	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	U$1	1	EURO_POWER_LOCK	EURO_PWR_HEADER_LOCK	0	10	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	10k B	ALPS_POT_VERTICAL_PS	0	5	yes			top														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	C3, C6, C15, C16, C17, C18, C20, C21, C22, C23	10	.1uF	C0805	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	C4, C7	2	.1uF	C0805	2	0	yes			top														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	U4, U5, U6, U7, U2	5	TL074	SO14	14	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	R21, R26, R29, R34, R37, R42, R45, R50	8	1k	R0805	2	0	yes			top														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	C5, C8, C9, C10, C11, C12, C13, C14	8	22p	C0805	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	R22, R25, R30, R33, R38, R41, R46, R49	8	100k	R0805	2	0	yes			top														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	U1	1	TL072	SO08	8	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.brd	board	R52, R53	2	1k	R0805	2	0	yes			bottom														
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	IN_1, OUT_1A, OUT_1B, OUT_1C, OUT_1D, IN_2, OUT_2A, OUT_2B, OUT_2C, OUT_2D	10	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	VR1, VR2, VR3, VR4, VR5, VR6, VR7, VR8	8	10k B	ALPS_POT_VERTICAL_PS	0	5																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	C1, C2	2	1uF	C0805	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	U$1	1		EURO_PWR_HEADER_LOCK	0	10																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	R3, R4, R5, R6, R1, R2, R7, R8, R13, R14, R15, R16, R17, R18, R19, R20, R22, R23, R24, R25, R27, R28, R30, R31, R32, R33, R9, R10, R11, R12, R35, R36, R38, R39, R40, R41, R43, R44, R46, R47, R48, R49, R51, R54	44	100k	R0805	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	UNITY_IN_1, UNITY_IN_2, UNITY_IN_3, UNITY_OUT_2, UNITY_OUT_1, UNITY_IN_4, UNITY_IN_5, UNITY_IN_6	8		WQP-PJ301M-12_JACK	0	3																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	C3, C4, C6, C7, C15, C16, C17, C18, C20, C21, C22, C23	12	.1uF	C0805	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	U4, U5, U6, U7, U2	5	TL074	SO14	14	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	R21, R26, R29, R34, R37, R42, R45, R50, R52, R53	10	1k	R0805	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	C5, C8, C9, C10, C11, C12, C13, C14	8	22p	C0805	2	0																		
+MMImodular/Modules	Attenumults/Attenumults_Rev 6.sch	schematic	U1	1	TL072	SO08	8	0																		
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	SW4, SW5		2	EVQ-Q2															SMT 6mm switch, EVQQ2 series					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	JP1		1	1X06															Header 6					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	SW2, SW3		2	TACTILE-PTH															Momentary Switch					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R61, R62	2	1.0k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R12, R15, R21, R24, R29, R32, R38, R39	8	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C3, C5, C8, C14, C15, C16, C17, C18, C23, C25, C26, C29, C30, C32, C34, C38, C39, C45, C46	19	100n	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R13, R14, R16, R17	4	10k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R18, R19, R20, R43, R44, R45	6	10kB	ALPS_POT_VERTICAL_PS																				
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C28, C31, C33, C35, C36, C37, C41	7	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C49	1	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	Q4	1	12.288MHz	HC49UP															CRYSTAL					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R36	1	180k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C6, C7, C40, C42, C47, C48	6	18p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C9, C10, C11, C20, C21, C22	6	1n	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C12, C50	2	1u	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R40, R41	2	2.2k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C19, C24	2	2.2u	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R22, R23, R28, R33, R37	5	200k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C43, C44	2	220p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R57, R58	2	22k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R46, R47	2	3.3k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R25, R26, R35	3	33k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R48, R49, R50, R59	4	39k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R11	1	4.7	R1206															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R30	1	470	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R34	1	47k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	C1, C2, C4, C13, C27	5	47u	PANASONIC_D															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R51, R52, R53, R54, R55, R56	6	5.6k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R27, R31	2	66.5k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10	10	68	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC1	1	74HC595D	SO16															8-bit SHIFT REGISTER, output latch					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	Q3	1	8MHz	HC49UP															CRYSTAL					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	F1, F2, F3, F4	4	FIDUCIAL1X2	FIDUCIAL-1X2															Fiducial Alignment Points					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC7	1	LM1117-3.3	SOT223															800mA and 1A Low Dropout (LDO) Positive Regulator					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC2	1	LM1117-3.3	TO252															800mA and 1A Low Dropout (LDO) Positive Regulator					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC6	1	LM4040B10	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	SW1	1	LP4OA1PBCT	LP4OA1PBCT																				
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	JP2	1	M05X2MINIJTAG	2X5-1.27															Header 5x2					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	JP3	1	M05X2PTH	AVR_ICSP															Header 5x2					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC3	1	MCP6002	SO08															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC4	1	MCP6004	SO14															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	Q1, Q2	2	MMBT3904	SOT23-BEC															NPN Transistror					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6																				
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC5	1	STM32F405RGT6	TQFP-10X10-64																				
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC9, IC10	2	TL072D	SO08															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	IC8	1	WM8731	SSOP28																				
+MMImodular/Modules	Cirrus/Cirrus BOM.pdf	BOM	LED1, LED2, LED3, LED4	4	WP59EGW	LED-BICOLOR-THROUGHHOLE-5MM																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	SW4, SW5	2		EVQ-Q2															SMT 6mm switch, EVQQ2 series					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	JP1	1		1X06															Header 6					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	SW2, SW3	2		TACTILE-PTH															Momentary Switch					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R61, R62	2	1.0k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R12, R15, R21, R24, R29, R32, R38, R39	8	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C3, C5, C8, C14, C15, C16, C17, C18, C23, C25, C26, C29, C30, C32, C34, C38, C39, C45, C46	19	100n	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R13, R14, R16, R17	4	10k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R18, R19, R20, R43, R44, R45	6	10kB	ALPS_POT_VERTICAL_PS																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C28, C31, C33, C35, C36, C37, C41	7	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C49	1	10u	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	Q4	1	12.288MHz	HC49UP															CRYSTAL					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R36	1	180k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C6, C7, C40, C42, C47, C48	6	18p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C9, C10, C11, C20, C21, C22	6	1n	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C12, C50	2	1u	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R40, R41	2	2.2k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C19, C24	2	2.2u	C0805															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R22, R23, R28, R33, R37	5	200k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C43, C44	2	220p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R57, R58	2	22k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R46, R47	2	3.3k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R25, R26, R35	3	33k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R48, R49, R50, R59	4	39k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R11	1	4.7	R1206															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R30	1	470	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R34	1	47k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	C1, C2, C4, C13, C27	5	47u	PANASONIC_D															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R51, R52, R53, R54, R55, R56	6	5.6k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R27, R31	2	66.5k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	R1, R2, R3, R4, R5, R6, R7, R8, R9, R10	10	68	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC1	1	74HC595D	SO16															8-bit SHIFT REGISTER, output latch					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	Q3	1	8MHz	HC49UP															CRYSTAL					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	F1, F2, F3, F4	4	FIDUCIAL1X2	FIDUCIAL-1X2															Fiducial Alignment Points					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC7	1	LM1117-3.3	SOT223															800mA and 1A Low Dropout (LDO) Positive Regulator					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC2	1	LM1117-3.3	TO252															800mA and 1A Low Dropout (LDO) Positive Regulator					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC6	1	LM4040B10	DBZ_R-PDSO-G3															PRECISION MICROPOWER SHUNT VOLTAGE REFERENCE					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	SW1	1	LP4OA1PBCT	LP4OA1PBCT																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	JP2	1	M05X2MINIJTAG	2X5-1.27															Header 5x2					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	JP3	1	M05X2PTH	AVR_ICSP															Header 5x2					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC3	1	MCP6002	SO08															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC4	1	MCP6004	SO14															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	Q1, Q2	2	MMBT3904	SOT23-BEC															NPN Transistror					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12	12	PJ301_THONKICONN6	WQP_PJ_301M6																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC5	1	STM32F405RGT6	TQFP-10X10-64																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC9, IC10	2	TL072D	SO08															OP AMP					
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	IC8	1	WM8731	SSOP28																				
+MMImodular/Modules	Cirrus/Cirrus BOM.xlsx	BOM	LED1, LED2, LED3, LED4	4	WP59EGW	LED-BICOLOR-THROUGHHOLE-5MM																				
+MMImodular/Modules	Cirrus/Cirrus.brd	board	Q3	1	8MHz	HC49UP	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C6, C7, C42, C40, C47, C48	6	18p	C0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	SW5, SW4	2		EVQ-Q2	4	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R17, R13, R16, R14	4	10k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C18, C25, C17, C14, C32, C8, C30, C16, C3, C23, C29, C34, C39, C46, C15, C38, C45, C5, C26	19	100n	C0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C12, C50	2	1u	C0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	JP2	1	M05X2MINIJTAG	2X5-1.27	0	10	yes			bottom														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC5	1	STM32F405RGT6	TQFP-10X10-64	64	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C24, C19	2	2.2u	C0805	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	JP1	1		1X06	0	6	yes			bottom														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC4	1	MCP6004	SO14	14	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R21, R24, R38, R39, R32, R29, R12, R15	8	100k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R25, R26, R35	3	33k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R22, R23, R37, R33, R28	5	200k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C10, C11, C20, C21, C22, C9	6	1n	C0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R34	1	47k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R36	1	180k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC6	1	LM4040B10	DBZ_R-PDSO-G3	3	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R30	1	470	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C1, C13, C4, C27, C2	5	47u	PANASONIC_D	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	JP3	1	M05X2PTH	AVR_ICSP	0	10	yes			bottom														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC8	1	WM8731	SSOP28	28	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C35, C36, C37, C41, C33, C49, C28, C31	8	10u	PANASONIC_B	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R53, R54, R55, R56, R52, R51	6	5.6k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	C43, C44	2	220p	C0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R50, R48, R59, R49	4	39k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC10, IC9	2	TL072D	SO08	8	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R62, R61	2	1.0k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R40, R41	2	2.2k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R43, R18, R19, R44, R20, R45	6	10kB	ALPS_POT_VERTICAL_PS	0	5	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R31, R27	2	66.5k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC3	1	MCP6002	SO08	8	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	SW1	1	LP4OA1PBCT	LP4OA1PBCT	0	8	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	Q1, Q2	2	MMBT3904	SOT23-BEC	3	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R2, R10, R9, R8, R7, R6, R5, R3, R4, R1	10	68	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	SW2, SW3	2		TACTILE-PTH	0	4	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	LED4, LED3, LED2, LED1	4	WP59EGW	LED-BICOLOR-THROUGHHOLE-5MM	0	3	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC1	1	74HC595D	SO16	16	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R47, R46	2	3.3k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R58, R57	2	22k	R0603	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC7	1	LM1117-3.3	SOT223	4	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	U$2	1		ROHS_BIG	0	0	no			bottom														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	F4, F1, F3, F2	4	FIDUCIAL1X2	FIDUCIAL-1X2	1	0	no			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	J8, J12, J7, J11, J3, J5, J6, J9, J4, J10, J1, J2	12	PJ301_THONKICONN6	WQP_PJ_301M6	0	3	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	IC2	1	LM1117-3.3	TO252	3	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	R11	1	4.7	R1206	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	Q4	1	12.288MHz	HC49UP	2	0	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.brd	board	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	FRAME3, FRAME1, FRAME4, FRAME2	4			0	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	Q3	1	8MHz	HC49UP	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C6, C7, C47, C48, C42, C40	6	18p	C0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	SW5, SW4	2		EVQ-Q2	4	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R17, R13, R16, R14	4	10k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C18, C25, C17, C14, C32, C8, C30, C29, C34, C23, C15, C39, C46, C38, C45, C5, C16, C3, C26	19	100n	C0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C12, C50	2	1u	C0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	JP2	1		2X5-1.27	0	10																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC5	1	STM32F405RGT6	TQFP-10X10-64	64	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C24, C19	2	2.2u	C0805	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	JP1	1		1X06	0	6																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC8	1		SSOP28	28	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C35, C49, C28, C31, C36, C37, C41, C33	8	10u	PANASONIC_B	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R40, R41	2	2.2k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	F4, F1, F3, F2	4		FIDUCIAL-1X2	1	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	Q4	1	12.288MHz	HC49UP	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC4	1	MCP6004	SO14	14	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R21, R24, R38, R39, R32, R29, R12, R15	8	100k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R25, R26, R35	3	33k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R22, R23, R37, R33, R28	5	200k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C10, C11, C20, C21, C22, C9	6	1n	C0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R34	1	47k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R36	1	180k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R43, R18, R19, R44, R20, R45	6	10kB	ALPS_POT_VERTICAL_PS	0	5																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R31, R27	2	66.5k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC3	1	MCP6002	SO08	8	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R53, R54, R55, R56, R52, R51	6	5.6k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C43, C44	2	220p	C0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R50, R48, R59, R49	4	39k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC10, IC9	2		SO08	8	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R62, R61	2	1.0k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R47, R46	2	3.3k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R58, R57	2	22k	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	J8, J12, J7, J11, J3, J5, J6, J9, J4, J10, J1, J2	12		WQP_PJ_301M6	0	3																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	SW1	1		LP4OA1PBCT	0	8																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	Q1, Q2	2	MMBT3904	SOT23-BEC	3	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R2, R10, R9, R8, R7, R6, R5, R3, R4, R1	10	68	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	SW2, SW3	2		TACTILE-PTH	0	4																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	LED4, LED3, LED2, LED1	4	WP59EGW	LED-BICOLOR-THROUGHHOLE-5MM	0	3																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC1	1		SO16	16	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC6	1	LM4040B10	DBZ_R-PDSO-G3	3	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R30	1	470	R0603	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	C1, C13, C4, C27, C2	5	47u	PANASONIC_D	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	JP3	1		AVR_ICSP	0	10																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC7	1	LM1117-3.3	SOT223	4	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	IC2	1	LM1117-3.3	TO252	3	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	R11	1	4.7	R1206	2	0																		
+MMImodular/Modules	Cirrus/Cirrus.sch	schematic	VR1	1	50kA	DUAL_9MM_SNAP-IN_POT	0	8																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	C1, C2	2	100uF	E3,5-8	0	2	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	IC1	1	7805	TO252	3	0	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	U$1, U$2	2	2.1MMJACKTHM	PJ-102A	0	3	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	U$10, U$11, U$12, U$13, U$14, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$15	13	POWER	POWER_16	0	16	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	J1, J2	2		SCREWTERMINAL-3.5MM-3	0	3	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	+12V, -12V, +5V	3		LED3MM	0	2	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	R1, R2, R3	3	1k	R0805	2	0	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	C3	1	0.33uF	C0805	2	0	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.brd	board	C4	1	0.1uF	C0805	2	0	yes			top														
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	U$1, U$2	2		PJ-102A	0	3																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11, U$12, U$13, U$14, U$15	13		POWER_16	0	16																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	C1, C2	2	100uF	E3,5-8	0	2																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	IC1	1	7805	TO252	3	0																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	J1, J2	2		SCREWTERMINAL-3.5MM-3	0	3																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	+12V, -12V, +5V	3		LED3MM	0	2																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	R1, R2, R3	3	1k	R0805	2	0																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	C3	1	0.33uF	C0805	2	0																		
+MMImodular/Modules	DDB Power Supply/DDB Power Supply.sch	schematic	C4	1	0.1uF	C0805	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	SV1		1	EURO_PWR_HEADER_FAT															Power Header					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	Bi-Color	LED3MM															Bi-Color LED (Red/Green or Red/Blue)					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	C3, C4, C5, C6, C7, C8, C9, C10, C14, C15, C16, C17, C18, C19, C20, C21	16	0.1uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	R1, R2, R3, R4, R5, R6, R7, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R42, R43, R44, R45, R46, R47, R48, R50, R54, R55, R56, R57, R58, R59, R60, R61, R62, R63, R64, R65, R66, R67, R68, R69	45	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	R8, R9, R10, R11, R49, R51, R52, R53	8	10k	ALPS_POT_VERTICAL_PS															Potentiometer, Alpha Style					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	C1, C12	2	10uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	R26, R28, R30, R32, R70, R72, R74, R76	8	150k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	R34, R35, R36, R37, R38, R39, R40, R41, R78, R79, R80, R81, R82, R83, R84, R85	16	1k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	C2, C13, C23	3	1uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	C25, C26, C27, C28, C29, C30, C31, C32	8	22p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	C24	1	4.7uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	IC1	1	LDL1117S50R	SOT223															Positive VOLTAGE REGULATOR					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	U1, U2, U3, U4, U9, U10, U11, U12, U13, U14, U15, U16, U21, U22, U23, U24	16	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.pdf	BOM	U5, U6, U7, U8, U17, U18, U19, U20	8	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	SV1	1		EURO_PWR_HEADER_FAT															Power Header					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8	Bi-Color	LED3MM															Bi-Color LED (Red/Green or Red/Blue)					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	C3, C4, C5, C6, C7, C8, C9, C10, C14, C15, C16, C17, C18, C19, C20, C21	16	0.1uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	R1, R2, R3, R4, R5, R6, R7, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R42, R43, R44, R45, R46, R47, R48, R50, R54, R55, R56, R57, R58, R59, R60, R61, R62, R63, R64, R65, R66, R67, R68, R69	45	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	R8, R9, R10, R11, R49, R51, R52, R53	8	10k	ALPS_POT_VERTICAL_PS															Potentiometer, Alpha Style					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	C1, C12	2	10uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	R26, R28, R30, R32, R70, R72, R74, R76	8	150k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	D1, D2	2	1N5819HW	SOD123															DIODE					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	R34, R35, R36, R37, R38, R39, R40, R41, R78, R79, R80, R81, R82, R83, R84, R85	16	1k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	C2, C13, C23	3	1uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	C25, C26, C27, C28, C29, C30, C31, C32	8	22p	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	C24	1	4.7uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	IC1	1	LDL1117S50R	SOT223															Positive VOLTAGE REGULATOR					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	U1, U2, U3, U4, U9, U10, U11, U12, U13, U14, U15, U16, U21, U22, U23, U24	16	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Octaverter/Octaverter Rev 5 BOM.xlsx	BOM	U5, U6, U7, U8, U17, U18, U19, U20	8	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	C25, C27, C28, C29, C30, C31, C32, C26	8	22p	C0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	C24	1	4.7uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	C15, C16, C17, C18, C19, C4, C5, C6, C7, C8, C10, C9, C21, C20, C14, C3	16	0.1uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	C12, C1	2	10uF	PANASONIC_B	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	C2, C23, C13	3	1uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	D2, D1	2	1N5819HW	SOD123	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	IC1	1	LDL1117S50R	SOT223	4	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	U1, U2, U3, U4, U13, U14, U15, U16, U9, U10, U11, U12, U21, U22, U23, U24	16	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2	yes			top														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	R1, R3, R17, R23, R4, R18, R15, R25, R42, R57, R65, R19, R43, R59, R67, R44, R60, R68, R45, R61, R69, R5, R12, R20, R6, R13, R22, R7, R14, R24, R46, R54, R64, R50, R58, R66, R47, R55, R62, R48, R56, R63, R2, R16, R21	45	100k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	R35, R39, R36, R37, R40, R41, R78, R82, R79, R83, R34, R80, R81, R84, R85, R38	16	1k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	R28, R30, R32, R70, R72, R74, R76, R26	8	150k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	SV1	1		EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	U6, U5, U7, U8, U19, U17, U20, U18	8	TL074	SO14	14	0	yes			bottom														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.brd	board	R8, R9, R10, R11, R49, R51, R52, R53	8	10k	ALPS_POT_VERTICAL_PS	0	5	yes			top														
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	U1, U2, U9, U10, U3, U4, U11, U12, U13, U14, U21, U22, U15, U16, U23, U24	16		WQP-PJ301M-12_JACK	0	3																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	U6, U5, U7, U8, U19, U17, U20, U18	8	TL074	SO14	14	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	R1, R15, R19, R2, R16, R21, R3, R17, R23, R4, R18, R25, R42, R57, R65, R43, R59, R67, R44, R60, R68, R45, R61, R69, R5, R12, R20, R6, R13, R22, R7, R14, R24, R46, R54, R64, R50, R58, R66, R47, R55, R62, R48, R56, R63	45	100k	R0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	R34, R38, R35, R39, R36, R37, R40, R41, R78, R82, R79, R83, R80, R81, R84, R85	16	1k	R0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	R26, R28, R30, R32, R70, R72, R74, R76	8	150k	R0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	R8, R9, R10, R11, R49, R51, R52, R53	8	10k	ALPS_POT_VERTICAL_PS	0	5																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	C25, C26, C27, C28, C29, C30, C31, C32	8	22p	C0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8	8		LED3MM	0	2																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	C14, C3, C15, C16, C17, C18, C19, C4, C5, C6, C7, C8, C10, C9, C21, C20	16	0.1uF	C0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	C12, C1	2	10uF	PANASONIC_B	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	C2, C23, C13	3	1uF	C0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	IC1	1	LDL1117S50R	SOT223	4	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	C24	1	4.7uF	C0603	2	0																		
+MMImodular/Modules	Octaverter/Octaverter Rev 5.sch	schematic	D2, D1	2	1N5819HW	SOD123	2	0																		
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.brd	board	IN1, IN2, IN3, IN4, IN5, MIX_OUT	6		INSTRUO_S_JACK_SMALL2	0	3	yes			top														
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.brd	board	OUT1, OUT2, OUT3, OUT4, OUT5	5		INSTRUO_S_JACK_S2_INV	0	3	yes			top														
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.brd	board	R1, R2, R3, R4, R5, MIX	6	B10k	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top														
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.brd	board	R6, R7, R8, R9, R10	5	100k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.sch	schematic	R1, R2, R3, R4, R5, MIX	6	B10k	OG-POTS_ALPS_POT_VERTICAL	0	5																		
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.sch	schematic	IN1, IN2, IN3, IN4, IN5, MIX_OUT	6		INSTRUO_S_JACK_SMALL2	0	3																		
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.sch	schematic	OUT1, OUT2, OUT3, OUT4, OUT5	5		INSTRUO_S_JACK_S2_INV	0	3																		
+MMImodular/Modules	Passive Attenuator/Quick Mix/Quick Mix.sch	schematic	R6, R7, R8, R9, R10	5	100k	R0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	R1, R2, R3, R4, R5, R9, R10, R11, R12, R13		100k	R0603																	0.001			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	R6, R7, R14, R15		10k	R0603																	0.001			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	R8, R16		51R	R0603																	0.01			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	C3, C4		1uF	C0805																	0.1			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	C5, C6		0.1uF	C0603																	0.1			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	C1, C2		10pF	C0603																	0.05			
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	D1, D2		1N5819HW	SOD123																				
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	U1		OPA4172	SO14																				
+MMImodular/Modules	Planks/Planks_Rev2 BOM.xlsx	BOM	IN_A1, IN_A2, IN_A3, IN_A4, IN_B1, IN_B2, IN_B3, IN_B4, OUT_A, OUT_B		Thonkiconn	Thonkiconn																				
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	C1, C2	2	10p	C0603	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	C3, C4	2	1uF	C0805	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	C5, C6	2	.1uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	D1, D2	2	1N5819HW	SOD123	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	IN_A1, IN_A2, IN_A3, IN_A4, IN_B1, IN_B2, IN_B3, IN_B4, OUT_A, OUT_B	10	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	R1, R10, R11, R12, R13, R2, R3, R4, R5, R9	10	100k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	R14, R15, R6, R7	4	10k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	R16, R8	2	51R	R0603	2	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	SV1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.brd	board	U1	1	OPA4172	SO14	14	0	yes			bottom														
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	U1	1	OPA4172	SO14	14	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	IN_A1, IN_A2, IN_A3, IN_A4, OUT_A, IN_B1, IN_B2, IN_B3, IN_B4, OUT_B	10		WQP-PJ301M-12_JACK	0	3																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	R1, R2, R3, R4, R5, R9, R10, R11, R12, R13	10	100k	R0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	R6, R7, R14, R15	4	10k	R0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	C1, C2	2	10p	C0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	R8, R16	2	51R	R0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	C3, C4	2	1uF	C0805	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	C5, C6	2	.1uF	C0603	2	0																		
+MMImodular/Modules	Planks/Planks_Rev2.sch	schematic	D1, D2	2	1N5819HW	SOD123	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	1.4K, 1K, 200, 2K, 3.5K, 350, 500, 700, <100, >7K, IN, SUM_OUT	12	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C1, C2, C20, C34, C37, C6	6	100pF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C10, C12, C31, C33	4	.022uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C11, C19, C21, C22, C24, C35	6	.0022uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C13, C15, C28, C30, C8	5	.01uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C14, C26	2	910pF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C16, C18, C25, C27, C32	5	.0047uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C17, C23	2	470pF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C29, C5	2	.0015uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C3, C7, C9	3	.047uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C36, C55	2	0.47uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C38, C39	2	47uF	PANASONIC_D	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C4	1	.22uF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C40, C41	2	10uF	PANASONIC_B	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	C42, C43, C44, C45, C46, C47, C48, C49, C50, C51	10	100nF	C0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	D1, D2	2	1N5819	SOD123	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R1, R2, R3, R4, R5, R51, R53, R54, R55, R56, R57, R59, R60, R62, R63, R66	16	33k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R10, R19, R20, R25, R35, R37, R46	7	150k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R11, R15, R22, R23, R27, R42, R47, R48, R49, R50, R67	11	220	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R12, R16, R18, R24, R32, R34, R36, R38, R6	9	15k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R13, R33	2	68k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R14, R43	2	100k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R17, R39	2	91k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R21, R26, R41, R44, R45	5	180k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R28, R40	2	330	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R29	1	1.5k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R30	1	6.8k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R31	1	220k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R52, R58	2	39k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R61, R7, R8, R9	4	56k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R64	1	65k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R65	1	4.7k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	R69, R70, R71, R72, R73, R74, R75, R76, R77, R78	10	10k	R0603	2	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	U16, U2, U5	3	TL072	SO08	8	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	U3, U4	2	TL074	SO14	14	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	VR1, VR11, VR13, VR15, VR3, VR5, VR7, VR9	8	100k	RJ9W	0	3	yes			top														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	VR1.4K, VR100, VR1K, VR200, VR2K, VR3.5K, VR350, VR500, VR700, VR7K	10	Value	ALPHA_ILL_FADER_20MM_REV2	0	6	yes			top														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	VR10, VR12, VR14, VR16, VR2, VR4, VR6, VR8	8	20k	RJ9W	0	3	yes			top														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 (Updated).brd	board	JP2	1		2X05_SMT	10	0	yes			bottom														
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	JP2		1	2X05_SMT															PIN HEADER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C5, C29	2	.0015uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C11, C19, C21, C22, C24, C35	6	.0022uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C16, C18, C25, C27, C32	5	.0047uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C8, C13, C15, C28, C30	5	.01uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C10, C12, C31, C33	4	.022uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C3, C7, C9	3	.047uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C4	1	.22uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C36, C55	2	.47uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R29	1	1.5k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R14, R43	2	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	VR1, VR3, VR5, VR7, VR9, VR11, VR13, VR15	8	100k	RJ9W															POTENTIOMETER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C42, C43, C44, C45, C46, C47, C48, C49, C50, C51	10	100nF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C1, C2, C6, C20, C34, C37	6	100pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R69, R70, R71, R72, R73, R74, R75, R76, R77, R78	10	10k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C40, C41	2	10uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R10, R19, R20, R25, R35, R37, R46	7	150k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R6, R12, R16, R18, R24, R32, R34, R36, R38	9	15k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R21, R26, R41, R44, R45	5	180k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	D1, D2	2	1N5819	SOD123															DIODE					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	VR2, VR4, VR6, VR8, VR10, VR12, VR14, VR16	8	20k	RJ9W															POTENTIOMETER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R11, R15, R22, R23, R27, R42, R47, R48, R49, R50, R67	11	220	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R31	1	220k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R28, R40	2	330	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R1, R2, R3, R4, R5, R51, R53, R54, R55, R56, R57, R59, R60, R62, R63, R66	16	33k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R52, R58	2	39k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R65	1	4.7k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C17, C23	2	470pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C38, C39	2	47uF	PANASONIC_D															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R7, R8, R9, R61	4	56k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R30	1	6.8k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R64	1	65k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R13, R33	2	68k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	C14, C26	2	910pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	R17, R39	2	91k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	1.4K, 1K, 2K, 3.5K, 200, 350, 500, 700, <100, >7K, IN, SUM_OUT	12	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	U2, U5, U16	3	TL072	SO08															Generic Dual Op Amp					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	U3, U4	2	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.pdf	BOM	VR1.4K, VR1K, VR2K, VR3.5K, VR7K, VR100, VR200, VR350, VR500, VR700	10	Value	ALPHA_ILL_FADER_20MM_REV2															20mm Alpha Illuminated Fader					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	JP2	1		2X05_SMT															PIN HEADER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C5, C29	2	.0015uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C11, C19, C21, C22, C24, C35	6	.0022uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C16, C18, C25, C27, C32	5	.0047uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C8, C13, C15, C28, C30	5	.01uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C10, C12, C31, C33	4	.022uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C3, C7, C9	3	.047uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C4	1	.22uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C36, C55	2	.47uF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R29	1	1.5k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R14, R43	2	100k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	VR1, VR3, VR5, VR7, VR9, VR11, VR13, VR15	8	100k	RJ9W															POTENTIOMETER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C42, C43, C44, C45, C46, C47, C48, C49, C50, C51	10	100nF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C1, C2, C6, C20, C34, C37	6	100pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R69, R70, R71, R72, R73, R74, R75, R76, R77, R78	10	10k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C40, C41	2	10uF	PANASONIC_B															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R10, R19, R20, R25, R35, R37, R46	7	150k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R6, R12, R16, R18, R24, R32, R34, R36, R38	9	15k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R21, R26, R41, R44, R45	5	180k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	D1, D2	2	1N5819	SOD123															DIODE					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	VR2, VR4, VR6, VR8, VR10, VR12, VR14, VR16	8	20k	RJ9W															POTENTIOMETER					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R11, R15, R22, R23, R27, R42, R47, R48, R49, R50, R67	11	220	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R31	1	220k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R28, R40	2	330	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R1, R2, R3, R4, R5, R51, R53, R54, R55, R56, R57, R59, R60, R62, R63, R66	16	33k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R52, R58	2	39k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R65	1	4.7k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C17, C23	2	470pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C38, C39	2	47uF	PANASONIC_D															POLARIZED CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R7, R8, R9, R61	4	56k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R30	1	6.8k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R64	1	65k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R13, R33	2	68k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	C14, C26	2	910pF	C0603															CAPACITOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	R17, R39	2	91k	R0603															RESISTOR, American symbol					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	1.4K, 1K, 2K, 3.5K, 200, 350, 500, 700, <100, >7K, IN, SUM_OUT	12	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	U2, U5, U16	3	TL072	SO08															Generic Dual Op Amp					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	U3, U4	2	TL074	SO14															Generic Quad Op Amp					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1 BOM.xlsx	BOM	VR1.4K, VR1K, VR2K, VR3.5K, VR7K, VR100, VR200, VR350, VR500, VR700	10	Value	ALPHA_ILL_FADER_20MM_REV2															20mm Alpha Illuminated Fader					
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	IN, <100, 200, 350, 500, 700, 1K, 1.4K, 2K, 3.5K, >7K, SUM_OUT	12		WQP-PJ301M-12_JACK	0	3																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	U2, U5, U16	3	TL072	SO08	8	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R1, R2, R3, R4, R5, R51, R53, R54, R55, R56, R57, R59, R60, R62, R63, R66	16	33k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R6, R12, R16, R18, R24, R32, R34, R36, R38	9	15k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C1, C2, C6, C34, C20, C37	6	100pF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	U3, U4	2	TL074	SO14	14	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R7, R8, R9, R61	4	56k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C3, C7, C9	3	.047uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C4	1	.22uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C5, C29	2	.0015uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R10, R19, R20, R25, R35, R37, R46	7	150k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R11, R15, R22, R23, R27, R42, R47, R48, R49, R50, R67	11	220	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C8, C13, C15, C28, C30	5	.01uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R13, R33	2	68k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	VR1, VR3, VR5, VR7, VR9, VR11, VR13, VR15	8	100k	RJ9W	0	3																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	VR2, VR4, VR6, VR8, VR10, VR12, VR14, VR16	8	20k	RJ9W	0	3																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R14, R43	2	100k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C10, C12, C31, C33	4	.022uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C11, C19, C21, C22, C24, C35	6	.0022uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R17, R39	2	91k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C14, C26	2	910pF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R21, R26, R41, R44, R45	5	180k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C16, C18, C25, C27, C32	5	.0047uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C17, C23	2	470pF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R28, R40	2	330	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R30	1	6.8k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R31	1	220k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R29	1	1.5k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	VR100, VR200, VR350, VR500, VR700, VR1K, VR1.4K, VR2K, VR3.5K, VR7K	10	Value	ALPHA_ILL_FADER_20MM_REV2	0	6																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R52, R58	2	39k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C36	1	0.47uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R64	1	65k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R65	1	4.7k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C38, C39	2	47uF	PANASONIC_D	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C40, C41	2	10uF	PANASONIC_B	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C42, C43, C44, C45, C46, C47, C48, C49, C50, C51	10	100nF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	D1, D2	2	1N5819	SOD123	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	R69, R70, R71, R72, R73, R74, R75, R76, R77, R78	10	10k	R0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	C55	1	.47uF	C0603	2	0																		
+MMImodular/Modules	Two Nine Five/Two Nine Five Rev 1.sch	schematic	JP2	1		2X05_SMT	10	0																		
+MMImodular/Modules	USBPower/USBPower.brd	board	U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8	8	POWER	POWER_16	0	16	yes			top														
+MMImodular/Modules	USBPower/USBPower.brd	board	R1, R2, R3	3	2k	7MM_RESISTOR	0	2	yes			top														
+MMImodular/Modules	USBPower/USBPower.brd	board	+12, -12, 5V	3		LED3MM	0	2	yes			top														
+MMImodular/Modules	USBPower/USBPower.brd	board	C1	1	47uf 16v	050_020	0	2	yes			top														
+MMImodular/Modules	USBPower/USBPower.brd	board	X1	1	PN61729-S	PN61729-S	0	6	yes			top														
+MMImodular/Modules	USBPower/USBPower.brd	board	U$9	1	DKM-10	1X1	0	6	yes			top														
+MMImodular/Modules	USBPower/USBPower.sch	schematic	U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8	8		POWER_16	0	16																		
+MMImodular/Modules	USBPower/USBPower.sch	schematic	R1, R2, R3	3	2k	7MM_RESISTOR	0	2																		
+MMImodular/Modules	USBPower/USBPower.sch	schematic	+12, -12, 5V	3		LED3MM	0	2																		
+MMImodular/Modules	USBPower/USBPower.sch	schematic	C1	1	47uf 16v	050_020	0	2																		
+MMImodular/Modules	USBPower/USBPower.sch	schematic	X1	1		PN61729-S	0	6																		
+MMImodular/Modules	USBPower/USBPower.sch	schematic	U$9	1		1X1	0	6																		

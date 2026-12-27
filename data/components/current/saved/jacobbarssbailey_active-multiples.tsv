@@ -1,0 +1,14 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+jacobbarssbailey/active-multiples	hardware/active-multiples.brd	board	A, B, A1, A2, A3, B1, B2, B3	8	AUDIO-JACKINLINE	ERTHENVAR-JACK-INLINE	0	3	yes			bottom														
+jacobbarssbailey/active-multiples	hardware/active-multiples.brd	board	POWER	1	POWER_SIMPLE10	POWER_10	0	10	yes			top														
+jacobbarssbailey/active-multiples	hardware/active-multiples.brd	board	IC1, IC2, IC3	3	TL072TSSOP	TSSOP8	8	0	yes			top														
+jacobbarssbailey/active-multiples	hardware/active-multiples.brd	board	DC1, DC2, DC3, DC4, DC5, DC6	6	100n	0603-CAP	2	0	yes			top														
+jacobbarssbailey/active-multiples	hardware/active-multiples.brd	board	A->B	1		PAD-JUMPER-2-NC_BY_TRACE_NO_SILK	2	0	yes			top														
+jacobbarssbailey/active-multiples	hardware/active-multiples.sch	schematic	A, A1, A2, A3, B, B1, B2, B3	8	AUDIO-JACKINLINE	ERTHENVAR-JACK-INLINE	0	3																		
+jacobbarssbailey/active-multiples	hardware/active-multiples.sch	schematic	POWER	1		POWER_10	0	10																		
+jacobbarssbailey/active-multiples	hardware/active-multiples.sch	schematic	IC1, IC2, IC3	3		TSSOP8	8	0																		
+jacobbarssbailey/active-multiples	hardware/active-multiples.sch	schematic	DC1, DC2, DC3, DC4, DC5, DC6	6	100n	0603-CAP	2	0																		
+jacobbarssbailey/active-multiples	hardware/active-multiples.sch	schematic	A->B	1		PAD-JUMPER-2-NC_BY_TRACE_NO_SILK	2	0																		
+jacobbarssbailey/active-multiples	panel/panel.brd	board	U$1	1	MOUNTPLATED	MOUNTING-FIRST-PLATED	0	1	yes			bottom														
+jacobbarssbailey/active-multiples	panel/panel.brd	board	U$2	1	MOUNTPLATED	MOUNTING-FIRST-PLATED	0	1	yes			top														
+jacobbarssbailey/active-multiples	panel/panel.sch	schematic	U$1, U$2	2	MOUNTPLATED	MOUNTING-FIRST-PLATED	0	1																		

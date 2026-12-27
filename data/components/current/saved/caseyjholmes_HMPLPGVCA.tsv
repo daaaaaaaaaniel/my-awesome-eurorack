@@ -1,0 +1,26 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	C1	1	.1uf	C0805K	2	0	yes			bottom														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	CV_ATT	1	B100K	9MM_SNAP-IN_POT	0	5	yes			top														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	J1, J2, J3	3	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	R1	1	24.9k	R0805	2	0	yes			bottom														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	R2	1	10k	R0805	2	0	yes			bottom														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	SW1	1	T-80-T-SPDT-ON-OFF-ON	M9040P	0	3	yes			top														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.brd	board	VACTROL	1	VACTROL	VACTROL_4PIN_VTL5C	0	4	yes			top														
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	FRAME1	1			0	0																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	VACTROL	1	VACTROL	VACTROL_4PIN_VTL5C	0	4																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	J1, J2, J3	3		WQP-PJ301M-12_JACK	0	3																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	SW1	1		M9040P	0	3																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	CV_ATT	1	B100K	9MM_SNAP-IN_POT	0	5																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	R1	1	24.9k	R0805	2	0																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	R2	1	10k	R0805	2	0																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA.sch	schematic	C1	1	.1uf	C0805K	2	0																		
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	C1	1	.1uf	C0805K															CAPACITOR, American symbol					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	R2	1	10k	R0805															RESISTOR, American symbol					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	R1	1	24.9k	R0805															RESISTOR, American symbol					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	CV_ATT	1	B100K	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style, with a connection to the metal chassis for grounding					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	SW1	1	T-80-T-SPDT-ON-OFF-ON	M9040P																				
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	J1, J2, J3	3	THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/HMLPGVCA.txt	BOM	VACTROL	1	VACTROL	VACTROL_4PIN_VTL5C															4 Pin Vactrol Resistive Photocoupler					
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/PnP_HMLPGVCA_back.txt	placement file	C1	1	.1uf	C0805K																				
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/PnP_HMLPGVCA_back.txt	placement file	R1	1	24.9k	R0805																				
+caseyjholmes/HMPLPGVCA	HMLPGVCA_PCB_GERBERS_2023-05-27.zip!CAMOutputs/Assembly/PnP_HMLPGVCA_back.txt	placement file	R2	1	10k	R0805																				

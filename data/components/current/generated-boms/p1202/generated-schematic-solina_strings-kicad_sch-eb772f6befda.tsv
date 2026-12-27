@@ -1,0 +1,36 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	3	R21, R18, R13	49K9	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	4	R9, R14, R7, R19	100K	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	H17	H17	Synth:PinHeader_1x08_P2.54mm_Vertical	panel hardware	THT																	Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	Q1	2N3904	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																	0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	6	R17, R16, R22, R11, R12, R20	24K9	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	U1, U6	TL074	Package_DIP:DIP-14_W7.62mm_Socket_LongPads	chip	THT																	Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	3	R4, R6, R5	1K	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	H18	H18	Synth:PinSocket_1x08_P2.54mm_Vertical	panel hardware	THT																	Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	3	C6, C5, C12	0.1uF	Capacitor_THT:C_Rect_L4.6mm_W2.0mm_P2.50mm_MKS02_FKP02	other	THT																	Unpolarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	D4	1N4148	Synth:D_DO-35_SOD27_P7.62mm_Horizontal	other	THT																	100V 0.15A standard switching diode, DO-35								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	D2, D1	1N5819	Synth:D_DO-41_SOD81_P10.16mm_Horizontal	other	THT																	40V 1A Schottky Barrier Rectifier Diode, DO-41								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	A1	Arduino_Nano_v3.x	Module:Arduino_Nano	accessory	unknown																	Arduino Nano v3.x								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	3	RV4, RV1, RV3	B100K	Synth:Potentiometer_TT_P0915N	panel hardware	THT																	Potentiometer								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	R2, R1	10R	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	3	U5, U7, U4	MCP6004	Package_DIP:DIP-8_W7.62mm_Socket_LongPads	chip	THT																	1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	C4, C3	100nF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm	other	THT																	Polarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	U3	MCP6002-xMC	Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm	chip	SMD																	1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	C8	33nF		other	unknown																	Unpolarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	J2, J4	OUTPUT	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	C2, C1	47uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	other	THT																	Polarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	J7	GATE_IN	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	C9	10uF	Capacitor_THT:CP_Radial_D6.3mm_P2.50mm	other	THT																	Polarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	RV6, RV5	B10K	Synth:Potentiometer_TT_P0915N	panel hardware	THT																	Potentiometer								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	R8	470R	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	R10, R15	200K	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	J3	PWR	Synth:IDC-Header_2x08_P2.54mm_Vertical	panel hardware	THT																									no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	2	C10, C11	1nF	Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm	other	THT																	Unpolarized capacitor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	J5	ENV_1	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	J6	PITCH_1	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	D5	LED	Synth:LED_D3.0mm	panel hardware	THT																	Light emitting diode								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	U2	L78L05_SOT89	Package_TO_SOT_SMD:SOT-89-3	chip	SMD																	Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	R3	680R	Synth:R_Default (DIN0207)	other	THT																	Resistor								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	D3	LED	Synth:LED_D5.0mm (center Aligned)	panel hardware	THT																	Light emitting diode								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	J1	V/OCT_IN	Synth:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	panel hardware	THT																	Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)								no			
+p1202	modules/clones/2-solina/kiCad/solina_strings.kicad_sch	schematic	1	C7	100nF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm	other	THT																	Unpolarized capacitor								no			

@@ -1,0 +1,43 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p931	Wizard/schematics/Wizard.brd	board	3	JP10, JP8, JP3		1X05	panel hardware	THT			0	5	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	JP7, JP6		1X04	panel hardware	THT			0	4	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	6	R25, R21, R29, R23, R41, R42	5k1	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	4	R34, R36, R33, R35	22R	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	JP5		1X03	panel hardware	THT			0	3	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	JP4		1X02	panel hardware	THT			0	2	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	9	R22, R27, R28, R24, R31, R32, R12, R17, R18	1k	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	BOOT		1X03	panel hardware	THT			0	3	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	R7, R8	10k	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	R15, R13	560R	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	3	R14, R16, R3	100R	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	5	R6, R5, R37, R38, R1	100k	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	R26, R30	2k	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	4	C3, C17, C18, C4	220p C0G	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	4	C6, C9, C11, C5	2n2 C0G	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	3	JP9, JP11, JP14		1X06	panel hardware	THT			0	6	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	C10, C12	4n7 C0G	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	C23, C16	100n	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	C8	100n 16v	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	C7	10u	153CLV-0405	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	5	C13, C21, C14, C15, C22	22u	CPOL-5	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	X2, X1	1503_09	1503_09	unknown	THT			0	5	yes			bottom							OC_FARNELL: 1243244										yes			
+p931	Wizard/schematics/Wizard.brd	board	5	P3, P5, P2, P4, P1	POT-ALPS-RK09L1140	POT-ALPS-RK09L1140	panel hardware	THT			0	5	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	IC1	TS924	SO14	chip	SMD			14	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	C1, C2	1u	153CLV-0405	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	C19, C20	1n C0G	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	5	SW1, SW2, SW3, SW4, SW5		B3F-10XX	panel hardware	THT			0	4	yes			top		B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542										yes			
+p931	Wizard/schematics/Wizard.brd	board	2	JP2, JP1		JST-5-PTH-VERT	panel hardware	THT			0	5	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	D1	S1J	SMA-DIODE	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	J7	POWER_JACK	DC_JACK_SLOT	panel hardware	THT			0	3	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	6	J2, J3, J1, J4, J6, J5	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	R2	1M	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	T1	BC846	SOT23	other	SMD			3	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	D2, D3	BAT54S	SOT23	other	SMD			3	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	2	R39, R40	220R	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	U1		614104190121	other	THT			0	6	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	LED1	MULTICOMP_703-1028	RGB-LED-703-1028	panel hardware	SMD			4	0	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	3	R9, R10, R11	510R	0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	U2	LM7805	REG_S9V11F5	other	THT			0	3	yes			top																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	U3	MIC2005	SOT23-6	chip	SMD			6	0	yes			bottom							OC_FARNELL: 2509882										yes			
+p931	Wizard/schematics/Wizard.brd	board	2	C24, C25	10u	C0603	other	SMD			2	0	yes			bottom																	yes			
+p931	Wizard/schematics/Wizard.brd	board	1	VBUS		1X02	panel hardware	THT			0	2	yes			top																	yes			

@@ -1,0 +1,29 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R1 R38 R39 R46 R47	5	330Ω	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R2 R6 R7 R8 R13 R25 R26 R29 R30 R33 R34 R36 R37	13	100k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R3	1	200k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R4 R5 R27 R31 R32 R35	6	33k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R9 R12	2	300k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R10 R11 R15 R18	4	12k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R14 R19	2	75k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R16 R17 R20 R21 R22 R50	6	1k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	R23 R24	2	10k	0805															Resistor					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	C1 C4 C20 C22 C23 C25	6	4.7n	0805															Capacitor (ceramic)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	C2 C3 C5 C6 C7 C10 C11 C16 C17 C18 C19 C21 C24 C26 C27 C28 C29 C31 C32 C33 C34	21	100n	0805															Capacitor (ceramic)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	C12 C13	2	220p	0805															Capacitor (ceramic)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	C14 C15	2	100p	0805															Capacitor (ceramic)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	ASSIGN_CV DECAY_CV EFFECT_CV F1_CV F2_CV TUNE_CV	6	PJ301M	THT															3.5 mm mono jack, CV inputs (Thonkiconn PJ301M-12 style)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U18	1	OUTL	THT															3.5 mm mono jack, audio					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U19	1	OUTR	THT															3.5 mm mono jack, audio					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U30	1	INR	THT															3.5 mm mono jack, audio					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U54	1	INL	THT															3.5 mm mono jack, audio					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	M_IN M_OUT	2	PJ366ST	THT															3.5 mm stereo TRS jack (MIDI)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U1 U2	2	TL072CM/TR	SOIC-8								TL072CM/TR	C5310783						Dual JFET op-amp, ±12 V					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	0 1 2	3	MCP6002T-E/SN	SOIC-8								MCP6002T-E/SN	C125816						Dual op-amp, rail-to-rail, 3.3 V					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	FPC1	1	1.0-B-30PBG	SMD								1.0-B-30PBG	C2914061						FPC connector, 30 pins, 1.0 mm pitch					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	S1	1	D6C90_F1_LFS	THT								D6C90 F1 LFS							C&K D6 series tactile switch (blue GATE / FUNC button)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	LD1 LD2 LD3 LD4	4	LEDSQR2X5	THT															LED, 2×5 mm rectangular					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	ATT DECAY EFFECT F1 F2 LEVELS OCT TUNE	8	T18 alpha 9mm	THT															Potentiometer, Alpha 9 mm vertical, T18 knurled shaft					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	U3	1	2.54-3P ZZDK	THT								2.54-3P ZZDK	C18185650						Power connector, 3 pins, 2.54 mm					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	SW1	1	Rotary Encoder	THT															Rotary encoder with push switch (EC11, 20 detents)					
+Gianducaconte/algoradix-hardware	bom/interface-board-bom.csv	BOM	D1	1	LM4040DBZ-2.0	SOT-23								LM4040DBZ-2.0							Shunt voltage reference 2.0 V					

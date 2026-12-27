@@ -1,0 +1,43 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/PolivoksVCF	PolivoksVCF.brd	board	C1	1	220n	C050-045X075	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	C10, C9	2	10u	E2,5-5	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	C2	1	100n	C050-025X075	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	C3, C4, C5	3	100p	C025-025X050	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	C7, C8	2	100n	C025-025X050	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	D1, D2	2	1N4001	D-5	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	IC1	1	TL072P	DIL08	0	8	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	IC2, IC3	2	LM4250P	DIL08	0	8	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	JP1	1	Eurorack PSU conn	2X05	0	10	yes			bottom														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R1, R2, R5	3	B10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R10, R11, R14	3	47k	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R12, R13, R24	3	1k	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R15, R16	2	1M	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R17	1	B100k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R18	1	33k	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R20, R22, R3, R4, R7, R9	6	100k	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R6	1	10k	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	R8	1	3k3	0207/2V	0	2	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	S1	1	TL36PO	TL3XPO	0	3	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	CV1, CV2, AU_IN, AU_OUT	4	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/PolivoksVCF	PolivoksVCF.brd	board	T1	1	2N3904	TO92-EBC	0	3	yes			top														
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	FRAME1	1			0	0																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	CV1, CV2, AU_IN, AU_OUT	4		WQP-PJ301M-12_JACK	0	3																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R1, R2, R5	3	B10k	ALPS_POT_VERTICAL	0	5																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R3, R4, R7, R9, R20, R22	6	100k	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	C1	1	220n	C050-045X075	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	C2	1	100n	C050-025X075	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R6	1	10k	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R8	1	3k3	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	C3, C5, C4	3	100p	C025-025X050	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	IC2, IC3, IC1	3		DIL08	0	8																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R10, R11, R14	3	47k	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R12, R13, R24	3	1k	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R15, R16	2	1M	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R17	1	B100k	ALPS_POT_VERTICAL	0	5																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	R18	1	33k	0207/2V	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	JP1	1	Eurorack PSU conn	2X05	0	10																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	D1, D2	2	1N4001	D-5	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	C7, C8	2	100n	C025-025X050	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	C9, C10	2	10u	E2,5-5	0	2																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	S1	1		TL3XPO	0	3																		
+L71/PolivoksVCF	PolivoksVCF.sch	schematic	T1	1	2N3904	TO92-EBC	0	3																		

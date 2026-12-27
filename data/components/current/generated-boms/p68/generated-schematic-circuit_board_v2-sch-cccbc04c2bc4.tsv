@@ -1,0 +1,23 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	U4	ATmega328-PU	Package_DIP:DIP-28_W7.62mm	chip	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	J1	DIN-5		panel hardware	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	R1	220		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	U3	4N35	Package_DIP:DIP-6_W7.62mm	chip	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	Y1	16 MHz Crystal		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	2	C6, C5	22pF		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	R3	10K		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	J5	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	panel hardware	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	2	D1, D2	1N4148	Diodes_THT:D_A-405_P2.54mm_Vertical_AnodeUp	other	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	U2	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	transistor	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	R2	1k		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	4	C1, C4, C7, C8	10uF		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	U1	TL072		chip	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	2	C2, C3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	other	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	R4	5.1k		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	2	C10, C9	0.47uF		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	J4	CV Note		panel hardware	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	J3	Gate Out		panel hardware	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	D3	LED		panel hardware	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	Q1	2N3904	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	4	R7, R6, R?, R?	1K		other	unknown																									no			
+p68	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	1	R5	1M		other	unknown																									no			

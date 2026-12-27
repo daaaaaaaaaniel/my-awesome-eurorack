@@ -1,0 +1,138 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	U2	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R26, R24	2	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R29, R30	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R10, R12	2	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R8	1	3M3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	D3, D4	2	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R27, R5, R14, R6	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R11	1	1M2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C5, C6	2	10nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R2	1	5k6	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	U1	1	AS3340	Package_DIP:DIP-16_W7.62mm_Socket	0	16	yes	THT		top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C11, C12	2	0.1uF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R23	1	680	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R25, R16	2	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	TR3, TR2	2	10k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R18	1	20k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C7	1	1nF (styrene)	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C3, C1	2	47uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=4mm, Electrolytic Capacitor					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R1	1	24k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	D2, D1	2	1N4148	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Vertical, pin pitch=2.54mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R4	1	270k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	ZD1	1	10V Zener Diode	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Vertical, pin pitch=2.54mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R21	1	47k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	JP1	1	POS/NEG SYNC JUMPER	Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm	3	0	yes		not in placement file	top									SMD Solder 3-pad Jumper, 1x1.5mm Pads, 0.3mm gap, pads 1-2 bridged with 1 copper strip					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10	yes	THT		top									Through hole straight pin header, 2x05, 2.54mm pitch, double rows					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R22	1	2k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C10	1	1nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R13, R9	2	470	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R3	1	1k8	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R28, R15	2	120k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C13	1	100nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	TR1	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R7	1	300k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	RV3, RV1, RV4, RV5, RV2	5	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		bottom									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	SW1	1	OCTAVES	Button_Switch_THT:SW_SPST_SPDT	0	3	yes	THT		bottom														
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R19, R20	2	47k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	SW2	1	SYNC_TYPE	Button_Switch_THT:SW_SPST_SPDT	0	3	yes	THT		bottom														
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J7	1	CV2 IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J6	1	1V/OCT IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	R17	1	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2	yes	THT		bottom									Resistor, Axial_DIN0207 series, Axial, Vertical, pin pitch=2.54mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	C4, C2	2	0.1uF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2	yes	THT		bottom									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=6*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J11	1	SAW OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J2	1	SYNC IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J12	1	EXT PWM CONTROL IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J9	1	SQ OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J5	1	FM IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_pcb	board	J10	1	TRI OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes	THT		bottom									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R11	1	1M2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J9	1	SQ OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R30, R29	2	10	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J6	1	1V/OCT IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	RV2, RV4, RV5, RV3, RV1	5	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J11	1	SAW OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J12	1	EXT PWM CONTROL IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	SW1	1	OCTAVES	Button_Switch_THT:SW_SPST_SPDT																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	U2	1	TL074	Package_DIP:DIP-14_W7.62mm_Socket																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C6, C5	2	10nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R2	1	5k6	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C10	1	1nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R8	1	3M3	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R24, R26	2	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R9, R13	2	470	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R10, R12	2	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R27, R6, R5, R14	4	100k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C13	1	100nF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	D4, D3	2	1N5819	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R28, R15	2	120k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R23	1	680	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C2, C4, C12, C11	4	0.1uF	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J5	1	FM IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	JP1	1	POS/NEG SYNC JUMPER	Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R20, R21, R19	3	47k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R16, R17, R25	3	1k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J2	1	SYNC IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J10	1	TRI OUT	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J1	1	Conn_01x10	Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_Shroud																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	D2, D1	2	1N4148	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	ZD1	1	10V Zener Diode	Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	SW2	1	SYNC_TYPE	Button_Switch_THT:SW_SPST_SPDT																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	TR1	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C7	1	1nF (styrene)	Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R4	1	270k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R18	1	20k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	U1	1	AS3340	Package_DIP:DIP-16_W7.62mm_Socket																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R1	1	24k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	C1, C3	2	47uF	Capacitor_THT:CP_Radial_D4.0mm_P2.00mm																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R22	1	2k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	J7	1	CV2 IN	Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R3	1	1k8	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	R7	1	300k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical																				
+mohoyt/as3340_vco	3340_vco.kicad_sch	schematic	TR2, TR3	2	10k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+mohoyt/as3340_vco	bom/ibom.html	iBOM	U2	1	TL074	DIP-14_W7.62mm_Socket	0	14				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R26, R24	2	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R29, R30	2	10	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R10, R12	2	1M	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R8	1	3M3	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	D3, D4	2	1N5819	D_DO-41_SOD81_P7.62mm_Horizontal	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R27, R5, R14, R6	4	100k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R11	1	1M2	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C5, C6	2	10nF	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R2	1	5k6	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	U1	1	AS3340	DIP-16_W7.62mm_Socket	0	16				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C11, C12, C13	3	0.1uF	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R23	1	680	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R25, R16	2	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	TR3, TR2	2	10k	Potentiometer_Bourns_3296W_Vertical	0	3				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R18	1	20k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C7	1	1nF (styrene)	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C3, C1	2	47uF	CP_Radial_D4.0mm_P2.00mm	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R1	1	24k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	D2, D1	2	1N4148	D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R4	1	270k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	ZD1	1	10V Zener Diode	D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R21	1	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	JP1	1	POS/NEG SYNC JUMPER	SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm	3	0				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J1	1	Conn_01x10	PinHeader_2x05_P2.54mm_Vertical_Shroud	0	10				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R22	1	2k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C10	1	1nF	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R13, R9	2	470	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R3	1	1k8	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R28, R15	2	120k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	TR1	1	100k	Potentiometer_Bourns_3296W_Vertical	0	3				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R7	1	300k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				top														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	RV3, RV1, RV4, RV5, RV2	5	100k	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	SW1	1	OCTAVES	SW_SPST_SPDT	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R19, R20	2	47k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	SW2	1	SYNC_TYPE	SW_SPST_SPDT	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J7	1	CV2 IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J6	1	1V/OCT IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	R17	1	1k	R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical	0	2				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	C4, C2	2	0.1uF	C_Disc_D6.0mm_W2.5mm_P5.00mm	0	2				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J11	1	SAW OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J2	1	SYNC IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J12	1	EXT PWM CONTROL IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J9	1	SQ OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J5	1	FM IN	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														
+mohoyt/as3340_vco	bom/ibom.html	iBOM	J10	1	TRI OUT	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				bottom														

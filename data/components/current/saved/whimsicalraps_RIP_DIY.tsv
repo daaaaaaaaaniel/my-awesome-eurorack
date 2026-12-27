@@ -1,0 +1,14 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+whimsicalraps/RIP_DIY	rip_base_2018.brd	board	J5	1	NSJ12HF	NSJ12HF	0	13	yes			top														
+whimsicalraps/RIP_DIY	rip_base_2018.brd	board	SV2	1		MA03-2	0	6	yes			top														
+whimsicalraps/RIP_DIY	rip_base_2018.sch	schematic	J5	1		NSJ12HF	0	13																		
+whimsicalraps/RIP_DIY	rip_base_2018.sch	schematic	SV2	1		MA03-2	0	6																		
+whimsicalraps/RIP_DIY	rip_head_2018.brd	board	PAD1, PAD2, PAD3, PAD4, PAD5, PAD6	6		SMD1,27-2,54	1	0	yes			top														
+whimsicalraps/RIP_DIY	rip_head_2018.brd	board	PAD7, PAD8, PAD9, PAD10, PAD11, PAD12	6		SMD1,27-2,54	1	0	yes			bottom														
+whimsicalraps/RIP_DIY	rip_head_2018.brd	board	T-LEFT, T-RIGHT	2	CINE-TRAFO	CIRC-TRAFO	0	8	yes			bottom														
+whimsicalraps/RIP_DIY	rip_head_2018.brd	board	LEFT, RIGHT	2	SHAPES_PONY_ERTHENVAR-JACK	SHAPES_PONY_3.5MMJACK	0	4	yes			top														
+whimsicalraps/RIP_DIY	rip_head_2018.brd	board	LIFT	1	9450-2	9450-2	0	6	yes			top														
+whimsicalraps/RIP_DIY	rip_head_2018.sch	schematic	PAD1, PAD2, PAD3, PAD4, PAD5, PAD6, PAD7, PAD8, PAD9, PAD10, PAD11, PAD12	12		SMD1,27-2,54	1	0																		
+whimsicalraps/RIP_DIY	rip_head_2018.sch	schematic	T-LEFT, T-RIGHT	2		CIRC-TRAFO	0	8																		
+whimsicalraps/RIP_DIY	rip_head_2018.sch	schematic	LEFT, RIGHT	2		SHAPES_PONY_3.5MMJACK	0	4																		
+whimsicalraps/RIP_DIY	rip_head_2018.sch	schematic	LIFT	1		9450-2	0	6																		

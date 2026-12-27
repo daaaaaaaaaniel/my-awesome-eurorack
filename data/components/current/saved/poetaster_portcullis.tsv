@@ -1,0 +1,12 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		2																	100kΩ Resistor					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		2																	4.7kΩ Resistor					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		4																	Ceramic Capacitor					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		9																	Diode					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		3																	Electrolytic Capacitor					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		1																	Generic female header - 1 pins					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		1																	Generic shrouded header - 16 pins					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		8															part number: PJ-301M		PJ-301M					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		4																	Rotary Potentiometer (Small)					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		1																	TL074 Quad Opamp (Movable)					
+poetaster/portcullis	portcullis_bom_csv.csv	BOM		2																	VTL5C1					

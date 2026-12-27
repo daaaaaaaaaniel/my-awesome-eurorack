@@ -1,0 +1,45 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	C1	1	18pF																Cap Ceramic Radial - 18pF					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	C2	1	18pF																Cap Ceramic Radial - 18pF					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	C3	1	22uF 25V																Cap Electrolytic Radial - 22uF					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	C4	1	.1uF																Cap Ceramic Radial - .1uF					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	C5	1	.1uF																Cap Ceramic Radial - .1uF					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D1	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D2	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D3	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D4	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D5	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D6	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	D7	1																	BAT85					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	P1	1																	Header RA - 10P (2x5) Protruding Left					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	P2	1																	Header RA - 10P (2x5) Protruding Left					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	P4	1																	Header 4-Wall - 10 Pin					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R1	1	2K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R2	1	1K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R3	1	100K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R4	1	100K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R5	1	20K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R6	1	1K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R7	1	2K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R8	1	1K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R9	1	2K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R10	1	100K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R11	1	1R0																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R12	1	2K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R13	1	1K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	R14	1	1K																Resistor - 1/4 Watt					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	U1	1																	ATMEGA48_PDIP					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	U2	1																	74LS14N					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	U3	1	DAC																MCP4921					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	VR1	1																	78L05					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Main Board v1.1.csv	BOM	X1	1	20MHZ																Crystal - 20MHZ					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	J1	1																	3.5mm Jack WQP-PJ301M-12 2HP					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	J2	1																	3.5mm Jack WQP-PJ301M-12 2HP					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	J3	1																	3.5mm Jack WQP-PJ301M-12 2HP					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	J4	1																	3.5mm Jack WQP-PJ301M-12 2HP					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	R1	1	10k																Bourns Lighted Slide Pot PTL Series 					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	R2	1	10k																Bourns Lighted Slide Pot PTL Series 					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	R3	1	10k																Bourns Lighted Slide Pot PTL Series 					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	R4	1	10k																Bourns Lighted Slide Pot PTL Series 					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	SW1	1																	LED-Switch SM102 ON-ON					
+Synthrotek/ADSR	Hardware/BOMs/ADSR Panel Board v1.1.csv	BOM	SW2	1																	LED-Switch SM102 ON-ON					

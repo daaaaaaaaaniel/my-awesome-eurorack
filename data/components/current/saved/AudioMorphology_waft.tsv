@@ -1,0 +1,120 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R1		3k3	0805								CR0805-FX-3301ELF		71-RCS08053K30FKEA										
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R2		2k2									CR0805-FX-2211ELF		652-CR0805FX-2211ELF										
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R3		100k									CR0805-FX-1003GLF		652-CR0805-FX1003GLF										
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R4		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R5		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R6		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R7		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R8			There is no R8!!																				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R9		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R10		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R11		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R12		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R13		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R14		100k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R15		1k									RC0805FR-071KL		603-RC0805FR-071KL										
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R16		1k																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R17		330R									CRCW0805330RFKEA		71-CRCW0805-330-E3										
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	R18		330R																					
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C1		10uF	2mm lead spacing 5mm x 11mm case								MAL203858109E3		594-MAL203858109E3				Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C2		10uF	`														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C3		100nF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C4		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C5		10uF Tant	5mm Through hole								TAP106K016CRS		581-TAP106K016CRS				Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C6		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C7		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C8		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C9		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C10		10n	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C11		47pF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C12		47pF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C13		47pF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C14		47pF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	C15		47pF	0805														Capacitors						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	RV1		100k Linear Alps 	Vertical Alpha 9mm T18 Shaft														Variable Resistors		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D1		1N5817	DO-41								1N5817-T		621-1N5817				Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D2		1N5817	DO-41														Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D3		3mm Green LED									SSF-LX3P74GD		696-SSF-LX3P74GD				Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D4		3mm Green LED															Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D5		1N4148	SOD323								1N4148WX-TP 		833-1N4148WX-TP 				Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	D6		1N4148	SOD323														Diodes						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	U1		MCP4728	MSOP-10								MCP4728-E/UN		579-MCP4728-E/UN				ICs						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	U2		TL071	SOIC-8								TL071CDR		595-TL071CDR				ICs						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	U3		TL074	SOIC-14								TL074CDR		595-TL074CDR				ICs						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	CPU1		Arduino nano V3 SBC															ICs		eBay				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	SW1		10-Position binary-coded switch															Other		eBay				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J1		2-Pin Jumper 2.54mm spacing															Other						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J2		1-Pin															Other						
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J3		Thonkiconn Socket															Other		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J4		2x5-Pin shrouded modular power connector															Other		eBay or Alibaba				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J5		Thonkiconn Socket															Other		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J6		Thonkiconn Socket															Other		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J7		Thonkiconn Socket															Other		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J8		Thonkiconn Socket															Other		Buy from Thonk				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J9		10-Pin SIL Female header socket 2.54mm spacing															Other		eBay				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J10		10-Pin SIL Female header socket 2.54mm spacing															Other		eBay				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J11		10-Pin SIL Male header pins 2.54 spacing															Other		eBay				
+AudioMorphology/waft	hardware/Waft BOM.ods	BOM	J12		10-Pin SIL Male header pins 2.54 spacing															Other		eBay				
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	Arduino Nano V3	1	Arduino_Nano_V3	europi:Arduino_Nano_V3	0	30	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	C1, C2	2	10uF	Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.00mm	0	2	yes			top									CP, Radial series, Radial, pin pitch=2.00mm, , diameter=5mm, Electrolytic Capacitor					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	C3	1	100n	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	C4, C6, C7, C8, C9, C10	6	10n	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	C5	1	10uF Tant	europi:tantalum_capacitor	0	2	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	C11, C12, C13, C14, C15	5	47pF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	D1, D2	2	1N5817	Diodes_ThroughHole:D_DO-41_SOD81_P10.16mm_Horizontal	0	2	yes			top									D, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	D3, D4	2	LED	LEDs:LED_D3.0mm	0	2	yes			top									LED, diameter 3.0mm, 2 pins					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	D5, D6	2	1N4148	Diodes_SMD:D_0805	2	0	yes	SMD		bottom									Diode SMD in 0805 package http://datasheets.avx.com/schottky.pdf					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	VL6180x	1	VL6180x_Composite	europi:VL6180x_Composite	0	20	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J1	1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes			top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J2	1	CONN_01X01	Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm	0	1	yes			top									Through hole straight pin header, 1x01, 2.54mm pitch, single row					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J3, J5, J6, J7, J8	5	Thonkiconn	europi:Thonkiconn	0	4	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J4	1	Conn_02x05_Odd_Even	europi:IDC-2x5	0	10	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	R1	1	3k3	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	R2	1	2k2	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	R3, R4, R5, R6, R7, R9, R10, R11, R12, R13, R14	11	100k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	R15, R16	2	1k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	R17, R18	2	330R	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	RV1	1	B100K	europi:Alpha_9mm_Vertical	0	3	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	SW1	1	Coded_Switch	europi:10_Way_Coded_Switch	0	5	yes			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	MCP4728	1	MCP4728	Housings_SSOP:MSOP-10_3x3mm_Pitch0.5mm	10	0	yes	SMD		top									10-Lead Plastic Micro Small Outline Package (MS) [MSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	TL071	1	TL071	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	TL074	1	TL074	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm	14	0	yes	SMD		top									14-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J9, J10	2	Conn_01x10_Female	Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	J11, J12	2	Conn_01x10_Male	Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm	0	10	yes			bottom									Through hole straight pin header, 1x10, 2.54mm pitch, single row					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	, 	2		europi:AM_Logo	0	0	no			top														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	, 	2		europi:AM_Logo	0	0	no			bottom														
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	REF***, REF***	2	OSHW-Logo2_7.3x6mm_SilkScreen	Symbols:OSHW-Logo2_7.3x6mm_SilkScreen	0	0	no			top									Open Source Hardware Symbol					
+AudioMorphology/waft	hardware/waft.kicad_pcb	board	REF***, REF***	2	OSHW-Logo2_7.3x6mm_SilkScreen	Symbols:OSHW-Logo2_7.3x6mm_SilkScreen	0	0	no			bottom									Open Source Hardware Symbol					
+AudioMorphology/waft	hardware/waft.sch	schematic	IC1	1	VL6180x_Composite	europi:VL6180x_Composite																				
+AudioMorphology/waft	hardware/waft.sch	schematic	CPU1	1	Arduino_Nano_V3	europi:Arduino_Nano_V3																				
+AudioMorphology/waft	hardware/waft.sch	schematic	C1, C2	2	10uF	Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.00mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	D2, D1	2	1N5817	Diodes_ThroughHole:D_DO-41_SOD81_P10.16mm_Horizontal																				
+AudioMorphology/waft	hardware/waft.sch	schematic	R2	1	2k2	Resistors_SMD:R_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	R1	1	3k3	Resistors_SMD:R_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J2	1	CONN_01X01	Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	U1	1	MCP4728	Housings_SSOP:MSOP-10_3x3mm_Pitch0.5mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	U3	1	TL074	Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	R11, R13, R9, R5, R6, R7, R10, R12, R14, R4, R3	11	100k	Resistors_SMD:R_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	R17, R18	2	330R	Resistors_SMD:R_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J7, J8, J3, J6, J5	5	Thonkiconn	europi:Thonkiconn																				
+AudioMorphology/waft	hardware/waft.sch	schematic	D5, D6	2	1N4148	Diodes_SMD:D_0805																				
+AudioMorphology/waft	hardware/waft.sch	schematic	SW1	1	Coded_Switch	europi:10_Way_Coded_Switch																				
+AudioMorphology/waft	hardware/waft.sch	schematic	U2	1	TL071	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	D3, D4	2	LED	LEDs:LED_D3.0mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	R15, R16	2	1k	Resistors_SMD:R_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	C3	1	100n	Capacitors_SMD:C_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	C5	1	10uF Tant	europi:tantalum_capacitor																				
+AudioMorphology/waft	hardware/waft.sch	schematic	C10, C9, C8, C7, C4, C6	6	10n	Capacitors_SMD:C_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J1	1	CONN_01X02	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	C11, C13, C14, C12, C15	5	47pF	Capacitors_SMD:C_0805_HandSoldering																				
+AudioMorphology/waft	hardware/waft.sch	schematic	RV1	1	B100K	europi:Alpha_9mm_Vertical																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J4	1	Conn_02x05_Odd_Even	europi:IDC-2x5																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J9, J10	2	Conn_01x10_Female	Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm																				
+AudioMorphology/waft	hardware/waft.sch	schematic	J11, J12	2	Conn_01x10_Male	Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm																				
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	, 	2		europi:MountingHole_3mm	0	0				top									Mounting Hole 8.4mm, no annular, M8					
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	, 	2		Mounting_Holes:MountingHole_6mm	0	0				top									Mounting Hole 6mm, no annular					
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	, , , , 	5	MountingHole_6mm	Mounting_Holes:MountingHole_6mm	0	0				top									Mounting Hole 6mm, no annular					
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	, 	2	MountingHole_3.2mm_M3	Mounting_Holes:MountingHole_3.2mm_M3	0	0				top									Mounting Hole 3.2mm, no annular, M3					
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	G***	1	LOGO	europi:WaftFrontPanelSolderMask	0	0				top														
+AudioMorphology/waft	hardware/waft_frontpanel.kicad_pcb	board	G***	1	LOGO	europi:WaftFrontPanelTopCopper	0	0				top														

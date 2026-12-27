@@ -1,0 +1,96 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+m0xpd/sample-and-hold	FrontPanel/Sample & Hold.kicad_pcb	board	G***	1	LOGO	Graphics:pot_scale_lines	0	0			board only | not in BOM | not in placement file	top														
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C1		22u	E2,5-6															POLARIZED CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C2		22u	E2,5-6															POLARIZED CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C3		0.1u	C050-024X044															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C4		0.1u	C050-024X044															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C5		0.1u	C050-024X044															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C6		0.1u	C050-024X044															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C7		10n	C050-025X075															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C8		2n2	C050-024X044															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	C9		470n	C050-035X075															CAPACITOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	D1		1N5817-B	DO41-7.6															1.0A SCHOTTKY BARRIER RECTIFIER					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	D2		1N5817-B	DO41-7.6															1.0A SCHOTTKY BARRIER RECTIFIER					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	D3		1N4148DO35-7	DO35-7															DIODE					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	D4		1N4148DO35-7	DO35-7															DIODE					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	D5		1N4148DO35-7	DO35-7															DIODE					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	IC1		LF398	DIL08															Sample and Hold device					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	IC2		TL074_	DIL14															Generic Quad Op Amp					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	LED1			LED3MM															LED					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	Q1		BC546B	TO92-EBC															NPN Transistor					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R1		10	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R2		10	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R3		5k6	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R4		1k8	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R5		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R6		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R7		15k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R8		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R9		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R10		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R11		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R12		33k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R13		10k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R14		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R15		470	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R16		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R17		5k6	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R18		1k8	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R19		1k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R20		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R21		2k2	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	R22		100k	0204/7															RESISTOR, European symbol					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	SK1		EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT															Power Header					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	SK2		THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	SK3		THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	SK4		THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	SK5		THONKICONNNEW	WQP-PJ301M-12_JACK															3.5mm socket for Eurorack modular synths					
+m0xpd/sample-and-hold	PCB/Sample and Hold BoM.txt	BOM	VR1		A1M	9MM_SNAP-IN_POT															9mm vertical snap-in pot, Alpha / Panasonic style					
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	C7	1	10n	C050-025X075	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	C5, C6, C3, C4	4	0.1u	C050-024X044	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	C8	1	2n2	C050-024X044	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	C9	1	470n	C050-035X075	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	C1, C2	2	22u	E2,5-6	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	D3, D4, D5	3	1N4148DO35-7	DO35-7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	D1, D2	2	1N5817-B	DO41-7.6	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	LED1	1		LED3MM	0	2	yes			bottom														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	Q1	1	BC546B	TO92-EBC	0	3	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R3, R17	2	5k6	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R11, R20, R22, R16, R5, R8, R14, R6, R9, R10	10	100k	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R13	1	10k	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R21	1	2k2	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R18, R4	2	1k8	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R19	1	1k	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R1, R2	2	10	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R15	1	470	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R7	1	15k	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	R12	1	33k	0204/7	0	2	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	SK1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	IC1	1	LF398	DIL08	0	8	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	IC2	1	TL074_	DIL14	0	14	yes			top														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	SK4, SK3, SK2, SK5	4	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			bottom														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.brd	board	VR1	1	A1M	9MM_SNAP-IN_POT	0	5	yes			bottom														
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	IC1	1		DIL08	0	8																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	C7	1	10n	C050-025X075	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	C5, C6, C3, C4	4	0.1u	C050-024X044	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R3, R17	2	5k6	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R4, R18	2	1k8	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	IC2	1		DIL14	0	14																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R15	1	470	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	SK4, SK3, SK2, SK5	4		WQP-PJ301M-12_JACK	0	3																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R14, R6, R9, R10, R11, R20, R22, R16, R5, R8	10	100k	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R7	1	15k	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	C8	1	2n2	C050-024X044	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	D3, D4, D5	3		DO35-7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R12	1	33k	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R13	1	10k	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	VR1	1	A1M	9MM_SNAP-IN_POT	0	5																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R21	1	2k2	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	C9	1	470n	C050-035X075	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	Q1	1		TO92-EBC	0	3																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	LED1	1		LED3MM	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R19	1	1k	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	R1, R2	2	10	0204/7	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	C1, C2	2	22u	E2,5-6	0	2																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	SK1	1		EURO_PWR_HEADER_FAT	0	10																		
+m0xpd/sample-and-hold	PCB/Sample and Hold Main.sch	schematic	D1, D2	2		DO41-7.6	0	2																		

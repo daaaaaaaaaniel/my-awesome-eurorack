@@ -1,0 +1,42 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	SV1	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	J1, J2	2	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	U$1	1	EURORACK_PANEL6HP	EURORACK6HPPANEL	0	0	no			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	U$2	1	TRINKETM0NH	TRINKETMO_NOHOLES	0	10	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	R1, R2	2		0204/5	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	IC1	1	7805L	TO92	0	3	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.brd	board	U$3, U$4	2	TOUCHPADA	TOUCHPADA	1	0	yes			top														
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	SV1	1		EURO_PWR_HEADER_FAT	0	10																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	J1, J2	2		WQP-PJ301M-12_JACK	0	3																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	U$1	1		EURORACK6HPPANEL	0	0																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	U$2	1	TRINKETM0NH	TRINKETMO_NOHOLES	0	10																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	R1, R2	2		0204/5	0	2																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	IC1	1		TO92	0	3																		
+todbot/TrinketTouringMachine	hardware/TrinketTrigger.sch	schematic	U$3, U$4	2		TOUCHPADA	1	0																		
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	TJ1, TJ2	2		1X05	0	5	yes			bottom														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	VR1, VR2	2	50k	9MM_SNAP-IN_POT	0	5	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	J1, J2	2	THONKICONNOLD	THONKICONN	0	3	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	R3	1	100k	7MM_RESISTOR	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	R2, R1	2	470r	7MM_RESISTOR	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	D1, D2	2	1N4148 or BAT42	DO34-7	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	J3	1	neopixel	1X03	0	3	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	SV1	1	EURO_POWER_HEADERREGULAR	EURO_POWER_HEADER	0	10	yes			bottom														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	IC1	1	7805L	TO92	0	3	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	C1, C2	2	10uF	E2,5-6	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	D3	1	1N5819	DO41-7.6	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	R4, R5	2	1k	7MM_RESISTOR	0	2	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.brd	board	S1	1	SPST-PTH-6.0MM	TACTILE_SWITCH_PTH_6.0MM	0	4	yes			top														
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	TJ1, TJ2	2		1X05	0	5																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	FRAME1	1			0	0																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	VR1, VR2	2	50k	9MM_SNAP-IN_POT	0	5																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	J1, J2	2	THONKICONNOLD	THONKICONN	0	3																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	R3	1	100k	7MM_RESISTOR	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	R2, R1	2	470r	7MM_RESISTOR	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	D1, D2	2	1N4148 or BAT42	DO34-7	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	J3	1	neopixel	1X03	0	3																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	SV1	1		EURO_POWER_HEADER	0	10																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	IC1	1		TO92	0	3																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	C1, C2	2	10uF	E2,5-6	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	D3	1	1N5819	DO41-7.6	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	R4, R5	2	1k	7MM_RESISTOR	0	2																		
+todbot/TrinketTouringMachine	hardware/touringmach3.sch	schematic	S1	1	SPST-PTH-6.0MM	TACTILE_SWITCH_PTH_6.0MM	0	4																		

@@ -1,0 +1,41 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p173	hardware/smrf-v1.0.1b.brd	board	1	U1	WM8731	28-SSOP	chip	SMD			28	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	SWD	HEADER-1X4	HEADER-1X4-TH	panel hardware	THT			0	4	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	27	IN-1, IN-2, OUT-1, OUT-2, ROTTRIGDOWN, ROTRIGUP, SCALECV, MORPHCV, BANDCV1, BANDCV2, BANDCV3, BANDCV4, BANDCV5, BANDCV6, ENV1, ENV2, ENV3, ENV4, ENV5, ENV6, SPREADCV, QVALCV, ROTCV, FREQCV6, FREQCV1, LOCK_135, LOCK_246	PJ301-M12	PJ301M-12-FIX	panel hardware	THT			0	3	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	114	R1, R2, R3, R4, R17, R18, R46, R47, R21, R22, R23, R24, R48, R49, R8, R31, R51, R53, R55, R57, R7, R67, R74, R75, R94, R95, R96, R97, R98, R99, R100, R101, R102, R103, R104, R105, R106, R107, R108, R109, R110, R111, R112, R113, R114, R117, R119, R121, R123, R10, R11, R131, R132, R133, R134, R135, R136, R137, R138, R139, R140, R141, R142, R143, R144, R145, R146, R147, R148, R149, R150, R151, R152, R153, R154, R155, R156, R157, R158, R159, R160, R161, R162, R163, R164, R165, R166, R167, R168, R169, R12, R13, R14, R15, R29, R30, R79, R173, R174, R175, R176, R177, R178, R179, R180, R181, R182, R184, R34, R35, R36, R37, R115, R116	1k	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	4	C1, C2, C52, C53	10uF/10V	C0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	7	C5, C6, C32, C33, C51, C54, C55	18pF	C0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	L1, L2	BEAD	0603	other	SMD			2	0	yes			top				875-MI0603K300R-10													no			
+p173	hardware/smrf-v1.0.1b.brd	board	8	C7, C8, C21, C31, C4, C47, C56, C58	47uF	C-POL-5	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	58	C10, C12, C11, C17, C18, C20, C22, C23, C24, C25, C26, C27, C34, C35, C13, C15, C36, C38, C40, C42, C44, C45, C46, C9, C16, C30, C37, C39, C41, C43, C48, C49, C50, C19, C57, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C76, C77, C3, C78, C79, C80	0.1uF	C0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	S0, S1	BUTTON-TACT	BUTTON-TACT-SKQG	panel hardware	SMD			4	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	12	R19, R20, R5, R183, R68, R69, R70, R71, R72, R73, R76, R126	49k	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	17	D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D14, D15, D16, D17, D18	BAT54S	SOT23	other	SMD			3	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	4	R16, R25, R66, R65	4k7	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	3	C28, C29, C14	2.2uF	C0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	15	R26, R9, R32, R52, R54, R56, R58, R59, R60, R63, R64, R33, R6, R185, R186	10k	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	R27, R28	22	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	X1	8MHz	HC-49/US	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	U$1	USB-MINIB-5PIN	USB-MINIB	panel hardware	SMD			9	2	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	26	R38, R39, R40, R41, R42, R43, R61, R62, R194, R77, R78, R80, R81, R84, R86, R88, R90, R92, R93, R127, R128, R129, R130, R172, R189, R190	100k	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	6	LOCK1, LOCK6, LOCK2, LOCK3, LOCK4, LOCK5	WHITE-MOM	BUTTON-LED-PB61303	panel hardware	THT			0	8	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	6	R44, R45, R50, R118, R120, R122	330	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	6	SLIDE1, SLIDE2, SLIDE3, SLIDE6, SLIDE5, SLIDE4	100k	POT-SLIDER-ALPHA-RA2045F-20	panel hardware	THT			0	6	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	8	IC1, IC5, IC6, IC8, IC2, IC3, IC4, IC9	TL082	TSSOP8	chip	SMD			8	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	5	FREQNUDGE1, FREQNUDGE6, MORPH, SPREAD, QVAL	100k	POT-9MM-SONGHUEI	panel hardware	THT			0	5	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	5	LAG-SW, PREPOST-SW, BANKSCALE-SW, MOD135-SW, MOD246-SW	submini-2T	SPDT-SUB	panel hardware	THT			0	3	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	SLOWFAST-SW	submini-3T	SPDT-SUB	panel hardware	THT			0	3	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	ENC1	ROTENC-BUTTON-A	ROTENC-12MM-BUT	panel hardware	THT			0	7	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	5	U3, U4, U5, U6, U2	PCA9685	TSSOP28	chip	SMD			28	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	26	LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16, LED17, LED18, LED19, LED20, LED21, LED22, LED23, LED24, LED25, LED26	LED-RGB-CA-HEBEI	PLCC4	chip	SMD			4	0	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	VR4	78E-3.3-0.5	RECOM-DCDC	other	THT			0	3	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	POWER	HEADER-2X8-SMT	HEADER-2X8-SMT-SHROUDED	panel hardware	SMD			16	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	D19, D13	B140-E3	SMA	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	V-SEL	HEADER-1X3-TH	HEADER-1X3-TH	panel hardware	THT			0	3	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	LED-INCLIP	LEDX2A	LED-T1X2	panel hardware	THT			0	3	yes			bottom																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	7	R82, R83, R85, R87, R89, R91, R191	68k	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	R124, R125	200k?	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	U7	STM32F427ZG	LQFP144	chip	SMD			144	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	R187, R188	1M	R0603	other	SMD			2	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	2	IC10, IC7	LD1117-33	SOT223	chip	SMD			4	0	yes			top																	no			
+p173	hardware/smrf-v1.0.1b.brd	board	1	V1	KA78L05	SOT89	unknown	SMD			4	0	yes			top																	no			

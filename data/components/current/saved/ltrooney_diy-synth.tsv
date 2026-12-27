@@ -1,0 +1,468 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	U4	1	ATmega328-PU	Package_DIP:DIP-28_W7.62mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	J1	1	DIN-5																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R1	1	220																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	U3	1	4N35	Package_DIP:DIP-6_W7.62mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	Y1	1	16 MHz Crystal																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	C6, C5	2	22pF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R3	1	10K																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	J5	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	D1, D2	2	1N4148	Diodes_THT:D_A-405_P2.54mm_Vertical_AnodeUp																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	U2	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R2	1	1k																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	C1, C4, C7, C8	4	10uF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	U1	1	TL072																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	C2, C3	2	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R4	1	5.1k																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	C10, C9	2	0.47uF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	J4	1	CV Note																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	J3	1	Gate Out																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	D3	1	LED																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	Q1	1	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R7, R6, R?, R?	4	1K																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch	schematic	R5	1	1M																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	U4	1	ATmega328-PU	Package_DIP:DIP-28_W7.62mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	J1	1	DIN-5																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R1	1	220																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	U3	1	4N35	Package_DIP:DIP-6_W7.62mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	Y1	1	16 MHz Crystal																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	C6, C5	2	22pF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R3	1	10K																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	J5	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	D1, D2	2	1N4148	Diodes_THT:D_A-405_P2.54mm_Vertical_AnodeUp																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	U2	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R2	1	1k																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	C1, C4, C7, C8	4	10uF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	U1	1	TL072																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	C2, C3	2	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R4	1	5.1k																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	C10, C9	2	0.47uF																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	J4	1	CV Note																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	J3	1	Gate Out																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	D3	1	LED																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	Q1	1	2N3904	Package_TO_SOT_THT:TO-92_Inline																				
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R7, R6, R?, R?	4	1K																					
+ltrooney/diy-synth	midi-to-cv-converter/circuit_board_v2/circuit_board_v2.sch-bak	schematic	R5	1	1M																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J1	1	in 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J2	1	in 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J3	1	out 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J4	1	out 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J5	1	out 3	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J6	1	out 4	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J7	1	out 5	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb	board	J8	1	out 6	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J1	1	in 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J2	1	in 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J3	1	out 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J4	1	out 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J5	1	out 3	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J6	1	out 4	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J7	1	out 5	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.kicad_pcb-bak	board	J8	1	out 6	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J1	1	in 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J3	1	out 1	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J4	1	out 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J5	1	out 3	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J2	1	in 2	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J6	1	out 4	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J7	1	out 5	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch	schematic	J8	1	out 6	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J1	1	in 1																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J3	1	out 1																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J4	1	out 2																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J5	1	out 3																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J2	1	in 2																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J6	1	out 4																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J7	1	out 5																					
+ltrooney/diy-synth	passive-multiple/circuit_board/circuit_board.sch-bak	schematic	J8	1	out 6																					
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.kicad_pcb	board	G***	1	LOGO	panel_design:silkscreen_footprint	0	0	no			top														
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.kicad_pcb	board	H1, H2	2	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes			top									Mounting Hole 3.2mm, M3, DIN965					
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.kicad_pcb-bak	board	G***	1	LOGO	panel_design:silkscreen_footprint	0	0	no			top														
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.kicad_pcb-bak	board	H1, H2	2	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes			top									Mounting Hole 3.2mm, M3, DIN965					
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.sch	schematic	H1, H2	2	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad																				
+ltrooney/diy-synth	passive-multiple/panel_board/panel_board.sch-bak	schematic	H1, H2	2	MountingHole_Pad																					
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	C10, C20, C19, C18, C17, C16, C15, C14, C13, C12, C1, C4, C9, C11	14	0.1uF	C_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	U3	1	TL072	SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	R20	1	5.1k	R_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	Q1	1	MMBT3904	SOT-23_Handsoldering	3	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D11, D2, D1	3	1N4148	D_SOD-123	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	R12, R4, R6, R7, R8, R9, R10, R11, R13, R15, R1	11	10K	R_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D3	1	Step 1 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D4	1	Step 5 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D5	1	Step 2 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D6	1	Step 6 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D7	1	Step 3 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D8	1	Step 7 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D9	1	Step 4 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	D10	1	Step 8 LED	LED_D5.0mm	0	2				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	J2	1	Conn_01x10	IDC-Header_2x05_P2.54mm_Vertical	0	10				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	J4	1	Clock In	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	J5	1	CV Note	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	J6	1	Gate Out	Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, RV10	10	B100K	Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	5				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	SW1	1	SW_Push	SW_PUSH_6mm	0	4				top														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	C2, C5, C6	3	10uF	CP_Elec_5x5.3	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	C7, C8	2	18pF	C_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	R2, R14	2	100K	R_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	R3	1	1M	R_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	R5, R16, R17	3	1K	R_0805_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	U1	1	LM1117-5.0	SOT-223-3_TabPin2	4	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	U4, U5	2	74HC4051	SOIC-16_3.9x9.9mm_Pitch1.27mm	16	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	J1	1	ISP Header	PinHeader_2x03_P2.54mm_Vertical	0	6				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	U2	1	ATmega328P-AU	TQFP-32_7x7mm_Pitch0.8mm	32	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/bom/ibom.html	iBOM	Y1	1	16 MHz	Crystal_SMD_HC49-SD_HandSoldering	2	0				bottom														
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	C10, C9, C11	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	U3	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		bottom									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	R20	1	5.1k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	Q1	1	MMBT3904	TO_SOT_Packages_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D11, D2, D1	3	1N4148	Diodes_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	C20, C19, C18, C17, C16, C15, C14, C13, C12, C1, C4	11	100nF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	R12, R4, R6, R7, R8, R9, R10, R11, R13, R15, R1	11	10K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D3	1	Step 1 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D4	1	Step 5 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D5	1	Step 2 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D6	1	Step 6 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D7	1	Step 3 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D8	1	Step 7 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D9	1	Step 4 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	D10	1	Step 8 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	C2, C5, C6	3	10uF	Capacitors_SMD:CP_Elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	C7, C8	2	18pF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	R2, R14	2	100K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	R3	1	1M	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	R5, R16, R17	3	1K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	U1	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	U4, U5	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm	16	0	yes	SMD		bottom									16-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	J1	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	U2	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm	32	0	yes	SMD		bottom									32-Lead Plastic Thin Quad Flatpack (PT) - 7x7x1.0 mm Body, 2.00 mm [TQFP] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb	board	Y1	1	16 MHz	Crystals:Crystal_SMD_HC49-SD_HandSoldering	2	0	yes	SMD		bottom									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, hand-soldering, 11.4x4.7mm^2 package					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	C10, C9, C11	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	U3	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		bottom									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	R20	1	5.1k	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	Q1	1	MMBT3904	TO_SOT_Packages_SMD:SOT-23_Handsoldering	3	0	yes	SMD		bottom									SOT-23, Handsoldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D11, D2, D1	3	1N4148	Diodes_SMD:D_SOD-123	2	0	yes	SMD		bottom									SOD-123					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	C20, C19, C18, C17, C16, C15, C14, C13, C12, C1, C4	11	100nF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	R12, R4, R6, R7, R8, R9, R10, R11, R13, R15, R1	11	10K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D3	1	Step 1 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D4	1	Step 5 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D5	1	Step 2 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D6	1	Step 6 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D7	1	Step 3 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D8	1	Step 7 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D9	1	Step 4 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	D10	1	Step 8 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	C2, C5, C6	3	10uF	Capacitors_SMD:CP_Elec_5x5.3	2	0	yes	SMD		bottom									SMT capacitor, aluminium electrolytic, 5x5.3					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	C7, C8	2	18pF	Capacitors_SMD:C_0805_HandSoldering	2	0	yes	SMD		bottom									Capacitor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	R2, R14	2	100K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	R3	1	1M	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	R5, R16, R17	3	1K	Resistors_SMD:R_0805_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0805, hand soldering					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	U1	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		bottom									module CMS SOT223 4 pins					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	U4, U5	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm	16	0	yes	SMD		bottom									16-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	J1	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical	0	6	yes			bottom									Through hole straight pin header, 2x03, 2.54mm pitch, double rows					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	U2	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm	32	0	yes	SMD		bottom									32-Lead Plastic Thin Quad Flatpack (PT) - 7x7x1.0 mm Body, 2.00 mm [TQFP] (see Microchip Packaging Specification 00000049BS.pdf)					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.kicad_pcb-bak	board	Y1	1	16 MHz	Crystals:Crystal_SMD_HC49-SD_HandSoldering	2	0	yes	SMD		bottom									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, hand-soldering, 11.4x4.7mm^2 package					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	Y1	1	16 MHz	Crystals:Crystal_SMD_HC49-SD_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	C8, C7	2	18pF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D1, D2, D11	3	1N4148	Diodes_SMD:D_SOD-123																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	C2, C5, C6	3	10uF	Capacitors_SMD:CP_Elec_5x5.3																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	C11, C10, C9	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	R17, R16, R5	3	1K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	R15, R1, R4, R6, R8, R10, R12, R7, R9, R11, R13	11	10K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	U1	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	J1	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	U2	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	R3	1	1M	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	C14, C1, C4, C20, C12, C13, C15, C16, C17, C18, C19	11	100nF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	R20	1	5.1k	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	Q1	1	MMBT3904	TO_SOT_Packages_SMD:SOT-23_Handsoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	R14, R2	2	100K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	U3	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	U4, U5	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	RV2, RV1, RV4, RV6, RV8, RV9, RV10, RV7, RV5, RV3	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D3	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D5	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D7	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D9	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D4	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D6	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D8	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	D10	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch	schematic	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	Y1	1	16 MHz	Crystals:Crystal_SMD_HC49-SD_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	C8, C7	2	22pF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D1, D2, D11	3	1N4148	Diodes_SMD:D_SOD-123																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	C2, C5, C6	3	10uF	Capacitors_SMD:CP_Elec_5x5.3																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	C11, C10, C9	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	R17, R16, R5	3	1K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	R15, R1, R4, R6, R8, R10, R12, R7, R9, R11, R13	11	10K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	U1	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	J1	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	U2	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	R3	1	1M	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	C14, C1, C4, C20, C12, C13, C15, C16, C17, C18, C19	11	100nF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	R20	1	5.1k	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	Q1	1	MMBT3904	TO_SOT_Packages_SMD:SOT-23_Handsoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	R14, R2	2	100K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	U3	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	U4, U5	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	RV2, RV1, RV4, RV6, RV8, RV9, RV10, RV7, RV5, RV3	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D3	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D5	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D7	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D9	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D4	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D6	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D8	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	D10	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board.sch-bak	schematic	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	Y?	1	16 MHz Crystal	Crystals:Crystal_SMD_HC49-SD_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	C?, C?	2	22pF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	C?, C?, C?	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	C?, C?, C?, C?, C?, C?, C?, C?, C?, C?, C?	11	100nF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	J?	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?, D?, D?	3	1N4148	Diodes_SMD:D_SOD-323_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?, D?	2	1N4004	Diodes_SMD:D_SOD-323_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	C?, C?, C?	3	10uF	Capacitors_SMD:CP_Elec_5x5.3																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	R?, R?, R?	3	1K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?	11	10K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	R?, R?	2	100K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	U3	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	J4	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	U4	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	R?	1	1M	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	R?	1	5.1k	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	Q1	1	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	U5	1	TL072																					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	J?	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	J?	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	J?	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	U?, U?	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	D?	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch	schematic	SW?	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	Y?	1	16 MHz Crystal	Crystals:Crystal_SMD_HC49-SD_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	C?, C?	2	22pF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	C?, C?, C?	3	0.1uF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	C?, C?, C?, C?, C?, C?, C?, C?, C?, C?, C?	11	100nF	Capacitors_SMD:C_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	J?	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?, D?, D?	3	1N4148	Diodes_SMD:D_SOD-323_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?, D?	2	1N4004	Diodes_SMD:D_SOD-323_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	C?, C?, C?	3	10uF	Capacitors_SMD:CP_Elec_5x5.3																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	R?, R?, R?	3	1K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	R?, R?, R?, R?, R?, R?, R?, R?, R?, R?, R?	11	10K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	R?, R?	2	100K	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	U3	1	LM1117-5.0	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	J4	1	ISP Header	Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	U4	1	ATmega328P-AU	Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	R?	1	1M	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	R?	1	5.1k	Resistors_SMD:R_0805_HandSoldering																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	Q1	1	MMBT3904	Package_TO_SOT_SMD:SOT-23																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	U5	1	TL072																					
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	J?	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	J?	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	J?	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	U?, U?	2	74HC4051	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	D?	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board/circuit_board_back.sch-bak	schematic	SW?	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	R14, R1, R6, R7, R8, R9, R10, R11, R12, R13, R17	11	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	C2, C5, C6	3	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes			bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	C3, C4	2	22pF	Capacitors_THT:C_Disc_D3.4mm_W2.1mm_P2.50mm	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=3.4*2.1mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	C7, C8	2	0.47uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	C9, C10, C11	3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D3	1	Step 1 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D4	1	Step 5 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D5	1	Step 2 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D6	1	Step 6 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D7	1	Step 3 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D8	1	Step 7 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D9	1	Step 4 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D10	1	Step 8 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J7	1	Clock Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	R2	1	5.1k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	R3	1	1M	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	R4, R5, R15, R16	4	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			bottom									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	U2	1	ATmega328-PU	Housings_DIP:DIP-28_W7.62mm_Socket	0	28	yes			top									28-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	U3	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	U4, U5	2	74HC4051	Housings_DIP:DIP-16_W7.62mm_Socket	0	16	yes			top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	Y1	1	16 MHz Crystal	Crystals:Crystal_HC49-U_Vertical	0	2	yes			top									Crystal THT HC-49/U http://5hertz.com/pdfs/04404_D.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D1, D2	2	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			bottom									D, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D11	1	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top									D, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	D12	1	1N4733A	Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes			top									D, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb	board	J1, J3	2	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm	0	16	yes			top									Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	R14, R1, R6, R7, R8, R9, R10, R11, R12, R13, R17	11	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	C2, C5, C6	3	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.50mm	0	2	yes			bottom									CP, Radial series, Radial, pin pitch=2.50mm, , diameter=5mm, Electrolytic Capacitor					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	C3, C4	2	22pF	Capacitors_THT:C_Disc_D3.4mm_W2.1mm_P2.50mm	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=3.4*2.1mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	C7, C8	2	0.47uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm	0	2	yes			top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	C9, C10, C11	3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm	0	2	yes			top									C, Disc series, Radial, pin pitch=2.50mm, , diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D3	1	Step 1 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D4	1	Step 5 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D5	1	Step 2 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D6	1	Step 6 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D7	1	Step 3 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D8	1	Step 7 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D9	1	Step 4 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D10	1	Step 8 LED	LEDs:LED_D5.0mm	0	2	yes			top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes			bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J7	1	Clock Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles	0	3	yes			top									TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	R2	1	5.1k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	R3	1	1M	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	R4, R5, R15, R16	4	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal	0	2	yes			top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	RV1, RV2, RV3, RV4, RV5, RV6, RV7, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes			top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm	0	2	yes			top									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical	0	3	yes			bottom									TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	U2	1	ATmega328-PU	Housings_DIP:DIP-28_W7.62mm_Socket	0	28	yes			top									28-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	U3	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket	0	14	yes			top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	U4, U5	2	74HC4051	Housings_DIP:DIP-16_W7.62mm_Socket	0	16	yes			top									16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	Y1	1	16 MHz Crystal	Crystals:Crystal_HC49-U_Vertical	0	2	yes			top									Crystal THT HC-49/U http://5hertz.com/pdfs/04404_D.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D1, D2	2	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			bottom									D, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D11	1	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	0	2	yes			top									D, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	D12	1	1N4733A	Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes			top									D, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.kicad_pcb-bak	board	J1, J3	2	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm	0	16	yes			top									Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	Y1	1	16 MHz Crystal	Crystals:Crystal_HC49-U_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	C4, C3	2	22pF	Capacitors_THT:C_Disc_D3.4mm_W2.1mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	R1, R14, R17, R6, R8, R10, R12, R7, R9, R11, R13	11	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D1, D2, D11	3	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	C2, C5, C6	3	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	C9, C10, C11	3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	R2	1	5.1k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	C8, C7	2	0.47uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	R3	1	1M	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	R5, R4, R16, R15	4	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	U2	1	ATmega328-PU	Housings_DIP:DIP-28_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	U3	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J1, J3	2	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D12	1	1N4733A	Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	U4, U5	2	74HC4051	Housings_DIP:DIP-16_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	RV2, RV3, RV5, RV7, RV1, RV4, RV6, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D3	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D5	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D7	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D9	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D4	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D6	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D8	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	D10	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch	schematic	J7	1	Clock Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	Y1	1	16 MHz Crystal	Crystals:Crystal_HC49-U_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	C4, C3	2	22pF	Capacitors_THT:C_Disc_D3.4mm_W2.1mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	R1, R14, R17, R6, R8, R10, R12, R7, R9, R11, R13	11	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J2	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D1, D2, D11	3	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	U1	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	C2, C5, C6	3	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	C9, C10, C11	3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	R2	1	5.1k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	C8, C7	2	0.47uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	R3	1	1M	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	R5, R4, R16, R15	4	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	U2	1	ATmega328-PU	Housings_DIP:DIP-28_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	U3	1	TL074	Housings_DIP:DIP-14_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J1, J3	2	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D12	1	1N4733A	Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J5	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J6	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	U4, U5	2	74HC4051	Housings_DIP:DIP-16_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	RV2, RV3, RV5, RV7, RV1, RV4, RV6, RV8, RV9, RV10	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D3	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D5	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D7	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D9	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D4	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D6	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D8	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	D10	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	SW1	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J4	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board.sch-bak	schematic	J7	1	Clock Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	Y?	1	16 MHz Crystal	Crystals:Crystal_HC49-U_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	C?, C?	2	22pF	Capacitors_THT:C_Disc_D3.4mm_W2.1mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	C?, C?, C?	3	0.1uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	C?, C?	2	0.47uF	Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	R?, R?, R?	3	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	R?	1	5.1k	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	R?	1	1M	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	R?, R?, R?, R?	4	1K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	J?	1	Conn_01x10	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	D?, D?, D?	3	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	U?	1	LM7805_TO220	Package_TO_SOT_THT:TO-220-3_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	C?, C?, C?	3	10uF	Capacitors_THT:CP_Radial_D5.0mm_P2.50mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	U?	1	ATmega328-PU	Housings_DIP:DIP-28_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	U?, U?, U?, U?, U?	5	TL074	Housings_DIP:DIP-14_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	J?	1	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_back.sch-bak	schematic	D12	1	1N4733A	Diodes_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	J?	1	CV Note	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	J?	1	Gate Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	J?	1	Clock In	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	J?	1	Clock Out	Connectors_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	U?, U?	2	74HC4051	Housings_DIP:DIP-16_W7.62mm_Socket																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?, RV?	10	B100K	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 1 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 2 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 3 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 4 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 5 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 6 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 7 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	D?	1	Step 8 LED	LEDs:LED_D5.0mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	SW?	1	SW_Push	Buttons_Switches_THT:SW_PUSH_6mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	J?	1	Conn_02x08_Counter_Clockwise	Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm																				
+ltrooney/diy-synth	sequencer/circuit_board_THT_backup.zip!circuit_board/circuit_board_front.sch-bak	schematic	R?, R?, R?, R?, R?, R?, R?, R?	8	10K	Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal																				
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	8	MountingHole_2.5mm	Mounting_Holes:MountingHole_2.5mm	0	0	no			top									Mounting Hole 2.5mm, no annular					
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb	board	G***	1	LOGO	panel_design:silkscreen	0	0	no			top														
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb	board	H1, H2, H3, H4	4	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes			top									Mounting Hole 3.2mm, M3, DIN965					
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb-bak	board	REF**, REF**, REF**, REF**, REF**, REF**, REF**, REF**	8	MountingHole_2.5mm	Mounting_Holes:MountingHole_2.5mm	0	0	no			top									Mounting Hole 2.5mm, no annular					
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb-bak	board	G***	1	LOGO	panel_design:silkscreen	0	0	no			top														
+ltrooney/diy-synth	sequencer/panel_board/panel_board.kicad_pcb-bak	board	H1, H2, H3, H4	4	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad	0	1	yes			top									Mounting Hole 3.2mm, M3, DIN965					
+ltrooney/diy-synth	sequencer/panel_board/panel_board.sch	schematic	H1, H2, H3, H4	4	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad																				
+ltrooney/diy-synth	sequencer/panel_board/panel_board.sch-bak	schematic	H1, H2, H?, H?	4	MountingHole_Pad	Mounting_Holes:MountingHole_3.2mm_M3_DIN965_Pad																				

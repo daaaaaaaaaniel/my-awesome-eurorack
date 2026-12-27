@@ -1,0 +1,50 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+L71/MS20VCF	MS20vcf.brd	board	C1	1	100p	C025-025X050	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	C2, C3	2	1n	C050-025X075	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	C4, C5	2	470n	C050-025X075	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	C6, C7	2	10u	E2,5-5	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	C8, C9	2	100n	C025-025X050	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	D1, D2	2	1N4004	D-7.5	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	IC1	1	LM13700N	DIL16	0	16	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	IC2	1	TL074P	DIL14	0	14	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	JP1	1	Eurorack PSU	2X05	0	10	yes			bottom														
+L71/MS20VCF	MS20vcf.brd	board	LED1, LED2	2	LED blue	LED3MM	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	Q1, Q2	2	BC558B	TO92-EBC	0	3	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R1	1	4k7	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R10, R17, R5, R6, R7, R8, R9	7	10k	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R11, R12, R3, R4	4	220	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R13, R14, R15	3	B10k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R16	1	A100k	ALPS_POT_VERTICAL	0	5	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R18, R19	2	2k2	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R2	1	470k	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R20, R21, R23	3	100k	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	R24	1	1k	0207/2V	0	2	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	U$1	1	CV1_in	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	U$2	1	CV2_in	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	U$4	1	Audio IN	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/MS20VCF	MS20vcf.brd	board	U$5	1	Audio OUT	WQP-PJ301M-12_JACK	0	3	yes			top														
+L71/MS20VCF	MS20vcf.sch	schematic	FRAME1	1			0	0																		
+L71/MS20VCF	MS20vcf.sch	schematic	U$1	1	CV1_in	WQP-PJ301M-12_JACK	0	3																		
+L71/MS20VCF	MS20vcf.sch	schematic	U$2	1	CV2_in	WQP-PJ301M-12_JACK	0	3																		
+L71/MS20VCF	MS20vcf.sch	schematic	IC1	1		DIL16	0	16																		
+L71/MS20VCF	MS20vcf.sch	schematic	IC2	1		DIL14	0	14																		
+L71/MS20VCF	MS20vcf.sch	schematic	Q1, Q2	2	BC558B	TO92-EBC	0	3																		
+L71/MS20VCF	MS20vcf.sch	schematic	R1	1	4k7	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	C1	1	100p	C025-025X050	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	R2	1	470k	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	R3, R4, R11, R12	4	220	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	R5, R6, R7, R8, R9, R10, R17	7	10k	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	C2, C3	2	1n	C050-025X075	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	C4, C5	2	470n	C050-025X075	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	R13, R14, R15	3	B10k	ALPS_POT_VERTICAL	0	5																		
+L71/MS20VCF	MS20vcf.sch	schematic	R16	1	A100k	ALPS_POT_VERTICAL	0	5																		
+L71/MS20VCF	MS20vcf.sch	schematic	R18, R19	2	2k2	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	LED1, LED2	2	LED blue	LED3MM	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	R20, R21, R23	3	100k	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	U$4	1	Audio IN	WQP-PJ301M-12_JACK	0	3																		
+L71/MS20VCF	MS20vcf.sch	schematic	U$5	1	Audio OUT	WQP-PJ301M-12_JACK	0	3																		
+L71/MS20VCF	MS20vcf.sch	schematic	R24	1	1k	0207/2V	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	JP1	1	Eurorack PSU	2X05	0	10																		
+L71/MS20VCF	MS20vcf.sch	schematic	D1, D2	2	1N4004	D-7.5	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	C6, C7	2	10u	E2,5-5	0	2																		
+L71/MS20VCF	MS20vcf.sch	schematic	C8, C9	2	100n	C025-025X050	0	2																		

@@ -1,0 +1,37 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p842	_eagle files/hendrikson_1_1.brd	board	2	D1, D3	SL1M	SOD123	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	3	C19, C20, C11	10u	CPOL_4MM	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	F4, F5	PTC_0805	PTC0805	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	JP6	PWR_CON_WITHOUT_LABLES	PWR_CON_WITHOUT_LABLES	panel hardware	THT			0	10	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	SIGN_IN	100k	JACK_MONO	panel hardware	THT			0	4	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	3	SIGN_OUT, DRY_WET_CV, DRY_WET_OUT	JACK_MONO	JACK_MONO	panel hardware	THT			0	4	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	V2164	V2164	SO16	chip	SMD			16	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	JP1, JP2		SPARKFUN-CONNECTORS_AUDIO-JACK-.25-INCH-HORIZ-PTH	panel hardware	THT			0	6	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	3	GUITAR, LINE, MODULAR	LED_THT	LEDSMALLHOLES	panel hardware	THT			0	2	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	4	R6, R19, R43, R44	33k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	3	R8, R42, R21	10k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	4	R9, R20, R2, R15	470	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	4	C1, C2, C4, C6	560pF	CAPACITOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	R11, R10	130k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	11	R12, R17, R34, R35, R37, R41, R13, R45, R46, R47, R14	100k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	R16	10m	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	R18	220k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	4	R22, R38, R5, R7	1k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	C3, C5	100pF	CAPACITOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	5	R26, R27, R28, R1, R3	330k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	DRY_WET, ATT	100k	POT_ALPHA	panel hardware	THT			0	5	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	R31	1M	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	4	R32, R23, R24, R25	2k2	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	C10	22pF	CAPACITOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	16	C22, C23, C7, C17, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35	100n	CAPACITOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	JP5		1X05	panel hardware	THT			0	5	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	GAIN	1M	POT_ALPHA	panel hardware	THT			0	5	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	R4	47k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	JP3, JP4	M15	1X15	panel hardware	THT			0	15	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	3	C8, C9, C16	470nF	CAPACITOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	R29	470k	RESISTOR0603	other	SMD			2	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	5	IC3, IC1, IC5, IC6, IC8	TL072_SO8	SO8	chip	SMD			8	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	JP8		1X05_LONGPADS	panel hardware	THT			0	5	yes			top																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	1	IC4	OPA2134	SO8	chip	SMD			8	0	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	5	JP7, JP9, JP10, JP11, JP12	M02LOCK	1X02_LOCK	panel hardware	THT			0	2	yes			bottom																	no			
+p842	_eagle files/hendrikson_1_1.brd	board	2	J1, J2	NEUTRIK_VERT_JACK_6.3MM	RJ5VM	panel hardware	THT			0	3	no			top																	no			

@@ -1,0 +1,41 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+moPsy-project/div	PCB/div.kicad_pcb	board	FB1	1	FerriteBead	moPsy:FBeadL4D4	0	2	yes	THT		top														
+moPsy-project/div	PCB/div.kicad_pcb	board	Q2, Q8, Q7, Q1, Q5, Q10, Q6, Q9, Q3	9	BC547	Package_TO_SOT_THT:TO-92_HandSolder	0	3	yes	THT		top									TO-92 leads molded, narrow, drill 0.75mm, handsoldering variant with enlarged pads (see NXP sot054_po.pdf)					
+moPsy-project/div	PCB/div.kicad_pcb	board	R15, R29, R1, R2, R21, R3, R18, R7, R12, R6, R8, R24, R4, R11	14	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	D14, D12, D19, D16, D8, D10	6	gn	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+moPsy-project/div	PCB/div.kicad_pcb	board	D6	1	rt	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+moPsy-project/div	PCB/div.kicad_pcb	board	R9, R5, R10	3	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	D3, D4, D5	3	1N4148	moPsy:D_DO-35_SOD27_P5.08mm_Horizontal	0	2	yes	THT		top									Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=5.08mm, , length*diameter=4*2mm^2, , http://www.diodes.com/_files/packages/DO-35.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	R13, R22, R17, R20, R23, R19, R14, R27, R28, R26, R25, R16	12	2k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	0	2	yes	THT		top									Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	C3	1	10u	Capacitor_THT:CP_Radial_D4.0mm_P1.50mm	0	2	yes	THT		top									CP, Radial series, Radial, pin pitch=1.50mm, , diameter=4mm, Electrolytic Capacitor					
+moPsy-project/div	PCB/div.kicad_pcb	board	J9, J4, J6, J7, J5, J8	6	OUT	moPsy:CLIFF 3.5mm S6 Mono Jack Socket	0	4	yes	THT		top									https://www.tme.eu/Document/06b02fe72c9aafe24924772827cc7f1b/CL138x.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	J3	1	Rst	moPsy:CLIFF 3.5mm S6 Mono Jack Socket	0	4	yes	THT		top									https://www.tme.eu/Document/06b02fe72c9aafe24924772827cc7f1b/CL138x.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	D1	1	ye	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins					
+moPsy-project/div	PCB/div.kicad_pcb	board	D2, D13, D18, D11, D7, D20, D15, D9	8	gn	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder	2	0	yes	SMD	not in BOM	top							REICHELT: EVL 17-21SYGC		LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+moPsy-project/div	PCB/div.kicad_pcb	board	C2, C1	2	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm	0	2	yes	THT		top									C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	J1	1	Bus Gate Reset	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical	0	2	yes	THT		top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+moPsy-project/div	PCB/div.kicad_pcb	board	U1	1	4024	Package_DIP:DIP-14_W7.62mm_Socket_LongPads	0	14	yes	THT		top									14-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket, LongPads					
+moPsy-project/div	PCB/div.kicad_pcb	board	J2	1	Clk	moPsy:CLIFF 3.5mm S6 Mono Jack Socket	0	4	yes	THT		top									https://www.tme.eu/Document/06b02fe72c9aafe24924772827cc7f1b/CL138x.pdf					
+moPsy-project/div	PCB/div.kicad_pcb	board	J10	1	PWR	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical	0	16	yes	THT		top									Through hole straight pin header, 2x08, 2.54mm pitch, double rows					
+moPsy-project/div	PCB/div.kicad_pcb	board	Q4	1	BC557	Package_TO_SOT_THT:TO-92_HandSolder	0	3	yes	THT		top									TO-92 leads molded, narrow, drill 0.75mm, handsoldering variant with enlarged pads (see NXP sot054_po.pdf)					
+moPsy-project/div	PCB/div.kicad_pcb	board	D17	1	1N5817	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal	0	2	yes	THT		top									Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf					
+moPsy-project/div	PCB/div.kicad_sch	schematic	R10, R9, R5	3	1M	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	C1, C2	2	100n	Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	D17	1	1N5817	Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	D1	1	ye	LED_THT:LED_D3.0mm																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	R1, R4, R7, R6, R2, R8, R11, R3, R24, R15, R29, R18, R12, R21	14	10k	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	Q1, Q2, Q3, Q9, Q6, Q10, Q7, Q5, Q8	9	BC547	Package_TO_SOT_THT:TO-92_HandSolder																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	Q4	1	BC557	Package_TO_SOT_THT:TO-92_HandSolder																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	FB1	1	FerriteBead	moPsy:FBeadL4D4																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	J10	1	PWR	Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	C3	1	10u	Capacitor_THT:CP_Radial_D4.0mm_P1.50mm																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	D5, D4, D3	3	1N4148	moPsy:D_DO-35_SOD27_P5.08mm_Horizontal																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	U1	1	4024	Package_DIP:DIP-14_W7.62mm_Socket_LongPads																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	D7, D2, D18, D11, D20, D13, D9, D15	8	gn	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder					not fitted | not in BOM								REICHELT: EVL 17-21SYGC							
+moPsy-project/div	PCB/div.kicad_sch	schematic	D6	1	rt	LED_THT:LED_D3.0mm																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	J2	1	Clk	moPsy:CLIFF 3.5mm S6 Mono Jack Socket																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	J3	1	Rst	moPsy:CLIFF 3.5mm S6 Mono Jack Socket																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	J1	1	Bus Gate Reset	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	R25, R26, R16, R17, R27, R28, R19, R20, R14, R13, R22, R23	12	2k2	Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	D16, D10, D19, D12, D8, D14	6	gn	LED_THT:LED_D3.0mm																				
+moPsy-project/div	PCB/div.kicad_sch	schematic	J8, J5, J9, J6, J4, J7	6	OUT	moPsy:CLIFF 3.5mm S6 Mono Jack Socket																				

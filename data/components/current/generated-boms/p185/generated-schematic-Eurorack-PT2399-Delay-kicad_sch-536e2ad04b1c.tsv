@@ -1,0 +1,50 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	C26, C15	15nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	6	R29, R27, R31, R34, R30, R20	1K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	U6, U5	TL072		chip	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	3	R26, R28, R11	1M		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	9	R18, R24, R33, R8, R19, R15, R17, R10, R16	100K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	5	RV8, RV5, RV3, RV1, RV2	100K		panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R21	680R		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	4	C7, C2, C1, C5	2.2uF	DIYSynthMNL:CP_Radial_D5.0mm_P2.50mm	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	6	R12, R25, R13, R3, R6, R4	10K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J4	Aux_in	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	C24, C23	100pF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	Q2, Q1	BC547	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C17	470pF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R9	39K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	U4	TL074		chip	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C18	220nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	C3, C6	100nF	DIYSynthMNL:C_Rect_L7.0mm_W2.0mm_P5.00mm_BigPads	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J1	EuroPower_JST_3P	DIYSynthMNL:Eurorack_power_jst_3P	panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	C4, C8	22uF	DIYSynthMNL:CP_Radial_D4.0mm_P1.50mm	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J2	EURO_PWR_16P	DIYSynthMNL:IDC-Header_2x08_P2.54mm_Vertical	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C16	1nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R22	100R		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	R5, R7	47K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C22	47pF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C19	2.2nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	10	C27, C13, C10, C14, C12, C31, C29, C30, C11, C28	100nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	JP1	Jumper_2_Open		panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	D1, D2		DIYSynthMNL:D_DO-41_SOD81_P7.62mm_Horizontal_BigPads	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	R2, R1	*10K	DIYSynthMNL:R_quarter_watt_L6.3mm_D2.5mm_P7.62mm	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R14	200K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	RV6	200K		panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	U7	TL431LP	Package_TO_SOT_THT:TO-92_Inline	transistor	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	RV4	5K		panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J6	Wet_out_1	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J3	Main_in	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	U2	78M05	Package_TO_SOT_SMD:TO-252-2	transistor	SMD																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C21	4.7nF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J8	dry_out	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	U3	79M05	Package_TO_SOT_SMD:TO-252-2	transistor	SMD																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	3	D5, D7, D6	1N4148	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	D4, D3	BAT42	Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal	other	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	2	C9, C20	1uF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	U1	PT2399	Package_DIP:DIP-16_W7.62mm	chip	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R32	1.5K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	C25	2.2uF		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	R23	680K		other	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	RV7	500R		panel hardware	unknown																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J5	Time_CV_in	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			
+p185	kicad/Eurorack-PT2399-Delay.kicad_sch	schematic	1	J7	Wet_out_2	DIYSynthMNL:AudioJack_3.5mm_long_pads	panel hardware	THT																									no			

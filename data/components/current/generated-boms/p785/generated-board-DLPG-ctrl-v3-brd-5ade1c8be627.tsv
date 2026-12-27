@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p785	DLPG ctrl v3.brd	board	2	C1, C3	2.0n	C0805K	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	C2, C4	1u	C2220K	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	7	CV_1, CV_2, IN_1, IN_2, CV_BOTH, OUT_1, OUT_2	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	OFF1, OFF2	10k	POT-PTH-ALPS	panel hardware	THT			0	5	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	R1, R8	150K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	6	R10, R11, R12, R3, R4, R5	100K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	R13, R6	50K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	R14, R7	1K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	1	R15	10K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	R2, R9	470K	M0805	other	SMD			2	0	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	2	RES1, RES2	50K	POT-PTH-ALPS	panel hardware	THT			0	5	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	1	BOTH	100K	POT-PTH-ALPS	panel hardware	THT			0	5	yes			top																	no			
+p785	DLPG ctrl v3.brd	board	1	S2		M9040P	panel hardware	THT			0	3	yes			top																	no			

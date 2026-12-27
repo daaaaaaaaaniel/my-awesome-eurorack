@@ -1,0 +1,53 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	OSC1, OSC2, RELATION, SWIRL, WAV1, WAV2		6 B10K																9mm vertical snap-in pot, Alpha / Panasonic style					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	R1, R2, R3, R4, R6, R7, R8, R9, R10, R11, R12, R13, R14, R16, R17, R18, R19, R20, R23, R24, R25, R26, R27, R49, R50	25	1K	0207/10															Resistor, Through-hole					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	C15 C19, C20, C21	4	10 uF	E2-4															Polarized Electrolytic Capacitor					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	C13, C14, C16, C17, C18, C22	6	100nF	C050-024X044															Ceramic Capacitor					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	C2, C3, C5, C6, C8, C9, C11, C12	8	10nF	C050-035X075															Film Capacitor					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	LED1, LED2, LED3, LED4, LED5		5	T3															3mm Red LED					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	D7, D8, D11, D12		4	DO35-7															Small Signal Diode					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	IC7		1	TO220V															Positive 5V Voltage Regulator					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	G1		1																9-V Battery Clip					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	16-bit Digital Signal Processor	1	DSPIC30F3013	IC1															***USE 28-PIN SOCKET***					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	SV2		1																Power Header					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	IC4		1	DIP8															Negative Voltage Converter					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	IC5, IC6		2	DIP8															Digital to Analog Converter					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	SW1		1																DPDT Slide Switch					
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	NEUZ_OUT, OUT1, OUT2, OUT3, OUT4,																							
+cctvfm/quadtec101	PCB/BOM.pdf	BOM	IC2		1	DIL14															OP AMP					
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	IC2	1	TL074P	DIL14	0	14	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	OSC1, OSC2, RELATION, SWIRL, WAV1, WAV2, NEUZ	7		9MM_SNAP-IN_POT	0	5	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	OUT1, VOCT_1, VOCT_2, PAN_CV_IN, OUT2, OUT3, OUT4, NEUZ_OUT	8	THONKICONNNEW	WQP-PJ301M-12_JACK	0	3	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	R13, R14, R49, R50, R1, R2, R6, R7, R3, R4, R8, R9, R10, R11, R12, R16, R17, R18, R19, R20, R23, R24, R25, R26, R27	25	1K	0207/10	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	IC6, IC5	2	MCP4822-E/P	DIP254P762X432-8	0	8	yes			top	Microchip								 MCP4822 Series 2 Ch 12-Bit Voltage Output Digital-to-Analog Converter-PDIP-8 					
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	LED1, LED2, LED3, LED4, LED5	5		LED3MM	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	C2, C3, C5, C6, C8, C9, C11, C12	8	10nF	C050-035X075	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	PROGRAMMER	1		FE06	0	6	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	SV2	1	EURO_POWER_HEADERFAT_PADS	EURO_PWR_HEADER_FAT	0	10	yes			bottom														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	D7, D8, D11, D12	4	1N4148DO35-7	DO35-7	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	C13, C14, C16, C17, C18, C22	6	100nF	C050-024X044	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	C19, C20, C21	3	10 uF	E2-4	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	IC4	1	ICL7660CPA	DIL08	0	8	yes			top	INTERSIL	ICL7660CPA					OC_FARNELL: 1018170 | OC_NEWARK: 06F7441							
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	C15	1	10uF	E2-4	0	2	yes			top														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	G1	1	AB9V	AB9V	0	2	yes			bottom														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	SW1	1	SK-22D01	SK-22D01-MG	0	8	yes			bottom														
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	IC1	1	DSPIC30F3013-30I/SP	DIP254P762X508-28	0	28	yes			top	Microchip								 dsPIC30F Series 2 kB RAM 24 kB Flash 16-Bit Digital Signal Controller - SDIP-28 					
+cctvfm/quadtec101	PCB/neuztech-4.brd	board	IC7	1	7805TV	TO220V	0	3	yes			bottom														
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	SWIRL, RELATION, OSC1, OSC2, WAV1, WAV2, NEUZ	7		9MM_SNAP-IN_POT	0	5																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	IC2	1		DIL14	0	14																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	R13, R14, R49, R50, R1, R2, R6, R7, R3, R4, R8, R9, R10, R11, R12, R16, R17, R18, R19, R20, R23, R24, R25, R26, R27	25	1K	0207/10	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	OUT1, VOCT_1, VOCT_2, PAN_CV_IN, OUT2, OUT3, OUT4, NEUZ_OUT	8		WQP-PJ301M-12_JACK	0	3																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	IC6, IC5	2		DIP254P762X432-8	0	8					Microchip								 MCP4822 Series 2 Ch 12-Bit Voltage Output Digital-to-Analog Converter-PDIP-8 					
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	LED1, LED2, LED3, LED4, LED5	5		LED3MM	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	C2, C3, C5, C6, C8, C9, C11, C12	8	10nF	C050-035X075	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	PROGRAMMER	1		FE06	0	6																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	SV2	1		EURO_PWR_HEADER_FAT	0	10																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	D7, D8, D11, D12	4		DO35-7	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	C13, C14, C16, C17, C18, C22	6	100nF	C050-024X044	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	C19, C20, C21	3	10 uF	E2-4	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	IC4	1		DIL08	0	8					INTERSIL	ICL7660CPA					OC_FARNELL: 1018170 | OC_NEWARK: 06F7441							
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	C15	1	10uF	E2-4	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	G1	1		AB9V	0	2																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	SW1	1		SK-22D01-MG	0	8																		
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	IC1	1		DIP254P762X508-28	0	28					Microchip								 dsPIC30F Series 2 kB RAM 24 kB Flash 16-Bit Digital Signal Controller - SDIP-28 					
+cctvfm/quadtec101	PCB/neuztech-4.sch	schematic	IC7	1		TO220V	0	3																		

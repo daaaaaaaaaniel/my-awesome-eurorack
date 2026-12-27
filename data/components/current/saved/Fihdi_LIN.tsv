@@ -1,0 +1,85 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	C101,C102	2	1u	Capacitor_SMD:C_1206_3216Metric								C377070						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	C104,C105	2	100n	Capacitor_SMD:C_1206_3216Metric								C309030						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	D102,D103	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	D104	1	LED	LED_THT:LED_D5.0mm					not fitted									LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted									LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	J102,J103,J104	3	AudioJack2	Library:MonoTRS					not fitted									LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	J105	1	AudioJack3	Library:StereoTRS					not fitted									LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	Q101	1	BC857	Package_TO_SOT_SMD:SOT-23								C148244						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R5,R13	2	47k	Resistor_SMD:R_1206_3216Metric								C2907507						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R101,R104	2	100k	Resistor_SMD:R_1206_3216Metric								C2907421						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R102,R103,R105,R106,R111,R113	6	1k	Resistor_SMD:R_1206_3216Metric								C131398						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R108,R109	2	4k7	Resistor_SMD:R_1206_3216Metric								C2907387						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R110,R112	2	560k	Resistor_SMD:R_1206_3216Metric								C2907518						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	R114	1	2k2	Resistor_SMD:R_1206_3216Metric								C2930413						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	RV1,RV2	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical					not fitted									LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	U101	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C174050						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-BOM.xlsx	BOM	U102	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm								C67473						LIN AB-Board BOM						
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	C101, C102	2	1u	C_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	C104, C105	2	100n	C_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	D102, D103	2		D_SOD-323_HandSoldering						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	Q101	1	BC857	SOT-23						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R5, R13	2	47k	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R101, R104	2	100k	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R102, R103, R105, R106, R111, R113	6	1k	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R108, R109	2	4k7	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R110, R112	2	560k	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	R114	1	2k2	R_1206_3216Metric						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	U101	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						bottom														
+Fihdi/LIN	LIN-AB-Board-all-pos.csv	placement file	U102	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm						bottom														
+Fihdi/LIN	LIN-BOM.csv	BOM	C101,C102	2	1u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	C104,C105	2	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	D102,D103	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/LIN	LIN-BOM.csv	BOM	D104	1	LED	LED_THT:LED_D5.0mm																				
+Fihdi/LIN	LIN-BOM.csv	BOM	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Fihdi/LIN	LIN-BOM.csv	BOM	J102,J103,J104	3	AudioJack2	Library:MonoTRS																				
+Fihdi/LIN	LIN-BOM.csv	BOM	J105	1	AudioJack3	Library:StereoTRS																				
+Fihdi/LIN	LIN-BOM.csv	BOM	Q101	1	BC857	Package_TO_SOT_SMD:SOT-23																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R5,R13	2	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R101,R104	2	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R102,R103,R105,R106,R111,R113	6	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R108,R109	2	4k7	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R110,R112	2	500k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	R114	1	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN-BOM.csv	BOM	RV1,RV2	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical																				
+Fihdi/LIN	LIN-BOM.csv	BOM	U101	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+Fihdi/LIN	LIN-BOM.csv	BOM	U102	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+Fihdi/LIN	LIN.kicad_pcb	board	, 	2			0	0	no		board only	top														
+Fihdi/LIN	LIN.kicad_pcb	board	J102, J103, J104	3	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/LIN	LIN.kicad_pcb	board	RV2, RV1	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/LIN	LIN.kicad_pcb	board	REF**, REF**	2	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py					
+Fihdi/LIN	LIN.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/LIN	LIN.kicad_pcb	board		1		clipboard:8b81b61c-c021-4eda-8441-9e06cffa12e7	0	0	no		board only	top														
+Fihdi/LIN	LIN.kicad_pcb	board	D104	1	LED	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	J105	1	AudioJack3	Library:StereoTRS	0	3	yes			top									Audio Jack, 3 Poles (Stereo / TRS)					
+Fihdi/LIN	LIN.kicad_pcb	board	R111, R103, R113, R105, R102, R106	6	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	D103, D102	2		Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		bottom									SOD-323					
+Fihdi/LIN	LIN.kicad_pcb	board	Q101	1	BC857	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		bottom									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/LIN	LIN.kicad_pcb	board	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/LIN	LIN.kicad_pcb	board	R112, R110	2	560k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	R109, R108	2	4k7	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	C105, C104	2	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		bottom									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	R5, R13	2	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	U101	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		bottom									SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/LIN	LIN.kicad_pcb	board	R101, R104	2	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	C102, C101	2	1u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		bottom									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	R114	1	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/LIN	LIN.kicad_pcb	board	U102	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		bottom									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/LIN	LIN.kicad_sch	schematic	R5, R13	2	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	U101	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															Dual Operational Transconductance Amplifiers with Linearizing Diodes and Buffers, DIP-16/SOIC-16					
+Fihdi/LIN	LIN.kicad_sch	schematic	J105	1	AudioJack3	Library:StereoTRS															Audio Jack, 3 Poles (Stereo / TRS)					
+Fihdi/LIN	LIN.kicad_sch	schematic	D102, D103	2		Diode_SMD:D_SOD-323_HandSoldering															Diode					
+Fihdi/LIN	LIN.kicad_sch	schematic	R110, R112	2	560k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	R103, R113, R102, R105, R111, R106	6	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	J103, J104, J102	3	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/LIN	LIN.kicad_sch	schematic	RV1, RV2	2	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical															Potentiometer					
+Fihdi/LIN	LIN.kicad_sch	schematic	R108, R109	2	4k7	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	R114	1	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	J1	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+Fihdi/LIN	LIN.kicad_sch	schematic	U102	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+Fihdi/LIN	LIN.kicad_sch	schematic	R101, R104	2	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	C101, C102	2	1u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	C105, C104	2	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/LIN	LIN.kicad_sch	schematic	D104	1	LED	LED_THT:LED_D5.0mm															Light emitting diode					
+Fihdi/LIN	LIN.kicad_sch	schematic	Q101	1	BC857	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					

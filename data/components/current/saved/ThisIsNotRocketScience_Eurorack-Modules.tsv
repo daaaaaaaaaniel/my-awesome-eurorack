@@ -1,0 +1,990 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	U$1		EURORACK_PCB12HP	EURORACK12HPPCB															EURORACK_PCB					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	D1, D2		MRA4004T3G	DO-214AC															D*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C11, C12		10uF	CASE-A_3216															C-POLAR*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	U$2, U$4, U$13, U$3, U$5, U$6, U$17, U$12, U$14, U$15, U$16, U$18, U$19, U$9, U$20, U$25, U$26, U$27, U$28, U$30		JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD															AUDIO-JACK_SMALLSYMBOL					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R1, R4, R5, R11, R12, R6, R7, R8, R9, R15, R16, R50, R52, R53, R55, R56, R58, R59, R60, R61, R64, R65		100K 0.1%	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R3, R22, R23, R51, R71, R72, R149, R147		100K	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R10, R13, R14, R17, R54, R62, R63, R66		56	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R2, R57		49.9K	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R68, R40		1.2K	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R148		10k	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R79, R81, R83, R84, R88, R95		30k	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R80, R82		100	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R85, R86, R91, R93, R34, R35, R37, R36		100k	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R87		7.5k	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R89, R92, R94, R96		500	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R24, R25, R26, R27, R28, R29, R30, R31, R32, R33		51k	R0603															R*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	POT1, POT2, POT3, POT4		10KB	ALPS_POT_SQUAREHOLES															POT					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	D_1NEG, D_1POS, D_2NEG, D_2POS		3mm YELLOW	3MMLED															LED*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C7, C8, C9, C10, C13, C29, C30, C31, C32, C33		22pf	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C49, C23, C24, C37, C38, C1, C2, C3, C4		100nF	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C5, C6, C21, C22, C16, C17		100n	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C25, C26, C15, C18		33p	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C27, C28		100p	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	C35, C36, C39, C40		560p	C0603															C*					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	J1		POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT															POWER					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	U2		LM4040DIM3-5.0	SOT95P237X112-3N															LM4040DIM3-5.0					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	IC4, IC11, IC2, IC3, IC1		TL074D	SO14															TL074					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	U$32		V2164	SO16															V2164					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	IC5		TL072	SO08															TL072					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	D3		SS34	DO-214AC															DIODE					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R38, R39, R18, R19, R90, R97, R99, R100, R20, R21, R42, R75, R102, R103, R105, R106		10k	R0402															R-EU_					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	R78, R77, R98, R101, R41, R76, R104, R107		10M	R0402															R-EU_					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_BOM.csv	BOM	TM1, TM2, TM3, TM4, TM5, TM6, TM7, TM8		dnp	TC33X					not fitted										TRIMPOT					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_PNP.csv	placement file	U$1, D1, D2, C11, C12, U$2, U$4, U$13, U$3, U$5, U$6, U$17, U$12, U$14, U$15, U$16, U$18, U$19, U$9, U$20, U$25, U$26, U$27, U$28, U$30, R1, R4, R5, R11, R12, R6, R7, R8, R9, R15, R16, R50, R52, R53, R55, R56, R58, R59, R60, R61, R64, R65, R3, R22, R23, R51, R71, R72, R149, R147, R10, R13, R14, R17, R54, R62, R63, R66, R2, R57, R68, R40, R148, R79, R81, R83, R84, R88, R95, R80, R82, R85, R86, R91, R93, R34, R35, R37, R36, R87, R89, R92, R94, R96, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, POT1, POT2, POT3, POT4, D_1NEG, D_1POS, D_2NEG, D_2POS, C7, C8, C9, C10, C13, C29, C30, C31, C32, C33, C49, C23, C24, C37, C38, C1, C2, C3, C4, C5, C6, C21, C22, C16, C17, C25, C26, C15, C18, C27, C28, C35, C36, C39, C40, U2, IC4, IC11, IC2, IC3, IC1, U$32, IC5, D3, R38, R39, R18, R19, R90, R97, R99, R100, R20, R21, R42, R75, R102, R103, R105, R106, R78, R77, R98, R101, R41, R76, R104, R107	175								T														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Factory/TiNRS-Ardabil/TiNRS-Ardabil_PNP.csv	placement file	J1, TM1, TM2, TM3, TM4, TM5, TM6, TM7, TM8	9								B														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$1	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	D1, D2	2	MRA4004T3G	DO-214AC	2	0	yes			top	VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C11, C12	2	10uF	CASE-A_3216	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$2	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$4	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: Out 1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$13	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R1, R4, R5, R11, R12, R6, R7, R8, R9, R15, R16, R50, R52, R53, R55, R56, R58, R59, R60, R61, R64, R65	22	100K 0.1%	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R3, R22, R23, R51, R71, R72, R149, R147	8	100K	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R10, R13, R14, R17, R54, R62, R63, R66	8	56	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$3	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: Out 2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$5	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: Out 3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$6	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	POT1	1	10KB	ALPS_POT_SQUAREHOLES	4	3	yes			top									1: Offset					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R2, R57	2	49.9K	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$17	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									1: Inverted					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	D_1NEG, D_1POS, D_2NEG, D_2POS	4	3mm YELLOW	3MMLED	0	2	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C7, C8, C9, C10, C13, C29, C30, C31, C32, C33	10	22pf	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	J1	1	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	POT2	1	10KB	ALPS_POT_SQUAREHOLES	4	3	yes			top									1: C Amp					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$12	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA1 In					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$14	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA1 CV					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$15	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA2 In					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$16	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA2 CV					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$18	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA1 Out					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$19	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									VCA2 Out					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$9	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$20	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: Out 1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$25	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$26	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: Out 2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$27	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: Out 3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$28	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	POT3	1	10KB	ALPS_POT_SQUAREHOLES	4	3	yes			top									2: Offset					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$30	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0	yes			top									2: Inverted					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R68, R40	2	1.2K	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	POT4	1	10KB	ALPS_POT_SQUAREHOLES	4	3	yes			top									2: C Amp					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U2	1	LM4040DIM3-5.0	SOT95P237X112-3N	3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R148	1	10k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C49	1	100nF	C0603	2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	IC4, IC11, IC2, IC3, IC1	5	TL074D	SO14	14	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C23, C24, C37, C38, C1, C2, C3, C4	8	100nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C5, C6, C21, C22, C16, C17	6	100n	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R79, R81, R83, R84, R88, R95	6	30k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R80, R82	2	100	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C25, C26, C15, C18	4	33p	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C27, C28	2	100p	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R85, R86, R91, R93, R34, R35, R37, R36	8	100k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	U$32	1	V2164	SO16	16	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R87	1	7.5k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R89, R92, R94, R96	4	500	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	C35, C36, C39, C40	4	560p	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R24, R25, R26, R27, R28, R29, R30, R31, R32, R33	10	51k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	IC5	1	TL072	SO08	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	D3	1	SS34	DO-214AC	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R38, R39, R18, R19, R90, R97, R99, R100, R20, R21, R42, R75, R102, R103, R105, R106	16	10k	R0402	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	R78, R77, R98, R101, R41, R76, R104, R107	8	10M	R0402	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	TM1, TM5	2	dnp	TC33X	3	0	yes		not fitted	bottom									1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	TM2, TM6	2	dnp	TC33X	3	0	yes		not fitted	bottom									2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	TM3, TM7	2	dnp	TC33X	3	0	yes		not fitted	bottom									3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.brd	board	TM4, TM8	2	dnp	TC33X	3	0	yes		not fitted	bottom									i					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$1	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	D1, D2	2	MRA4004T3G	DO-214AC	2	0					VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C11, C12	2	10uF	CASE-A_3216	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$2	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$4	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: Out 1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$13	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R1, R4, R5, R11, R12, R6, R7, R8, R9, R15, R16, R50, R52, R53, R55, R56, R58, R59, R60, R61, R64, R65	22	100K 0.1%	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R3, R22, R23, R51, R71, R72, R149, R147	8	100K	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R10, R13, R14, R17, R54, R62, R63, R66	8	56	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$3	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: Out 2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$5	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: Out 3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$6	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	POT1	1	10KB	ALPS_POT_SQUAREHOLES	4	3													1: Offset					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R2, R57	2	49.9K	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$17	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													1: Inverted					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	D_1NEG, D_1POS, D_2NEG, D_2POS	4	3mm YELLOW	3MMLED	0	2																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C7, C8, C9, C10, C13, C29, C30, C31, C32, C33	10	22pf	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	J1	1	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	POT2	1	10KB	ALPS_POT_SQUAREHOLES	4	3													1: C Amp					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$12	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA1 In					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$14	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA1 CV					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$15	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA2 In					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$16	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA2 CV					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$18	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA1 Out					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$19	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													VCA2 Out					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$9	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$20	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: Out 1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$25	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$26	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: Out 2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$27	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: Out 3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$28	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	POT3	1	10KB	ALPS_POT_SQUAREHOLES	4	3													2: Offset					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$30	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	8	0													2: Inverted					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R68, R40	2	1.2K	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	POT4	1	10KB	ALPS_POT_SQUAREHOLES	4	3													2: C Amp					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U2	1		SOT95P237X112-3N	3	0					TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R148	1	10k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C49	1	100nF	C0603	2	0					AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	IC4, IC11, IC2, IC3, IC1	5	TL074D	SO14	14	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C23, C24, C37, C38, C1, C2, C3, C4	8	100nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C5, C6, C21, C22, C16, C17	6	100n	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R79, R81, R83, R84, R88, R95	6	30k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R80, R82	2	100	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C25, C26, C15, C18	4	33p	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C27, C28	2	100p	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R85, R86, R91, R93, R34, R35, R37, R36	8	100k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	U$32	1		SO16	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R87	1	7.5k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R89, R92, R94, R96	4	500	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	C35, C36, C39, C40	4	560p	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R24, R25, R26, R27, R28, R29, R30, R31, R32, R33	10	51k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	IC5	1	TL072	SO08	8	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	D3	1	SS34	DO-214AC	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R38, R39, R18, R19, R90, R97, R99, R100, R20, R21, R42, R75, R102, R103, R105, R106	16	10k	R0402	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	R78, R77, R98, R101, R41, R76, R104, R107	8	10M	R0402	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	TM1, TM5	2	dnp	TC33X	3	0			not fitted										1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	TM2, TM6	2	dnp	TC33X	3	0			not fitted										2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	TM3, TM7	2	dnp	TC33X	3	0			not fitted										3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Ardabil.sch	schematic	TM4, TM8	2	dnp	TC33X	3	0			not fitted										i					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	PCB1	1	EURORACK_PCB6HP	EURORACK6HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J1	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									1 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J2	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									1 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J3	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									1 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J4	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J5	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									3 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J6	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									3 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J7	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	U$2, U$5	2	TS-23E01	TS-23E01	0	12	yes			top									Toggle					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J8	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J9	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									2 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J10	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									2 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J11	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									2 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J12	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									4					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J13	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									4 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J14	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									4 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	U$4	1	TINRS_ARTWORKTINYDATE	JUSTATINYROCKET_DATECODE	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J15	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									3 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J16	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top									4 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd	board	J17	1	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	PCB1	1		EURORACK6HPPCB	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J1	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													1 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J2	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													1 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J3	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													1 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J4	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													1					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J5	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													3 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J6	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													3 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J7	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	U$2, U$5	2		TS-23E01	0	12													Toggle					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J8	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													2					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J9	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													2 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J10	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													2 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J11	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													2 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J12	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													4					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J13	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													4 A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J14	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													4 B					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	U$4	1		JUSTATINYROCKET_DATECODE	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J15	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													3 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J16	1	JACK	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0													4 C					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.sch	schematic	J17	1		POWER_16_SHROUDED_NOTEXT	0	16																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	JACK7,JACK2,JACK8,JACK5,JACK3,JACK9,JACK1,JACK10,JACK6,JACK4	10	AUDIO-JACK_SMALLSYMBOL	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	D10,D24,D31,D7,D40,D27,D4,D26,D16,D9,D21,D25,D20,D35,D11,D3,D28,D30,D29,D34,D6,D5,D13,D22,D32,D14,D8,D33,D12,D17	30	C72038	LED_0603_1608Metric																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R15,R16,R14,R41,R1,R21,R40,R72,R23,R11,R18,R28,R3	13	100k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R26,R73,R19,R20,R52,R39	6	10k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C20,C22,C31,C28,C6,C27,C17,C38,C4,C36,C40,C10,C44,C21,C37,C41,C45,C24,C25,C35,C7,C19,C14,C12,C99,C26,C29,C43,C30,C18	30	100nF	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C11	1	22u	C0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	FID5,FID4,FID3,FID2,FID1,FID6	6	Fiducial	Fiducial_1mm_Mask2mm																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C3,C2	2	33pF C0G	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	IC10	1	4052D	SO16																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R2,R12,R13,R22	4	33k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	IC6,IC8,IC5,IC9,IC7	5	74HC595BQ	QFN50P250X350X100-17N																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	D2,D1	2	C8678	DO-214AC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C1,C9,C15,C16	4	3.3nF	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R38,R35	2	2k	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	LP10,LP5,LP9,LP1,LP8,LP3,LP2,LP7,LP4,LP11,LP12,LP6	12	Lightpipehole	LightpipeHole																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R25,R24	2	100	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R7,R9	2	38.3k 0.1%	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	OUTLINE1	1	EURORACK_PCB12HP	EURORACK12HPPCB																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R27,R29,R30,R10	4	56	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C23,C48,C5	3	10uF	CASE-A_3216																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U2	1	AT24CS01-STUM	SOT-23-5																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	RN5,RN3,RN7,RN2,RN6,RN1,RN9	7	56	4X0402ARV341																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	Q1,Q5,Q3,Q2	4	MMBT3904	SOT23-BEC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R5,R8,R37,R36	4	187k 0.1%	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C39	1	4.7n 100v	C3216																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R74	1	1M	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U$28,U$1	2	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U$2	1	RP2040	QFN-56																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C100,C34	2	1u	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R4,R6	2	27	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	L1,L2,L4	3	0.1uH C76737 	L0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C33,C32	2	27p	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U1	1	LM4040DIM3-5.0	SOT95P237X112-3N																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R34	1	10k DNP	R0402					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	Q4	1	12mhz	NX3225																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U$5	1	BL9342	SOT23-6																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R68,R42,R17,R45,R69,R44	6	10kB	ALPS_POT_SQUAREHOLES																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C46	1	33p	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	L3	1	4.7uH	L0420																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R32	1	16.2k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C42	1	10n	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	IC4	1	MCP6004	SO14																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R33,R103	2	1k	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	U$25	1	W25Q256JVEIQTR	SOIC-8																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	D18	1	D-SOD-123	SOD123																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	J1	1	MICRO-USB-5P	C132563																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	R31	1	49.9k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	IC2	1	TL072	SO08																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	C8	1	10uF	C0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	IC3	1	MCP4822-E/SN	SOIC8-N_MC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	J14	1	POWERSHROUDED	POWER_16_SHROUDED																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	SW1	1	SW_Push	SW_Push_1P1T_NO_6x6mm_H9.5mm																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	TP1	1	PTR1B1,27	B1,27																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.csv	BOM	SWD2	1	CORTEX_SWD	M50-3600542																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	JACK7, JACK2, JACK8, JACK5, JACK3, JACK9, JACK1, JACK10, JACK6, JACK4	10	AUDIO-JACK_SMALLSYMBOL	TINRS - Wobbler (pico)sch:3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD	1	3	yes	THT		top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	D10, D24, D31, D7, D40, D27, D4, D26, D16, D9, D21, D25, D20, D35, D11, D3, D28, D30, D29, D34, D6, D5, D13, D22, D32, D14, D8, D33, D12, D17	30	C72038	LED_SMD:LED_0603_1608Metric	2	0	yes	SMD		top									LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R15, R26, R16, R2, R14, R41, R25, R7, R27, R5, R73, R19, R29, R8, R37, R1, R12, R21, R40, R9, R13, R32, R72, R20, R36, R24, R30, R10, R23, R31, R22, R11, R18, R39, R28, R3	36	unknown	TINRS - Wobbler (pico)sch:R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	REF**	1	OSHW-Symbol_6.7x6mm_SilkScreen	Symbol:OSHW-Symbol_6.7x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Open Source Hardware Symbol					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C20, C22, C17, C38, C4, C40, C10, C44, C21, C46, C41, C45, C42, C24, C7, C19, C14, C43, C18	19	1759017	TINRS - Wobbler (pico)sch:C0402	2	0	yes			top									<b>CAPACITOR</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C11	1	22u	TINRS - Wobbler (pico)sch:C0805	2	0	yes			top									<b>0805<b><p>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	FID5, FID4, FID3	3	Fiducial	Fiducial:Fiducial_1mm_Mask2mm	1	0	no	SMD		top									Circular Fiducial, 1mm bare copper, 2mm soldermask opening (Level A)					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C3, C1, C9, C15, C16, C2	6	unknown	TINRS - Wobbler (pico)sch:C0603	2	0	yes			top									<b>0603<b><p>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	IC10	1	4052D	TINRS - Wobbler (pico)sch:SO16	16	0	yes			top									<b>Small Outline package</b> 150 mil					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	IC6, IC8, IC5, IC9, IC7	5	NXP	TINRS - Wobbler (pico)sch:QFN50P250X350X100-17N	17	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	D2, D1	2	D-SMA	TINRS - Wobbler (pico)sch:DO-214AC	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C31, C28, C27, C36, C37, C25, C35, C12, C99, C26, C29, C30	12	100nF	TINRS - Wobbler (pico)sch:C0402	2	0	yes			top									<b>CAPACITOR</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R38, R35	2	2k	TINRS - Wobbler (pico)sch:R0402	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	LP10, LP5, LP9, LP1, LP8, LP3, LP2, LP7, LP4, LP11, LP12, LP6	12	Lightpipehole	TINRS - Wobbler (pico)sch:LightpipeHole	0	1	no	THT		top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C6	1	1301804	TINRS - Wobbler (pico)sch:C0402	2	0	yes			top									<b>CAPACITOR</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	OUTLINE1	1	unknown	TINRS - Wobbler (pico)sch:EURORACK12HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C23, C48, C5	3	197427	TINRS - Wobbler (pico)sch:CASE-A_3216	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U2	1	AT24CS01-STUM	Package_TO_SOT_SMD:SOT-23-5	5	0	yes	SMD		top									SOT, 5 Pin (https://www.jedec.org/sites/default/files/docs/Mo-178c.PDF variant AA), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	RN5, RN3, RN7, RN2, RN6, RN1, RN9	7	56	TINRS - Wobbler (pico)sch:4X0402ARV341	8	0	yes			top									<b>Array chip resistor</b> size 4 × 0402<p>\nSource: http://docs-europe.electrocomponents.com/webdocs/0114/0900766b80114d99.pdf					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	Q1, Q5, Q3, Q2	4	2336795	TINRS - Wobbler (pico)sch:SOT23-BEC	3	0	yes			top									TO-236 ITT Intermetall					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C39	1	4.7n 100v	TINRS - Wobbler (pico)sch:C3216	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R74	1	1M	TINRS - Wobbler (pico)sch:R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U$28, U$1	2	SWITCH_W_LED_PB6149L-X-102YELLOW	TINRS - Wobbler (pico)sch:PB6149L	0	6	yes	THT		top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	REF**	1	CE-Logo_8.5x6mm_SilkScreen	Symbol:CE-Logo_8.5x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									CE marking					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U$2	1	RP2040	TINRS - Wobbler (pico)sch:QFN-56	57	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C100, C34	2	1u	TINRS - Wobbler (pico)sch:C0402	2	0	yes			top									<b>CAPACITOR</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R4, R6	2	27	TINRS - Wobbler (pico)sch:R0402	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	L1, L2, L4	3	0.1uH C76737 	TINRS - Wobbler (pico)sch:L0805	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C33, C32	2	27p	TINRS - Wobbler (pico)sch:C0402	2	0	yes			top									<b>CAPACITOR</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U1	1	9778330	TINRS - Wobbler (pico)sch:SOT95P237X112-3N	3	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R34	1	10k DNP	TINRS - Wobbler (pico)sch:R0402	2	0	yes		not fitted	top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	Q4	1	12mhz	TINRS - Wobbler (pico)sch:NX3225	4	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U$5	1	BL9342	TINRS - Wobbler (pico)sch:SOT23-6	6	0	yes			top									<b>Small Outline Transistor</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R68, R42, R17, R45, R69, R44	6	unknown	TINRS - Wobbler (pico)sch:ALPS_POT_SQUAREHOLES	0	5	yes	THT		top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	L3	1	4.7uH	TINRS - Wobbler (pico)sch:L0420	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	IC4	1	1605572	TINRS - Wobbler (pico)sch:SO14	14	0	yes			top									<b>Small Outline Package 14</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R33, R103	2	1k	TINRS - Wobbler (pico)sch:R0402	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	R52	1	10k	TINRS - Wobbler (pico)sch:R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	U$25	1	W25Q256JVEIQTR	TINRS - Wobbler (pico)sch:SOIC-8	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	D18	1	D-SOD-123	TINRS - Wobbler (pico)sch:SOD123	2	0	yes			top									<b>Diode</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	J1	1	MICRO-USB-5P	TINRS - Wobbler (pico)sch:C132563	9	4	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	REF**	1	FCC-Logo_7.3x6mm_SilkScreen	Symbol:FCC-Logo_7.3x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									FCC marking					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	REF**	1	WEEE-Logo_4.2x6mm_SilkScreen	Symbol:WEEE-Logo_4.2x6mm_SilkScreen	0	0	no		not in BOM | not in placement file	top									Waste Electrical and Electronic Equipment Directive					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	IC2	1	TL072	TINRS - Wobbler (pico)sch:SO08	8	0	yes			top									<b>Small Outline Package 8</b><br>\nNS Package M08A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	C8	1	10uF	TINRS - Wobbler (pico)sch:C0805	2	0	yes			top									<b>0805<b><p>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	IC3	1	MICROCHIP	TINRS - Wobbler (pico)sch:SOIC8-N_MC	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	FID2, FID1, FID6	3	Fiducial	Fiducial:Fiducial_1mm_Mask2mm	1	0	no	SMD		bottom									Circular Fiducial, 1mm bare copper, 2mm soldermask opening (Level A)					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	J14	1	unknown	TINRS - Wobbler (pico)sch:POWER_16_SHROUDED	0	16	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	SW1	1	SW_Push	Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm	2	0	yes	SMD		bottom									tactile push button, 6x6mm e.g. PTS645xx series, height=9.5mm					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	TP1	1	PTR1B1,27	TINRS - Wobbler (pico)sch:B1,27	1	0	yes			bottom									<b>TEST PAD</b>					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	A1	1	Wobbler2_PCBArt	TINRS - Wobbler (pico)sch:Wobbler2_art	0	0	no		board only | not in BOM | not in placement file	bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_pcb	board	SWD2	1	unknown	TINRS - Wobbler (pico)sch:M50-3600542	10	0	yes			bottom									.05" x 5, 2 Row					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	FID1, FID5, FID6, FID4, FID2, FID3	6	Fiducial	Fiducial:Fiducial_1mm_Mask2mm																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	A1	1	Wobbler2_PCBArt	TINRS - Wobbler (pico)sch:Wobbler2_art					not in BOM															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	RN6, RN2, RN3, RN9, RN1, RN5, RN7	7	56	TINRS - Wobbler (pico)sch:4X0402ARV341																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	D16, D35, D29, D31, D4, D9, D22, D6, D8, D13, D17, D28, D3, D12, D26, D21, D25, D11, D33, D34, D27, D32, D20, D10, D30, D40, D14, D5, D24, D7	30	C72038	LED_SMD:LED_0603_1608Metric																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R39, R19, R52, R73, R20, R26	6	10k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	IC7, IC8, IC6, IC5, IC9	5	74HC595BQ	QFN50P250X350X100-17N																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C14, C7, C38, C20, C22, C35, C36, C25, C28, C31, C37, C26, C29, C99, C30, C27, C19, C18, C41, C17, C4, C21, C24, C10, C12, C40, C45, C43, C6, C44	30	100nF	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R40, R21, R16, R28, R11, R1, R15, R3, R18, R72, R14, R41, R23	13	100k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R30, R10, R27, R29	4	56	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	JACK10, JACK9, JACK1, JACK2, JACK7, JACK4, JACK8, JACK6, JACK5, JACK3	10	AUDIO-JACK_SMALLSYMBOL	3.5MM-JACK-SWITCH-13MM-NOHOLES-TESTPAD																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	Q3, Q5, Q2, Q1	4	MMBT3904	TINRS - Wobbler (pico)sch:SOT23-BEC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U$1, U$28	2	SWITCH_W_LED_PB6149L-X-102YELLOW	TINRS - Wobbler (pico)sch:PB6149L																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C100, C34	2	1u	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	LP7, LP11, LP6, LP4, LP8, LP12, LP5, LP10, LP3, LP1, LP2, LP9	12	Lightpipehole	TINRS - Wobbler (pico)sch:LightpipeHole																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	J1	1	MICRO-USB-5P	TINRS - Wobbler (pico)sch:C132563																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	OUTLINE1	1	EURORACK_PCB12HP	EURORACK12HPPCB																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R103, R33	2	1k	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U$2	1	RP2040	TINRS - Wobbler (pico)sch:QFN-56																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	Q4	1	12mhz	TINRS - Wobbler (pico)sch:NX3225																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R6, R4	2	27	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C32, C33	2	27p	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U2	1	AT24CS01-STUM	Package_TO_SOT_SMD:SOT-23-5																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	SWD2	1	CORTEX_SWD	TINRS - Wobbler (pico)sch:M50-3600542																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R34	1	10k DNP	R0402					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U$25	1	W25Q256JVEIQTR	TINRS - Wobbler (pico)sch:SOIC-8																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R38, R35	2	2k	R0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	SW1	1	SW_Push																					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R74	1	1M	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C39	1	4.7n 100v	TINRS - Wobbler (pico)sch:C3216																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	TP1	1	PTR1B1,27	TINRS - Wobbler (pico)sch:B1,27																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	IC2	1	TL072	SO08																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R25, R24	2	100	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R36, R5, R37, R8	4	187k 0.1%	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R7, R9	2	38.3k 0.1%	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	IC3	1	MCP4822-E{slash}SN	TINRS - Wobbler (pico)sch:SOIC8-N_MC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C3	1	33pF C0G	TINRS - Wobbler (pico)sch:C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C2	1	33pF C0G	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	IC4	1	MCP6004	SO14																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R68, R69, R45, R44, R17, R42	6	10kB	ALPS_POT_SQUAREHOLES																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	IC10	1	4052D	SO16																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C16, C9, C15, C1	4	3.3nF	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R22, R2, R12, R13	4	33k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C5, C23, C48	3	10uF	CASE-A_3216																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	D2, D1	2	C8678	DO-214AC																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	D18	1	D-SOD-123	TINRS - Wobbler (pico)sch:SOD123																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	L4, L1, L2	3	0.1uH C76737 	L0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U$5	1	BL9342	SOT23-6																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	J14	1	POWERSHROUDED	POWER_16_SHROUDED																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C8	1	10uF	C0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R31	1	49.9k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C11	1	22u	C0805																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	L3	1	4.7uH	TINRS - Wobbler (pico)sch:L0420																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	U1	1	LM4040DIM3-5.0	TINRS - Wobbler (pico)sch:SOT95P237X112-3N																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	R32	1	16.2k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C42	1	10n	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 2021/Wobbler2_kicad/TiNRS - Wobbler SMDLeds.kicad_sch	schematic	C46	1	33p	C0402																				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R67	1	0	R0603										755-SFR03EZPJ000										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R23, R46	2	1.5M	R0603										603-AC0603FR-071M5L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R20, R49, R111, R113, R121, R122	6	1.8k	R0603										603-AC0603FR-071K8L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R13, R16, R84, R85	4	100	R0603										756-GWCR0603-100RFT5										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R3, R4, R5, R7, R10, R12, R14, R15, R17, R25, R29, R30, R40, R43, R44, R50, R53, R56, R57, R58, R59, R61, R62, R69, R70, R71, R72, R75, R77, R80, R81, R82, R83, R88, R92, R93, R94, R103, R105, R106, R108, R109, R114, R115, R116, R117, R118, R119, R120, R123, R125, R135, R140, R143, R144, R146, R147, R149, R150, R152, R154, R155, R156, R157, R199, R200, R201, R_BIAS_HP	68	100k	R0603										603-AC0603FR-07100KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R191, R192, R193, R194	4	100k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R73, R79	2	100k 0.1%	R0603										667-ERJ-PB3B1003V										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C1, C2, C4, C5, C7, C8, C9, C12, C13, C14, C19, C22, C24, C25, C28, C32, C38, C39, C40, C41, C42, C43, C44, C45, C47, C48, C49, C50, C51, C52, C57, C58, C61, C76, C77, C78, C79, C80, C81	39	100nF	C0603										710-885012206095										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R1, R9, R26, R27, R42, R76, R89, R134, R136, R137, R141, R142, R158, R160, R161, R165, R178, R180, R181, R182, R183, R184, R185, R186	24	10k	ALPS_POT_SQUAREHOLES					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R31, R38, R65, R66, R148, R163, R164, R167, R172, R177, R179, R197	12	10k	R0603										603-AC0603FR-0710KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R187, R190	2	10k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R11, R24, R45, R60, R63, R74, R78, R87	8	10kA	ALPS_POT_SQUAREHOLES					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C3, C6, C18, C21, C56, C62, C63	7	10nF	C0603										80-C0603X103K1RT500										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C11, C20, C64, C67, C68, C69, C70, C71, C72, C73, C74, C75	12	10u	CASE_B										710-865230440002					Polarized capacitor in various packages					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R198	1	15k	R0603										603-AC0603FR-0715KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R18, R22, R48, R52, R55, R68	6	1M	R0603										603-AC0603FR-071ML										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R2	1	1k	R0603										603-AC0603FR-071KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	D2, D3	2	1n4004	DO-214AC										750-CGRA4004-G					DIODE					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C10, C15, C16, C17, C23	5	1nF C0G	C0603										80-C0603C102J5G										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C29, C33	2	1uF	CASE_B										710-865230640005					Polarized capacitor in various packages					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	JP1, JP5	2	1x3pin header	1X03_NO_SILK					not fitted										Header 3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R28, R41, R153	3	200k	R0603										603-AC0603FR-07200KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R188, R189	2	20k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C55, C59, C60	3	20nF	C0603										80-C0603C223J3R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R95, R126, R139, R204, R206	5	220k	R0603										603-AC0603FR-07220KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R34, R35, R169, R173	4	24k	R0603										603-AC0603FR-0724KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	JP2, JP4	2	2x3pin header	2X3-NS					not fitted										2x3 .1 header."					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C26, C27, C30, C31, C34, C35, C36, C37	8	300pF	C0603										81-GRM185C1H301JA01D										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R203, R205	2	33k	R0603										603-AC0603FR-0733KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C65, C66	2	33pF	C0603										80-C0603C330J5GAUTO										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R19, R51	2	360k	R0603										603-AC0603FR-07360KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C53, C54	2	39nF	C0603										80-C0603C393J4R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC2	1	4013D	SO14										595-CD4013BM96G4					Dual D FLIP FLOP, set/reset					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC6	1	4053D	SO16										700-MAX4053CSE					Triple 2-channel ANALOG MULTIPLEXER					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R6, R21, R47, R54, R162, R166, R168, R170, R171, R174, R175, R176	12	470	R0603										603-AC0603FR-07470RL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R39, R64, R151, R159	4	47k	R0603										603-AC0603FR-0747KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R195, R196	2	4M7	R0603										603-AC0603FR-074M7L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R33, R36	2	5.6k	R0603										603-AC0603FR-075K6L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R90, R104, R107, R145	4	51.1k	R0603										603-AC0603FR-0751K1L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	C46	1	5nF	C0603										80-C0603C473J4R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R32, R37	2	680	R0603										603-AC0603FR-07680RL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R8, R202	2	68k	R0603										603-AC0603FR-0768KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R91, R96, R124, R127	4	91k	R0603										603-AC0603FR-0791KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	D4, D5, D6, D8, D9	5	BAS16W	SOT-323										726-BAS16WH6327										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	R_BIAS_LP	1	BIAS DNP	R0603					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC16, IC17	2	CEM3310SOIC16	SO16															CEM 3310 VCEG	not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC8, IC9	2	CEM3320QFN24	QFN24															CEM 3330 VCF	not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC3, IC4	2	CEM3340SOIC16	SO16															CEM 3340 VCO	not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC14	1	CEM3360SOIC14	SO14																not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	PCB1	1	EURORACK_PCB36HP_10CM	EURORACK36HP					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	U1	1	LM4040DIM3-5.0	SOT95P237X112-3N										700-LM4040DIM3-5.0T					IC, Precision Micropower Shunt Voltage Reference, 5V,SOT-23-3					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	Q1, Q2	2	MMBT3904	SOT23-BEC										771-MMBT3904T/R					NPN Transistror					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	H1, H2, H3, H4	4	MOUNT-HOLE	3.2-NOMARKINGS-SMALLSAFEZONE					not fitted										MOUNTING HOLE with drill center marker					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	S1, S3	2	ONOFFON	MULTICOMP1MS-ONOFFON					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	J1, J2, J3, J4, J5, J6, J8, J9, J15, J16	10	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT					not fitted										Switching Mono 3.5mm Audio Jack from Erthenvar.					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	J7, J10, J11, J12, J13	5	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT					not fitted										Switching Mono 3.5mm Audio Jack from Erthenvar.					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	J14	1	POWERSHROUDED	POWER_16_SHROUDED					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	S2	1	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	TP3	1	TEST-POINT3X5	PAD.03X.05					not fitted										Bare copper test points for troubleshooting or ICT					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev/BOM with Mouserpartnumbers.csv	BOM	IC1, IC5, IC7, IC10, IC11, IC12, IC13, IC15, IC18, IC19, IC20, IC21	12	TL072	SO08										595-TL072CDR										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R67	1	0	R0603										755-SFR03EZPJ000										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R23, R46	2	1.5M	R0603										603-AC0603FR-071M5L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R20, R49, R111, R113, R121, R122	6	1.8k	R0603										603-AC0603FR-071K8L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R13, R16, R84, R85	4	100	R0603										756-GWCR0603-100RFT5										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R3, R4, R5, R7, R10, R12, R14, R15, R17, R25, R29, R30, R40, R43, R50, R53, R56, R57, R58, R59, R69, R70, R71, R72, R77, R80, R81, R82, R83, R88, R92, R93, R94, R103, R105, R106, R108, R109, R114, R115, R116, R117, R118, R119, R120, R123, R125, R135, R140, R143, R144, R146, R147, R149, R150, R152, R154, R155, R156, R157, R199, R200, R201, R_BIAS_HP	64	100k	R0603										603-AC0603FR-07100KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R191, R192, R193, R194	4	100k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R73, R79	2	100k 0.1%	R0603										667-ERJ-PB3B1003V										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C1, C2, C4, C5, C7, C8, C9, C12, C13, C14, C19, C22, C24, C25, C28, C32, C38, C39, C40, C41, C42, C43, C44, C45, C47, C48, C49, C50, C51, C52, C57, C58, C61, C76, C77, C78, C79, C80, C81	39	100nF	C0603										710-885012206095										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R1, R9, R26, R27, R42, R76, R89, R134, R136, R137, R141, R142, R158, R160, R161, R165, R178, R180, R181, R182, R183, R184, R185, R186	24	10k	ALPS_POT_SQUAREHOLES					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R62, R65, R66, R75, R148, R163, R164, R167, R172, R177, R179, R197	12	10k	R0603										603-AC0603FR-0710KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R187, R190	2	10k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R11, R24, R45, R60, R63, R74, R78, R87	8	10kA	ALPS_POT_SQUAREHOLES					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C3, C6, C18, C21, C56, C62, C63	7	10nF	C0603										80-C0603X103K1RT500										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C11, C20, C64, C67, C68, C69, C70, C71, C72, C73, C74, C75	12	10u	CASE_B										710-865230440002										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R198	1	15k	R0603										603-AC0603FR-0715KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R18, R22, R48, R52, R55, R68	6	1M	R0603										603-AC0603FR-071ML										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R2	1	1k	R0603										603-AC0603FR-071KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	D2, D3	2	1n4004	DO-214AC										750-CGRA4004-G										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C10, C15, C16, C17, C23	5	1nF C0G	C0603										80-C0603C102J5G										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C29, C33	2	1uF	CASE_B										710-865230640005										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	JP1, JP5	2	1x3pin header	1X03_NO_SILK					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R28, R41, R153	3	200k	R0603										603-AC0603FR-07200KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R188, R189	2	20k	TRIMPOT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C55, C59, C60	3	20nF	C0603										80-C0603C223J3R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R95, R126, R139, R204, R206	5	220k	R0603										603-AC0603FR-07220KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R34, R35, R169, R173	4	24k	R0603										603-AC0603FR-0724KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	JP2, JP4	2	2x3pin header	2X3-NS					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C26, C27, C30, C31, C34, C35, C36, C37	8	300pF	C0603										81-GRM185C1H301JA01D										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R203, R205	2	33k	R0603										603-AC0603FR-0733KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C65, C66	2	33pF	C0603										80-C0603C330J5GAUTO										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R19, R51	2	360k	R0603										603-AC0603FR-07360KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C53, C54	2	39nF	C0603										80-C0603C393J4R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC2	1	4013D	SO14										595-CD4013BM96G4										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC6	1	4053D	SO16										700-MAX4053CSE										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R6, R21, R47, R54, R162, R166, R168, R170, R171, R174, R175, R176	12	470	R0603										603-AC0603FR-07470RL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R39, R64, R151, R159	4	47k	R0603										603-AC0603FR-0747KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R195, R196	2	4M7	R0603										603-AC0603FR-074M7L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R33, R36	2	5.6k	R0603										603-AC0603FR-075K6L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R90, R104, R107, R145, R31, R32, R37, R38, R44, R61	10	51.1k	R0603										603-AC0603FR-0751K1L										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	C46	1	5nF	C0603										80-C0603C473J4R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R8, R202	2	68k	R0603										603-AC0603FR-0768KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R91, R96, R124, R127	4	91k	R0603										603-AC0603FR-0791KL										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	D4, D5, D6, D8, D9	5	BAS16W	SOT-323										726-BAS16WH6327										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	R_BIAS_LP	1	BIAS DNP	R0603					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC16, IC17	2	CEM3310SOIC16	SO16																not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC8, IC9	2	CEM3320QFN24	QFN24																not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC3, IC4	2	CEM3340SOIC16	SO16																not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC14	1	CEM3360SOIC14	SO14																not on mouser - AlfaRP 				
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	PCB1	1	EURORACK_PCB36HP_10CM	EURORACK36HP					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	U1	1	LM4040DIM3-5.0	SOT95P237X112-3N										700-LM4040DIM3-5.0T										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	Q1, Q2	2	MMBT3904	SOT23-BEC										771-MMBT3904T/R										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	H1, H2, H3, H4	4	MOUNT-HOLE	3.2-NOMARKINGS-SMALLSAFEZONE					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	S1, S3	2	ONOFFON	MULTICOMP1MS-ONOFFON					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	J1, J2, J3, J4, J5, J6, J8, J9, J15, J16	10	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	J7, J10, J11, J12, J13	5	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	J14	1	POWERSHROUDED	POWER_16_SHROUDED					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	S2	1	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	TP3	1	TEST-POINT3X5	PAD.03X.05					not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/Gerbers/RectangularThing-SOICs-TWEAKS-3_MERGED_prev2/BOM with mouser partsnumbers.csv	BOM	IC1, IC5, IC7, IC10, IC11, IC12, IC13, IC15, IC18, IC19, IC20, IC21	12	TL072	SO08										595-TL072CDR										
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	D1, D2, D3, D4, D5, D6, D7, D8	8		LED0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	IC3, IC1	2	TL074TSSOP14	TSSOP14	14	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	R40, R1, R2, R3, R4, R5, R6, R7	8	1.2K	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	C1, C2, C3, C4	4	100n	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	JP1	1		1X03	0	3	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.brd	board	JP2	1		1X08_LONGPADS	0	8	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	D1, D2, D3, D4, D5, D6, D7, D8	8		LED0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	IC3, IC1	2	TL074TSSOP14	TSSOP14	14	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	R40, R1, R2, R3, R4, R5, R6, R7	8	1.2K	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	C1, C2, C3, C4	4	100n	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	JP1	1		1X03	0	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-LEDs.sch	schematic	JP2	1		1X08_LONGPADS	0	8																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC16, IC17	2	CEM3310SOIC16	SO16	16	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC9	1	CEM3320QFN24	QFN24	25	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC3, IC4	2	CEM3340SOIC16	SO16	16	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	PCB1	1	EURORACK_PCB36HP_10CM	EURORACK36HP	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	J14	1	POWERSHROUDED	POWER_16_SHROUDED	0	16	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R26	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 Fine					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R42	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 Coarse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R141	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Cutoff					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R137	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									LP Resonance					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R186	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Amp A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R185	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Amp D					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R184	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Amp S					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R183	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									AMP R					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R163, R172, R164, R75, R167, R177, R179, R148, R62, R197, R65, R66	12	10k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	D2, D3	2	1n4004	DO-214AC	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R162, R170, R171, R168, R6, R21, R166, R175, R176, R174, R54, R47	12	470	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C55, C60, C59	3	20nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R169, R35, R173, R34	4	24k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C56, C3, C6, C21, C18, C62, C63	7	10nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C53, C54	2	39nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC14	1	CEM3360SOIC14	SO14	14	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C46	1	5nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R159, R151, R39, R64	4	47k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C52, C47, C57, C14, C7, C61, C58, C9, C43, C50, C42, C48, C44, C5, C19, C32, C25, C41, C40, C2, C1, C45, C51, C28, C24, C12, C4, C8, C38, C39, C13, C22, C76, C77, C78, C79, C80, C81	38	100nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R123, R119, R125, R93, R118, R120, R7, R25, R12, R146, R140, R150, R155, R135, R144, R156, R157, R4, R3, R40, R149, R147, R154, R56, R50, R30, R10, R88, R77, R108, R_BIAS_HP, R109, R106, R105, R152, R143, R117, R114, R115, R116, R92, R94, R199, R200, R201, R5, R29, R43, R103, R69, R70, R71, R72, R14, R17, R15, R53, R57, R58, R59, R80, R81, R82, R83	64	100k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C37, C31, C30, C36, C26, C27, C35, C34	8	300pF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R124, R127, R96, R91	4	91k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R139, R126, R95, R204, R206	5	220k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R90, R145, R104, R107	4	51.1k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R121, R122, R20, R49, R113, R111	6	1.8k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C29, C33	2	1uF	CASE_B	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	J10, J12, J13, J2, J8, J4, J3, J11, J1, J6, J7, J5, J9, J15, J16	15	PJ-341	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C10, C23, C17, C16, C15	5	1nF C0G	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R18, R22, R55, R48, R52, R68	6	1M	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R19, R51	2	360k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R23, R46	2	1.5M	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R36, R33	2	5.6k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R38, R61, R31, R44, R32, R37	6	51k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R13, R16, R84, R85	4	100	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R24	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 Saw					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R74	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 Pulse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R60	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 Triangle					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R158	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Filter Keytrack					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R182	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Mod A					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R181	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Mod D					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R180	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Mod S					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R178	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Mod R					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R136	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									LP EnvMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R142	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									OSC1 EnvMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R1	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									FM					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	S1, S3	2	ONOFFONNOHOLES	MULTICOMP1MS-ONOFFON_NOHOLES	6	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R89	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 PWM					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R41, R153, R28	3	200k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	S2	1	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L	0	6	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R2	1	1k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC12, IC13, IC11, IC1, IC15, IC7, IC18, IC10, IC5, IC19, IC20, IC21	12	TL072	SO08	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	U1	1	LM4040DIM3-5.0	SOT95P237X112-3N	3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 97K3489 | TEXAS INSTRUMENTS: 9778330							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C49	1	100nF	C0603	2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R_BIAS_LP	1	BIAS DNP	R0603	2	0	yes		not fitted	top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC2	1	4013D	SO14	14	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R9	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									OSC2 Fine					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R27	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									OSC2 Coarse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R76	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									OSC2 PWM					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R11	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc2 Saw					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R63	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc2 Pulse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R45	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc2 Triangle					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R87	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc1 ???					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R78	1	10kA	ALPS_POT_SQUAREHOLES	4	3	yes			top									Osc2 ???					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	TP3	1	TEST-POINT3X5	PAD.03X.05	1	0	yes			bottom									Osc1: SoftSync					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC8	1	CEM3320_UNFOLDEDQFN	QFN24	25	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R165	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									HP Cutoff					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R161	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									HP Resonance					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R160	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									HP EnvMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R134	1	10k	ALPS_POT_SQUAREHOLES	4	3	yes			top									OSC2 EnvMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R191	1	100k	TRIMPOT	0	3	yes			bottom									Osc2 PitchMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R193	1	100k	TRIMPOT	0	3	yes			bottom									Osc1 PitchMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R194	1	100k	TRIMPOT	0	3	yes			bottom									HP Cutoff Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R192	1	100k	TRIMPOT	0	3	yes			bottom									LP Cutoff Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R188	1	20k	TRIMPOT	0	3	yes			bottom									Osc1: Hi 					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R189	1	20k	TRIMPOT	0	3	yes			bottom									Osc2: Hi					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R187	1	10k	TRIMPOT	0	3	yes			bottom									Osc2: Scale					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R190	1	10k	TRIMPOT	0	3	yes			bottom									Osc1: Scale					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	IC6	1	4053D	SO16	16	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	JP2, JP4	2	2x3pin header	2X3-NS	0	6	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	JP1	1	1x3pin header	1X03_NO_SILK	0	3	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	H1, H2, H3, H4	4	MOUNT-HOLE	3.2-NOMARKINGS-SMALLSAFEZONE	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R195, R196	2	4M7	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R198	1	15k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	Q1, Q2	2	MMBT3904	SOT23-BEC	3	0	yes			top	NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R202, R8	2	68k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R203, R205	2	33k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C65, C66	2	33pF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	C64, C67, C68, C69, C70, C71, C72, C73, C74, C75, C20, C11	12	10u	CASE_B	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R67	1	0	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	R73, R79	2	100k 0.1%	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	JP5	1	1x3pin header	1X03_NO_SILK	0	3	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.brd	board	D8, D9, D4, D5, D6	5	BAS16W	SOT-323	3	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	PCB1	1	EURORACK_PCB36HP_10CM	EURORACK36HP	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC16, IC17	2	CEM3310SOIC16	SO16	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC9	1	CEM3320QFN24	QFN24	25	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC3, IC4	2	CEM3340SOIC16	SO16	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	J14	1		POWER_16_SHROUDED	0	16																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R26	1	10k	ALPS_POT_SQUAREHOLES	4	3													Osc1 Fine					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R42	1	10k	ALPS_POT_SQUAREHOLES	4	3													Osc1 Coarse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R141	1	10k	ALPS_POT_SQUAREHOLES	4	3													Cutoff					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R137, R186, R185, R184, R183, R158, R182, R181, R180, R178, R136, R142, R1, R89, R76, R161, R160, R134	18	10k	ALPS_POT_SQUAREHOLES	4	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R163, R172, R164, R75, R167, R177, R179, R148, R62, R197, R65, R66	12	10k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	D2, D3	2	1n4004	DO-214AC	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R162, R170, R171, R168, R6, R21, R166, R175, R176, R174, R54, R47	12	470	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C55, C60, C59	3	20nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R169, R35, R173, R34	4	24k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C56, C3, C6, C21, C18, C62, C63	7	10nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C53, C54	2	39nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC14	1	CEM3360SOIC14	SO14	14	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C46	1	5nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R159, R151, R39, R64	4	47k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C52, C47, C57, C14, C7, C61, C58, C9, C43, C50, C42, C48, C44, C5, C19, C32, C25, C41, C40, C2, C1, C45, C51, C28, C24, C12, C4, C8, C38, C39, C13, C22, C76, C77, C78, C79, C80, C81	38	100nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R123, R119, R125, R93, R118, R120, R7, R25, R12, R146, R140, R150, R155, R135, R144, R156, R157, R4, R3, R40, R149, R147, R154, R56, R50, R30, R10, R88, R77, R108, R_BIAS_HP, R109, R106, R105, R152, R143, R117, R114, R115, R116, R92, R94, R199, R200, R201, R5, R29, R43, R103, R69, R70, R71, R72, R14, R17, R15, R53, R57, R58, R59, R80, R81, R82, R83	64	100k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C37, C31, C30, C36, C26, C27, C35, C34	8	300pF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R124, R127, R96, R91	4	91k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R139, R126, R95, R204, R206	5	220k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R90, R145, R104, R107	4	51.1k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R121, R122, R20, R49, R113, R111	6	1.8k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C29, C33	2	1uF	CASE_B	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	J10, J12, J13, J2, J8, J4, J3, J11, J1, J6, J7, J5, J9, J15, J16	15	PJ-341	3.5MM-JACK-SWITCH-13MM-NOHOLES	8	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C10, C23, C17, C16, C15	5	1nF C0G	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R18, R22, R55, R48, R52, R68	6	1M	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R19, R51	2	360k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R23, R46	2	1.5M	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R36, R33	2	5.6k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R38, R61, R31, R44, R32, R37	6	51k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R13, R16, R84, R85	4	100	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R24, R74, R60, R11, R63, R45, R87, R78	8	10kA	ALPS_POT_SQUAREHOLES	4	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	S1, S3	2	ONOFFONNOHOLES	MULTICOMP1MS-ONOFFON_NOHOLES	6	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R41, R153, R28	3	200k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	S2	1		PB6149L	0	6																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R2	1	1k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC12, IC13, IC11, IC1, IC15, IC7, IC18, IC10, IC5, IC19, IC20, IC21	12		SO08	8	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	U1	1		SOT95P237X112-3N	3	0					TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C49	1	100nF	C0603	2	0					AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R_BIAS_LP	1	BIAS DNP	R0603	2	0			not fitted															
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC2	1		SO14	14	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R9	1	10k	ALPS_POT_SQUAREHOLES	4	3													OSC2 Fine					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R27	1	10k	ALPS_POT_SQUAREHOLES	4	3													OSC2 Coarse					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	TP3	1		PAD.03X.05	1	0													Osc1: SoftSync					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC8	1		QFN24	25	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R165	1	10k	ALPS_POT_SQUAREHOLES	4	3													HP Cutoff					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R191	1	100k	TRIMPOT	0	3													Osc2 PitchMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R193	1	100k	TRIMPOT	0	3													Osc1 PitchMod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R194	1	100k	TRIMPOT	0	3													HP Cutoff Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R192	1	100k	TRIMPOT	0	3													LP Cutoff Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R188	1	20k	TRIMPOT	0	3													Osc1: Hi 					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R189	1	20k	TRIMPOT	0	3													Osc2: Hi					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R187	1	10k	TRIMPOT	0	3													Osc2: Scale					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R190	1	10k	TRIMPOT	0	3													Osc1: Scale					
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	IC6	1		SO16	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	JP2, JP4	2	2x3pin header	2X3-NS	0	6																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	JP1, JP5	2	1x3pin header	1X03_NO_SILK	0	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	H1, H2, H3, H4	4		3.2-NOMARKINGS-SMALLSAFEZONE	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R195, R196	2	4M7	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R198	1	15k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	Q1, Q2	2	MMBT3904	SOT23-BEC	3	0					NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R202, R8	2	68k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R203, R205	2	33k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C65, C66	2	33pF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	C64, C67, C68, C69, C70, C71, C72, C73, C74, C75, C20, C11	12	10u	CASE_B	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R67	1	0	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	R73, R79	2	100k 0.1%	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.sch	schematic	D8, D9, D4, D5, D6	5		SOT-323	3	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	U$1, U$2, U$3, U$4, U$5, U$6, U$8, U$9, U$7, U$10, U$11, U$12, U$13, U$14, U$15, U$16, U$17, U$18, U$20, U$21	20	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	C10, C13, C15, C18, C20, C27	6	10uF	CASE-A_3216	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	H1, H2, H4, H5, H6, H7, H8, H9	8		3.2-NOMARKINGS-SMALLSAFEZONE	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	D1, D2, D3	3	yellow	LED0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	R1, R2	2	680	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	R3	1	220	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	U$19, U$22	2		4PIN5MM	0	4																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error.sch	schematic	C1, C2, C3	3	10uF	PANASONIC_D	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	U$1, U$2, U$3, U$4, U$5, U$6, U$8, U$9, U$7, U$10, U$11, U$12, U$13, U$14, U$15, U$16, U$17, U$18, U$20, U$21, U$23, U$24, U$25, U$26, U$27	25	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	C10, C13, C15, C18, C20, C27	6	10uF	CASE-A_3216	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	H1, H2, H4, H5, H6, H7, H8, H9, H11, H12	10	MOUNT-HOLE	3.2-NOMARKINGS-SMALLSAFEZONE	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	D1, D2, D3	3	yellow	LED0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	R1, R2	2	680	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	R3	1	220	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	U$19, U$22	2	4PIN5MM	4PIN5MM	0	4	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.brd	board	C1, C2, C3	3	10uF	PANASONIC_D	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	U$1, U$2, U$3, U$4, U$5, U$6, U$8, U$9, U$7, U$10, U$11, U$12, U$13, U$14, U$15, U$16, U$17, U$18, U$20, U$21, U$23, U$24, U$25, U$26, U$27	25	POWER_SHROUDED_NOTEXT	POWER_16_SHROUDED_NOTEXT	0	16																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	C10, C13, C15, C18, C20, C27	6	10uF	CASE-A_3216	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	H1, H2, H4, H5, H6, H7, H8, H9	8		3.2-NOMARKINGS-SMALLSAFEZONE	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	D1, D2, D3	3	yellow	LED0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	R1, R2	2	680	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	R3	1	220	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	U$19, U$22	2		4PIN5MM	0	4																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/BigBus_Error_rev2.sch	schematic	C1, C2, C3	3	10uF	PANASONIC_D	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC5	1	MKL02Z32VFK4	QFN50P400X400X100-25N	25	0	yes			top	NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 61W9887 | FREESCALE SEMICONDUCTOR: 2321481							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	SWD1	1	CORTEX_SWD	M50-3600542	10	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	C10, C8, C11, C18, C19, C4, C7, C14, C17, C21, C22	11	100nF	C0603	2	0	yes			top	MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	C12, C13, C5	3	10uF	CASE-A_3216	2	0	yes			top	AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC1	1	LD1117AS33TR	SOT223	4	0	yes			top	STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J14	1	POWERSMT	2X08_SMT_HEADER	16	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R16, R1, R18, R21, R14, R38, R44, R46, R4, R6, R52, R53, R65, R13, R11, R76	16	100k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R12, R2, R23, R27, R22, R30, R66, R72, R39, R41, R75	11	33k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R15, R3, R28, R71, R40, R77	6	51k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	C15, C1, C2, C3, C16, C9, C20, C23	8	3.3nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R5, R8	2	30k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R7, R9	2	12k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R68	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top									Sustain					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R69	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top									Release					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R70	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top									Curvature					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R17	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top									Decay					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC10	1	MCP4822-E/SN	SOIC8-N_MC	8	0	yes			top	MICROCHIP	MCP4822-E/SN					Microchip: 31K2975 | Microchip: 1439414		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Curvature					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Sustain					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Release					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Linear					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Curved					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R24, R25	2	100	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	Q1, Q3, Q4, Q7, Q8, Q2	6	MMBT3904	SOT23-BEC	3	0	yes			top	NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R20, R26, R19, R37, R43, R45, R29, R42	8	10k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Gate					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									ReleaseStartTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	U2	1	LM4040DIM3-5.0	SOT95P237X112-3N	3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 97K3489 | TEXAS INSTRUMENTS: 9778330							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	C6	1	100nF	C0603	2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									ReleaseDoneTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J10	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									AttackTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J11	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									DecayTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Decay					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	B1, B3	2	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H	0	4	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC7, IC8, IC9	3	74HC595BQ	QFN50P250X350X100-17N	17	0	yes			top	NXP	74HC595BQ					NXP: 43W8000 | NXP: 2164850							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R47, R48, R49, R10, R31, R32, R33, R34, R35, R36, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64, R60, R67, R74, R78	24	56	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC6	1	24LC16T-I/OT	SOT95P290X145-5N	5	0	yes			top	MICROCHIP	24LC16T-I/OT					MICROCHIP: 62K0574 | MICROCHIP: 9757864							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R50, R51	2	2k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC3	1	TL074D	SO14	14	0	yes			top	TEXAS INSTRUMENTS	TL074CD					OC_FARNELL: 1103010							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	IC4, IC2	2	MCP6004	SO14	14	0	yes			top	MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	D1, D2	2	MRA4004T3G	DO-214AC	2	0	yes			top	VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	FID3, FID2, FID1	3	FIDUCIAL	FIDUCIAL_1MM	1	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D43, D44, D3, D4, D5	23	yellow	3MMLED	0	2	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J15	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Attack					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R73	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5	yes			top									Attack					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Retrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	J9	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Velocity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	U$2	1	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L	0	6	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).brd	board	R79, R80	2	1M	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC5	1		QFN50P400X400X100-25N	25	0					NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 2321481 | FREESCALE SEMICONDUCTOR: 61W9887							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	SWD1	1		M50-3600542	10	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	C10, C8, C11, C18, C19, C4, C7, C14, C17, C21, C22	11	100nF	C0603	2	0					MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	C12, C13, C5	3	10uF	CASE-A_3216	2	0					AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC1	1		SOT223	4	0					STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J14	1		2X08_SMT_HEADER	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R16, R1, R18, R21, R14, R38, R44, R46, R4, R6, R52, R53, R65, R13, R11, R76	16	100k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R12, R2, R23, R27, R22, R30, R66, R72, R39, R41, R75	11	33k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R15, R3, R28, R71, R40, R77	6	51k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	C15, C1, C2, C3, C16, C9, C20, C23	8	3.3nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R5, R8	2	30k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R7, R9	2	12k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R68	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5													Sustain					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R69	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5													Release					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R70	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5													Curvature					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R17	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5													Decay					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC10	1		SOIC8-N_MC	8	0					MICROCHIP	MCP4822-E/SN					Microchip: 1439414 | Microchip: 31K2975		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Curvature					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Sustain					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Release					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Linear					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Curved					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R24, R25	2	100	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	Q1, Q3, Q4, Q7, Q8, Q2	6	MMBT3904	SOT23-BEC	3	0					NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R20, R26, R19, R37, R43, R45, R29, R42	8	10k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Gate					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													ReleaseStartTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	U2	1		SOT95P237X112-3N	3	0					TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	C6	1	100nF	C0603	2	0					AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													ReleaseDoneTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J10	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													AttackTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J11	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													DecayTrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Decay					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	B1, B3	2	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H	0	4																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC7, IC8, IC9	3		QFN50P250X350X100-17N	17	0					NXP	74HC595BQ					NXP: 2164850 | NXP: 43W8000							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R47, R48, R49, R10, R31, R32, R33, R34, R35, R36, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64, R60, R67, R74, R78	24	56	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC6	1	24LC16T-I/OT	SOT95P290X145-5N	5	0					MICROCHIP	24LC16T-I/OT					MICROCHIP: 9757864 | MICROCHIP: 62K0574							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R50, R51	2	2k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC3	1		SO14	14	0					TEXAS INSTRUMENTS	TL074CD					OC_FARNELL: 1103010							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	IC4, IC2	2		SO14	14	0					MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	D1, D2	2	MRA4004T3G	DO-214AC	2	0					VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	FID3, FID2, FID1	3		FIDUCIAL_1MM	1	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D43, D44, D3, D4, D5	23	yellow	3MMLED	0	2																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J15	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Attack					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R73	1	10kB	OG-POTS_ALPS_POT_VERTICAL	0	5													Attack					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Retrigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	J9	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Velocity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	U$2	1		PB6149L	0	6																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Edgecutter r2 (first bodge).sch	schematic	R79, R80	2	1M	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U1	1	MKL02Z32VFK4	QFN50P400X400X100-25N	25	0	yes			top	NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 61W9887 | FREESCALE SEMICONDUCTOR: 2321481							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	SWD1	1	CORTEX_SWD	M50-3600542	10	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	C10, C8, C11, C18, C19, C4, C7, C14, C17, C21	10	100nF	C0603	2	0	yes			top	MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	C12, C13, C5	3	10uF	CASE-A_3216	2	0	yes			top	AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	IC1	1	LD1117S33CTR	SOT223	4	0	yes			top	STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R16, R1, R67, R18, R21, R14, R38, R40, R42, R44, R46, R4, R6, R52, R53	15	100k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R12, R2, R23, R27, R22, R30	6	33k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R15, R3, R28	3	51k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	C15, C1, C2, C3, C16	5	3.3nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R5, R8	2	30k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R7, R9	2	12k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	Q2, Q1, Q3, Q4, Q5, Q6, Q7, Q8	8	MMBT3904	SOT23-BEC	3	0	yes			top	NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R60, R20, R26, R19, R37, R39, R41, R43, R45, R11, R29	11	10k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R68	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									X					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R69	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Y					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R70	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Tempo					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R17	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									!					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U7	1	MCP4822-E/SN	SOIC8-N_MC	8	0	yes			top	MICROCHIP	MCP4822-E/SN					Microchip: 31K2975 | Microchip: 1439414		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Clock					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Seed X					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Seed Y					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Note					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Velocity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R24, R25	2	100	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Reset					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Accent					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U2	1	LM4040DIM3-5.0	SOT95P237X112-3N	3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 97K3489 | TEXAS INSTRUMENTS: 9778330							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	C6	1	100nF	C0603	2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Gate					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Clock Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J9	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Tick					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J10	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Beat					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J11	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Loop					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	B2, B4, B1, B3	4	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H	0	4	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Intensity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U3, U4, U5	3	74HCT595BQ	QFN50P250X350X100-17N	17	0	yes			top	NXP	74HCT595BQ					NXP: 55W4682 | NXP: 2164865							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R13, R47, R48, R49, R10, R31, R32, R33, R34, R35, R36, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64	21	56	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U6	1	24LC16T-I/OT	SOT95P290X145-5N	5	0	yes			top	MICROCHIP	24LC00T-I/OT					MICROCHIP: 62K0574 | MICROCHIP: 9757864							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	R50, R51	2	2k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	IC3	1	TL074D	SO14	14	0	yes			top	TEXAS INSTRUMENTS	TL074CD					OC_FARNELL: 1103010							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	IC4	1	MCP6004	SO14	14	0	yes			top	MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	D1, D2	2	MRA4004T3G	DO-214AC	2	0	yes			top	VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	TP1	1	TPB1,27	B1,27	1	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44	21	yellow	3MMLED	0	2	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).brd	board	U$1	1	POWERSMT	2X08_SMT_HEADER	16	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R24, R25	2	100	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R1, R4, R6, R14, R16, R18, R21, R38, R40, R42, R44, R46, R52, R53, R67	15	100k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	C4, C6, C7, C8, C10, C11, C14, C17, C18, C19, C21	11	100nF	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R11, R19, R20, R26, R29, R37, R39, R41, R43, R45, R60	11	10k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R17, R68, R69, R70	4	10kB	ALPS_POT_SQUAREHOLES																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	C5, C12, C13	3	10uF	CASE-A_3216																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R7, R9	2	12k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U6	1	24LC16T-I/OT	SOT95P290X145-5N															IC, EEPROM 128BIT SERIAL 400KHZ SOT-23-5					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R50, R51	2	2k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	C1, C2, C3, C15, C16	5	3.3nF	C0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R5, R8	2	30k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R2, R12, R22, R23, R27, R30	6	33k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R3, R15, R28	3	51k	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	R10, R13, R31, R32, R33, R34, R35, R36, R47, R48, R49, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64	21	56	R0603																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U3, U4, U5	3	74HCT595BQ	QFN50P250X350X100-17N															8-bit serial-in/serial-out or parallel-out shift register,QFN-16					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	B1, B2, B3, B4	4	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	SWD1	1	CORTEX_SWD	M50-3600542															.05 Cortex M Connector in SWD mode					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	IC1	1	LD1117S33CTR	SOT223															Low drop fixed and adjustable positive voltage regulators 1 A					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U2	1	LM4040DIM3-5.0	SOT95P237X112-3N															IC, Precision Micropower Shunt Voltage Reference, 5V,SOT-23-3					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U7	1	MCP4822-E/SN	SOIC8-N_MC															12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	IC4	1	MCP6004	SO14																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U1	1	MKL02Z32VFK4	QFN50P400X400X100-25N															IC, MCU, 32BIT, CORTEX M0+, 48MHZ, QFN-24					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8	8	MMBT3904	SOT23-BEC															NPN Transistror					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	D1, D2	2	MRA4004T3G	DO-214AC															DIODE					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	J1, J2, J3, J4, J5	5	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	J6, J7, J8, J9, J10, J11, J12, J13	8	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT															Switching Mono 3.5mm Audio Jack from Erthenvar.					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	U$1	1	POWERSMT	2X08_SMT_HEADER																				
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	IC3	1	TL074D	SO14															OP AMP					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	TP1	1	TPB1,27	B1,27															Test pad					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).csv	BOM	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44	21	yellow	3MMLED															LED					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U1	1		QFN50P400X400X100-25N	25	0					NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 2321481 | FREESCALE SEMICONDUCTOR: 61W9887							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	SWD1	1		M50-3600542	10	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	C10, C8, C11, C18, C19, C4, C7, C14, C17, C21	10	100nF	C0603	2	0					MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	C12, C13, C5	3	10uF	CASE-A_3216	2	0					AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	IC1	1	LD1117S33CTR	SOT223	4	0					STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R16, R1, R67, R18, R21, R14, R38, R40, R42, R44, R46, R4, R6, R52, R53	15	100k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R12, R2, R23, R27, R22, R30	6	33k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R15, R3, R28	3	51k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	C15, C1, C2, C3, C16	5	3.3nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R5, R8	2	30k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R7, R9	2	12k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	Q2, Q1, Q3, Q4, Q5, Q6, Q7, Q8	8	MMBT3904	SOT23-BEC	3	0					NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R60, R20, R26, R19, R37, R39, R41, R43, R45, R11, R29	11	10k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R68, R69, R70, R17	4	10kB	ALPS_POT_SQUAREHOLES	4	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U7	1		SOIC8-N_MC	8	0					MICROCHIP	MCP4822-E/SN					Microchip: 1439414 | Microchip: 31K2975		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Clock					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Seed X					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Seed Y					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Note					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Velocity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R24, R25	2	100	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Reset					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Accent					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U2	1		SOT95P237X112-3N	3	0					TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	C6	1	100nF	C0603	2	0					AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Gate					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Clock Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J9	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Tick					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J10	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Beat					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J11	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Loop					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	B2, B4, B1, B3	4	BUTTON-4P-3110040P1	4P-6.0X6.0X5.0H	0	4																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Intensity					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U3, U4, U5	3		QFN50P250X350X100-17N	17	0					NXP	74HCT595BQ					NXP: 2164865 | NXP: 55W4682							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R13, R47, R48, R49, R10, R31, R32, R33, R34, R35, R36, R54, R55, R56, R57, R58, R59, R61, R62, R63, R64	21	56	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U6	1	24LC16T-I/OT	SOT95P290X145-5N	5	0					MICROCHIP	24LC00T-I/OT					MICROCHIP: 9757864 | MICROCHIP: 62K0574							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	R50, R51	2	2k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	IC3	1		SO14	14	0					TEXAS INSTRUMENTS	TL074CD					OC_FARNELL: 1103010							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	IC4	1		SO14	14	0					MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	D1, D2	2	MRA4004T3G	DO-214AC	2	0					VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	TP1	1		B1,27	1	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44	21	yellow	3MMLED	0	2																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Tuesday (third batch).sch	schematic	U$1	1		2X08_SMT_HEADER	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC9	1	MKL02Z32VFK4	QFN50P400X400X100-25N	25	0	yes			top	NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 61W9887 | FREESCALE SEMICONDUCTOR: 2321481							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	SWD1	1	CORTEX_SWD	M50-3600542	10	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C10, C8, C11, C18, C19, C4, C7, C17, C21, C14, C20, C22, C24	13	100nF	C0603	2	0	yes			top	MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C12, C13, C5, C23	4	10uF	CASE-A_3216	2	0	yes			top	AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC1	1	LD1117AS33TR	SOT223	4	0	yes			top	STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J14	1	POWERSMT	2X08_SMT_HEADER	16	0	yes			bottom														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R16, R1, R18, R21, R14, R40, R11, R72	8	100k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R12, R2, R23, R27, R22, R30, R13, R43	8	33k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R15, R3, R28, R41	4	51k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C15, C1, C16, C9	4	3.3nF	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R5, R8, R36, R37	4	187k 0.1%	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C2	1	3.3nF C0G	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R7, R9	2	38.3k 0.1%	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C3	1	3.3nF COG	C0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R68	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Shape					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R69	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R17	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Freq					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC3	1	MCP4822-E/SN	SOIC8-N_MC	8	0	yes			top	MICROCHIP	MCP4822-E/SN					Microchip: 31K2975 | Microchip: 1439414		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Shape					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Normal Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Phased Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0	no			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R24, R25	2	100	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	Q1, Q3, Q5, Q2	4	MMBT3904	SOT23-BEC	3	0	yes			top	NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R20, R26, R19, R39, R29, R73	6	10k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Reset					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Mid					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	U1	1	LM4040DIM3-5.0	SOT95P237X112-3N	3	0	yes			top	TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 97K3489 | TEXAS INSTRUMENTS: 9778330							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	C6	1	100nF	C0603	2	0	yes			top	AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4	yes			top									Loop					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Frequency					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC6, IC5, IC7	3	74HC595BQ	QFN50P250X350X100-17N	17	0	yes			top	NXP	74HC595BQ					NXP: 43W8000 | NXP: 2164850							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC10	1	24LC16T-I/OT	SOT95P290X145-5N	5	0	yes			top	MICROCHIP	24LC00T-I/OT					MICROCHIP: 62K0574 | MICROCHIP: 9757864							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R50, R51	2	2k	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC4	1	MCP6004	SO14	14	0	yes			top	MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R10, R31, R32, R33, R34, R56, R57, R58, R59, R61, R62, R63, R64, R35, R38, R46, R47, R48, R49, R54, R55, R60, R65, R66, R70, R71	26	56	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	D1, D2	2	MRA4004T3G	DO-214AC	2	0	yes			top	VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D40, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	25	yellow	3MMLED	0	2	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R42	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Phase					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Phase					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	U$1	1	SWITCH_W_LED_PB6149L-X-102YELLOW	PB6149L	0	6	yes			top									Trigger					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4	yes			top									Sync					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R44	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Normal					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R45	1	10kB	ALPS_POT_SQUAREHOLES	4	3	yes			top									Phased					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	R67	1	0	R0603	2	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC8	1	74HC595BQ	QFN50P250X350X100-17N	17	0	yes			top	NXP	74HC595BQ					NXP: 2164850 | NXP: 43W8000							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).brd	board	IC2	1	TL072	SO08	8	0	yes			top														
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC9	1		QFN50P400X400X100-25N	25	0					NXP	MKL02Z32VFK4					FREESCALE SEMICONDUCTOR: 2321481 | FREESCALE SEMICONDUCTOR: 61W9887							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	SWD1	1		M50-3600542	10	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C10, C8, C11, C18, C19, C4, C7, C17, C21, C14, C20, C22, C24	13	100nF	C0603	2	0					MULTICOMP	MC0603F104Z160CT					OC_FARNELL: 1759017							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C12, C13, C5, C23	4	10uF	CASE-A_3216	2	0					AVX	TAJB106K020RNJ					OC_FARNELL: 197427							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC1	1		SOT223	4	0					STMICROELECTRONICS	LD1117AS33TR					OC_FARNELL: 1467776							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J14	1	POWERSMT	2X08_SMT_HEADER	16	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R16, R1, R18, R21, R14, R40, R11, R72	8	100k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R12, R2, R23, R27, R22, R30, R13, R43	8	33k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R15, R3, R28, R41	4	51k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C15, C1, C16, C9	4	3.3nF	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R5, R8, R36, R37	4	187k 0.1%	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C2	1	3.3nF C0G	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R7, R9	2	38.3k 0.1%	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C3	1	3.3nF COG	C0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R68, R69, R17, R42, R44, R45	6	10kB	ALPS_POT_SQUAREHOLES	4	3																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC3	1		SOIC8-N_MC	8	0					MICROCHIP	MCP4822-E/SN					Microchip: 1439414 | Microchip: 31K2975		12 Bit DAC					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J2	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Shape					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J3	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Mod					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J12	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Normal Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J13	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Phased Out					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	OUTLINE	1	EURORACK_PCB12HP	EURORACK12HPPCB	0	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R24, R25	2	100	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	Q1, Q3, Q5, Q2	4	MMBT3904	SOT23-BEC	3	0					NXP	PMBT3904,215					OC_FARNELL: 2336795							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R20, R26, R19, R39, R29, R73	6	10k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J5	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Reset					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J7	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Mid					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	U1	1		SOT95P237X112-3N	3	0					TEXAS INSTRUMENTS	LM4040DIM3-5.0					TEXAS INSTRUMENTS: 9778330 | TEXAS INSTRUMENTS: 97K3489							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	C6	1	100nF	C0603	2	0					AVX	06035C104KAT2A					OC_FARNELL: 1301804							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J6	1	PJ-341	3.5MM-JACK-SWITCH-13MM-OUTPUT	0	4													Loop					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J1	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Frequency					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC6, IC5, IC7, IC8	4		QFN50P250X350X100-17N	17	0					NXP	74HC595BQ					NXP: 2164850 | NXP: 43W8000							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC10	1	24LC16T-I/OT	SOT95P290X145-5N	5	0					MICROCHIP	24LC00T-I/OT					MICROCHIP: 9757864 | MICROCHIP: 62K0574							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R50, R51	2	2k	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC4	1		SO14	14	0					MICROCHIP	MCP6004-I/SL.					OC_FARNELL: 1605572							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R10, R31, R32, R33, R34, R56, R57, R58, R59, R61, R62, R63, R64, R35, R38, R46, R47, R48, R49, R54, R55, R60, R65, R66, R70, R71	26	56	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	D1, D2	2	MRA4004T3G	DO-214AC	2	0					VISHAY	US1G-E3/5AT					OC_FARNELL: 9551824							
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D40, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14	25	yellow	3MMLED	0	2																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J4	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Phase					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	U$1	1		PB6149L	0	6																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	J8	1	PJ-341	3.5MM-JACK-SWITCH-13MM-INPUT	0	4													Sync					
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	R67	1	0	R0603	2	0																		
+ThisIsNotRocketScience/Eurorack-Modules	Production/TINRS - Wobbler (third batch).sch	schematic	IC2	1		SO08	8	0																		

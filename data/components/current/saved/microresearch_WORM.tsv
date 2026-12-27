@@ -1,0 +1,321 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C1, C2, C3, C4, C5, C9, C10, C11, C32, C33	10	100N	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C6, C7, C8, C12, C19	5	1N	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C13, C15, C16, C17, C18	5	100nF	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C14, C20, C27, C34	4	10u	SM1206POL						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C21, C22, C23, C24, C25, C26	6	10uF	SM1206POL						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C28, C29	2	18pF	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C30	1	22P	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C31	1	220P	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C35, C36	2	2.2uF	SM1206POL						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	C38	1	4.7uF	SM1206POL						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	D2	1	LED	LED-0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	D3, D4	2	DIODE	SOD-123						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	D5	1	ZENER	SOT23						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	L1	1	INDUCTOR	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R1	1	200R	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R2	1	10K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R3, R4, R6, R11, R13	5	200K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R5, R7, R8, R12, R16	5	100K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R9, R10, R14, R15, R17	5	66.5K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R18, R29	2	39K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R24	1	27K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R26	1	330R	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R27, R32, R34	3	5.6K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R28	1	33K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R30, R31	2	4.7K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	R33	1	1K	SM0805						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	U5	1	LME	SO8N						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	U6, U9, U10	3	MCP	SO8N						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	U7	1	LM1117-3.3V	TO263-2						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	U8	1	LM1117-5V	TO263-2						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	U14	1	STM32F405RGT6	LQFP64						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	X1	1	8_MHz	Q_49U3HMS						top														
+microresearch/WORM	revival/new_worm3-top.pos	placement file	audioint1	1	AUDIOINT_WM8731	SSOP28						top														
+microresearch/WORM	revival/new_worm3.csv	BOM	audioint1	1	AUDIOINT_WM8731	SSOP-28_5.3x10.2mm_Pitch0.65mm																				
+microresearch/WORM	revival/new_worm3.csv	BOM	U14	1	STM32F405RGT6	LQFP-64_10x10mm_Pitch0.5mm																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C34,C20,C14,C27	4	10u	SMD-1206_Pol1.4mmnew																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C25,C26,C21,C22,C23,C24	6	10uF	SMD-1206_Pol1.4mmnew																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C35,C36	2	2.2uF	SMD-1206_Pol1.4mmnew																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C38	1	4.7uF	SMD-1206_Pol1.4mmnew																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R1	1	200R	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R2	1	10K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R33	1	1K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R30,R31	2	4.7K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R28	1	33K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R27,R32,R34	3	5.6K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R24	1	27K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R18,R29	2	39K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R11,R13,R3,R4,R6	5	200K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R9,R10,R14,R15,R17	5	66.5K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R26	1	330R	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C19,C12,C8,C7,C6	5	1N	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C28,C29	2	18pF	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C30	1	22P	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C31	1	220P	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C11,C10,C9,C5,C4,C3,C1,C2,C33,C32	10	100N	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R7,R5	2	100K	R_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	U7	1	LM1117-3.3V	TO-252-2_Rectifier																				
+microresearch/WORM	revival/new_worm3.csv	BOM	U8	1	LM1117-5V	TO-252-2_Rectifier																				
+microresearch/WORM	revival/new_worm3.csv	BOM	U5	1	LME	SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+microresearch/WORM	revival/new_worm3.csv	BOM	U6,U9,U10	3	MCP	SOIC-8_3.9x4.9mm_Pitch1.27mm																				
+microresearch/WORM	revival/new_worm3.csv	BOM	D4,D3	2	DIODE	D_SOD-123																				
+microresearch/WORM	revival/new_worm3.csv	BOM	D5	1	LM4040	SOT-23																				
+microresearch/WORM	revival/new_worm3.csv	BOM	D2	1	LED	LED_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	L1	1	INDUCTOR	L_0603																				
+microresearch/WORM	revival/new_worm3.csv	BOM	C18,C17,C15,C13,C16	5	100nF	C_0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	R8,R12,R16	3	100K	SM0805																				
+microresearch/WORM	revival/new_worm3.csv	BOM	P45	1	SWD	SIL-4																				
+microresearch/WORM	revival/new_worm3.csv	BOM	RV2,RV1,RV3,RV4,RV5	5	POT	RV1																				
+microresearch/WORM	revival/new_worm3.csv	BOM	X1	1	8_MHz	Q_49U3HMS																				
+microresearch/WORM	revival/new_worm3.csv	BOM	P1	1	CONN_5X2	PIN_ARRAY_5x2																				
+microresearch/WORM	revival/new_worm3.csv	BOM	JACK7,JACK6,JACK5,JACK4,JACK3,OUT,IN!	7	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK	ERTHENVAR-JACK																				
+microresearch/WORM	revival/new_worm3.csv	BOM	SIL-1	1	Val**	SIL-1																				
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	X1	1	8_MHz	Crystals:Crystal_SMD_HC49-SD	2	0	yes	SMD		top									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, 11.4x4.7mm^2 package					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R7, R5, R8, R12, R16	5	100K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	audioint1	1	AUDIOINT_WM8731	Housings_SSOP:SSOP-28_5.3x10.2mm_Pitch0.65mm	28	0	yes	SMD		top									28-Lead Plastic Shrink Small Outline (SS)-5.30 mm Body [SSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	U14	1	STM32F405RGT6	Housings_QFP:LQFP-64_10x10mm_Pitch0.5mm	64	0	yes	SMD		top									64 LEAD LQFP 10x10mm (see MICREL LQFP10x10-64LD-PL-1.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C34, C20, C14, C27	4	10u	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C25, C26, C21, C22, C23, C24	6	10uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C35, C36	2	2.2uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C38	1	4.7uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R1	1	200R	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R2	1	10K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R33	1	1K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R30, R31	2	4.7K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R28	1	33K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R27, R32, R34	3	5.6K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R24	1	27K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R18, R29	2	39K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R11, R13, R3, R4, R6	5	200K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R9, R10, R14, R15, R17	5	66.5K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	R26	1	330R	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C19, C12, C8, C7, C6	5	1N	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C28, C29	2	18pF	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C30	1	22P	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C31	1	220P	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C11, C10, C9, C5, C4, C3, C1, C2, C33, C32	10	100N	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	U7	1	LM1117-3.3V	TO_SOT_Packages_SMD:TO-252-2_Rectifier	3	0	yes	SMD		top									TO-252-2					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	U8	1	LM1117-5V	TO_SOT_Packages_SMD:TO-252-2_Rectifier	3	0	yes	SMD		top									TO-252-2					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	U5	1	LME	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	U6, U9, U10	3	MCP	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	D4, D3	2	DIODE	Diodes_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	D5	1	LM4040	TO_SOT_Packages_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	D2	1	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	L1	1	INDUCTOR	Inductors_SMD:L_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	C18, C17, C15, C13, C16	5	100nF	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	P45	1	SWD	SIL-4	0	4	yes			top									Connecteur 4 pibs					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	RV2, RV1, RV3, RV4, RV5	5	POT	RV1	0	5	yes			top									ALPS POTENTIOMETER RK09K..					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	P1	1	CONN_5X2	PIN_ARRAY_5x2	0	10	yes			top									Double rangee de contacts 2 x 5 pins					
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	JACK7, JACK6, JACK5, JACK4, JACK3, OUT, IN!	7	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK	ERTHENVAR-JACK	0	4	yes			top														
+microresearch/WORM	revival/new_worm3.kicad_pcb	board	SIL-1	1	Val**	SIL-1	0	1	yes			top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	X1	1	8_MHz	Crystals:Crystal_SMD_HC49-SD	2	0	yes	SMD		top									SMD Crystal HC-49-SD http://cdn-reichelt.de/documents/datenblatt/B400/xxx-HC49-SMD.pdf, 11.4x4.7mm^2 package					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R7, R5, R8, R12, R16	5	100K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	audioint1	1	AUDIOINT_WM8731	Housings_SSOP:SSOP-28_5.3x10.2mm_Pitch0.65mm	28	0	yes	SMD		top									28-Lead Plastic Shrink Small Outline (SS)-5.30 mm Body [SSOP] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	U14	1	STM32F405RGT6	Housings_QFP:LQFP-64_10x10mm_Pitch0.5mm	64	0	yes	SMD		top									64 LEAD LQFP 10x10mm (see MICREL LQFP10x10-64LD-PL-1.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C34, C20, C14, C27	4	10u	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C25, C26, C21, C22, C23, C24	6	10uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C35, C36	2	2.2uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C38	1	4.7uF	new_kicad:SMD-1206_Pol1.4mmnew	2	0	yes	SMD		top														
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R1	1	200R	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R2	1	10K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R33	1	1K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R30, R31	2	4.7K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R28	1	33K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R27, R32, R34	3	5.6K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R24	1	27K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R18, R29	2	39K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R11, R13, R3, R4, R6	5	200K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R9, R10, R14, R15, R17	5	66.5K	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	R26	1	330R	Resistors_SMD:R_0805	2	0	yes	SMD		top									Resistor SMD 0805, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C19, C12, C8, C7, C6	5	1N	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C28, C29	2	18pF	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C30	1	22P	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C31	1	220P	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C11, C10, C9, C5, C4, C3, C1, C2, C33, C32	10	100N	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	U7	1	LM1117-3.3V	TO_SOT_Packages_SMD:TO-252-2_Rectifier	3	0	yes	SMD		top									TO-252-2					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	U8	1	LM1117-5V	TO_SOT_Packages_SMD:TO-252-2_Rectifier	3	0	yes	SMD		top									TO-252-2					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	U5	1	LME	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	U6, U9, U10	3	MCP	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	D4, D3	2	DIODE	Diodes_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	D5	1	LM4040	TO_SOT_Packages_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	D2	1	LED	LEDs:LED_0805	2	0	yes	SMD		top									LED 0805 smd package					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	L1	1	INDUCTOR	Inductors_SMD:L_0603	2	0	yes	SMD		top									Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	C18, C17, C15, C13, C16	5	100nF	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	P45	1	SWD	SIL-4	0	4	yes			top									Connecteur 4 pibs					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	RV2, RV1, RV3, RV4, RV5	5	POT	RV1	0	5	yes			top									ALPS POTENTIOMETER RK09K..					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	P1	1	CONN_5X2	PIN_ARRAY_5x2	0	10	yes			top									Double rangee de contacts 2 x 5 pins					
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	JACK7, JACK6, JACK5, JACK4, JACK3, OUT, IN!	7	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK	ERTHENVAR-JACK	0	4	yes			top														
+microresearch/WORM	revival/new_worm3.kicad_pcb-bak	board	SIL-1	1	Val**	SIL-1	0	1	yes			top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	G***	1	LOGO	panels:blakwormmask	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1	11	Val**	SIL-1	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	G***	1	monad	monad	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	G***	1	erd	erd	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	SIL-1, SIL-1	2	Val**	panel_poti	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	SIL-1, SIL-1, SIL-1	3	Val**	panel_jack	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb	board	G***	1	wormlogo	wormlogo	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	G***	1	LOGO	panels:blakwormmask	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1, SIL-1	11	Val**	SIL-1	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	G***	1	monad	monad	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	G***	1	erd	erd	0	0				top														
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	SIL-1, SIL-1	2	Val**	panel_poti	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	SIL-1, SIL-1, SIL-1	3	Val**	panel_jack	0	1				top									Connecteurs 1 pin					
+microresearch/WORM	revival/new_worm3_panel.kicad_pcb-bak	board	G***	1	wormlogo	wormlogo	0	0				top														
+microresearch/WORM	revival/worm001.sch	schematic	P1	1	CONN_5X2																					
+microresearch/WORM	revival/worm001.sch	schematic	D4, D3	2	DIODE																					
+microresearch/WORM	revival/worm001.sch	schematic	C20, C27, C34, C14	4	10u																					
+microresearch/WORM	revival/worm001.sch	schematic	C24, C25, C21, C23, C26, C22	6	10uF																					
+microresearch/WORM	revival/worm001.sch	schematic	U8	1	LM1117-5V																					
+microresearch/WORM	revival/worm001.sch	schematic	C38	1	4.7uF																					
+microresearch/WORM	revival/worm001.sch	schematic	C13, C15, C16, C17, C18	5	100nF																					
+microresearch/WORM	revival/worm001.sch	schematic	L1	1	INDUCTOR																					
+microresearch/WORM	revival/worm001.sch	schematic	R26	1	330R																					
+microresearch/WORM	revival/worm001.sch	schematic	D2	1	LED																					
+microresearch/WORM	revival/worm001.sch	schematic	U7	1	LM1117-3.3V																					
+microresearch/WORM	revival/worm001.sch	schematic	R31, R30	2	4.7K																					
+microresearch/WORM	revival/worm001.sch	schematic	C5, C4, C2, C3, C11, C10, C9, C33, C32, C1	10	100N																					
+microresearch/WORM	revival/worm001.sch	schematic	P45	1	SWD																					
+microresearch/WORM	revival/worm001.sch	schematic	R2	1	10K																					
+microresearch/WORM	revival/worm001.sch	schematic	C35, C36	2	2.2uF																					
+microresearch/WORM	revival/worm001.sch	schematic	C28, C29	2	18pF																					
+microresearch/WORM	revival/worm001.sch	schematic	X1	1	8 MHz																					
+microresearch/WORM	revival/worm001.sch	schematic	audioint1	1	AUDIOINT_WM8731																					
+microresearch/WORM	revival/worm001.sch	schematic	U14	1	STM32F405RGT6	LQFP64																				
+microresearch/WORM	revival/worm001.sch	schematic	JACK3, JACK7, JACK6, JACK5, JACK4, JACK2, JACK1	7	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK																					
+microresearch/WORM	revival/worm001.sch	schematic	RV3, RV5, RV2, RV1, RV4	5	POT																					
+microresearch/WORM	revival/worm001.sch	schematic	R11, R13, R4, R3, R6	5	200K																					
+microresearch/WORM	revival/worm001.sch	schematic	R15, R17, R10, R9, R14	5	66.5K																					
+microresearch/WORM	revival/worm001.sch	schematic	C12, C19, C8, C6, C7	5	1N																					
+microresearch/WORM	revival/worm001.sch	schematic	U9, U6	2	MCP																					
+microresearch/WORM	revival/worm001.sch	schematic	R12, R16, R8, R7, R5	5	100K																					
+microresearch/WORM	revival/worm001.sch	schematic	U10	1	MCP																					
+microresearch/WORM	revival/worm001.sch	schematic	C30	1	22P																					
+microresearch/WORM	revival/worm001.sch	schematic	R18, R29	2	39K																					
+microresearch/WORM	revival/worm001.sch	schematic	U5	1	LME																					
+microresearch/WORM	revival/worm001.sch	schematic	R27, R34, R32	3	5.6K																					
+microresearch/WORM	revival/worm001.sch	schematic	R33	1	1K																					
+microresearch/WORM	revival/worm001.sch	schematic	C31	1	220P																					
+microresearch/WORM	revival/worm001.sch	schematic	R28	1	33K																					
+microresearch/WORM	revival/worm001.sch	schematic	R24	1	27K																					
+microresearch/WORM	revival/worm001.sch	schematic	D5	1	ZENER																					
+microresearch/WORM	revival/worm001.sch	schematic	R1	1	470R																					
+microresearch/WORM	worm001.sch	schematic	P1	1	CONN_5X2																					
+microresearch/WORM	worm001.sch	schematic	D4, D3	2	DIODE																					
+microresearch/WORM	worm001.sch	schematic	C20, C27, C34, C14	4	10u																					
+microresearch/WORM	worm001.sch	schematic	C24, C25, C21, C23, C26, C22	6	10uF																					
+microresearch/WORM	worm001.sch	schematic	U8	1	LM1117-5V																					
+microresearch/WORM	worm001.sch	schematic	C38	1	4.7uF																					
+microresearch/WORM	worm001.sch	schematic	C13, C15, C16, C17, C18	5	100nF																					
+microresearch/WORM	worm001.sch	schematic	L1	1	INDUCTOR																					
+microresearch/WORM	worm001.sch	schematic	R26	1	330R																					
+microresearch/WORM	worm001.sch	schematic	D2	1	LED																					
+microresearch/WORM	worm001.sch	schematic	U7	1	LM1117-3.3V																					
+microresearch/WORM	worm001.sch	schematic	R31, R30	2	4.7K																					
+microresearch/WORM	worm001.sch	schematic	C5, C4, C2, C3, C11, C10, C9, C33, C32, C1	10	100N																					
+microresearch/WORM	worm001.sch	schematic	P45	1	SWD																					
+microresearch/WORM	worm001.sch	schematic	R2	1	10K																					
+microresearch/WORM	worm001.sch	schematic	C35, C36	2	2.2uF																					
+microresearch/WORM	worm001.sch	schematic	C28, C29	2	18pF																					
+microresearch/WORM	worm001.sch	schematic	X1	1	8 MHz																					
+microresearch/WORM	worm001.sch	schematic	audioint1	1	AUDIOINT_WM8731																					
+microresearch/WORM	worm001.sch	schematic	U14	1	STM32F405RGT6	LQFP64																				
+microresearch/WORM	worm001.sch	schematic	JACK3, JACK7, JACK6, JACK5, JACK4, JACK2, JACK1	7	AUDIO-JACKERTHENVAR_ERTHENVAR-JACK																					
+microresearch/WORM	worm001.sch	schematic	RV3, RV5, RV2, RV1, RV4	5	POT																					
+microresearch/WORM	worm001.sch	schematic	R11, R13, R4, R3, R6	5	200K																					
+microresearch/WORM	worm001.sch	schematic	R15, R17, R10, R9, R14	5	66.5K																					
+microresearch/WORM	worm001.sch	schematic	C12, C19, C8, C6, C7	5	1N																					
+microresearch/WORM	worm001.sch	schematic	U9, U6	2	MCP																					
+microresearch/WORM	worm001.sch	schematic	R12, R16, R8, R7, R5	5	100K																					
+microresearch/WORM	worm001.sch	schematic	U10	1	MCP																					
+microresearch/WORM	worm001.sch	schematic	C30	1	22P																					
+microresearch/WORM	worm001.sch	schematic	R18, R29	2	39K																					
+microresearch/WORM	worm001.sch	schematic	U5	1	LME																					
+microresearch/WORM	worm001.sch	schematic	R27, R34, R32	3	5.6K																					
+microresearch/WORM	worm001.sch	schematic	R33	1	1K																					
+microresearch/WORM	worm001.sch	schematic	C31	1	220P																					
+microresearch/WORM	worm001.sch	schematic	R28	1	33K																					
+microresearch/WORM	worm001.sch	schematic	R24	1	27K																					
+microresearch/WORM	worm001.sch	schematic	D5	1	ZENER																					
+microresearch/WORM	worm001.sch	schematic	R1	1	470R																					
+microresearch/WORM	worm_bom.pdf	BOM	R5																							
+microresearch/WORM	worm_bom.pdf	BOM	R7																							
+microresearch/WORM	worm_bom.pdf	BOM	R8																							
+microresearch/WORM	worm_bom.pdf	BOM	R12																							
+microresearch/WORM	worm_bom.pdf	BOM	R16																							
+microresearch/WORM	worm_bom.pdf	BOM	C1																							
+microresearch/WORM	worm_bom.pdf	BOM	C2																							
+microresearch/WORM	worm_bom.pdf	BOM	C3																							
+microresearch/WORM	worm_bom.pdf	BOM	C4																							
+microresearch/WORM	worm_bom.pdf	BOM	C5																							
+microresearch/WORM	worm_bom.pdf	BOM	C9																							
+microresearch/WORM	worm_bom.pdf	BOM	C10																							
+microresearch/WORM	worm_bom.pdf	BOM	C11																							
+microresearch/WORM	worm_bom.pdf	BOM	C32																							
+microresearch/WORM	worm_bom.pdf	BOM	C33																							
+microresearch/WORM	worm_bom.pdf	BOM	C13																							
+microresearch/WORM	worm_bom.pdf	BOM	C15																							
+microresearch/WORM	worm_bom.pdf	BOM	C16																							
+microresearch/WORM	worm_bom.pdf	BOM	C17																							
+microresearch/WORM	worm_bom.pdf	BOM	C18																							
+microresearch/WORM	worm_bom.pdf	BOM	R2																							
+microresearch/WORM	worm_bom.pdf	BOM	C14																							
+microresearch/WORM	worm_bom.pdf	BOM	C20																							
+microresearch/WORM	worm_bom.pdf	BOM	C27																							
+microresearch/WORM	worm_bom.pdf	BOM	C34																							
+microresearch/WORM	worm_bom.pdf	BOM	C21																							
+microresearch/WORM	worm_bom.pdf	BOM	C22																							
+microresearch/WORM	worm_bom.pdf	BOM	C23																							
+microresearch/WORM	worm_bom.pdf	BOM	C24																							
+microresearch/WORM	worm_bom.pdf	BOM	C25																							
+microresearch/WORM	worm_bom.pdf	BOM	C26																							
+microresearch/WORM	worm_bom.pdf	BOM	C28																							
+microresearch/WORM	worm_bom.pdf	BOM	C29																							
+microresearch/WORM	worm_bom.pdf	BOM	R33																							
+microresearch/WORM	worm_bom.pdf	BOM	C6																							
+microresearch/WORM	worm_bom.pdf	BOM	C7																							
+microresearch/WORM	worm_bom.pdf	BOM	C8																							
+microresearch/WORM	worm_bom.pdf	BOM	C12																							
+microresearch/WORM	worm_bom.pdf	BOM	C19																							
+microresearch/WORM	worm_bom.pdf	BOM	C35																							
+microresearch/WORM	worm_bom.pdf	BOM	C36																							
+microresearch/WORM	worm_bom.pdf	BOM	R3																							
+microresearch/WORM	worm_bom.pdf	BOM	R4																							
+microresearch/WORM	worm_bom.pdf	BOM	R6																							
+microresearch/WORM	worm_bom.pdf	BOM	R11																							
+microresearch/WORM	worm_bom.pdf	BOM	R13																							
+microresearch/WORM	worm_bom.pdf	BOM	C31																							
+microresearch/WORM	worm_bom.pdf	BOM	C30																							
+microresearch/WORM	worm_bom.pdf	BOM	R24 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R26																							
+microresearch/WORM	worm_bom.pdf	BOM	R28 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R18 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R29 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R30 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R31 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	C38																							
+microresearch/WORM	worm_bom.pdf	BOM	R1 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R27 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R32 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R34 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R9 ;																							
+microresearch/WORM	worm_bom.pdf	BOM	R10																							
+microresearch/WORM	worm_bom.pdf	BOM	R14																							
+microresearch/WORM	worm_bom.pdf	BOM	R15																							
+microresearch/WORM	worm_bom.pdf	BOM	R17																							
+microresearch/WORM	worm_bom.pdf	BOM	X1																							
+microresearch/WORM	worm_bom.pdf	BOM	P1																							
+microresearch/WORM	worm_bom.pdf	BOM	D3																							
+microresearch/WORM	worm_bom.pdf	BOM	D4																							
+microresearch/WORM	worm_bom.pdf	BOM	L1																							
+microresearch/WORM	worm_bom.pdf	BOM	D2																							
+microresearch/WORM	worm_bom.pdf	BOM	U5																							
+microresearch/WORM	worm_bom.pdf	BOM	U6																							
+microresearch/WORM	worm_bom.pdf	BOM	U9																							
+microresearch/WORM	worm_bom.pdf	BOM	U10																							
+microresearch/WORM	worm_bom.pdf	BOM	RV1																							
+microresearch/WORM	worm_bom.pdf	BOM	RV2																							
+microresearch/WORM	worm_bom.pdf	BOM	RV3																							
+microresearch/WORM	worm_bom.pdf	BOM	RV4																							
+microresearch/WORM	worm_bom.pdf	BOM	RV5																							
+microresearch/WORM	worm_bom.pdf	BOM	P45																							
+microresearch/WORM	worm_bom.pdf	BOM	D5																							

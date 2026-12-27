@@ -1,0 +1,19 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+poetaster/frame	frame_bom.csv	BOM		11																	100kΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		6																	10kΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		4																	1MΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		1																	220kΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		2																	4.7kΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		1																	47kΩ Resistor					
+poetaster/frame	frame_bom.csv	BOM		22																	Ceramic Capacitor					
+poetaster/frame	frame_bom.csv	BOM		5																	Diode					
+poetaster/frame	frame_bom.csv	BOM		1																	Electrolytic Capacitor					
+poetaster/frame	frame_bom.csv	BOM		4																	Film/Foil Capacitor					
+poetaster/frame	frame_bom.csv	BOM		1																	Generic female header - 1 pins					
+poetaster/frame	frame_bom.csv	BOM		1																	Generic shrouded header - 16 pins					
+poetaster/frame	frame_bom.csv	BOM		1																	NPN-Transistor					
+poetaster/frame	frame_bom.csv	BOM		9															part number: PJ-301M		PJ-301M					
+poetaster/frame	frame_bom.csv	BOM		1															part number: LM3900		Quad Norton Op Amp					
+poetaster/frame	frame_bom.csv	BOM		2																	Rotary Potentiometer (Small)					
+poetaster/frame	frame_bom.csv	BOM		4																	SPST Switch					
+poetaster/frame	frame_bom.csv	BOM		2																	Tantalum Capacitor					

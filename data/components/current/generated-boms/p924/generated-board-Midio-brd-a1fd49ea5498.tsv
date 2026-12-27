@@ -1,0 +1,23 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p924	Midio/schematics/Midio.brd	board	20	P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P18, P19, P21, P22	THONKICONN	THONKICONN	panel hardware	THT			0	3	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	1	X1	KUSBVX	KUSBVX	unknown	THT			0	6	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	1	X2	USBPTH-VERTICAL	USB-B-PTH-VERTICAL	panel hardware	THT			0	6	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	2	JP1, JP2	M20	1X20	panel hardware	THT			0	20	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	2	JP3, JP8	M05X2PTH	AVR_ICSP	panel hardware	THT			0	10	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	ENC	CI-11	CI-11	unknown	THT			0	7	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	1	S1	DISPLAY-OLED-128X64	DISPLAY-OLED-128X64	panel hardware	THT			0	7	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	20	R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R1, R18, R19, R20	1k	0603	other	SMD			2	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	22	C8, C9, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C1, C2, C3, C4, C6, C7	100n	C0603	other	SMD			2	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	IC2	6N137	DIL08	chip	THT			0	8	yes			bottom		6N137					OC_FARNELL: 1328376 | OC_NEWARK: 52M1895										no			
+p924	Midio/schematics/Midio.brd	board	2	R21, R23	220R	0603	other	SMD			2	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	D1	BAT54	SOT23-R	other	SMD			3	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	R22	10k	0603	other	SMD			2	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	2	J1, J2	THONKICONN_STEREO	THONKICONN_STEREO	panel hardware	THT			0	3	yes			top																	no			
+p924	Midio/schematics/Midio.brd	board	3	C5, C10, C11	47u	UD-4X5,8_NICHICON	other	SMD			2	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	Q2	SI2309CDS	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1779264										no			
+p924	Midio/schematics/Midio.brd	board	1	Q1	BSS123	SOT23	transistor	SMD			3	0	yes			bottom							OC_FARNELL: 1843725										no			
+p924	Midio/schematics/Midio.brd	board	1	IC1	7805TV	TO220V	transistor	THT			0	3	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	IC7	MIC2005A-1YM6	SOT23-6	chip	SMD			6	0	yes			bottom							OC_FARNELL: 2509882										no			
+p924	Midio/schematics/Midio.brd	board	1	BUS		JST-B3B-PH-KL	panel hardware	THT			0	3	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	1	IC10	USBLC6-2SC6	SOT-23-6L	chip	SMD			6	0	yes			bottom																	no			
+p924	Midio/schematics/Midio.brd	board	2	C27, C26	DNP	C0603	other	SMD			2	0	yes		not fitted	bottom																	no			

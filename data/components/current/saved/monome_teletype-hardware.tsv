@@ -1,0 +1,223 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C1, C3, C7, C18, C21, C22, C23, C32,C26, C27, C29, C30, C31, C41, C42, C46, C47, C50, C56, C59	20	100n	C0402													Part Number: CL05B104KO5NNNC							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C34, C35, C36, C37, C38, C39, C43, C57, C58	9	1n	C0402													Part Number: GRM155R71H102KA01D							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C8, C13, C14, C15	4	2.7n	C0402													Part Number: GRM155R71H272KA01D							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C19, C20	2	22p	C0402													Part Number: C0402C220J4GACTU							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C10, C12, C16, C17, C33, C45, C52, C53, C54	9	33n	C0402													Part Number: CL05B333KA5NNNC							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C11	1	470p	C0402													Part Number: UMK105B7471KV-F							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C9, C48, C55	3	2.2u	C0603													Part Number: 490-10731-2-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C49, C51	2	4.7u	C0603													Part Number: CL10A475KO8NNNC							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C4, C6, C24, C25, C28, C44, C60	7	10u	C1206/T													Part Number: 1276-1075-2-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C5	1	4.7u	C1206/T													Part Number: F931C475KAA							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	C2	1	220u	C7343-43													Part Number: 478-3284-2-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	LED1, LED2, LED3, LED4	4	OR	CHIP-LED0805													Part Number: APT1608SYCK							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	LED5, LED6, LED7, LED8	4	W	CHIP-LED0805													Part Number: LTW-C191TS5							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	PF1, PF2	2	PTC-F0805-15V	F1206													Part Number: 507-1805-2-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	Y1	1	12mhz	HC49UP													Part Number: ECS-120-18-5PX-TR							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	RN1	1	47k	MNR35													Part Number: MNR35473CT-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R41, R42, R45, R48	4	0	R0402													Part Number: RC0402JR-070RL							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R43, R44	2	39	R0402																				
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R4, R6, R7, R9, R11, R12, R13, R18, R22, R26, R28, R31, R33, R35, R39, R40	16	10k	R0402													Part Number: RC0402FR-0710KL							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R3, R8, R10, R14, R17, R21, R29, R51	8	1k	R0402													Part Number: 311-1.0KJRTR-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R37, R38, R46, R47, R52, R53, R66, R67	8	20k	R0402													Part Number: 311-20.0KLRTR-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R5, R16	2	2k	R0402													Part Number: RC0402FR-072KL							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R15, R19, R23, R24, R25, R27, R30, R32, R34, R36, R56, R58, R60	13	30k	R0402													Part Number: 311-30.0KLRTR-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R20	1	31k6	R0402													Part Number: YAG3115TR-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	R1, R2	2	47k	R0402													Part Number: RC0402FR-0747KL							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U1	1	TPS2021	SO08													Part Number: TPS2021DR							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	IC1	1	TL074	SO14													Part Number: 296-1283-6-nd							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	IC4	1	OPA4171	SO14													Part Number: 296-29037-1-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U40	1	ADP3339	SOT223													Part Number: ADP3339AKCZ-3.3-R7							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	D2, D3, D4, D5, D6, D7, D8, D9, U6, U44	10	BAS70-04	SOT23													Part Number: BAS70-04TPMSCT-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	IC2	1	OKI-78SR	TO220V													Part Number: 811-2692-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U2	1	AT32UC3B064/0128/0256	TQFP64-10X10													Part Number: AT32UC3B0512-A2UT							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U3, U4	2	AD5687R	TSSOP16													Part Number: AD5687RBRUZ-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U7	1	AD7923	TSSOP16													Part Number: AD7923BRUZ							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	P1	1	10k	ALPS_POT_VERTICAL_PS																				
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	U$1	1	1x20xFEM	1x20													Part Number: 1212-1105-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	USB	1	USB-VERT	MOLEX-USB													Part Number: WM8672-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17	17	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK																				
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	POP	1		SWITCH-OMRON_B3F-10XX													Part Number: 450-1655-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	JP1, JP2	2		2X03													Part Number: 609-3218-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	X1	1	2510-	2x10-SHROUDED													Part Number: ED1543-ND							
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	SW40	1	DNP	PANASONIC-EVQ					not fitted															
+monome/teletype-hardware	teletype-180824-bom.ods	BOM	J40	1	DNP	ISP-ROW					not fitted															
+monome/teletype-hardware	teletype-180824-bom.ods	BOM		1	OLED-HEADER	1x20xMALE													Part Number: 1212-1149-ND							
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U2	1	AT32UC3B064/0128/0256	TQFP64-10X10	64	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C19, C20	2	22p	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U1	1	TPS2021	SO08	8	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R2, R1	2	47k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C7, C47, C18, C56, C50, C46, C41, C42, C3, C1, C27, C29, C30, C26, C31, C21, C22, C23, C32, C59	20	100n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C5	1	4.7u	C1206/T	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C10, C17, C16, C12, C53, C54, C45, C52, C33	9	33n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C49, C51	2	4.7u	C0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C48, C9, C55	3	2.2u	C0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C11	1	470p	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C8, C13, C14, C15	4	2.7n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R41, R42, R48	3	0	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	SW40	1	PANASONIC-EVQ	PANASONIC-EVQ	2	0	yes			bottom														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R40, R4, R6, R7, R9, R11, R26, R18, R12, R13, R22, R28, R31, R33, R35, R39	16	10k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U40	1	ADP3339	SOT223	4	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C44, C6, C4, C25, C24, C28, C60	7	10u	C1206/T	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	PF2, PF1	2	PTC-F0805-15V	F1206	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R44, R43	2	39	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U3, U4	2	AD5687R	TSSOP16	16	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U7	1	AD7923	TSSOP16	16	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R45	1	0	R0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	J40	1	ISP-ROW	ISP-ROW	6	0	yes			bottom														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U44, D3, D2, D4, D5, D6, D7, D8, D9, U6	10	BAS70-04	SOT23	3	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	JP2, JP1	2		2X03	0	6	yes			bottom														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	Y1	1	12mhz	HC49UP	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	P1	1	10k	ALPS_POT_VERTICAL	0	5	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	USB	1	SHAPES_PONY_MOLEX-USB-VERT	SHAPES_PONY_MOLEX-USB	0	7	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	POP	1		SWITCH-OMRON_B3F-10XX	0	4	yes			top		B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542							
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	U$1	1	OLED128X64	OLED-ALEPH	0	20	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	IC1	1	TL074	SO14	14	0	yes			top	ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R3, R8, R21, R29, R14, R10, R17, R51	8	1k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R19, R25, R32, R15, R23, R24, R27, R30, R34, R36, R56, R58, R60	13	30k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R37, R38, R46, R47, R66, R67, R52, R53	8	20k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	LED1, LED2, LED3, LED4	4	OR	CHIP-LED0805	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	LED5, LED6, LED7, LED8	4	W	CHIP-LED0805	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C37, C34, C35, C36, C38, C39, C43, C57, C58	9	1n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	IC4	1	OPA4171	SO14	14	0	yes			top	ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	RN1	1	47k	MNR35	10	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R5, R16	2	2k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	X1	1	2510-	PAK100/2500-10	0	10	yes			bottom	3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	R20	1	31k6	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	IC2	1	OKI-78SR	TO220V	0	3	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	J1, J2, J3, J4, J9, J10, J11, J12, J13, J14, J15, J16, J17, J5, J6, J7, J8	17	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.brd	board	C2	1	220u	C7343-43	2	0	yes			top														
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U2	1		TQFP64-10X10	64	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	FRAME1, FRAME2	2			0	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C19, C20	2	22p	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U1	1	TPS2021	SO08	8	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R2, R1	2	47k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C7, C47, C18, C56, C50, C46, C41, C42, C3, C1, C27, C29, C30, C26, C31, C21, C22, C23, C32, C59	20	100n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C5	1	4.7u	C1206/T	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C10, C17, C16, C12, C53, C54, C45, C52, C33	9	33n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C49, C51	2	4.7u	C0603	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C48, C9, C55	3	2.2u	C0603	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C11	1	470p	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C8, C13, C14, C15	4	2.7n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R41, R42, R48	3	0	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	SW40	1		PANASONIC-EVQ	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R40, R4, R6, R7, R9, R11, R26, R18, R12, R13, R22, R28, R31, R33, R35, R39	16	10k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U40	1		SOT223	4	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C44, C6, C4, C25, C24, C28, C60	7	10u	C1206/T	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	PF2, PF1	2	PTC-F0805-15V	F1206	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R44, R43	2	39	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U3, U4	2	AD5687R	TSSOP16	16	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U7	1		TSSOP16	16	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R45	1	0	R0603	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	J40	1		ISP-ROW	6	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U44, D3, D2, D4, D5, D6, D7, D8, D9, U6	10		SOT23	3	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	JP2, JP1	2		2X03	0	6																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	Y1	1	12mhz	HC49UP	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	P1	1	10k	ALPS_POT_VERTICAL	0	5																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	USB	1		SHAPES_PONY_MOLEX-USB	0	7																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	POP	1		SWITCH-OMRON_B3F-10XX	0	4						B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542							
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	U$1	1		OLED-ALEPH	0	20																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	IC1	1	TL074	SO14	14	0					ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R3, R8, R21, R29, R14, R10, R17, R51	8	1k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R19, R25, R32, R15, R23, R24, R27, R30, R34, R36, R56, R58, R60	13	30k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R37, R38, R46, R47, R66, R67, R52, R53	8	20k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	LED1, LED2, LED3, LED4	4	OR	CHIP-LED0805	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	LED5, LED6, LED7, LED8	4	W	CHIP-LED0805	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C37, C34, C35, C36, C38, C39, C43, C57, C58	9	1n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	IC4	1	OPA4171	SO14	14	0					ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	RN1	1	47k	MNR35	10	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R5, R16	2	2k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	X1	1		PAK100/2500-10	0	10					3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	R20	1	31k6	R0402	2	0																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	IC2	1	OKI-78SR	TO220V	0	3																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	J1, J2, J3, J4, J9, J10, J11, J12, J13, J14, J15, J16, J17, J5, J6, J7, J8	17		WQP-PJ301M-12_JACK	0	3																		
+monome/teletype-hardware	teletype-180824-no-slots.sch	schematic	C2	1	220u	C7343-43	2	0																		
+monome/teletype-hardware	teletype-180824.brd	board	U2	1	AT32UC3B064/0128/0256	TQFP64-10X10	64	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C19, C20	2	22p	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	U1	1	TPS2021	SO08	8	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R2, R1	2	47k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C7, C47, C18, C56, C50, C46, C41, C42, C3, C1, C27, C29, C30, C26, C31, C21, C22, C23, C32, C59	20	100n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C5	1	4.7u	C1206/T	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C10, C17, C16, C12, C53, C54, C45, C52, C33	9	33n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C49, C51	2	4.7u	C0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C48, C9, C55	3	2.2u	C0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C11	1	470p	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C8, C13, C14, C15	4	2.7n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R41, R42, R48	3	0	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	SW40	1	PANASONIC-EVQ	PANASONIC-EVQ	2	0	yes			bottom														
+monome/teletype-hardware	teletype-180824.brd	board	R40, R4, R6, R7, R9, R11, R26, R18, R12, R13, R22, R28, R31, R33, R35, R39	16	10k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	U40	1	ADP3339	SOT223	4	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C44, C6, C4, C25, C24, C28, C60	7	10u	C1206/T	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	PF2, PF1	2	PTC-F0805-15V	F1206	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R44, R43	2	39	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	U3, U4	2	AD5687R	TSSOP16	16	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	U7	1	AD7923	TSSOP16	16	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R45	1	0	R0603	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	J40	1	ISP-ROW	ISP-ROW	6	0	yes			bottom														
+monome/teletype-hardware	teletype-180824.brd	board	U44, D3, D2, D4, D5, D6, D7, D8, D9, U6	10	BAS70-04	SOT23	3	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	JP2, JP1	2		2X03	0	6	yes			bottom														
+monome/teletype-hardware	teletype-180824.brd	board	Y1	1	12mhz	HC49UP	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	P1	1	10k	SHAPES_POT-ALPS_ALPS_POT_VERTICAL_PS	0	5	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	USB	1	SHAPES_PONY_MOLEX-USB-VERT	SHAPES_PONY_MOLEX-USB	0	7	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	POP	1		SWITCH-OMRON_B3F-10XX	0	4	yes			top		B3F-1000					OC_NEWARK: 36M3542 | OC_FARNELL: 176432							
+monome/teletype-hardware	teletype-180824.brd	board	U$1	1	OLED128X64	OLED-ALEPH	0	20	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	IC1	1	TL074	SO14	14	0	yes			top	ALTERA CORPORATION	AD8644ARZ					OC_NEWARK: 59K7037 | OC_FARNELL: 1438873							
+monome/teletype-hardware	teletype-180824.brd	board	R3, R8, R21, R29, R14, R10, R17, R51	8	1k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R19, R25, R32, R15, R23, R24, R27, R30, R34, R36, R56, R58, R60	13	30k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R37, R38, R46, R47, R66, R67, R52, R53	8	20k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	LED1, LED2, LED3, LED4	4	OR	CHIP-LED0805	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	LED5, LED6, LED7, LED8	4	W	CHIP-LED0805	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C37, C34, C35, C36, C38, C39, C43, C57, C58	9	1n	C0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	IC4	1	OPA4171	SO14	14	0	yes			top	ALTERA CORPORATION	AD8644ARZ					OC_NEWARK: 59K7037 | OC_FARNELL: 1438873							
+monome/teletype-hardware	teletype-180824.brd	board	RN1	1	47k	MNR35	10	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	R5, R16	2	2k	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	X1	1	2510-	PAK100/2500-10	0	10	yes			bottom	3M	2510-6002UB					OC_NEWARK: 46F4725 | OC_FARNELL: 9838244							
+monome/teletype-hardware	teletype-180824.brd	board	R20	1	31k6	R0402	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	IC2	1	OKI-78SR	TO220V	0	3	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	J1, J2, J3, J4, J9, J10, J11, J12, J13, J14, J15, J16, J17, J5, J6, J7, J8	17	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
+monome/teletype-hardware	teletype-180824.brd	board	C2	1	220u	C7343-43	2	0	yes			top														
+monome/teletype-hardware	teletype-180824.sch	schematic	U2	1		TQFP64-10X10	64	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	FRAME1, FRAME2	2			0	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C19, C20	2	22p	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	U1	1	TPS2021	SO08	8	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R2, R1	2	47k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C7, C47, C18, C56, C50, C46, C41, C42, C3, C1, C27, C29, C30, C26, C31, C21, C22, C23, C32, C59	20	100n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C5	1	4.7u	C1206/T	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C10, C17, C16, C12, C53, C54, C45, C52, C33	9	33n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C49, C51	2	4.7u	C0603	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C48, C9, C55	3	2.2u	C0603	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C11	1	470p	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C8, C13, C14, C15	4	2.7n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R41, R42, R48	3	0	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	SW40	1		PANASONIC-EVQ	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R40, R4, R6, R7, R9, R11, R26, R18, R12, R13, R22, R28, R31, R33, R35, R39	16	10k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	U40	1		SOT223	4	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C44, C6, C4, C25, C24, C28, C60	7	10u	C1206/T	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	PF2, PF1	2	PTC-F0805-15V	F1206	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R44, R43	2	39	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	U3, U4	2	AD5687R	TSSOP16	16	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	U7	1		TSSOP16	16	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R45	1	0	R0603	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	J40	1		ISP-ROW	6	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	U44, D3, D2, D4, D5, D6, D7, D8, D9, U6	10		SOT23	3	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	JP2, JP1	2		2X03	0	6																		
+monome/teletype-hardware	teletype-180824.sch	schematic	Y1	1	12mhz	HC49UP	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	P1	1	10k	SHAPES_POT-ALPS_ALPS_POT_VERTICAL_PS	0	5																		
+monome/teletype-hardware	teletype-180824.sch	schematic	USB	1		SHAPES_PONY_MOLEX-USB	0	7																		
+monome/teletype-hardware	teletype-180824.sch	schematic	POP	1		SWITCH-OMRON_B3F-10XX	0	4						B3F-1000					OC_FARNELL: 176432 | OC_NEWARK: 36M3542							
+monome/teletype-hardware	teletype-180824.sch	schematic	U$1	1		OLED-ALEPH	0	20																		
+monome/teletype-hardware	teletype-180824.sch	schematic	IC1	1	TL074	SO14	14	0					ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824.sch	schematic	R3, R8, R21, R29, R14, R10, R17, R51	8	1k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R19, R25, R32, R15, R23, R24, R27, R30, R34, R36, R56, R58, R60	13	30k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R37, R38, R46, R47, R66, R67, R52, R53	8	20k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	LED1, LED2, LED3, LED4	4	OR	CHIP-LED0805	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	LED5, LED6, LED7, LED8	4	W	CHIP-LED0805	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C37, C34, C35, C36, C38, C39, C43, C57, C58	9	1n	C0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	IC4	1	OPA4171	SO14	14	0					ALTERA CORPORATION	AD8644ARZ					OC_FARNELL: 1438873 | OC_NEWARK: 59K7037							
+monome/teletype-hardware	teletype-180824.sch	schematic	RN1	1	47k	MNR35	10	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	R5, R16	2	2k	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	X1	1		PAK100/2500-10	0	10					3M	2510-6002UB					OC_FARNELL: 9838244 | OC_NEWARK: 46F4725							
+monome/teletype-hardware	teletype-180824.sch	schematic	R20	1	31k6	R0402	2	0																		
+monome/teletype-hardware	teletype-180824.sch	schematic	IC2	1	OKI-78SR	TO220V	0	3																		
+monome/teletype-hardware	teletype-180824.sch	schematic	J1, J2, J3, J4, J9, J10, J11, J12, J13, J14, J15, J16, J17, J5, J6, J7, J8	17		WQP-PJ301M-12_JACK	0	3																		
+monome/teletype-hardware	teletype-180824.sch	schematic	C2	1	220u	C7343-43	2	0																		

@@ -1,0 +1,8 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p473	hardware/EAGLE/io.brd	board	12	J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J2, J3	PJ301_THONKICONN6	WQP_PJ_301M6	panel hardware	THT			0	3	yes			bottom															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	4	D1, D2, D3, D4		LED_3MM	panel hardware	THT			0	2	yes			bottom															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	2	SV1, SV2	1x10 pin header	MA10-1	panel hardware	THT			0	10	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	1	S1		SWITCH_SPDT_PTH_11.6X4.0MM	panel hardware	THT			0	3	yes			bottom															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	1	R1	470k	R0603	other	SMD			2	0	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	1	SV3	1x3 pin header	MA03-1	panel hardware	THT			0	3	yes			top															resources/exp2im_command.txt		no			
+p473	hardware/EAGLE/io.brd	board	1	SW1	SPDT On-Off-On	TACTILE-PTH	panel hardware	THT			0	4	yes			bottom															resources/exp2im_command.txt		no			

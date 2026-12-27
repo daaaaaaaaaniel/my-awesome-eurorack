@@ -1,0 +1,33 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	C1, C2	10u	CPOL-RADIAL-10UF-25V	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	13	C10, C11, C12, C15, C18, C19, C20, C21, C5, C6, C7, C8, C9	.1u	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	C13, C14	220u	E2,5-5	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	C17	47u	E2,5-5	other	THT			0	2	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	C22, C23	560p	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	6	C24, C27, C28, C3, C31, C4	1u	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	C25	100p	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	C29	22p	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	D1, D2	5.1V zener	SOD-123	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	D3, D4		SOD-123	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	IC1	TL084D	SO14	chip	SMD			14	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	IC2, IC3	TL082D	SO08	chip	SMD			8	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	IC4	LM13600M	SO16	chip	SMD			16	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	IC5	78L05Z	TO92	transistor	THT			0	3	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	JP1		AVR_ICSP	panel hardware	THT			0	10	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	R1, R2		0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	3	R10, R22, R37	4.7K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	6	R13, R17, R19, R24, R3, R4	1K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	R14	3K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	R15	1M	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	3	R16, R18, R23	200K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	3	R20, R35, R38	470K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	R21, R36	47K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	R27	680K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	R28	270K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	R29, R33	43K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	R30, R34	15K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	R39	18K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	6	R40, R5, R6, R7, R8, R9	20K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	2	R41, R42	100K	0805	other	SMD			2	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	4	T1, T2, T3, T4		SOT23-BEC	other	SMD			3	0	yes			top																	no			
+p786	Delay.Chorus PT2399 MAIN v1.1.brd	board	1	U1	PT2399S	SO16W	chip	SMD			16	0	yes			top																	no			

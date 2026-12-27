@@ -1,0 +1,94 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	C1,C2,C3	3	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	D12,D13	2	D_Schottky	Diode_SMD:D_SOD-323_HandSoldering																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	J103,J105	2	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	Q1,Q2	2	BC857	Package_TO_SOT_SMD:SOT-23																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	R1,R2,R13,R25	4	470R	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	R3,R4,R10,R22	4	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	R5,R7,R11,R12,R20,R26,R28,R83	8	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	R6,R8,R9,R14,R15,R16,R17,R18,R19,R21,R23,R24,R27,R29,R30,R31,R32,R34,R35,R38,R39,R41,R42	23	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	R33,R36,R37,R40,R43	5	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	RV101,RV102	2	500k	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	U1,U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	U3	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm																				
+Fihdi/BIPO	BIPO B-Board-BOM.csv	BOM	U18	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	C1, C2, C3	3	100n	C_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	D12, D13	2	D_Schottky	D_SOD-323_HandSoldering						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	Q1, Q2	2	BC857	SOT-23						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	R1, R2, R13, R25	4	470R	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	R3, R4, R10, R22	4	47k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	R5, R7, R11, R12, R20, R26, R28, R83	8	10k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	R6, R8, R9, R14, R15, R16, R17, R18, R19, R21, R23, R24, R27, R29, R30, R31, R32, R34, R35, R38, R39, R41, R42	23	100k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	R33, R36, R37, R40, R43	5	1k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	U1, U2	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	U3	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm						top														
+Fihdi/BIPO	BIPO B-Board-all-pos.csv	placement file	U18	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	C1,C2,C3	3	100n	Capacitor_SMD:C_1206_3216Metric								C309030						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	D12,D13	2	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted									BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	J103,J105	2	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical					not fitted									BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	Q1,Q2	2	BC857	Package_TO_SOT_SMD:SOT-23								C148244						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	R1,R2,R13,R25	4	470R	Resistor_SMD:R_1206_3216Metric								C114945						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	R3,R4,R10,R22	4	47k	Resistor_SMD:R_1206_3216Metric								C2907507						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	R5,R7,R11,R12,R20,R26,R28,R83	8	10k	Resistor_SMD:R_1206_3216Metric								C2907423						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	R6,R8,R9,R14,R15,R16,R17,R18,R19,R21,R23,R24,R27,R29,R30,R31,R32,R34,R35,R38,R39,R41,R42	23	100k	Resistor_SMD:R_1206_3216Metric								C2907421						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	R33,R36,R37,R40,R43	5	1k	Resistor_SMD:R_1206_3216Metric								C131398						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	RV101,RV102	2	500k	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical					not fitted									BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	U1,U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm								C12594						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	U3	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm								C67473						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-BOM.xlsx	BOM	U18	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C174050						BIPO B-Board BOM						
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	C1, C2, C3	3	100n	C_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	D12, D13	2	D_Schottky	D_SOD-323_HandSoldering						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	Q1, Q2	2	BC857	SOT-23						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	R1, R2, R13, R25	4	470R	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	R3, R4, R10, R22	4	47k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	R5, R7, R11, R12, R20, R26, R28, R83	8	10k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	R6, R8, R9, R14, R15, R16, R17, R18, R19, R21, R23, R24, R27, R29, R30, R31, R32, R34, R35, R38, R39, R41, R42	23	100k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	R33, R36, R37, R40, R43	5	1k	R_1206_3216Metric						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	U1, U2	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	U3	1	TL072	SOIC-8_3.9x4.9mm_P1.27mm						top														
+Fihdi/BIPO	BIPO-B-Board-all-pos.csv	placement file	U18	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R24, R41, R27, R16, R18, R23, R29, R34, R31, R17, R38, R39, R42, R15, R30, R19, R32, R21, R8, R14, R35, R9, R6	23	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R83, R7, R12, R28, R11, R26, R20, R5	8	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R3, R10, R4, R22	4	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	J6, J2, J5, J1, J7, J4, J12, J11, J3	9	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R33, R43, R40, R36, R37	5	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	J103, J102, J105	3	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical	0	9	yes	THT		top									Through hole straight pin header, 1x09, 2.54mm pitch, single row					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	C1, C2, C3	3	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	U18	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	, , , , , , , , , 	10		clipboard:d6b1d540-2acd-48cb-859c-b6cadd5b8444	0	0	no		board only	top														
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	RV2, RV5, RV6, RV1	4	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	U3	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm	8	0	yes	SMD		top									SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	Q2, Q1	2	BC857	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R1, R2, R13, R25	4	470R	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	, , , , , , , , 	9			0	0	no		board only	top														
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	U1, U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	SW1	1	SW_SPDT	Library:Switch	0	3	yes	THT		top									Switch, single pole double throw					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	REF**, REF**, REF**, REF**, REF**, REF**	6	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	D12, D13	2	D_Schottky	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		top									SOD-323					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	D2, D1	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board		1		clipboard:8a7c8b36-f368-44f6-9871-751257f891b6	0	0	no		board only	top														
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	R45, R44	2	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	RV102, RV101	2	500k	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical	0	3	yes	THT		bottom									Potentiometer, vertical, Bourns 3266Y, https://www.bourns.com/docs/Product-Datasheets/3266.pdf					
+Fihdi/BIPO	BIPOv3.kicad_pcb	board	J101	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical	0	9	yes	THT		bottom									Through hole straight pin header, 1x09, 2.54mm pitch, single row					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R5, R12, R11, R7, R26, R20, R83, R28	8	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R27, R34, R24, R21, R17, R29, R39, R15, R38, R18, R35, R16, R42, R19, R32, R14, R30, R6, R23, R8, R9, R41, R31	23	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	SW1	1	SW_SPDT	Library:Switch															Switch, single pole double throw					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	D1, D2	2	LED	LED_THT:LED_D3.0mm															Light emitting diode					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R37, R36, R40, R43, R33	5	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R1, R25, R13, R2	4	470R	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	C1, C2, C3	3	100n	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	U3	1	TL072	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm															Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	J102, J101, J103, J105	4	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical															Generic connector, single row, 01x09, script generated					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	U1, U2	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	RV5, RV6, RV2, RV1	4	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical															Potentiometer					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	J11, J5, J3, J6, J2, J12, J4, J1, J7	9	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	Q2, Q1	2	BC857	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R3, R22, R4, R10	4	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	RV102, RV101	2	500k	Potentiometer_THT:Potentiometer_Bourns_3266Y_Vertical															Trim-potentiometer					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	U18	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															Dual Operational Transconductance Amplifiers with Linearizing Diodes and Buffers, DIP-16/SOIC-16					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	R45, R44	2	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	D13, D12	2	D_Schottky	Diode_SMD:D_SOD-323_HandSoldering															Schottky diode					
+Fihdi/BIPO	BIPOv3.kicad_sch	schematic	J10	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					

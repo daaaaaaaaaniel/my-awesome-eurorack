@@ -1,0 +1,524 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	BUT	1	PB6149L-5	PB6149L	0	6	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	C1, C2	2	22p	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	C3	1	560p	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	C4, C5, C7	3	10u	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	C6	1	47p	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	D1, D2	2		SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	TRIGATEIN, OUTPUT	2		S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	ISP1	1	AVRISP-6	AVRISP	0	6	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	POWER	1	M05X2SHD	2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	MODESW	1		TOGGLE_ON_OFF_ON	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	POT_A, POT_D, POT_R, POT_S	4		Q-POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	Q1	1	20MHz	HC49UP	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R1	1	47K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R10, R8	2	1K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R11, R12, R6	3	100K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R2	1	30K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R3	1	50K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R4	1	330R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R5, R9	2	10K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	R7	1	1M	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	T1	1	2N3904	TRANSISTOR_SINGLE_N-TYPE	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U4	1	MCP4921	SOIC8	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U2	1	DUAL_OPAMP	DUAL_OPAMP	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U1	1	ATMEGA328P	TQFP32-08	32	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U3	1	7805	V-REG	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	C8, C9, C10, C11, C12	5	0.1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U$1	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	U1	1	ATMEGA328P	TQFP32-08	32	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	Q1	1	20MHz	HC49UP	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	C1, C2	2	22p	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	ISP1	1		AVRISP	0	6																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	BUT	1	PB6149L-5	PB6149L	0	6																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	U4	1	MCP4921	SOIC8	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R1, R3	2	56k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	C3	1	10nF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	U2	1		DUAL_OPAMP	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R2	1	30K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R4	1	330R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	D1, D2	2	1N4001	SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	C4, C5, C7	3	10u	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	POWER	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	MODESW	1		TOGGLE_ON_OFF_ON	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	POT_A, POT_D, POT_S, POT_R	4		Q-POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	T1	1	2N3904	TRANSISTOR_SINGLE_N-TYPE	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R5, R9	2	10K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R6, R11, R12	3	100K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R7	1	1M	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	TRIGATEIN	1		S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	R8, R10	2	1K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	OUTPUT	1	SOCKET_MONO_3.5MMPJ301M-12	PJ301M-12	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	C6	1	47p	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	C8, C9, C10, C11, C12	5	0.1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	IC1	1	78M05	TO252	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b.zip!GMSN-Pure-ADSR-master-eaf83545d02f7394b666da257b304eec5bba277b/Pure ADSR.sch	schematic	IC2	1		SO08	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	C1	1	5n1F	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	C2, C3	2	10u	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	C6	1	100p	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	D1, D2	2		SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	JP1	1	M05X2SHD	2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R1	1	100R***	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R10, R12, R14, R15, R17, R9	6	10K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R11	1	402R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R13, R8	2	2K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R16, R20, R21, R22	4	empty	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R18	1	56K***	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R19	1	20K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R2	1	3M3	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R3	1	3K3***	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R4	1	12K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R5	1	33K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R6	1	1K3	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	R7	1	3K3	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	RATE	1	B100K	Q-POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	SINE_OUT, SQU_OUT, TRI_OUT	3		S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	RATESW	1		TOGGLE_ON_OFF_ON	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	T3	1	TRANS_PAIR	TRANS_PAIR	6	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	U1	1	DUAL_OPAMP	DUAL_OPAMP	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	U2	1	QUAD_OPAMP	QUAD_OPAMP	14	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	TR1, TR2	2	100K	TRIM_3269W	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	L1, L2, L3	3	LED_RG_SMD_REV	LSG_T77K	4	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	C4, C5, C7, C8	4	0.1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	U$1	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.brd	board	U$2	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	RATESW	1		TOGGLE_ON_OFF_ON	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	RATE	1	B100K	Q-POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R1	1	100R***	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R2	1	3M3	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R3	1	3K3***	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	C1	1	5n1F	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	TRI_OUT, SQU_OUT, SINE_OUT	3		S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R4	1	12K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R5	1	33K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R6	1	1K3	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R7	1	3K3	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R8, R13	2	2K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	T3	1		TRANS_PAIR	6	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R11	1	402R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R12, R9, R10, R14, R15, R17	6	10K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	C6	1	100p	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R16, R20, R21, R22	4	empty	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	U1	1		DUAL_OPAMP	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	U2	1		QUAD_OPAMP	14	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R18	1	56K***	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	R19	1	20K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	D1, D2	2		SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	C2, C3	2	10u	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	TR1, TR2	2	100K	TRIM_3269W	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	L1, L2, L3	3	LED_RG_SMD_REV	LSG_T77K	4	0																		
+pixiemars/GMSNPure	GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024.zip!GMSN-Pure-LFO-master-d089ac08efe0c56395dc4200de4310bcf5ddf024/Pure LFO.sch	schematic	C4, C5, C7, C8	4	0.1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	C1, C2, C3	3	100uF	SANYO-OSCON_D	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	C8	1	330nF	C025-024X044	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	C9	1	1uF	C025-024X044	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	R1, R2	2	47k	0207/10	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	R3	1	20k	0207/10	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	U$1	1	URA241XLD-20WR3	URA241XLD-20WR3	0	6	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	U$11, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$12, U$13	12	EURO_POWER_16	POWER_SHROUDED	0	16	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	+12V, -12V, +5V	3		LED5MM	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	JP1	1	1X02_5MM_SCREWTERM	1X02_5MM_SCREWTERM	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	IC1	1	7805T	TO220H	0	3	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.brd	board	U$14, U$15	2		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	U$1	1		URA241XLD-20WR3	0	6																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	C1, C2, C3	3	100uF	SANYO-OSCON_D	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	U$11, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$12, U$13	12		POWER_SHROUDED	0	16																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	C8	1	330nF	C025-024X044	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	C9	1	1uF	C025-024X044	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	R1, R2	2	47k	0207/10	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	R3	1	20k	0207/10	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	+12V, -12V, +5V	3		LED5MM	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	JP1	1		1X02_5MM_SCREWTERM	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	IC1	1		TO220H	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc.zip!GMSN-Pure-Power-Strip-master-6e347499ce3b8ca78649abc5de14b53f901818cc/Pure Power Strip.sch	schematic	FRAME1	1			0	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C1	1	560p	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C2	1	4.7nF	C050-045X075	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C3, C6, C9, C8, C10	5	0.1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C4, C5	2	10u	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C7	1	1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	CLK, IN, OUT	3		S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	D1	1	1N914	SOD-323	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	D2, D3	2		SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	PWR	1		2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	R1, R5, R8, R9, R10	5	100k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	R2, R6	2	2K2	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	R3	1	10K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	R4	1	5k6	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	RATE	1	Q-POT	Q-POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	T1	1	3904	TRANSISTOR_SINGLE_N-TYPE	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	U1	1	LF398	SOIC--8	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	U$3	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	IC1	1	TL072D	SO08	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	IC2	1	4093D	SO14	14	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	C11	1	10u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.brd	board	R7	1	1K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	U1	1		SOIC--8	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	T1	1	3904	TRANSISTOR_SINGLE_N-TYPE	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	R1, R5, R8, R9, R10	5	100k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	R2, R6	2	2K2	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	R3	1	10K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	R4	1	5k6	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C1	1	560p	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C2	1	4.7nF	C050-045X075	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	D1	1	1N914	SOD-323	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	D2, D3	2		SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C4, C5	2	10u	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	PWR	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C6, C3, C9, C8, C10	5	0.1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	OUT, IN, CLK	3		S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	RATE	1	Q-POT	Q-POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C7	1	1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	IC1	1		SO08	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	IC2	1		SO14	14	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	C11	1	10u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4.zip!GMSN-Pure-Sample-Hold-master-1b4fa1281f2136ba8bf5baa732c5a04d5bd2fdc4/Pure SH.sch	schematic	R7	1	1K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	OFFSET, CV_LEVEL	2	50K	Q-POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	C1	1	15nF	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	C3	1	22pF	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	C4, C5, C2	3	10u	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	CV_IN, SIG_IN, SIG_OUT	3		S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	D1, D2	2		SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	PWR	1		2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R1	1	20k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R2	1	2K2	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R3	1	75k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R4, R5	2	100R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R6, R8	2	20K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R7	1	4K12	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R9	1	1K	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	U2	1	THAT_2181_SMD	SOIC--8	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	U1	1	DUAL_OPAMP	DUAL_OPAMP	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	C6, C7, C8, C9	4	0.1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R10	1	130k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	TR1	1	50K	TRIM_3269W	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	BUSS	1		1X02	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	U$1	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	U$2	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R11	1	1M	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.brd	board	R12	1	19K1	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	U2	1		SOIC--8	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	CV_IN, SIG_IN, SIG_OUT	3		S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	CV_LEVEL, OFFSET	2	50K	Q-POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R1	1	20k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	U1	1		DUAL_OPAMP	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R2	1	2K2	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R3	1	75k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R4, R5	2	100R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	C1	1	15nF	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R6, R8	2	20K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R7	1	4K12	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	C3	1	22pF	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R9	1	1K	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	D1, D2	2		SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	C4, C5, C2	3	10u	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	PWR	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	C6, C7, C8, C9	4	0.1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R10	1	130k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	TR1	1	50K	TRIM_3269W	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	BUSS	1		1X02	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R11	1	1M	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236.zip!GMSN-Pure-VCA-master-c4bc9d760854f981a824b311be3883cc9f4fd236/Pure VCA.sch	schematic	R12	1	19K1	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	2POLE, 4POLE, COF_CV	3	S_JACK	S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	C1, C2, C8, C13	4	10u	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	C3	1	20pF	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	C4, C5, C6, C7	4	220p	C050-045X075	0	2	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	COF, CV_AT, IN1POT, IN1POT1	4	100K	POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	D1, D2	2		SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	IN1, IN2	2		S_JACK	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	Q	1	100k	POT	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R0	1	2k	RESISTOR_TC	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R1, R10, R13, R15, R18, R24, R25, R26, R3, R30, R31, R34, R37, R38, R39, R4, R40, R41, R8, R43, R44	21	100k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R11, R20, R28, R42	4	33k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R12, R16, R17, R27, R29, R33, R36, R9	8	220R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R14, R19, R23, R32, R35	5	10k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R2	1	390R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R6	1	2M***	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R7	1	2k2	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	TR2	1	TRIMMER_TH3	TRIMMER_TH3	0	3	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	T1	1	TRANS_PAIR_PNP	TRANS_PAIR	6	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	JP1	1	M05X2SHD	2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	C14, C15, C16, C17, C10, C11, C9, C12	8	0.1u	C0805K	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	U$1	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	U$2	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	TR1	1	100k	TRIMMER_TH3	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	R21	1	75k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	U$3, U$4	2	LM13700	SOIC-16_BLANK	16	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.brd	board	IC4, IC5	2	TL074D	SO14	14	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	D1, D2	2		SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	C1, C2, C8, C13	4	10u	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	T1	1		TRANS_PAIR	6	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R0	1	2k	RESISTOR_TC	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R1, R3, R4, R8, R10, R13, R15, R18, R24, R25, R26, R30, R31, R34, R37, R38, R39, R40, R41, R43, R44	21	100k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R2	1	390R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	COF_CV, 2POLE, 4POLE	3	S_JACK	S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	CV_AT, COF, IN1POT, IN1POT1	4	100K	POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R6	1	2M***	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R7	1	2k2	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	C3	1	20pF	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	IN1, IN2	2		S_JACK	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R9, R12, R16, R17, R27, R29, R33, R36	8	220R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	TR2	1	TRIMMER_TH3	TRIMMER_TH3	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R11, R20, R28, R42	4	33k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	C4, C5, C6, C7	4	220p	C050-045X075	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R14, R19, R23, R32, R35	5	10k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	Q	1	100k	POT	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	C14, C15, C16, C17, C10, C11, C9, C12	8	0.1u	C0805K	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	TR1	1	100k	TRIMMER_TH3	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	R21	1	75k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	U$3, U$4	2		SOIC-16_BLANK	16	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e.zip!GMSN-Pure-VCF-master-b78bbad56e109ea96959d2dcbfb914878465657e/Pure VCF.sch	schematic	IC4, IC5	2		SO14	14	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R19, R4	2	2M	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R16, R30, R3, R48, R49, R50, R51, R52, R53, R45	10	100k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R10, R17	2	39k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R9	1	120k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R21, R22	2	1k5	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R12	1	9k1	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R8, R36	2	3k3	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	CP1, CP2	2	10uF	153CLV-0505	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C2, C5, C6, C9, C10, C1, C11, C12, C15, C16, C18, C19, C20, C21	14	100nF	C0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C3, C4, C17	3	100pF	C0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C7	1	2.2nF	POLY_CAP	0	2	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C8	1	22pF	C0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C13	1	10nF	C0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	C14	1	1nF	C0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	COARSE, FINE, FM_LEVEL, PULSE_WIDTH, PWM_LEVEL, SAW_MIX, TRI_MIX, PULSE_MIX, SINE_MIX	9	B100k	POTENTIOMETER_9MM	0	5	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	D1, D2	2	STTH102A	SMADIODE	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	D3, D4	2	1N914	SOD-323F	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	TC1	1	2k	0204/7	0	2	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R1	1	150k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R11	1	680R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R7	1	87k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R14, R20, R23, R28, R41, R40, R43, R44, R38	9	10k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R15	1	56k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R13	1	5k6	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R2	1	2M2	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R24, R25	2	22k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R26, R32	2	19k1	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R27, R29, R34, R42, R37	5	2k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R31	1	27k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R33, R35	2	1k3	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R18	1	2k2	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R6	1	390R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R5	1	560k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	T1	1	MMBFJ309	N_CHN	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	1V/OCT, LIN, SYNC, PWM_IN, SAW, PULSE, TRI, SINE, MIX	9	PJ301M-12	PJ301M-12	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	TR2, TR3, TR4, TR5	4	100k	TRIMMER_TH	0	3	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	JP1	1	HEADER2X5SHD	2X5-SHROUDED	0	10	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	TP1, TP2	2	DMMT3904W-7-F	TRANS_PAIR	6	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	U$1	1		GMSN!_LOGO	0	0	no			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	U$2	1		GMSN!_LOGO	0	0	no			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	TR1	1	100R	TRIMMER_TH	0	3	yes			bottom														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	IC8	1	LM4040A50IDBZT	SOT95P237X112-3N	3	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R39	1	402R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R46	1	50k	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	IC1, IC2, IC4, IC3, IC5, IC6, IC7	7	TL072	SO08	8	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.brd	board	R47	1	0R	R0805	2	0	yes			top														
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	D1, D2	2	STTH102A	SMADIODE	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	CP1, CP2	2	10uF	153CLV-0505	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	COARSE, FINE, FM_LEVEL, PULSE_WIDTH, PWM_LEVEL, SAW_MIX, TRI_MIX, PULSE_MIX, SINE_MIX	9	B100k	POTENTIOMETER_9MM	0	5																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R1	1	150k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R2	1	2M2	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	TC1	1	2k	0204/7	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R6	1	390R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R3, R30, R16, R48, R49, R50, R51, R52, R53, R45	10	100k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R5	1	560k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R4, R19	2	2M	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C3, C4, C17	3	100pF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	T1	1	MMBFJ309	N_CHN	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C7	1	2.2nF	POLY_CAP	0	2																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R11	1	680R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R7	1	87k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C8	1	22pF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R8, R36	2	3k3	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R12	1	9k1	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R14, R20, R23, R28, R40, R38, R41, R43, R44	9	10k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R17, R10	2	39k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R15	1	56k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R13	1	5k6	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C13	1	10nF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	D3, D4	2	1N914	SOD-323F	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R24, R25	2	22k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R26, R32	2	19k1	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R27, R29, R34, R37, R42	5	2k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R31	1	27k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C14	1	1nF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R33, R35	2	1k3	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R18	1	2k2	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R9	1	120k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R21, R22	2	1k5	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	C1, C2, C5, C6, C9, C10, C11, C12, C15, C16, C18, C19, C20, C21	14	100nF	C0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	1V/OCT, LIN, SYNC, PWM_IN, SAW, PULSE, TRI, SINE, MIX	9	PJ301M-12	PJ301M-12	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	TR2, TR3, TR4, TR5	4	100k	TRIMMER_TH	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	JP1	1		2X5-SHROUDED	0	10																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	TP1, TP2	2	DMMT3904W-7-F	TRANS_PAIR	6	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	TR1	1	100R	TRIMMER_TH	0	3																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	IC8	1	LM4040A50IDBZT	SOT95P237X112-3N	3	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R39	1	402R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R46	1	50k	R0805	2	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	IC1, IC2, IC4, IC3, IC5, IC6, IC7	7	TL072	SO08	8	0																		
+pixiemars/GMSNPure	GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038.zip!GMSN-Pure-VCO_1-master-256581345c0d2d3f55c2f87f8527bc7e126a2038/Pure VCO.sch	schematic	R47	1	0R	R0805	2	0																		
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	D2, D3	2	STTH102A	SMADIODE							Generic			511-STTH102A			RS P/N: 485-8465		Diode					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	D1	1	1N914	SOD-323							Generic			512-1N914BWS			RS P/N: 805-1021		Diode					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	R1, R5, R8, R9, R10	5	100K	R0805							Generic			603-RC0805FR-07100KL			RS P/N: 223-0691		Resistor, 1%					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	R3	1	10K	R0805							Generic			603-RC0805FR-0710KL			RS P/N: 901-3692		Resistor, 1%					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	R7	1	1K	R0805							Generic			603-RC0805FR-071KL			RS P/N: 223-0427		Resistor, 1%					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	R4	1	5k6	R0805							Generic			603-RC0805FR-075K6L			RS P/N: 679-1572		Resistor, 1%					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	R2, R6	2	2K2	R0805							Generic			603-RC0805FR-072K2L			RS P/N: 901-3695		Resistor, 1%					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C3, C6, C8, C9, C10	5	0.1u	C0805K							Generic			80-C0805C104M5R			RS P/N: 669-8877		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C7	1	1u	C0805K							Generic			80-C0805C105K5R			RS P/N: 790-0689		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C1	1	560p	C0805K							Generic			80-C0805C561J5GAC			RS P/N: 869-5772		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C11	1	10u	C0805K							Generic			963-JMK212ABJ106KD-T			RS P/N: 698-3548		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C4, C5	2	10u	153CLV-0505							Generic			80-EDK106M050A9GAA			RS P/N: 737-9704		Electrolytic Capacitor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	T1	1		TRANSISTOR_SINGLE_N-TYPE							3904 Generic			821-MMBT3904			RS P/N: 793-0753		Transistor					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	U2	1		SOIC14							4093 Texas Instruments	CD4093BM96		595-CD4093BM96			RS P/N: 526-470		Quad 2-Input NAND Schmitt Trigger Logic Gate					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	U1	1	LF398	SOIC--8							Linear	LF398S8_E		584-LF398S8#PBF			RS P/N: 640-4701		Sample and Hold Chip					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	IC1	1	TL072D	DUAL_OPAMP							Texas Instruments	TL072ACDR		595-TL072ACDR			RS P/N: 661-0054		Op Amp					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	C2	1	4n7F	5mm Lead Pitch							Generic			80-PFR5472J63J11L4			RS P/N: 240-4684		Polypropylene Film Cap					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	PWR	1		2X5-SHROUDED							Generic			710-61201021621					2x5 Shrouded Header					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	RATE	1	A1M	Q-POT							Alpha								Alpha Vertical Potentiometer					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	CLK, IN, OUT	3	Thonkiconn - PJ301M-12	S_JACK							Thonk	PJ301M-12							3.5mm Jack Mono					
+pixiemars/GMSNPure	GMSN_Pure_SH_v1.4_BoM_20180403.pdf	BOM	RATE	1	Black								Davis								Davis 1900h Clone					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	D3, D4	2	1N914	SOD-323F															Diode					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	D1, D2	2	STTH102A	SMADIODE															Diode					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R47	1	0R	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R3, R16, R30, R45, R48, R49, R50, R51, R52, R53	10	100k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R14, R20, R23, R28, R38, R40, R41, R43, R44	9	10k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R9	1	120k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R1	1	150k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R26, R32	2	19k1	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R33, R35	2	1k3	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R21, R22	2	1k5	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R24, R25	2	22k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R31	1	27k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R4, R19	2	2M	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R2	1	2M2	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R27, R29, R34, R37, R42	5	2k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R18	1	2k2	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R6	1	390R	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R10, R17	2	39k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R8, R36	2	3k3	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R39	1	402R	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R46	1	50k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R5	1	560k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R15	1	56k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R13	1	5k6	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R11	1	680R	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R7	1	87k	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	R12	1	9k1	R0805															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C1, C2, C5, C6, C9, C10, C11, C12, C15, C16, C18, C19, C20, C21	14	100nF	C0805															Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C3, C4, C17	3	100pF	C0805															Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C13	1	10nF	C0805															Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C14	1	1nF	C0805															Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C8	1	22pF	C0805															Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	T1	1	MMBFJ309	N_CHN															N Channel JFET					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	TP1, TP2	2	DMMT3904W-7-F	TRANS_PAIR															NPN Transistor Matched Pair					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	IC1, IC2, IC3, IC4, IC5, IC6, IC7	7	TL072	SO08															OP AMP					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	TC1	1	2k	0204/7															Resistor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	IC8	1	LM4040A50IDBZT	SOT95P237X112-3N															Shunt Voltage Reference					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	CP1, CP2	2	10uF	153CLV-0505															Electro Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	JP1	1	HEADER2X5SHD	2X5-SHROUDED															Header 5x2					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	C7	1	2.2nF	POLY_CAP															Poly Film Capacitor					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	TR1	1	100R	TRIMMER_TH															Potentiometer					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	TR2, TR3, TR4, TR5	4	100k	TRIMMER_TH															Potentiometer					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	1V/OCT, LIN, MIX, PULSE, PWM_IN, SAW, SINE, SYNC, TRI	9	PJ301M-12	PJ301M-12															3.5 mm Jack Socket					
+pixiemars/GMSNPure	Pure-VCO-v3-BoM.pdf	BOM	COARSE, FINE, FM_LEVEL, PULSE_MIX, PULSE_WIDTH, PWM_LEVEL, SAW_MIX, SINE_MIX, TRI_MIX	9	B100k	POTENTIOMETER_9MM															Potentiometer					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	D1, D2	2	STTH102A	SMADIODE							Generic			511-STTH102A			RS P/N: 485-8465		Diode					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R6, R11, R12	3	100K	R0805							Generic			603-RC0805FR-07100KL			RS P/N: 223-0691		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R5, R9	2	10K	R0805							Generic			603-RC0805FR-0710KL			RS P/N: 901-3692		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R8, R10	2	1K	R0805							Generic			603-RC0805FR-071KL			RS P/N: 223-0427		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R7	1	1M	R0805							Generic			603-RC0805FR-131ML			RS P/N: 901-3709		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R2	1	30K	R0805							Generic			603-RC0805FR-0730KL			RS P/N: 679-1263		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R4	1	330R	R0805							Generic			603-RC0805FR-07330RL			RS P/N: 740-9022		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	R1, R3	2	56k	R0805							Generic			603-RC0805FR-0756kL			RS P/N: 679-1434		Resistor, 1%					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	C8, C9, C10, C11, C12	5	0.1u	C0805K							Generic			80-C0805C104M5R			RS P/N: 669-8877		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	C1, C2	2	22p	C0805K							Generic			80-C0805C220J1G			RS P/N: 464-6587		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	C6	1	47p	C0805K							Generic			80-C0805C470J5G			RS P/N: 264-4270		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	C3	1	0.01uF	C0805K							Generic			80-C0805C103K5G			RS P/N: 915-9246		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	C4, C5, C7	3	10u	153CLV-0505							Generic			80-EDK106M050A9GAA			RS P/N: 737-9704		Electrolytic Capacitor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	T1	1	2N3904	TRANSISTOR_SINGLE_N-TYPE							Generic			821-MMBT3904			RS P/N: 793-0753		Transistor					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	U3	1		V-REG							7805 Generic			755-BA178M05FP-E2			RS P/N: 263-9739A		Voltage Regulator					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	Q1	1	20MHz	HC49UP							Generic			449-LFXTAL003181REEL			RS P/N: 814-9541		CRYSTAL					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	U1	1	ATMEGA328P	TQFP32-08							ATMEL	ATMEGA328P-AU		556-ATMEGA328P-AU			RS P/N: 696-3092		32-Pin Atmega328					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	U2	1	DUAL_OPAMP	DUAL_OPAMP							Texas Instruments	TL072ACDR		595-TL072ACDR			RS P/N: 661-0054		TL072					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	U4	1	MCP4921	SOIC8							Microchip	MCP4921-E/SN		579-MCP4921-E/SN			RS P/N: 876-7199		DAC					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	ISP1	1									Generic			571-4-146262-1					2x3 Header					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	POWER	1									Generic			710-61201021621					2x5 Shrouded Header					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	POT_A, POT_D, POT_R, POT_S	4	B100K								Alpha								Alpha Vertical Potentiometer					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	OUTPUT, TRIGATEIN	2	Thonkiconn - PJ301M-12	S_JACK							Thonk	PJ301M-12							3.5mm Jack Mono					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	BUT	1	PB6149L-5	PB6149L							HIGHLY	PB6149L-5							Push Button LED Switch					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	MODESW	1	ON_OFF_ON								Generic			691-2M1-SP3-T1B1M2QETOGGLE_ON_OFF_ON					Toggle Switch					
+pixiemars/GMSNPure	Pure_ADSR_BoM_20180302.pdf	BOM	POT_A, POT_D, POT_R, POT_S	4	Black								Davis								Davis 1900h Clone					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	D1, D2	2	STTH102A	SMADIODE							Generic			511-STTH102A			RS P/N: 485-8465		Diode					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R1	1	100R	R0805							Generic			603-RC0805FR-07100RL			RS P/N: 901-3689		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R9, R10, R12, R14, R15, R17	6	10K	R0805							Generic			603-RC0805FR-0710KL			RS P/N: 901-3692		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R4	1	12K	R0805							Generic			603-RC0805FR-0712KL			RS P/N: 679-0866		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R6	1	1K3	R0805							Generic			603-RC0805FR-071K3L			RS P/N: 679-0992		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R19	1	20K	R0805							Generic			603-RC0805FR-0720KL			RS P/N: 810-1748		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R8, R13	2	2K	R0805							Generic			603-RC0805FR-072KL			RS P/N: 901-3686		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R5	1	33K	R0805							Generic			603-RC0805FR-0733KL			RS P/N: 679-1288		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R3, R7	2	3K3	R0805							Generic			603-RC0805FR-073K3L			RS P/N: 679-1351		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R2	1	3M3	R0805							Generic			603-RC0805FR-073M3L			RS P/N: 679-1383		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R11	1	402R	R0805							Generic			603-RC0805FR-07402RL			RS P/N: 679-1392		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R18	1	56K	R0805							Generic			603-RC0805FR-0756KL			RS P/N: 679-1550		Resistor, 1%					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	C4, C5, C7, C8	4	0.1u	C0805K							Generic			80-C0805C104M5R			RS P/N: 669-8877		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	C6	1	100p	C0805K							Generic			80-C0805C101J5G			RS P/N: 461-3997		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	C1	1	4n7F or 5n1F	C0805K							Generic			80-C0805C472K5R			RS P/N: 820-2825		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	C2, C3	2	10u	153CLV-0505							Generic			80-EDK106M050A9GAA			RS P/N: 737-9704		Electrolytic Capacitor					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	T3	1	DMMT3904W-7-F	SOT-363							Diodes Inc	DMMT3904W-7-F		621-DMMT3904W-F			RS P/N: 751-4127		Transistor Pair					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	U1	1	DUAL_OPAMP	DUAL_OPAMP							Texas Instruments	TL072ACDR		595-TL072ACDR			RS P/N: 661-0054		TL072					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	U2	1	QUAD_OPAMP	QUAD_OPAMP							Texas Instruments	TL074IDR		595-TL074IDR			RS P/N: 661-0076		TL074					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	JP1	1									Generic			710-61201021621					2x5 Shrouded Header					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	RATE	1	A100K	Q-POT							Alpha								Alpha Vertical Potentiometer					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	SINE_OUT, SQU_OUT, TRI_OUT	3	Thonkiconn - PJ301M-12								Thonk	PJ301M-12							3.5mm Jack Mono					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	RATESW	1	ON_ON	ON_ON							Generic			691-2M1-SP1-T1B1M2QE					Toggle Switch					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	TR1, TR2	2	100K	TRIM_3269W							Generic			652-3296W-1-104LF			RS P/N: 521-9653		25 Turn Trimpot ***					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	RATE	1	Black								Davis								Davis 1900h Clone					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	L1, L2, L3	3	DNP	DNP					not fitted		DNP								DNP					
+pixiemars/GMSNPure	Pure_LFO_BoM_20180122.pdf	BOM	R16, R20, R21, R22	4	DNP	DNP					not fitted		DNP								DNP					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	D1, D2	2									Generic			511-STTH102A			RS P/N: 485-8465		Diode					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	21 R1, R3, R4, R8, R10, R13, R15, R18, R24, R25,										Generic								Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R26, R30, R31, R34, R37, R38, R39, R40, R41, R43, R44													603-RC0805FR-07100KL			RS P/N: 223-0691							
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R14, R19, R23, R32, R35	5									Generic			603-RC0805FR-0710KL			RS P/N: 901-3692		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R9, R12, R16, R17, R27, R29, R33, R36	8									Generic			603-RC0805FR-07220RL			RS P/N: 223-0332		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R7	1									Generic			603-RC0805FR-072K2L			RS P/N: 901-3695		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R6	1									Generic			603-RC0805FR-072ML			RS P/N: 679-1235		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R11, R20, R28, R42	4									Generic			603-RC0805FR-0733KL			RS P/N: 679-1288		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R2	1									Generic			603-RC0805FR-07390RL			RS P/N: 679-1320		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R21	1									Generic			603-RC0805FR-0775KL			RS P/N: 810-1899		Resistor, 1%					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	C9, C10, C11, C12, C14, C15, C16, C17	8	8 C0805K								Generic			80-C0805C104M5R			RS P/N: 669-8877		Multilayer Ceramic Capacitor 0.1u					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	C3	1	1 C0805K								Generic			80-C0805C220J1G			RS P/N: 464-6587		Multilayer Ceramic Capacitor 22pF					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	C1, C2, C8, C13	4									Generic			80-EDK106M050A9GAA			RS P/N: 737-9704		Electrolytic Capacitor					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	R0	1									Akaneohm	LT16S202F33							2k 3300ppm Tempco					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	T1	1									Diodes Inc	DMMT3906W-7-F		621-DMMT3906W-F			RS P/N: 751-4121		Transistor Pair					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	U$3, U$4	2										Texas Instruments LM13700M/NOPB		926-LM13700MX/NOPB			RS P/N: 535-8720		OTA					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	IC4, IC5	2									Texas Instruments TL074IDR			595-TL074IDR			RS P/N: 661-0076		TL074					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	JP1	1									Generic			710-61201021621					2x5 Shrouded Header					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	C4, C5, C6, C7	4									Generic	PFR5221J100J11L4BULK240-4713		80-PFR5221J100J11L4					Film Capacitor					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	COF, CV_AT, IN1POT, IN1POT1, Q	5	5 Q-POT								Alpha								Alpha Vertical Potentiometer B100K					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	2POLE, 4POLE, COF_CV, IN1, IN2	5										PJ301M-12							3.5mm Jack Mono					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	TR1, TR2	2									Generic			652-3296W-1-104LF			RS P/N: 521-9653		25 Turn Trimpot ***					
+pixiemars/GMSNPure	Pure_VCF_BoM_20180122.pdf	BOM	COF, CV_AT, IN1POT, IN1POT1, Q	5									Davis								Davis 1900h Clone					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	D1, D2	2	STTH102A	SMADIODE							Generic			511-STTH102A			RS P/N: 485-8465		Diode					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R4, R5	2	100R	R0805							Generic			603-RC0805FR-07100RL			RS P/N: 901-3689		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R12	1	19K1	R0805							Generic			603-RC0805FR-0719K1L			RS P/N: 679-0970		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R9	1	1K	R0805							Generic			603-RC0805FR-071KL			RS P/N: 223-0427		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R11	1	1M	R0805							Generic			603-RC0805FR-131ML			RS P/N: 901-3709		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R1, R6, R8	3	20K	R0805							Generic			603-RC0805FR-0720KL			RS P/N: 810-1748		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R10	1	130k	R0805							Generic			603-RC0805FR-07130kL			RS P/N: 679-0875		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R2	1	2K2	R0805							Generic			603-RC0805FR-072K2L			RS P/N: 901-3695		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R3	1	75k	R0805							Generic			603-RC0805FR-0775kL			RS P/N: 679-1664		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	R7	1	4K12	R0805							Generic			603-RC0805FR-074K12L			RS P/N: 679-1474		Resistor, 1%					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	C6, C7, C8, C9	4	0.1u	C0805K							Generic			80-C0805C104M5R			RS P/N: 669-8877		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	C1	1	15nF	C0805K							Generic			80-C0805C153K5R			RS P/N: 915-5168		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	C3	1	22pF	C0805K							Generic			80-C0805C220J1G			RS P/N: 464-6587		Multilayer Ceramic Capacitor					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	C2, C4, C5	3	10u	153CLV-0505							Generic			80-EDK106M050A9GAA			RS P/N: 737-9704		Electrolytic Capacitor					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	U1	1	DUAL_OPAMP	DUAL_OPAMP							Texas Instruments	TL072ACDR		595-TL072ACDR			RS P/N: 661-0054		TL072					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	U2	1	THAT_2181_SMD	SOIC--8							THAT Corp	THAT2181C		887-2181CS08-U					VCA Chip					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	PWR	1		2X5-SHROUDED							Generic			710-61201021621					2x5 Shrouded Header					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	CV_LEVEL, OFFSET	2	B100K	Q-POT							Alpha								Alpha Vertical Potentiometer					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	TR1	1	50K	TRIM_3269W							Generic			652-3296W-1-503LF			RS P/N: 521-9805		25 Turn Trimpot ***					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	CV_LEVEL, OFFSET	2	Black								Davis								Davis 1900h Clone					
+pixiemars/GMSNPure	vca Bom.pdf	BOM	BUSS	1	DNP	DNP					not fitted		DNP								DNP					

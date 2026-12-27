@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	J?, J?	CV1		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	J?, J?	CV2		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	J?, J?	Out		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	4	RV?, RV?, RV?, RV?	470k		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	R?, R?			other	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	4	R?, R?, R?, R?	1k		other	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	3	C?, C?, C?	0.1uf		other	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	1	C?	0.01uf		other	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	D?, D?	LED		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	C?, C?	10uf		other	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	J?, J?	Power Connector		panel hardware	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	4	U?, U?, U?, U?	LM556		chip	unknown																									no			
+p439	1U Atari Punk/1U Atari Punk.sch	schematic	2	U?, U?	L7809		chip	unknown																									no			

@@ -1,0 +1,14 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p418	CableTester/Eagle/Cable Tester.brd	board	1	C1	10uF	RCL_E5-5	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	C2	10nF	RCL_C050-055X075	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	C3	22uF	RCL_E5-5	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	IC1	LM555N	DIL08	chip	THT			0	8	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	IC2	4026N	DIL16	chip	THT			0	16	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	J1		2X8	panel hardware	THT			0	16	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	JP1	OG-HEADER_M05X2PTH	OG-HEADER_AVR_ICSP	panel hardware	THT			0	10	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	LED1	S4301B	S4301B	panel hardware	THT			0	10	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	R1	39k	RESISTOR_0309/10	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	R2	220k	RESISTOR_0309/10	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	R3	10k	RESISTOR_0309/10	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	R4	100k	RESISTOR_0309/10	other	THT			0	2	yes			top																	no			
+p418	CableTester/Eagle/Cable Tester.brd	board	1	G1	AB9V	AB9V	unknown	THT			0	2	yes			top																	no			

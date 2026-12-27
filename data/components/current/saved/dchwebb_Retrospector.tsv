@@ -1,0 +1,189 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components-all-pos.csv	placement file	C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C60, C61, C62, D1, D2, D3, D4, J6, L1, L2, R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, Y1	126								T														
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C1, C26, C32, C35, 		100pF	C_0603_HandSoldering									C14858											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C37, C38, C40, C44, C53, C58, 		100nF	C_0603_HandSoldering									C14663											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C22, C27, C28, C33, C34, C36, 		1.5nF	C_0603_HandSoldering									C1595											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C23, C30, 		1nF	C_0603_HandSoldering									C1588											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C24, C25, C42, C46, C48, C59, C60, 		2.2uF	C_0603_HandSoldering									C23630											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C29, C31, 		30pF	C_0603_HandSoldering									C22397											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C39, C41, C47, 		10uF	C_0805									C15850 											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C43, C61, 		47uF	CP_Elec_5x5.8									C134798											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C45, C56, 		10nF	C_0603_HandSoldering									C57112											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C49, C50, C51, C52, 		560pF	C_0603_HandSoldering									C84721											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	C57, C62, 		22uF	CP_Elec_4x5.8									C134793											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	D1, D2, D3, 		1N5819	D_SOD-123									C8598											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	D4, 		LM4040DBZ-5	SOT-23									C156291											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	L2, 			L_0805_HandSoldering									C1046											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R1, 		75k	R_0603_HandSoldering									C23242 											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R2, R6, R7, R10, R11, R18, R22, R24, R33, 		47k	R_0603_HandSoldering									C25819											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R3, R12, 		20k	R_0603_HandSoldering									C4184 											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R4, R13, 		6k8	R_0603_HandSoldering									C23212 											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R5, R16, 		91k	R_0603_HandSoldering									C23265											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R8, R14, R46, 		2k2	R_0603_HandSoldering									C4190											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R9, R15, R25, R28, R31, R34, 		10k	R_0603_HandSoldering									C25804											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R17, 		56k	R_0603_HandSoldering									C23206											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R19, R26, R27, R35, 		100k	R_0603_HandSoldering									C25803											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R20, R30, R37, R38, R39, R40, 		30k	R_0603_HandSoldering									C22984											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R21, R23, R32, 		68k	R_0603_HandSoldering									C23231											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R29, R36, 		1k	R_0603_HandSoldering									C21190											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R41, R42, R43, R44, 		510R	R_0603_HandSoldering									C23193											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	R45, 		100R	R_0603_HandSoldering									C22775											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U1, U3, 		MCP6004	SOIC-14_N									C116668											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U2, 		TL074	SOIC-14_N									C6964											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U4, 		IS42S16800F-7TLI	TSOP-II-54_22.2x10.16mm_P0.8mm									C91278											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U5, 		STM32H743ZITx	LQFP-144_20x20mm_P0.5mm									C114408											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U6, 		TL072	SOIC-8_3.9x4.9mm_Pitch1.27mm									C6961											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U8, 		PCM5100APW	SSOP-20_4.4x6.5mm_Pitch0.65mm_Round_Pads									C131154											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	U9, 		LM2675M-5	SOIC-8_3.9x4.9mm_Pitch1.27mm									C180371											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_BOM.csv	BOM	Y1, 		8MHz 20pF	Crystal_SMD_5032-2pin_5.0x3.2mm_HandSoldering									C115962											
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	C43																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	C57																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	C61																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	C62																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	D4																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	U5																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	U6																							
+dchwebb/Retrospector	Hardware/Gerbers/Components/Retrospector_Components_Rotation.csv	BOM	U8																							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C2, C3, C7, C8, C9, C37, C11, C38, C14, C40, C44, C12, C4, C13, C10, C58, C53, C15, C16, C17, C18, C21, C19, C5, C6, C20	26	100nF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C29, C31	2	30pF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C25, C24, C42, C48, C46, C60, C59	7	2.2uF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C39, C41, C47	3	10uF	Capacitors_SMD:C_0805	2	0	yes	SMD		top									Capacitor SMD 0805, reflow soldering, AVX (see smccp.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C62, C57	2	22uF	Capacitors_SMD:CP_Elec_4x5.8	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 4x5.8					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	D4	1	LM4040DBZ-5	TO_SOT_Packages_SMD:SOT-23	3	0	yes	SMD		top									SOT-23, Standard					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	D1, D2, D3	3	1N5819	Diodes_SMD:D_SOD-123	2	0	yes	SMD		top									SOD-123					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	J7	1	Eurorack_10_pin_power	Custom_Footprints:Eurorack_10_pin_header	0	10	yes	THT		top									http://www.farnell.com/datasheets/1520732.pdf					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	L2	1		Inductors_SMD:L_0805_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0805, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R21, R23, R32	3	68k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R26, R27, R19, R35	4	100k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R22, R24, R6, R7, R33, R10, R2, R11, R18	9	47k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U8	1	PCM5100APW	Custom_Footprints:SSOP-20_4.4x6.5mm_Pitch0.65mm_Round_Pads	20	0	yes	SMD		top									SSOP20: plastic shrink small outline package; 20 leads; body width 4.4 mm; (see NXP SSOP-TSSOP-VSO-REFLOW.pdf and sot266-1_po.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U1, U3	2	MCP6004	SMD_Packages:SOIC-14_N	14	0	yes	SMD		top									Module CMS SOJ 14 pins Large					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	Y1	1	8MHz 20pF	Crystals:Crystal_SMD_5032-2pin_5.0x3.2mm_HandSoldering	2	0	yes	SMD		top									SMD Crystal SERIES SMD2520/2 http://www.icbase.com/File/PDF/HKC/HKC00061008.pdf, hand-soldering, 5.0x3.2mm^2 package					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C33, C28, C34, C36, C22, C27	6	1.5nF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U5	1	STM32H743ZITx	Package_QFP:LQFP-144_20x20mm_P0.5mm	144	0	yes	SMD		top									LQFP, 144 Pin (http://ww1.microchip.com/downloads/en/PackagingSpec/00000049BQ.pdf#page=425), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	TP1, TP2, TP3, TP6, TP5, TP4	6	TestPoint	Custom_Footprints:1.3mm_Test_Point	0	1	yes		not in BOM | not in placement file	top									1.3mm Test Point					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	J6	1	USB_B_Micro	Custom_Footprints:USB_Micro-B_Amphenol	5	2	yes	SMD		top									Micro USB Type B Receptacle					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	H2, H1	2	JLC_Tooling_Hole	Custom_Footprints:JLC_SMT_Tooling_Hole	0	0	no		not in BOM | not in placement file	top									Mounting Hole 2.2mm, no annular, M2					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	TP7, TP8, TP9, TP10, TP11, TP12, TP13	7	TestPoint	Measurement_Points:Measurement_Point_Square-SMD-Pad_Small	1	0	yes		not in BOM | not in placement file	top									Mesurement Point, Square, SMD Pad,  1.5mm x 1.5mm,					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C54	1	22uF	Capacitors_SMD:C_1210	2	0	yes	SMD		top									Capacitor SMD 1210, reflow soldering, AVX (see smccp.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C55	1	47uF	Capacitors_SMD:C_1210	2	0	yes	SMD		top									Capacitor SMD 1210, reflow soldering, AVX (see smccp.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U9	1	LM2675M-5	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C45, C56	2	10nF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	L1	1	68uH	Custom_Footprints:TDK_Inductor_6.9x7.2	2	0	yes	SMD		top									Choke, SMD, 6.3x6.3mm 3mm height					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U10	1	LD1117-3.3-4Tab	TO_SOT_Packages_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U4	1	IS42S16800F-7TLI	Custom_Footprints:TSOP-II-54_22.2x10.16mm_P0.8mm	54	0	yes	SMD		top									54-lead TSOP typ II package					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C61, C43	2	47uF	Capacitors_SMD:CP_Elec_5x5.8	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.8					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R16, R5	2	91k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R17	1	56k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R1	1	75k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R3, R12	2	20k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R4, R13	2	6k8	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C51, C52, C50, C49	4	560pF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R39, R40, R38, R37, R20, R30	6	30k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R41, R43, R42, R44	4	510R	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U7	1	AS3364	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm	16	0	yes	SMD		top									16-Lead Plastic Small Outline (SL) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R45	1	100R	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R46, R8, R14	3	2k2	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C30, C23	2	1nF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	C26, C35, C1, C32	4	100pF	Capacitors_SMD:C_0603_HandSoldering	2	0	yes	SMD		top									Capacitor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R9, R15, R28, R25, R31, R34	6	10k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	R36, R29	2	1k	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		top									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U2	1	TL074	SMD_Packages:SOIC-14_N	14	0	yes	SMD		top									Module CMS SOJ 14 pins Large					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	U6	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm	8	0	yes	SMD		top									8-Lead Plastic Small Outline (SN) - Narrow, 3.90 mm Body [SOIC] (see Microchip Packaging Specification 00000049BS.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	4_Layer_Marker	1	4_Layer_Markers	Custom_Footprints:4_Layer_Markers	0	0	no	THT		top														
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	J5	1	SWD_Header	Custom_Footprints:SWD_header	0	4	yes	THT		top														
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	J8	1	I2C_TestPoint	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm	0	2	yes	THT		top									Through hole straight pin header, 1x02, 2.54mm pitch, single row					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_pcb	board	J1, J3, J2, J4	4	Conn_01x08_Male	Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm	0	8	yes	THT		bottom									Through hole straight pin header, 1x08, 2.54mm pitch, single row					
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	J5	1	SWD_Header	Custom_Footprints:SWD_header																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U1, U3	2	MCP6004	SMD_Packages:SOIC-14_N													Part_Number: C116668 | Part_Number: C116668 | Part_Number: C116668 | Part_Number: C116668 | Part_Number: C116668							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	D4	1	LM4040DBZ-5	TO_SOT_Packages_SMD:SOT-23													Part_Number: C156291							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R17	1	56k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23206							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R16, R5	2	91k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23265							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R19, R27, R26, R35	4	100k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C25803							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C61, C43	2	47uF	Capacitors_SMD:CP_Elec_5x5.8													Part_Number: C134798							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R4, R13	2	6k8	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23212 							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R3, R12	2	20k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C4184 							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R10, R18, R24, R7, R6, R22, R2, R11, R33	9	47k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C25819							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	D1, D3, D2	3	1N5819	Diodes_SMD:D_SOD-123													Part_Number: C8598							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R36, R29	2	1k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C21190							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R20, R30, R37, R38, R39, R40	6	30k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C22984							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C57, C62	2	22uF	Capacitors_SMD:CP_Elec_4x5.8													Part_Number: C134793							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	L2	1		Inductors_SMD:L_0805_HandSoldering													Part_Number: C1046							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C42, C48, C24, C25, C46, C59, C60	7	2.2uF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C23630							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C44, C38, C40, C37, C3, C4, C5, C6, C7, C8, C10, C11, C12, C14, C2, C9, C13, C21, C16, C17, C18, C19, C20, C15, C58	25	100nF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C14663							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U8	1	PCM5100APW	Custom_Footprints:SSOP-20_4.4x6.5mm_Pitch0.65mm_Round_Pads													Part_Number: C131154							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C39, C41, C47	3	10uF	Capacitors_SMD:C_0805													Part_Number: C15850 							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	Y1	1	8MHz 20pF	Crystals:Crystal_SMD_5032-2pin_5.0x3.2mm_HandSoldering													Part_Number: C115962							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C29, C31	2	30pF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C22397							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U4	1	IS42S16800F-7TLI	Custom_Footprints:TSOP-II-54_22.2x10.16mm_P0.8mm													Part_Number: C91278							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U7	1	AS3364	Housings_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	J7	1	Eurorack_10_pin_power	Custom_Footprints:Eurorack_10_pin_header																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	J6	1	USB_B_Micro	Custom_Footprints:USB_Micro-B_Amphenol																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	TP1, TP2, TP3, TP4, TP5, TP6	6	TestPoint	Custom_Footprints:1.3mm_Test_Point																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C56, C45	2	10nF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C57112							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R45	1	100R	Resistors_SMD:R_0603_HandSoldering													Part_Number: C22775							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	TP9, TP13, TP10, TP11, TP12, TP7, TP8	7	TestPoint	Measurement_Points:Measurement_Point_Square-SMD-Pad_Small																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U5	1	STM32H743ZITx	Package_QFP:LQFP-144_20x20mm_P0.5mm													Part_Number: C114408							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	H1, H2	2	JLC_Tooling_Hole	Custom_Footprints:JLC_SMT_Tooling_Hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	J8	1	I2C_TestPoint	Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C53	1	100nF	Capacitors_SMD:C_0603_HandSoldering																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R25, R31, R34, R28, R9, R15	6	10k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C25804							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	J1, J3, J4, J2	4	Conn_01x08_Male	Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U2	1	TL074	SMD_Packages:SOIC-14_N													Part_Number: C6964 | Part_Number: C6964 | Part_Number: C6964 | Part_Number: C6964 | Part_Number: C6964							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C34, C33, C36, C27, C22, C28	6	1.5nF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C1595							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R23, R21, R32	3	68k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23231							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R46, R8, R14	3	2k2	Resistors_SMD:R_0603_HandSoldering													Part_Number: C4190							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C23, C30	2	1nF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C1588							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C1, C26, C35, C32	4	100pF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C14858							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U10	1	LD1117-3.3-4Tab	TO_SOT_Packages_SMD:SOT-223-3_TabPin2																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U6	1	TL072	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm													Part_Number: C6961 | Part_Number: C6961 | Part_Number: C6961							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R1	1	75k	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23242 							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C52, C51, C50, C49	4	560pF	Capacitors_SMD:C_0603_HandSoldering													Part_Number: C84721							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	R44, R43, R42, R41	4	510R	Resistors_SMD:R_0603_HandSoldering													Part_Number: C23193							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	U9	1	LM2675M-5	Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm													Part_Number: C180371							
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	L1	1	68uH	Custom_Footprints:TDK_Inductor_6.9x7.2																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C55	1	47uF	Capacitors_SMD:C_1210																				
+dchwebb/Retrospector	Hardware/Retrospector_Components.kicad_sch	schematic	C54	1	22uF	Capacitors_SMD:C_1210																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	Delay_Pot_R1, Tone_Pot1, Mix_Pot1, Feedback_Pot1, Delay_Pot_L1	5	B10k	Custom_Footprints:Alpha_9mm_Potentiometer_Aligned	0	3	yes			bottom									Potentiometer 9mm					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	WIDTH_MODE1, FILTER_MODE1, DELAY_MODE1	3	SW_SPDT_MSM	Custom_Footprints:SPDT_SubMiniature_Aligned	0	3	yes			bottom									SPDT Sub Miniature Switch					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	D3, D2, D1	3	LED_RGBA	Custom_Footprints:LED_RGB_PLCC4	4	0	yes	SMD		bottom									RGB LED PLCC4 Broadcom					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J14	1	Filter	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J12	1	Audio_Out_R	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J7	1	Mix_CV	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J10	1	Feedback_CV	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J8	1	Delay_CV_R	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J13	1	Audio_Out_L	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J11	1	Audio_In_R	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J9	1	Clock	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J6	1	Delay_CV_L	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J5	1	Audio_In_L	Custom_Footprints:THONKICONN_hole	0	3	yes			bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	RESET1, LOCK1	2	SW_Push	Custom_Footprints:SW_PUSH_6mm_aligned	0	2	yes			bottom									https://www.omron.com/ecb/products/pdf/en-b3f.pdf					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	U1	1	TB62781FNG	Housings_SSOP:SSOP-20_4.4x6.5mm_Pitch0.65mm	20	0	yes	SMD		bottom									SSOP20: plastic shrink small outline package; 20 leads; body width 4.4 mm; (see NXP SSOP-TSSOP-VSO-REFLOW.pdf and sot266-1_po.pdf)					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	R3, R2, R1	3	3k3	Resistors_SMD:R_0603_HandSoldering	2	0	yes	SMD		bottom									Resistor SMD 0603, hand soldering					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	C1	1	47uF	Capacitors_SMD:CP_Elec_5x5.8	2	0	yes	SMD		top									SMT capacitor, aluminium electrolytic, 5x5.8					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_pcb	board	J4, J2, J3, J1	4	Conn_01x08_Female	Socket_Strips:Socket_Strip_Straight_1x08_Pitch2.54mm	0	8	yes			top									Through hole straight socket strip, 1x08, 2.54mm pitch, single row					
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	Mix_Pot1, Tone_Pot1, Feedback_Pot1, Delay_Pot_L1, Delay_Pot_R1	5	B10k	Custom_Footprints:Alpha_9mm_Potentiometer_Aligned																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J5	1	Audio_In_L	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J11	1	Audio_In_R	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J6	1	Delay_CV_L	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J8	1	Delay_CV_R	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J7	1	Mix_CV	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J10	1	Feedback_CV	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J13	1	Audio_Out_L	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J12	1	Audio_Out_R	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	RESET1, LOCK1	2	SW_Push	Custom_Footprints:SW_PUSH_6mm_aligned																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J9	1	Clock	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	U1	1	TB62781FNG	Housings_SSOP:SSOP-20_4.4x6.5mm_Pitch0.65mm																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	R1, R2, R3	3	10k	Resistors_SMD:R_0603_HandSoldering																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J14	1	Filter	Custom_Footprints:THONKICONN_hole																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	WIDTH_MODE1, FILTER_MODE1, DELAY_MODE1	3	SW_SPDT_MSM	Custom_Footprints:SPDT_SubMiniature_Aligned																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	D1, D2, D3	3	LED_RGBA	Custom_Footprints:LED_RGB_PLCC4																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	C1	1	47uF	Capacitors_SMD:CP_Elec_5x5.8																				
+dchwebb/Retrospector	Hardware/Retrospector_Controls.kicad_sch	schematic	J1, J3, J4, J2	4	Conn_01x08_Female	Socket_Strips:Socket_Strip_Straight_1x08_Pitch2.54mm																				
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	RESET, RESET	2	Subminiature_Switch	Custom_Footprints:Small_Pushbutton_Hole_3.5mm	0	0				bottom									Button Hole 3.5mm					
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	LED_R, LED_R, LED_L	3	Subminiature_Switch	Custom_Footprints:LED_Hole_3mm	0	0				bottom									Mounting Hole 6mm, no annular					
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	TYPE, TYPE, MODE	3	Subminiature_Switch	Custom_Footprints:Sub_Miniature_Switch_MountingHole_5mm	0	0				bottom									Mounting Hole 6mm, no annular					
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**, Ref**	10	Thonkiconn_Socket_MountingHole_6mm	Custom_Footprints:Thonkiconn_Socket_MountingHole_6mm	0	0				bottom									Mounting Hole 6mm, no annular					
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	MIX, FEEDBACK, DELAY_L, DELAY_R, TONE	5	Alpha_9mm_pot_hole	Custom_Footprints:Alpha_9mm_pot_hole	0	0				bottom									Mounting Hole 7mm					
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	G***	1	LOGO	logo:retrospector	0	0				bottom														
+dchwebb/Retrospector	Hardware/Retrospector_Panel.kicad_pcb	board	Ref**, Ref**, Ref**, Ref**	4	Oval_Mounting_Hole	Custom_Footprints:Oval_Mounting_Hole	0	0				top									Mounting Hole 6mm, no annular					

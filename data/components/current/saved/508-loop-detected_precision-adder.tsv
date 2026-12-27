@@ -1,0 +1,28 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C20,C21	2	100pF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	PT3,PT1,IN2,OUT2, OUT1,PT4,IN4,OUT4, PT2,IN3,OUT3,IN1	12	THONKICONNNEW	THONKICONN-TIGHT																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	U6	1	L79L05ACZ	TO-92-3_L4.8-W3.7-P2.54-L																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	VR1,VR4,VR2,VR3	4	1k	PV36W-MULTITURN-TRIMMER																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	VR5,VR6	2	10k	PV36W-MULTITURN-TRIMMER																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	F2,F1	2	Ferrite	7MM_RESISTOR																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	R12,R16,R20,R21, R14,R17,R7,R19, R29,R28,R27,R18, R3,R8,R2,R26, R25,R23,R5	19	10k 0.1%	R0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	R13,R1,R11,R31,R30,R9	6	50k	R0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	R6,R10	2	15k	R0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	R4	1	40k	R0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	R32,R24,R22,R15	4	619R	R0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	G$1,G$2,G$3,G$4	4	SUBMINI_SPDT ON-ON	SUBMINI_TOGGLE																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C17,C14,C13,C6, C18,C12,C11,C26, C25,C24,C23,C22,C19	13	0.1uF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C7,C2	2	0.33uF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C3	1	0.01uF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C4,C27,C5,C28	4	22pF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C30,C10,C29,C8	4	330pF	C0805																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	P1	1	IDC Box 2.54mm 2X5P	EURO_PWR_HEADER_LOCK																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	H7	1	HDR-F-2.54_1x3	HDR-F-2.54_1X3																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	H5	1	HDR-M-2.54_1x3	HDR-F-2.54_1X3																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	D6,D7	2	1N5819	DO-41																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	C1,C9, C15, C16	4	10uF	CAP-D5.0XF2.0																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	H1,H3,H2,H4	4	HDR-M-2.54_1x4	HDR-F-2.54_1X4																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	H6,H10,H9,H8	4	HDR-F-2.54_1x4	HDR-F-2.54_1X4																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	U9	1	OPA2196IDR	SOIC-8_L5.0-W3.2-P1.27-LS8.3-BL																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	U5	1	L78L05ACZTR	TO-92-3_L4.8-W3.7-P2.54-L																				
+508-loop-detected/precision-adder	BOM_precision-adder-final-v2.2.csv	BOM	U3,U2,U4,U1	4	OPA4196ID	SOIC-14_150MIL																				

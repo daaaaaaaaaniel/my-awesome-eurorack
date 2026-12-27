@@ -1,0 +1,25 @@
+module	document	kind	count	references	value	footprint	component_kind	soldered	missing_on_boards	missing_in_schematics	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes	missing	unreadable	new	left_out	previous	out_of_date
+p1057	lofisampler.brd	board	3	C1, C3, C6	100n	C050-025X075	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	5	C10, C13, C14, C2, C9	100n	C025-025X050	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	3	C11, C7, C8	10u	E2,5-5	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	C12	4p7	C025-025X050	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	C5	4u7	E2,5-5	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	2	D1, D2	1N4004	DO41-10	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	3	D3, D4, D5	1N4148	DO35-7	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	IC1	ISD1820	DIL14	chip	THT			0	14	yes			top																	no			
+p1057	lofisampler.brd	board	1	IC2	78L05Z	TO92	transistor	THT			0	3	yes			top																	no			
+p1057	lofisampler.brd	board	1	IC3	LM358N	DIL08	chip	THT			0	8	yes			top																	no			
+p1057	lofisampler.brd	board	1	JP1		2X05	panel hardware	THT			0	10	yes			bottom																	no			
+p1057	lofisampler.brd	board	1	LED1		LED5MM	panel hardware	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	2	R1, R5	47k	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	7	R10, R11, R12, R22, R7, R8, R9	10k	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	5	P_BW_SR, P_LEV_OUT, P_BW_CV, P_LEV_IN, P_FEEDBACK	A100k	ALPS_POT_VERTICAL	panel hardware	THT			0	5	yes			top																	no			
+p1057	lofisampler.brd	board	7	R15, R16, R18, R19, R21, R23, R6	100k	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	R20	33k	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	R24	2M2	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	R25	1k	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	1	R26	100k trim	B25P	other	THT			0	3	yes			top																	no			
+p1057	lofisampler.brd	board	1	R3	4k7	0207/2V	other	THT			0	2	yes			top																	no			
+p1057	lofisampler.brd	board	2	S1_GAIN, S2_PL_MODE	TL39PO	TL3XPO	panel hardware	THT			0	3	yes			top																	no			
+p1057	lofisampler.brd	board	6	IN, REC, PLAY_E, PLAY_L, BW, OUT	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	panel hardware	THT			0	3	yes			top																	no			
+p1057	lofisampler.brd	board	3	SW_REC, SW_P_E, SW_P_L	D6R	D6R	panel hardware	THT			0	4	yes			top																	no			

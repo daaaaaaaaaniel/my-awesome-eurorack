@@ -1,0 +1,173 @@
+local_repo	document	kind	references	quantity	value	footprint	flat_pads	drilled_pads	connected	mounting	marks	side	manufacturer	part_number	lcsc	mouser	digikey	tayda	other_order_number	title	description	maker_notes	tolerance	voltage	power	notes
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	C1,C2	2	220pF	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	C3,C5	2	100n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	C7	1	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	C101,C102,C103,C104	4	10u	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	D2,D3,D4	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering															assets Datasheets ds30396 pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	D5,D6	2	LED	LED_THT:LED_D3.0mm																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	J2	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	J101	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	J104	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	Q1,Q2	2	BC857	Package_TO_SOT_SMD:SOT-23-3															pub Collateral BC860 D pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	Q3	1	BC847	Package_TO_SOT_SMD:SOT-23															dgdl Infineon BC847SERIES BC848SERIES BC849SERIES BC850SERIES DS v01 01 en pdf fileId db3a304314dca389011541d4630a1657					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R1,R4,R5,R6,R7,R8,R10,R14,R16,R18,R28,R29,R31,R34,R35,R42	16	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R9,R19	2	200k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R11,R17,R21,R32,R33,R101,R104	7	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R12,R15,R22	3	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R20	1	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R23	1	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	R102,R103	2	6k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	RV4	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical																				
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	U1,U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															lit ds symlink tl071 pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	U5	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm															lit ds symlink lm13700 pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															lit ds symlink lm317 pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.csv	BOM	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															lit ds symlink lm337 n pdf					
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	C1,C2	2	220pF	Capacitor_SMD:C_1206_3216Metric								C113905												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	C3,C4,C5	3	100n	Capacitor_SMD:C_1206_3216Metric								C82601												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	C7	1	10n	Capacitor_SMD:C_1206_3216Metric								C107192												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	C101,C102,C103,C104	4	10u	Capacitor_SMD:C_1206_3216Metric								C9807												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	D2,D3,D4	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	D5,D6	2	LED	LED_THT:LED_D3.0mm					not fitted															
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	J2	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	J101	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	J103	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	Q1,Q2	2	BC857	Package_TO_SOT_SMD:SOT-23-3								C148244												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	Q3	1	BC847	Package_TO_SOT_SMD:SOT-23								C475630												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R1,R4,R5,R6,R7,R8,R10,R14,R16,R18,R28,R29,R31,R34,R35,R42	16	100k	Resistor_SMD:R_1206_3216Metric								C728669												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R9,R19	2	200k	Resistor_SMD:R_1206_3216Metric								C2907451												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R11,R17,R21,R32,R33,R101,R104	7	1k	Resistor_SMD:R_1206_3216Metric								C131398												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R12,R15,R22	3	2k2	Resistor_SMD:R_1206_3216Metric								C2907443												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R20	1	10k	Resistor_SMD:R_1206_3216Metric								C136889												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R23	1	47k	Resistor_SMD:R_1206_3216Metric								C870758												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	R102,R103	2	6k2	Resistor_SMD:R_1206_3216Metric								C4299795												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	RV4	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical					not fitted															
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	U1,U3,U4	3	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm								C12594												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	U5	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C174050												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C51466												
+Fihdi/SVF12	SVF12-B-Board-BOM.xlsx	BOM	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C19267471												
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	C1, C2	2	220pF	C_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	C3, C5	2	100n	C_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	C7	1	10n	C_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	C101, C102, C103, C104	4	10u	C_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	D2, D3, D4	3	1N4148	D_SOD-323_HandSoldering						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	Q1, Q2	2	BC857	SOT-23-3						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	Q3	1	BC847	SOT-23						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R1, R4, R5, R6, R7, R8, R10, R14, R16, R18, R28, R29, R31, R34, R35, R42	16	100k	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R9, R19	2	200k	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R11, R17, R21, R32, R33, R101, R104	7	1k	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R12, R15, R22	3	2k2	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R20	1	10k	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R23	1	47k	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	R102, R103	2	6k2	R_1206_3216Metric						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	U1, U4	2	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	U5	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	U101	1	LM317_SOT-223	SOT-223-3_TabPin2						top														
+Fihdi/SVF12	SVF12-B-Board-all-pos.csv	placement file	U102	1	LM337_SOT223	SOT-223-3_TabPin2						top														
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	C1,C2	2	220pF	Capacitor_SMD:C_1206_3216Metric								C107193												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	C3,C5	2	100n	Capacitor_SMD:C_1206_3216Metric								C309030												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	C7	1	10n	Capacitor_SMD:C_1206_3216Metric								C5137623												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	C101,C102,C103,C104	4	10u	Capacitor_SMD:C_1206_3216Metric								C9807												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	D2,D3,D4	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering								C917117												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	D5,D6	2	LED	LED_THT:LED_D3.0mm					not fitted															
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	J2	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	J101	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	J104	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical					not fitted															
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	Q1,Q2	2	BC857	Package_TO_SOT_SMD:SOT-23-3								C148244												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	Q3	1	BC847	Package_TO_SOT_SMD:SOT-23								C475630												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R1,R4,R5,R6,R7,R8,R10,R14,R16,R18,R28,R29,R31,R34,R35,R42	16	100k	Resistor_SMD:R_1206_3216Metric								C2907421												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R9,R19	2	200k	Resistor_SMD:R_1206_3216Metric								C706444												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R11,R17,R21,R32,R33,R101,R104	7	1k	Resistor_SMD:R_1206_3216Metric								C131398												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R12,R15,R22	3	2k2	Resistor_SMD:R_1206_3216Metric								C2930413												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R20	1	10k	Resistor_SMD:R_1206_3216Metric								C2907423												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R23	1	47k	Resistor_SMD:R_1206_3216Metric								C2907507												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	R102,R103	2	6k2	Resistor_SMD:R_1206_3216Metric								C4299795												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	RV4	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical					not fitted															
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	U1,U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm								C12594												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	U5	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm								C174050												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C51466												
+Fihdi/SVF12	SVF12-BOM-B-Board.xlsx	BOM	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2								C19267471												
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	C1, C2	2	220pF	C_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	C3, C4, C5	3	100n	C_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	C7	1	10n	C_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	C101, C102, C103, C104	4	10u	C_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	D2, D3, D4	3	1N4148	D_SOD-323_HandSoldering						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	Q1, Q2	2	BC857	SOT-23-3						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	Q3	1	BC847	SOT-23						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R1, R4, R5, R6, R7, R8, R10, R14, R16, R18, R28, R29, R31, R34, R35, R42	16	100k	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R9, R19	2	200k	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R11, R17, R21, R32, R33, R101, R104	7	1k	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R12, R15, R22	3	2k2	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R20	1	10k	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R23	1	47k	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	R102, R103	2	6k2	R_1206_3216Metric						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	U1, U3, U4	3	TL074	SOIC-14_3.9x8.7mm_P1.27mm						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	U5	1	LM13700	SOIC-16_3.9x9.9mm_P1.27mm						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	U101	1	LM317_SOT-223	SOT-223-3_TabPin2						top														
+Fihdi/SVF12	VCFSMD-B-Board-all-pos.csv	placement file	U102	1	LM337_SOT223	SOT-223-3_TabPin2						top														
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	D4, D2, D3	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering	2	0	yes	SMD		top									SOD-323					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R42, R8, R10, R6, R34, R28, R1, R29, R18, R4, R16, R31, R7, R5, R14, R35	16	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J5, J13, J8, J10, J9, J12, J7, J11, J6	9	AudioJack2	Library:MonoTRS	0	3	yes			top									Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	C3, C5	2	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	C7	1	10n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	REF**, REF**, REF**, REF**	4	MountingHole_3.2mm_M3	MountingHole:MountingHole_3.2mm_M3	0	0	no		board only | not in BOM | not in placement file	top									Mounting Hole 3.2mm, no annular, M3					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	, , , , , , , , , , , , 	13		clipboard:d6b1d540-2acd-48cb-859c-b6cadd5b8444	0	0	no		board only	top														
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	Q1, Q2	2	BC857	Package_TO_SOT_SMD:SOT-23-3	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC MO-178 inferred 3-pin variant https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	Q3	1	BC847	Package_TO_SOT_SMD:SOT-23	3	0	yes	SMD		top									SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R12, R15, R22	3	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	, , , , , , , , 	9			0	0	no		board only	top														
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	, , 	3		clipboard:8a7c8b36-f368-44f6-9871-751257f891b6	0	0	no		board only	top														
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	RV1, RV2, RV3	3	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical	0	4	yes	THT		top									Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R103, R102	2	6k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	D1, D8, D9, D7	4	LED_Dual_Bidirectional	LED_THT:LED_D5.0mm	0	2	yes	THT		top									LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R32, R11, R33, R101, R21, R104, R17	7	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	U1, U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		top									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	D11, D10	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		top									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	RV4	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical	0	3	yes	THT		top									Potentiometer, vertical, Bourns 3296W, https://www.bourns.com/pdfs/3296.pdf					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R9, R19	2	200k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	C2, C1	2	220pF	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	C101, C104, C103, C102	4	10u	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		top									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J101	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical	0	9	yes	THT		top									Through hole straight pin header, 1x09, 2.54mm pitch, single row					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J104	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical	0	8	yes	THT		top									Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R20	1	10k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	U5	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm	16	0	yes	SMD		top									SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	SW1	1	SW_SPDT	Library:Switch	0	3	yes	THT		top									Switch, single pole double throw					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R23	1	47k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		top									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2	3	0	yes	SMD		top									module CMS SOT223 4 pins					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R30, R13, R37, R36, R2	5	100k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R38, R41, R40, R39	4	1k	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J2	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical	0	10	yes	THT		bottom									Through hole IDC box header, 2x05, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	R24, R25, R27, R26, R3	5	2k2	Resistor_SMD:R_1206_3216Metric	2	0	yes	SMD		bottom									Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J102	1	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical	0	8	yes	THT		bottom									Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	D5, D6	2	LED	LED_THT:LED_D3.0mm	0	2	yes	THT		bottom									LED, diameter 3.0mm, 2 pins, generated by kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	C4	1	100n	Capacitor_SMD:C_1206_3216Metric	2	0	yes	SMD		bottom									Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	U3	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	14	0	yes	SMD		bottom									SOIC, 14 Pin (JEDEC MS-012AB, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_14.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py					
+Fihdi/SVF12	VCFSMD.kicad_pcb	board	J103	1	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical	0	9	yes	THT		bottom									Through hole straight pin header, 1x09, 2.54mm pitch, single row					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R5, R36, R34, R16, R14, R2, R28, R4, R13, R18, R1, R35, R37, R7, R29, R31, R6, R30, R8, R42, R10	21	100k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	J12, J5, J9, J7, J13, J10, J11, J6, J8	9	AudioJack2	Library:MonoTRS															Audio Jack, 2 Poles (Mono / TS)					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	U1, U4	2	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm															Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	D6, D5, D10, D11	4	LED	LED_THT:LED_D3.0mm																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	Q1, Q2	2	BC857	Package_TO_SOT_SMD:SOT-23-3															0.1A Ic, 45V Vce, PNP Transistor, SOT-23					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	D9, D7, D8, D1	4	LED_Dual_Bidirectional	LED_THT:LED_D5.0mm															Dual LED, bidirectional					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R38, R32, R17, R104, R41, R39, R11, R21, R33, R40, R101	11	1k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R3, R24, R27, R12, R25, R26, R15, R22	8	2k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	U3	1	TL074	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R20	1	10k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	C104, C103, C102, C101	4	10u	Capacitor_SMD:C_1206_3216Metric															Unpolarized capacitor					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R23	1	47k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	U5	1	LM13700	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	D4, D3, D2	3	1N4148	Diode_SMD:D_SOD-323_HandSoldering															75V 0.15A Fast switching Diode, SOD-523					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	C2, C1	2	220pF	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	U101	1	LM317_SOT-223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															1.5A 35V Adjustable Linear Regulator, SOT-223					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	SW1	1	SW_SPDT	Library:Switch															Switch, single pole double throw					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	J102, J104	2	Conn_01x08_Pin	Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical															Generic connector, single row, 01x08, script generated					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R102, R103	2	6k2	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	J103, J101	2	Conn_01x09_Pin	Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical															Generic connector, single row, 01x09, script generated					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	U102	1	LM337_SOT223	Package_TO_SOT_SMD:SOT-223-3_TabPin2															Negative 1A 35V Adjustable Linear Regulator, SOT-223					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	J2	1	Conn_02x05_Odd_Even	Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical															Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	RV4	1	100k	Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical															Trim-potentiometer					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	RV1, RV3, RV2	3	100k	Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical															Potentiometer					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	R19, R9	2	200k	Resistor_SMD:R_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	C7	1	10n	Capacitor_SMD:C_1206_3216Metric																				
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	Q3	1	BC847	Package_TO_SOT_SMD:SOT-23															0.1A Ic, 45V Vce, NPN Transistor, SOT-23					
+Fihdi/SVF12	VCFSMD.kicad_sch	schematic	C4, C5, C3	3	100n	Capacitor_SMD:C_1206_3216Metric																				
