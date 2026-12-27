@@ -133,7 +133,7 @@ def site_part(say):
     for f in glob.glob(D + "/**/*.html", recursive=True):
         t = open(f, encoding="utf-8").read(); i = re.search(r"row <code>(p\d+)</code>", t)
         if i: pages[i[1]] = (os.path.basename(os.path.dirname(f)), t)
-        for u in set(re.findall(r'(?:href|src|data-raw)="([^"#?:]+)', re.sub(r"<script\b(?![^>]*\bsrc).*?</script>", "", t, flags=re.S))):
+        for u in set(re.findall(r'(?:href|src|data-raw)="([^"#?:]+)(?=["#?])', re.sub(r"<script\b(?![^>]*\bsrc).*?</script>", "", t, flags=re.S))):
             if u.startswith("//"): continue
             n += 1; p = os.path.normpath(os.path.join(os.path.dirname(f), urllib.parse.unquote(html.unescape(u))))
             if not (os.path.isfile(p) or os.path.isfile(p + "/index.html")): dead.append(f"{os.path.relpath(f, D)} -> {u}")
