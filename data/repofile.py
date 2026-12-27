@@ -219,7 +219,8 @@ def _download(repo, ref, path):
         try: r = subprocess.run(["curl", "-sS", "-m", "120", *limit, "-w", "\n%{http_code}", u], stdin=subprocess.DEVNULL, capture_output=True)
         except FileNotFoundError: raise Failed("curl is not installed")
         body, _, code = r.stdout.rpartition(b"\n"); code = code.decode("ascii", "replace")
-        if limit and (r.returncode == 63 or len(body) > LARGE): raise _leave_out(repo, path)     # 63: bigger than --max-filesize, usually before anything came
+        # bigger than --max-filesize: curl stops before anything comes, with code 63, but with 56 on macOS (HTTP/2)
+        if limit and (r.returncode == 63 or b"file size exceeded" in r.stderr or len(body) > LARGE): raise _leave_out(repo, path)
         if r.returncode == 0 and code == "200": return body
         if r.returncode == 0 and code in ("404", "410"): raise Missing(f"{repo} {path}: HTTP {code} at {ref}")
         why = f"curl {r.returncode}, HTTP {code}"

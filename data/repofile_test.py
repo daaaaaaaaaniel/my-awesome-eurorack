@@ -43,17 +43,17 @@ try: R.large_files()
 except SystemExit: bad = True
 ok.append(("an exception without a reason stops the run", bad)); listed(["o/r", "keep.pdf", big, "30000000", "yes", "why"])
 import subprocess; real = subprocess.run; calls = []
-def curl(size):
+def curl(size, code=63, said=b""):
     def run(cmd, **k):
         calls.append(cmd); n = int(cmd[cmd.index("--max-filesize") + 1]) if "--max-filesize" in cmd else None
-        return subprocess.CompletedProcess(cmd, 63 if n and size > n else 0, b"" if n and size > n else b"data\n200", b"")
+        return subprocess.CompletedProcess(cmd, code if n and size > n else 0, b"" if n and size > n else b"data\n200", said if n and size > n else b"")
     return run
-def download(p, size):
-    subprocess.run = curl(size); calls.clear()
+def download(p, size, *how):
+    subprocess.run = curl(size, *how); calls.clear()
     try: return D0("o/r", REF, p)
     except R.LeftOut: return "left out"
     finally: subprocess.run = real
-ok += [("a download of a large PDF stops, without a second try", download("x.pdf", 30_000_000) == "left out" and len(calls) == 1), ("a small one comes", download("x.pdf", 1000) == b"data"),
+ok += [("a download of a large PDF stops, without a second try", download("x.pdf", 30_000_000) == "left out" and len(calls) == 1), ("... also with the code that curl has on macOS", download("x.pdf", 30_000_000, 56, b"curl: (56) Maximum file size exceeded") == "left out" and len(calls) == 1), ("a small one comes", download("x.pdf", 1000) == b"data"),
        ("a large gerber comes", download("x.gbr", 30_000_000) == b"data"), ("an exception comes", download("keep.pdf", 30_000_000) == b"data")]
 listed()
 def broken(*a): raise R.Failed("no network")
