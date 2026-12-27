@@ -89,9 +89,9 @@ PANEL_DRAW = re.compile(r"panel|face[_ -]?plate|front[_ -]?plate", re.I)
 # row id -> module name, for HP stated in the name (read once; empty when modules.tsv is not beside this script)
 try:
     MODS = list(csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "modules.tsv"), newline="", encoding="utf-8"), delimiter="\t"))
-    NAMES = {r["id"]: r["module_name"] for r in MODS}
+    NAMES = {r["id"]: r["module_name"] for r in MODS}; OLD_PHOTOS = {r["id"]: set((r["photos"] or "").split()) for r in MODS}
 except OSError:
-    MODS = []; NAMES = {}
+    MODS = []; NAMES = {}; OLD_PHOTOS = {}
 ZERO_HP = re.compile(r"(?<![0-9a-z.])0\s?[-_]?hp(?![a-z])", re.I)   # "0HP", not "10HP" / "20HP"
 HP_NAME = re.compile(r"(?<![0-9a-z])(\d{1,2})\s?[-_]?hp(?![a-z])", re.I)
 HP_TEXT = re.compile(r"(?<![0-9.])(\d{1,2})\s?(?:-\s?)?hp\b", re.I)
@@ -435,6 +435,7 @@ if os.path.exists(os.path.join(HERE, "panel-sizes.tsv")):
     for _l in open(os.path.join(HERE, "panel-sizes.tsv"), encoding="utf-8").read().splitlines()[1:]:
         if _l.strip() and not _l.startswith("#"): _f = _l.split("\t"); SIZES[_f[0]] = (_f[1], _f[2])
 
+def blob_link(repo, br, f): return f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}"
 def row(rid, repo, md, hint=""):
     if repo not in INV: return [rid, "", "repo not in inventory", "", "", "", ""]
     br = INV[repo].get("default_branch", "main").strip() or "main"
@@ -558,7 +559,10 @@ def row(rid, repo, md, hint=""):
         kept = []
         for f in ph:
             data = fetch(repo, f)
-            ok, why = PC.check(data, f) if data else (True, "not fetched")
+            if data: ok, why = PC.check(data, f)
+            else:      # nobody has seen it now, so the table keeps what it says, and a new picture doesn't come in unchecked
+                ok = blob_link(repo, br, f) in OLD_PHOTOS.get(rid, ()); why = "NOT CHECKED, no copy: " + ("stays in the table" if ok else "left out")
+                print(f"{rid} {f}: {why}", file=sys.stderr)
             (kept if ok else dropped).append(f)
             CHECKS.append((rid, f, "keep" if ok else "drop", why))
         ph = kept
@@ -567,7 +571,7 @@ def row(rid, repo, md, hint=""):
     first = [f for f in PINC.get(rid, []) if f in ph]                       # ... in d's order, even when a rule also finds them
     ph = first + [f for f in ph if f not in first]
     # a photo-includes entry may be a full URL (an image the README embeds from elsewhere, e.g. Flickr; d 01:49)
-    links = " ".join(f if re.match(r"https?://", f) else f"https://github.com/{repo}/blob/{br}/{urllib.parse.quote(f, safe='/')}" for f in ph)
+    links = " ".join(f if re.match(r"https?://", f) else blob_link(repo, br, f) for f in ph)
     pbasis = f"{len(ph) - len(extra)} of {len(im)} images in scope" + (f"; {len(dropped)} dropped by content check (not photos)" if dropped else "") + (f"; left out: " + ", ".join(sorted({f.rsplit('/', 1)[-1] for f in im if f not in ph})[:6]) if len(im) > len(ph) else "")
     if fin: pbasis += f"; {len([f for f in fin if f in ph])} of them named finished/done/final in a build-step folder (d 2026-09-28 09:49)"
     if extra: pbasis += "; added by hand (data/photo-includes.tsv): " + ", ".join(extra)
