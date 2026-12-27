@@ -46,6 +46,16 @@ F["pic.png"], F["deep.png"] = b"pic", b"deep"; R._trees.clear(); os.unlink(f"{R.
 later = [["pic.png"], ["deep.png"], []]
 def again(): x = s(*later.pop(0)); x["miss"] = {k: ("referenced", *v[1:]) for k, v in x["miss"].items()}; return x
 ok.append(("--add repeats itself until nothing new is found", quiet(B.add, s("pic.png") | {"miss": {}}, ["all"], 0, again) is True and had("pic.png") and had("deep.png") and not later))
+B.LARGE = 5; F["huge.sch"], F["tiny"] = b"123456", b"12345"; R._trees.clear(); os.unlink(f"{R.STORE}/trees/o/r@{PIN[:7]}"); put(f"{R.STORE}/trees/o/r@{PIN[:7]}", (f"# {PIN}\n" + "".join(f"{R.blob_hash(d)}\t{p}\n" for p, d in F.items())).encode())
+two = s("huge.sch", "tiny"); ok.append(("a file over the limit doesn't count, even with 'all'", quiet(B.add, two, ["all"], 2) == "stopped" and not had("tiny")))
+ok.append(("... it is left out, the others are added", quiet(B.add, two, ["all"], 1) is True and had("tiny") and not had("huge.sch")))
+later = [["huge.sch"]]; ok.append(("... also when a file just added names it", quiet(B.add, {**two, "miss": {}}, ["all"], 0, again) is True and not had("huge.sch")))
+ok.append(("a large file that isn't missing can't be named", quiet(B.add, two, ["all"], 2, None, ["o/r/tiny"]) == "stopped"))
+import contextlib, io
+e = io.StringIO()
+with contextlib.redirect_stdout(e): fine = B.check({"miss": {("o/r", "huge.sch"): ("evidence", *two["miss"]["o/r", "huge.sch"][1:])}, "evidence": {("o/r", "huge.sch"): {"p1"}}})
+ok.append(("--check names it apart and doesn't call it missing", fine and "missing from the backup: 0" in e.getvalue() and "OVER 20 MB" in e.getvalue() and "o/r/huge.sch" in e.getvalue()))
+ok.append(("a large file that is named is added", quiet(B.add, s("huge.sch"), [], 1, None, ["o/r/huge.sch"]) is True and had("huge.sch"))); B.LARGE = 20_000_000
 n = len(M()); ok.append(("a download that does not match the maker's hash is refused and reported", quiet(B.add, s("bad.brd"), ["all"], 1) is False and not had("bad.brd") and len(M()) == n))
 ok.append(("a name that differs only in capitals from a folder is not written", quiet(B.add, s("SUB"), ["all"], 1) is True and len(M()) == n))
 put(R.BACK + "/sources/o/r/bad.brd", b"someone else's"); quiet(B.add, s("bad.brd"), ["all"], 1); ok.append(("an existing file is never replaced", open(R.BACK + "/sources/o/r/bad.brd", "rb").read() == b"someone else's" and len(M()) == n))
