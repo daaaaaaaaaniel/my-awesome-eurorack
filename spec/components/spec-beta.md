@@ -301,7 +301,7 @@ In some PDFs, the quantity and the value stand so close together that they look 
 
 If a file contains several tables, for example a README or a spreadsheet with several sheets, the program reads each of them as a separate table. The file is a BOM if at least one of its tables is. But not every table adds something. Some are shopping lists, which name the same components again. Some programs write all components into a file twice, once one by one and once in groups. And some tables have nothing to do with components. The program leaves out all of these. Otherwise, components would count twice, or things would count that aren't components. [crutch-beta.md](crutch-beta.md#tables-that-add-nothing) says how it recognises them.
 
-If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop.
+If a row names the shop in a column such as 'Supplier', its general order number, for example from a column 'Supplier Part', belongs to this shop. Some makers write the shop and the order number together into another column. [This pattern](crutch-beta.md#order-numbers-that-name-their-shop) recognises such cells.
 
 Some makers write into the table that a component isn't fitted. The word list `cell-words.tsv` says which cells mean this:
 
