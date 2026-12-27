@@ -1,0 +1,418 @@
+word	kind	soldered	package
+smd		SMD	
+smt		SMD	
+surface mount		SMD	
+tht		THT	
+pth		THT	
+th		THT	
+through hole		THT	
+thru hole		THT	
+hole m 2 5	not a component		
+m 2 5 hole	not a component		
+panel slot	not a component		
+solder blob	not a component		
+solderpads	not a component		
+prototyping pcb	not a component		
+printed circuit board	not a component		
+blank panel	not a component		
+board to panel	not a component		
+mounting hardware	accessory		
+arduino	accessory		
+teensy	accessory		
+daisy	accessory		
+daisy seed	accessory		
+pico	accessory		
+raspberry pi pico	accessory		
+esp 32 devkit	accessory		
+blue pill	accessory		
+bluepill	accessory		
+xiao	accessory		
+seeed	accessory		
+vl 6180 x composite	accessory		
+qt py	accessory		
+qtpy	accessory		
+plpc	accessory		
+noise board	accessory		
+breakout	accessory		
+trinket	accessory		
+beaglebone	accessory		
+dev board	accessory		
+devboard	accessory		
+soundcard	accessory		
+esp 32 dev kit	accessory		
+slidepot	panel hardware	THT	
+phonejack	panel hardware	THT	
+mmled	panel hardware	THT	
+power 16	panel hardware	THT	
+power 10	panel hardware	THT	
+avr icsp	panel hardware	THT	
+icsp	panel hardware	THT	
+pj 302	panel hardware	THT	
+pj 302 m	panel hardware	THT	
+tc 33	panel hardware		
+tc 33 x	panel hardware		
+talltrimmer	panel hardware		
+pb 6149	panel hardware		
+fe 08	panel hardware	THT	
+ma 08	panel hardware	THT	
+ma 05	panel hardware	THT	
+ma 03	panel hardware	THT	
+display	panel hardware		
+displays	panel hardware		
+lcd	panel hardware		
+7 segment	panel hardware		
+seven segment	panel hardware		
+bar graph	panel hardware		
+bargraph	panel hardware		
+7 seg	panel hardware		
+p 09 x	panel hardware	THT	
+evuf	panel hardware	THT	
+evufxl	panel hardware	THT	
+pta 2043	panel hardware	THT	
+piher	panel hardware	THT	
+s 64 yw	panel hardware	THT	
+ca 6 h	panel hardware	THT	
+ca 6 v	panel hardware	THT	
+rj 9 w	panel hardware	THT	
+t 93 ya	panel hardware	THT	
+rd 902	panel hardware	THT	
+rb 090	panel hardware	THT	
+plt 20	panel hardware	THT	
+ptl 20	panel hardware	THT	
+potentiometer	panel hardware	THT	
+pot	panel hardware	THT	
+trimpot	panel hardware		
+trimmer	panel hardware		
+pots	panel hardware	THT	
+fader	panel hardware	THT	
+slider	panel hardware	THT	
+joystick	panel hardware	THT	
+encoder	panel hardware	THT	
+encoders	panel hardware	THT	
+rotary encoder	panel hardware	THT	
+rotary switch	panel hardware	THT	
+jack	panel hardware	THT	
+jacks	panel hardware	THT	
+audiojack	panel hardware	THT	
+thonkiconn	panel hardware	THT	
+pj 301	panel hardware	THT	
+pj 398	panel hardware	THT	
+pj 366	panel hardware	THT	
+submini toggle	panel hardware	THT	
+2 ms 1	panel hardware	THT	
+m 9040 p	panel hardware	THT	
+9077 2	panel hardware	THT	
+spdt kit	panel hardware	THT	
+switch	panel hardware		
+switches	panel hardware		
+sw	panel hardware		
+button	panel hardware		
+buttons	panel hardware		
+pushbutton	panel hardware		
+push button	panel hardware		
+tact	panel hardware		
+key	panel hardware		
+cherry mx	panel hardware		
+ledt	panel hardware	THT	
+led t 1	panel hardware	THT	
+led d 1 8	panel hardware	THT	
+led d 2 0	panel hardware	THT	
+led d 3 0	panel hardware	THT	
+led d 5 0	panel hardware	THT	
+trimm resistor	panel hardware		
+resistor	other		
+resistors	other		
+capacitor	other		
+capacitors	other		
+inductor	other		
+inductors	other		
+inductance	other		
+smd caps	other	SMD	
+caps 0603	other	SMD	
+electrolytic caps	other		
+panel mounted	panel hardware	THT	
+panel mount	panel hardware	THT	
+3 mm led	panel hardware	THT	
+5 mm led	panel hardware	THT	
+led 3 mm	panel hardware	THT	
+led 5 mm	panel hardware	THT	
+pv 36 w	panel hardware	THT	
+t 93 yax	panel hardware	THT	
+ks 01	panel hardware	THT	
+2 msxt 1	panel hardware	THT	
+dpdt led pushbutton	panel hardware	THT	
+057 016 1	panel hardware	THT	
+61300511121	panel hardware	THT	
+61301211121	panel hardware	THT	
+7 mm resistor	other	THT	
+pld	panel hardware	THT	
+r w 4	other	THT	
+sk 6812	panel hardware	SMD	
+3314	panel hardware	SMD	
+10 mm resistor	other	THT	
+resistor vertical	other	THT	
+tl 1105	panel hardware	THT	
+pb 6149 l	panel hardware	THT	
+led 5 0 mm	panel hardware	THT	
+led 3 0 mm	panel hardware	THT	
+led rectangular	panel hardware	THT	
+newcombojack	panel hardware		
+euroheader	panel hardware	THT	
+ws 2812	panel hardware		
+led	panel hardware		
+leds	panel hardware		
+neopixel	panel hardware		
+euro power	panel hardware	THT	
+hdr m 2 54	panel hardware	THT	
+hdr f 2 54	panel hardware	THT	
+pz 254 v	panel hardware	THT	
+pls	panel hardware	THT	
+pbs	panel hardware	THT	
+header	panel hardware	THT	
+headers	panel hardware	THT	
+pin header	panel hardware	THT	
+pinheader	panel hardware	THT	
+pinsocket	panel hardware	THT	
+pinhead	panel hardware	THT	
+pinhd	panel hardware	THT	
+pin socket	panel hardware	THT	
+connector	panel hardware		
+connectors	panel hardware		
+conn	panel hardware		
+terminal	panel hardware	THT	
+terminal block	panel hardware	THT	
+box header	panel hardware	THT	
+idc	panel hardware	THT	
+jst	panel hardware		
+usb	panel hardware		
+midi	panel hardware		
+din 5	panel hardware	THT	
+din connector	panel hardware	THT	
+trs connector	panel hardware	THT	
+trs	panel hardware	THT	
+rv 16 af	panel hardware	THT	
+oled	panel hardware	THT	
+rd 901	panel hardware	THT	
+rk 09	panel hardware	THT	
+rk 097	panel hardware	THT	
+rv 09	panel hardware	THT	
+9 mm alpha	panel hardware	THT	
+alpha 9 mm	panel hardware	THT	
+3296	panel hardware	THT	
+3362	panel hardware	THT	
+3386	panel hardware	THT	
+slide potentiometer	panel hardware	THT	
+slide pot	panel hardware	THT	
+potentiometers	panel hardware	THT	
+heatsink	accessory		
+elast pad	accessory		
+heat sink	accessory		
+screw	accessory		
+standoff	accessory		
+spacer	accessory		
+knob	accessory		
+nut	accessory		
+washer	accessory		
+torx	accessory		
+knobs	accessory		
+screws	accessory		
+spacers	accessory		
+nuts	accessory		
+test point	not a component		
+testpoint	not a component		
+test pad	not a component		
+testpad	not a component		
+wire pad	not a component		
+wirepad	not a component		
+solder wire	not a component		
+solderwirepad	not a component		
+solderwire	not a component		
+solder pad	not a component		
+touch pad	not a component		
+touchpad	not a component		
+logo	not a component		
+fiducial	not a component		
+mounting hole	not a component		
+mountinghole	not a component		
+net tie	not a component		
+nettie	not a component		
+frame	not a component		
+oshw	not a component		
+weee	not a component		
+rohs	not a component		
+ce mark	not a component		
+symbol	not a component		
+graphic	not a component		
+label	not a component		
+board outline	not a component		
+solder jumper	not a component		
+solder bridge	not a component		
+solderjumper	not a component		
+gs 3	not a component		
+gs 2	not a component		
+pcb outline	not a component		
+kibuzzard	not a component		
+array	other		
+network	other		
+0201		SMD	yes
+0402		SMD	yes
+0603		SMD	yes
+0805		SMD	yes
+1206		SMD	yes
+1210		SMD	yes
+1812		SMD	yes
+2010		SMD	yes
+2512		SMD	yes
+so	chip	SMD	yes
+soic	chip	SMD	yes
+sop	chip	SMD	yes
+ssop	chip	SMD	yes
+htssop	chip	SMD	yes
+tssop	chip	SMD	yes
+msop	chip	SMD	yes
+vssop	chip	SMD	yes
+tsop	chip	SMD	yes
+vsop	chip	SMD	yes
+qfn	chip	SMD	yes
+vqfn	chip	SMD	yes
+wqfn	chip	SMD	yes
+dfn	chip	SMD	yes
+wson	chip	SMD	yes
+qfp	chip	SMD	yes
+lqfp	chip	SMD	yes
+tqfp	chip	SMD	yes
+plcc	chip	SMD	yes
+bga	chip	SMD	yes
+pdso		SMD	
+tsot		SMD	
+sot 54	transistor	THT	yes
+sot		SMD	yes
+do 34	other	THT	yes
+do 35	other	THT	yes
+do 41	other	THT	yes
+do 27	other	THT	yes
+do 201	other	THT	yes
+panasonic a	other	SMD	yes
+panasonic b	other	SMD	yes
+panasonic c	other	SMD	yes
+panasonic d	other	SMD	yes
+capc	other	SMD	yes
+capmp	other	SMD	yes
+resc	other	SMD	yes
+indc	other	SMD	yes
+diom	other	SMD	yes
+capae	other	SMD	yes
+153 clv	other	SMD	
+sod	other	SMD	yes
+sma	other	SMD	yes
+smb	other	SMD	yes
+smc	other	SMD	yes
+melf	other	SMD	yes
+minimelf	other	SMD	yes
+dpak	transistor	SMD	yes
+d 2 pak	transistor	SMD	yes
+to 252	transistor	SMD	yes
+to 263	transistor	SMD	yes
+smdip	chip	SMD	yes
+sc 70		SMD	yes
+sc 88		SMD	yes
+do 214	other	SMD	yes
+sip 3	transistor	THT	yes
+dip	chip	THT	yes
+pdip	chip	THT	yes
+cerdip	chip	THT	yes
+cdip	chip	THT	yes
+dil 100	panel hardware	THT	
+dil	chip	THT	yes
+301 8 2	chip	THT	yes
+sip	chip	THT	yes
+pbcy	transistor	THT	yes
+to 92	transistor	THT	yes
+to 220	transistor	THT	yes
+to 5	transistor	THT	yes
+to 3	transistor	THT	yes
+to 126	transistor	THT	yes
+to 247	transistor	THT	yes
+to 18	transistor	THT	yes
+to 39	transistor	THT	yes
+axial	other	THT	yes
+c rm 5	other	THT	
+case a	other	SMD	yes
+case b	other	SMD	yes
+smadiode	other	SMD	yes
+c 050	other	THT	yes
+c 025	other	THT	yes
+c 075	other	THT	yes
+rad 0	other	THT	yes
+c rect	other	THT	yes
+e 2 5	other	THT	yes
+radial	other	THT	yes
+disc	other	THT	yes
+0204	other	THT	yes
+0207	other	THT	yes
+0309	other	THT	yes
+0411	other	THT	yes
+socket	panel hardware		
+spdt	panel hardware		
+dpdt	panel hardware		
+toggle	panel hardware		
+submini	panel hardware		
+tactile	panel hardware		
+sp 4 t	panel hardware		
+on off	panel hardware		
+hdr	panel hardware		
+crystal	other		
+xtal	other		
+resonator	other		
+hc 49 s	other	THT	
+hc 49	other		
+fa 238	other	SMD	yes
+vtl 5 c	other	THT	
+ce 63 x 25		THT	yes
+c 5 mm		THT	yes
+rkt 6 v		THT	yes
+r 0125 w		THT	yes
+cap d		THT	yes
+diode	other		
+diodes	other		
+dc dc	other		
+recom	other		
+caps	accessory		
+stm 32	chip	SMD	
+lead spacing		THT	
+2 54 mm		THT	
+5 08 mm		THT	
+7 62 mm		THT	
+1 x 01	panel hardware	THT	
+1 x 02	panel hardware	THT	
+1 x 03	panel hardware	THT	
+1 x 04	panel hardware	THT	
+1 x 05	panel hardware	THT	
+1 x 06	panel hardware	THT	
+1 x 07	panel hardware	THT	
+1 x 08	panel hardware	THT	
+1 x 10	panel hardware	THT	
+1 x 12	panel hardware	THT	
+1 x 2	panel hardware	THT	
+1 x 3	panel hardware	THT	
+1 x 5	panel hardware	THT	
+1 x 8	panel hardware	THT	
+2 x 01	panel hardware	THT	
+2 x 02	panel hardware	THT	
+2 x 03	panel hardware	THT	
+2 x 04	panel hardware	THT	
+2 x 05	panel hardware	THT	
+2 x 06	panel hardware	THT	
+2 x 07	panel hardware	THT	
+2 x 08	panel hardware	THT	
+2 x 10	panel hardware	THT	
+2 x 12	panel hardware	THT	
+2 x 2	panel hardware	THT	
+2 x 3	panel hardware	THT	
+2 x 5	panel hardware	THT	
+2 x 8	panel hardware	THT	
+metal film	other	THT	
+1 4 w	other	THT	
+1 4 watt	other	THT	
+0 25 w	other	THT	
+0 25 watt	other	THT	

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# KEEP THIS FILE: the component program needs it (data/components/fill_input.py imports it), and so does docker/run.sh.
 """The one place scripts get a file of a maker's repo from (d, 2026-12-22; GitHub issue #1 part 2).
 
   python3 data/repofile.py REPO REF PATH          the file's bytes on stdout
@@ -32,11 +33,13 @@ class Failed(Exception): code = 1     # says nothing about the file
 
 NAMES = {"claude.md", "claude.local.md", "agents.md", "agent.md", "gemini.md", "skill.md", "llms.txt", "llms-full.txt", ".mcp.json",
          ".cursorrules", ".windsurfrules", ".clinerules", "copilot-instructions.md", "skills-lock.json"}
-SUFFIX = ("agents.md", ".instructions.md", ".prompt.md", ".mdc", ".agent.md", ".chatmode.md")
+SUFFIX = ("agents.md", ".instructions.md", ".prompt.md", ".mdc", ".agent.md", ".chatmode.md", "ai_directive.md")
 DIRS = {".claude", ".cursor", ".codex", ".agents", ".windsurf", ".clinerules", ".roo", ".gemini", ".continue", "skills"}
+TEXTS_IN, TEXTS = {"ai"}, (".md", ".txt")     # texts that lie directly in a folder with this name
 def for_agents(path):
     p = path.lower().split("/")
     return (p[-1] in NAMES or p[-1].endswith(SUFFIX) or any(x in DIRS or x.startswith(".aider") for x in p[:-1]) or p[-1].startswith(".aider")
+            or len(p) > 1 and p[-2] in TEXTS_IN and p[-1].endswith(TEXTS)   # not the whole folder: AI can stand for Adobe Illustrator
             or any(a == ".github" and b in ("prompts", "instructions", "agents", "skills", "chatmodes") for a, b in zip(p, p[1:]))
             or any(a == "docs" and b == "agents" for a, b in zip(p, p[1:-1])))
 
