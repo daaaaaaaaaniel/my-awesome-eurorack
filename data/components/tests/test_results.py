@@ -321,8 +321,8 @@ class Choice(unittest.TestCase):
         self.assertEqual([pt.ref_letters(r) for r in ('S_R20','C_FB_A1','S_XY20','A:R8','R_LED')],['R','C','S','R','R'])
 
     def test_numbers_of_components(self):
-        def row(doc,refs,kind,solder,**more):
-            return dict(dict(document=doc,references=json.dumps(refs),count=str(max(1,len(refs))),quantity='',variants='',marks='',value='',component_kind=kind,
+        def row(doc,refs,what,solder,**more):
+            return dict(dict(document=doc,kind='BOM',references=json.dumps(refs),count=str(max(1,len(refs))),quantity='',variants='',marks='',value='',component_kind=what,
                         soldered=solder,known_package='no',chip_reference='no',kind_by_letters='no'),**more)
         def numbers(answer,*rows):
             total=answers.tally(rows,answer)
@@ -334,6 +334,8 @@ class Choice(unittest.TestCase):
         self.assertEqual(numbers('',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','THT')),({'unclear':1},True))
         self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','unknown')),({'smd':1},True))
         self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD',value='1k'),row('b',['R1'],'other','SMD',value='2k')),({'smd':2},True))
+        # Each board has its own R1.
+        self.assertEqual(numbers('both',row('a',['R1'],'other','SMD',kind='board'),row('b',['R1'],'other','THT',kind='board')),({'smd':1,'tht':1},True))
         # Nobody knows whether the builder needs a component that isn't fitted.
         self.assertEqual(numbers('THT',row('a',['R1'],'other','THT'),row('a',['R2'],'other','SMD',marks='not fitted')),({'tht':1,'unclear':1},True))
         self.assertEqual(numbers('THT',row('a',['P1'],'panel hardware','unknown'),row('a',['X'],'accessory','THT')),({'unclear':1},True))

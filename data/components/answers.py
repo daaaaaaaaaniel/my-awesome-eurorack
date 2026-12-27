@@ -80,7 +80,8 @@ def tally(rows,answer):
             if kind in IGNORE:
                 continue
             what = field_of(kind,solder,builder_needs(kind,solder,marks_of(row),factory[row['document']]),answer),kind
-            if refs and refkey(refs[i]):
+            # Each board has its own `R1`. In all other documents, the same reference and value is the same component.
+            if refs and refkey(refs[i]) and row['kind']!='board':
                 named[refkey(refs[i]),valkey(row['value'])][row['document']][what] += 1
             else:
                 total[what] += each

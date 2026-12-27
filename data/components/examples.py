@@ -237,7 +237,7 @@ def numbers(components,answer):
     rows = []
     for item in components.split(', '):
         n,mount,kind = re.fullmatch(r'(\d+) (SMD or THT|SMD|THT|unknown) (.*)',item).groups()
-        rows.append(dict(document='x',references='[]',count=n,quantity='',variants='',marks='',value='',component_kind=kind,soldered=mount,
+        rows.append(dict(document='x',kind='BOM',references='[]',count=n,quantity='',variants='',marks='',value='',component_kind=kind,soldered=mount,
                          known_package='no',chip_reference='no',kind_by_letters='no'))
     return ', '.join(f'{k} {v}' for k,v in component_numbers(tally(rows,answer)).items())
 
