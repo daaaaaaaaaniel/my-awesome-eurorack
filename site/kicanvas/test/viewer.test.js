@@ -61,7 +61,7 @@ async function run(browser, slug, break404) {
     return e ? [...e.shadowRoot.querySelectorAll("kc-schematic-app,kc-board-app")].filter((a) => !a.hidden).map((a) => a.tagName) : null;
   });
   await p.click("#kicanvas .kcbtn");
-  await p.waitForFunction(() => document.querySelector(".kcfile.on") || /could not|can't/.test(document.querySelector(".kcstatus")?.textContent || ""), null, { timeout: 60000 }).catch(() => {});
+  await p.waitForFunction(() => document.querySelector(".kcfile.on") || /could not|can't/.test(document.querySelector(".kcstatus")?.textContent || ""), null, { timeout: 120000 }).catch(() => {});
   const status = (await p.textContent(".kcstatus")) || "";
   if (/could not|can't/.test(status)) fail.push(`status: ${status}`);
   const first = await p.evaluate(() => document.querySelector(".kcfile.on")?.textContent);
@@ -76,10 +76,13 @@ async function run(browser, slug, break404) {
       continue;
     }
     await p.locator(".kcfile").nth(i).click();
-    await p.waitForTimeout(1500);
-    const on = await p.evaluate(() => document.querySelector(".kcfile.on")?.textContent);
-    const view = (await shown()) || [];
     const want = l.text.endsWith(".kicad_pcb") ? "KC-BOARD-APP" : "KC-SCHEMATIC-APP";
+    // until it's shown, at most 40 seconds: beside other programs (full_check.py), 1.5 seconds were too short (2026-12-27)
+    let on, view; const end = Date.now() + 40000;
+    do {
+      await p.waitForTimeout(1500);
+      on = await p.evaluate(() => document.querySelector(".kcfile.on")?.textContent); view = (await shown()) || [];
+    } while (!(on === l.text && view.length === 1 && view[0] === want) && Date.now() < end);
     if (on !== l.text) fail.push(`${l.text}: link not highlighted (on=${on})`);
     else if (view.length !== 1 || view[0] !== want) fail.push(`${l.text}: shows ${view.join("+") || "nothing"}, want ${want}`);
   }
@@ -120,7 +123,7 @@ async function run(browser, slug, break404) {
       .catch(() => out.push("no 'Try again' after a failed download"));
     if (!out.length) {
       await p.click("#kicanvas .kcbtn");
-      await p.waitForFunction(() => document.querySelector(".kcfile.on"), null, { timeout: 60000 }).catch(() => out.push("'Try again' did not load the viewer"));
+      await p.waitForFunction(() => document.querySelector(".kcfile.on"), null, { timeout: 120000 }).catch(() => out.push("'Try again' did not load the viewer"));
     }
     await p.close();
     return out.map((x) => `${FIXED[0]} (network hiccup): ${x}`);
