@@ -3,9 +3,11 @@
 
     python3 site/build.py            # writes docs/
 
-Raw data only: every value shown comes straight from a column of
-data/modules.tsv. Nothing is normalised or guessed here; a blank cell
-renders as "not determined" and gets its own filter bucket. The mapping
+Raw data only: every value shown comes straight from data/modules.tsv or, for everything about components (mounting, part
+counts, assembly grades, which BOMs, boards and schematics a module has, generated BOMs), from the results of the component
+program in data/components/current/, read through data/component_results.py. The four old columns of modules.tsv about
+components (components, comp_basis, comp_conf, detector_version) are out of date and are not read here (2026-12-27).
+Nothing is normalised or guessed here; a blank cell renders as "not determined" and gets its own filter bucket. The mapping
 tables (type -> category, license -> family) are a later layer.
 
 No dependencies beyond the standard library. Output is plain HTML + one
@@ -17,6 +19,8 @@ from urllib.parse import quote
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "data"))
+import component_results as results
 TSV = os.path.join(ROOT, "data", "modules.tsv")
 TYPEMAP = os.path.join(ROOT, "data", "type-categories.tsv")
 ALIASES = os.path.join(ROOT, "data", "maker-aliases.tsv")   # site-side only: alias -> maker
@@ -44,7 +48,7 @@ def url_maker(r):
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
 
-SHARED = Counter()   # (repo, module_dir) -> number of rows sharing that folder
+ANSWERS, GRADES, GENERATED, DOCUMENTS = {}, {}, {}, {}   # module id -> results of the component program, filled by load()
 
 def load():
     with open(TSV, newline="", encoding="utf-8") as f:
@@ -58,7 +62,12 @@ def load():
     for r in rows:
         s = slugify(url_maker(r) + " " + r["module_name"])
         r["slug"] = s if seen[s] == 1 else f"{s}-{r['id']}"
-    SHARED.update(Counter((r["repo"], r["module_dir"]) for r in rows))
+    bad = results.problems(rows, hand=False)
+    if bad:
+        sys.exit("site/build.py: STOPPED, the results of the component program don't fit data/modules.tsv:\n  " + "\n  ".join(bad[:10]))
+    ANSWERS.update(results.answers()); GRADES.update(results.grades()); GENERATED.update(results.boms()); DOCUMENTS.update(results.documents())
+    for r in rows:
+        r["components"] = ANSWERS[r["id"]]["answer"]      # the column in modules.tsv is the old script's answer
     return rows
 
 def load_typemap():
@@ -115,30 +124,44 @@ def load_aliases():
 
 MAKER_ALIAS = load_aliases()
 
-COUNTS = re.compile(r"smd=(\d+)\s+tht_passive=(\d+)\s+tht_to=(\d+)\s+tht_ic=(\d+)(?:\s*\(panel excluded\))?\s*smd_ic=(\d+)")
-
 def counts_of(r):
-    """Board component counts from comp_basis, only when the detector counted them from a board
-    file or machine-readable BOM (comp_conf = Strong). Panel hardware (pots, jacks, switches,
-    LEDs, headers) is excluded by the detector, so this is board parts, not a shopping list."""
-    b = r["comp_basis"]
-    if r["comp_conf"] not in ("Strong", "Stated") or b.startswith("gerber"):   # gerbers only prove "no SMD pads"
+    """How many components the program's answer rests on (answers.tsv), or None if it has no answer of its own: then the numbers
+    are incomplete. The total includes panel hardware (d, 2026-09-28 00:37); the THT/SMD answer never uses it."""
+    a = ANSWERS[r["id"]]
+    if not a["smd"] or not a["program_answer"]:
         return None
-    if r["comp_conf"] == "Stated" and not b.startswith(("BOM", "PDF")):
-        return None
-    m = COUNTS.search(b)
-    if not m:
-        return None
-    smd, thtp, thto, thtic, smdic = map(int, m.groups())
-    f = re.search(r"files=(\d+)", r["comp_basis"])
-    # d, 2026-09-28 00:37: the displayed count includes panel parts (jacks, pots, switches, LEDs, headers) where the
-    # detector recorded them as panel=N (planned v24; not yet run). The THT/SMD/both verdict never uses this number.
-    pm = re.search(r"\bpanel=(\d+)", r["comp_basis"])
-    board = smd + thtp + thto + thtic   # smd_ic is a sub-count of smd (every detector path), never added to it
-    panel = int(pm.group(1)) if pm else None
-    bom = r["comp_conf"] == "Stated"   # counted from a BOM (or a BOM PDF), not from board footprints (d 10:41)
-    return dict(smd=smd, smd_ic=smdic, tht=thtp, tht_to=thto, tht_ic=thtic, board=board, panel=panel,
-                total=board + (panel or 0), files=int(f.group(1)) if f else 1, bom=bom, unit="parts" if bom else "footprints")
+    smd, smdic, tht, thtic, panel, unclear = (int(a[k]) for k in ("smd", "smd_chips", "tht", "tht_chips", "panel_hardware", "unclear"))
+    names = results.parts(a["documents"]); src = a["source"].split(" | ")[0]
+    kind = {d["document"]: d["kind"] for d in DOCUMENTS.get(r["id"], [])}
+    names = [n for n in names if kind.get(n, src) == src] or names    # a board's schematic can stand beside it
+    return dict(smd=smd, smd_ic=smdic, tht=tht, tht_ic=thtic, board=smd + tht, panel=panel, unclear=unclear, total=smd + tht + panel,
+                files=len(names), names=names, source=src, unit="footprints" if src in ("board", "iBOM") else "parts")
+
+def source_text(r):
+    """what the mounting was read from, for the key facts"""
+    a = ANSWERS[r["id"]]
+    if a["by"] != "program":
+        return "looked up by hand" + (" (see Evidence)" if a["reason_by_hand"] else "")
+    return a["source"].replace(" | ", " and ") if a["answer"] else ""
+
+def answer_text(r):
+    """the Evidence line for the mounting, made from the columns of answers.tsv"""
+    a = ANSWERS[r["id"]]; out = []
+    docs = results.parts(a["documents"]); src = a["source"].replace(" | ", " and ")
+    if a["by"] == "program":
+        out.append(f"{a['answer']}, read from the {src}: {', '.join(docs)}" if a["answer"] else f"no answer: {a['reason'] or 'no reason given'}")
+        if not a["answer"] and docs:
+            out.append(f"documents looked at ({src}): {', '.join(docs)}")
+    else:
+        out.append(f"{a['answer'] or 'no answer'}, looked up by hand: {a['reason_by_hand']}")
+        out.append(f"the program's own answer: {a['program_answer'] or 'none'}" + (f" ({a['reason']})" if a["reason"] else "") + (f", from the {src}: {', '.join(docs)}" if docs else ""))
+    if a["smd"]:
+        out.append(f"counted: {a['smd']} SMD ({a['smd_chips']} of them chips), {a['tht']} THT ({a['tht_chips']} of them chips), "
+                   f"{a['panel_hardware']} panel parts, {a['unclear']} unclear")
+    for k, lab in (("unreadable", "can't be read"), ("left_out", "not counted")):
+        L = results.parts(a[k])
+        if L: out.append(f"{lab}: {', '.join(L[:8])}" + (f" and {len(L) - 8} more" if len(L) > 8 else ""))
+    return "\n".join(out)
 
 def is_web(r):
     """a row whose source is a web page, not a repository: repo = the host, sha = sha256 of the page, date = the day it was
@@ -147,19 +170,14 @@ def is_web(r):
 
 def not_counted_reason(r):
     """Why a module page shows no part count (d 10:41 via the data session's 10:45 note): accurate per case."""
-    b, conf = r["comp_basis"].strip(), r["comp_conf"]
-    if COUNTS.search(b) and not b.startswith("gerber"):
+    a = ANSWERS[r["id"]]
+    if a["smd"]:
         return "counted, but from incomplete evidence — see Evidence"
-    if b.startswith("gerber"):
-        h = re.search(r"(\d+) component holes", b)
-        return "not counted — the gerbers only show there are no SMD pads" + (f" ({h.group(1)} component holes)" if h else "")
-    if b.startswith("schematic PDF only"):
-        return "not counted (schematic PDF only — no board file or BOM)"
-    if not b or b.startswith("no "):
-        return "not counted (no KiCad, Eagle or EasyEDA board, iBOM or machine-readable BOM in scope)"
-    if conf == "Stated":
-        return f"not counted — mounting is stated {'on the page' if is_web(r) else 'in the repo'}, not tallied part by part (see Evidence)"
-    return "not counted — see Evidence for why"
+    if a["source"].startswith("gerbers"):
+        return "not counted — the gerbers only show that there are no SMD pads"
+    if a["by"] != "program" and a["answer"]:
+        return "not counted — the mounting was looked up by hand (see Evidence)"
+    return "not counted" + (f" — {a['reason']}" if a["reason"] else "")
 
 def makers_of(r):
     """Split a joined creator string ("Sluisbrinkie + poetaster") into its makers,
@@ -199,7 +217,7 @@ def files_of(r):
     if "gerber" in lay: out.append("gerbers")
     if lay and not any(t in lay for t in ("kicad", "eagle", "gerber")):
         out.append("other layout")
-    if r["bom"] == "y": out.append("bom")
+    if r["bom"] == "y" or bom_files(r): out.append("bom")
     return out
 
 # ---------------------------------------------------------------- html
@@ -485,30 +503,43 @@ def link_name(u):
     from urllib.parse import unquote
     return unquote(u.rstrip("/").split("/")[-1])
 
-# ---- BOM files (d, 2026-09-26 16:07): link the actual BOM files instead of "machine-readable BOM in repo".
-# Same filename rule as data/cards.py (which set bom=y), over the repo file listings in data/trees/.
-BOMF = re.compile(r"(bom|parts?[ _-]?list|bill[ _-]?of[ _-]?materials?|stückliste)[^/]*\.(csv|tsv|txt|md|xlsx?|ods|pdf|html?)$|ibom[^/]*\.html?$", re.I)
-OLD_DIR = re.compile(r"(^|/)(old|obsolete|zzz[^/]*obsolete[^/]*|archive|archived|deprecated|[^/]*backup[^/]*)(/|$)", re.I)
+# ---- the documents of a module: the component program decides which files belong to it and which of them count
+# (data/components/current/module-documents.tsv). This script only links them.
 BOM_ORDER = ["iBOM", "HTML", "CSV", "TSV", "XLSX", "XLS", "ODS", "PDF", "MD", "TXT"]
-# a file in a folder named bom / boms / bill of materials is a BOM whatever its name (WiggisModular psu/.../BOM/psu.csv; d 17:51)
-BOMDIR = re.compile(r"(^|/)(boms?|bill[ _-]?of[ _-]?materials?)$", re.I)
-BOMDIR_EXT = re.compile(r"\.(csv|tsv|txt|md|xlsx?|ods|pdf|html?)$", re.I)
-def is_bom_file(p):
-    if os.path.basename(p).startswith(("~$", ".~lock")):     # Excel / LibreOffice lock files, not BOMs
-        return False
-    return bool(BOMF.search(os.path.basename(p)) or (BOMDIR.search(os.path.dirname(p)) and BOMDIR_EXT.search(p)))
-# what data/html-boms.tsv says an HTML BOM is (iBOM, or a plain HTML table such as an Eagle part list export)
-_htmlkind = None
-def html_kind(path):
-    global _htmlkind
-    if _htmlkind is None:
-        _htmlkind = {}
-        f = os.path.join(ROOT, "data", "html-boms.tsv")
-        if os.path.exists(f):
-            for l in open(f, encoding="utf-8").read().splitlines()[1:]:
-                x = l.split("\t")
-                if len(x) >= 5: _htmlkind[x[3]] = x[4]
-    return _htmlkind.get(path, "")
+_docs = {}
+def documents_of(r, *kinds):
+    """[dict(repo, path, inside, kind, note)]: the documents that count. inside = the file's name in an archive (path is the archive)"""
+    if r["id"] not in _docs:
+        out = []
+        for d in DOCUMENTS.get(r["id"], []):
+            if d["used"] == "no":
+                continue
+            repo, f = d["local_repo"], d["document"]; other = "/".join(f.split("/")[:2])
+            if other != repo and other in _branches() and f.split("!")[0] not in repo_tree(repo):
+                repo, f = other, f[len(other) + 1:]          # git submodules: the board is in a repo of its own (p29)
+            path, _, inside = f.partition("!")
+            kind = "schematic" if d["kind"] == "unknown" and path.lower().endswith((".fzz", ".schdoc", ".epro")) else d["kind"]   # a design file that the program can't open
+            out.append(dict(repo=repo, path=path, inside=inside, kind=kind, note=d["placement_reason"], main=True))
+            for s in results.parts(d.get("sheets") or ""):       # the other sheets of a schematic: the viewer needs them all
+                if not inside: out.append(dict(repo=repo, path=s[len(other) + 1:] if repo == other else s, inside="", kind=kind, note="", main=False))
+        _docs[r["id"]] = out
+    return [d for d in _docs[r["id"]] if d["kind"] in kinds]
+
+def pin_of(r, repo):
+    """the commit whose files the program has read"""
+    for c in results.parts(ANSWERS[r["id"]]["commit"]):
+        if c.rpartition("@")[0] == repo: return c.rpartition("@")[2]
+    return r["sha"] if repo == r["repo"] else repo_branch(repo)
+
+def file_url(repo, path, ref=None):
+    return f"https://github.com/{repo}/blob/{ref or repo_branch(repo)}/{quote(path, safe='/')}"
+
+def rel_path(r, d):
+    """the path as shown: without the module's own folder, with the repo in front if it is another one"""
+    m, p = r["module_dir"], d["path"]
+    if d["repo"] != r["repo"]: return d["repo"] + "/" + p
+    return p[len(m) + 1:] if m not in (".", "") and p.startswith(m + "/") else p
+
 _trees, _branch = {}, {}
 
 def repo_tree(repo):
@@ -517,95 +548,65 @@ def repo_tree(repo):
         _trees[repo] = open(f, encoding="utf-8").read().splitlines() if os.path.exists(f) else []
     return _trees[repo]
 
-def repo_branch(repo):
+def _branches():
     if not _branch:
         for l in open(os.path.join(ROOT, "data", "inventory.tsv"), encoding="utf-8"):
             f = l.rstrip("\r\n").split("\t")
             if len(f) >= 7 and f[1] != "repo":
                 _branch[f[1]] = f[6] or "main"
-    return _branch.get(repo, "main")
+    return _branch
 
-def _norm(x):
-    return re.sub(r"[^a-z0-9]", "", x.lower())
-
-def _bom_stem(path):
-    b = os.path.splitext(os.path.basename(path))[0]
-    return _norm(re.sub(r"(?i)interactive|i?bom|parts[ _-]?list|stückliste|full assembly", "", b))
-
-def _module_keys(r):
-    ks = {_norm(r["module_name"])}
-    m = re.search(r"files=\d+: ([^)]*)\)", r["comp_basis"])
-    if m:
-        ks |= {_norm(os.path.splitext(x.strip())[0]) for x in m.group(1).split(",")}
-    from urllib.parse import unquote
-    ks.add(_norm(os.path.splitext(unquote(r["link"].rstrip("/").split("/")[-1].split("#")[-1]))[0]))
-    ks |= {re.sub(r"v\d+$", "", k) for k in list(ks)}
-    return {k for k in ks if len(k) >= 3}
+def repo_branch(repo):
+    return _branches().get(repo, "main")
 
 # ---- Schematic sources for rows whose schematic is only inside design files (`x`; d, 2026-09-28 05:42: link "whatever
-# filetype contains the schematic" instead of "present in repo"). Chosen from the repo file list, like bom_files.
-SCH_SRC = re.compile(r"\.(kicad_sch|sch|schdoc|dch|fzz|epro|easyeda)$", re.I)
-SCH_SKIP = re.compile(r"(^|/)(_autosave-|~)|-backups/|-(cache|rescue)\.|(^|/)\.|(^|/)(_?archive|old|obsolete|deprecated)(/|$)", re.I)
-SCH_ZIP = re.compile(r"kicad|eagle|easyeda|diptrace|source|design|project", re.I)
-SCH_NOTZIP = re.compile(r"gerb|gbr|panel|faceplate|jlc|pcbway|fab|cam|drill|stl|step|bom|library|lib", re.I)
-def schematic_sources(r, shared):
-    """[(path, label)] for an `x` row: the files that hold its schematic, or [] when none can be located."""
-    d = r["module_dir"]
-    if d.lower().endswith(".zip") and d in repo_tree(r["repo"]):    # the module is a zip (Erica DIY kits, GMSN Pure)
-        return [(d, "zip")]
-    tree = [p for p in repo_tree(r["repo"]) if d in (".", "") or p.startswith(d + "/")]
-    tree = [p for p in tree if not SCH_SKIP.search(p)]
-    c = [p for p in tree if SCH_SRC.search(p)]
-    # EasyEDA exports: JSON named as a schematic (Schematic_*.json, *sch*.json)
-    c += [p for p in tree if p.lower().endswith(".json") and re.search(r"(^|[/_ -])sch(ematic)?", p, re.I)]
-    if shared:
-        ks = _module_keys(r)
-        near = lambda p: (st := _norm(os.path.splitext(os.path.basename(p))[0])) and any(k == st or (len(k) >= 5 and len(st) >= 4 and (k in st or st in k)) for k in ks)
-        c = [p for p in c if near(p)]
-        exact = [p for p in c if _norm(os.path.splitext(os.path.basename(p))[0]) in ks]
-        c = exact or c                     # "minion" should not also take "midi_minion"
-    # a KiCad 5 .sch next to a .kicad_sch of the same name is the pre-conversion copy
-    c = [p for p in c if not (p.lower().endswith(".sch") and p[:-4] + ".kicad_sch" in c)]
-    real = [p for p in c if not re.search(r"panel|faceplate", os.path.basename(p), re.I)]
-    c = real or c
-    if not c:   # last resort: a zip that says it holds design sources
-        c = [p for p in tree if p.lower().endswith(".zip") and SCH_ZIP.search(os.path.basename(p)) and not SCH_NOTZIP.search(os.path.basename(p))]
-    names = set(tree)
-    def label(p):
-        x, stem, folder = p.rsplit(".", 1)[-1].lower(), p.rsplit(".", 1)[0], os.path.dirname(p)
-        if x == "kicad_sch": return "KiCad 6+"
-        if x == "sch":
-            if stem + ".brd" in names: return "Eagle"
-            if any(q.startswith(folder + "/" if folder else "") and q.endswith((".pro", ".kicad_pcb", ".kicad_pro", "-cache.lib")) and os.path.dirname(q) == folder for q in names): return "KiCad 5"
-            lay = (r.get("layout") or "").lower()
-            return "Eagle" if "eagle" in lay and "kicad" not in lay else "KiCad 5" if "kicad" in lay and "eagle" not in lay else ".sch"
-        return {"schdoc": "Altium", "dch": "DipTrace", "fzz": "Fritzing", "epro": "EasyEDA Pro", "easyeda": "EasyEDA",
-                "json": "EasyEDA", "zip": "zip"}.get(x, x)
-    c.sort(key=lambda p: (p.count("/"), p.lower()))
-    return [(p, label(p)) for p in c]
+# filetype contains the schematic" instead of "present in repo").
+def schematic_sources(r):
+    """[(document, label)] for an `x` row: the files that hold its schematic, or [] when none can be located."""
+    m = r["module_dir"]
+    if m.lower().endswith(".zip") and m in repo_tree(r["repo"]):    # the module is a zip (Erica DIY kits, GMSN Pure)
+        return [(dict(repo=r["repo"], path=m, inside="", kind="archive", note="", main=True), "zip")]
+    out = []
+    for d in documents_of(r, "schematic"):
+        if any(d["repo"] == q["repo"] and d["path"] == q["path"] for q, _ in out): continue      # two sheets in one archive
+        out.append((d, schematic_label(r, d)))
+    out.sort(key=lambda x: (not x[0]["main"], x[0]["path"].count("/"), x[0]["path"].lower()))
+    return out
 
-def schematic_cell(r, shared):
+def schematic_label(r, d):
+    p = d["path"]; x, stem, folder = p.rsplit(".", 1)[-1].lower(), p.rsplit(".", 1)[0], os.path.dirname(p)
+    names = set(repo_tree(d["repo"]))
+    if x == "kicad_sch": return "KiCad 6+"
+    if x == "sch":
+        if stem + ".brd" in names: return "Eagle"
+        if any(q.startswith(folder + "/" if folder else "") and q.endswith((".pro", ".kicad_pcb", ".kicad_pro", "-cache.lib")) and os.path.dirname(q) == folder for q in names): return "KiCad 5"
+        lay = (r.get("layout") or "").lower()
+        return "Eagle" if "eagle" in lay and "kicad" not in lay else "KiCad 5" if "kicad" in lay and "eagle" not in lay else ".sch"
+    return {"schdoc": "Altium", "dch": "DipTrace", "fzz": "Fritzing", "epro": "EasyEDA Pro", "easyeda": "EasyEDA",
+            "json": "EasyEDA", "zip": "zip"}.get(x, x)
+
+def schematic_cell(r):
     if r["schematic"] != "x":
         return link_or_text(r["schematic"])
-    src = schematic_sources(r, shared)
-    viewer = kicanvas_box(r, shared) and any(p.endswith(".kicad_sch") for p, _ in src)
+    src = schematic_sources(r)
+    viewer = kicanvas_box(r) and any(d["path"].endswith(".kicad_sch") for d, _ in src)
     if not src:
         return 'inside the design files <span class="mute small">(no single schematic file located)</span>'
     if viewer:
         # d 21:47: the viewer box above already lists its files; list only what it doesn't show (KiCad 5 / other
         # formats, same-named sheets it had to skip). Nothing left -> "" and the page drops the Schematic box.
-        listed = set(kicanvas_listed(r, shared)[0])
-        src = [(p, lab) for p, lab in src if p not in listed]
+        listed = {(d["repo"], d["path"]) for d in kicanvas_listed(r)[0]}
+        src = [(d, lab) for d, lab in src if (d["repo"], d["path"]) not in listed]
         if not src:
             return ""
-    items = [f'<a href="{e(gh_blob(r, p))}">{e(p)}</a> <span class="mute small">{e(lab)}</span>' for p, lab in src[:4]]
+    items = [f'<a href="{e(file_url(d["repo"], d["path"]))}">{e(d["path"] if d["repo"] == r["repo"] else rel_path(r, d))}</a> <span class="mute small">{e(lab)}</span>' for d, lab in src[:4]]
     more = f'<br><span class="mute small">+{len(src) - 4} more in the <a href="{e(r["link"])}">source folder</a></span>' if len(src) > 4 else ""
     head = ('inside the design files — <a href="#kicanvas">open in the viewer above</a><br>'   # the viewer box sits above Schematic (d 08:45)
             '<span class="mute small">Also in the repo, not shown in the viewer:</span>' if viewer
             else 'inside the design files (no PDF or image)') + "<br>"
     return head + "<br>".join(items) + more
 
-def schematic_short(r, shared):
+def schematic_short(r):
     """Key-facts version of schematic_cell (d 10:22): for an `x` row, the head text and the source formats, no file links
     ('inside the design files (no PDF or image) · Eagle'); the Schematic box in the main column keeps the links."""
     u = r["schematic"]
@@ -614,51 +615,46 @@ def schematic_short(r, shared):
         x = n.rsplit(".", 1)[1].upper() if "." in n and len(n.rsplit(".", 1)[1]) <= 4 else ""
         return f'<a href="{e(u)}">{e(n if x else short_url(u, 60))}</a>' + (f' <span class="mute small">{e(x)}</span>' if x else "")
     if u != "x":
-        return schematic_cell(r, shared)
-    src = schematic_sources(r, shared)
+        return schematic_cell(r)
+    src = schematic_sources(r)
     if not src:
         return 'inside the design files <span class="mute small">(no single schematic file located)</span>'
-    viewer = kicanvas_box(r, shared) and any(p.endswith(".kicad_sch") for p, _ in src)
+    viewer = kicanvas_box(r) and any(d["path"].endswith(".kicad_sch") for d, _ in src)
     head = 'inside the design files — <a href="#kicanvas">open in the viewer</a>' if viewer else "inside the design files (no PDF or image)"   # sidebar: no direction
     labs = list(dict.fromkeys(lab for _, lab in src))
     return head + ' <span class="mute small">·</span> ' + e(", ".join(labs))
 
-def bom_files(r, shared):
-    """BOM files for a bom=y row. A BOM path named in comp_basis wins; a folder with only this module gives all
-    its BOMs; a folder shared with other modules gives only BOMs whose name matches this module or its board
-    file (none rather than a wrong one). BOMs under old/obsolete/archive dirs are dropped when others exist."""
-    if r["bom"] != "y":
-        return []
-    d = r["module_dir"]
-    c = [p for p in repo_tree(r["repo"]) if (d == "." or p.startswith(d + "/")) and is_bom_file(p)]
-    cur = [p for p in c if not OLD_DIR.search(p)]
-    c = cur or c
-    # the detector's remarks about backup copies name files too; those are not this row's BOMs (Moduleur VCO, 2026-12-22)
-    basis = re.sub(r"; (?:backup|autosave) [^;]*", "", r["comp_basis"])
-    named = [p for p in c if p in basis or os.path.basename(p) in basis]
-    if named:
-        return named
-    if not shared:
-        return c
-    ks = _module_keys(r)
-    return [p for p in c if (st := _bom_stem(p)) and any(k == st or (len(k) >= 5 and len(st) >= 4 and (k in st or st in k)) for k in ks)]
+def bom_files(r):
+    """the BOMs of this module, each file once: [document]"""
+    out = {}
+    for d in documents_of(r, "BOM", "iBOM"):
+        if (d["repo"], d["path"]) in out: out[d["repo"], d["path"]]["inside"] += ", " + d["inside"]
+        else: out[d["repo"], d["path"]] = dict(d)
+    return sorted(out.values(), key=lambda d: (BOM_ORDER.index(bom_label(d)) if bom_label(d) in BOM_ORDER else 99, d["path"].lower()))
 
-def bom_label(path):
-    b = os.path.basename(path).lower()
-    if "ibom" in b or b.endswith((".html", ".htm")):
-        k = html_kind(path)
-        return "HTML" if k and "ibom" not in k.lower() else "iBOM"
-    return os.path.splitext(b)[1].lstrip(".").upper()
+def bom_label(d):
+    if d["inside"]: return "ZIP"
+    if d["kind"] == "iBOM": return "iBOM"
+    x = os.path.splitext(d["path"].lower())[1].lstrip(".").upper()
+    return "HTML" if x == "HTM" else x
 
-def bom_url(r, path, page=True):
+def bom_url(d, page=True):
     """page=False: always the GitHub file page (for an iBOM that shows its source code)."""
-    enc = quote(path, safe="/")
-    blob = f"https://github.com/{r['repo']}/blob/{repo_branch(r['repo'])}/{enc}"
-    if page and bom_label(path) == "iBOM":
+    blob = file_url(d["repo"], d["path"])
+    if page and bom_label(d) == "iBOM":
         # GitHub shows HTML as source. htmlpreview renders it in the browser so the iBOM runs; githack was
         # dropped because it shows an "External Content Notice" interstitial on first visit (d 16:27).
         return "https://htmlpreview.github.io/?" + blob
     return blob
+
+def same_file(d):
+    """does an added link lead to this document? The link can name a branch or a commit"""
+    from urllib.parse import unquote
+    def test(u):
+        u = unquote(re.sub(r"^https://htmlpreview\.github\.io/\?", "", u)).split("#")[0]
+        m = re.match(r"https://github\.com/([^/]+/[^/]+)/blob/[^/]+/(.+)$", u)
+        return bool(m) and (m.group(1), m.group(2)) == (d["repo"], d["path"])
+    return test
 
 _bomlinks = None
 def bom_links(r):
@@ -678,69 +674,61 @@ def bom_links(r):
                 if x[2] == "md":
                     note += " (BOM table inside)"
                 _bomlinks.setdefault(x[0], []).append((label, x[1], note))
-    return _bomlinks.get(r["id"], [])
+    files = [same_file(d) for d in bom_files(r)]           # each file only once
+    return [x for x in _bomlinks.get(r["id"], []) if not any(same(x[1]) for same in files)]
 
-# ---- BOMs generated by the data session from the row's own KiCad files (d 2026-09-28 19:01-19:24, data/derive_bom.py):
-# data/derived-boms/<id>.tsv (schematic) and <id>-board.tsv (board, only where the two disagree). Label them as made by
-# this project, never as the designer's BOM; show the WARNING basis where the schematic and board disagree (d: "include
-# links to view both versions. add a warning too"). The `bom` column is unchanged (it means "the repo ships a BOM"), so
-# the Files chip stays for real files only. The site serves its own copy (docs/derived-boms/), so nothing depends on
-# the working branch staying around.
-_derived = None
-def derived_boms(r):
-    """[(source 'schematic'|'board', repo path, warning or '')]"""
-    global _derived
-    if _derived is None:
-        _derived = {}
-        f = os.path.join(ROOT, "data", "bom-links.tsv")
-        if os.path.exists(f):
-            for l in open(f, encoding="utf-8"):
-                x = l.rstrip("\n").split("\t")
-                if len(x) < 4 or not x[2].startswith("generated from "):
-                    continue
-                m = re.search(r"/(data/derived-boms/[^/?#]+\.tsv)$", x[1])
-                if not m or not os.path.exists(os.path.join(ROOT, m.group(1))):
-                    continue
-                w = re.match(r"WARNING: schematic and board disagree - (.*?)\. Two BOMs are linked", x[3])
-                _derived.setdefault(x[0], []).append((x[2].split(" ")[-1], m.group(1), w.group(1) if w else ""))
-        for v in _derived.values():
-            v.sort(key=lambda t: t[0] != "schematic")
-    return _derived.get(r["id"], [])
+# ---- BOMs that the component program generated from the maker's boards and schematics, for modules without a usable BOM of the
+# maker (data/components/current/generated-boms/<id>/). Label them as made by this project, never as the designer's BOM (d
+# 2026-09-28 19:01-19:24), and warn where schematic and board disagree. The site serves its own copy, with the columns a builder
+# needs; the link leads to the full file in the repo.
+GEN_COLS = ["count", "references", "value", "footprint", "component_kind", "soldered", "manufacturer", "part_number", "lcsc", "mouser",
+            "digikey", "tayda", "other_order_number", "description", "maker_notes", "tolerance", "voltage", "power", "marks"]
+_generated = {}
+def generated_boms(r):
+    """[dict(path, source 'schematic'|'board', name, rows, only_schematic, only_board)]"""
+    if r["id"] not in _generated:
+        out = []
+        for f in results.parts(GENERATED[r["id"]]["generated_by_program"]):
+            with open(os.path.join(results.CURRENT, f), encoding="utf-8", newline="") as h: rows = list(csv.DictReader(h, delimiter="\t"))   # with CSV quotes
+            split = lambda k: list(dict.fromkeys(x for q in rows for x in results.parts(q[k])))
+            out.append(dict(path=f, source=rows[0]["kind"], name=rows[0]["document"], rows=rows, only_schematic=split("missing_on_boards"), only_board=split("missing_in_schematics")))
+        out.sort(key=lambda d: (d["source"] != "schematic", d["name"].lower()))
+        _generated[r["id"]] = out
+    return _generated[r["id"]]
 
-def derived_blob(path):
-    return f"https://github.com/daaaaaaaaaniel/my-awesome-eurorack/blob/website/{path}"
+def generated_blob(d):
+    return f"{REPO_URL}/blob/website/data/components/current/{quote(d['path'], safe='/')}"
 
-def derived_warning(r):
-    return next((w for _, _, w in derived_boms(r) if w), "")
+def generated_disagree(r):
+    """what the schematic and the board don't have in common: (only in the schematic, only on the board)"""
+    G = generated_boms(r)
+    return [list(dict.fromkeys(re.sub(r"\s*\[[^\]]*\]$", "", x) for d in G for x in d[k])) for k in ("only_schematic", "only_board")]
 
-def derived_lines(r):
-    out = []
-    for src, path, w in derived_boms(r):
-        out.append(f'<a href="{e(derived_blob(path))}">generated from the {src}</a> <span class="mute small">made by this site from '
-                   f'the KiCad {src}, not the designer\'s BOM' + (' · <b>schematic and board disagree</b>' if w else "") + '</span>')
+def generated_lines(r):
+    warn = any(generated_disagree(r)); G = generated_boms(r); out = []
+    for d in G:
+        name = f' {e(os.path.basename(d["name"].split("!")[-1]))}' if sum(x["source"] == d["source"] for x in G) > 1 else ""
+        out.append(f'<a href="{e(generated_blob(d))}">generated from the {d["source"]}{name}</a> <span class="mute small">made by this site from '
+                   f'the maker\'s {d["source"]}, not the designer\'s BOM' + (' · <b>schematic and board disagree</b>' if warn else "") + '</span>')
     return out
 
-def bom_cell(r, shared):
+def bom_cell(r):
     extra = bom_links(r)
-    files = bom_files(r, shared)
-    gen = derived_lines(r)
-    if gen and not files and not extra:
-        return "<br>".join(gen)
-    if extra and not files:
-        return "<br>".join([f'<a href="{e(u)}">{e(lab)}</a> <span class="mute small">{e(n)}</span>' for lab, u, n in extra] + gen)
-    if not files:
-        if is_web(r) and r["bom"] == "y": return "on the web page (not a machine-readable file)"
-        return "machine-readable BOM in repo" if r["bom"] == "y" else nd("none found" if r["bom"] == "-" else "")
-    files = sorted(files, key=lambda p: (BOM_ORDER.index(bom_label(p)) if bom_label(p) in BOM_ORDER else 99, p.lower()))
-    d = r["module_dir"]
-    rel = lambda p: p[len(d) + 1:] if d != "." and p.startswith(d + "/") else p
-    # iBOM: the label opens the interactive page (htmlpreview); "source" beside it is the GitHub file page, a fallback (d 16:21)
-    src = lambda p: f' <a class="small" href="{e(bom_url(r, p, page=False))}" title="GitHub file page (HTML source)">source</a>' if bom_label(p) == "iBOM" else ""
-    lines = [f'<a href="{e(bom_url(r, p))}" title="{e(p)}">{e(bom_label(p))}</a>{src(p)} <span class="mute small">{e(rel(p))}</span>' for p in files[:10]]
+    files = bom_files(r)
+    lines = []
+    for d in files[:10]:
+        lab, name = bom_label(d), rel_path(r, d) + (f' ({d["inside"]})' if d["inside"] else "")
+        # iBOM: the label opens the interactive page (htmlpreview); "source" beside it is the GitHub file page, a fallback (d 16:21)
+        src = f' <a class="small" href="{e(bom_url(d, page=False))}" title="GitHub file page (HTML source)">source</a>' if lab == "iBOM" else ""
+        lines.append(f'<a href="{e(bom_url(d))}" title="{e(d["path"])}">{e(lab)}</a>{src} <span class="mute small">{e(name)}</span>')
     lines += [f'<a href="{e(u)}">{e(lab)}</a> <span class="mute small">{e(n)}</span>' for lab, u, n in extra]
     if len(files) > 10:
         lines.append(f'<span class="mute small">+{len(files) - 10} more in the <a href="{e(r["link"])}">source folder</a></span>')
-    return "<br>".join(lines + gen)
+    lines += generated_lines(r)
+    if lines:
+        return "<br>".join(lines)
+    if is_web(r) and r["bom"] == "y": return "on the web page (not a machine-readable file)"
+    return "in the repo, but no single file located" if r["bom"] == "y" else nd("none found" if r["bom"] == "-" else "")
 
 # ---- BOM box (d, 2026-09-28 17:51): every BOM file of the module, shown in the page on request (BOM_JS)
 BOM_KIND = {"iBOM": "html", "HTML": "html", "CSV": "csv", "TSV": "tsv", "TXT": "txt", "MD": "md",
@@ -749,16 +737,13 @@ BOM_KIND = {"iBOM": "html", "HTML": "html", "CSV": "csv", "TSV": "tsv", "TXT": "
 def gh_raw(u):
     return re.sub(r"^https://github\.com/([^/]+)/([^/]+)/blob/", r"https://raw.githubusercontent.com/\1/\2/", u)
 
-def bom_items(r, shared):
+def bom_items(r):
     """[(label, name, kind or '', fetch url, page url, host)] - kind '' = link only (zip, Mouser cart ...)."""
     out = []
-    d = r["module_dir"]
-    rel = lambda p: p[len(d) + 1:] if d not in (".", "") and p.startswith(d + "/") else p
-    files = sorted(bom_files(r, shared), key=lambda p: (BOM_ORDER.index(bom_label(p)) if bom_label(p) in BOM_ORDER else 99, p.lower()))
-    for p in files:
-        lab = bom_label(p)
-        raw = f"https://raw.githubusercontent.com/{r['repo']}/{r['sha'] or repo_branch(r['repo'])}/{quote(p, safe='/')}"
-        out.append((lab, rel(p), BOM_KIND.get(lab, ""), raw, bom_url(r, p, page=False), "GitHub"))
+    for d in bom_files(r):
+        lab = bom_label(d)
+        raw = f"https://raw.githubusercontent.com/{d['repo']}/{pin_of(r, d['repo'])}/{quote(d['path'], safe='/')}"
+        out.append((lab, rel_path(r, d) + (f' ({d["inside"]})' if d["inside"] else ""), BOM_KIND.get(lab, ""), raw, bom_url(d, page=False), "GitHub"))
     for lab, u, note in bom_links(r):
         host = "GitHub" if u.startswith("https://github.com/") else u.split("//", 1)[-1].split("/", 1)[0]
         kind, raw = BOM_KIND.get(lab.split(" ")[0], ""), gh_raw(u)
@@ -773,25 +758,25 @@ def bom_items(r, shared):
         name = link_name(u) if u.startswith("https://github.com/") else (host if host == "Google Sheets" else f"{lab} on {host}")
         tag = "sheet" if host == "Google Sheets" else lab.split(" ")[0] if not u.startswith("https://github.com/") else lab
         out.append((tag, name, kind, raw, u, host))
-    for src, path, w in derived_boms(r):
-        out.append(("TSV", f"Generated from the {src}", "tsv", "../../derived-boms/" + os.path.basename(path), derived_blob(path), "GitHub"))
+    for d in generated_boms(r):
+        out.append(("TSV", f"Generated from the {d['source']} {os.path.basename(d['name'].split('!')[-1])}", "tsv", "../../" + quote(d["path"]), generated_blob(d), "GitHub"))
     return out
 
-def derived_note(r):
-    d = derived_boms(r)
-    if not d:
+def generated_note(r):
+    G = generated_boms(r)
+    if not G:
         return ""
-    w = derived_warning(r)
-    note = ('<p class="small bomgen"><b>Generated BOM' + ("s" if len(d) > 1 else "") + ':</b> made by this site from the module\'s own '
-            'KiCad files at the pinned commit, not a BOM published by the designer. Values, footprints and any part-number fields are '
+    note = ('<p class="small bomgen"><b>Generated BOM' + ("s" if len(G) > 1 else "") + ':</b> made by this site from the maker\'s own '
+            'design files at the pinned commit, not a BOM published by the designer. Values, footprints and any part numbers are '
             'as the designer entered them in the files; prices or stock figures there may be out of date.</p>')
-    if w:
-        note += (f'<p class="small bomwarn">⚠ <b>The schematic and the board disagree</b> — {e(w)}. '
-                 'Both versions are listed: one generated from the schematic, one from the board.</p>')
+    a, b = generated_disagree(r); some = lambda L: ", ".join(L[:12]) + (f" and {len(L) - 12} more" if len(L) > 12 else "")
+    if a or b:
+        w = "; ".join(x for x in (f"only in the schematic: {some(a)}" if a else "", f"only on the board: {some(b)}" if b else "") if x)
+        note += f'<p class="small bomwarn">⚠ <b>The schematic and the board disagree</b> — {e(w)}.</p>'
     return note
 
-def bom_box(r, shared):
-    items = bom_items(r, shared)
+def bom_box(r):
+    items = bom_items(r)
     if not any(k for _, _, k, _, _, _ in items):
         return ""
     lis = "".join(
@@ -803,8 +788,8 @@ def bom_box(r, shared):
     n = sum(1 for x in items if x[2])
     return (f'<section class="box bomb" id="bom" data-sheetjs="../../bom-sheet.js?v={_h(BOM_WORKER_JS)}"><h2>BOM <span class="count">({len(items)})</span></h2>'
             f'<button type="button" class="kcbtn bombtn">Show the BOM{"" if n == 1 else " (first file)"}</button>'
-            f'<p class="small mute bomhelp">Loads the file from {"this site" if all(x[3].startswith("../../derived-boms/") for x in items) else "GitHub" if all(x[5] == "GitHub" and not x[3].startswith("../../derived-boms/") for x in items) else "its source"} and shows it here. '
-            f'Click a file to switch; ↗ opens the original.</p>{derived_note(r)}<ul class="bomfiles">{lis}</ul>'
+            f'<p class="small mute bomhelp">Loads the file from {"this site" if all(x[3].startswith("../../generated-boms/") for x in items) else "GitHub" if all(x[5] == "GitHub" and not x[3].startswith("../../generated-boms/") for x in items) else "its source"} and shows it here. '
+            f'Click a file to switch; ↗ opens the original.</p>{generated_note(r)}<ul class="bomfiles">{lis}</ul>'
             f'<p class="bomstatus small"></p><div class="bomview"></div></section>'
             f'<script type="module" src="../../bom.js?v={_h(BOM_JS)}"></script>')
 
@@ -1093,59 +1078,44 @@ def kicad_version(repo, path):
         _kcver.setdefault(("", ""), 0)
     return _kcver.get((repo, path))
 
-def kicad_files(r, shared):
-    """(schematics, boards the viewer can draw, boards it cannot) for a row, mirroring bom_files' scoping."""
-    d = r["module_dir"]
-    t = [p for p in repo_tree(r["repo"]) if (d == "." or p.startswith(d + "/")) and p.endswith((".kicad_pcb", ".kicad_sch"))]
-    t = [p for p in t if not OLD_DIR.search(p)] or t
-    t = [p for p in t if not re.search(r"(^|/)_autosave-|-backups/", p)]   # KiCad autosave / backup copies
-    pcb, sch = [p for p in t if p.endswith(".kicad_pcb")], [p for p in t if p.endswith(".kicad_sch")]
-    named = [p for p in pcb if os.path.basename(p) in r["comp_basis"]]
-    ks = _module_keys(r)
-    near = lambda p: (st := _norm(os.path.splitext(os.path.basename(p))[0])) and any(k == st or (len(k) >= 5 and len(st) >= 4 and (k in st or st in k)) for k in ks)
-    if named:
-        pcb = named
-    elif shared:
-        pcb = [p for p in pcb if near(p)]
-    if pcb:
-        dirs = {os.path.dirname(p) for p in pcb}
-        sch = [x for x in sch if os.path.dirname(x) in dirs] or ([] if shared else sch)
-    elif shared:
-        sch = [x for x in sch if near(x)]
-    stems = {p[:-len(".kicad_pcb")] for p in pcb}
-    sch.sort(key=lambda x: (x[:-len(".kicad_sch")] not in stems, x.count("/"), x.lower()))   # root sheet first
-    pcb.sort(key=lambda p: ("panel" in p.lower(), p.lower()))
-    ok = [p for p in pcb if KC_MIN <= (kicad_version(r["repo"], p) or 0) <= KC_MAX]
-    return sch[:16], ok[:3], [p for p in pcb if p not in ok]
+def kicad_files(r):
+    """(schematics, boards the viewer can draw, boards it cannot): the documents that count and are KiCad files of their own"""
+    mine = lambda kind, x: [d for d in documents_of(r, kind) if d["path"].endswith(x) and not d["inside"]]
+    pcb, sch = mine("board", ".kicad_pcb"), mine("schematic", ".kicad_sch")
+    stems = {d["path"][:-len(".kicad_pcb")] for d in pcb}
+    sch.sort(key=lambda d: (not d["main"], d["path"][:-len(".kicad_sch")] not in stems, d["path"].count("/"), d["path"].lower()))   # main sheet first
+    pcb.sort(key=lambda d: d["path"].lower())
+    ok = [d for d in pcb if KC_MIN <= (kicad_version(d["repo"], d["path"]) or 0) <= KC_MAX]
+    return sch[:16], ok[:3], [d for d in pcb if d not in ok]
 
 def why_old(r, old):
-    v = {kicad_version(r["repo"], p) for p in old}
+    v = {kicad_version(d["repo"], d["path"]) for d in old}
     if None in v or 0 in v or (min(v) < KC_MIN and max(v) > KC_MAX): return "the viewer can't show this board file."
     if max(v) > KC_MAX: return "saved by a newer KiCad version than the viewer can read."
     return "KiCad 5 or older board file; the viewer reads KiCad 6 and newer."
 
-def kicanvas_listed(r, shared):
+def kicanvas_listed(r):
     """The files the viewer box lists. KiCanvas keys loaded files by basename: a second file with the same name
     would collide, so only the first is kept."""
-    sch, ok, old = kicad_files(r, shared)
+    sch, ok, old = kicad_files(r)
     seen, files = set(), []
-    for p in sch + ok:
-        if os.path.basename(p) not in seen:
-            seen.add(os.path.basename(p)); files.append(p)
+    for d in sch + ok:
+        if os.path.basename(d["path"]) not in seen:
+            seen.add(os.path.basename(d["path"])); files.append(d)
     return files, old
 
-def kicanvas_box(r, shared):
-    files, old = kicanvas_listed(r, shared)
+def kicanvas_box(r):
+    files, old = kicanvas_listed(r)
     if not files:
         return ""
-    br = repo_branch(r["repo"])
-    raw = lambda p: f"https://raw.githubusercontent.com/{r['repo']}/{br}/{quote(p, safe='/')}"
-    ns, nb = sum(p.endswith(".kicad_sch") for p in files), sum(p.endswith(".kicad_pcb") for p in files)
+    raw = lambda d: f"https://raw.githubusercontent.com/{d['repo']}/{repo_branch(d['repo'])}/{quote(d['path'], safe='/')}"
+    page_ = lambda d: file_url(d["repo"], d["path"])
+    ns, nb = sum(d["path"].endswith(".kicad_sch") for d in files), sum(d["path"].endswith(".kicad_pcb") for d in files)
     what = " and ".join(x for x in [f"{ns} schematic sheet{'s' if ns != 1 else ''}" if ns else "",
                                      f"{nb} board{'s' if nb != 1 else ''}" if nb else ""] if x)
-    items = "".join(f'<li><a class="kcfile small" href="{e(gh_blob(r, p))}" data-raw="{e(raw(p))}">{e(p)}</a> '
-                    f'<a class="kcgh small mute" href="{e(gh_blob(r, p))}" title="Open on GitHub">↗</a><span class="kcerr small"></span></li>' for p in files)
-    skip = (f'<p class="small mute">Not shown: {", ".join(e(os.path.basename(p)) for p in old[:4])}{" …" if len(old) > 4 else ""}'
+    items = "".join(f'<li><a class="kcfile small" href="{e(page_(d))}" data-raw="{e(raw(d))}">{e(d["path"])}</a> '
+                    f'<a class="kcgh small mute" href="{e(page_(d))}" title="Open on GitHub">↗</a><span class="kcerr small"></span></li>' for d in files)
+    skip = (f'<p class="small mute">Not shown: {", ".join(e(os.path.basename(d["path"])) for d in old[:4])}{" …" if len(old) > 4 else ""}'
             f' — {why_old(r, old)}</p>') if old else ""
     return (f'<div class="box kc" id="kicanvas"><h2>Schematic &amp; board viewer</h2>'
             f'<button type="button" class="kcbtn">Open {what} in KiCanvas</button>'
@@ -1410,7 +1380,7 @@ function writeURL(){const p=new URLSearchParams();if(state.q)p.set("q",state.q);
 const facetDefault={maker:"name"};
 // fixed value order (d 05:54): SMT grades in the audit's order; part-number kinds a-z, never by count (they rank equal)
 const SMTSHORT={"Parts identified":"parts identified","Placement-ready":"placement-ready","Needs footprint cleanup":"needs cleanup","No SMD parts":"no SMD","Not classified":"not classified"};
-const FIXED={smt:["Parts identified","Placement-ready","Needs footprint cleanup","No SMD parts","Not classified","Not checked"]};
+const FIXED={smt:["Parts identified","Placement-ready","Needs footprint cleanup","No SMD parts","Not checked"]};
 function facetHTML(name,key,counts){const by=state.fsort[name]||facetDefault[name]||"count";
  const vals=FIXED[name]?[...FIXED[name].filter(v=>counts.has(v)),...[...counts.keys()].filter(v=>!FIXED[name].includes(v)).sort()]:[...counts.keys()].sort((a,b)=>by==="name"?a.localeCompare(b):counts.get(b)-counts.get(a)||a.localeCompare(b));
  return vals.map(v=>`<label><input type="checkbox" value="${esc(v)}" ${state[key].has(v)?"checked":""}><span>${esc(v)}</span><span class="n">${counts.get(v)}</span></label>`).join("");}
@@ -1446,7 +1416,7 @@ function card(r){const meta=[r.hpt&&r.hpt!=="?"?r.hpt:"",r.parts==null?"":r.part
 const TH=(p,d)=>"https://wsrv.nl/?url="+encodeURIComponent(/^https?:/.test(p)?p:"https://raw.githubusercontent.com/"+p)+(/\.(svg|ai)$/i.test(p)?"&trim=10&bg=d6d2c8":"")+"&w=56&h=64&fit=inside"+(/\.(svg|ai)$/i.test(p)?"":"&we")+"&output=webp&q=75"+(d>1?"&dpr=2":"");
 function pic(r){return r.ph?`<a href="m/${r.slug}/" tabindex="-1"><img loading="lazy" decoding="async" alt="" src="${TH(r.ph,1)}" srcset="${TH(r.ph,1)} 1x, ${TH(r.ph,2)} 2x" onerror="this.remove()"></a>`:"";}
 function table(list){const h=[["img",""],["name","Module"],["maker","Maker"],["type","Type"],["mount","Mounting"],["smt","SMT"],["hp","HP"],["parts","Parts"],["files","Files"],["license","License"],["date","Date"]];
- return `<table class="list"><thead><tr>${h.map(([k,l])=>`<th data-k="${k}" ${state.sort===k?`data-dir="${state.dir}"`:""}>${l}</th>`).join("")}</tr></thead><tbody>${list.map(r=>`<tr><td class="im">${pic(r)}</td><td><a href="m/${r.slug}/">${esc(r.name)}</a>${r.proto?` <span class="chip warn">${r.proto==="X"?"prototype":"prototype?"}</span>`:""}</td><td>${makerLinks(r)}</td><td>${esc(r.type)}</td><td>${r.components?esc(r.components):'<span class="nd">n/d</span>'}</td><td class="small nw" title="${esc(r.smt+(r.pn.length?" ("+r.pn[0]+" part numbers)":"")+(r.smt==="Not checked"?": no KiCad board or placement file to read":""))}">${r.smt==="Not checked"?'<span class="nd">not checked</span>':esc(SMTSHORT[r.smt]||r.smt)}</td><td class="num">${r.hpt&&r.hpt!=="?"?esc(r.hpt):r.hpt==="?"?'<span class="nd" title="panel files present, HP not determined">?</span>':'<span class="nd">—</span>'}</td><td class="num" title="${r.parts==null?"":r.pp==null?"board parts only; panel hardware not counted":"includes "+r.pp+" panel parts"}">${r.parts==null?'<span class="nd">—</span>':r.parts+(r.pooled?'<span class="mute" title="summed over several board files in the folder — variants may be pooled">*</span>':'')}</td><td>${r.files.join(", ")}</td><td>${r.licchips||(r.license?esc(r.license):'<span class="nd">n/d</span>')}</td><td class="mute">${r.pg?`<span title="from a web page (fetched ${esc(r.pg)}): no commit date">—</span>`:esc(r.date)||"—"}</td></tr>`).join("")}</tbody></table>`;}
+ return `<table class="list"><thead><tr>${h.map(([k,l])=>`<th data-k="${k}" ${state.sort===k?`data-dir="${state.dir}"`:""}>${l}</th>`).join("")}</tr></thead><tbody>${list.map(r=>`<tr><td class="im">${pic(r)}</td><td><a href="m/${r.slug}/">${esc(r.name)}</a>${r.proto?` <span class="chip warn">${r.proto==="X"?"prototype":"prototype?"}</span>`:""}</td><td>${makerLinks(r)}</td><td>${esc(r.type)}</td><td>${r.components?esc(r.components):'<span class="nd">n/d</span>'}</td><td class="small nw" title="${esc(r.smt+(r.pn.length?" ("+r.pn[0]+" part numbers)":"")+(r.smt==="Not checked"?": no readable board or placement file":""))}">${r.smt==="Not checked"?'<span class="nd">not checked</span>':esc(SMTSHORT[r.smt]||r.smt)}</td><td class="num">${r.hpt&&r.hpt!=="?"?esc(r.hpt):r.hpt==="?"?'<span class="nd" title="panel files present, HP not determined">?</span>':'<span class="nd">—</span>'}</td><td class="num" title="${r.parts==null?"":r.pp==null?"board parts only; panel hardware not counted":"includes "+r.pp+" panel parts"}">${r.parts==null?'<span class="nd">—</span>':r.parts+(r.pooled?'<span class="mute" title="summed over the boards of the module">*</span>':'')}</td><td>${r.files.join(", ")}</td><td>${r.licchips||(r.license?esc(r.license):'<span class="nd">n/d</span>')}</td><td class="mute">${r.pg?`<span title="from a web page (fetched ${esc(r.pg)}): no commit date">—</span>`:esc(r.date)||"—"}</td></tr>`).join("")}</tbody></table>`;}
 // values of the same filter don't narrow each other ("any"); a filter set to "all" does narrow itself
 function recount(){for(const f of REG){const skip=state.mode[f.name]==="all"?null:f.name;const c=new Map();
   for(const r of rows){if(!match(r,false,skip))continue;for(const v of f.getter(r))c.set(v,(c.get(v)||0)+1);}
@@ -1472,101 +1442,77 @@ render();
 })();
 """
 
-# ---- SMT assembly readiness (d 05:54, via the working-branch session's note 2026-09-28-0557). Read-only audit files keyed
-# by row id: data/cpl-rows.tsv (grade per row), cpl-shipped.tsv (designer's placement/BOM files), cpl-audit.tsv (per board).
+# ---- SMT assembly readiness (d 05:54, via the working-branch session's note 2026-09-28-0557): the grade of the whole module from
+# answers.tsv, and the grade of each board from grades.tsv.
 # d's wording rules: part-number kinds rank equal (no LCSC-first order, no "JLCPCB-ready"); say "parts identified", never
-# "assembly-ready"; no-smd is neutral; rows the audit could not read are "not checked", never a negative.
+# "assembly-ready"; no-smd is neutral; rows the program could not read are "not checked", never a negative.
 SMT_LABEL = {"parts-identified": "Parts identified", "cpl-ready": "Placement-ready",
-             "needs-cleanup": "Needs footprint cleanup", "no-smd": "No SMD parts", "unclassified": "Not classified",
-             "no-placements": "No SMD parts"}   # a board with only connectors / panel parts: nothing to place either
-SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No SMD parts", "Not classified", "Not checked"]
+             "needs-cleanup": "Needs footprint cleanup", "no-smd": "No SMD parts"}
+SMT_ORDER = ["Parts identified", "Placement-ready", "Needs footprint cleanup", "No SMD parts", "Not checked"]
 def smt_rank(label):   # a grade the audit adds later sorts after the known ones instead of breaking the build (07:50)
     return SMT_ORDER.index(label) if label in SMT_ORDER else len(SMT_ORDER)
 SMT_SAYS = {"parts-identified": "every SMD part has a part number, and the footprints export a clean placement (CPL) file",
             "cpl-ready": "the footprints export a clean placement (CPL) file; not every SMD part has a part number yet",
             "needs-cleanup": "some footprints need fixing before a placement (CPL) file will list every part",
-            "no-smd": "no surface-mount parts to place on the boards checked",
-            "unclassified": "the designer's placement file lists parts, but no file says which of them are surface-mount"}
-PN_LABEL = {"LCSC": "LCSC", "MPN/SKU": "MPN or SKU", "mixed": "mixed"}
-SMT_ISSUE = {"smd_pads,_no_smd_attr": "{n} footprint(s) have SMD pads but are marked through-hole: fix their type in the footprint library before exporting a CPL (KiCad's SMD-only export drops them)",
-             "no_schematic_link": "{n} SMD part(s) have no schematic link",
-             "bad/duplicate_ref": "{n} part(s) have a missing (REF**) or duplicate reference"}
-_smt = None
-def _smt_load():
-    global _smt
-    if _smt is None:
-        def tsv(n):
-            f = os.path.join(ROOT, "data", n)
-            if not os.path.exists(f):
-                return []
-            return list(csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"))
-        boards = defaultdict(list)
-        for b in tsv("cpl-audit.tsv"):
-            boards[b["id"]].append(b)
-        _smt = ({x["id"]: x for x in tsv("cpl-rows.tsv")}, {x["id"]: x for x in tsv("cpl-shipped.tsv")}, boards)
-    return _smt
+            "no-smd": "no surface-mount parts to place on the boards checked"}
+def pn_kind(r):
+    """which kind of part number the SMD parts have. The kinds rank equal (d, 2026-09-28 05:48)"""
+    L = [g for g in GRADES.get(r["id"], []) if g["grade"] == "parts-identified"]
+    n, lcsc = (sum(int(g[k] or 0) for g in L) for k in ("identified", "lcsc"))
+    return "" if not n else "LCSC" if lcsc >= n else "mixed" if lcsc else "MPN or SKU"
 
 def smt_of(r):
     """(label, part-number kind or '') for the index."""
-    x = _smt_load()[0].get(r["id"])
-    if not x:   # d 08:22: a THT row has no SMD parts by definition, so it is not "not checked" (Mounting column's verdict)
+    g = ANSWERS[r["id"]]["grade"]
+    if not g:   # d 08:22: a THT row has no SMD parts by definition, so it is not "not checked" (Mounting column's verdict)
         return ("No SMD parts" if r["components"] == "THT" else "Not checked"), ""
-    return SMT_LABEL.get(x["grade"], x["grade"]), (PN_LABEL.get(x["part_numbers"], x["part_numbers"]) if x["grade"] == "parts-identified" else "")
+    return SMT_LABEL.get(g, g), pn_kind(r) if g == "parts-identified" else ""
+
+def smt_why_not(r):
+    w = ANSWERS[r["id"]]["grade_reason"]
+    if not w or w == "not available": return "not checked — no board file or placement file to read"
+    if "unreadable" in w: return "not checked — a board file can't be read: " + ", ".join(os.path.basename(x.split(": ")[0]) for x in results.parts(w)[:3])
+    return "not checked — " + w
 
 def smt_cell(r):
-    x = _smt_load()[0].get(r["id"])
-    if not x:
+    g = ANSWERS[r["id"]]["grade"]
+    if not g:
         if r["components"] == "THT":
             return 'No SMD parts <span class="mute small">· from Mounting: every part is through-hole</span>'
-        # only say there is no board when there is none: rows added after the last cpl_audit.py run have one (Myriad, 2026-12-20)
-        return nd("not checked yet" if r["comp_basis"].startswith("kicad footprints") else "not checked — no KiCad board or placement file to read")
+        return nd(smt_why_not(r))
     lab, pn = smt_of(r)
-    src = "from the designer's placement files" if x["source"] == "shipped files" else "from the KiCad board"
-    more = "" if x["grade"] in ("no-smd", "no-placements") else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
+    placed = any(x["placement_files"] for x in GRADES.get(r["id"], []))
+    src = "from the board and the designer's placement files" if placed else "from the board"
+    more = "" if g == "no-smd" else ' · <a href="#smt">details</a>'   # no box for no-smd (d 08:48)
     return (f'{e(lab)}{f" ({e(pn)})" if pn else ""} <span class="mute small">· {src}{more}</span>')
 
 def smt_box(r):
-    rows_, shipped, boards = _smt_load()
-    x = rows_.get(r["id"])
-    if not x or x["grade"] in ("no-smd", "no-placements"):   # d 08:48: nothing to say about assembly when there are no SMD parts
+    g = ANSWERS[r["id"]]["grade"]; boards = [b for b in GRADES.get(r["id"], []) if b["board"] or b["grade"]]
+    if (not g or g == "no-smd") and not any(b["grade"] not in ("", "no-smd") for b in boards):   # d 08:48: nothing to say without SMD parts
         return ""
-    lab, pn = smt_of(r)
-    sha = r.get("sha") or repo_branch(r["repo"])
-    blob = lambda p: f"https://github.com/{r['repo']}/blob/{sha}/{quote(p, safe='/')}"
-    out = [f'<p style="margin:0 0 6px"><b>{e(lab)}</b>{f" ({e(pn)} part numbers)" if pn else ""}: '
-           f'<span class="mute">{e(SMT_SAYS.get(x["grade"], ""))}.</span></p>']
-    live = [b for b in boards.get(r["id"], []) if not b["grade"].startswith("skipped")]
-    smd = sum(int(b["smd"] or 0) for b in live); back = sum(int(b["back_side_smd"] or 0) for b in live)
+    lab, pn = smt_of(r); out = []
+    if g:
+        out.append(f'<p style="margin:0 0 6px"><b>{e(lab)}</b>{f" ({e(pn)} part numbers)" if pn else ""}: <span class="mute">{e(SMT_SAYS.get(g, ""))}.</span></p>')
+    else:
+        out.append(f'<p style="margin:0 0 6px">{nd(smt_why_not(r))}</p>')
+    smd = sum(int(b["smd"] or 0) for b in boards); n = sum(bool(b["grade"]) for b in boards)
     if smd:
-        side = (" — all on the back side (assemblers price bottom-side placement separately)" if back == smd
-                else f", {back} on the back side" if back else ", all on the front")
-        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} on {len(live)} board{"s" if len(live) != 1 else ""}{side}.</p>')
-    sh = shipped.get(r["id"])
-    if sh:
-        files = lambda v: [p.strip() for p in (v or "").split("; ") if p.strip() and not p.strip().startswith("(not this row's board")]
-        pl, bm = files(sh["placement_files"]), files(sh["bom_files"])
-        if pl or bm:
-            li = "".join(f'<li><a href="{e(blob(p))}">{e(p)}</a> <span class="mute small">{k}</span></li>'
-                         for k, ps in (("placement (CPL)", pl), ("BOM", bm)) for p in ps)
-            out.append(f'<p class="small mute" style="margin:6px 0 2px">The designer ships these files for machine assembly:</p><ul class="links">{li}</ul>')
-    if int(x.get("shipped_refs_not_on_board") or 0) > 0:
-        out.append('<p class="small" style="margin:6px 0 0">The placement file may be older than the board: '
-                   f'{int(x["shipped_refs_not_on_board"])} of its references {"is" if int(x["shipped_refs_not_on_board"]) == 1 else "are"} not on the current board.</p>')
-    if x["grade"] == "needs-cleanup":
-        items = []
-        for b in live:
-            for kind, n in re.findall(r"issue\[([^\]]+)\]=(\d+)", b.get("issues") or ""):
-                t = SMT_ISSUE.get(kind, kind + ": {n}").format(n=n)
-                items.append(f'<li>{e(os.path.basename(b["board"]))}: {e(t)}'
-                             + (f'<br><span class="mute small">{e(b["issue_footprints"])}</span>' if b.get("issue_footprints") and kind.startswith("smd_pads") else "") + '</li>')
-        if items:
-            out.append(f'<ul class="links" style="margin-top:6px">{"".join(items)}</ul>')
+        out.append(f'<p class="small" style="margin:0 0 6px">{smd} SMD part{"s" if smd != 1 else ""} on {n} board{"s" if n != 1 else ""}.</p>')
+    say = lambda b: (e(SMT_LABEL.get(b["grade"], b["grade"])) if b["grade"] else nd(b["reason"])) + (f' <span class="mute small">— to improve: {e(b["improve"])}</span>' if b["improve"] and b["grade"] else "")
+    li = [f'<li>{e(b["board"]) if b["board"] else "from the placement files"}: {say(b)}</li>' for b in boards if len(boards) > 1 or b["improve"] and b["grade"]]
+    if li:
+        out.append(f'<ul class="links" style="margin-top:6px">{"".join(li)}</ul>')
+    pl = documents_of(r, "placement file")
+    if pl:
+        why = lambda d: f' <span class="mute small">not used: {e(d["note"])}</span>' if d["note"] else ""
+        out.append('<p class="small mute" style="margin:6px 0 2px">The designer ships these placement files for machine assembly:</p><ul class="links">'
+                   + "".join(f'<li><a href="{e(file_url(d["repo"], d["path"], pin_of(r, d["repo"])))}">{e(d["path"] + (" (" + d["inside"] + ")" if d["inside"] else ""))}</a>{why(d)}</li>' for d in pl) + "</ul>")
     out.append('<p class="small mute" style="margin:8px 0 0">Read from the design files only: part stock, rotations and '
-               'assembler rules are not checked. Source: <code>data/cpl-*.tsv</code>.</p>')
+               'assembler rules are not checked. Source: <code>data/components/current/grades.tsv</code>.</p>')
     return f'<div class="box" id="smt"><h2>SMT assembly</h2>{"".join(out)}</div>'
 
 def build_index(rows, typemap, licmap):
-    data = [dict(tags=tags_of(r, typemap), makers=makers_of(r), mk=credit_parts(r), parts=(counts_of(r) or {}).get("total"), pp=(counts_of(r) or {}).get("panel"), pooled=(counts_of(r) or {}).get("files", 1) > 1,
+    data = [dict(tags=tags_of(r, typemap), makers=makers_of(r), mk=credit_parts(r), parts=(counts_of(r) or {}).get("total"), pp=(counts_of(r) or {}).get("panel"), pooled=(lambda c: bool(c) and c["files"] > 1 and c["source"] == "board")(counts_of(r)),   # in other documents, a part counts once
         lic=[family_label(g) for g in grants_of(r, licmap)], terms=[TERMS_LABEL.get(g["terms"], g["terms"]) for g in grants_of(r, licmap)],
         licchips=" ".join(grant_chip(g) for g in grants_of(r, licmap)) if licmap else "",   # spaces: wrap between chips (d 21:24)
         id=r["id"], slug=r["slug"], name=r["module_name"], creator=r["creator"], type=r["type"],
@@ -1602,7 +1548,7 @@ def build_index(rows, typemap, licmap):
         + (facet("tags", "Type <span class=\"mute\" style=\"font-weight:400\">(draft tags)</span>") if typemap else "")
         + facet("files", "Files in repo")
         + facet("mount", "Mounting")
-        + facet("smt", "SMT assembly", after='<p class="small mute" style="margin:4px 0 0">From the design files; through-hole (THT) modules count as "no SMD parts"; "not checked" = no KiCad board or placement file to read.</p>')
+        + facet("smt", "SMT assembly", after='<p class="small mute" style="margin:4px 0 0">From the design files; through-hole (THT) modules count as "no SMD parts"; "not checked" = no readable board or placement file.</p>')
 
         + (facet("terms", "License terms <span class=\"mute\" style=\"font-weight:400\">(draft)</span>") if licmap else facet("license", "License (as recorded)"))
         # the per-family "License" facet is hidden (d, 2026-09-26 14:17); ?lic=<family> in the URL still filters
@@ -1622,7 +1568,7 @@ def build_index(rows, typemap, licmap):
 
 # ---------------------------------------------------------------- detail
 
-BASIS = [("comp_basis", "Components (mounting)"), ("type_basis", "Type"),
+BASIS = [("type_basis", "Type"),
          ("creator_basis", "Creator"), ("license_basis", "License"), ("prototype_basis", "Prototype mark"),
          ("panel_basis", "Panel / HP"), ("photos_basis", "Photos"), ("build_basis", "Build guide")]
 
@@ -1889,25 +1835,25 @@ if (strip) {
 def mini(r):
     return f'<div class="card"><div class="name"><a href="../{r["slug"]}/">{e(r["module_name"])}</a></div><div class="maker">{e(r["creator"])}</div><div class="type small">{nd(r["type"], "type not determined")}</div><div class="chips">{chips(r)}</div></div>'
 
+COUNTED_IN = {"board": "board", "iBOM": "iBOM", "BOM": "BOM", "schematic": "schematic", "layout drawing": "layout drawing"}
+def counted_in(c, n=None):
+    n = c["files"] if n is None else n
+    return f'{n} {COUNTED_IN.get(c["source"], c["source"])}{"s" if n != 1 else ""}'
+
 def board_parts_short(c):
     """Key-facts line (d 10:17): '1 board · 65 footprints (49 SMD, 16 panel parts, 0 other THT)'."""
-    smd, tht = c["smd"], c["tht"] + c["tht_ic"] + c["tht_to"]
-    inner = (f'{smd} SMD, {c["panel"]} panel parts, {tht} other THT' if c["panel"] is not None else f'{smd} SMD, {tht} THT')
-    src = f'{c["files"]} BOM{"s" if c["files"] != 1 else ""}' if c["bom"] else f'{c["files"]} board{"s" if c["files"] != 1 else ""}'
-    return f'{src} · {c["total"]} {c["unit"]} ({inner})'
+    unclear = f', {c["unclear"]} more unclear' if c["unclear"] else ""
+    return f'{counted_in(c)} · {c["total"]} {c["unit"]} ({c["smd"]} SMD, {c["panel"]} panel parts, {c["tht"]} other THT{unclear})'
 
 def board_parts_list(r, c):
     """Parts & assembly box, Board parts (d 10:13): the full count as bullets."""
-    fm = re.search(r"files=\d+: ([^)|]*)", r["comp_basis"])
-    first = (f'<b>{c["total"]}</b> {c["unit"]} <span class="mute small">· ' + ("counted from the BOM · " if c["bom"] else "")
-             + ("panel parts included" if c["panel"] is not None else "panel hardware not counted")
-             + (f' · counted in {e(fm.group(1).strip())}' if fm else "")
-             + (f' · summed over {c["files"]} {"BOM" if c["bom"] else "board"} files in the folder, so variants may be pooled' if c["files"] > 1 else "") + "</span>")
-    items = [first]
-    if c["panel"] is not None:
-        items.append(f'{c["panel"]} panel parts (jacks, pots, switches, LEDs, headers)')
-    items.append(f'{c["board"]} on the board<ul><li>SMD {c["smd"]} ({c["smd_ic"]} of them ICs)</li>'
-                 f'<li>THT {c["tht"]} (+{c["tht_ic"]} ICs, +{c["tht_to"]} TO-92/220)</li></ul>')
+    first = (f'<b>{c["total"]}</b> {c["unit"]} <span class="mute small">· panel parts included · counted in {e(", ".join(c["names"]))}'
+             + (f' · summed over {counted_in(c)}' if c["files"] > 1 and c["source"] == "board" else "") + "</span>")
+    items = [first, f'{c["panel"]} panel parts (jacks, pots, switches, LEDs, headers)',
+             f'{c["board"]} other parts<ul><li>SMD {c["smd"]} ({c["smd_ic"]} of them chips)</li>'
+             f'<li>THT {c["tht"]} ({c["tht_ic"]} of them chips)</li></ul>']
+    if c["unclear"]:
+        items.append(f'{c["unclear"]} more <span class="mute small">whose mounting the files don\'t say</span>')
     return '<ul class="bparts">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>"
 
 def build_detail(r, by_maker, typemap, licmap):
@@ -1917,7 +1863,6 @@ def build_detail(r, by_maker, typemap, licmap):
     tags = [t for t in tags_of(r, typemap) if t != "not mapped"]
     grants = grants_of(r, licmap) if licmap else []
     title = f"{r['module_name']} — {r['creator']}"
-    shared = SHARED[(r["repo"], r["module_dir"])] > 1
     c = counts_of(r)
     not_counted = nd(not_counted_reason(r))
     ptypes = panel_sources(r)
@@ -1927,11 +1872,11 @@ def build_detail(r, by_maker, typemap, licmap):
         ("Mounting", nd(r["components"])),
         ("HP", hp_cell(r)),
         ("Panel files", e(" · ".join(ptypes)) if ptypes else nd("none found")),          # types only; links on the right (d 09:53)
-        ("Schematic", schematic_short(r, shared)),
+        ("Schematic", schematic_short(r)),
         ("Layout files", nd(r["layout"])),
-        ("BOM", bom_cell(r, shared)),
+        ("BOM", bom_cell(r)),
         ("Board parts", board_parts_short(c) if c else not_counted),
-        ("Component confidence", (e(r["comp_conf"]) if r["comp_conf"] else nd(""))),
+        ("Mounting read from", nd(source_text(r))),
         ("SMT assembly", smt_cell(r)),
         ("License (as recorded)", nd(r["license"], "blank — " + no_lic)),
         ("Build status", {"X": '<span class="chip warn">prototype</span> — repo labels it a prototype / untested',
@@ -1953,7 +1898,7 @@ def build_detail(r, by_maker, typemap, licmap):
                 + (f' (folder <code>{e(r["module_dir"])}</code>)' if r["module_dir"] else ""))]
     if web:
         left = [row("Web page", "", f'<a href="{e(r["link"])}">{e(short_url(r["link"], 90))}</a> · fetched {e(r["date"])}')]
-    bom = bom_cell(r, shared)
+    bom = bom_cell(r)
     if "<a " in bom:
         left += [row("BOM" if i == 0 else "", "", x) for i, x in enumerate(bom.split("<br>"))]
     guide = (r.get("build") or "").split()
@@ -1987,10 +1932,10 @@ def build_detail(r, by_maker, typemap, licmap):
     # ---- schematic below the viewer; without a PDF/image the box still says where the schematic is (d 10:02)
     schem = schem_box(r)
     if not schem and r["schematic"] and r["schematic"] != "n/a":
-        sc = schematic_cell(r, shared)      # "" when the viewer above already lists every schematic file (d 21:47)
+        sc = schematic_cell(r)      # "" when the viewer above already lists every schematic file (d 21:47)
         schem = f'<div class="box schem" id="schematic"><h2>Schematic</h2><p>{sc}</p></div>' if sc else ""
 
-    ev = "".join(f"<dt>{lab}</dt><dd>{e(r[k])}</dd>" for k, lab in BASIS if r[k])
+    ev = f"<dt>Components (mounting)</dt><dd>{e(answer_text(r))}</dd>" + "".join(f"<dt>{lab}</dt><dd>{e(r[k])}</dd>" for k, lab in BASIS if r[k])
     ev_box = f'<div class="ev"><h2>Evidence — why the cells say what they say</h2><dl>{ev}</dl></div>' if ev else ""
     lic_box, src_word = "", "web page" if web else "repository"
     if grants:
@@ -2017,10 +1962,10 @@ def build_detail(r, by_maker, typemap, licmap):
 {f'<div class="dpkg">{pic}</div>' if pic else ""}
 <details class="facts" open><summary>Key facts</summary><dl class="facts">{dl}</dl></details>
 </aside><div class="dmain">
-{notes}{files_box}{stl_box(r)}{parts_box}{bom_box(r, shared)}
-{kicanvas_box(r, shared)}{schem}
+{notes}{files_box}{stl_box(r)}{parts_box}{bom_box(r)}
+{kicanvas_box(r)}{schem}
 {lic_box}{more_box}
-<div class="box record"><h2>Record</h2><p>row <code>{e(r["id"])}</code> · detector v{e(r["detector_version"])} · <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a></p>
+<div class="box record"><h2>Record</h2><p>row <code>{e(r["id"])}</code> · <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a> · <a href="{REPO_URL}/blob/website/data/components/current/answers.tsv">answers.tsv</a> (components)</p>
 <p class="mute small">Blank cells are blank on purpose: the {'page' if web else 'repo'} didn't state it, so we don't either.</p></div>
 <div class="notice">This is a third-party design. Check the {src_word} (and its license) before ordering parts or selling boards.</div>
 {f'<div class="related">{more}</div>' if more else ""}</div></div>"""
@@ -2034,22 +1979,23 @@ def build_about(rows):
     n_repo = len({r["repo"] for r in rows if not is_web(r)}); n_web = len({r["repo"] for r in rows if is_web(r)})
     n_mk = len({m for r in rows for m in makers_of(r)})
     cnt = [counts_of(r) for r in rows]
-    n_cnt_strong = sum(1 for c in cnt if c and not c["bom"]); n_cnt_bom = sum(1 for c in cnt if c and c["bom"])
+    n_cnt_board = sum(1 for c in cnt if c and c["unit"] == "footprints"); n_cnt_other = sum(1 for c in cnt if c and c["unit"] != "footprints")
     n_cnt_weak = sum(1 for r, c in zip(rows, cnt) if not c and not_counted_reason(r).startswith("counted, but"))
     body = f"""<div class="detail" style="max-width:760px"><h1>About</h1>
 <p>{len(rows)} buildable open-source Eurorack modules from {n_repo} GitHub repositories{f" and {n_web} websites" if n_web > 1 else " and 1 website" if n_web else ""} by {n_mk} makers.
 The table behind this site is <a href="{REPO_URL}/blob/website/data/modules.tsv">data/modules.tsv</a> in
-<a href="{REPO_URL}">daaaaaaaaaniel/my-awesome-eurorack</a>; the site is regenerated from it and adds nothing.</p>
+<a href="{REPO_URL}">daaaaaaaaaniel/my-awesome-eurorack</a>; the site is regenerated from it and from the <a href="{REPO_URL}/tree/website/data/components/current">results of the component program</a>, and adds nothing.</p>
 <h2>What the fields mean</h2>
 <dl class="spec">
 <dt>Type</dt><dd>The raw type string from the repo, plus <b>tags</b> from <a href="{REPO_URL}/blob/website/data/type-categories.tsv">data/type-categories.tsv</a> (multi-function modules get several). Tags marked <i>draft</i> are keyword-rule proposals awaiting review.</dd>
 <dt>Maker</dt><dd>As recorded in the repo. A clone or port is credited "Original + Porter" (e.g. "Mutable Instruments + Sluisbrinkie"); the Maker filter lists each name separately, so the module appears under both. Spelling variants of one maker are folded together by <a href="{REPO_URL}/blob/website/data/maker-aliases.tsv">data/maker-aliases.tsv</a>; the credit line keeps the repo's spelling.</dd>
-<dt>Mounting</dt><dd><b>SMD</b>, <b>THT</b> or <b>both</b>, read from the board files' footprints or from a statement in the repo. Blank means neither was available in scope — it is <i>not</i> a guess. "Component confidence" says which: <b>Strong</b> (footprints counted), <b>Stated</b> (repo says so in text), <b>Weak</b>, <b>Deferred</b> (no machine-readable board file or BOM found).</dd>
-<dt>Board parts</dt><dd>Part counts: footprints from the board files (component confidence <b>Strong</b>, {n_cnt_strong} modules) or parts from a machine-readable BOM (<b>Stated</b>, {n_cnt_bom} modules, marked "counted from the BOM"). Another {n_cnt_weak} modules have a tally from incomplete evidence (<b>Weak</b> / <b>Deferred</b>); it is not shown, and the module page says so rather than claiming there is nothing to count. The number <b>includes panel parts</b> (jacks, pots, switches, LEDs, headers; not mounting holes) where the detector recorded a panel count; elsewhere it is board parts only, and the module page and the tooltip say which. This number never feeds the THT / SMD / both call, which ignores panel hardware. A <b>*</b> after the number means the folder held several board files and the detector summed them, so alternate versions may be pooled (the module page says how many). Pin counts are not recorded.</dd>
+<dt>Mounting</dt><dd><b>SMD</b>, <b>THT</b> or <b>both</b>, worked out by a program from the maker's boards, BOMs, schematics, gerbers and layout drawings, or looked up by hand where the program can't tell. Blank means the documents don't settle it — it is <i>not</i> a guess. "Mounting read from" says which documents the answer rests on, and Evidence names them.</dd>
+<dt>Board parts</dt><dd>Part counts: footprints from the board files or an interactive BOM ({n_cnt_board} modules), or parts from a BOM, a schematic or a layout drawing ({n_cnt_other} modules). For another {n_cnt_weak} modules, the count is incomplete; it is not shown, and the module page says so rather than claiming there is nothing to count. The number <b>includes panel parts</b> (jacks, pots, switches, LEDs, headers; not mounting holes). It never feeds the THT / SMD / both call, which ignores through-hole panel hardware. A <b>*</b> after the number means that the module has several boards and the number is their sum (the module page says how many). Pin counts are not recorded.</dd>
+<dt>Generated BOM</dt><dd>Where the maker has published no usable BOM, this site offers one made from the maker's own board and schematic. It is always marked as generated, never shown as the designer's.</dd>
 <dt>HP</dt><dd>Panel width. <b>Measured</b> from the panel outline when it is 3U (127.5–129.5 mm) or 1U high and the width is a whole number of HP (5.08 mm each, minus up to 1 mm); otherwise <b>stated</b> in a panel file name or the README. <b>?</b> = panel files exist but no width could be settled (no measurable outline, or measured and stated disagree). The module page says which.</dd>
 <dt>Panel files</dt><dd>The panel's source files: KiCad, Eagle, EasyEDA, gerbers, SVG, DXF, Illustrator, PDF, Front Panel Designer or 3D (STL/STEP/…). Photos of a panel don't count. "Only modules with panel source files" keeps the modules that have any.</dd>
 <dt>Photos, Build guide</dt><dd>Links to photos and renders in the module's folder, and to build/assembly documents or a folder of build-step photos. Schematics, diagrams and screenshots are left out.</dd>
-<dt>Files in repo</dt><dd>Which design files exist: a schematic (linked when it's a single PDF), KiCad / Eagle / other layout sources, gerbers, a machine-readable BOM.</dd>
+<dt>Files in repo</dt><dd>Which design files exist: a schematic (linked when it's a single PDF), KiCad / Eagle / other layout sources, gerbers, a BOM.</dd>
 <dt>License</dt><dd>The raw statement is kept as recorded. On top of it, <a href="{REPO_URL}/blob/website/data/license-map.tsv">data/license-map.tsv</a> splits each statement into <b>grants</b> — a module can carry one license for hardware and another for firmware — each with a version-free family (filterable by <code>?lic=</code> in the URL) and a <b>terms</b> class that describes the license family, never the module (the <b>License terms</b> filter). Versions are shown only when the repo states one. A blank cell means <b>no license found</b> in the files checked, which is not the same as the repo saying there is none. Rules in <a href="{REPO_URL}/blob/website/data/licenses.md">data/licenses.md</a>.</dd>
 <dt>Build status</dt><dd><b>prototype</b> when the repo clearly labels the build untested or in progress; <b>prototype?</b> when the wording is ambiguous. Never inferred from a version number.</dd>
 <dt>Evidence</dt><dd>Each module page quotes the file path or README line every non-blank cell came from.</dd>
@@ -2092,10 +2038,12 @@ def main():
     shutil.copyfile(os.path.join(ROOT, "site", "kicanvas", "kicanvas.js"), os.path.join(OUT, "kicanvas.js"))
     with open(os.path.join(OUT, "bom.js"), "w", encoding="utf-8") as f: f.write(BOM_JS.strip() + "\n")
     with open(os.path.join(OUT, "bom-sheet.js"), "w", encoding="utf-8") as f: f.write(BOM_WORKER_JS.strip() + "\n")
-    os.makedirs(os.path.join(OUT, "derived-boms"))
-    for n in os.listdir(os.path.join(ROOT, "data", "derived-boms")):
-        if n.endswith(".tsv"):
-            shutil.copyfile(os.path.join(ROOT, "data", "derived-boms", n), os.path.join(OUT, "derived-boms", n))
+    for r in rows:
+        for d in generated_boms(r):
+            os.makedirs(os.path.dirname(os.path.join(OUT, d["path"])), exist_ok=True)
+            with open(os.path.join(OUT, d["path"]), "w", encoding="utf-8", newline="") as f:
+                w = csv.writer(f, delimiter="\t", lineterminator="\n"); cols = [k for k in GEN_COLS if any(q[k] for q in d["rows"])]   # without the columns that are empty in this BOM
+                w.writerow(cols); w.writerows([q[k] for k in cols] for q in d["rows"])
     os.makedirs(os.path.join(OUT, "sheetjs"))
     for n in ("xlsx.full.min.js", "LICENSE"):
         shutil.copyfile(os.path.join(ROOT, "site", "sheetjs", n), os.path.join(OUT, "sheetjs", n))
@@ -2105,7 +2053,7 @@ def main():
         d = os.path.join(OUT, "m", r["slug"]); os.makedirs(d)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f: f.write(build_detail(r, by_maker, typemap, licmap))
     # KiCanvas test index (branch kicanvas-test): which pages carry the viewer, and what it leaves out
-    kc = [(r, *kicad_files(r, SHARED[(r["repo"], r["module_dir"])] > 1)) for r in rows]
+    kc = [(r, *kicad_files(r)) for r in rows]
     shown = [x for x in kc if x[1] or x[2]]
     li = "".join(f'<tr><td><a href="m/{r["slug"]}/index.html#kicanvas">{e(r["module_name"])}</a></td><td>{e(r["creator"])}</td><td>{len(sc)}</td><td>{len(ok)}</td><td>{len(old)}</td></tr>' for r, sc, ok, old in shown)
     body = (f'<div class="detail" style="max-width:900px"><h1>KiCanvas viewer coverage</h1><p>{sum(1 for x in kc if x[1] or x[2] or x[3])} rows have KiCad files in scope; '
@@ -2114,6 +2062,8 @@ def main():
             f'Board columns: drawable (KiCad 6+) / left out (KiCad 5 or older).</p>'
             f'<table class="t"><thead><tr><th>Module</th><th>Maker</th><th>Sheets</th><th>Boards</th><th>Left out</th></tr></thead><tbody>{li}</tbody></table></div>')
     with open(os.path.join(OUT, "kicanvas-coverage.html"), "w", encoding="utf-8") as f: f.write(page("KiCanvas viewer coverage — " + SITE_TITLE, body, "", "Which module pages carry the KiCanvas viewer."))
+    n = sum(kicad_version(d["repo"], d["path"]) is None for r in rows for d in kicad_files(r)[2])
+    if n: print(f"note: the viewer leaves out {n} boards whose KiCad version isn't known yet: python3 data/kicad_versions.py")
     print(f"wrote {len(rows)} module pages + index/about to {os.path.relpath(OUT, ROOT)}/")
 
 if __name__ == "__main__":

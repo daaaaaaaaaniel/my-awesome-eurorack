@@ -849,3 +849,13 @@ lennartquerter/euro-rack-synth	modules/voltage-controlled-amplifiers/2-quad-vca/
 bread-modular/big-modular	modules/32bit/hardware/s3/32bit.kicad_pcb	20260206
 bread-modular/big-modular	modules/midi/hardware/v1/midi.kicad_pcb	20260206
 lennartquerter/euro-rack-synth	helpers/euro-mate/kiCad/euro-mate.kicad_pcb	20240108
+BelaPlatform/gliss-hardware	gliss_faceplate/gliss_faceplate.kicad_pcb	20221018
+BelaPlatform/gliss-hardware	gliss_led/gliss_led.kicad_pcb	20221018
+VoltageFoundryMod/ForgeSeries-Hardware	Kicad/ControlPCB_SMD_V3.1/ControlPCB_SMD_V3.1.kicad_pcb	20260206
+VoltageFoundryMod/ForgeSeries-Hardware	Kicad/Expander-4Outs1In_V1.0/Expander1_V1.0.kicad_pcb	20260206
+VoltageFoundryMod/ForgeSeries-Hardware	Kicad/MainPCB_SMD_V3.1/MainPCB_SMD_V3.1.kicad_pcb	20260206
+clacktronics/EuroClack_mini_speaker_MKII	Rail_adaptor/Rail_adaptor.kicad_pcb	20241229
+emeb/S3GTA	Hardware/s3gta_panel/s3gta_panel.kicad_pcb	20221018
+keeos-io/ogham	hardware/ogham-merged-v1.0/ogham-merged-v1.0.kicad_pcb	20260206
+samjkent/mixer-isolator-channel	mixer-channel.kicad_pcb	20171130
+samjkent/mixer-master-channel	mixer-master-channel.kicad_pcb	20171130
