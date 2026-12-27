@@ -9,8 +9,8 @@ import re
 
 from answers import (DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
                      module_grade, tally, with_entry)
-from common import (NOT_KNOWN, NOTHING_FOUND, Problem, atomic, code_stamp, digest, encode, message, options,
-                    parallel, read_json, read_table, state_dir, tsv)
+from common import (NOT_KNOWN, NOTHING_FOUND, Problem, code_stamp, digest, message, options,
+                    parallel, read_state, read_table, state_dir, tsv, write_state)
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
@@ -385,7 +385,7 @@ def calculate(module,all_docs,all_parts,old,stamps):
 def make_repo(repo,out,modules,docs,parts,commits):
     """`commits`: the commits that the documents of each module come from"""
     path=state_dir(out,repo)/'results.json'
-    previous=read_json(path,{})
+    previous=read_state(path,{})
     by_module=defaultdict(list)
     for p in parts:
         by_module[p['module']].append(p)
@@ -396,7 +396,7 @@ def make_repo(repo,out,modules,docs,parts,commits):
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
                                   previous.get(module,{}),stamps)
         current[module]['commit']=commits[module]
-    atomic(path,encode(current))
+    write_state(path,current)
     return len(current)
 
 
@@ -422,7 +422,7 @@ def run(root,out):
     assignments,issues,failed=stage_info(out,'results')
     issues=[i for i in issues if i['issue'] not in (LOOK,DOES_NOT_FIT)]
     entries=by_hand(root)
-    commits=read_json(out/'.state'/'commits.json',{})
+    commits=read_state(out/'.state'/'commits.json',{})
     for repo,_,error in parallel(make_repo,jobs(out,assignments,failed,commits)):
         if error:
             issues.append(dict(local_repo=repo,issue='repo failed',path='results',detail=error))
@@ -457,7 +457,7 @@ def run(root,out):
     for module in sorted(entries.keys()-{a['module'] for a in answers}):
         issues.append(dict(local_repo='',issue=LOOK,path=module,detail='the module has no line in the results'))
     manifest=out/'.state'/'generated.json'
-    for module,names in read_json(manifest,{}).items():
+    for module,names in read_state(manifest,{}).items():
         if not re.fullmatch(r'[\w.-]+',module) or module in ('.','..'):
             continue
         folder=out/'generated-boms'/module
@@ -466,7 +466,7 @@ def run(root,out):
                 (folder/name).unlink(missing_ok=True)
         if module not in made and folder.is_dir() and not any(folder.iterdir()):
             folder.rmdir()
-    atomic(manifest,encode(made))
+    write_state(manifest,made)
     tsv(out/'answers.tsv',ANSWERS,answers)
     tsv(out/'grades.tsv',GRADES,grades)
     tsv(out/'generated-boms.tsv',INDEX,index)

@@ -8,7 +8,7 @@ import json
 from common import archive_parts, archive_tail
 from common import (DOCS, DRAWINGS, REPORT, TIME_RAN_OUT, Problem, Words, atomic, code_stamp,
                     digest, encode, index, inputs, message, options, parallel,
-                    pending, read_json, state_dir, tsv)
+                    pending, read_state, state_dir, tsv, write_state)
 from designs import json_kind
 from kicad import sheet_names
 from patterns import gerber_groups, layer, parent
@@ -160,7 +160,7 @@ class Scan:
                 for kind,plan in tables.items():
                     self.record(path,fp,kind,reason=warning)
                     if assigned and plan is not None:
-                        atomic(pending(self.state,path,kind),encode(plan))
+                        write_state(pending(self.state,path,kind),plan)
                 if 'iBOM' not in tables:
                     return
             # Step 2 needs this file again. Only a file from an archive is kept for it, because unpacking takes time.
@@ -290,12 +290,12 @@ def member_id(data):
 def discover(repo,root,out,places,skips,rules):
     folder = state_dir(out,repo)
     folder.mkdir(parents=True,exist_ok=True)
-    old = read_json(folder/'find.json',{})
+    old = read_state(folder/'find.json',{})
     scan = Scan(repo,root,folder,Ownership(places,skips),rules)
     sources = scan.files(index(root,repo),old.get('sources',{}))
     docs = scan.documents()
     state = dict(sources=sources,docs=docs,issues=scan.issues,rules=digest(rules))
-    atomic(folder/'find.json',encode(state))
+    write_state(folder/'find.json',state)
     return docs,scan.issues
 
 
@@ -308,7 +308,7 @@ def run(root,out):
         for repo,result,error in parallel(discover,jobs,**how):
             failed = []
             if error:
-                old = read_json(state_dir(out,repo)/'find.json',{})
+                old = read_state(state_dir(out,repo)/'find.json',{})
                 result = old.get('docs',[]),old.get('issues',[])
                 failed = [dict(local_repo=repo,issue='repo failed',path='find',detail=error)]
             found[repo] = result[0],failed+result[1]
@@ -323,14 +323,14 @@ def run(root,out):
     issues += [dict(local_repo=repo,issue=TIME_RAN_OUT,path=d['document'],detail='tried twice. The document itself can be fine, so run the program again') for repo,d in late()]
     tsv(out/'documents.tsv',DOCS,documents)
     # Carry even repos with no documents forward. Only find reads places.tsv.
-    atomic(out/'.state'/'repos.json', encode(repos))
+    write_state(out/'.state'/'repos.json',repos)
     homes = {p['module']:{} for p in places}
     for p in places:
         if p['repo']:
             homes[p['module']].setdefault(p['repo'],p['commit'])
-    atomic(out/'.state'/'modules.json', encode({m:list(r) for m,r in homes.items() if r}))
+    write_state(out/'.state'/'modules.json',{m:list(r) for m,r in homes.items() if r})
     # Step 4 copies the commits into answers.tsv. A module without a repo has its documents only on a web page.
-    atomic(out/'.state'/'commits.json', encode({m:[repo+'@'+commit for repo,commit in r.items()] for m,r in homes.items()}))
+    write_state(out/'.state'/'commits.json',{m:[repo+'@'+commit for repo,commit in r.items()] for m,r in homes.items()})
     tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
     print(f'{len(repos)} repos, {len(documents)} document list entries, {len(issues)} report entries')
     if late():
