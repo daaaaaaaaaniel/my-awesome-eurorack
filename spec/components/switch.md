@@ -213,19 +213,29 @@ After each step, everything still works. If a step fails, the step before it sti
 | 3 | `generate.py` reads the new results. The new table is compared with today's, row by row, and each kind of difference is explained. The old columns in `modules.tsv` stay for now, but the table no longer reads them (done, 2026-12-26. The new table is committed, 2026-12-27) | this session | step 2 |
 | 4 | The backup (after the comparison of the two lists), `panel_photos.py`, `commit_chunk.py` and `cards.py` read the new files. The small script for downloads is written (done, 2026-12-26) | this session | step 2 |
 | 5 | Somebody checks the results for personal details in the makers' notes (done, 2026-12-26: no e-mail address, no phone number and no postal address), and d decides about them (d, 2026-12-27: 'yes the results may become public'). **Only then are the results committed,** because a push takes along everything that was ever committed | an agent, d | the last round of rules is built |
-| 6 | The website reads the new files, on a branch cut from `website`. The links on each module's page are compared with today's | this session | steps 3 and 5, reviewed |
-| 7 | Full check. d approves the changed answers and the new table | d | conditions 1 to 5 of the beta |
-| 8 | `main` gets everything, then the website. The website and the data have to arrive together, because the new pages need the new files. The new text of `CLAUDE.md` comes along, because every new session would otherwise follow the old rules. d sees it before | the coordinator, after d's yes | step 7 |
+| 6 | The website reads the new files, on a branch cut from `website`. The links on each module's page are compared with today's (done, 2026-12-27) | this session | steps 3 and 5, reviewed |
+| 7 | Full check. d approves the changed answers and the new table (done, 2026-12-27) | d | conditions 1 to 5 of the beta |
+| 8 | `main` gets everything, then the website. The website and the data have to arrive together, because the new pages need the new files. The new text of `CLAUDE.md` comes along, because every new session would otherwise follow the old rules. d sees it before (`main` and the website are done, 2026-12-27. The text of `CLAUDE.md` isn't) | the coordinator, after d's yes | step 7 |
 | 9 | What nobody reads any more goes | this session, after d's yes | step 8 |
 
 **Until step 9, `comp_basis` and the old columns are still in `modules.tsv`,** although they are out of date. That is on purpose: the website that is online reads them until step 8. For a new module, they stay empty. In step 9, `components`, `comp_basis`, `comp_conf` and `detector_version` are removed, so that the same fact isn't in two places.
 
-**What can go in step 9,** each with d's yes:
+**What can go in step 9.** d, 2026-12-27: 'If they are truly useless, then delete them. But we need to verify that they are truly irrelevant/obsolete before we do that. If they contain any leads for future work, we should take note of that.'
 
-- **The old script for the answers and its helpers:** `components.sh`, `rerun_rows.py`, `part_class.py`, the readers for the file types, `latest_files.py`, `board_backups.py`, `board_copies.py`, `gerber_nosmd.py`, `prefetch.sh`, `blanks.py`, `multiboard.py`, and their tests
-- **The old parts table, BOMs and grades, with their scripts:** `part-observations.tsv`, `part-mounts.tsv`, `derived-boms/`, the three `cpl-` tables, and the lines for generated BOMs in `bom-links.tsv`
+**It has been tried** in a copy without these files (2026-12-27): all remaining tests pass, the table stays the same, and all 1,164 pages of the website too. No script that stays starts or reads one of them, only a few comments name them. [What the old files still teach us](../old-scripts.md#what-the-old-files-still-teach-us) keeps the leads.
+
+- **The old script for the answers and its helpers:** `components.sh`, `rerun_rows.py`, `part_class.py`, `kicad_parts.py`, `eagle_parts.py`, `easyeda_parts.py`, `ibom_parts.py`, `bom_parts.py`, `html2tsv.py`, `xl2tsv.py`, `zip_json.py`, `gerber_nosmd.py`, `gerber_paste.py`, `board_backups.py`, `board_copies.py`, `prefetch.sh`, `components-out.tsv`, `blanks.py`, `multiboard.py`, `multiboard.tsv`, `known_parts.tsv`, `sch_trial.sh`, `kicad_sch_parts.py`, `classify.sh`, and their tests
+- **The old parts table, BOMs and grades, with their scripts:** `part_observations.py`, `part-observations.tsv`, `part_mounts.py`, `part-mounts.tsv`, `derive_bom.py`, `derive_board_bom.py`, `derived-boms/`, `cpl_audit.py`, `cpl_check.py`, `cpl_shipped.py`, the three `cpl-` tables, and the lines for generated BOMs in `bom-links.tsv`
 - **Lists that `module-files.tsv` has replaced:** `comp_pins.tsv`, `more-places.tsv`, `same-hardware.tsv` and `html-boms.tsv`
-- **What has to stay although it looks old:** `scope.py` and `sheets.py`, because the scripts for panels, links and BOMs in other places use them, and all links in `bom-links.tsv` that people have added
+
+**What has to happen first:**
+
+1. **The new `CLAUDE.md` is in place.** Today's text still tells every session to run `rerun_rows.py` and `part_class_test.py`.
+2. **The 61 test cases of `part_class_test.py` become tests of the component program.** Until then, this file stays.
+3. **The search for the website is decided.** Its branch still reads `part-observations.tsv`. It has to use the parts table of the component program instead.
+4. **`prefetch.sh` also started `extract.sh`,** which reads licences and makers out of READMEs. Whoever adds modules then starts `extract.sh` directly.
+
+**What stays although it looks old:** `scope.py`, `modulefiles.sh`, `moduledirs.sh` and `sheets.py`, because the scripts for panels, links and BOMs use them. `latest_files.py`, because `cards.py` uses it. `kicad_stubs.sh`, because `clone_all.sh` uses it. `flat_boards.py`, for adding modules. `test-rows.tsv`, because of its reasons. And all links in `bom-links.tsv` that people have added.
 
 ## Only d can decide
 

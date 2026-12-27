@@ -12,6 +12,52 @@ This page keeps track of the old scripts and tables in `data/`: what each one do
 
 **Changed since then:** the component program takes the files of each module from `module-files.tsv` and reads no old results for it any more (c46651d46, 2026-12-25). Its input and all its results stayed the same. The lines of seven tables below are corrected for this.
 
+## What the old files still teach us
+
+d, 2026-12-27: 'If they contain any leads for future work, we should take note of that.' So this section lists what we looked at before anything is deleted. A deleted file isn't gone: git keeps every old version.
+
+| Old file | What is in it that we may need later | Where it is now |
+|---|---|---|
+| `part_class_test.py` | 61 components that the old script once misread, each with its module | **Nowhere else yet.** They should become tests of the component program. See below |
+| `test-rows.tsv` | 100 modules of every kind, each with the reason why it is difficult | nowhere else. **The file stays** |
+| `known_parts.tsv` | one part number that d identified: LCSC C286227 is a heatsink (p71, p72) | the component program already gets it right without this table |
+| `comp_pins.tsv` | why some files of a module don't count | the reasons are in `components-skips.tsv`, and the files that count in `module-files.tsv` |
+| `board_copies_test.py`, `board_backups_test.py`, `kicad_parts_test.py` | boards that are there twice, backups, and names with a space in them | the rules are in [the specification](components/spec-beta.md). Nobody has run these cases with the component program yet |
+| `modules.tsv`, columns `comp_basis` and `comp_conf` | remarks by people about the answers of 20 modules | 19 are in `components-by-hand.tsv`. The other one (p68: the board file is empty) is what the program finds by itself |
+
+**The 61 components, tried with the component program (2026-12-27):** for 51 of them, it gives the same result as the old script. Of the other ten, six are right in the parts table, where the program knows more than in this test. The fork of the coordinator looked the cases up in the parts table too. Four gaps remain. No answer in the main table depends on them:
+
+- **A relay counts as panel hardware** (`Relay_THT:Relay_DPDT_Panasonic_JW2`, p462). It is soldered to the board like any other component.
+- **A connector with a rare name has no kind** (`Connector-new:HW4-SMD-2.0-90D`, p912).
+- **A single pad in a BOM has no kind** (`SIL-1`, p381).
+- **A hole for a pot counts as panel hardware** (`Eurorack:Mech-Potentiometer-Hole_level`, p312).
+
+**An idea in `gerber_nosmd.py`** that isn't on our other pages: solder paste is only printed where a factory places a part. Test points and solder jumpers often have an opening in the solder mask, but no paste. So for counting flat pads, the paste layer can be better than the mask layer. If there is no paste layer, that proves nothing, because Eagle doesn't write one by default.
+
+**Measurements in the comments** of `board_copies.py` (198 modules with several boards) and `board_backups.py` (498 zips with backups): they stand only there.
+
+**One file from `html-boms.tsv` is on no other list:** `Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS.html` (p1086), a list that the maker exported in February 2018. It belongs to an earlier version: 29 components of the board are missing in it, and others have another value, for example `R28` and `R41`. So the website doesn't link it. It links two newer BOMs by the maker.
+
+**The last commit that has all old files** is 9eff20a5a on `main`. `git show 9eff20a5a:data/components.sh` shows one of them.
+
+### Open issues about the old scripts
+
+This is only a list. d decides which issues are closed or changed.
+
+| Issue | What the component program has settled | What still holds |
+|---|---|---|
+| [4](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/4), known THT/SMD faults | plug-in boards (p183, p1207), p918, p1068, versions and copies of a file, and gerbers behind a BOM that doesn't settle the answer | p1202 and p1215 (template instead of a board), and p1065 to p1067 (one board, three modules) still need a person |
+| [9](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/9), faster detector | all of it | nothing |
+| [12](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/12), how much to check | [a table for the component program](from-alpha-to-beta.md#how-much-to-test), and one command for the full check | other scripts have no such table |
+| [16](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/16), boards in another repo | all eight modules have their boards, also on the website | nothing |
+| [30](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/30), parts table out of date | one run makes all results, and `generate.py` stops if they don't fit the table | nothing |
+| [31](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/31), read the components once | the table, the website and the backup use the results | the search on the website, and deleting the old files |
+| [3](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/3), one entry for each part | `part-numbers.tsv` has the part numbers | the idea itself. It is in [phases.md](components/phases.md) under 'Full version' |
+| [20](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/20), a generated BOM for every module | nothing | the idea. It is in `phases.md` |
+| [28](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/28), parts connected with wires | nothing | the idea. It is in `phases.md` |
+| [29](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/29), search for a kind of part | nothing | the idea |
+| [2](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/2) and [22](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/22) | only the parts about THT/SMD answers | the rest. Nobody has compared them point by point |
+
 ## How to read the table
 
 - **Where the files are:** in `data/`, unless another folder is named.

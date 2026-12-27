@@ -333,8 +333,8 @@ p1084			maker supplied a usable BOM or iBOM
 p1085	generated-boms/p1085/generated-board-TiNRS-Switch-holeshift-brd-c9fc5637ddfe.tsv	Development/Eurorack Set 2021/TiNRS-Switch-holeshift.brd							
 p1086			maker supplied a usable BOM or iBOM		Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-2.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS-3.csv | Development/Eurorack Set 9/RectangularThing-SOICs-TWEAKS.csv				
 p914			maker supplied a usable BOM or iBOM						
-p915	generated-boms/p915/generated-board-TINRS---Wobbler-third-batch-brd-dc5ceeba2626.tsv	Production/TINRS - Wobbler (third batch).brd							
-p916	generated-boms/p916/generated-board-TINRS---Edgecutter-r2-first-bodge-brd-b9056eab4fbe.tsv	Production/TINRS - Edgecutter r2 (first bodge).brd							
+p915	generated-boms/p915/generated-board-TINRS---Wobbler-third-batch-brd-dc5ceeba2626.tsv	Production/TINRS - Wobbler (third batch).brd			Development/Eurorack Set 8 - Second Production Run/Wobbler_Rev1.csv				
+p916	generated-boms/p916/generated-board-TINRS---Edgecutter-r2-first-bodge-brd-b9056eab4fbe.tsv	Production/TINRS - Edgecutter r2 (first bodge).brd			Development/Eurorack Set 8 - Second Production Run/Edgecutter.csv				
 p917	generated-boms/p917/generated-board-BigBus_Error_rev2-brd-353f9937c5cb.tsv	Production/BigBus_Error_rev2.brd							
 p918			maker supplied a usable BOM or iBOM						
 p57			maker supplied a usable BOM or iBOM						
@@ -865,7 +865,7 @@ p521			maker supplied a usable BOM or iBOM
 p522			maker supplied a usable BOM or iBOM						
 p523			maker supplied a usable BOM or iBOM						
 p524			maker supplied a usable BOM or iBOM	analog logic module/falstad comparator sim.txt | analog logic module/falstad sim.txt | analog logic module/mouser project.txt					
-p525	generated-boms/p525/generated-board-util_LFO-kicad_pcb-9511230f681a.tsv | generated-boms/p525/generated-schematic-util_LFO-sch-4e697532d8a4.tsv	util_LFO/util_LFO.kicad_pcb | util_LFO/util_LFO.sch							
+p525			maker supplied a usable BOM or iBOM						
 p526	generated-boms/p526/generated-board-util_lfo_stripboard-kicad_pcb-dd489056584c.tsv	util_LFO/util_lfo_stripboard.kicad_pcb							
 p895	generated-boms/p895/generated-board-mix-kicad_pcb-207eec841cf6.tsv	Mixer/mix.kicad_pcb							
 p896	generated-boms/p896/generated-board-simplemix-kicad_pcb-31051cf5fe10.tsv | generated-boms/p896/generated-schematic-simplemix-sch-4bb4137da94a.tsv	Mixer/simplemix.kicad_pcb | Mixer/simplemix.sch							
@@ -986,9 +986,9 @@ p297			maker supplied a usable BOM or iBOM
 p298	generated-boms/p298/generated-board-pico-dco-kicad_pcb-78de7337d7fe.tsv	kicad/pico-dco.kicad_pcb		CMakeLists.txt					
 p04	generated-boms/p04/generated-board-vca-8-kicad_pcb-0282f5e8b97a.tsv	vca-8.kicad_pcb							
 p299	generated-boms/p299/generated-board-vco-brd-8f936ca3bbf5.tsv	vco.brd							
-p1065	generated-boms/p1065/generated-board-KicadJE_MoogVCF_1b-kicad_pcb-55b8964ff7b6.tsv | generated-boms/p1065/generated-schematic-KicadJE_MoogVCF_1b-sch-aba3b7079dbf.tsv	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb | KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch							
-p1066	generated-boms/p1066/generated-board-KicadJE_MoogVCF_1b-kicad_pcb-55b8964ff7b6.tsv | generated-boms/p1066/generated-schematic-KicadJE_MoogVCF_1b-sch-aba3b7079dbf.tsv	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb | KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch							
-p1067	generated-boms/p1067/generated-board-KicadJE_MoogVCF_1b-kicad_pcb-55b8964ff7b6.tsv | generated-boms/p1067/generated-schematic-KicadJE_MoogVCF_1b-sch-aba3b7079dbf.tsv	KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.kicad_pcb | KicadJE_MoogVCF_1_revB/KicadJE_MoogVCF_1b.sch							
+p1065			maker supplied a usable BOM or iBOM						
+p1066			maker supplied a usable BOM or iBOM						
+p1067			maker supplied a usable BOM or iBOM						
 p300			maker supplied a usable BOM or iBOM						
 p301			maker supplied a usable BOM or iBOM						
 p302			maker supplied a usable BOM or iBOM						

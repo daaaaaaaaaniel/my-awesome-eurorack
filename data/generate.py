@@ -191,9 +191,11 @@ if "--table-only" not in sys.argv:
     if not shutil.which("pdftotext"):
         raise SystemExit("generate.py: STOPPED, nothing was changed. The component program needs the container: docker/run.sh python3 data/generate.py\n"
                          "  (to build only the table, from the results that are there: python3 data/generate.py --table-only)")
+    _lists = results.lists_now(mods)
     for step in ("fill_input.py", "update.py"):
         if subprocess.run([sys.executable, os.path.join("data", "components", step)]).returncode:
             raise SystemExit(f"generate.py: STOPPED, the table wasn't changed: data/components/{step} ended with an error, see above")
+    results.save_lists(_lists)
 ANSWERS, GRADES, BOMS = results.answers(), results.grades(), results.boms()
 _bad = results.problems(mods, ANSWERS)
 if _bad:

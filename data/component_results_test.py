@@ -20,6 +20,8 @@ ok.append(("boards of a new module: from the files that somebody named", C.named
 # On our real list of modules, with made-up results that fit it
 with open(os.path.join(C.HERE, "modules.tsv"), encoding="utf-8", newline="") as f: M = list(csv.DictReader(f, delimiter="\t"))
 hand = {e["module"]: e for e in by_hand.read()}
+import tempfile
+C.MADE_FROM = os.path.join(tempfile.mkdtemp(), "made-from.tsv"); C.save_lists(C.lists_now(M))
 def fit():
     return {m["id"]: dict(module=m["id"], commit="" if m["sha"].startswith("sha256:") else f'{m["repo"]}@{m["sha"]}', by=e["by"] if (e := hand.get(m["id"])) else "program",
                           answer=e["answer"].replace("blank", "") if e else "SMD", reason_by_hand=e["reason"] if e else "") for m in M}
@@ -33,5 +35,11 @@ ok.append(("results from a repo that we don't know", says(lambda A: A[i].update(
 ok.append(("results of a module that we don't have", says(lambda A: A.update(p0=dict(A[i], module="p0")), "p0")))
 ok.append(("an answer by hand that has changed since", says(lambda A: A[h].update(reason_by_hand="another"), h)))
 ok.append(("a new answer by hand that the results don't know", says(lambda A: A[h].update(by="program", reason_by_hand=""), h)))
+other = [dict(m, module_dir="another") if m["id"] == i else m for m in M]; typed = [dict(m, type="another", photos="x") for m in M]
+ok.append(("a module with another folder: the list has changed", C.changed_lists(other) == ["modules.tsv"]))
+ok.append(("a new type doesn't concern the program", C.changed_lists(typed) == []))
+C.save_lists(dict(C.lists_now(M), **{"module-files.tsv": "0"})); p = C.problems(M, fit())
+ok.append(("a changed list: named", len(p) == 1 and p[0].startswith("module-files.tsv has changed")))
+os.unlink(C.MADE_FROM); ok.append(("never saved: all lists count as changed", len(C.changed_lists(M)) == len(C.LISTS)))
 for name, r in ok: print("ok  " if r else "FAIL", name)
 sys.exit(0 if all(r for _, r in ok) else 1)

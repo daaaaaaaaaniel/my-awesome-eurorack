@@ -22,6 +22,13 @@ ok = [("backup copy used", get("board.kicad_pcb") == (True, 0)), ("same contents
       ("small zip kept", (get("small.zip"), get("small.zip")) == ((True, 1), (True, 0))), ("image not kept", (get("front.jpg"), get("front.jpg")) == ((True, 1),) * 2),
       ("zip over 5 MB not kept", (get("big.zip"), get("big.zip")) == ((True, 1),) * 2), ("unknown path is missing, nothing downloaded", fails("nope.txt", R.Missing)),
       ("file for AI agents refused by path", fails("docs/CLAUDE.md", R.Skipped))]
+def here_refuses(p):
+    try: R.here("o/r", REF, p)
+    except R.Skipped: return True
+    return False
+R._add(f"{R.STORE}/blobs/{R.blob_hash(b'x')[:2]}/{R.blob_hash(b'x')}", b"x"); got.clear()     # so there is a copy that could be opened
+ok += [("only what is here: a copy is used", R.here("o/r", REF, "board.kicad_pcb") == b"board"), ("... nothing is downloaded", R.here("o/r", REF, "front.jpg") is None and not got),
+       ("... and a file for AI agents is refused too", here_refuses("docs/CLAUDE.md"))]
 q = f"{R.STORE}/blobs/{R.blob_hash(b'z')[:2]}/{R.blob_hash(b'z')}"; R._add(q, b"other"); ok.append(("stored file never replaced", open(q, "rb").read() == b"z"))
 put(q, b"damaged"); ok.append(("damaged stored file stops the run", fails("small.zip", R.Failed)))
 def broken(*a): raise R.Failed("no network")
