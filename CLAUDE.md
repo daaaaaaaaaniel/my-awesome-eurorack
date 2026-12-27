@@ -36,7 +36,8 @@ The old text of this file is in git, commit 9eff20a5a. The complete revision is 
 3. The list of values that were corrected by hand.
 
 Nothing else is added there: no progress, no reports, no handover. A fault or gap in a program goes on its page in `spec/` as soon as somebody finds it, and
-stays there until it is resolved (`spec/README.md`, 'Where gaps are recorded'). Other plans are GitHub issues. How something works stands at the top of the
+stays there until it is resolved (`spec/README.md`, 'Where gaps are recorded'), also if the page is only 'first notes'. If an issue already describes it, link the
+issue there. Other plans are GitHub issues. How something works stands at the top of the
 script or in the README of its folder. Much of `STATE.md` is an old log from September, but
 older decisions stand between the lines. So don't read all of it, and search it for the module or the subject of your job.
 
@@ -253,7 +254,8 @@ from there. Never type them into `data/modules.tsv`: its columns `components`, `
 - **Which files belong to which module** is in `data/module-files.tsv`, where the folder alone doesn't show it. Files that count for no module are in
   `data/components-skips.tsv`.
 - **If an answer is wrong,** correct the cause: a rule of the program, or the list of files. If that costs more than it solves, enter the right answer in
-  `data/components-by-hand.tsv` with its evidence.
+  `data/components-by-hand.tsv` with its evidence. An answer that d gives goes there too, with d's words. If the maker's documents say something else, tell d.
+  Then run `docker/run.sh python3 data/generate.py`. `--table-only` isn't enough after such a change.
 - **How to run and change the program:** `data/components/README.md`. **How the table and the website use it:** `spec/components/switch.md`.
 - **Don't run or change the old scripts:** `components.sh`, `rerun_rows.py`, `part_class.py`, `derive_bom.py`, `derive_board_bom.py`,
   `part_observations.py`, `cpl_audit.py` and what only they use. They will be deleted.
@@ -375,13 +377,15 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
   if it isn't, because something else came in meanwhile, run the check again), push, close the issue with a comment (what changed, commit, how checked, what is
   left); if only part is done, the issue stays open. Every push and every issue text needs d's own plain yes. Never write 'Fixes #N' in a commit:
   GitHub would close the issue by itself when the commit reaches `main`.
-- **The full check is one command:** `python3 data/full_check.py --site FOLDER`, with the folder of the branch `website`. It runs once, when finished work is
+- **The full check is one command:** `python3 data/full_check.py --site FOLDER`, with the folder of the branch `website`. The new
+  data has to be merged into that folder first, on a branch of its own, or the check fails. It runs once, when finished work is
   ready for `main`. It doesn't update panels, photos and links.
 - **The website is published only after a full check, and only on d's separate yes** (d, 2026-12-22).
 - **`main` is the version that has passed a full check; the work branch, `claude/work-handoff-chat-i8tz65`, is for quick and partial checks** (d, 2026-12-22: 'i think `main` is supposed to be the
   version that has been thoroughly checked against a full check. and the other work branch is for rapid/partial checks that don't get pushed to the website'; the same day: 'ok let's implement this practice').
   So a push normally goes to the work branch only. After a full check `main` moves to
-  exactly the commit that was checked, and the website is then updated from `main`. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
+  exactly the commit that was checked, and the website is then updated from `main`: the branch `website` moves to the
+  commit that was checked in FOLDER. A push to `website` publishes at once. Each of these steps needs d's yes. Texts that no script reads (`CLAUDE.md`,
   workflow files) can go to `main` earlier if d says so.
 - **The private backup is topped up with `data/backup_files.py`** (d, 2026-12-22): it decides which files belong there. `generate.py` prints how many are missing; that is
   a reminder and never holds up other work. Every download needs d's yes, with the number of files and the size.
@@ -398,7 +402,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 `schematic` is left blank or `x`, open every PDF in the module folder — `cards.py` lists them as
 "OPEN THESE PDFs". `pdfinfo` Creator `Eeschema`/`EAGLE`/`DipTrace` or a rendered first page settles it;
 `PCBNEW` means a layout print.
-- **A new module:** `spec/components/switch.md`, 'A new module', has the steps. If it shares a folder with another module, name the files of each one, or
+- **A new module:** `spec/components/switch.md`, 'A new module', has the steps. `data/cards.py` comes before `commit_chunk.py`. It skips a folder that already belongs
+  to a module, unless you list the folder in a file, one `owner/repo|folder` per line, and run `docker/run.sh env KEYS=FILE python3 data/cards.py`. If it shares a folder with another module, name the files of each one, or
   the program counts the wrong boards.
 - **Size check before starting a repo** (user, 2026-09-26). Run `moduledirs.sh` first. If it
   finds **more than ~15 modules**, or folders the script does not recognise (modules under
@@ -420,7 +425,8 @@ unquoted field. Quote with single quotes there (`README 'Awaiting Testing'`).
 ## Running on macOS
 
 - `docker/run.sh COMMAND` runs a script with all tools it needs (`docker/linux.Dockerfile`), and connects the file store and the backup. Start Colima first:
-  `colima start`. `generate.py`, `commit_chunk.py` and `panel_photos.py` go through it.
+  `colima start`. `generate.py`, `commit_chunk.py` and `panel_photos.py` go through it. Only
+  `python3 data/generate.py --table-only` works without it. It builds the table from the results that are there, for changes that have nothing to do with components.
 - Results have to be the same on every computer. If a script goes wrong only here, repair the script. At most two large runs at a time.
 
 ## Makers' files

@@ -1,6 +1,6 @@
 # The switch to the component program
 
-**This page is a plan** (2026-12-25). d has decided some points, and they are marked. Steps 1 to 4 are built (2026-12-26), but only on a branch. The table, the website and the backup that are in use haven't changed. It says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
+**This page began as a plan** (2026-12-25). d has decided some points, and they are marked. The table on `main` and the public website have used the component program since 2026-12-27. The old scripts aren't deleted yet (step 9). This page says how the main table, the website and the private backup get their results from the component program, and no longer from the old scripts. That is [condition 7](../from-alpha-to-beta.md#when-is-the-beta-finished) for the finished beta. [phases.md](phases.md#beta-as-good-as-today-or-better-with-less-work-for-the-computer) says what the switch includes. [old-scripts.md](../old-scripts.md) says for each old file who needs it.
 
 **The aim:** after a change, one command brings the table up to date, and the website and the backup read the same results. No result gets lost, and nobody has to keep the same fact in two places.
 
