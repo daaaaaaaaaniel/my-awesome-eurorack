@@ -22,6 +22,7 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - `answers.tsv` also has the numbers of components that the program's answer rests on, one grade for the whole module, and the commit that the results come from. If the numbers don't fit the program's answer, `report.tsv` says so. Then either the way of counting or the answer is wrong.
 - p1146 and p1265 have a line in the results too, although their documents are only on a web page and the program can't read them.
 - If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file, because GitHub can't show the table otherwise. Use `common.read_table(path, output=True, quoted=True)` to read these files. All other tables have no such cells.
+- A copy that KiCad saved automatically (`_autosave-…`) only counts if the module has no other usable document of the same kind. Otherwise, `module-documents.tsv` says `automatic copy of KiCad`.
 - If a smaller board with a higher version number has at least three quarters as many components as a larger one that contains them, the smaller one counts now. The reason of the older one then ends in `which has a higher version`.
 
 ## Files outside this folder that must stay

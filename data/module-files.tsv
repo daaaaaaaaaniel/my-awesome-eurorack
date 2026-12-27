@@ -625,7 +625,7 @@ p477	gridbugs/briefcase-synth	dual-mixer	dual-mixer/dual-mixer.kicad_pcb | dual-
 p478	gridbugs/briefcase-synth	envelope-generator	envelope-generator/envelope-generator.kicad_pcb | envelope-generator/envelope-generator.kicad_sch | envelope-generator/envelope-generator.pdf		
 p479	gridbugs/briefcase-synth	low-frequency-mixer	low-frequency-mixer/low-frequency-mixer.kicad_pcb | low-frequency-mixer/low-frequency-mixer.kicad_sch | low-frequency-mixer/low-frequency-mixer.pdf		
 p480	gridbugs/briefcase-synth	mixer	mixer/mixer.kicad_pcb | mixer/mixer.kicad_sch | mixer/mixer.pdf		
-p481	gridbugs/briefcase-synth	oscillator	oscillator/oscillator.kicad_pcb | oscillator/oscillator.kicad_sch | oscillator/simplest-3340-circuit/simplest-3340-circuit.kicad_pcb | oscillator/simplest-3340-circuit/simplest-3340-circuit.pdf		
+p481	gridbugs/briefcase-synth	oscillator	oscillator/oscillator.kicad_pcb | oscillator/oscillator.kicad_sch		
 p482	gridbugs/briefcase-synth	power-supply	power-supply/power-supply.kicad_pcb | power-supply/power-supply.kicad_sch | power-supply/power-supply.pdf		
 p483	gridbugs/briefcase-synth	quantizer	quantizer/schematic/quantizer.kicad_pcb | quantizer/schematic/quantizer.kicad_sch | quantizer/schematic/quantizer.pdf		
 p484	gridbugs/briefcase-synth	reverb	reverb/reverb.kicad_pcb | reverb/reverb.kicad_sch | reverb/reverb.pdf		
