@@ -5,7 +5,7 @@
 
 Runs on the Mac or in the container, before update.py. data/module-files.tsv says which files belong to which module. People keep
 that list, and nothing here reads an old result. The other lists: data/modules.tsv (the modules, their repos, folders and pinned
-commits), inventory.tsv (the pinned commits of other repos), skips.tsv, components-skips.tsv and skip-panels.tsv. The saved file
+commits), components-by-hand.tsv (answers that people worked out), inventory.tsv (the pinned commits of other repos), skips.tsv, components-skips.tsv and skip-panels.tsv. The saved file
 lists and copies are those that data/repofile.py manages. This script downloads nothing and changes neither the file store nor
 the backup: it only looks where the copies are.
   --input FOLDER   default: data/components/input (git ignores it; it must never go to GitHub)
@@ -29,6 +29,7 @@ from pathlib import Path, PurePosixPath
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent
 sys.path.insert(0, str(DATA))
+import by_hand
 import repofile
 
 BAD_NAME = re.compile(r'[\t\r\n]')
@@ -135,6 +136,7 @@ class Repo:
         self.skips = {}
         self.shared = collections.Counter(folder_of(m['module_dir']) for m in modules)
         self.closest = {}
+        self.commit = ''         # the one that the repo index comes from
 
     # ---------- the repo index ----------
     def load(self):
@@ -153,6 +155,7 @@ class Repo:
             if b' partial:' in lines[0]:
                 self.say('saved list is only partial', '', lines[0].decode('utf-8', 'replace').strip('# '), '')
             first = not self.files
+            self.commit = self.commit or sha
             for line in lines[1:]:
                 fingerprint, _, raw = line.partition(b'\t')
                 if not raw:
@@ -254,7 +257,7 @@ def compare_lists(modules, listed, pins, report):
     known = {}
     for m in modules:
         if m['sha'].startswith('sha256:'):
-            report.append((m['repo'], 'module left out', m['module_dir'], 'its documents are on a web page, not in a repo', m['id']))
+            report.append((m['repo'], 'module without a repo', m['module_dir'], 'its documents are only on a web page, so the program only names it', m['id']))
         else:
             known[m['id']] = m
     missing = sorted(known.keys() - {r['module'] for r in listed}, key=lambda i: (len(i), i))
@@ -298,6 +301,25 @@ def pinned_commits():
     return {r[1]: r[5] for r in rows if len(r) > 5 and r[5]}
 
 
+# phases.md: The form of the input. The rules for this table are in data/by_hand.py.
+def answers_by_hand(entries, modules, web):
+    """The lines of by-hand.tsv. A mistake in the table stops the script, because an answer could get lost otherwise."""
+    wrong = by_hand.problems(entries, modules)
+    for e in entries:
+        if e['module'] in modules and e['documents'] and not e['fingerprints']:
+            wrong.append(e['module']+': has no fingerprint yet. Run python3 data/by_hand.py --write')
+        m = modules.get(e['module'])
+        if m and any(not re.match('https?://', d) for d in by_hand.parts(e['documents'])) and not os.path.isfile(
+                os.path.join(repofile.STORE, 'trees', f"{m['repo']}@{m['sha']}")):        # by_hand.py would fetch it, but nothing here downloads
+            wrong.append(e['module']+': no saved list of '+m['repo'])
+    if wrong:
+        sys.exit('fill_input.py: STOPPED, nothing was changed. data/components-by-hand.tsv has mistakes:\n  '+'\n  '.join(wrong))
+    moved = collections.defaultdict(list)
+    for e, document, _ in by_hand.changed(entries, modules, web):
+        moved[e['module']].append(document)
+    return [(e['module'], e['answer'], e['rejected'], e['reason'], e['by'], SEPARATOR.join(moved[e['module']])) for e in entries]
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     data = data.encode('utf-8')
@@ -337,11 +359,12 @@ def main():
         for r in rows:
             d[r[key]].append(r)
         return d
-    listed = table('module-files.tsv')
-    known, modules = compare_lists(table('modules.tsv', quoted=True), listed, pinned_commits(), report)
+    listed, all_modules = table('module-files.tsv'), table('modules.tsv', quoted=True)
+    entries = answers_by_hand(by_hand.read(), {m['id']: m for m in all_modules}, by_hand.web_sources())
+    known, modules = compare_lists(all_modules, listed, pinned_commits(), report)
     of_repo, left_out, unusable = by(listed, 'repo'), by(table('skips.tsv'), 'repo'), by(table('components-skips.tsv'), 'repo')
     belongs = {(r['repo'], r['skip_dir']): r['id'] for r in table('skip-panels.tsv')}
-    skips, counts, made = [], collections.Counter(), set()
+    skips, counts, made = [], collections.Counter(), {}
     pool = ThreadPoolExecutor(6)     # most of the time goes into reading the copies to check them
     for name in sorted(modules):
         repo = Repo(name, modules[name], {r['module']: r for r in of_repo[name] if r['module'] in known}, types, report)
@@ -365,15 +388,18 @@ def main():
                 counts['copy' if copy else 'no copy'] += 1
             rows.append((path, fingerprint, copy))
         counts['files'] += len(rows)
-        made.add(name)
+        made[name] = repo.commit
         write(a.input/'repo-index'/(name+'.tsv'), lines(('path', 'fingerprint', 'copy'), rows))
         skips += [(name, path, BAD_NAME.sub(' ', reason)) for path, reason in sorted(repo.skips.items())]
     # A copy of the list, without the notes
-    places = [(r['module'], r['repo'], r['folder'], r['files'], r['same_hardware'] if r['same_hardware'] in known else '')
+    places = [(r['module'], r['repo'], made[r['repo']], r['folder'], r['files'], r['same_hardware'] if r['same_hardware'] in known else '')
               for r in listed if r['module'] in known and r['repo'] in made]
     if not places:
         sys.exit('fill_input.py: STOPPED, no module has a saved list. Nothing was written to places.tsv')
-    write(a.input/'places.tsv', lines(('module', 'repo', 'folder', 'files', 'same_hardware'), places))
+    # The documents of these modules are only on a web page. The program can't read them, but they need a line in its results.
+    places += [(m['id'], '', '', '', '', '') for m in all_modules if m['id'] not in known]
+    write(a.input/'by-hand.tsv', lines(('module', 'answer', 'rejected', 'reason', 'by', 'changed'), entries))
+    write(a.input/'places.tsv', lines(('module', 'repo', 'commit', 'folder', 'files', 'same_hardware'), places))
     write(a.input/'skips.tsv', lines(('repo', 'path', 'reason'), skips))
     write(a.input/'agent-paths.tsv', lines(('kind', 'text'), agent_paths()))
     stale = [p for p in (a.input/'repo-index').glob('*/*.tsv') if p.relative_to(a.input/'repo-index').as_posix()[:-4] not in made]

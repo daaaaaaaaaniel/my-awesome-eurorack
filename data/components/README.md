@@ -18,6 +18,10 @@ The program now runs on the rules of the beta up to 25 December 2026. These thin
 - Other modules only fill in a manufacturer, a part number, an order number, a voltage, a power or a tolerance if at least two makers say the same, and if the number fits the component's own value. Otherwise, `notes` in `parts-table.tsv` says `the number … doesn't fit the value`. Look at these notes before you order by such a number.
 - `marks` can be `optional`: the maker says that the module works without this component. If the module has no SMD soldering without these components, its answer is `THT`. The generated BOMs and the assembly grade treat them like all others.
 - If a BOM has rows, but the program finds no component in them, `extraction-report.tsv` says `no components found`, and `nothing_found` in `answers.tsv` names the BOM. The BOM stays readable. The column `left_out_rows` quotes up to ten rows that the program left out although they say something.
+- **Answers by hand:** `answer` in `answers.tsv` is the answer that counts, and `program_answer` is what the program itself says. They differ if somebody has worked out the answer by hand in `data/components-by-hand.tsv`. `by` says who. `look` names the entries that somebody has to look at, and so do `report.tsv` and the last lines of a run. To judge how good the program is, always use `program_answer`. `compare_table.py` and `diagnose.py` do this too.
+- `answers.tsv` also has the numbers of components that the program's answer rests on, one grade for the whole module, and the commit that the results come from. If the numbers don't fit the program's answer, `report.tsv` says so. Then either the way of counting or the answer is wrong.
+- p1146 and p1265 have a line in the results too, although their documents are only on a web page and the program can't read them.
+- If a cell of a generated BOM contains a straight quotation mark, it is written as in a CSV file, because GitHub can't show the table otherwise. Use `common.read_table(path, output=True, quoted=True)` to read these files. All other tables have no such cells.
 - If a smaller board with a higher version number has at least three quarters as many components as a larger one that contains them, the smaller one counts now. The reason of the older one then ends in `which has a higher version`.
 
 ## Files outside this folder that must stay
@@ -28,8 +32,9 @@ The component program needs the files below, although they aren't in `data/compo
 
 | File | What it is for |
 |---|---|
-| `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. **It is the only script in `data/` that the program needs,** and `docker/run.sh` needs it too |
-| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it. `compare_table.py` and `diagnose.py` read it too |
+| `data/repofile.py` | finds the saved file lists and copies in the file store and the backup, and knows which files are addressed to AI agents and must not be opened. It and `by_hand.py` are the only scripts in `data/` that the program needs, and `docker/run.sh` needs it too |
+| `data/modules.tsv` | the modules, and their repos, folders and pinned commits. `fill_input.py` takes nothing else from it. `compare_table.py` reads it too |
+| `data/components-by-hand.tsv`, `data/by_hand.py` | the THT/SMD answers that people have worked out, and the script that checks them. `by_hand.py` also reads `data/web-sources.tsv`. If the table contains a mistake, or an entry has no fingerprint yet, `fill_input.py` stops and says what to do |
 | `data/module-files.tsv` | which files belong to which module. People keep this list ([its rules](../../spec/components/phases.md#our-list-of-the-files-of-each-module)) |
 | `data/inventory.tsv` | the pinned commit of each repo. `repofile.py` reads it too |
 | `data/skips.tsv` | folders and files that don't belong to a module |
@@ -86,7 +91,7 @@ It writes six files into `data/components/current/diagnosis/`:
 - `open-components.tsv`: these components themselves, only from modules without an answer
 - `boards-disagree.tsv`: components in BOMs and schematics where the program says SMD or THT, but the boards of at least two other makers show the opposite for the same footprint name. Either the maker or the program is wrong there. Names without a digit don't count
 
-A module is called *unclear* there if the program reads its components but has no answer, and the main table has none either. In `unknown-words.tsv` and `open-components.tsv`, these modules come first.
+A module is called *unclear* there if the program reads its components but has no answer of its own. In `unknown-words.tsv` and `open-components.tsv`, these modules come first.
 
 ## Run the program
 
@@ -118,7 +123,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 All of these are in `data/components/current/`.
 
-- `answers.tsv` gives the soldering answer and its sources. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT. `nothing_found` names the BOMs in which the program found no component.
+- `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT. `nothing_found` names the BOMs in which the program found no component.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.

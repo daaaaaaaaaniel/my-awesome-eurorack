@@ -84,9 +84,13 @@ def atomic(path, data):
             Path(tmp.name).unlink(missing_ok=True)
 
 
-def tsv(path, fields, rows):
-    # README.md, end of 'Check the source readings'. Backslashes and control characters are reversible. No CSV quoting.
+def tsv(path, fields, rows, quoted=False):
+    # README.md, end of 'Check the source readings'. Backslashes and control characters are reversible.
+    # `quoted`: a cell with a straight quotation mark is written as in a CSV file. Only generated BOMs are.
     def esc(v):
+        text = plain(v)
+        return '"'+text.replace('"','""')+'"' if quoted and '"' in text else text
+    def plain(v):
         return str(v).replace("\\", "\\\\").replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t")
     # Write a stream, not the whole collection of modules in memory.
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -106,8 +110,11 @@ def tsv(path, fields, rows):
             Path(tmp.name).unlink(missing_ok=True)
 
 
-def read_table(path, required=(), output=False):
+def read_table(path, required=(), output=False, quoted=False):
+    """`output`: one of our own results. `quoted`: a generated BOM"""
     def decode(s):
+        if quoted and s.startswith('"'):
+            s = s[1:-1].replace('""','"')
         return re.sub(r'\\([nrt\\])', lambda m: dict(n='\n', r='\r', t='\t').get(m[1], '\\'), s)
     with path.open(encoding="utf-8-sig") as f:
         head = next(f, '').rstrip('\n').split('\t')
@@ -287,7 +294,7 @@ def index(root, repo):
 
 
 def inputs(root, repos=None):
-    for name in ('places', 'skips', 'agent-paths'):
+    for name in ('places', 'skips', 'agent-paths', 'by-hand'):
         if not (root / (name + '.tsv')).is_file():
             raise Problem("missing " + name + ".tsv")
     rules = [(r['kind'], r['text'].casefold()) for r in
@@ -298,7 +305,7 @@ def inputs(root, repos=None):
         raise Problem("empty or invalid agent-paths.tsv")
     places, skips = [], []
     if repos is None:
-        places = list(read_table(root/'places.tsv', ('module','repo','folder','files','same_hardware')))
+        places = list(read_table(root/'places.tsv', ('module','repo','commit','folder','files','same_hardware')))
         skips = list(read_table(root/'skips.tsv', ('repo','path','reason')))
         repos = sorted({r['repo'] for r in places if r['repo']})
     if any(not re.fullmatch(r'[^/\\]+/[^/\\]+', r) or set(r.split('/')) & {'.','..'} for r in repos):

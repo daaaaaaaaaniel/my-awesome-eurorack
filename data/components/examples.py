@@ -5,6 +5,7 @@ import json
 import re
 
 import part_numbers
+from answers import component_numbers, final_answer, module_grade, tally
 from common import Words, is_number, is_optional, pads
 from part_numbers import Footprints, chips_with_socket
 from parts_table import Classifier, ref_letters, select_documents
@@ -227,7 +228,31 @@ def number_fits(value,reference,others):
     return '' if known.misfit('number',row('own',value)) else 'yes'
 
 
-RUN = dict(number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
+def with_answer_by_hand(program,by_hand,rejected):
+    result,look = final_answer(program,by_hand,rejected)
+    return (result or 'blank')+(', look' if look else '')
+
+
+def numbers(components,answer):
+    rows = []
+    for item in components.split(', '):
+        n,mount,kind = re.fullmatch(r'(\d+) (SMD or THT|SMD|THT|unknown) (.*)',item).groups()
+        rows.append(dict(document='x',references='[]',count=n,quantity='',variants='',marks='',value='',component_kind=kind,soldered=mount,
+                         known_package='no',chip_reference='no',kind_by_letters='no'))
+    return ', '.join(f'{k} {v}' for k,v in component_numbers(tally(rows,answer)).items())
+
+
+def grade_of_module(boards):
+    lines = []
+    for board in boards.split(', '):
+        name,grade = board.split(': ')
+        known = grade in ('parts-identified','cpl-ready','needs-cleanup','no-smd')
+        lines.append(dict(board=name,grade=grade if known else '',reason='' if known else grade))
+    return module_grade(lines)[0]
+
+
+RUN = dict(final_answer=with_answer_by_hand, component_numbers=numbers, module_grade=grade_of_module,
+           number_fits=number_fits, pads=pad_counts, references=lambda cell,qty:' '.join(references(cell,quantity(qty))),
            columns=columns, kind=kind, kind_by_pads=kind_by_pads, rest_is_tht=rest,
            kind_from_description=kind_from_description, kind_from_title=kind_from_title,
            completed=complete, usable=usable_bom, values=values, same_value=same_value, joined_rows=joined, not_a_component=not_a_component, builder_needs=needs, documents_used=documents_used, boards_used=boards_used, boms_used=boms_used,

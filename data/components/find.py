@@ -324,11 +324,13 @@ def run(root,out):
     tsv(out/'documents.tsv',DOCS,documents)
     # Carry even repos with no documents forward. Only find reads places.tsv.
     atomic(out/'.state'/'repos.json', encode(repos))
-    homes = defaultdict(list)
+    homes = {p['module']:{} for p in places}
     for p in places:
-        if p['repo'] and p['repo'] not in homes[p['module']]:
-            homes[p['module']].append(p['repo'])
-    atomic(out/'.state'/'modules.json', encode({m:r for m,r in homes.items() if r}))
+        if p['repo']:
+            homes[p['module']].setdefault(p['repo'],p['commit'])
+    atomic(out/'.state'/'modules.json', encode({m:list(r) for m,r in homes.items() if r}))
+    # Step 4 copies the commits into answers.tsv. A module without a repo has its documents only on a web page.
+    atomic(out/'.state'/'commits.json', encode({m:[repo+'@'+commit for repo,commit in r.items()] for m,r in homes.items()}))
     tsv(out/'report.tsv',REPORT,sorted(issues,key=lambda r:tuple(r[k] for k in REPORT)))
     print(f'{len(repos)} repos, {len(documents)} document list entries, {len(issues)} report entries')
     if late():

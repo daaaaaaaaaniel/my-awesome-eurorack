@@ -13,15 +13,13 @@ Run it after update.py. It uses the results in data/components/current, or --inp
 - boards-disagree.tsv: components in BOMs and schematics where the program says SMD or THT, but the boards of other makers
   show the opposite for the same footprint name
 
-A module is 'unclear' here if the program reads its components, but has no answer, and the main table has none either. In
+A module is 'unclear' here if the program reads its components, but has no answer of its own. Whether somebody has worked it out by hand doesn't matter. In
 unknown-words.tsv and open-components.tsv, these modules come first."""
 import sys
 sys.dont_write_bytecode = True
 
 from collections import Counter, defaultdict
-import csv
 import json
-from pathlib import Path
 import re
 
 import ibom
@@ -43,7 +41,6 @@ UNKNOWN = ('word unclear_modules repos components modules modules_without_answer
 OPEN = 'module unclear repo document kind references count component_kind soldered value footprint title description marks notes'.split()
 DISAGREE = 'module repo document kind references count component_kind value footprint program_says boards_show makers'.split()
 
-HERE = Path(__file__).resolve().parent
 found = []
 ways = []                       # where the tables of each way to read a PDF begin in `found`
 plain_analyse, plain_read = tables.analyse, tables.read_tables
@@ -305,11 +302,10 @@ def unknown_words(out,blank,unclear):
 
 def run(root,out):
     places,skips,rules,_ = inputs(root)
-    blank = {r['module'] for r in read_table(out/'answers.tsv',output=True) if not r['answer']}
-    csv.field_size_limit(10**9)
-    with (HERE.parent/'modules.tsv').open(encoding='utf-8',newline='') as f:
-        no_table = {r['id'] for r in csv.DictReader(f,delimiter='\t') if not r['components']}
-    unclear = {r['module'] for r in read_table(out/'answers.tsv',output=True) if r['source'] and not r['answer']} & no_table
+    # Whether somebody has worked out the answer by hand doesn't matter here.
+    answers = [r for r in read_table(out/'answers.tsv',output=True) if not r['program_answer']]
+    blank = {r['module'] for r in answers}
+    unclear = {r['module'] for r in answers if r['source']}
     docs,by_place,by_skip = defaultdict(list),defaultdict(list),defaultdict(list)
     for r in read_table(out/'documents.tsv',DOCS,output=True):
         docs[r['local_repo']].append(r)

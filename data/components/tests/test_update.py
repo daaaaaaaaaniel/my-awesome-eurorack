@@ -1,4 +1,5 @@
 """An invented project. Every edit is made in a disposable folder."""
+import csv
 import hashlib
 import os
 from pathlib import Path
@@ -33,9 +34,10 @@ class Update(unittest.TestCase):
         self.out=self.root/'out'
         self.index=self.input/'repo-index/owner/dev.tsv'
         self.places=self.input/'places.tsv'
-        self.places.write_text('module\trepo\tfolder\tfiles\tsame_hardware\n'
-                               'p1\towner/dev\tunit\tunit/a.kicad_pcb\t\n'
-                               'p2\towner/dev\tother\t\t\n')
+        self.places.write_text('module\trepo\tcommit\tfolder\tfiles\tsame_hardware\n'
+                               'p1\towner/dev\tabc1234\tunit\tunit/a.kicad_pcb\t\n'
+                               'p2\towner/dev\tabc1234\tother\t\t\n')
+        self.entries()
         (self.input/'agent-paths.tsv').write_text('kind\ttext\nfile\tagents.md\n')
         (self.input/'skips.tsv').write_text('repo\tpath\treason\n')
         self.files={'unit/a.kicad_pcb':BOARD,'unit/BOM.csv':'Ref,Value,MPN\nR1,4k7,abc1\n',
@@ -47,6 +49,9 @@ class Update(unittest.TestCase):
         target.mkdir(parents=True)
         for file in common.HERE.glob('*.py'):
             shutil.copyfile(file,target/file.name)
+
+    def entries(self,*lines):
+        (self.input/'by-hand.tsv').write_text('module\tanswer\trejected\treason\tby\tchanged\n'+''.join('\t'.join(r)+'\n' for r in lines))
 
     def refresh(self):
         lines=['path\tfingerprint\tcopy']
@@ -161,13 +166,13 @@ class Update(unittest.TestCase):
 
     def test_three_edits(self):
         self.update()
-        answers=self.out/'answers.tsv'
-        before=answers.stat().st_mtime_ns
+        before=self.rows('answers')
         self.assertEqual(self.rows('grades')[0]['grade'],'parts-identified')
         self.files['unit/BOM.csv']='Ref,Value,MPN\nR1,4k7,\n'
         self.refresh()
         self.compare()
-        self.assertEqual(before,answers.stat().st_mtime_ns)
+        # In answers.tsv, only the grade of the whole module is different.
+        self.assertEqual((before[0]['grade'],self.rows('answers')),('parts-identified',[dict(before[0],grade='cpl-ready'),before[1]]))
         self.assertEqual(self.rows('grades')[0]['grade'],'cpl-ready')
         file=self.lists/'reference-letters.tsv'
         checkpoint=common.state_dir(self.out,'owner/dev')/'extract.json'
@@ -182,9 +187,49 @@ class Update(unittest.TestCase):
         self.assertTrue(list((self.out/'generated-boms/p2').glob('*.tsv')))
         self.assertEqual(len([r for r in self.rows('module-documents') if r['modules']=='p1 | p2']),2)
 
+    def test_answers_by_hand(self):
+        self.places.write_text(self.places.read_text()+'p7\t\t\t\t\t\np8\t\t\t\t\t\n')       # their documents are only on a web page
+        def snapshot():
+            return {str(f.relative_to(self.out)):(f.stat().st_mtime_ns,f.read_bytes()) for f in self.out.rglob('*') if f.is_file()}
+        self.entries(['p2','THT','','a drawing','d',''],['p7','THT','','a photo','Claude',''])
+        self.update()
+        answers={r['module']:r for r in self.rows('answers')}
+        self.assertEqual({m:(r['answer'],r['by'],r['program_answer'],r['reason_by_hand'],r['look']) for m,r in answers.items()},
+                         {'p1':('SMD','program','SMD','',''),'p2':('THT','d','','a drawing',''),
+                          'p7':('THT','Claude','','a photo',''),'p8':('','program','','','')})
+        self.assertEqual({(answers[m]['reason'],answers[m]['grade_reason'],answers[m]['smd'],answers[m]['commit']) for m in ('p7','p8')},
+                         {('the documents are only on a web page',)*2+('','')})
+        self.assertEqual([(r['smd'],r['tht'],r['unclear'],r['grade']) for r in answers.values()][0],('1','0','0','parts-identified'))
+        for table in ('grades','generated-boms'):
+            self.assertEqual([r['reason'] for r in self.rows(table) if r['module']=='p8'],['the documents are only on a web page'])
+        before=snapshot()
+        # Another entry only changes the line of this module, and the report names it if somebody has to look.
+        self.entries(['p1','THT','','why','d','BOM.pdf'],['p2','THT','','a drawing','d',''],['p7','THT','','a photo','Claude',''],['p9','THT','','x','d',''])
+        self.update()
+        self.assertEqual({k for k,v in snapshot().items() if v!=before[k]},{'answers.tsv','report.tsv'})
+        now={r['module']:r for r in self.rows('answers')}
+        self.assertEqual({m for m in now if now[m]!=answers[m]},{'p1'})
+        look='the program says SMD | changed or not there any more: BOM.pdf'
+        self.assertEqual((now['p1']['answer'],now['p1']['program_answer'],now['p1']['look']),('THT','SMD',look))
+        self.assertEqual([(r['path'],r['detail']) for r in self.rows('report') if 'by hand' in r['issue']],
+                         [('p9','the module has no line in the results'),('p1',look)])
+        self.compare()
+
+    def test_quotation_marks_in_generated_boms(self):
+        del self.files['unit/BOM.csv']
+        self.files['unit/a.kicad_pcb']=BOARD.replace('4k7','1/4\\"')
+        self.refresh()
+        self.update()
+        file,=(self.out/'generated-boms/p1').glob('*.tsv')
+        self.assertIn('\t"1/4"""\t',file.read_text())
+        row,=common.read_table(file,output=True,quoted=True)
+        self.assertEqual((row['value'],row['references']),('1/4"','R1'))
+        with file.open(newline='') as f:                         # every other reader of CSV files gets the same
+            self.assertEqual(next(csv.DictReader(f,delimiter='\t'))['value'],'1/4"')
+
     def test_module_in_several_repos(self):
         # Both repos have a file with the same name.
-        self.places.write_text(self.places.read_text()+'p1\towner/second\t.\t\t\n')
+        self.places.write_text(self.places.read_text()+'p1\towner/second\tdef5678\t.\t\t\n')
         fp=hashlib.sha1(b'second').hexdigest()
         (self.input/fp).write_text(BOARD.replace('R1','R7'))
         second=self.input/'repo-index/owner/second.tsv'
@@ -194,7 +239,8 @@ class Update(unittest.TestCase):
         self.assertEqual(sorted(boards),['owner/second/unit/a.kicad_pcb','unit/a.kicad_pcb'])
         self.assertIn('R7',boards['owner/second/unit/a.kicad_pcb'])
         self.assertEqual(sorted(r['board'] for r in self.rows('grades') if r['module']=='p1'),sorted(boards))
-        self.assertEqual(sorted(r['module'] for r in self.rows('answers')),['p1','p2'])
+        self.assertEqual([(r['module'],r['commit']) for r in self.rows('answers')],
+                         [('p1','owner/dev@abc1234 | owner/second@def5678'),('p2','owner/dev@abc1234')])
         self.compare()
 
     def test_replacement_and_obsolete_boms(self):

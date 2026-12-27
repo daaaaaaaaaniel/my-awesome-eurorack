@@ -7,15 +7,19 @@ from itertools import groupby
 import json
 import re
 
+from answers import (DOES_NOT_FIT, LOOK, NUMBERS as COMPONENTS, ON_WEB_PAGE, by_hand, component_numbers, fits,
+                     module_grade, tally, with_entry)
 from common import (NOT_KNOWN, NOTHING_FOUND, Problem, atomic, code_stamp, digest, encode, message, options,
                     parallel, read_json, read_table, state_dir, tsv)
 from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_report, individuals, refkey,
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
-from solder import answer_with_optional, bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks, gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers, IGNORE
+from solder import (IGNORE, answer_with_optional, bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks,
+                    gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers)
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
-ANSWERS = 'module answer reason source documents rest_tht nothing_found'.split()+REPORTING
+ANSWERS = ('module answer by program_answer reason reason_by_hand look'.split()+COMPONENTS
+           +'grade grade_reason commit source documents rest_tht nothing_found'.split()+REPORTING)
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
@@ -313,14 +317,18 @@ def calculate(module,all_docs,all_parts,old,stamps):
     settled=evidence(docs,selected_too+layers,excluded)
     def answer():
         result,possible=decided(named)
+        counted=named
         if optional and result['answer']!='THT' and kind!='gerbers' and not reason:
             other,needed=decided([r for r in named if 'optional' not in marks_of(r)])
             counts=answer_with_optional({result['answer']} if result['answer'] else possible,{other['answer']} if other['answer'] else needed)
             if counts=='needed':
-                result=other
+                result,counted=other,[r for r in named if 'optional' not in marks_of(r)]
             elif not counts:
                 result=dict(result,answer='',reason='incomplete · nobody knows whether all SMD components are optional')
         result=dict(result,nothing_found=empty)
+        if counted and not reason:
+            numbers=tally(counted,result['answer'])
+            result.update(component_numbers(numbers),fits=fits(result['answer'],numbers))
         if empty and not result['answer']:
             nothing=result['reason'].startswith('not available')
             result['reason']=NOTHING_FOUND+' in a BOM' if nothing else result['reason']+' · '+NOTHING_FOUND+' in a BOM'
@@ -376,7 +384,8 @@ def calculate(module,all_docs,all_parts,old,stamps):
     return cache
 
 
-def make_repo(repo,out,modules,docs,parts):
+def make_repo(repo,out,modules,docs,parts,commits):
+    """`commits`: the commits that the documents of each module come from"""
     path=state_dir(out,repo)/'results.json'
     previous=read_json(path,{})
     by_module=defaultdict(list)
@@ -384,15 +393,16 @@ def make_repo(repo,out,modules,docs,parts):
         by_module[p['module']].append(p)
     current={}
     base=code_stamp('results','parts_table','patterns')
-    stamps=dict(answer=[base,code_stamp('solder','part_numbers')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
+    stamps=dict(answer=[base,code_stamp('solder','part_numbers','answers')],grade=[base,code_stamp('patterns/3')],boms=[base,code_stamp('solder')])
     for module in modules:
         current[module]=calculate(module,[d for d in docs if d['module']==module],by_module[module],
                                   previous.get(module,{}),stamps)
+        current[module]['commit']=commits[module]
     atomic(path,encode(current))
     return len(current)
 
 
-def jobs(out,assignments,failed):
+def jobs(out,assignments,failed,commits):
     def groups(name,fields):
         data=read_table(out/name,fields,output=True)
         for repo,rows in groupby(data,key=lambda r:r['local_repo']):
@@ -407,19 +417,33 @@ def jobs(out,assignments,failed):
         if p and p[0]==repo:
             b,p=p[1],next(parts,None)
         if repo not in failed:
-            yield repo,out,assignments[repo],a,b
+            yield repo,out,assignments[repo],a,b,{m:commits[m] for m in assignments[repo]}
 
 
 def run(root,out):
     assignments,issues,failed=stage_info(out,'results')
-    for repo,_,error in parallel(make_repo,jobs(out,assignments,failed)):
+    issues=[i for i in issues if i['issue'] not in (LOOK,DOES_NOT_FIT)]
+    entries=by_hand(root)
+    commits=read_json(out/'.state'/'commits.json',{})
+    for repo,_,error in parallel(make_repo,jobs(out,assignments,failed,commits)):
         if error:
             issues.append(dict(local_repo=repo,issue='repo failed',path='results',detail=error))
     answers,grades,index=[],[],[]
     made={}
+    def add(own,boards,repos):
+        """`own`: what the program itself says"""
+        module=own['module']
+        grade,why=module_grade(boards)
+        line=dict(own,**with_entry(own['answer'],entries.get(module)),grade=grade,grade_reason=why,commit=join(repos))
+        answers.append(line)
+        grades.extend(boards)
+        repo=repos[0].partition('@')[0] if repos else ''
+        if line.get('look'):
+            issues.append(dict(local_repo=repo,issue=LOOK,path=module,detail=line['look']))
+        if not own.get('fits',True):
+            issues.append(dict(local_repo=repo,issue=DOES_NOT_FIT,path=module,detail=' '.join(f'{k}: {own[k]}' for k in COMPONENTS)+' · '+(own['answer'] or 'blank')))
     for cache in snapshots(out,assignments,'results'):
-        answers.append(cache['answer']['value'])
-        grades.extend(cache[k]['value'] for k in sorted(cache) if k.startswith('grade/'))
+        add(cache['answer']['value'],[cache[k]['value'] for k in sorted(cache) if k.startswith('grade/')],cache.get('commit',[]))
         product=cache['boms']['value']
         index.append(product['index'])
         module=product['index']['module']
@@ -427,7 +451,13 @@ def run(root,out):
         folder.mkdir(parents=True,exist_ok=True)
         made[module]=sorted(product['files'])
         for name,rows in product['files'].items():
-            tsv(folder/name,BOM,rows)
+            tsv(folder/name,BOM,rows,quoted=True)
+    for module in sorted(m for m,repos in commits.items() if not repos):
+        nothing=dict(module=module,reason=ON_WEB_PAGE)
+        add(dict(nothing,answer=''),[nothing],[])
+        index.append(nothing)
+    for module in sorted(entries.keys()-{a['module'] for a in answers}):
+        issues.append(dict(local_repo='',issue=LOOK,path=module,detail='the module has no line in the results'))
     manifest=out/'.state'/'generated.json'
     for module,names in read_json(manifest,{}).items():
         if not re.fullmatch(r'[\w.-]+',module) or module in ('.','..'):
@@ -445,6 +475,9 @@ def run(root,out):
     finish_report(out,issues)
     print(f'{len(answers)} modules, {sum(map(len,made.values()))} generated BOMs, '
           f'{len(grades)} board or module grade entries')
+    for issue in (LOOK,DOES_NOT_FIT):
+        if named:=sorted((i['path'],i['detail']) for i in issues if i['issue']==issue):
+            print(f"{issue}: {'; '.join(': '.join(n) for n in named)}")
 
 
 if __name__=='__main__':

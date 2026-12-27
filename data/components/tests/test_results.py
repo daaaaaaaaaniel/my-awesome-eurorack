@@ -6,6 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import answers
 import common
 from common import encode
 import part_numbers
@@ -318,6 +319,39 @@ class Choice(unittest.TestCase):
 
     def test_letters_behind_the_part_of_the_circuit(self):
         self.assertEqual([pt.ref_letters(r) for r in ('S_R20','C_FB_A1','S_XY20','A:R8','R_LED')],['R','C','S','R','R'])
+
+    def test_numbers_of_components(self):
+        def row(doc,refs,kind,solder,**more):
+            return dict(dict(document=doc,references=json.dumps(refs),count=str(max(1,len(refs))),quantity='',variants='',marks='',value='',component_kind=kind,
+                        soldered=solder,known_package='no',chip_reference='no',kind_by_letters='no'),**more)
+        def numbers(answer,*rows):
+            total=answers.tally(rows,answer)
+            return {k:n for k,n in answers.component_numbers(total).items() if n},answers.fits(answer,total)
+        # The number of references counts, and a row without a known quantity is one component.
+        self.assertEqual(numbers('THT',row('a',['R1','R2'],'other','THT',quantity='5'),row('a',[],'other','THT',quantity='?')),({'tht':3},True))
+        # A component in two documents counts once. If they contradict each other, nobody knows what it is.
+        self.assertEqual(numbers('SMD',row('a',['R1','R2'],'other','SMD'),row('b',['R1'],'other','SMD')),({'smd':2},True))
+        self.assertEqual(numbers('',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','THT')),({'unclear':1},True))
+        self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD'),row('b',['R1'],'other','unknown')),({'smd':1},True))
+        self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD',value='1k'),row('b',['R1'],'other','SMD',value='2k')),({'smd':2},True))
+        # Nobody knows whether the builder needs a component that isn't fitted.
+        self.assertEqual(numbers('THT',row('a',['R1'],'other','THT'),row('a',['R2'],'other','SMD',marks='not fitted')),({'tht':1,'unclear':1},True))
+        self.assertEqual(numbers('THT',row('a',['P1'],'panel hardware','unknown'),row('a',['X'],'accessory','THT')),({'unclear':1},True))
+        # Each component of a row can have facts of its own.
+        self.assertEqual(numbers('',row('a',['U1','R1'],'mixed','mixed',variants=json.dumps([['chip','THT','no','no','no'],['other','SMD','no','no','no']]))),
+                         ({'smd':1,'tht':1,'tht_chips':1},True))
+        # What can't be right
+        smd=row('a',['R1'],'other','SMD')
+        self.assertFalse(numbers('THT',smd)[1])
+        self.assertFalse(numbers('both',smd)[1])
+        self.assertFalse(numbers('SMD',smd,row('a',['U1'],'chip','THT'))[1])
+        self.assertFalse(numbers('SMD',smd,row('a',[f'C{i}' for i in range(6)],'other','THT'))[1])
+        self.assertTrue(numbers('SMD',smd,row('a',[f'Q{i}' for i in range(6)],'transistor','THT'))[1])
+
+    def test_grade_of_a_module(self):
+        self.assertEqual(answers.module_grade([dict(reason='not available')]),('','not available'))
+        self.assertEqual(answers.module_grade([dict(board='a',grade='cpl-ready'),dict(board='b',reason='missing')]),('','b: missing'))
+        self.assertEqual(answers.module_grade([dict(grade='parts-identified'),dict(grade='no-smd')]),('parts-identified',''))
 
     def test_bare_boards(self):
         c=pt.Classifier()
