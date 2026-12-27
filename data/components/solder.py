@@ -396,24 +396,6 @@ def rest_is_tht(rows):
             not any(info[1] in ('SMD','SMD or THT') for info,_ in known))
 
 
-def rest_as_tht(rows):
-    """The rows of the BOMs or schematics, with THT for what is still open, and the names of the documents that this was used for"""
-    if not rest_is_tht(rows):
-        return rows,[]
-    result,used = [],[]
-    for row in rows:
-        settled = []
-        for info,_ in facts(row):
-            if info[1]=='unknown' and info[0] not in IGNORE:
-                # Without a typical package, it isn't a THT chip.
-                info = ['other' if info[0] in ('chip','transistor') else info[0],'THT',*info[2:]]
-                used.append(row['document'])
-            settled.append(info)
-        common = [v[0] if len(set(v))==1 else 'mixed' for v in zip(*settled)]
-        result.append(dict(row,**dict(zip(CLASS,common)),variants=json.dumps(settled) if 'mixed' in common else ''))
-    return result,list(dict.fromkeys(used))
-
-
 # spec-beta.md: Which documents does the program use for the answer?
 # spec-beta.md: What if a document is missing or unreadable?
 def choose(docs,parts):

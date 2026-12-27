@@ -45,6 +45,8 @@ def with_entry(program_answer,entry):
 def field_of(kind,solder,needed,answer):
     if solder=='SMD or THT':
         solder = {'THT':'THT','SMD':'SMD','both':'SMD'}.get(answer,'unknown')
+    elif solder=='unknown' and answer=='THT':
+        solder = 'THT'              # only the gerbers can have shown it, and they show it for the whole board
     if not needed or solder not in ('SMD','THT'):
         return 'unclear'
     return 'smd' if solder=='SMD' else 'panel_hardware' if kind=='panel hardware' else 'tht'

@@ -15,11 +15,11 @@ from parts_table import (DETAIL, DRAWN_TWICE, MD, OLDER, PARTS, Matches, finish_
                          snapshots, stage_info)
 from patterns import footprint_name, placeholder, valkey
 from solder import (IGNORE, answer_with_optional, bom_is_enough, builder_needs, choose, completed, conclusions, factory_marks,
-                    gerbers_show_tht, marks_of, rest_as_tht, settled_by_gerbers)
+                    gerbers_show_tht, marks_of, rest_is_tht, settled_by_gerbers)
 
 REPORTING = 'missing unreadable new left_out previous out_of_date'.split()
 ANSWERS = ('module answer by program_answer reason reason_by_hand look'.split()+COMPONENTS
-           +'grade grade_reason commit source documents rest_tht nothing_found'.split()+REPORTING)
+           +'grade grade_reason commit source documents nothing_found'.split()+REPORTING)
 INDEX = 'module generated_by_program documents reason'.split()+REPORTING
 SHOPS = ['lcsc','mouser','digikey','tayda','other_order_number']
 NUMBERS = ['part_number']+SHOPS
@@ -302,11 +302,8 @@ def calculate(module,all_docs,all_parts,old,stamps):
         return cache[label]['value']
 
     full=completed(parts)
-    kind,selected,rows,reason=choose(docs,full)
-    named=rows
+    kind,selected,named,reason=choose(docs,full)
     optional=[r for r in named if 'optional' in marks_of(r)]
-    def rest_of(rows):
-        return rest_as_tht(rows) if kind in ('BOM','schematic') else (rows,[])
     chosen={key(d) for d in selected}
     fillers={tuple(s) for d in selected for r in full.get(key(d),()) for s in r.get('filled_by',())}-chosen
     selected_too=selected+[d for d in docs+helping if key(d) in fillers]
@@ -335,14 +332,13 @@ def calculate(module,all_docs,all_parts,old,stamps):
         return result
     def decided(named):
         """The answer from these components, and every answer that is possible"""
-        rows,rest=rest_of(named)
         possible=set()
         if reason:
             value,why='',reason
         elif kind=='gerbers':
             value,why='THT',''
         else:
-            value,why,possible=conclusions(rows,shared)
+            value,why,possible=conclusions(named,shared)
             if kind=='BOM' and value=='THT':
                 enough=bom_is_enough(named,schematics,gerbers_show_tht(docs,len(selected)))
                 if not enough:
@@ -351,11 +347,13 @@ def calculate(module,all_docs,all_parts,old,stamps):
                     more=[d for d in docs+helping if d['kind']==enough[1] and d['status']=='readable']
                     return dict(module=module,answer=value,reason='',source=join(enough),
                                 documents=join(d['document'] for d in selected_too+more),
-                                rest_tht=join(rest),**evidence(docs,selected_too+more,excluded)),possible
+                                **evidence(docs,selected_too+more,excluded)),possible
             if settled_by_gerbers(value,possible,docs,len(selected)):
                 return dict(module=module,answer='THT',reason='',source=join([kind,'gerbers']),
-                            documents=join(d['document'] for d in selected_too+layers),rest_tht=join(rest),**settled),possible
-        return dict(module=module,answer=value,reason=why,source=kind,documents=names,rest_tht=join(rest),**details),possible
+                            documents=join(d['document'] for d in selected_too+layers),**settled),possible
+            if not value and 'THT' in possible and kind in ('BOM','schematic') and rest_is_tht(named):
+                why=f"probably THT: the {kind} names only THT parts, but doesn't say it for all, and nothing confirms it"
+        return dict(module=module,answer=value,reason=why,source=kind,documents=names,**details),possible
     needed=['document','references','quantity','count','value','marks','component_kind','soldered',
             'known_package','chip_reference','kind_by_letters','variants','own_facts']
     schematics=[r for d in docs+helping if d['kind']=='schematic' and d['status']=='readable' for r in full.get(key(d),())] if kind=='BOM' else []

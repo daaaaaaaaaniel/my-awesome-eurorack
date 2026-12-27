@@ -77,15 +77,11 @@ class Choice(unittest.TestCase):
                         chip_reference='no',kind_by_letters='no',variants=variants)
         rows=[row('a',10,'other','THT'),row('a',2,'chip','unknown'),row('a',1,'accessory','unknown'),row('b',3,'other','unknown')]
         self.assertFalse(solder.rest_is_tht([rows[0],row('a',2,'other','unknown')]))        # no chip and no transistor
-        after,used=solder.rest_as_tht(rows)
-        self.assertEqual(used,['a','b'])                # all BOMs together
-        self.assertEqual([(r['component_kind'],r['soldered']) for r in after],
-                         [('other','THT'),('other','THT'),('accessory','unknown'),('other','THT')])
-        self.assertEqual(solder.rest_as_tht(rows[:1]),(rows[:1],[]))        # nothing was open
+        self.assertTrue(solder.rest_is_tht(rows))       # all BOMs together
         # SMD in a row whose references say different things counts too.
         mixed=row('a',2,'mixed','mixed',json.dumps([['other','SMD','no','no','no'],['other','unknown','no','no','no']]))
-        self.assertEqual(solder.rest_as_tht(rows+[mixed])[1],[])
-        self.assertEqual(solder.rest_as_tht(rows+[dict(mixed,document='b')])[1],[])     # one BOM with SMD is enough
+        self.assertFalse(solder.rest_is_tht(rows+[mixed]))
+        self.assertFalse(solder.rest_is_tht(rows+[dict(mixed,document='b')]))     # one BOM with SMD is enough
 
     def test_rest_of_several_boms(self):
         def row(name,refs,kind='other',solder='THT',value='10k',**more):
@@ -338,7 +334,10 @@ class Choice(unittest.TestCase):
         self.assertEqual(numbers('both',row('a',['R1'],'other','SMD',kind='board'),row('b',['R1'],'other','THT',kind='board')),({'smd':1,'tht':1},True))
         # Nobody knows whether the builder needs a component that isn't fitted.
         self.assertEqual(numbers('THT',row('a',['R1'],'other','THT'),row('a',['R2'],'other','SMD',marks='not fitted')),({'tht':1,'unclear':1},True))
-        self.assertEqual(numbers('THT',row('a',['P1'],'panel hardware','unknown'),row('a',['X'],'accessory','THT')),({'unclear':1},True))
+        panel=row('a',['P1'],'panel hardware','unknown'),row('a',['X'],'accessory','THT'),row('a',['U1'],'chip','unknown')
+        self.assertEqual(numbers('SMD',row('a',['R1'],'other','SMD'),*panel),({'smd':1,'unclear':2},True))
+        # Only gerbers can have shown `THT` then, and they show it for the whole board.
+        self.assertEqual(numbers('THT',*panel),({'panel_hardware':1,'tht':1,'tht_chips':1},True))
         # Each component of a row can have facts of its own.
         self.assertEqual(numbers('',row('a',['U1','R1'],'mixed','mixed',variants=json.dumps([['chip','THT','no','no','no'],['other','SMD','no','no','no']]))),
                          ({'smd':1,'tht':1,'tht_chips':1},True))
@@ -399,9 +398,6 @@ class Choice(unittest.TestCase):
         self.assertEqual(answer([bom,sch],part(sch,'U1',component_kind='chip',soldered='unknown')),('','BOM'))
         self.assertEqual(answer([bom,fab]),('THT','BOM | gerbers'))
         self.assertEqual(answer([bom],part(bom,'C1')),('SMD','BOM'))            # only for THT
-        # The BOM names a chip, also if it only counts as another THT part because of the rest.
-        self.assertEqual(answer([bom],part(bom,' '.join(f'R{i}' for i in range(10,20)),soldered='THT'),
-                                part(bom,'U1',component_kind='chip',soldered='unknown',known_package='no')),('THT','BOM'))
 
     def test_sockets_of_chips(self):
         c=pt.Classifier()
@@ -570,6 +566,22 @@ class Decisions(unittest.TestCase):
         other=doc('other.zip','gerbers',gerbers='unknown')
         self.assertEqual(self.answer([self.b,self.layer,other],rows),'SMD')
         self.assertEqual(self.answer([self.b,self.layer,doc('x.sch','schematic',status='missing')],rows),'')
+
+    def test_probably_tht(self):
+        names=lambda *n:' '.join(f'R{i}' for i in range(*n))
+        for kind in ('BOM','schematic'):
+            source=doc('list',kind)
+            rows=[part(source,names(1,11),soldered='THT'),part(source,'U1',component_kind='chip',soldered='unknown')]
+            def result(docs,rows):
+                return decide(docs,rows)['answer']['value']
+            got=result([source],rows)
+            self.assertEqual((got['answer'],got['reason']),('',f"probably THT: the {kind} names only THT parts, but doesn't say it for all, and nothing confirms it"))
+            self.assertEqual((got['tht'],got['unclear']),(10,1))
+            # Gerbers are a proof. With too few THT parts, or with an SMD part, the reason stays as it was.
+            got=result([source,self.layer],rows)
+            self.assertEqual((got['answer'],got['source'],got['tht'],got['unclear']),('THT',kind+' | gerbers',11,0))
+            for others in ([part(source,names(1,10),soldered='THT')],[rows[0],part(source,'C1')]):
+                self.assertNotIn('probably',result([source],others+rows[1:])['reason'])
 
     def test_gerbers_settle_open_answers(self):
         rows=[part(self.t,soldered='THT'),part(self.t,'C9',soldered='unknown')]

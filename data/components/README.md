@@ -123,7 +123,7 @@ To run one step at a time, use the same command with `find.py`, `extract.py`, `p
 
 All of these are in `data/components/current/`.
 
-- `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. `rest_tht` names the BOMs and schematics whose unclear components counted as THT, because all others are THT. `nothing_found` names the BOMs in which the program found no component.
+- `answers.tsv` gives the soldering answer and its sources. [spec-beta.md](../../spec/components/spec-beta.md#what-is-in-answerstsv) explains each field. A blank has a reason. If it says `probably THT`, the BOM or schematic names only THT parts but leaves some open. Begin with these if you look for a proof, such as a photo. `nothing_found` names the BOMs in which the program found no component.
 - `generated-boms.tsv` lists the BOMs made by this program in `generated-boms/<module>/`. Check their comparison warnings. Separate drawings can cover the same parts. Do not add the quantities across files.
 - `grades.tsv` gives a grade for each selected board, or one for the whole module if only its placement files can be read. The `smd` count covers all eligible parts. The `graded` count covers the parts considered for identification. A matched placement file can narrow that set. Shop counts can overlap.
 - `module-documents.tsv` records every selection decision and placement assignment. The `used` flag indicates selection before the availability checks.
