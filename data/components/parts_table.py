@@ -10,7 +10,7 @@ import part_numbers
 from common import (LISTS, NOT_KNOWN, NOTHING_FOUND, SAVED, REPORT, Problem, atomic, code_stamp, digest, encode,
                     message, options, outright_words, parallel, read_json, read_table, reference_letters, saved_name, split_references, state_dir, tsv)
 from patterns import (BACKUP, VERSION, backup_key, board_signature, chip_or_socket, contained, footprint_name, library_name,
-                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, valkey, version, word_tokens)
+                      name_reason, placeholder, placement_choice, proteus_package, quantity, pot_letter, references, resistance, same_bom, saved_by_kicad, valkey, version, word_tokens)
 
 MD = ('module local_repo document kind used why new modules status reason previous out_of_date '
       'placement_board placement_reason gerbers same_hardware').split()
@@ -377,6 +377,8 @@ def select_documents(docs):
         d['why']=name_reason(d['document'],d['kind'],d.get('files',[]))
         if not d['why'] and d['status']=='readable' and d['kind']!='gerbers' and not d['has_parts']:
             d['why']=NOTHING_FOUND if d.get('nothing_found') else 'no components'
+    # Such a copy is out of date if the maker's own file is gone. So any other document of this kind counts more.
+    others = {d['kind'] for d in active() if d['status']=='readable' and not saved_by_kicad(d['document'])}
     originals = {(d['kind'],backup_key(d['document'])) for d in active()
                  if not BACKUP.search(d['document'])}
     families = defaultdict(list)
@@ -384,6 +386,9 @@ def select_documents(docs):
         path = d['document']
         if BACKUP.search(path) and (d['kind'],backup_key(path)) in originals:
             d['why']='backup'
+            continue
+        if saved_by_kicad(path) and d['kind'] in others:
+            d['why']='automatic copy of KiCad'
             continue
         base,num = version(path)
         families[d['kind'],base].append((num,d))

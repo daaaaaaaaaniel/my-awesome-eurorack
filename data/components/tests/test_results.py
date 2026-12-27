@@ -386,6 +386,19 @@ class Choice(unittest.TestCase):
         self.assertEqual(made['grade/all.kicad_pcb']['value']['grade'],'parts-identified')
         self.assertEqual(len(made['boms']['value']['files']),1)
 
+    def test_automatic_copies_of_kicad(self):
+        def used(*docs):
+            pt.select_documents(list(docs))
+            return [d['document'] for d in docs if d['used']=='yes']
+        copy=lambda **more:doc('x-backups/a.zip!_autosave-old.kicad_pcb',**more)
+        self.assertEqual(used(doc('main.kicad_pcb'),copy()),['main.kicad_pcb'])
+        self.assertEqual(used(copy(),doc('main.sch','schematic')),['x-backups/a.zip!_autosave-old.kicad_pcb','main.sch'])
+        # A board that the program can't use doesn't replace it.
+        for other in (doc('main.kicad_pcb',status='unreadable'),doc('main.kicad_pcb',has_parts=False),doc('stencil.kicad_pcb')):
+            self.assertIn('x-backups/a.zip!_autosave-old.kicad_pcb',used(other,copy()))
+        # Other backups without an original still count.
+        self.assertEqual(used(doc('main.kicad_pcb'),doc('old-backup.kicad_pcb')),['main.kicad_pcb','old-backup.kicad_pcb'])
+
     def test_bom_without_a_chip(self):
         bom,sch,fab=doc('bom.csv','BOM'),doc('main.sch','schematic'),doc('fab.zip','gerbers',gerbers='no flat pads, but holes for components')
         rows=[part(bom,'R1 R2 R3',soldered='THT'),part(bom,'J1',component_kind='panel hardware',soldered='THT')]

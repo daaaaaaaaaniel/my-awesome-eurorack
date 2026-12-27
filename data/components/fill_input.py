@@ -123,7 +123,7 @@ class Copies:
 # skips.tsv lists folders without a row of their own. Some of them hold files that no module needs, others hold files of a module
 # ('control sub-board, pooled in the X row', 'BOM of the main board'). Only the first kind is what the program means by a skip.
 NOT_NEEDED = re.compile(r"supersed|\bolder|\bold\b|backup|\bbu\b|previous|obsolete|earlier|exclud|archived|experiment|\btests?\b|trial|stray|empty|"
-                        r"desktop|not (a |an )?(eurorack|hardware|separate module|module)|same (module|board|passive|qplfo)|duplicate|moved copy|no row$|stub", re.I)
+                        r"desktop|not (a |an )?(eurorack|hardware|separate module|synth module|module)|same (module|board|passive|qplfo)|duplicate|moved copy|no row$|stub", re.I)
 
 
 class Repo:

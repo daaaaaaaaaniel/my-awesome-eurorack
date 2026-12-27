@@ -806,6 +806,11 @@ def version(path):
 
 
 # crutch-beta.md: Backups
+def saved_by_kicad(path):
+    """A copy that KiCad has saved automatically"""
+    return archive_tail(path)[2].rstrip('/').split('/')[-1].casefold().startswith('_autosave-')
+
+
 def backup_key(path):
     base = archive_tail(path)[2].rstrip('/').split('/')[-1].casefold()
     # Preserve the extension when the last word of the stem is removed.
