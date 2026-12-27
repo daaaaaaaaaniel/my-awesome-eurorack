@@ -164,12 +164,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 | Condition | Met? | What is missing |
 |---|---|---|
-| 1. The program can read more modules than the old scripts | yes | 95 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
+| 1. The program can read more modules than the old scripts | yes | 78 modules have an answer only in the new program, and 11 only in the main table. (There were 95 until 2026-12-26. Since then, a BOM that [only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts) no longer gives an answer.) In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In the other three, the old script gave an answer although the BOM doesn't say how all parts are soldered. Photos and gerbers show that it was right in p245 and p741, and wrong in p379, which is `both` and not `SMD` |
 | 2. No new wrong results | yes | In the 7 modules with another answer than in the main table, the program is right. See the table below. The review of the fourth round found no wrong answer |
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
-| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD` |
+| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD`. There are now 8 changed answers, because d has decided that p379 becomes `both`: 'MONOFA's capacitors are indeed THT components. So given the rest of the information, yes i agree `both` seems correct to me' (2026-12-26) |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
@@ -181,6 +181,8 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
 | p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
 | p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
+
+p379 isn't in this table, because the program has no answer for it. It becomes `both` by hand (d, 2026-12-26).
 
 p884 was in this table until the fourth round. Now its front panel has an entry in `components-skips.tsv`, because the maker's BOM only names THT parts, and the two SMD resistors on the front panel aren't in it.
 
