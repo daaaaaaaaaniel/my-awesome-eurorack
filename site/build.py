@@ -507,6 +507,27 @@ def link_name(u):
 # (data/components/current/module-documents.tsv). This script only links them.
 BOM_ORDER = ["iBOM", "HTML", "CSV", "TSV", "XLSX", "XLS", "ODS", "PDF", "MD", "TXT"]
 _docs = {}
+def place_of(d):
+    """(repo, path, name in the archive or '', first two parts of the path) of a line of module-documents.tsv"""
+    repo, f = d["local_repo"], d["document"]; other = "/".join(f.split("/")[:2])
+    if other != repo and other in _branches() and f.split("!")[0] not in repo_tree(repo):
+        repo, f = other, f[len(other) + 1:]          # git submodules: the board is in a repo of its own (p29)
+    path, _, inside = f.partition("!")
+    return repo, path, inside, other
+
+COPIES = re.compile(r"backup|(^|/)_autosave-|-bak$|(^|/)(old|obsolete|archive|archived|deprecated)/", re.I)
+def bare_boards(r, linked):
+    """boards on which nothing is soldered, usually the front panel: no answer rests on them, but whoever builds the module needs the
+    file to order the board (2026-12-27). linked: html that already links some of them. Without backups, older versions and empty files"""
+    out = {}
+    for d in DOCUMENTS.get(r["id"], []):
+        repo, path, inside, _ = place_of(d); m = r["module_dir"]
+        rel = path[len(m) + 1:] if path.startswith(m + "/") else path
+        if d["kind"] != "board" or d["used"] != "no" or d["why"] != "no components" or COPIES.search(rel) or COPIES.search(inside): continue
+        if path not in repo_tree(repo): continue       # an empty board, see data/kicad_stubs.sh
+        if e(file_url(repo, path)) not in linked: out.setdefault((repo, path), []).append(inside)
+    return [(repo, path, [x for x in L if x]) for (repo, path), L in out.items()]
+
 def documents_of(r, *kinds):
     """[dict(repo, path, inside, kind, note)]: the documents that count. inside = the file's name in an archive (path is the archive)"""
     if r["id"] not in _docs:
@@ -514,10 +535,7 @@ def documents_of(r, *kinds):
         for d in DOCUMENTS.get(r["id"], []):
             if d["used"] == "no":
                 continue
-            repo, f = d["local_repo"], d["document"]; other = "/".join(f.split("/")[:2])
-            if other != repo and other in _branches() and f.split("!")[0] not in repo_tree(repo):
-                repo, f = other, f[len(other) + 1:]          # git submodules: the board is in a repo of its own (p29)
-            path, _, inside = f.partition("!")
+            repo, path, inside, other = place_of(d)
             kind = "schematic" if d["kind"] == "unknown" and path.lower().endswith((".fzz", ".schdoc", ".epro")) else d["kind"]   # a design file that the program can't open
             out.append(dict(repo=repo, path=path, inside=inside, kind=kind, note=d["placement_reason"], main=True))
             for s in results.parts(d.get("sheets") or ""):       # the other sheets of a schematic: the viewer needs them all
@@ -1908,6 +1926,11 @@ def build_detail(r, by_maker, typemap, licmap):
     if ptypes or pl:
         right = [row("HP", "", hp_cell(r)), row("Panel files", "", e(" · ".join(ptypes)) if ptypes else nd("none found"))]
         right += [row("", t, h) for t, h in pl]
+    bare = bare_boards(r, "".join(h for _, h in pl))
+    if bare: right.append(row("Other boards", "", '<span class="mute">without components, often the front panel</span>'))
+    for repo, path, inside in bare[:8]:
+        right.append(row("", ftag(path), f'<a href="{e(file_url(repo, path))}">{e(path)}</a>' + (f' <span class="mute small">{e(", ".join(inside))}</span>' if inside else "")))
+    if len(bare) > 8: right.append(row("", "", f'<span class="mute small">+{len(bare) - 8} more in the <a href="{e(r["link"])}">source folder</a></span>'))
     render = ""
     if not side_draw:          # d 10:13: no rendering when the sidebar already shows the panel drawing
         drw = [f for f in panel_files(r)[0] if f.lower().endswith((".svg", ".ai"))]
