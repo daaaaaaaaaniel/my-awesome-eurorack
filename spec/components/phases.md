@@ -354,7 +354,6 @@ Nothing looks for changes in the repos of our modules yet. Until something does,
 
 ## Not decided yet
 
-- What a full check consists of until the new program takes over. `CLAUDE.md` says that finished work only goes to `main` after a full check, and that every module is run again with `data/rerun_rows.py` for it. But that is the old script, and d doesn't want to run it again: 'I don't want to run the old script ever again if we can avoid it' (2026-12-25). The rule about how much to check after a change to the scripts also uses it. This has to be decided before the next work goes to `main`, also before the branch with this page is merged.
 - Which version is the first to support modules that don't come from a GitHub repo. The alpha doesn't (d, 2026-12-23).
 - Which version after the alpha looks into the other branches of makers' repos, to find out what they hold. d postponed this (2026-12-23). Until then, only the default branch of a repo is used, as today.
 - When the rules take over from a THT/SMD answer that was given by hand. d has decided that such an answer stays as long as the program has none (2026-12-25), but not when it ends. The question concerns other functions too, so [the overview](../README.md#what-has-no-place-in-this-overview-yet) has it, with a proposal.
