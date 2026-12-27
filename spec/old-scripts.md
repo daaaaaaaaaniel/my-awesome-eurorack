@@ -150,11 +150,11 @@ This is only a list. d decides which issues are closed or changed.
 | `peek.py` | shows quickly what a module does | nothing planned | nobody | ask d |
 | **Main table and checks** | | | | |
 | `generate.py` | makes the main table and `enrichment-audit.md`, and stops if something is wrong | `table`, and probably `checking` for the checks | `rerun_rows.py`, and by hand | not yet |
-| `rerun_rows.py` | works out all THT/SMD answers again and compares them | `components`, and probably `checking` for the comparison. What a full check is until then isn't decided (newest `phases.md`) | `CLAUDE.md` requires it for a full check | not yet |
+| `rerun_rows.py` | works out all THT/SMD answers again and compares them | `components`, and probably `checking` for the comparison. The full check is `full_check.py` now | nobody | not yet |
 | `test-rows.tsv` | 100 modules of every kind, for quick tests | nothing planned. The [plan of the beta](components/phases.md) uses it too | `rerun_rows.py`, people | not yet |
 | `handwritten-origin.csv` | the first rows of the table. Its first two lines are still the header and the legend | probably `table` for these two lines. The rest is an archive | `generate.py`, `runlist.py` | no |
 | `handwritten-map.tsv` | which new row replaced which of the first rows | nothing planned | `generate.py` stops without it | not yet |
-| `curated-panel-photos.tsv` | old panel and photo values of the first rows | nothing planned, and nothing needed | nobody. `CLAUDE.md` calls it 'a record only' | ask d |
+| `curated-panel-photos.tsv` | old panel and photo values of the first rows | nothing planned, and nothing needed. It is only a record | nobody | ask d |
 | **Commercial modules** | | | | |
 | `eurorackdiy-sheet-compare.tsv` | compares d's EurorackDIY sheet with our lists | nothing planned. No function makes the commercial list yet | no script. [Issues 18](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/18) and [27](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/27) need it | no |
 | `nlc-schematics.tsv` | where the schematics of Nonlinear Circuits are | nothing planned | no script. [Issue 27](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/27) needs it | no |
@@ -184,8 +184,8 @@ Nothing uses these files any more. On 2026-12-25, we searched the scripts on all
 | `sch_trial.sh`, `kicad_sch_parts.py` | `sch_trial.sh` can't run on the Mac. It also downloads files without checking whether they are addressed to AI agents | issue 2 wants to look at the results once more first. The results themselves, `passb-trial-sch.tsv`, have to stay |
 | `readme_links_preview.py` | it only made a test page in September | |
 | `peek.py` | it was a helper for the big run in September, and no page tells anybody to use it | it still works, so somebody could start it by hand |
-| `part_mounts.py`, `part-mounts.tsv` | nothing reads the table, and the component program makes a better one | `CLAUDE.md` describes them, and issues [3](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/3) and [30](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/30) mention them. It would be safer to wait until the beta is finished |
-| `passb-trial.tsv`, `pilot-sample.tsv`, `curated-panel-photos.tsv` | they are only records of finished work | `STATE.md` names all three, and `CLAUDE.md` the last one. On some old branches, an older `generate.py` still reads the last one |
+| `part_mounts.py`, `part-mounts.tsv` | nothing reads the table, and the component program makes a better one | issues [3](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/3) and [30](https://github.com/daaaaaaaaaniel/my-awesome-eurorack/issues/30) mention them. It would be safer to wait until the beta is finished |
+| `passb-trial.tsv`, `pilot-sample.tsv`, `curated-panel-photos.tsv` | they are only records of finished work | `STATE.md` names all three. On some old branches, an older `generate.py` still reads the last one |
 | `more-places.tsv`, `same-hardware.tsv` | `module-files.tsv` has taken over their content and their notes, and no script reads them | they exist only on branches that aren't merged yet |
 | `drafts/`, except `current.json` | the decisions are already in the main table | |
 
