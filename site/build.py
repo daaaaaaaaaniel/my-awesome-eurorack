@@ -1511,9 +1511,25 @@ def smt_of(r):
         return ("No SMD parts" if r["components"] == "THT" else "Not checked"), ""
     return SMT_LABEL.get(g, g), pn_kind(r) if g == "parts-identified" else ""
 
+_left_out = None
+def left_out():
+    """the documents that people have ruled out: older versions, templates, boards of other modules"""
+    global _left_out
+    if _left_out is None:
+        with open(os.path.join(ROOT, "data", "components-skips.tsv"), encoding="utf-8", newline="") as f: _left_out = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+    return _left_out
+
 def smt_why_not(r):
     w = ANSWERS[r["id"]]["grade_reason"]
-    if not w or w == "not available": return "not checked — no board file or placement file to read"
+    if not w or w == "not available":        # d, 2026-12-27 on p721: gerbers are a board file too
+        L = DOCUMENTS.get(r["id"], [])
+        if any(d["kind"] == "gerbers" and d["used"] == "yes" for d in L):
+            return "not checked — the maker publishes gerbers, but the program can't read from them which part goes where"
+        if any(d["kind"] == "board" and d["why"] == "no components" for d in L):      # often the empty board of a new KiCad project
+            return "not checked — the board file has no components on it"
+        if re.search("kicad|eagle|easyeda|gerber", r["layout"], re.I) or any(d["kind"] in ("board", "gerbers") for d in L) or any(x["repo"] == r["repo"] and x["path"].endswith((".kicad_pcb", ".brd")) for x in left_out()):
+            return "not checked — the program found no board file or placement file that it can use for this module"
+        return "not checked — no board file, gerbers or placement file found"
     if "unreadable" in w: return "not checked — a board file can't be read: " + ", ".join(os.path.basename(x.split(": ")[0]) for x in results.parts(w)[:3])
     return "not checked — " + w
 
