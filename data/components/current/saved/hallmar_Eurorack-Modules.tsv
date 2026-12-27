@@ -567,10 +567,24 @@ hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	C9	1	100µ	E2,5-6	0	2	yes			top														
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	C10	1	100µ	E2,5-6E	0	2	yes			top														
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.brd	board	SV4, SV5	2		MA04-1	0	4	yes			top														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R1, R2, R3, R4, R5, R6, R7, R8	8	10k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	IC1	1	TL082P	DIL08	0	8																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R9, R10	2	47k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C1, C2, C3, C4, C5, C6, C7, C8	8	100n	C050-024X044	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	R11, R12	2	1k	0204/7	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV1	1		MA03-1	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV3	1		MA05-2	0	10																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C9	1	100µ	E2,5-6	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	C10	1	100µ	E2,5-6E	0	2																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-back.sch	schematic	SV4, SV5	2		MA04-1	0	4																		
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	1L, 1R, 2L, 2R, 3L, 3R, 4L, 4R, OUTL, U$10	10	WQP-PJ301M-12_JACK	WQP-PJ301M-12_JACK	0	3	yes			top														
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	VR1, VR2, VR3, VR4	4		DUAL_9MM_SNAP-IN_POT	0	8	yes			top														
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	SV2	1		MA03-1	0	3	yes			bottom														
 hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.brd	board	SV4, SV6	2		MA04-1	0	4	yes			bottom														
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	1L, 1R, 2L, 2R, 3L, 3R, 4L, 4R, OUTL, U$10	10		WQP-PJ301M-12_JACK	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	VR1, VR2, VR3, VR4	4		DUAL_9MM_SNAP-IN_POT	0	8																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	SV2	1		MA03-1	0	3																		
+hallmar/Eurorack-Modules	MFOS 4ch Stereo Mixer/hardware/stereomix-front.sch	schematic	SV4, SV6	2		MA04-1	0	4																		
 hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	KARPL, SQ, GATE, OSC, TRI, SAW, SIN	7	3mm RED	boards:LED3MM	0	2	yes			top									<B>LED</B><p>\n3 mm, round					
 hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	L1, L3, L2	3	BLM21PG221SN1D	boards:L2012C	2	0	yes			top									<b>INDUCTOR</b>					
 hallmar/Eurorack-Modules	Polyg v2/hardware/Kicad/boards-backups/boards-2022-04-08_215056.zip!boards.kicad_pcb	board	R1, R17	2	470	boards:M1206	2	0	yes			top									<b>RESISTOR</b><p>\nMELF 0.25 W					

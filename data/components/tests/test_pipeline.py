@@ -216,6 +216,27 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len(self.docs),1)
         self.assertEqual(self.docs[0]['status'],'missing')
 
+    def test_sheets_of_a_schematic(self):
+        import parts_table
+        # p1 has a file in a second repo too.
+        self.controls('p1\tmaker/synth\t.\t\np1\tmaker/other\t.\tpsu.kicad_sch\n')
+        main=lambda *names:('(kicad_sch '+''.join(f'(sheet (property "Sheetfile" "{n}"))' for n in names)+')').encode()
+        part=lambda ref:f'(kicad_sch (symbol (lib_id "Device:R") (property "Reference" "{ref}") (property "Value" "1k")))'.encode()
+        self.add('main.kicad_sch',main('b.kicad_sch','sub/c.kicad_sch'))
+        self.add('b.kicad_sch',part('R1'))
+        self.add('sub/c.kicad_sch',part('R2'))
+        self.add('main.kicad_pcb',BOARD)
+        for name,data in (('psu',main('filter.kicad_sch')),('filter',part('R3'))):
+            (self.copies/name).write_bytes(data)
+        (self.root/'repo-index/maker/other.tsv').write_text('path\tfingerprint\tcopy\n'+''.join(
+            f'{n}.kicad_sch\t{n}\t{self.copies/n}\n' for n in ('psu','filter')))
+        self.run_both()
+        with redirect_stdout(StringIO()):
+            parts_table.run(self.root,self.out)
+        self.assertEqual({r['document']:r['sheets'] for r in self.rows('module-documents')},{
+            'main.kicad_sch':'b.kicad_sch | sub/c.kicad_sch','main.kicad_pcb':'',
+            'maker/other/psu.kicad_sch':'maker/other/filter.kicad_sch'})
+
     def test_tsv_round_trip(self):
         row = {'s':'"\ta\nb\r\\n é Ω'}
         common.tsv(self.out/'t.tsv',['s'],[row])
