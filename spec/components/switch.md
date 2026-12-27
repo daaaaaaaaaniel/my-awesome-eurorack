@@ -134,7 +134,7 @@ It has to keep every file that one of our answers comes from. Today, it finds th
 - **The documents in `components-by-hand.tsv` are added,** because the program doesn't recognise all of them, for example the drawing of p1267. The other lists that the backup reads today stay, such as `bom-links.tsv`.
 - **What doesn't count:** automatic copies, and files without components, such as most panels. No answer rests on them. The backup's own rule goes on deciding about them.
 - **No file has dropped out unnoticed** (compared on 2026-12-26). The new list has 11,014 files, and the old one had 6,663. It has more because it also names all gerbers and schematics of a module. 188 files of the old list aren't in the new one. All of them are in the backup already, and each has an explanation: 95 belong to boards without components, 67 are ruled out in `skips.tsv` or `components-skips.tsv`, 17 are in a folder that isn't part of the module, and 9 are placement files without a component.
-- **52 files are missing in the backup now,** and before it was 22. 42 of the 52 are on this Mac already. They have 6.5 MB together and were copied into the backup on 2026-12-27. 10 have to be downloaded (5.7 MB), such as the drawing of p1267.
+- **The 52 files that were missing in the backup are in it since 2026-12-27.** 42 were copied from this Mac (6.5 MB), and 10 were downloaded (5.7 MB), such as the drawing of p1267. All 52 were checked: right place, right contents, and no older file changed.
 - **Nothing in the backup is deleted or changed.** The script only decides what is still missing there.
 
 ### Panels and photos (`data/panel_photos.py`)
