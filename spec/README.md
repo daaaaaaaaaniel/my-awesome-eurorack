@@ -56,6 +56,7 @@ The rule settles these cases, in which two functions need the same fact:
 | Which files a maker's repo contains | `crawler`. It makes one full list for each repo, with every file | all functions. Each one ignores the files that it doesn't need |
 | What has changed in a repo | `crawler`, also for repos that we have left out | `download`, `modules` |
 | Which boards, schematics, gerbers and BOMs a module has, and which of them count, for example only the newest version | `components`, for now. It saves this in `module-documents.tsv` | `details`. It adds what `components` doesn't read: schematics as PDFs or pictures, and links to shopping carts and online sheets |
+| The licence of a module, its evidence, and its group for the website | `details` | `table`, `website` and `checking`. d needs it to decide between the main table and the commercial list |
 
 ## Where functions still overlap
 

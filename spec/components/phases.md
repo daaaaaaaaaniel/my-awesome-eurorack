@@ -87,10 +87,7 @@ Some are errors in the rules, others are gaps. They are written down here withou
 - A row that names the bare board with a word for a jack, such as `Eurorack_MIDIThru4_TRS` (p563), counts as panel hardware.
 - A maker's BOM that names at least one chip or transistor counts as complete enough for `THT`, even if the factory has already soldered other SMD components that it doesn't mention.
 - The connector `JST_SH_BM04B-SRSS-TB` counts as THT if only its name is known, but it is SMD. Because of this, the schematic of p648 would lead to `THT`, although its board shows `both`. The answer is right, because the board decides.
-- In three modules, the numbers of components are too high, but the answers are right, and there is no generated BOM with wrong quantities:
-  - **p898:** the program counts a sheet with six copies of the same board.
-  - **p376:** it also counts an old board from a backup in a `.zip` file.
-  - **p918:** it counts three versions of the same board, because their names don't show that they are versions.
+- If a module has several versions of a board, or a sheet with several copies of it, and the names don't show this, the program counts all of them. Then the numbers of components are too high. We searched all modules for this (2026-12-26). Twelve of them now have entries in `data/components-skips.tsv` for the boards that don't belong. One is left, p535: the module has one power supply for Eurorack and one for the maker's own synth, and nothing says which one is meant.
 - The generated BOM of a schematic can still be superfluous, for example if it is an automatic copy that KiCad saved (`_autosave-` in p02).
 - If a part has quite different names in the placement file and in the BOM, such as `RLED` and `100R`, its number isn't found, and the grade is too low (p73 and p75).
 - A list in a README that names no references isn't read as a BOM (seen in p402, p403 and p1103), and neither are BOMs in the format of Apple Numbers (p611, p613, p636, p640 and p886), and an iBOM that is only on a website (p257). Lists with references are [read](crutch-beta.md#boms-written-as-lines).
@@ -165,12 +162,12 @@ Some are errors in the rules, others are gaps. They are written down here withou
 
 | Condition | Met? | What is missing |
 |---|---|---|
-| 1. The program can read more modules than the old scripts | yes | 95 modules have an answer only in the new program, and 11 only in the main table. In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In p245, p379 and p741, the old script gave an answer although the BOM doesn't say how all parts are soldered |
+| 1. The program can read more modules than the old scripts | yes | 78 modules have an answer only in the new program, and 11 only in the main table. (There were 95 until 2026-12-26. Since then, a BOM that [only names THT parts](crutch-beta.md#boms-and-schematics-that-only-name-tht-parts) no longer gives an answer.) In 8 of these 11, somebody worked out the answer by hand, or from something that the program can't read. In the other three, the old script gave an answer although the BOM doesn't say how all parts are soldered. Photos and gerbers show that it was right in p245 and p741, and wrong in p379, which is `both` and not `SMD` |
 | 2. No new wrong results | yes | In the 7 modules with another answer than in the main table, the program is right. See the table below. The review of the fourth round found no wrong answer |
 | 3. All kinds of results are as good as today or better | yes | See the comparison below. What was still wrong there has been corrected in the fourth round |
 | 4. The data behind a result is right too | yes | The check for missed components finds nothing missing on boards and schematics. In 20 BOMs, the program finds no component, and `answers.tsv` names them. The mistakes that we know about are in [crutch-beta.md](crutch-beta.md), under 'What it gets wrong' |
 | 5. The program works reliably | yes | Two complete runs gave the same results, although the computer was very busy during the first one. All tests and examples pass |
-| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD` |
+| 6. d has approved the change | provisionally | The fork asked d: 'Do you approve the 93 new and 7 changed THT/SMD answers, with p1202 and p1215 staying blank, or not yet?' d: 'yes i provisionally approve them blindly' (2026-12-26). d hasn't looked at single modules, so this doesn't show that an answer is right, and d can still change any of them. [Agents have checked 17 of them](#who-has-looked-at-the-changed-answers), and none was wrong. Only p805 became blank, because nothing confirms it. So 92 new answers are left: 54 `THT`, 29 `both` and 9 `SMD`. There are now 9 changed answers, because d has decided two more (2026-12-26). p195 becomes `THT`, because only its second version counts now: 'yes version 2 should be THT based on the info'. p379 becomes `both`: 'MONOFA's capacitors are indeed THT components. So given the rest of the information, yes i agree `both` seems correct to me' |
 | 7. The new program has replaced the old scripts | no | Another session does this |
 
 **Where the program and the main table have different answers:**
@@ -181,7 +178,10 @@ Some are errors in the rules, others are gaps. They are written down here withou
 | p1207 | `both` | `SMD` | the program, for the same reason: the sixth part is a plug-in noise board |
 | p721 | `both` | `SMD` | the program: both chips have the footprint `SOIC`. The old script had read `DIP-16/SOIC-16` in the description |
 | p209, p210, p211 | `SMD` | `both` | the program: the BOMs mark both kinds, and the gerbers confirm it |
+| p195 | `both` | `THT` | the program, as soon as it leaves out the first version. The README says that version 2 works better, and its board has no SMD component (d, 2026-12-26) |
 | p251 | `THT` | `both` | the program: the board only has jacks and pots, but the schematic also has an SMD chip and more than five THT parts |
+
+p379 isn't in this table, because the program has no answer for it. It becomes `both` by hand (d, 2026-12-26).
 
 p884 was in this table until the fourth round. Now its front panel has an entry in `components-skips.tsv`, because the maker's BOM only names THT parts, and the two SMD resistors on the front panel aren't in it.
 
@@ -300,7 +300,7 @@ The input folder never goes to GitHub, because the full paths show where our cop
 
 ### Our list of the files of each module
 
-`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it.
+`data/module-files.tsv` in our repo says which files belong to which module. People keep this list, and no program ever writes a result into it. A file that `data/components-skips.tsv` rules out must not be named in it too. Otherwise the file counts all the same, as happened in p540, p1175 and p1237. So the script that fills the input folder stops if a file is in both tables, and names it.
 
 **Why we need it:** at first, the script `fill_input.py` worked out the files of a module from our old results, for example from the column `comp_basis` in `data/modules.tsv`. When the main table takes its answers from the component program, this column will contain the program's own results. Then the program would read them as input, and a wrong assignment would confirm itself in every run.
 
