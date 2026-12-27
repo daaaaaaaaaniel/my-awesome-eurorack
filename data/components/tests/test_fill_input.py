@@ -90,7 +90,8 @@ class Fill(unittest.TestCase):
         self.assertEqual(lines({'https://a.example/x':'abc'}),[('p1','THT','','why','d','')])
         self.assertEqual(lines({'https://a.example/x':'abd'})[0][5],'https://a.example/x')       # it has changed
         self.assertEqual(lines({})[0][5],'https://a.example/x')                                  # it isn't there any more
-        for wrong,says in ((dict(answer='tht'),"answer 'tht'"),(dict(fingerprints=''),'--write'),(dict(module='p2'),"isn't in modules.tsv"),
+        for wrong,says in ((dict(answer='tht'),"answer 'tht'"),(dict(fingerprints=''),'--write'),
+                           (dict(documents='https://a.example/x | https://a.example/y',fingerprints='abc | '),'--write'),(dict(module='p2'),"isn't in modules.tsv"),
                            (dict(documents='x.brd'),'no saved list of maker/repo')):
             with self.assertRaises(SystemExit) as stop:
                 lines({},**wrong)

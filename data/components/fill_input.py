@@ -306,7 +306,7 @@ def answers_by_hand(entries, modules, web):
     """The lines of by-hand.tsv. A mistake in the table stops the script, because an answer could get lost otherwise."""
     wrong = by_hand.problems(entries, modules)
     for e in entries:
-        if e['module'] in modules and e['documents'] and not e['fingerprints']:
+        if e['documents'] and not all(by_hand.parts(e['fingerprints']) or ['']):
             wrong.append(e['module']+': has no fingerprint yet. Run python3 data/by_hand.py --write')
         m = modules.get(e['module'])
         if m and any(not re.match('https?://', d) for d in by_hand.parts(e['documents'])) and not os.path.isfile(
